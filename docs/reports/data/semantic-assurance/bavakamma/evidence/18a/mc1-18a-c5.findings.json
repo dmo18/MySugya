@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-18a-c5",
+ "daf": "18a",
+ "pageReading": "Lines 1-2: end of the 17b unit: hopping is hopping that propelled pebbles, disputed as Sumakhos and the Rabbis. Lines 2-5: baraita, chickens pecked a bucket's rope, bucket broke, full damage; proof that we follow the origin; deflected to the rope. Lines 5-7: a rope is unusual; it was soiled with dough; but the bucket is what is taught; so it is Sumakhos. Lines 7-11: later clause pays half for a second vessel, Sumakhos has no half. Lines 11-15: force of its force cannot answer, since Rav Ashi asked that. Lines 15-16: so it is the Rabbis and we follow the origin. Lines 16-17: Rav Beivai bar Abaye: it kept moving from the chicken. Lines 17-21: Rava asks whether half damage for pebbles is from its body or best property. Lines 21-26: hopping baraita, two opinions, offered as proof and rejected. Lines 26-30: dog and loaf mishna, half for the stack from its body. Lines 31-34: Rabbi Elazar, full from its body is not found, so an unusual act with the coal, like Rabbi Tarfon. Lines 34-39: not so; he is like Sumakhos and Rabbi Yehuda, from its body is the side of tam. Lines 39-42: Rav Samma to Ravina: Rabbi Yehuda spoke of a tam that became mu'ad; mu'ad from the start, cut off. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר רב ביבי בר אביי"
+   },
+   "problem": "The answer that the bucket kept moving from the chicken is said by Rav Beivai bar Abaye, not Rav Ashi. The page summary and the step's own source note name Rav Beivai.",
+   "fix": "Rav Beivai bar Abaye"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Beivai bar Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "דבעי רב אשי"
+   },
+   "problem": "The question whether for Sumakhos the force of its force is like its force is asked by Rav Ashi, not Rav Beivai bar Abaye.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the bucket was moved by the chicken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "דוחפו כל שעה ובשעת שבירה נמי"
+   },
+   "problem": "The Gemara says only that it kept moving from it. That the chicken pushed the bucket the whole time and it did not break by rolling elsewhere is Rashi's explanation.",
+   "fix": "Rashi explains that the bucket was moved by the chicken"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מאן דאמר אינו מועד קסבר מגופו משלם ומאן דאמר מועד"
+   },
+   "problem": "The baraita about hopping has two opinions, not mu'ad and mu'ad, not three.",
+   "fix": "two opinions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides of Rava's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מגופו משלם או מעלייה משלם"
+   },
+   "problem": "Rava's question has two sides: from its body or from the best property.",
+   "fix": "the two sides of Rava's question"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is read in three ways here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "לנזק שלם אלא לענין עלייה"
+   },
+   "problem": "Only two readings of mu'ad exist, and the next sentence lists just two: payment from the best property, and full damage.",
+   "fix": "is read in two ways here"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "ובהא קמיפלגי"
+   },
+   "problem": "The suggestion that the baraita disputes this point is part of the Gemara's \"come and hear\" attempt to answer Rava, not Rava's own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "בעי רבא חצי נזק צרורות"
+   },
+   "problem": "Rava only asks a question here and states no view, the proof is rejected and the topic calls the matter open. No ruling is stated.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The baraita about hopping does not settle it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הידוס אינו מועד"
+   },
+   "problem": "The last two sentences belong to the previous topic (lines 17 to 26). Hopping is nowhere in the dog and loaf topic, and after the cut-off notice they read as its conclusion.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In this baraita, full payment for the bucket can be explained by the chicken pushing it the whole time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דקאזיל מיניה מיניה"
+   },
+   "problem": "This sentence belongs to the first topic (chickens and bucket). The dog and loaf topic has no bucket or chicken, so \"this baraita\" misleads.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "it [the animal] did touch the vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "והוא לא נגע בכלי"
+   },
+   "problem": "Rashi says the animal did not touch the vessel.",
+   "fix": "it [the animal] did not touch the vessel"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for with pebbles in their usual way everyone agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לקמן בשמעתין: דקא אזיל"
+   },
+   "problem": "This English translates Rashi line 45. The Hebrew here says \"further on in our discussion\" and opens the comment \"that it moves\", the bucket.",
+   "fix": "further on in our discussion. \"That it moves\" - the bucket."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "further on in our discussion. \"That it moves\" - the bucket.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דאי בצרורות כאורחייהו דכולי עלמא"
+   },
+   "problem": "This English translates Rashi line 14. The Hebrew here says that for pebbles in their usual way everyone agrees.",
+   "fix": "for with pebbles in their usual way everyone agrees"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "he makes him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "משום צרורות כי אורחייהו מחייב"
+   },
+   "problem": "The Hebrew says he makes him liable, not exempt.",
+   "fix": "he makes him liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 499,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Cross references outside the page (21b, 24b, 45b, the Tosefta) were not opened."
+ ]
+}

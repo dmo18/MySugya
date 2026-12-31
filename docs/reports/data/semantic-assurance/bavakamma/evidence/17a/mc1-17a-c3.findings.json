@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-17a-c3",
+ "daf": "17a",
+ "pageReading": "Lines 1: end of the count begun on 16b: the other said seven, some say thirty (Rashi: days). Lines 1 to 6: baraita on \"they did him honor at his death\": Rabbi Yehuda says 36,000 with bared shoulders went out before Hezekiah; Rabbi Nechemya objects that this was done before Ahab too, rather a Torah scroll was laid on his bier and they said \"this one fulfilled what is written in this\". Lines 6 to 9: Gemara: we do that nowadays too; answers: we take it out but do not lay it down, or we lay it down but do not say \"fulfilled\". Lines 9 to 14: Rabbah bar bar Chana, who went with Rabbi Yochanan, reports his delay until washing, tefillin and blessing, and his words: even \"fulfilled\" we say, \"taught\" we do not. Lines 14 to 16: objection that study is great because it leads to action; answer: learning versus teaching. Lines 16 to 31: Rabbi Yochanan in the name of Rabbi Shimon ben Yochai on Isaiah 32:20: Torah and kindness merit the portion of two tribes; sowing is charity, water is Torah; canopy like Joseph and portion of Issachar; some say enemies fall like Joseph and understanding like Issachar. Line 32: end of chapter one. Lines 33 to 41: Mishnah: foot is mu'ad to break while walking; kicking or pebbles, half; stepped on a vessel that fell on another, full for the first and half for the last; chickens mu'ad likewise, delil or hopping, half. Rashi: kicking is unusual, under keren; pebbles are usual but half by tradition, in the courtyard of the damaged party, exempt in the public domain. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ל ר' נחמיה והלא לפני"
+   },
+   "problem": "The objection from Ahab and the alternative of the Torah scroll on the bier are said by Rabbi Nechemya, answering Rabbi Yehuda in the baraita. These fields give them to Rabbi Yochanan, an amora who speaks only later (line 10), and contradict the summary.",
+   "fix": "Rabbi Nechemya"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Nechemya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן למשאל שמעתא"
+   },
+   "problem": "Rabbah bar bar Chana went with Rabbi Yochanan, and it is Rabbi Yochanan who says that \"fulfilled\" is said but \"taught\" is not. These fields name Rabbi Nechemya, against the Hebrew, the source note on step 8 and the summary.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The Gemara separates learning from teaching. Rashi explains that action is greater than learning for oneself, but teaching others is greater than action.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "הא למיגמר הא לאגמורי"
+   },
+   "problem": "This belongs to the previous topic (the answer about Hezekiah). Nothing in the exposition of the verse or after the chapter closing line says it, so it is presented here as content that is not in this topic.",
+   "fix": "Delete these two sentences."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Gemara for Rashi)",
+   "quote": "as The Gemara states, the ox and the donkey stand for Joseph and Issachar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רגליכם ישולחו בנחלת השור והחמור יוסף ויששכר"
+   },
+   "problem": "The identification of the ox and the donkey with Joseph and Issachar is spelled out by Rashi, not by the Gemara. The topic itself says so in coreMove and learningBlocker.",
+   "fix": "as Rashi explains, the ox and the donkey stand for Joseph and Issachar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "וזוכה לנחלת יששכר דכתיב יששכר חמור גרם אית דאמרי"
+   },
+   "problem": "The portion of Issachar is the second half of the first version, before the words \"some say\" on line 27. The \"some say\" version has understanding like Issachar instead.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כל העוסק בתורה ובגמילות חסדים זוכה לנחלת שני שבטים"
+   },
+   "problem": "The topic is an aggadic explanation of a verse. No line states a halacha or a ruling like Rabbi Shimon, and there is no dispute to rule on.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One step can lead to three different payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "על הראשון משלם נזק שלם ועל האחרון משלם חצי נזק"
+   },
+   "problem": "The Mishnah gives two payments for the one step: full damage for the first vessel and half for the last. The same sentence lists only two.",
+   "fix": "One step can lead to two different payments"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "since in the public domain the owner is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "קאמר דברה\"ר פטור כדאוקימנא"
+   },
+   "problem": "Rashi says that in the public domain he is exempt, since pebbles are a derivative of regel.",
+   "fix": "since in the public domain the owner is exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "for in the public domain he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דברה\"ר פטור כדאוקימנא"
+   },
+   "problem": "פטור means exempt. The English says the opposite, and contradicts Rashi line 39, \"to exempt him in the public domain\".",
+   "fix": "that he speaks, for in the public domain he is exempt, as we established"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "even though this is unusual behavior",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אע\"ג דלאו שינוי הוא אלא אורחיה הוא"
+   },
+   "problem": "Rashi says that pebbles are NOT unusual behavior but the usual way. The dropped \"not\" reverses the comment and breaks the sentence with the next line.",
+   "fix": "flying, etc.\" - even though this is not unusual behavior"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the honor of Hezekiah, for \"taught\" is greater than \"fulfilled\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולא לאשמועינן דזהו חזקיה דהאי קרא בחזקיה כתיב אלא אגב"
+   },
+   "problem": "This is the English of Rashi line 12. The Hebrew here says that the Talmud is not coming to teach that this is Hezekiah, since the verse is written about him.",
+   "fix": "and it does not come to teach us that this is Hezekiah, for this verse is written about Hezekiah. Rather, in"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "and it does not come to teach us that this is Hezekiah, for this verse is written about Hezekiah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "כבודו דחזקיה דלימד עדיף מקיים"
+   },
+   "problem": "This is the English of Rashi line 2. The Hebrew here gives the reason \"taught\" is not said nowadays: the honor of Hezekiah, since \"taught\" is greater than \"fulfilled\".",
+   "fix": "the honor of Hezekiah, for \"taught\" is greater than \"fulfilled\"."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The Gemara asks how this differs from what is done nowadays, and Rabbi Yochanan says that \"fulfilled\" is said but \"taught\" is not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8,
+     9
+    ],
+    "quote": "אפוקי מפקינן אנוחי לא מנחינן ואיבעית אימא אנוחי נמי מנחינן קיים לא אמרינן"
+   },
+   "problem": "The summary passes over the Gemara's own two answers, so Rabbi Yochanan's statement reads as the direct and only answer to the question. The topic itself has all of them.",
+   "fix": "Add that the Gemara first gives two answers: the scroll is taken out but not laid down, or it is laid down but \"fulfilled\" is not said.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-017a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "it is was not a unique show of honor",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-017a-l04",
+    "quote": "וַהֲלֹא לִפְנֵי\nאַחְאָב עָשׂוּ כֵּן"
+   },
+   "problem": "Typing slip in the added gloss (\"it is was not\"). The sense is not affected.",
+   "fix": "it was not a unique show of honor"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The cross references to 2b, 3b and 15b, which are not in the packet."
+ ]
+}

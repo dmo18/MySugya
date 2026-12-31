@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-101b-c5",
+ "daf": "101b",
+ "pageReading": "Lines 1-2: Rava raises a contradiction: a garment dyed with orla peels is burned, so appearance counts. Lines 2-8: against it, a teaching on a quarter-log of blood: absorbed in a house, impure or (some say) pure, reconciled as vessels there from the start or brought at the end; absorbed in a garment, impure only if washing brings out a quarter-log, otherwise pure, though Rashi notes the stain is still seen. Lines 8-9: Rav Kahana answers that this is a leniency of quarter-logs, about rabbinic tevusah blood. Lines 9-13: Rava raises a second contradiction: self-grown setis and kotzah and their money have Sabbatical sanctity and removal, so wood has sanctity. Lines 13-16: against it, reed and vine leaves gathered for wood have none. Lines 16-18: he answers from the verse 'for eating': benefit and using up together, which excludes wood. Lines 18-19: objection from torch wood. Line 19: Rava said, cut off; line 20 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to squeeze out, is visible to us in the garment. So appearance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שבתחילה נבלעה בו"
+   },
+   "problem": "The English belongs to Rashi line 19, not this line. This line completes the lemma and says that at first there was absorbed in it (more than a quarter-log).",
+   "fix": "[a quarter-log of blood]\" - that at first there was absorbed in it"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "[a quarter-log of blood]\" - that at first there was absorbed in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "נראה לנו בבגד אלמא חזותא"
+   },
+   "problem": "The English belongs to Rashi line 8. This line says the blood that cannot be squeezed out is visible in the garment, so appearance (is nothing).",
+   "fix": "to squeeze out, is visible to us in the garment. So appearance"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "And it is permitted to dye with them, for that is business",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ואסור לצבוע בהן דהיינו סחורה"
+   },
+   "problem": "Rashi says it is forbidden to dye with them, because that is business.",
+   "fix": "And it is forbidden to dye with them, for that is business,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "They do have the sanctity of the Sabbatical year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אין בהן משום קדושת שביעית"
+   },
+   "problem": "Rashi's lemma is that they do not have the sanctity, which is why one may benefit from them even after the time of removal.",
+   "fix": "\"They do not have the sanctity of the Sabbatical year\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר רב כהנא מקולי רביעיות שנו"
+   },
+   "problem": "The answer is given by Rav Kahana by name, not by the unnamed Gemara.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rava learns from \"for eating\" that the verse speaks of a thing whose benefit and using up come together, which excludes wood.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לאכלה במי שהנאתו וביעורו שוין"
+   },
+   "problem": "This sentence is the takeaway of the second topic. It rests on lines 16 to 18, outside this topic (lines 1 to 9), and has nothing to do with appearance or absorbed blood.",
+   "fix": "Delete the sentence; keep only the Rav Kahana sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Kahana separates the two teachings: the lenient one about blood in a garment speaks of tevusah blood, which is a rabbinic matter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כאן בדם תבוסה דרבנן"
+   },
+   "problem": "This sentence is the takeaway of the first topic. Rav Kahana says nothing in the Sabbatical year topic, and 'the two teachings' would be read here as the dye plants and the leaves.",
+   "fix": "Delete the sentence; keep only the Rava sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Kahana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר רב כהנא מקולי רביעיות שנו"
+   },
+   "problem": "No line of the topic rules that the halacha follows Rav Kahana. He only answers a contradiction.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "why the teaching about blood absorbed in a garment is stringent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "מקולי רביעיות שנו"
+   },
+   "problem": "Rav Kahana explains why the teaching is lenient. The question says stringent, against the Hebrew and its own answer.",
+   "fix": "How does Rav Kahana explain why the teaching about blood absorbed in a garment is lenient?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava sets three more teachings against each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "קדושת שביעית ורמינהי עלי קנים"
+   },
+   "problem": "Only two teachings are set against each other: the mishna on dye plants and the teaching on reed and vine leaves.",
+   "fix": "Rava sets two more teachings against each other."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Hebrew word bi'ur is used in three ways here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "במי שהנאתו וביעורו שוין"
+   },
+   "problem": "The word has two senses here, removal (lines 11 to 12) and being used up (lines 17 to 19), and the field itself lists only two.",
+   "fix": "The Hebrew word bi'ur is used in two ways here."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradicts itself, wrong number",
+   "quote": "Rashi explains three rules about the dye plants here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "שאין עושין מהן סחורה"
+   },
+   "problem": "The sentence announces three rules and gives two: no business, and removal when the time comes. Rashi also mentions dyeing (as a form of business) and burning, but the item does not, so the learner looks for a missing rule.",
+   "fix": "Rashi explains two rules about the dye plants here",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "the Mishnah says \"for eating\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר קרא לאכלה"
+   },
+   "problem": "The Hebrew says the verse states 'for eating'. It is a quotation from the Torah, not from the Mishnah.",
+   "fix": "He answers: the verse says \"for eating\""
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 considered, S3",
+   "quote": "it is about tevusah blood, which is a rabbinic matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שאינו מטמא באהל אלא מדרבנן"
+   },
+   "problem": "The topic never says what is rabbinic about tevusah blood. Rashi says it: this blood passes impurity in a tent only by rabbinic law. A careful learner can infer it, so minor.",
+   "fix": "it is about tevusah blood, which, Rashi explains, passes impurity in a tent only by rabbinic law",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 288,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Botanical identity of setis and kotzah in the shown English (woad and safflower) against Rashi's foreign-language words: cannot be settled from the page.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

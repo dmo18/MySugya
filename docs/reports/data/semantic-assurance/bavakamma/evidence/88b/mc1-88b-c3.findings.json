@@ -1,0 +1,415 @@
+{
+ "reviewId": "mc1-88b-c3",
+ "daf": "88b",
+ "pageReading": "Lines 1-6: Rav Shmuel bar Abba is confirmed in the property by Rabbi Yirmeya bar Abba; Rabbi Abba tells Rav Hoshaya, who tells Rav Yehuda, who cites Shmuel: a husband takes from the buyers usufruct property his late wife sold. 7-13: Rabbi Yirmeya bar Abba cites the mishna of one who writes his property to his son for after his death. 13-18: he infers that the buyer has it once the father dies even if the son died first, like Reish Lakish. 18-34: Rabbi Yochanan (did not acquire; ownership of produce is like ownership of the property) against Reish Lakish (acquired; it is not like it). 34-41: Rabbi Yirmeya bar Abba and Rav Yehuda both hold like Reish Lakish, and the former proves it from the mishna. 41-42: Rav Yehuda reports that Shmuel said it is not similar to our mishna. 42-45: Rav Yosef: the son is fit to inherit. 45-47: Abaye rejects this. 47-49: the difference is the ordinance of Usha, stated by Rabbi Yosei bar Chanina. 49-51: Rav Idi bar Avin begins a support from witnesses to a divorce, cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "both Rabbi Yirmeya bar Abba and Rav Shmuel bar Abba hold like Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אבא ובין רב יהודה"
+   },
+   "problem": "The Gemara says Rabbi Yirmeya bar Abba and Rav Yehuda both hold like Reish Lakish. Rav Shmuel bar Abba is the litigant.",
+   "fix": "both Rabbi Yirmeya bar Abba and Rav Yehuda hold like Reish Lakish"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shmuel bar Abba, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לקמיה דרב יהודה"
+   },
+   "problem": "The matter is brought back before Rav Yehuda, and he reports Shmuel.",
+   "fix": "Rav Yehuda, in the name of Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "They brought the matter back before Rav Shmuel bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אהדרוה לקמיה דרב יהודה"
+   },
+   "problem": "It was brought back before Rav Yehuda.",
+   "fix": "They brought the matter back before Rav Yehuda."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shmuel bar Abba answers in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לקמיה דרב יהודה"
+   },
+   "problem": "Rav Yehuda gives this answer in the name of Shmuel.",
+   "fix": "Rav Yehuda answers in the name of Shmuel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "that of the mother of Rav Yehuda",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב שמואל בר אבא לא היה"
+   },
+   "problem": "The woman is the mother of Rav Shmuel bar Abba, not of Rav Yehuda.",
+   "fix": "that of the mother of Rav Shmuel bar Abba"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Yehuda was not fit to inherit his mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אבל רב שמואל בר אבא לא היה"
+   },
+   "problem": "Rashi says this of Rav Shmuel bar Abba.",
+   "fix": "Rav Shmuel bar Abba was not fit to inherit his mother"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Shmuel bar Abba, who quotes Shmuel, holds like Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אבא ובין רב יהודה"
+   },
+   "problem": "The one who quotes Shmuel and holds like Reish Lakish is Rav Yehuda.",
+   "fix": "Rav Yehuda, who quotes Shmuel, holds like Reish Lakish"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that in general ownership of the produce is not like ownership of the property itself, but the Rabbis strengthened",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "דבעלמא לאו כקנין הגוף דמי בעל"
+   },
+   "problem": "The general rule and the strengthening because of enmity are Rashi's explanation. The Gemara says only that it is because of the ordinance of Usha. The topic's ahaMoment itself credits Rashi.",
+   "fix": "Rashi explains that in general ownership of the produce is not like ownership of the property itself, but the Rabbis strengthened"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח"
+   },
+   "problem": "The step reports the dispute itself, with both Rabbi Yochanan and Reish Lakish. It is not said on behalf of Reish Lakish.",
+   "fix": "Rabbi Yochanan and Reish Lakish"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Yochanan disagrees that the buyer has it when the father dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכי מיית האב אית ליה ללוקח"
+   },
+   "problem": "Rabbi Yochanan agrees that in this case the buyer has it when the father dies.",
+   "fix": "Rabbi Yochanan agrees that the buyer has it when the father dies"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "אלמא קסבר קנין"
+   },
+   "problem": "The topic's lines set out both views and decide nothing, as its own resolution says. The ruling is Rashi's comment on the next topic's lines.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "In the mishna, neither the son nor the father can sell",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "הבן אינו יכול למכור"
+   },
+   "problem": "These sentences rest on lines 9 to 13, which belong to the first topic, not to lines 18 to 34. They repeat that topic's takeaway and are no part of this insight.",
+   "fix": "Delete from \"In the mishna, neither the son nor the father can sell\" to the end."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 the screen contradicts itself (wrong number)",
+   "quote": "This part ends with the three sources side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אנא מתניתא ידענא"
+   },
+   "problem": "Only two sources are set against each other, Shmuel's statement and the mishna, and the sentence itself lists only two.",
+   "fix": "This part ends with the two sources side by side",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "it is like ownership of the property itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "לאו כקנין הגוף דמי"
+   },
+   "problem": "The negative is dropped, so the comment says the opposite of the Hebrew and of its own continuation in line 15.",
+   "fix": "from this [etc.] it is not like ownership of the property itself\" - this"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "ownership of the produce is like ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "קנין פירות לאו כקנין"
+   },
+   "problem": "The negative is dropped. Rashi concludes that it is not like ownership of the property itself.",
+   "fix": "learn from this that ownership of the produce is not like ownership"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "it did not come into the son's hand: because he is fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "לאחר מותו ומכר האב"
+   },
+   "problem": "This English belongs to Rashi line 23. Line 17 speaks of one who writes his property to his father, and the father sold.",
+   "fix": "his property to his father\" - for after his death, and the father sold it"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "his property to his father\" - for after his death, and the father sold it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "דלא אתי לידי דבן משום דראוי"
+   },
+   "problem": "This English belongs to Rashi line 17. Line 23 says that it did not come into the son's hand, because he is fit.",
+   "fix": "it did not come into the son's hand: because he is fit"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-088b-l47].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the mishna",
+   "quote": "that states that a father does not have rights to property sold by his son",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-088b-l47",
+    "quote": "אינה דומה למשנתנו"
+   },
+   "problem": "The added gloss misstates the mishna. On lines 9 to 13 the property is in the father's domain and the buyer from the son has nothing until the father dies, so the father does keep rights while he lives.",
+   "fix": "that states that one who bought from the son has the property once the father dies",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-088b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "cannot serve as a basis for inference",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-088b-l45",
+    "quote": "הכא נמי"
+   },
+   "problem": "The gloss can be read as saying that nothing is learned from the mishna. Rashi 45 to 47 says that after Abaye's answer one does learn from it that ownership of the produce is not like ownership of the property itself.",
+   "fix": "Therefore, the son's fitness to inherit is not the reason, and the inference from the mishna stands.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "אלא מאי אינה דומה למשנתנו"
+   },
+   "problem": "The shown English gives this line to Abaye (\"Abaye continues\") while the step says Gemara. No new speaker is named after Abaye on line 45, so the Hebrew allows either.",
+   "fix": "Gemara, or Abaye continuing",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 500,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The citations of Yevamot 36a and Bava Batra 136a, which are outside the packet"
+ ]
+}

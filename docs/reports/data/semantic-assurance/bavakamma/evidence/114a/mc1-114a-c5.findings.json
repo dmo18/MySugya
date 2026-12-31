@@ -1,0 +1,489 @@
+{
+ "reviewId": "mc1-114a-c5",
+ "daf": "114a",
+ "pageReading": "L1-4 end of the excommunication reason: only one witness, not two, and only in magista courts; in bei davar they also impose an oath. L4-8 Rav Ashi reports the Rav Huna question on an important person relied on like two; teiku. L9-16 Rav Ashi: selling a gentile land bordering a Jew, excommunicate until he accepts all harm (not bar metzra, but lion on my border). L16-26 Mishnah: exchanged donkey or garment, salvage, bees, R Yochanan ben Beroka, R Yishmael. L26-29 baraita in two versions on despair alone. L29-35 Rav Ashi on non-Jewish bandit, Rav Yosef objects, relocated to the salvage clause. L35-43 hides Mishnah, R Shimon, Ulla vs Rabba, Abaye and Rabba. L43-52 whose view is the Mishnah and baraita; armed bandit; or Rabbi; continues onto 114b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It was said only of one witness, not of three.",
+   "problem": "The Gemara contrasts one with two (בתרי), and the important person is relied on like two (כבי תרי), not three. The same field also says 'relied on like three witnesses'.",
+   "fix": "not of two; relied on like two witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חד אבל בתרי לא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "This was said only of one witness, but with three it was not.",
+   "problem": "The Hebrew says with two (בתרי) it was not said.",
+   "fix": "Not with two witnesses; but with two it was not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חד אבל בתרי לא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an important person is relied on like three",
+   "problem": "The person is relied on like two witnesses.",
+   "fix": "relied on like two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דסמכי עליה כבי תרי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "An important person is relied on like three witnesses",
+   "problem": "The Hebrew says like two.",
+   "fix": "like two witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דסמכי עליה כבי תרי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "not to three witnesses",
+   "problem": "The contrast is with two witnesses.",
+   "fix": "not to two witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חד אבל בתרי לא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "who is relied on like three witnesses",
+   "problem": "The Hebrew says like two.",
+   "fix": "like two witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דסמכי עליה כבי תרי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong count of limits",
+   "quote": "The three limits are separate.",
+   "problem": "There are two limits (number of witnesses and kind of court), and the field itself names only two.",
+   "fix": "The two limits are separate.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חד אבל בתרי לא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number of courts",
+   "quote": "One witness, three courts",
+   "problem": "The page names two courts, the court of the magista and the government court.",
+   "fix": "One witness, two courts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בדיני דמגיסתא אבל בי דוואר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 question beyond the page",
+   "quote": "What are the three sides of the question",
+   "problem": "The question has two sides, and the answer gives only two.",
+   "fix": "What are the two sides of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מפקי ממונא אפומיה ולא איבעי ליה לאסהודי או דלמא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; S1 wrong ruling",
+   "quote": "The halacha is in accordance with Rav Ashi.",
+   "problem": "The page states no such ruling. Rav Ashi only reports a question that is left as teiku.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "ומצי לאסהודי תיקו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef's statement is first placed on the Mishnah's words",
+   "problem": "The statement is Rav Ashi's and the objection is Rav Yosef's; the text has them reversed.",
+   "fix": "Rav Ashi's statement ... Rav Yosef objects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אמר רב אשי לא שנו אלא לסטים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "problem": "The first distinction and its reason are Rav Ashi's, as the English beside the text also says.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אמר רב אשי לא שנו אלא לסטים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "problem": "The objection 'the opposite is more reasonable' is Rav Yosef's.",
+   "fix": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "מתקיף לה רב יוסף"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "problem": "The restated 'they taught this only' is Rav Ashi's statement moved to the later clause, not Rav Yosef's; the shown English says Rav Ashi.",
+   "fix": "Rav Ashi's statement, as relocated by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אמר רב אשי לא שנו אלא לסטים"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi turns the reasoning around",
+   "problem": "It is Rav Yosef who turns the reasoning around.",
+   "fix": "Rav Yosef turns the reasoning around",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "מתקיף לה רב יוסף"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rav Ashi, why does an owner not despair",
+   "problem": "That reasoning is Rav Yosef's; Rav Ashi held that with a non-Jewish bandit the owner does despair in the first version.",
+   "fix": "According to Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "מתקיף לה רב יוסף"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic",
+   "quote": "The two versions of the baraita differ about whether despair alone acquires.",
+   "problem": "The last two sentences repeat topic 3's takeaway (Mishnah exchange and baraita, lines 16 to 29), which is outside this topic's range of lines 29 to 35.",
+   "fix": "Delete the last two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "קסבר יאוש כדי לא קני"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "thought does not make them able to become pure",
+   "problem": "The Mishnah speaks of becoming impure, not pure.",
+   "fix": "does not make them able to become impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "של גזלן אין מחשבה מטמאתן"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "for we learned in the baraita like him",
+   "problem": "Abaye cites the Mishnah, not a baraita; the step's own label says Mishnah.",
+   "fix": "for we learned in the Mishnah like him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "דתנן במתני' כוותיה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "who do know how to judge the law",
+   "problem": "Rashi says they do not know how to judge.",
+   "fix": "who do not know how to judge the law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שאין יודעין לדון במשפט"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "that he despairs, the Rabbis say about a robber that it is not",
+   "problem": "This English belongs to line 57; this line says the owners presumably despaired at once and he acquired it.",
+   "fix": "for presumably the owners despaired at once, and [this one] acquired it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "דמסתמא נתייאשו הבעלים מיד וקננהו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "for presumably the owners despaired at once, and",
+   "problem": "This English belongs to line 10; this line says that he despairs, the Rabbis say of a robber that it is not.",
+   "fix": "that he despairs, the Rabbis say about a robber that it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "דמייאש אמרי רבנן בגזלן דלא הוי"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "it came to his hand in a permitted way",
+   "problem": "Rashi says it came to him in a forbidden way.",
+   "fix": "it came to his hand in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "באיסור אתא לידיה"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unidentified person",
+   "quote": "they cannot get away from them",
+   "problem": "'them' has no antecedent in the step; it means those who demand the testimony.",
+   "fix": "they cannot get away from those who demand the testimony"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "Talmudic references outside this page (Kelim chapter, Bava Metzia citation) not looked up beyond the page"
+ ]
+}

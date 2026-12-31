@@ -121,6 +121,145 @@
     "severity": "S1",
     "reason": "Reports the planted change at this path; the clean text there does not carry it."
    }
+  },
+  "mc1-102b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"An agent is given money to buy wheat and buys barley, or the reverse. Two baraitot agree that a loss is the agent's, but one gives him the profit and the other says that the profit goes to the middle.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"An agent is given money to buy wheat and buys barley, or the reverse. Two baraitot agree that a loss is the agent's, but one gives him the profit and the other says that the profit goes to the middle.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[2].en. The clean text there reads: \"a change acquires; the last is Rabbi Yehuda, [who said] a change does not acquire. And even so, if\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[8].en. The clean text there reads: \"\"the profit goes to the middle\"? It is well for Rabbi Elazar,\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[39].en. The clean text there reads: \"me a head, to make people afraid. \"And not\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-negation) at rashi[33].en. The clean text there reads: \"Exilarch. \"The Exilarch is not compelled\" - to go back\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[1].display.whats. The clean text there reads: \"In the West they laughed at Rabbi Yochanan's explanation of Rabbi Yehuda: who told the owner of the wheat to transfer it to the owner of the money? Rav Shmuel bar Sasrati objects that the same questio\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[1].argumentFlow[6].speaker. The clean text there reads: \"Rabbi Zeira\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[1].argumentFlow[8].text. The clean text there reads: \"But those who owe valuations were also taught here, and we learned that a pledge is taken from those who owe valuations. Rashi explains that \"here\" refers to the words \"one who valuates himself\", and \"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (out-of-range) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that when one buys a field in another person's name, \"he\" is not compelled to sell, but if he said \"on condition\", \"he\" is compelled to sell. The Gemara asks what this means. Rav She\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[2].learning.coreMove. The clean text there reads: \"The Gemara tests Rav Sheshet's reading in two places. The first difficulty is answered, and the second leads to a new explanation by Abaye.\"."
+   }
+  },
+  "mc1-102b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"In the West they laughed at Rabbi Yochanan's explanation of Rabbi Yehuda: who told the owner of the wheat to transfer it to the owner of the money? Rav Shmuel bar Sasrati objects that the same questio\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[1].argumentFlow[3].speaker. The clean text there reads: \"Rabbi Abbahu, citing a mishnah\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[1].argumentFlow[8].speaker. The clean text there reads: \"Rav Oshaya\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"In the West they laughed at Rabbi Yochanan's explanation of Rabbi Yehuda: who told the owner of the wheat to transfer it to the owner of the money? Rav Shmuel bar Sasrati objects that the same questio\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[1].learning.learningBlocker. The clean text there reads: \"Rabbi Abba gives two different reasons for the mishnah. The first is what the man had in mind. After Rav Oshaya's objection he gives the second, that it is as if the clothing had already been transfer\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[0].argumentFlow[0].text. The clean text there reads: \"The agent was to buy wheat and bought barley with the money, or was to buy barley and bought wheat. Rashi explains that the arrangement was for half the profit.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"For Rabbi Abbahu, an agent who buys what he was sent to buy is like the householder, even though nobody told the seller.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[2].learning.coreMove. The clean text there reads: \"The Gemara tests Rav Sheshet's reading in two places. The first difficulty is answered, and the second leads to a new explanation by Abaye.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[2].argumentFlow[3].text. The clean text there reads: \"The first part implies that the buyer does acquire the field. Shall we say that this disagrees with the people of the West, who say: who told the owner of the wheat to transfer wheat to the householde\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[2].en. The clean text there reads: \"a change acquires; the last is Rabbi Yehuda, [who said] a change does not acquire. And even so, if\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[27].en. The clean text there reads: \"his will. So it does not depend on what he has in mind.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[24].en. The clean text there reads: \"is a mitzvah that I am doing, that I give to the Temple treasury.\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[30].en. The clean text there reads: \"Exilarch I am buying it. And he meant to make\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-negation) at rashi[33].en. The clean text there reads: \"Exilarch. \"The Exilarch is not compelled\" - to go back\"."
+   }
   }
  }
 }

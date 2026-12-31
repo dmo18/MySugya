@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-42b-c3",
+ "daf": "42b",
+ "pageReading": "Lines 1-3: the Gemara turns Rabbi Akiva's objection to Rabbi Eliezer on himself: payment is only from the ox's body, 'bring it to court'. 3-6: Rav Shmuel bar Rav Yitzchak: the owner slaughtered it first; since it was subject to be killed, no payment from it. 6-8: then Rabbi Eliezer could say so too; indeed, but Rabbi Akiva thought he may have a better reason. 8-14: why did Rabbi Eliezer not say it? There the ox was never subject to death, so a verse is needed; here it was, so none is needed. 14-15: the same holds for Rabbi Akiva. 15-20: Rav Asi from Rabbi Yosei b. Rabbi Chanina: one might think the slave is paid from best property, as a tam that injured a person pays the full difference. 20-24: Rabbi Zeira: Rabbi Akiva himself limited that to the ox's body. 24-29: Rava: strictness about a slave might suggest best property. 29-41: baraita like Rava: Rabbi Akiva, two logical arguments to clear a tam, answered by the strictness, so the verse is needed. 41-46: Rabbi Akiva: 'man or woman' compares them, her damages go to her heirs. 46-47: the Gemara objects that Rabbi Akiva says a husband inherits. 47-49: Reish Lakish: only kofer, paid after death, due and not held. 49-50: the verse. 50-52: the Gemara asks about damages and quotes a baraita on a miscarriage; cut off at the maidservant who was freed. 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "a verse is needed, for there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לא אצטריך קרא"
+   },
+   "problem": "The Hebrew says no verse is needed for the slaughtered ox; the helper English drops the negative and says the opposite.",
+   "fix": "no verse is needed; for there, when it killed him"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "he is obligated without a verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בלא קרא מיפטר"
+   },
+   "problem": "מיפטר means he is exempt, not obligated.",
+   "fix": "he is exempt without a verse"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong content for the line",
+   "quote": "the ox is not stoned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אפילו שוה ק' מנה"
+   },
+   "problem": "This line says 'thirty, even if he is worth a hundred maneh', then opens 'And it killed'. The English shown belongs to Rashi line 47.",
+   "fix": "thirty\" - even if he is worth a hundred maneh. \"And it killed"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong content for the line",
+   "quote": "even if he is worth a hundred maneh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שור אינו בסקילה"
+   },
+   "problem": "This line says the ox is not stoned (until the injured person dies). The English shown belongs to Rashi line 27.",
+   "fix": "\"And it killed\", etc. - the ox is not stoned"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Baraita, Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ר\"ע אומר נקי מדמי"
+   },
+   "problem": "The speaker in the baraita is Rabbi Akiva. Rava is the later sage whom the baraita supports.",
+   "fix": "Baraita, Rabbi Akiva"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava reads \"the owner of the ox is clear\" as clear of payment for a slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ר\"ע אומר נקי מדמי"
+   },
+   "problem": "It is Rabbi Akiva who reads the verse this way in the baraita, not Rava.",
+   "fix": "Rabbi Akiva reads \"the owner of the ox is clear\" as clear of payment for a slave"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says: clear of payment for a slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ר\"ע אומר נקי מדמי"
+   },
+   "problem": "The baraita names Rabbi Akiva as the one who says this.",
+   "fix": "Rabbi Akiva says: clear of payment for a slave."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "in accordance with Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "תניא כותיה דרבא"
+   },
+   "problem": "The baraita is taught in accordance with Rava, not Rabbi Akiva. This also contradicts the topic's own source note and related-topic reason.",
+   "fix": "in accordance with Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "A baraita that supports Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "תניא כותיה דרבא"
+   },
+   "problem": "The baraita supports Rava's explanation; Rabbi Akiva is its speaker.",
+   "fix": "A baraita that supports Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is only thirty even for a slave worth much more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אפילו שוה ק' מנה"
+   },
+   "problem": "'Even if worth more' is Rashi's explanation. The Gemara says only that he gives no more than thirty.",
+   "fix": "since Rashi explains that it is only thirty even for a slave worth much more"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "one might think that he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "יכול יהא חייב"
+   },
+   "problem": "The strictness might make one think he is liable, not exempt.",
+   "fix": "one might think that he is liable"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Akiva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "נקי מדמי עבד"
+   },
+   "problem": "No line of the topic states that the halacha follows Rabbi Akiva. The baraita only gives Rabbi Akiva's reading of the verse.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "For Rava, the verse \"the owner of the ox is clear\" is needed because",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר רבא אצטריך"
+   },
+   "problem": "Rava's explanation about payment for a slave stands on lines 24 to 29, in the first topic. It is not part of this topic about a woman's heirs.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ואין הבעל נוטל בראוי כבמוחזק"
+   },
+   "problem": "Reish Lakish separates two kinds, due to come and already held; the sentence itself lists only two.",
+   "fix": "two kinds of property"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "וסבר ר\"ע לא ירית לה בעל"
+   },
+   "problem": "The objection is the Gemara's. Reish Lakish speaks only afterwards, on line 47, to answer it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15, P16",
+   "quote": "continued from 42a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ונימא רבי עקיבא לנפשיה"
+   },
+   "problem": "The Gemara's question opens on line 1 of this amud; the word at the foot of 42a is only the catchword. Nothing is continued from 42a.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 483,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Passages cited from outside the packet (41b, the mishna on 33a, Bava Batra 113) could not be opened."
+ ]
+}

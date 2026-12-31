@@ -1,0 +1,429 @@
+{
+ "reviewId": "mc1-73b-c3",
+ "daf": "73b",
+ "pageReading": "Lines 1-2: end of the 73a dispute; the Rabbis hold speech within toch kedei dibbur is not like continuous speech, Rabbi Yosei holds it is. 2-5: challenge from a Mishnah on substitution; Rabbi Meir: burnt offering then peace offering is a burnt offering (Rashi: hold the first expression). 5-9: Rabbi Yosei: if he intended both from the start his words stand (Rashi: grazes, is sold, half and half); if he changed his mind, it is a burnt offering. 9-11: that is obvious; Rav Pappa: he changed his mind within toch kedei dibbur. 11-16: answer: two measures, student to rabbi (long, Rabbi Yosei rejects) and rabbi to student (short, he accepts). 16-18: Rava: witnesses contradicted and then found conspiring are killed, contradiction is the start of hazamah (Rashi: verdict was given before the contradiction). 18-21: proof from a baraita on the eye and tooth of a slave. 22-26: three difficulties if there is no other group. 26-34: so two said tooth then eye, two middle witnesses said eye then tooth, the master prefers the middle pair, and the middle pair, already contradicted, is found conspiring and pays the eye. 35: Abaye: no, a second group reversed the account and made them conspiring at once (Rashi: no earlier group; the value of the slave is dealt with later, he had stood trial). From where? 36: catchword. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "because of one, the other was contradicted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומשום חדא לא אתכחש אידך"
+   },
+   "problem": "Rashi says that because of one testimony the other was NOT contradicted. The English drops the negative and reverses the reason the theft testimony stands.",
+   "fix": "and because of one, the other was not contradicted,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "And as for your difficulty, that they should have to pay the value of the slave to the master:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ואמרי הכי ופסקנוה לדינא אפומייהו"
+   },
+   "problem": "The English belongs to Rashi line 33, not to this line. This line says that two came and said so and the case was decided by their word.",
+   "fix": "and said so, and we decided the case by their word:"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "and said so, and we decided the case by their word:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ודקשיא לך דמי עבד לרב בעי"
+   },
+   "problem": "The English belongs to Rashi line 17. This line finishes \"other than them\" and raises the difficulty of the value of the slave owed to the master.",
+   "fix": "them. And as for your difficulty, that they should have to pay the value of the slave to the master:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed ruling",
+   "quote": "and he is exempt to give him the value of his tooth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וחייב ליתן לו דמי שינו"
+   },
+   "problem": "Rashi says the master is obligated to pay the value of the tooth, since the slave was already free.",
+   "fix": "his tooth, and he is obligated to give him the value of his tooth:"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir explained that the person changed his mind within the time needed for speech",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואמר רב פפא נמלך בתוך כדי דיבור"
+   },
+   "problem": "The explanation is by Rav Pappa, not Rabbi Meir.",
+   "fix": "Rav Pappa explained that the person changed his mind within the time needed for speech"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Rabbi Meir explains it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואמר רב פפא"
+   },
+   "problem": "Rav Pappa is the one who explains the Mishnah this way.",
+   "fix": "as Rav Pappa explains it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואמר רב פפא"
+   },
+   "problem": "The answer on line 10 is Rav Pappa's; the step's own source note says so.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הרי זו תמורת עולה דברי ר\"מ"
+   },
+   "problem": "This ruling in the Mishnah is Rabbi Meir's. Rav Pappa is an amora and is not in the Mishnah.",
+   "fix": "Rabbi Meir, in the Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rashi explains that Rav Pappa holds on to the first expression",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דאית ליה לר\"מ תפוס לשון ראשון"
+   },
+   "problem": "Rashi says this of Rabbi Meir, not Rav Pappa.",
+   "fix": "Rashi explains that Rabbi Meir holds on to the first expression."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ר' יוסי אומר אם לכך נתכוון מתחילה"
+   },
+   "problem": "The clause \"if he intended this from the start\" is spoken by Rabbi Yosei, who disagrees with Rabbi Meir.",
+   "fix": "Rabbi Yosei, in the Mishnah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the animal grazes until it gets a blemish and is sold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ותרעה עד שתסתאב ותימכר"
+   },
+   "problem": "The grazing and the sale are Rashi's explanation of \"his words stand\"; the Gemara does not say this.",
+   "fix": "Rashi explains that the animal grazes until it gets a blemish and is sold"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "Can witnesses who were contradicted still be punished as conspiring witnesses? Rava says yes, since contradiction is the start of being found conspiring. Abaye does not accept his proof from the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבא עדים שהוכחשו ולבסוף הוזמו נהרגין"
+   },
+   "problem": "These sentences are the takeaway of the next topic. They rest on lines 16 to 35 and have nothing to do with the two lengths of time in this topic.",
+   "fix": "Delete these sentences and end after \"and not the student's longer one.\""
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "Rabbi Yosei rejects the time of a rabbi's greeting to his student, and not the longer time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כדי שאילת הרב לתלמיד שלום עליך אית ליה"
+   },
+   "problem": "Rabbi Yosei accepts the time of the rabbi's greeting to his student and rejects the longer one. The sentence reverses this and contradicts the rest of the topic.",
+   "fix": "Rabbi Yosei accepts the time of a rabbi's greeting to his student, and not the longer time of a student's greeting to his rabbi."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The order of the three injuries",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הפיל את שינו סימא את עינו"
+   },
+   "problem": "There are two injuries, the tooth and the eye.",
+   "fix": "The order of the two injuries"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three came and said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "כגון דאתו בי תרי"
+   },
+   "problem": "Two witnesses came, not three.",
+   "fix": "two came and said"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three middle witnesses came",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ואתו בי תרי מציעאי"
+   },
+   "problem": "There were two middle witnesses; the same step then calls them a pair.",
+   "fix": "two middle witnesses came"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three say that he killed and three say that he did not kill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שנים אומרים הרג ושנים אומרים לא הרג"
+   },
+   "problem": "Rashi says two and two. The glossary also says two.",
+   "fix": "two say that he killed and two say that he did not kill"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi's three cases: three say he killed and three say he did not kill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שנים אומרים הרג ושנים אומרים לא הרג"
+   },
+   "problem": "Rashi gives two cases (contradiction, and being found conspiring), with two witnesses against two.",
+   "fix": "Rashi's two cases: two say he killed and two say he did not kill"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר אביי לא דאפכינהו ואזמינהו ממאי"
+   },
+   "problem": "No line of this topic gives a ruling between Rava and Abaye; the discussion is cut off here and the topic's own resolution says it is not settled.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P10, speaker of a continued statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר אביי לא דאפכינהו ואזמינהו ממאי"
+   },
+   "problem": "The question stands inside Abaye's statement with no new speaker, and the English shown beside it gives it to Abaye. The write-up gives it to the Gemara, here and in the summary, and does not say that \"this\" is Abaye's explanation of the baraita.",
+   "fix": "Abaye. Text: From where is it known that the baraita speaks of this case?",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, lower level chosen",
+   "quote": "So either way the slave goes free, and the first witnesses pay him the value of an eye",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44,
+     45
+    ],
+    "quote": "ואכתי דמי עבד לרב בעי לשלומי לקמיה פריך ליה ומוקמינן לה בשעמד בדין"
+   },
+   "problem": "Steps 3 and 4 object that witnesses with no group before them were freeing the slave and should pay the master his value. Abaye's case has no earlier group, so both objections return. Rashi raises them and says they are met later by a case where the master had stood trial; no field of the topic mentions this.",
+   "fix": "Add: Rashi notes that the objections about freeing the slave and about paying the master his value are raised further on, and are answered by a case where he had stood trial.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 374,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Tosefta and Mishnah references in the shown English (Temura 25b, Makkot 1:3): no outside source allowed.",
+  "How Abaye's proof continues on 74a, beyond the context lines."
+ ]
+}

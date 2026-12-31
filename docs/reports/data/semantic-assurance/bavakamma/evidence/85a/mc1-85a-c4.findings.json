@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-85a-c4",
+ "daf": "85a",
+ "pageReading": "Lines 1-4: the Rabbi / ben Azzai dispute, continued from 84b, is about a generalization and detail that are far apart; for Rabbi 'habura' adds money. Lines 4-20: assessing pain where there is also damage; Shmuel's father, objections, severed hand, hand under royal decree, give to have it done with a drug; Rav Huna son of Rav Yehoshua explains 'to take'. Lines 20-41: baraita on growths (first tanna, R. Yehuda, Chachamim); Rabbah reports the study hall explanation, rejects it, explains via excessive bandaging; 'rak'; the later Sages use the repeated healing for the doctor's permission. Lines 41-50: second baraita on 'rak', R. Yosei bar Yehuda with two readings, honey against doctor's orders, Abaye on garguteni. Lines 51-54: offers about healing and replies. Lines 54-56: all paid together with damage; Rav Zevid in the name of Rava, 'petza tachat patza'; objection cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"Permission is given to doctors to heal\" - and we do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "בסייף ויקטענה השליח בסם"
+   },
+   "problem": "The helper English of Rashi 30 and 46 is exchanged: 30 shows the line about permission to doctors, and 46 (נתנה רשות לרופאים לרפאות) shows the line about the sword and the drug.",
+   "fix": "30: with a sword, that the agent should cut it off with a drug. \"To take\" - ; 46: \"Permission is given to doctors to heal\" - and we do not"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "to be exempt for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אין על המזיק להתחייב עליהן"
+   },
+   "problem": "The Hebrew says the one who caused the damage is not to be held liable for the growths; the English says it is not for him to be exempt, the opposite.",
+   "fix": "the one who caused the damage to be liable for. \"Which it repeated\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped negative)",
+   "quote": "he does care if he blinded the eye",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ואין חושש"
+   },
+   "problem": "Rashi says the far doctor does not care if he blinded the eye.",
+   "fix": "he does not care if he blinded the eye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].argumentFlow[2].speaker",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The attribution is reversed: Rav Zevid speaks in the name of Rava, not Rava in the name of Rav Zevid.",
+   "fix": "Rav Zevid, in the name of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "The word for healing is repeated in the verse, and the opinions use this differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דנין אותו בכלל ופרט"
+   },
+   "problem": "The second sentence is about the repeated word for healing, growths and doctors (lines 32 to 41); nothing in this topic's lines 1 to 4 says it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "Rabbah accepts an explanation he heard in the study hall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואמינא להו אנא"
+   },
+   "problem": "Rabbah objects to the explanation heard in the study hall and replaces it; he does not accept it.",
+   "fix": "Rabbah rejects an explanation he heard in the study hall"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages in the study hall, quoted by Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "עלו בו צמחים"
+   },
+   "problem": "Lines 21 to 23 are the baraita's first opinion, not the study hall Sages quoted by Rabbah.",
+   "fix": "Baraita, first opinion"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "איכא דאמרי אף מחמת"
+   },
+   "problem": "The Gemara reports two readings of Rabbi Yosei bar Yehuda (complete exemption, or exemption from loss of work only), not three.",
+   "fix": "two ways"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah repeated healing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שינה הכתוב בריפוי"
+   },
+   "problem": "Rashi says the verse (הכתוב) repeated healing, not the Mishnah.",
+   "fix": "the verse repeated healing"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "יהודה אומר אף מחמת המכה פטור"
+   },
+   "problem": "No line of this topic rules like Rabbi Yehuda; the ruling is added from nowhere.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta 9:4 citation in the shown English cannot be checked from the packet."
+ ]
+}

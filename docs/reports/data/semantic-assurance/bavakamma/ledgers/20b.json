@@ -1,7 +1,7 @@
 {
  "module": "bavakamma",
  "daf": "20b",
- "candidateFingerprint": "4096f40a34044c71ca3264db1c3bf9eca7a9bfc8b15a46831136ed10cdf09cbe",
+ "candidateFingerprint": "af2b6db75380550645285bb7434727acfdf640eaf21b2349517496b92b728a21",
  "topics": [
   {
    "sugyaId": "bavakamma-020b-s01",
@@ -9,94 +9,94 @@
     "startVilnaLine": 1,
     "endVilnaLine": 8
    },
-   "dafEndState": "MID_SENTENCE",
+   "dafEndState": "COMPLETE",
    "continuity": {
     "continuesFromPreviousAmud": true,
     "previousAmud": "20a",
     "startVilnaLine": 41,
     "endVilnaLine": 47,
-    "justification": "Line 1 opens inside the question Rav Chisda put to Rami bar Chama at the foot of 20a, which continues here."
+    "justification": "Rav Chisda puts the courtyard question to Rami bar Chama on 20a lines 41 to 47, and its last clause runs straight into the first words of 20b."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read each authored field against lines in the topic; no old error remains."
+     "note": "Lines 1 to 8: the challenge, the scarf, the mishna, Rava, the reply for Rami bar Chama: read each authored field against these lines and found no leftover mistake."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked every speaker field against the named speakers on the lines and Rashi."
+     "note": "Speakers checked: Rav Chisda is marked as continued from 20a; Rami bar Chama and Rav Chisda rest on Rashi 4 and 5, and Rava on lines 3 and 4."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers across steps, whats, learning and quiz fields."
+     "note": "Compared step speakers with the overview, blocker and quiz of topic 1; the same people are named throughout."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, resolution, anchor and aha with the steps."
+     "note": "Looked at insight, core move, anchor and takeaway of topic 1; none carries a conclusion the lines lack."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway; none claims the question is settled beyond the lines."
+     "note": "On closure, the resolution says no verdict is given against Rava."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The cut-off Rabbah statement is not completed in any field beyond the page Rashi."
+     "note": "Nothing from 21a appears; the topic is finished by line 8."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each sentence against Gemara and Rashi of this amud, with 20a only for the background item."
+     "note": "Every claim of topic 1 was tied to a quote from its lines or the Rashi under them, and the background item to 20a."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read both quiz questions and answers against their lines."
+     "note": "Quiz answers rest on Rava's distinction on lines 6 and 7 and ownerless produce on line 8."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "No bottom line is authored for this topic."
+     "note": "The final ruling of topic 1 is empty, which fits since the resolution says no verdict is given against Rava."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the whats and daf summary against the lines."
+     "note": "The page summary's sentences on this topic agree with it. Lines 1 to 8: the challenge, the scarf, the mishna, Rava, the reply for Rami bar Chama."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read every learning field against the steps."
+     "note": "Question, tension, blocker and resolution of topic 1 were read against the Hebrew; the resolution says no verdict is given against Rava."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read misconception and correction against the lines."
+     "note": "The misconception text concerns that Rava accepted the comparison; line 5 says it is not alike."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Read the related topic reason against that topic."
+     "note": "No related topic is listed."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read the visual items against the lines and Rashi."
+     "note": "The visual items are public produce beside a courtyard, and the scarf on line 2."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared every source line link with the words on that line."
+     "note": "Opened every step and quiz link of topic 1; each note's words stand on the line it gives."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source lines fall inside the topic range."
+     "note": "All links of topic 1 lie within lines 1 to 8."
     }
    ],
    "entries": [
@@ -106,25 +106,14 @@
      "value": "This one benefits and that one does not lose.",
      "claims": [
       {
-       "claim": "one benefits and the other does not lose",
+       "claim": "this one benefits, that one does not lose",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
-        ],
-        "quote": "זה נהנה"
-       }
-      },
-      {
-       "claim": "the other does not lose",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
          7
         ],
-        "quote": "וזה לא חסר"
+        "quote": "נהנה וזה לא חסר"
        }
       }
      ],
@@ -137,7 +126,7 @@
      "value": "זה נהנה וזה לא חסר",
      "claims": [
       {
-       "claim": "the phrase stands on the page",
+       "claim": "the Hebrew phrase as printed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -157,14 +146,11 @@
      "value": "zeh neheneh vezeh lo chaser",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterates the pointed phrase neheneh / lo chaser",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "זה נהנה וזה לא חסר"
+        "src": "s",
+        "lines": "bavakamma-020b-l11",
+        "quote": "זֶה נֶהֱנֶה וְזֶה לֹא חָסֵר"
        }
       }
      ],
@@ -188,14 +174,14 @@
        }
       },
       {
-       "claim": "he gives his share of the three inner fences",
+       "claim": "he gives his share in the three inner fences",
        "hebrew": {
         "src": "r",
         "lines": [
-         32,
+         31,
          32
         ],
-        "quote": "את חלקו בג' מחיצות פנימיות"
+        "quote": "לתת את חלקו בג' מחיצות פנימיות"
        }
       }
      ],
@@ -208,7 +194,7 @@
      "value": "מגלגלין עליו את הכל",
      "claims": [
       {
-       "claim": "the phrase stands on the page",
+       "claim": "the Hebrew phrase as printed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -228,14 +214,11 @@
      "value": "megalgelin alav et hakol",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterates the pointed phrase",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "מגלגלין עליו את הכל"
+        "src": "s",
+        "lines": "bavakamma-020b-l13",
+        "quote": "מְגַלְגְּלִין עָלָיו אֶת הַכֹּל"
        }
       }
      ],
@@ -259,7 +242,7 @@
        }
       },
       {
-       "claim": "it must bear the upper story",
+       "claim": "the house must bear the upper story",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -279,14 +262,14 @@
      "value": "משתעבד",
      "claims": [
       {
-       "claim": "the word stands on the page",
+       "claim": "the Hebrew term as printed",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "לעלייה משתעבד"
+        "quote": "משתעבד"
        }
       }
      ],
@@ -299,14 +282,11 @@
      "value": "mishta'bad",
      "claims": [
       {
-       "claim": "transliteration of the word",
+       "claim": "transliterates the pointed word mishta'bad",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "לעלייה משתעבד"
+        "src": "s",
+        "lines": "bavakamma-020b-l21",
+        "quote": "מִשְׁתַּעְבַּד"
        }
       }
      ],
@@ -319,7 +299,7 @@
      "value": "The blackening of the walls.",
      "claims": [
       {
-       "claim": "blackening of the walls",
+       "claim": "the blackening of the walls",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -339,7 +319,7 @@
      "value": "שחרוריתא דאשייתא",
      "claims": [
       {
-       "claim": "the phrase stands on the page",
+       "claim": "the Hebrew phrase as printed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -359,14 +339,11 @@
      "value": "shachrurita de'ashyayta",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterates the pointed phrase",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "שחרוריתא דאשייתא"
+        "src": "s",
+        "lines": "bavakamma-020b-l24",
+        "quote": "שַׁחְרוּרִיתָא דְאַשְׁיָיתָא"
        }
       }
      ],
@@ -379,14 +356,14 @@
      "value": "He misused consecrated property.",
      "claims": [
       {
-       "claim": "he misused consecrated property",
+       "claim": "misuse, said of consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
-         39,
-         39
+         38,
+         38
         ],
-        "quote": "לחבירו הוא מעל"
+        "quote": "של הקדש הרי זה לא מעל"
        }
       }
      ],
@@ -399,7 +376,7 @@
      "value": "מעל",
      "claims": [
       {
-       "claim": "the word stands on the page",
+       "claim": "the Hebrew term as printed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -419,14 +396,11 @@
      "value": "ma'al",
      "claims": [
       {
-       "claim": "transliteration of the word",
+       "claim": "transliterates the pointed word ma'al",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         39,
-         39
-        ],
-        "quote": "הוא מעל"
+        "src": "s",
+        "lines": "bavakamma-020b-l38",
+        "quote": "הוּא מָעַל"
        }
       }
      ],
@@ -439,14 +413,14 @@
      "value": "An opening in the roof, a skylight.",
      "claims": [
       {
-       "claim": "an opening such as a skylight",
+       "claim": "an opening over which a stone or beam can be laid",
        "hebrew": {
         "src": "g",
         "lines": [
-         42,
+         41,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "שהניחה על פי ארובה"
        }
       }
      ],
@@ -459,14 +433,14 @@
      "value": "ארובה",
      "claims": [
       {
-       "claim": "the word stands on the page",
+       "claim": "the Hebrew term as printed",
        "hebrew": {
         "src": "g",
         "lines": [
          42,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "ארובה"
        }
       }
      ],
@@ -479,14 +453,11 @@
      "value": "arubah",
      "claims": [
       {
-       "claim": "transliteration of the word",
+       "claim": "transliterates the pointed word arubah",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         42,
-         42
-        ],
-        "quote": "פי ארובה"
+        "src": "s",
+        "lines": "bavakamma-020b-l41",
+        "quote": "אֲרוּבָּה"
        }
       }
      ],
@@ -499,7 +470,7 @@
      "value": "The amud opens with the claim \"But you had benefit!\", and Rami bar Chama answers the question from a mishna. Rava objects that in the mishna one person benefits and the other loses, while here one benefits and the other does not lose. The Gemara then tries four sources: two about fencing around another person's field, and two about a house and an upper story that fell. Two of them seem to show that one who benefits without causing a loss is liable, and two that he is exempt, but the Gemara answers that each case is different. The question is sent to Rabbi Ami and to Rabbi Chiyya bar Abba, and Rabbi Chiyya bar Abba says that he has not found a reason to send back. Rav Kahana and Rabbi Abbahu report opposite rulings from Rabbi Yochanan. Rav Pappa explains that Rabbi Abbahu's report was only an inference from Rabbi Yochanan's silence, and the amud ends in the middle of a statement of Rabbah about consecrated property.",
      "claims": [
       {
-       "claim": "the amud opens with the claim of benefit",
+       "claim": "opens with \"But you had benefit\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -510,7 +481,7 @@
        }
       },
       {
-       "claim": "Rami bar Chama says the mishna answers",
+       "claim": "Rami bar Chama answers from a mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -521,29 +492,18 @@
        }
       },
       {
-       "claim": "the answerer is Rami bar Chama",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "רמי בר חמא"
-       }
-      },
-      {
-       "claim": "Rava: one case has a loss and the other has none",
+       "claim": "Rava: there one benefits and the other loses, here the other does not lose",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "זה נהנה וזה חסר"
+        "quote": "האי זה נהנה וזה חסר והאי זה נהנה וזה לא חסר"
        }
       },
       {
-       "claim": "first source is fencing around a field",
+       "claim": "two sources about fencing around another's field",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -554,18 +514,40 @@
        }
       },
       {
-       "claim": "third source is the house and upper story",
+       "claim": "second fencing source, Rabbi Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אם עמד ניקף וגדר את הרביעית"
+       }
+      },
+      {
+       "claim": "two sources about a fallen house and upper story",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         19
         ],
-        "quote": "הבית והעלייה"
+        "quote": "הבית והעלייה של שנים שנפלו"
        }
       },
       {
-       "claim": "an inference that one is liable",
+       "claim": "Rabbi Yehuda differs with the first opinion about the upper story owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "אתנא קמא פליג דבעל העלייה"
+       }
+      },
+      {
+       "claim": "two seem to show liable",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -576,25 +558,25 @@
        }
       },
       {
-       "claim": "an inference that one is exempt",
+       "claim": "two seem to show exempt",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         23,
+         23
         ],
-        "quote": "פטור שאני התם"
+        "quote": "זה נהנה וזה לא חסר פטור"
        }
       },
       {
-       "claim": "each is answered as a different case",
+       "claim": "each case is different",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "חייב שאני התם"
+        "quote": "שאני התם"
        }
       },
       {
@@ -609,73 +591,73 @@
        }
       },
       {
-       "claim": "Rabbi Chiyya bar Abba found no reason to send",
+       "claim": "and to Rabbi Chiyya bar Abba",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "שלחוה קמיה דרבי חייא בר אבא"
+       }
+      },
+      {
+       "claim": "he has not found a reason to send back",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         32
+         33
         ],
-        "quote": "אילו אשכחי בה"
+        "quote": "אילו אשכחי בה טעמא לא שלחנא להו"
        }
       },
       {
-       "claim": "he would have sent otherwise",
+       "claim": "Rav Kahana: Rabbi Yochanan says no rent",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         33
+         34
         ],
-        "quote": "טעמא לא שלחנא להו"
+        "quote": "רב כהנא א\"ר יוחנן אינו צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "Rav Kahana reports no rent",
+       "claim": "Rabbi Abbahu: Rabbi Yochanan says rent",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
-         34
-        ],
-        "quote": "אינו צריך להעלות לו שכר"
-       }
-      },
-      {
-       "claim": "Rabbi Abbahu reports rent",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         35,
          35
         ],
-        "quote": "צריך להעלות לו שכר"
+        "quote": "רבי אבהו אמר רבי יוחנן צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "Rav Pappa: an inference",
+       "claim": "Rav Pappa: only an inference",
        "hebrew": {
         "src": "g",
         "lines": [
-         37,
+         36,
          37
         ],
-        "quote": "אלא מכללא אתמר"
+        "quote": "לאו בפירוש אתמר אלא מכללא"
        }
       },
       {
-       "claim": "from Rabbi Yochanan silence",
+       "claim": "inferred from silence",
        "hebrew": {
         "src": "g",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "איהו סבר מדשתיק"
+        "quote": "סבר מדשתיק מודה ליה"
        }
       },
       {
-       "claim": "ends inside a statement of Rabbah about consecrated property",
+       "claim": "ends mid-statement of Rabbah on consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -695,7 +677,7 @@
      "value": "\"But you had benefit!\"",
      "claims": [
       {
-       "claim": "the claim of benefit",
+       "claim": "\"But you had benefit\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -715,7 +697,7 @@
      "value": "\"But you had benefit!\"",
      "claims": [
       {
-       "claim": "the claim of benefit",
+       "claim": "the cited line has these words",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -735,7 +717,7 @@
      "value": "Rav Chisda (continued from 20a)",
      "claims": [
       {
-       "claim": "Rav Chisda is the one who put the question",
+       "claim": "the words continue Rav Chisda's statement of the question to Rami bar Chama",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -743,6 +725,18 @@
          41
         ],
         "quote": "א\"ל רב חסדא לרמי בר חמא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the last clause of 20a runs into this amud",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         47
+        ],
+        "quote": "או דלמא מצי אמר הא"
        },
        "previousAmudContext": true
       }
@@ -756,7 +750,7 @@
      "value": "This is the claim made to the one who lived in the courtyard: \"But you had benefit!\" Rashi explains: were it not for my courtyard, you would have rented another.",
      "claims": [
       {
-       "claim": "the claim",
+       "claim": "the claim \"But you had benefit\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -767,7 +761,7 @@
        }
       },
       {
-       "claim": "made to one who lived in the courtyard, otherwise you would have rented another",
+       "claim": "the claimant speaks of his own courtyard, else you would have rented another",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -779,7 +773,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "On 20a this is what the owner perhaps can say, one side of the question; the field calls it the claim made. Wording only, not recorded as a defect."
+     "note": ""
     },
     {
      "path": "argumentFlow[s01-step-01].type",
@@ -787,7 +781,7 @@
      "value": "proposal",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 1 raises a possible claim against the squatter as one side of the question, so it is a proposal."
+     "note": "Proposal fits because line 1 finishes the possible claim that benefit alone obliges him, one side of an open question."
     },
     {
      "path": "argumentFlow[s01-step-02].label",
@@ -795,7 +789,7 @@
      "value": "\"It is our mishna\"",
      "claims": [
       {
-       "claim": "it is our mishna",
+       "claim": "\"It is our mishna\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -815,7 +809,7 @@
      "value": "\"It is our mishna\"",
      "claims": [
       {
-       "claim": "it is our mishna",
+       "claim": "the cited line has these words",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -835,7 +829,7 @@
      "value": "Rami bar Chama",
      "claims": [
       {
-       "claim": "Rami bar Chama is named by Rashi",
+       "claim": "the answerer is Rami bar Chama, whom Rashi names as the one helped from above",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -855,7 +849,7 @@
      "value": "He said to him, \"It is our mishna.\" Rashi names Rami bar Chama and Rav Chisda as the two people in this exchange.",
      "claims": [
       {
-       "claim": "he said it is our mishna",
+       "claim": "\"It is our mishna\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -870,10 +864,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "רמי בר חמא"
+        "quote": "גברא דמריה סייעיה. רמי בר חמא"
        }
       },
       {
@@ -884,7 +878,7 @@
          5,
          5
         ],
-        "quote": "רב חסדא מיניה"
+        "quote": "קיבלה. רב חסדא"
        }
       }
      ],
@@ -897,7 +891,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 1 replies to the question by saying a mishna settles it, which is an answer."
+     "note": "Answer fits because on line 1 he replies to the question by saying a mishna already covers it."
     },
     {
      "path": "argumentFlow[s01-step-03].label",
@@ -905,14 +899,14 @@
      "value": "The scarf",
      "claims": [
       {
-       "claim": "the scarf is folded",
+       "claim": "the scarf",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "שקל סודריה כרך ליה"
+        "quote": "שקל סודריה"
        }
       }
      ],
@@ -925,7 +919,7 @@
      "value": "\"Which mishna?\"",
      "claims": [
       {
-       "claim": "which mishna",
+       "claim": "\"Which mishna?\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -945,7 +939,7 @@
      "value": "He took his scarf and folded it",
      "claims": [
       {
-       "claim": "took his scarf and folded it",
+       "claim": "he took his scarf and folded it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -972,7 +966,7 @@
          5,
          5
         ],
-        "quote": "רב חסדא מיניה"
+        "quote": "רב חסדא"
        }
       },
       {
@@ -996,7 +990,7 @@
      "value": "Rav Chisda asked, \"Which mishna?\" Rami bar Chama answered, \"When you serve me.\" Rav Chisda took Rami bar Chama's scarf and folded it for him. Rashi explains: when you do me one service I will tell you.",
      "claims": [
       {
-       "claim": "which mishna",
+       "claim": "\"Which mishna?\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1007,7 +1001,7 @@
        }
       },
       {
-       "claim": "when you serve me",
+       "claim": "\"When you serve me\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1018,7 +1012,7 @@
        }
       },
       {
-       "claim": "took the scarf and folded it",
+       "claim": "he took his scarf and folded it for him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1029,7 +1023,7 @@
        }
       },
       {
-       "claim": "one service then I will tell you",
+       "claim": "Rashi: when you do me one service I will tell you",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1049,7 +1043,7 @@
      "value": "narrative",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 1 and 2 tell the story of the request for service and the folded scarf, which is narrative."
+     "note": "Narrative fits because line 2 reports an act of service, the taking and folding of a scarf, between two pieces of speech."
     },
     {
      "path": "argumentFlow[s01-step-04].label",
@@ -1057,14 +1051,14 @@
      "value": "The words of the mishna",
      "claims": [
       {
-       "claim": "the mishna words",
+       "claim": "the mishna's words are given",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "משלמת מה שנהנית"
+        "quote": "אם נהנית משלמת מה שנהנית"
        }
       }
      ],
@@ -1097,25 +1091,25 @@
      "value": "Rami bar Chama, quoting the mishna",
      "claims": [
       {
-       "claim": "the words said to him are a mishna ruling",
+       "claim": "he now says to him the mishna's words",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "א\"ל אם נהנית משלמת"
+        "quote": "א\"ל אם נהנית"
        }
       },
       {
-       "claim": "Rami bar Chama is the speaker",
+       "claim": "the speaker had said \"it is our mishna\"",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
-         4,
-         4
+         1,
+         1
         ],
-        "quote": "רמי בר חמא"
+        "quote": "א\"ל מתניתין היא"
        }
       }
      ],
@@ -1128,7 +1122,7 @@
      "value": "\"If it benefited, it pays for what it benefited.\" Rashi explains: we see that we go by the benefit.",
      "claims": [
       {
-       "claim": "if it benefited it pays",
+       "claim": "if it benefited it pays for what it benefited",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1139,7 +1133,7 @@
        }
       },
       {
-       "claim": "we follow the benefit",
+       "claim": "Rashi: we go by the benefit",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1159,7 +1153,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 3 cites the words of a mishna, so it is a quotation."
+     "note": "Quotation fits because line 3 gives the words of the mishna he had promised to name."
     },
     {
      "path": "argumentFlow[s01-step-05].label",
@@ -1167,7 +1161,7 @@
      "value": "The cases are not alike",
      "claims": [
       {
-       "claim": "not like the mishna",
+       "claim": "it is not like the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1247,14 +1241,14 @@
      "value": "Rava",
      "claims": [
       {
-       "claim": "Rava speaks",
+       "claim": "Rava is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          4
         ],
-        "quote": "אמר רבא כמה"
+        "quote": "אמר רבא"
        }
       }
      ],
@@ -1267,36 +1261,25 @@
      "value": "How little a man is troubled when his Master helps him! Although it is not like the mishna, he accepted it from him. In the one case this one benefits and that one loses, and in the other this one benefits and that one does not lose.",
      "claims": [
       {
-       "claim": "how little a man is troubled whose Master helps him",
+       "claim": "how little a man is troubled when his Master helps him",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
-         4
+         5
         ],
-        "quote": "כמה לא חלי ולא מרגיש גברא דמריה"
+        "quote": "כמה לא חלי ולא מרגיש גברא דמריה סייעיה"
        }
       },
       {
-       "claim": "his Master helps him",
+       "claim": "though unlike the mishna, he accepted it from him",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         5
+         6
         ],
-        "quote": "סייעיה דאע\"ג"
-       }
-      },
-      {
-       "claim": "not like the mishna yet accepted from him",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "דלא דמי למתניתין קבלה"
+        "quote": "דאע\"ג דלא דמי למתניתין קבלה מיניה"
        }
       },
       {
@@ -1307,18 +1290,18 @@
          6,
          6
         ],
-        "quote": "זה נהנה וזה חסר"
+        "quote": "האי זה נהנה וזה חסר"
        }
       },
       {
-       "claim": "the other has none",
+       "claim": "the other has no loss",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "וזה לא חסר"
+        "quote": "והאי זה נהנה וזה לא חסר"
        }
       }
      ],
@@ -1331,7 +1314,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 4 to 7 point out that the mishna case differs from the asked case, which is an objection."
+     "note": "Objection fits because lines 5 to 7 say the cited mishna is not like the question and spell out the difference in loss."
     },
     {
      "path": "argumentFlow[s01-step-06].label",
@@ -1344,9 +1327,9 @@
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "סתם פירות"
+        "quote": "סתם פירות ברשות הרבים"
        }
       }
      ],
@@ -1359,7 +1342,7 @@
      "value": "And Rami bar Chama?",
      "claims": [
       {
-       "claim": "and Rami bar Chama",
+       "claim": "\"And Rami bar Chama?\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1399,14 +1382,14 @@
      "value": "Gemara, explaining Rami bar Chama",
      "claims": [
       {
-       "claim": "the Gemara asks about Rami bar Chama",
+       "claim": "the Gemara turns to explain Rami bar Chama",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "ורמי בר חמא"
+        "quote": "ורמי בר חמא סתם פירות"
        }
       }
      ],
@@ -1416,10 +1399,10 @@
     {
      "path": "argumentFlow[s01-step-06].text",
      "class": "SEMANTIC",
-     "value": "And Rami bar Chama? Ordinarily, produce in the public domain is made ownerless by its owner. Rashi explains that the owner was not made to lose anything, since the produce was going to be lost in the end.",
+     "value": "And Rami bar Chama? The mishna's case is one who benefited from another person's produce in the public domain. Ordinarily, produce in the public domain is made ownerless by its owner. Rashi explains that the owner was not made to lose anything, since the produce was going to be lost in the end.",
      "claims": [
       {
-       "claim": "and Rami bar Chama",
+       "claim": "\"And Rami bar Chama?\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1430,25 +1413,47 @@
        }
       },
       {
-       "claim": "produce in the public domain is made ownerless",
+       "claim": "the mishna's case is benefit from produce in the public domain",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
          8
         ],
-        "quote": "ברשות הרבים אפקורי מפקר להו"
+        "quote": "פירות ברשות הרבים"
        }
       },
       {
-       "claim": "the owner was not made to lose",
+       "claim": "pays for a benefit taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אם נהנית משלמת"
+       }
+      },
+      {
+       "claim": "ordinarily made ownerless by the owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "סתם פירות ברשות הרבים אפקורי מפקר להו"
+       }
+      },
+      {
+       "claim": "Rashi: no loss caused, since it was going to be lost",
        "hebrew": {
         "src": "r",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "חיסר מידי דהא סופן לאיבוד"
+        "quote": "ולא חיסר מידי דהא סופן לאיבוד"
        }
       }
      ],
@@ -1461,7 +1466,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 7 and 8 answer how Rami bar Chama could compare the cases."
+     "note": "Answer fits because lines 7 and 8 meet Rava's distinction by saying why Rami bar Chama saw the cases as alike."
     },
     {
      "path": "difficulty",
@@ -1469,7 +1474,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The exchange has a short objection and one explanatory answer, so intermediate fits."
+     "note": "Intermediate fits because the learner must follow Rava's distinction and a reply that rests on ownerless produce."
     },
     {
      "path": "display.hint",
@@ -1477,18 +1482,18 @@
      "value": "Is the case in the mishna, where someone pays for a benefit, really like the case that was asked about?",
      "claims": [
       {
-       "claim": "the mishna case of paying for benefit",
+       "claim": "the mishna makes one pay for a benefit",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "אם נהנית משלמת"
+        "quote": "משלמת מה שנהנית"
        }
       },
       {
-       "claim": "whether it is like the asked case",
+       "claim": "whether it is like the question asked",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1508,7 +1513,7 @@
      "value": "\"It is our mishna\": does the mishna answer the question?",
      "claims": [
       {
-       "claim": "it is our mishna",
+       "claim": "\"It is our mishna\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1519,7 +1524,7 @@
        }
       },
       {
-       "claim": "whether it is comparable",
+       "claim": "whether it answers the question",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1539,7 +1544,7 @@
      "value": "The amud opens with the claim \"But you had benefit!\" Rashi explains: were it not for my courtyard, you would have rented another. Rami bar Chama says that the answer is in the mishna, but he will say which mishna only after he is served. Rav Chisda takes Rami bar Chama's scarf and folds it for him. Rami bar Chama then quotes: \"If it benefited, it pays for what it benefited.\" Rava remarks that the question is not like the mishna, and yet the answer was accepted from him: in the mishna one benefits and the other loses, and here one benefits and the other does not lose. The Gemara explains Rami bar Chama: produce in the public domain is ordinarily made ownerless by its owner.",
      "claims": [
       {
-       "claim": "opens with the claim of benefit",
+       "claim": "opens with \"But you had benefit\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1550,18 +1555,18 @@
        }
       },
       {
-       "claim": "otherwise you would have rented another",
+       "claim": "Rashi: you would have rented another",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "דאי לאו חצר דידי הות אוגר אחריני"
+        "quote": "הות אוגר אחריני"
        }
       },
       {
-       "claim": "the mishna answers",
+       "claim": "the answer is in the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1572,7 +1577,7 @@
        }
       },
       {
-       "claim": "he wants to be served first",
+       "claim": "he will tell only after being served",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1583,7 +1588,7 @@
        }
       },
       {
-       "claim": "the scarf is folded",
+       "claim": "the scarf is taken and folded",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1594,7 +1599,7 @@
        }
       },
       {
-       "claim": "the quoted mishna words",
+       "claim": "he quotes the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1605,36 +1610,36 @@
        }
       },
       {
-       "claim": "Rava remarks it is not like the mishna yet accepted",
+       "claim": "not like the mishna yet accepted",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         5
+         6
         ],
-        "quote": "דלא דמי למתניתין קבלה"
+        "quote": "דלא דמי למתניתין קבלה מיניה"
        }
       },
       {
-       "claim": "loss in one case only",
+       "claim": "in the mishna the other loses, here not",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "זה נהנה וזה חסר"
+        "quote": "וזה חסר והאי זה נהנה וזה לא חסר"
        }
       },
       {
-       "claim": "produce in the public domain is made ownerless",
+       "claim": "public-domain produce is ordinarily ownerless",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
          8
         ],
-        "quote": "ברשות הרבים אפקורי מפקר להו"
+        "quote": "סתם פירות ברשות הרבים אפקורי מפקר להו"
        }
       }
      ],
@@ -1647,25 +1652,25 @@
      "value": "The disagreement about the mishna turns on how one sees produce left in the public domain. If its owner has made it ownerless, Rashi explains, he was not made to lose anything.",
      "claims": [
       {
-       "claim": "produce in the public domain is made ownerless",
+       "claim": "it turns on how public-domain produce is seen",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
          8
         ],
-        "quote": "ברשות הרבים אפקורי מפקר להו"
+        "quote": "סתם פירות ברשות הרבים"
        }
       },
       {
-       "claim": "he was not made to lose anything",
+       "claim": "Rashi: he was not made to lose",
        "hebrew": {
         "src": "r",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "חיסר מידי דהא סופן לאיבוד"
+        "quote": "מפקר להו. ולא חיסר מידי"
        }
       }
      ],
@@ -1678,18 +1683,18 @@
      "value": "Rava separates two cases, benefit with a loss and benefit without a loss. The Gemara answers for Rami bar Chama that the owner ordinarily makes produce in the public domain ownerless. Rashi explains that he was therefore not made to lose anything.",
      "claims": [
       {
-       "claim": "Rava separates the two cases",
+       "claim": "Rava separates loss from no loss",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "זה נהנה וזה חסר"
+        "quote": "זה נהנה וזה חסר והאי זה נהנה וזה לא חסר"
        }
       },
       {
-       "claim": "the Gemara answers with ownerless produce",
+       "claim": "for Rami bar Chama the owner makes the produce ownerless",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1700,14 +1705,14 @@
        }
       },
       {
-       "claim": "so he was not made to lose",
+       "claim": "Rashi: not made to lose anything",
        "hebrew": {
         "src": "r",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "חיסר מידי דהא סופן לאיבוד"
+        "quote": "ולא חיסר מידי"
        }
       }
      ],
@@ -1720,7 +1725,7 @@
      "value": "The mishna makes one pay for a benefit. Rava says that there the other person also lost something, while in the case that was asked about he did not.",
      "claims": [
       {
-       "claim": "the mishna makes one pay",
+       "claim": "the mishna makes one pay for a benefit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1731,7 +1736,7 @@
        }
       },
       {
-       "claim": "there the other lost",
+       "claim": "there the other also lost",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1742,14 +1747,14 @@
        }
       },
       {
-       "claim": "in the asked case he did not",
+       "claim": "in the case asked he did not",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "וזה לא חסר"
+        "quote": "והאי זה נהנה וזה לא חסר"
        }
       }
      ],
@@ -1762,7 +1767,7 @@
      "value": "Can the mishna's rule about paying for benefit answer a case where the other person loses nothing?",
      "claims": [
       {
-       "claim": "the mishna rule about benefit",
+       "claim": "the mishna's rule on paying for benefit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1773,7 +1778,7 @@
        }
       },
       {
-       "claim": "a case with no loss",
+       "claim": "a case where the other loses nothing",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1793,25 +1798,25 @@
      "value": "Rava's opening words sound like praise. He is saying that Rami bar Chama had help from his Master, since his answer was accepted even though the question is not like the mishna.",
      "claims": [
       {
-       "claim": "the opening words of Rava",
+       "claim": "the opening words tell of a man untroubled",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "כמה לא חלי ולא מרגיש"
+        "quote": "כמה לא חלי ולא מרגיש גברא"
        }
       },
       {
-       "claim": "Rami bar Chama had help",
+       "claim": "his Master helped him, meaning Rami bar Chama",
        "hebrew": {
         "src": "r",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "רמי בר חמא"
+        "quote": "גברא דמריה סייעיה. רמי בר חמא"
        }
       },
       {
@@ -1820,9 +1825,9 @@
         "src": "g",
         "lines": [
          5,
-         5
+         6
         ],
-        "quote": "דלא דמי למתניתין קבלה"
+        "quote": "דלא דמי למתניתין קבלה מיניה"
        }
       }
      ],
@@ -1835,14 +1840,25 @@
      "value": "One folded scarf for one line of mishna.",
      "claims": [
       {
-       "claim": "the folded scarf",
+       "claim": "one folded scarf",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "שקל סודריה כרך ליה"
+        "quote": "סודריה כרך ליה"
+       }
+      },
+      {
+       "claim": "one line of mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אם נהנית משלמת מה שנהנית"
        }
       }
      ],
@@ -1855,7 +1871,7 @@
      "value": "The Gemara explains how Rami bar Chama could compare the two cases. It does not say here that he is right against Rava.",
      "claims": [
       {
-       "claim": "the Gemara explains Rami bar Chama",
+       "claim": "it explains how Rami bar Chama compared the cases",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1863,6 +1879,17 @@
          7
         ],
         "quote": "ורמי בר חמא סתם פירות"
+       }
+      },
+      {
+       "claim": "the topic ends with the explanation and no verdict",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אפקורי מפקר להו"
        }
       }
      ],
@@ -1882,18 +1909,18 @@
          6,
          6
         ],
-        "quote": "זה נהנה וזה חסר"
+        "quote": "האי זה נהנה וזה חסר"
        }
       },
       {
-       "claim": "the other case has no loss",
+       "claim": "one benefits and the other does not lose",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "וזה לא חסר"
+        "quote": "והאי זה נהנה וזה לא חסר"
        }
       }
      ],
@@ -1906,7 +1933,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway states the conceptual line between benefit with and without loss drawn on lines 6 and 7."
+     "note": "Conceptual fits because the lasting point of lines 6 and 7 is a distinction between two kinds of benefit, not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -1914,25 +1941,36 @@
      "value": "Rava says that the question is not like the mishna, and is struck that the answer was accepted anyway.",
      "claims": [
       {
-       "claim": "Rava says it is not like the mishna",
+       "claim": "not like the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "דלא דמי למתניתין"
+        "quote": "דאע\"ג דלא דמי למתניתין"
        }
       },
       {
-       "claim": "and that it was accepted anyway",
+       "claim": "he is struck that it was accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "כמה לא חלי ולא מרגיש גברא דמריה סייעיה"
+       }
+      },
+      {
+       "claim": "it was accepted",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         5
+         6
         ],
-        "quote": "למתניתין קבלה"
+        "quote": "קבלה מיניה"
        }
       }
      ],
@@ -1945,7 +1983,7 @@
      "value": "Rava agrees that the mishna answers the question.",
      "claims": [
       {
-       "claim": "Rava disputes the comparison",
+       "claim": "Rava does not agree, since he says it is unlike the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1977,50 +2015,50 @@
        "previousAmudContext": true
       },
       {
-       "claim": "living in another courtyard without his knowledge",
+       "claim": "living in another's courtyard without his knowledge, is rent owed",
        "hebrew": {
         "src": "p",
         "lines": [
          42,
-         42
-        ],
-        "quote": "הדר בחצר חבירו שלא מדעתו"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "must he pay rent",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         43,
          43
         ],
-        "quote": "צריך להעלות לו שכר או אין צריך"
+        "quote": "הדר בחצר חבירו שלא מדעתו צריך להעלות לו שכר או אין צריך"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "a courtyard not up for rent and a man who usually rents",
+       "claim": "courtyard not up for rent, man who rents",
        "hebrew": {
         "src": "p",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "בחצר דלא קיימא לאגרא"
+        "quote": "בחצר דלא קיימא לאגרא וגברא דעביד למיגר"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "may say what loss did I cause, or the other may answer",
+       "claim": "\"What loss did I cause you?\"",
        "hebrew": {
         "src": "p",
         "lines": [
          46,
          46
         ],
-        "quote": "מאי מצי אמר ליה מאי חסרתיך או דלמא מצי אמר"
+        "quote": "מאי חסרתיך"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "or the other may answer him",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "או דלמא מצי אמר"
        },
        "previousAmudContext": true
       }
@@ -2034,25 +2072,25 @@
      "value": "In the mishna one benefits and the other loses. In the case that was asked about one benefits and the other does not lose.",
      "claims": [
       {
-       "claim": "mishna case has a loss",
+       "claim": "mishna: one benefits, the other loses",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "זה נהנה וזה חסר"
+        "quote": "האי זה נהנה וזה חסר"
        }
       },
       {
-       "claim": "asked case has none",
+       "claim": "the case asked: the other does not lose",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
+         6,
          7
         ],
-        "quote": "וזה לא חסר"
+        "quote": "והאי זה נהנה וזה לא חסר"
        }
       }
      ],
@@ -2065,7 +2103,7 @@
      "value": "How does Rava distinguish the mishna's case from the case that was asked about?",
      "claims": [
       {
-       "claim": "Rava distinguishes the cases",
+       "claim": "Rava draws a distinction from the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2085,7 +2123,7 @@
      "value": "This one benefits and that one loses",
      "claims": [
       {
-       "claim": "benefit and loss",
+       "claim": "this one benefits and that one loses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2125,14 +2163,14 @@
      "value": "Ordinarily, the owner of produce in the public domain makes it ownerless.",
      "claims": [
       {
-       "claim": "the owner makes it ownerless",
+       "claim": "ordinarily the owner makes public-domain produce ownerless",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
          8
         ],
-        "quote": "אפקורי מפקר להו"
+        "quote": "סתם פירות ברשות הרבים אפקורי מפקר להו"
        }
       }
      ],
@@ -2145,14 +2183,25 @@
      "value": "How does the Gemara explain why Rami bar Chama saw no loss in the mishna's case?",
      "claims": [
       {
-       "claim": "how the Gemara explains Rami bar Chama",
+       "claim": "the Gemara explains Rami bar Chama",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "ורמי בר חמא סתם פירות"
+        "quote": "ורמי בר חמא"
+       }
+      },
+      {
+       "claim": "he saw no loss in it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ולא חיסר מידי"
        }
       }
      ],
@@ -2185,25 +2234,25 @@
      "value": "Produce lying in the public domain, beside another person's courtyard",
      "claims": [
       {
-       "claim": "produce in the public domain",
+       "claim": "produce lying in the public domain",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
          8
         ],
-        "quote": "ברשות הרבים אפקורי"
+        "quote": "פירות ברשות הרבים"
        }
       },
       {
-       "claim": "the other case is a courtyard",
+       "claim": "another person's courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "דאי לאו חצר דידי"
+        "quote": "חצר דידי"
        }
       }
      ],
@@ -2216,7 +2265,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The picture sets the produce case beside the courtyard case that lines 6 and 7 contrast."
+     "note": "Contrast fits because the drawing sets the produce of lines 7 and 8 against the courtyard of the question."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2224,7 +2273,7 @@
      "value": "Rav Chisda folding Rami bar Chama's scarf for him before he is told which mishna it is",
      "claims": [
       {
-       "claim": "the scarf taken and folded",
+       "claim": "the scarf is folded for him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2235,14 +2284,14 @@
        }
       },
       {
-       "claim": "folded for him before being told",
+       "claim": "before he is told which mishna",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "כרך ליה סודרא"
+        "quote": "לכי תשמש לי"
        }
       }
      ],
@@ -2255,7 +2304,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 2 describes a small acted moment, so it is a scene."
+     "note": "Scene fits because line 2 describes one person doing a small service for another at a definite moment."
     }
    ]
   },
@@ -2265,88 +2314,88 @@
     "startVilnaLine": 8,
     "endVilnaLine": 18
    },
-   "dafEndState": "MID_SENTENCE",
+   "dafEndState": "COMPLETE",
    "continuity": null,
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read each authored field against lines in the topic; no old error remains."
+     "note": "Lines 8 to 18: the mishna of the three sides and Rabbi Yosei, each with inference and answer: read each authored field against these lines and found no leftover mistake."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked every speaker field against the named speakers on the lines and Rashi."
+     "note": "Speakers checked: mishna on line 8, Rabbi Yosei on lines 13 and 14, the Gemara for inferences and answers."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers across steps, whats, learning and quiz fields."
+     "note": "Compared step speakers with the overview, blocker and quiz of topic 2; the same people are named throughout."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, resolution, anchor and aha with the steps."
+     "note": "Looked at insight, core move, anchor and takeaway of topic 2; none carries a conclusion the lines lack."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway; none claims the question is settled beyond the lines."
+     "note": "On closure, the resolution says neither inference settles it."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The cut-off Rabbah statement is not completed in any field beyond the page Rashi."
+     "note": "Nothing from 21a appears; the topic is finished on line 18."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each sentence against Gemara and Rashi of this amud, with 20a only for the background item."
+     "note": "Every claim of topic 2 was tied to a quote from its lines or the Rashi under them."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read both quiz questions and answers against their lines."
+     "note": "Quiz answers rest on extra fencing on line 13 and who fenced on line 14."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "No bottom line is authored for this topic."
+     "note": "The final ruling of topic 2 is empty, which fits since the resolution says neither inference settles it."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the whats and daf summary against the lines."
+     "note": "The page summary's sentences on this topic agree with it. Lines 8 to 18: the mishna of the three sides and Rabbi Yosei, each with inference and answer."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read every learning field against the steps."
+     "note": "Question, tension, blocker and resolution of topic 2 were read against the Hebrew; the resolution says neither inference settles it."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read misconception and correction against the lines."
+     "note": "The misconception text concerns payment on three sides; lines 10 and 11 deny it."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Read the related topic reason against that topic."
+     "note": "The reason points to the split of loss and no loss in topic 1, lines 6 and 7."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read the visual items against the lines and Rashi."
+     "note": "The visual items are the middle field with an open side, and stone against thorn fences from Rashi 37 and 38."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared every source line link with the words on that line."
+     "note": "Opened every step and quiz link of topic 2; each note's words stand on the line it gives."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source lines fall inside the topic range."
+     "note": "All links of topic 2 lie within lines 8 to 18."
     }
    ],
    "entries": [
@@ -2376,7 +2425,7 @@
      "value": "Surrounds another on three sides",
      "claims": [
       {
-       "claim": "surrounds another on three sides",
+       "claim": "one surrounds another on three sides",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2396,7 +2445,7 @@
      "value": "The first, the second and the third",
      "claims": [
       {
-       "claim": "first second and third",
+       "claim": "the first, the second and the third",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2416,14 +2465,14 @@
      "value": "He is not made to pay",
      "claims": [
       {
-       "claim": "not made to pay",
+       "claim": "he is not made to pay",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         10,
          11
         ],
-        "quote": "מחייבין אותו"
+        "quote": "אין מחייבין אותו"
        }
       }
      ],
@@ -2436,25 +2485,14 @@
      "value": "Mishna",
      "claims": [
       {
-       "claim": "a mishna is cited",
+       "claim": "it is introduced as a taught mishna",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
-         8
-        ],
-        "quote": "להו תנן"
-       }
-      },
-      {
-       "claim": "about one who surrounds",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
          9
         ],
-        "quote": "המקיף חבירו"
+        "quote": "תנן המקיף חבירו"
        }
       }
      ],
@@ -2467,18 +2505,18 @@
      "value": "If one surrounds another person on three sides, and fenced the first, the second and the third, he is not made to pay. Rashi explains: what use is it to Shimon, when his field is open on the fourth side?",
      "claims": [
       {
-       "claim": "surrounds on three sides",
+       "claim": "surrounds on three sides and fenced",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "המקיף חבירו משלש רוחותיו"
+        "quote": "המקיף חבירו משלש רוחותיו וגדר"
        }
       },
       {
-       "claim": "fenced the first second third",
+       "claim": "the first, second and third",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2489,36 +2527,25 @@
        }
       },
       {
-       "claim": "not made to pay",
+       "claim": "he is not made to pay",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
-         10
+         11
         ],
-        "quote": "השלישית אין"
+        "quote": "אין מחייבין אותו"
        }
       },
       {
-       "claim": "what use is it to Shimon",
+       "claim": "Rashi: no use to Shimon, his field is open on the fourth",
        "hebrew": {
         "src": "r",
         "lines": [
          16,
-         16
+         18
         ],
-        "quote": "דמאי אהני ליה"
-       }
-      },
-      {
-       "claim": "open on the fourth side",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "שדהו פתוחה מצד"
+        "quote": "דמאי אהני ליה הרי שדהו פתוחה מצד רביעית"
        }
       }
      ],
@@ -2531,7 +2558,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 8 to 11 cite a mishna, so it is a quotation."
+     "note": "Quotation fits because lines 8 to 11 cite a mishna word for word after the opening \"we learned\"."
     },
     {
      "path": "argumentFlow[s02-step-02].label",
@@ -2579,7 +2606,7 @@
      "value": "Benefits without a loss: liable",
      "claims": [
       {
-       "claim": "benefits without loss is liable",
+       "claim": "benefits without a loss: liable",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2599,14 +2626,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara infers and concludes",
+       "claim": "the Gemara draws the conclusion",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         11
+         12
         ],
-        "quote": "הא רביעית מחייבין אותו ש\"מ"
+        "quote": "ש\"מ זה נהנה"
        }
       }
      ],
@@ -2619,7 +2646,7 @@
      "value": "But with the fourth he is made to pay. Conclude from this that when this one benefits and that one does not lose, he is liable. Rashi explains that Shimon benefits and Reuven does not lose, since he has to fence his field.",
      "claims": [
       {
-       "claim": "with the fourth he pays",
+       "claim": "with the fourth he is made to pay",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2630,14 +2657,14 @@
        }
       },
       {
-       "claim": "benefit without loss is liable",
+       "claim": "conclude: liable",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
+         11,
          12
         ],
-        "quote": "זה נהנה וזה לא חסר חייב"
+        "quote": "ש\"מ זה נהנה וזה לא חסר חייב"
        }
       },
       {
@@ -2652,14 +2679,14 @@
        }
       },
       {
-       "claim": "Reuven has to fence his field",
+       "claim": "Reuven does not lose, he has to fence his field",
        "hebrew": {
         "src": "r",
         "lines": [
-         24,
+         23,
          24
         ],
-        "quote": "ראובן שהרי יש לו לגדור שדהו"
+        "quote": "וזה לא חסר. ראובן שהרי יש לו לגדור שדהו"
        }
       }
      ],
@@ -2672,7 +2699,7 @@
      "value": "inference",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 11 and 12 derive a rule from the implication of the mishna, which is an inference."
+     "note": "Inference fits because line 11 derives the fourth-side case from the mishna's three and draws a rule from it."
     },
     {
      "path": "argumentFlow[s02-step-03].label",
@@ -2680,14 +2707,14 @@
      "value": "\"You caused me extra fencing\"",
      "claims": [
       {
-       "claim": "you caused me extra fencing",
+       "claim": "\"You caused me extra fencing\"",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "את גרמת לי הקיפא יתירא"
        }
       }
      ],
@@ -2720,14 +2747,14 @@
      "value": "\"You caused me extra fencing\"",
      "claims": [
       {
-       "claim": "you caused me extra fencing",
+       "claim": "\"You caused me extra fencing\"",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "את גרמת לי הקיפא יתירא"
        }
       }
      ],
@@ -2740,14 +2767,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara answers the proof",
+       "claim": "the Gemara answers its own proof",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "שאני התם דאמר"
+        "quote": "שאני התם"
        }
       }
      ],
@@ -2760,36 +2787,36 @@
      "value": "It is different there, because the one who fenced can say to him, \"You caused me extra fencing.\" Rashi explains that without Shimon's field in between, outer fences would have been enough for Reuven, so he does lose because of him.",
      "claims": [
       {
-       "claim": "different there, he can say",
+       "claim": "it is different, he can say to him",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         12
+         13
         ],
-        "quote": "שאני התם דאמר"
+        "quote": "שאני התם דאמר ליה"
        }
       },
       {
-       "claim": "you caused me extra fencing",
+       "claim": "\"You caused me extra fencing\"",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "את גרמת לי הקיפא יתירא"
        }
       },
       {
-       "claim": "outer fences would have sufficed",
+       "claim": "without Shimon's field outer fences were enough",
        "hebrew": {
         "src": "r",
         "lines": [
-         27,
+         25,
          27
         ],
-        "quote": "במחיצות חיצונות והוו כל שדותיו"
+        "quote": "דאי לאו שדה של שמעון בין שדותיו הוי סגי ליה במחיצות חיצונות"
        }
       },
       {
@@ -2813,7 +2840,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 12 and 13 set aside the proof by finding a difference, which is a rejection."
+     "note": "Rejection fits because lines 12 and 13 set the proof aside by finding a loss in the fencing case."
     },
     {
      "path": "argumentFlow[s02-step-04].label",
@@ -2821,14 +2848,14 @@
      "value": "The surrounded person fenced the fourth side",
      "claims": [
       {
-       "claim": "the surrounded one fenced the fourth",
+       "claim": "the surrounded person fenced the fourth",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "ניקף וגדר את הרביעית"
+        "quote": "עמד ניקף וגדר את הרביעית"
        }
       }
      ],
@@ -2861,7 +2888,7 @@
      "value": "The whole matter is rolled onto him",
      "claims": [
       {
-       "claim": "the whole is rolled onto him",
+       "claim": "the whole matter is rolled onto him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2881,25 +2908,14 @@
      "value": "Rabbi Yosei",
      "claims": [
       {
-       "claim": "Rabbi Yosei speaks",
+       "claim": "Rabbi Yosei is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "ת\"ש א\"ר"
-       }
-      },
-      {
-       "claim": "the name Yosei",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "יוסי אם עמד ניקף"
+        "quote": "א\"ר יוסי"
        }
       }
      ],
@@ -2912,7 +2928,7 @@
      "value": "If the surrounded person stood up and fenced the fourth side, the whole matter is rolled onto him. Rashi explains: he showed that he is pleased with the fencing, and he must give his share in the three inner fences.",
      "claims": [
       {
-       "claim": "the surrounded one fenced the fourth",
+       "claim": "if the surrounded person stood and fenced the fourth",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2923,7 +2939,7 @@
        }
       },
       {
-       "claim": "the whole is rolled onto him",
+       "claim": "all is rolled onto him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2934,25 +2950,25 @@
        }
       },
       {
-       "claim": "he showed he is pleased",
+       "claim": "Rashi: he showed he is pleased",
        "hebrew": {
         "src": "r",
         "lines": [
          30,
          30
         ],
-        "quote": "גלי אדעתיה דניחא ליה"
+        "quote": "גלי אדעתיה דניחא ליה בהקיפו"
        }
       },
       {
-       "claim": "his share of the three inner fences",
+       "claim": "he gives his share in the three inner fences",
        "hebrew": {
         "src": "r",
         "lines": [
-         32,
+         31,
          32
         ],
-        "quote": "את חלקו בג' מחיצות פנימיות"
+        "quote": "לתת את חלקו בג' מחיצות פנימיות"
        }
       }
      ],
@@ -2965,7 +2981,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 13 to 15 cite Rabbi Yosei in his own words, so it is a quotation."
+     "note": "Quotation fits because lines 13 to 15 cite the words of Rabbi Yosei as a new source."
     },
     {
      "path": "argumentFlow[s02-step-05].label",
@@ -2973,7 +2989,7 @@
      "value": "What if the other one fenced it?",
      "claims": [
       {
-       "claim": "if the surrounding one fenced",
+       "claim": "the case where the one who surrounds did it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2993,7 +3009,7 @@
      "value": "The surrounded person fenced it",
      "claims": [
       {
-       "claim": "the surrounded one fenced it",
+       "claim": "the surrounded person fenced it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3013,7 +3029,7 @@
      "value": "If the one who surrounds did it: exempt",
      "claims": [
       {
-       "claim": "if the surrounding one did it he is exempt",
+       "claim": "if the one who surrounds did it: exempt",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3040,7 +3056,7 @@
          17,
          17
         ],
-        "quote": "פטור שאני התם"
+        "quote": "פטור"
        }
       }
      ],
@@ -3053,7 +3069,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara analyzes the reason",
+       "claim": "the Gemara reasons from the wording",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3073,7 +3089,7 @@
      "value": "The reason is that the surrounded person fenced it. But if the one who surrounds fenced it, the surrounded person is exempt. Conclude from this that when this one benefits and that one does not lose, he is exempt.",
      "claims": [
       {
-       "claim": "the reason is the surrounded one fenced",
+       "claim": "the reason is that the surrounded person fenced",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3084,7 +3100,7 @@
        }
       },
       {
-       "claim": "the surrounding one means exempt",
+       "claim": "but if the one who surrounds: exempt",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3095,14 +3111,25 @@
        }
       },
       {
-       "claim": "benefit without loss is exempt",
+       "claim": "it is the surrounded one, Shimon, who is exempt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "הא אם קנה מקיף עוד שדה רביעית אצל שמעון וגדרה פטור שמעון"
+       }
+      },
+      {
+       "claim": "conclude: exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "זה נהנה וזה לא חסר"
+        "quote": "ש\"מ זה נהנה וזה לא חסר פטור"
        }
       }
      ],
@@ -3115,7 +3142,7 @@
      "value": "inference",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 15 to 17 derive exemption from the wording of Rabbi Yosei, which is an inference."
+     "note": "Inference fits because lines 15 to 17 read the opposite case out of the words \"the surrounded person fenced\"."
     },
     {
      "path": "argumentFlow[s02-step-06].label",
@@ -3123,14 +3150,14 @@
      "value": "\"A zuz is enough for me\"",
      "claims": [
       {
-       "claim": "a zuz is enough",
+       "claim": "a zuz is enough for me",
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
+         17,
          18
         ],
-        "quote": "בנטירא בר זוזא"
+        "quote": "לדידי סגי לי בנטירא בר זוזא"
        }
       }
      ],
@@ -3143,7 +3170,7 @@
      "value": "\"For me it is enough\"",
      "claims": [
       {
-       "claim": "for me it is enough",
+       "claim": "\"For me it is enough\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3183,14 +3210,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara answers",
+       "claim": "the Gemara answers its own proof",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שאני התם דאמר ליה"
+        "quote": "שאני התם"
        }
       }
      ],
@@ -3203,58 +3230,47 @@
      "value": "It is different there, because the surrounded person can say to him, \"For me, protection worth a zuz is enough.\" Rashi explains: I could not afford a fence of stones, and a fence of thorns worth a zuz was enough for me.",
      "claims": [
       {
-       "claim": "different, he can say for me it is enough",
+       "claim": "it is different, he can say to him",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שאני התם דאמר ליה לדידי סגי לי"
+        "quote": "שאני התם דאמר ליה"
        }
       },
       {
-       "claim": "protection worth a zuz",
+       "claim": "protection worth a zuz is enough for me",
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
+         17,
          18
         ],
-        "quote": "בנטירא בר זוזא"
+        "quote": "לדידי סגי לי בנטירא בר זוזא"
        }
       },
       {
-       "claim": "could not afford a stone fence",
+       "claim": "Rashi: I could not make a stone fence",
        "hebrew": {
         "src": "r",
         "lines": [
          36,
-         36
+         37
         ],
-        "quote": "לא היה יכולת בידי"
+        "quote": "לא היה יכולת בידי לגדור גדר של אבנים"
        }
       },
       {
-       "claim": "a thorn fence worth a zuz",
+       "claim": "a fence of thorns worth a zuz was enough",
        "hebrew": {
         "src": "r",
         "lines": [
          37,
-         37
-        ],
-        "quote": "לגדור גדר של אבנים וסגי לי בגדר"
-       }
-      },
-      {
-       "claim": "thorns worth a zuz",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         38,
          38
         ],
-        "quote": "קוצים בר זוזא"
+        "quote": "וסגי לי בגדר קוצים בר זוזא"
        }
       }
      ],
@@ -3267,7 +3283,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 17 and 18 set aside the second proof by finding a difference, which is a rejection."
+     "note": "Rejection fits because lines 17 and 18 set aside the second proof by the surrounded person's own claim."
     },
     {
      "path": "difficulty",
@@ -3275,7 +3291,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two inferences from one mishna are each answered with a distinction, so intermediate fits."
+     "note": "Intermediate fits because two proofs pull opposite ways and the learner must track two owners through both."
     },
     {
      "path": "display.hint",
@@ -3283,25 +3299,25 @@
      "value": "When one person's fences also protect his neighbor's field, does the neighbor have to share the cost?",
      "claims": [
       {
-       "claim": "the fences around a neighbor field",
+       "claim": "one person's fences around his neighbor's field",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "המקיף חבירו משלש רוחותיו"
+        "quote": "המקיף חבירו"
        }
       },
       {
-       "claim": "whether he must pay",
+       "claim": "whether the neighbor must share the cost",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         11,
-         11
+         21,
+         21
         ],
-        "quote": "מחייבין אותו"
+        "quote": "לתת את חלקו"
        }
       }
      ],
@@ -3314,14 +3330,14 @@
      "value": "Fencing around another person's field",
      "claims": [
       {
-       "claim": "fencing around another field",
+       "claim": "fencing around another person's field",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "המקיף חבירו"
+        "quote": "המקיף חבירו משלש רוחותיו וגדר"
        }
       }
      ],
@@ -3334,7 +3350,7 @@
      "value": "The Gemara quotes a mishna: if one surrounds another person on three sides and fences the first, the second and the third, the other is not made to pay. It infers that with a fourth side he is made to pay, so one who benefits without causing a loss is liable. The answer is that this case is different, because the one who fenced can say, \"You caused me extra fencing.\" The Gemara then brings Rabbi Yosei, who says that if the surrounded person himself fenced the fourth side, the whole matter is rolled onto him. It infers that if the one who surrounds did it, the surrounded person is exempt, so one who benefits without causing a loss is exempt. The answer is again that this case is different, because the surrounded person can say, \"For me, protection worth a zuz is enough.\"",
      "claims": [
       {
-       "claim": "the mishna about three sides",
+       "claim": "mishna: surrounds on three sides and fences",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3345,7 +3361,18 @@
        }
       },
       {
-       "claim": "the fourth side inference",
+       "claim": "first, second, third: not made to pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הראשונה ואת השניה ואת השלישית אין מחייבין אותו"
+       }
+      },
+      {
+       "claim": "with a fourth he pays",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3356,7 +3383,7 @@
        }
       },
       {
-       "claim": "liable without loss",
+       "claim": "so one who benefits without loss is liable",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3367,25 +3394,25 @@
        }
       },
       {
-       "claim": "extra fencing answer",
+       "claim": "different: extra fencing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שאני התם דאמר ליה את גרמת לי הקיפא יתירא"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: surrounded person fenced the fourth",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "גרמת לי הקיפא יתירא"
-       }
-      },
-      {
-       "claim": "Rabbi Yosei on the surrounded one",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "אם עמד ניקף וגדר את הרביעית"
+        "quote": "א\"ר יוסי אם עמד ניקף וגדר את הרביעית"
        }
       },
       {
@@ -3400,7 +3427,7 @@
        }
       },
       {
-       "claim": "the surrounding one means exempt",
+       "claim": "if the one who surrounds did it, exempt",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3411,14 +3438,25 @@
        }
       },
       {
-       "claim": "a zuz of protection is enough",
+       "claim": "so one who benefits without loss is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "זה נהנה וזה לא חסר פטור"
+       }
+      },
+      {
+       "claim": "different: a zuz of protection is enough",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
-         17
+         18
         ],
-        "quote": "לדידי סגי לי"
+        "quote": "דאמר ליה לדידי סגי לי בנטירא בר זוזא"
        }
       }
      ],
@@ -3431,14 +3469,14 @@
      "value": "The first answer finds a loss for the one who fenced, and the second finds a smaller need for the one who was surrounded.",
      "claims": [
       {
-       "claim": "a loss is found for the one who fenced",
+       "claim": "a loss for the one who fenced",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         13,
-         13
+         28,
+         28
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "חסר הוא בשבילו"
        }
       },
       {
@@ -3446,10 +3484,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
+         17,
          18
         ],
-        "quote": "בנטירא בר זוזא"
+        "quote": "לדידי סגי לי בנטירא"
        }
       }
      ],
@@ -3462,7 +3500,18 @@
      "value": "In each case the Gemara finds a claim that makes the case different. The one who fenced can say that he had extra fencing, and the surrounded person can say that cheap protection was enough for him.",
      "claims": [
       {
-       "claim": "the one who fenced had extra fencing",
+       "claim": "each case is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שאני התם"
+       }
+      },
+      {
+       "claim": "the fencer had extra fencing",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3478,9 +3527,9 @@
         "src": "g",
         "lines": [
          17,
-         17
+         18
         ],
-        "quote": "לדידי סגי לי"
+        "quote": "סגי לי בנטירא בר זוזא"
        }
       }
      ],
@@ -3493,25 +3542,25 @@
      "value": "From the mishna's first ruling it seems that he is liable, and from Rabbi Yosei's words it seems that he is exempt.",
      "claims": [
       {
-       "claim": "first ruling suggests liable",
+       "claim": "from the mishna's ruling he seems liable",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
+         11,
          12
         ],
-        "quote": "זה נהנה וזה לא חסר חייב"
+        "quote": "ש\"מ זה נהנה וזה לא חסר חייב"
        }
       },
       {
-       "claim": "Rabbi Yosei suggests exempt",
+       "claim": "from Rabbi Yosei's words he seems exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "הא מקיף פטור"
+        "quote": "ש\"מ זה נהנה וזה לא חסר פטור"
        }
       }
      ],
@@ -3524,25 +3573,25 @@
      "value": "Does the mishna about a surrounded field show whether one who benefits without causing a loss must pay?",
      "claims": [
       {
-       "claim": "the surrounded field mishna",
+       "claim": "the mishna about a surrounded field",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
+         8,
          9
         ],
-        "quote": "המקיף חבירו"
+        "quote": "תנן המקיף חבירו"
        }
       },
       {
-       "claim": "benefit without loss",
+       "claim": "benefit without a loss, liable?",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "זה נהנה וזה לא חסר"
+        "quote": "וזה לא חסר חייב"
        }
       }
      ],
@@ -3555,25 +3604,36 @@
      "value": "There are two owners, and the word \"he\" moves between them. Rashi calls the owner of the surrounding fields Reuven and the owner of the field in the middle Shimon.",
      "claims": [
       {
-       "claim": "Reuven has the surrounding fields",
+       "claim": "two owners, one around the other",
        "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "שהיה לו לראובן שלש שדות"
-       }
-      },
-      {
-       "claim": "Shimon is the middle field",
-       "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "אצל שדה שמעון"
+        "quote": "המקיף חבירו"
+       }
+      },
+      {
+       "claim": "Reuven owns the surrounding fields",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "לראובן שלש שדות אצל שדה שמעון"
+       }
+      },
+      {
+       "claim": "Shimon's field is in the middle",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מארבע רוחות של שמעון"
        }
       }
      ],
@@ -3586,25 +3646,25 @@
      "value": "\"You caused me extra fencing\", and \"For me, a zuz is enough.\"",
      "claims": [
       {
-       "claim": "extra fencing",
+       "claim": "\"You caused me extra fencing\"",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "הקיפא יתירא"
+        "quote": "גרמת לי הקיפא יתירא"
        }
       },
       {
-       "claim": "a zuz is enough",
+       "claim": "\"For me, a zuz is enough\"",
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
+         17,
          18
         ],
-        "quote": "בנטירא בר זוזא"
+        "quote": "לדידי סגי לי בנטירא בר זוזא"
        }
       }
      ],
@@ -3617,18 +3677,18 @@
      "value": "Neither inference settles the question. Each time the Gemara answers, \"It is different there.\"",
      "claims": [
       {
-       "claim": "first proof answered",
+       "claim": "first inference set aside",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "שאני התם דאמר"
+        "quote": "חייב שאני התם"
        }
       },
       {
-       "claim": "second proof answered",
+       "claim": "second inference set aside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3648,6 +3708,17 @@
      "value": "The Gemara sets both inferences aside: in one the person who fenced had extra fencing, and in the other the surrounded person can say that protection worth a zuz was enough for him.",
      "claims": [
       {
+       "claim": "both are set aside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שאני התם"
+       }
+      },
+      {
        "claim": "the fencer had extra fencing",
        "hebrew": {
         "src": "g",
@@ -3655,18 +3726,18 @@
          13,
          13
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "הקיפא יתירא"
        }
       },
       {
-       "claim": "a zuz of protection was enough",
+       "claim": "a zuz of protection was enough for him",
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
+         17,
          18
         ],
-        "quote": "בנטירא בר זוזא"
+        "quote": "סגי לי בנטירא בר זוזא"
        }
       }
      ],
@@ -3679,7 +3750,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway is about how each proof is distinguished in principle, which is conceptual."
+     "note": "Conceptual fits because the topic leaves two ways of setting a case apart, not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -3687,36 +3758,25 @@
      "value": "The mishna says that he is not made to pay in that case. Rashi explains that his field is still open on the fourth side.",
      "claims": [
       {
-       "claim": "not made to pay on three sides",
+       "claim": "the mishna says he is not made to pay",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
-         10
-        ],
-        "quote": "השלישית אין"
-       }
-      },
-      {
-       "claim": "made to pay only with the fourth",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
          11
         ],
-        "quote": "מחייבין אותו הא רביעית"
+        "quote": "אין מחייבין אותו"
        }
       },
       {
-       "claim": "the field is open on the fourth side",
+       "claim": "Rashi: his field is open on the fourth side",
        "hebrew": {
         "src": "r",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "שדהו פתוחה מצד"
+        "quote": "הרי שדהו פתוחה מצד רביעית"
        }
       }
      ],
@@ -3729,25 +3789,14 @@
      "value": "The surrounded person must pay a share even when he is surrounded on only three sides.",
      "claims": [
       {
-       "claim": "the three side ruling",
+       "claim": "on three sides he does not in fact pay",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
-         9
-        ],
-        "quote": "המקיף חבירו משלש רוחותיו"
-       }
-      },
-      {
-       "claim": "he is not made to pay",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
          11
         ],
-        "quote": "מחייבין אותו הא"
+        "quote": "משלש רוחותיו וגדר את הראשונה ואת השניה ואת השלישית אין מחייבין אותו"
        }
       }
      ],
@@ -3760,14 +3809,14 @@
      "value": "Because there the one who fenced can say, \"You caused me extra fencing.\"",
      "claims": [
       {
-       "claim": "you caused me extra fencing",
+       "claim": "\"You caused me extra fencing\"",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         12,
          13
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "דאמר ליה את גרמת לי הקיפא יתירא"
        }
       }
      ],
@@ -3780,14 +3829,25 @@
      "value": "Why does the mishna's fourth side not show that one who benefits without causing a loss is liable?",
      "claims": [
       {
-       "claim": "the fourth side and liability",
+       "claim": "the fourth side seemed to show liability",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         11
+         12
         ],
-        "quote": "הא רביעית מחייבין אותו"
+        "quote": "הא רביעית מחייבין אותו ש\"מ זה נהנה וזה לא חסר חייב"
+       }
+      },
+      {
+       "claim": "but it does not show it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שאני התם"
        }
       }
      ],
@@ -3800,14 +3860,14 @@
      "value": "\"You caused me extra fencing\"",
      "claims": [
       {
-       "claim": "extra fencing",
+       "claim": "\"You caused me extra fencing\"",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "את גרמת לי הקיפא יתירא"
        }
       }
      ],
@@ -3820,7 +3880,7 @@
      "value": "The surrounded person himself.",
      "claims": [
       {
-       "claim": "the surrounded one himself",
+       "claim": "the surrounded person himself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3840,7 +3900,18 @@
      "value": "In Rabbi Yosei's words, who fenced the fourth side when the whole matter is rolled onto the surrounded person?",
      "claims": [
       {
-       "claim": "Rabbi Yosei whole rolled onto him",
+       "claim": "Rabbi Yosei's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "א\"ר יוסי"
+       }
+      },
+      {
+       "claim": "the whole matter is rolled onto him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3860,7 +3931,7 @@
      "value": "The surrounded person fenced",
      "claims": [
       {
-       "claim": "the surrounded one fenced",
+       "claim": "the surrounded person fenced",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3880,7 +3951,7 @@
      "value": "It sets out the difference between benefit with a loss and benefit without a loss.",
      "claims": [
       {
-       "claim": "the shared question is benefit without a loss",
+       "claim": "benefit without a loss, the term this topic takes from there",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3891,14 +3962,14 @@
        }
       },
       {
-       "claim": "set against a case where there is extra cost",
+       "claim": "benefit where there is a loss",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         13,
-         13
+         28,
+         28
         ],
-        "quote": "גרמת לי הקיפא יתירא"
+        "quote": "חסר הוא"
        }
       }
      ],
@@ -3911,14 +3982,14 @@
      "value": "A field in the middle with another person's fenced fields on three sides, and the fourth side open",
      "claims": [
       {
-       "claim": "surrounded on three sides",
+       "claim": "a field surrounded by another's fenced fields on three sides",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         9,
+         8,
          9
         ],
-        "quote": "המקיף חבירו משלש רוחותיו"
+        "quote": "שלש שדות אצל שדה שמעון משלש רוחותיו"
        }
       },
       {
@@ -3927,9 +3998,9 @@
         "src": "r",
         "lines": [
          17,
-         17
+         18
         ],
-        "quote": "שדהו פתוחה מצד"
+        "quote": "פתוחה מצד רביעית"
        }
       }
      ],
@@ -3942,7 +4013,7 @@
      "value": "diagram",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The layout of fields and fences on lines 9 to 11 is naturally a diagram."
+     "note": "Diagram fits because the layout of fields and sides in lines 9 to 11 is spatial."
     },
     {
      "path": "visualizableElements[1].item",
@@ -3965,10 +4036,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         38,
+         37,
          38
         ],
-        "quote": "קוצים בר זוזא"
+        "quote": "בגדר קוצים בר זוזא"
        }
       }
      ],
@@ -3981,7 +4052,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rashi sets a stone fence against a thorn fence, so it is a contrast."
+     "note": "Contrast fits because Rashi 36 to 38 sets the costly stone fence against the cheap thorn one."
     }
    ]
   },
@@ -3991,88 +4062,88 @@
     "startVilnaLine": 18,
     "endVilnaLine": 28
    },
-   "dafEndState": "MID_SENTENCE",
+   "dafEndState": "COMPLETE",
    "continuity": null,
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read each authored field against lines in the topic; no old error remains."
+     "note": "Lines 18 to 28: the fallen house and Rabbi Yehuda, each with inference and answer: read each authored field against these lines and found no leftover mistake."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked every speaker field against the named speakers on the lines and Rashi."
+     "note": "Speakers checked: Rabbi Yehuda on line 24, the first opinion cited before him, the Gemara for the rest."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers across steps, whats, learning and quiz fields."
+     "note": "Compared step speakers with the overview, blocker and quiz of topic 3; the same people are named throughout."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, resolution, anchor and aha with the steps."
+     "note": "Looked at insight, core move, anchor and takeaway of topic 3; none carries a conclusion the lines lack."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway; none claims the question is settled beyond the lines."
+     "note": "On closure, the resolution says neither inference settles it."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The cut-off Rabbah statement is not completed in any field beyond the page Rashi."
+     "note": "Nothing from 21a appears; the topic is finished on line 28."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each sentence against Gemara and Rashi of this amud, with 20a only for the background item."
+     "note": "Every claim of topic 3 was tied to a quote from its lines or the Rashi under them."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read both quiz questions and answers against their lines."
+     "note": "Quiz answers rest on the bound house on line 24 and the blackening on line 28."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "No bottom line is authored for this topic."
+     "note": "The final ruling of topic 3 is empty, which fits since the resolution says neither inference settles it."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the whats and daf summary against the lines."
+     "note": "The page summary's sentences on this topic agree with it. Lines 18 to 28: the fallen house and Rabbi Yehuda, each with inference and answer."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read every learning field against the steps."
+     "note": "Question, tension, blocker and resolution of topic 3 were read against the Hebrew; the resolution says neither inference settles it."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read misconception and correction against the lines."
+     "note": "The misconception text concerns that Rabbi Yehuda settles the matter; line 27 answers it."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Read the related topic reason against that topic."
+     "note": "The reason points to the surrounded field in topic 2, lines 9 to 18."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read the visual items against the lines and Rashi."
+     "note": "The visual items are the rebuilt house on lines 20 and 21, and the blackened walls on line 28."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared every source line link with the words on that line."
+     "note": "Opened every step and quiz link of topic 3; each note's words stand on the line it gives."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source lines fall inside the topic range."
+     "note": "All links of topic 3 lie within lines 18 to 28."
     }
    ],
    "entries": [
@@ -4082,7 +4153,7 @@
      "value": "The house and the upper story",
      "claims": [
       {
-       "claim": "house and upper story",
+       "claim": "the house and the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4102,7 +4173,7 @@
      "value": "The house and the upper story",
      "claims": [
       {
-       "claim": "house and upper story",
+       "claim": "the house and the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4162,7 +4233,7 @@
      "value": "Mishna",
      "claims": [
       {
-       "claim": "a mishna case is brought",
+       "claim": "a taught source is cited, with a first tanna in it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4173,14 +4244,14 @@
        }
       },
       {
-       "claim": "house of one and upper story of another",
+       "claim": "Rashi speaks of its first tanna",
        "hebrew": {
         "src": "r",
         "lines": [
-         39,
-         39
+         49,
+         49
         ],
-        "quote": "בית של זה והעלייה"
+        "quote": "אתנא קמא פליג"
        }
       }
      ],
@@ -4193,25 +4264,25 @@
      "value": "A house and an upper story belonging to two people fell. The owner of the upper story told the owner of the house to build, and he does not want to. The owner of the upper story builds the house and lives in it until the owner of the house gives him his expenses.",
      "claims": [
       {
-       "claim": "two owners and it fell",
+       "claim": "a house and upper story of two people fell",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "שנים שנפלו"
+        "quote": "הבית והעלייה של שנים שנפלו"
        }
       },
       {
-       "claim": "upper owner tells house owner to build",
+       "claim": "he told the owner of the house to build",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         19
+         20
         ],
-        "quote": "אמר בעל העלייה לבעל הבית"
+        "quote": "אמר בעל העלייה לבעל הבית לבנות"
        }
       },
       {
@@ -4226,25 +4297,25 @@
        }
       },
       {
-       "claim": "upper owner builds",
+       "claim": "he builds the house and lives in it",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         20
+         21
         ],
-        "quote": "הרי בעל העלייה בונה"
+        "quote": "הרי בעל העלייה בונה בית ויושב בה"
        }
       },
       {
-       "claim": "lives in it until paid his expenses",
+       "claim": "until he gives him his expenses",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "ויושב בה עד שיתן לו יציאותיו"
+        "quote": "עד שיתן לו יציאותיו"
        }
       }
      ],
@@ -4257,7 +4328,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 18 to 21 cite a mishna case, so it is a quotation."
+     "note": "Quotation fits because lines 18 to 21 cite a taught case in full after \"come and hear\"."
     },
     {
      "path": "argumentFlow[s03-step-02].label",
@@ -4269,10 +4340,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "הא שכרו לא"
+        "quote": "יציאותיו הוא דמחייב ליה בעל הבית הא שכרו לא"
        }
       }
      ],
@@ -4285,7 +4356,7 @@
      "value": "But his rent, no",
      "claims": [
       {
-       "claim": "but his rent no",
+       "claim": "but his rent, no",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4305,7 +4376,7 @@
      "value": "Benefits without a loss: exempt",
      "claims": [
       {
-       "claim": "benefit without loss is exempt",
+       "claim": "benefits without a loss: exempt",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4325,14 +4396,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara infers",
+       "claim": "the Gemara draws the conclusion",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
-         22
+         23,
+         23
         ],
-        "quote": "הוא דמחייב ליה בעל הבית"
+        "quote": "ש\"מ זה נהנה"
        }
       }
      ],
@@ -4345,18 +4416,18 @@
      "value": "The mishna makes the owner of the house pay him his expenses, but rent for living there is not charged. Conclude from this that when this one benefits and that one does not lose, he is exempt. Rashi explains that no rent is taken off his expenses, that he would have had to rent another place, and that the owner of the house did not want to build it anyway.",
      "claims": [
       {
-       "claim": "expenses owed",
+       "claim": "the owner of the house owes expenses",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "הוא דמחייב ליה בעל הבית"
+        "quote": "יציאותיו הוא דמחייב ליה בעל הבית"
        }
       },
       {
-       "claim": "rent not charged",
+       "claim": "rent is not charged",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4367,25 +4438,25 @@
        }
       },
       {
-       "claim": "benefit without loss is exempt",
+       "claim": "conclude: exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          23
         ],
-        "quote": "זה נהנה וזה לא חסר פטור"
+        "quote": "ש\"מ זה נהנה וזה לא חסר פטור"
        }
       },
       {
-       "claim": "no rent is taken off his expenses",
+       "claim": "Rashi: no rent is taken off",
        "hebrew": {
         "src": "r",
         "lines": [
          42,
          42
         ],
-        "quote": "יציאותיו ואינו מנכה לו שכר"
+        "quote": "ואינו מנכה לו שכר"
        }
       },
       {
@@ -4400,14 +4471,14 @@
        }
       },
       {
-       "claim": "the house owner did not want to build anyway",
+       "claim": "the owner did not want to build it anyway",
        "hebrew": {
         "src": "r",
         "lines": [
          45,
          45
         ],
-        "quote": "לא בעי איהו למבנייה"
+        "quote": "דבלאו הכי לא בעי איהו למבנייה"
        }
       }
      ],
@@ -4420,7 +4491,7 @@
      "value": "inference",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 21 to 23 derive a rule from what the mishna omits, which is an inference."
+     "note": "Inference fits because lines 21 to 23 deduce from the mention of expenses alone that rent is not owed."
     },
     {
      "path": "argumentFlow[s03-step-03].label",
@@ -4428,14 +4499,14 @@
      "value": "The house is bound to the upper story",
      "claims": [
       {
-       "claim": "the house is bound",
+       "claim": "the house is bound to the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "לעלייה משתעבד"
+        "quote": "דביתא לעלייה משתעבד"
        }
       }
      ],
@@ -4468,7 +4539,7 @@
      "value": "The house is bound to the upper story",
      "claims": [
       {
-       "claim": "house bound to upper story",
+       "claim": "the house is bound to the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4488,7 +4559,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara answers",
+       "claim": "the Gemara answers its own proof",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4508,18 +4579,18 @@
      "value": "It is different there, because the house is bound to the upper story. Rashi explains that the house must bear the upper story, and so this man is within his rights to live in it.",
      "claims": [
       {
-       "claim": "different because the house is bound",
+       "claim": "different, the house is bound to the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
-         24,
+         23,
          24
         ],
-        "quote": "דביתא לעלייה משתעבד"
+        "quote": "שאני התם דביתא לעלייה משתעבד"
        }
       },
       {
-       "claim": "the house must bear the upper story",
+       "claim": "Rashi: the house must bear the upper story",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4530,14 +4601,14 @@
        }
       },
       {
-       "claim": "he is within his rights to live there",
+       "claim": "so he is within his rights to live in it",
        "hebrew": {
         "src": "r",
         "lines": [
-         48,
+         47,
          48
         ],
-        "quote": "הדין עם זה לדור בו"
+        "quote": "הלכך הדין עם זה לדור בו"
        }
       }
      ],
@@ -4550,7 +4621,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 23 and 24 set aside the proof by a distinction, which is a rejection."
+     "note": "Rejection fits because lines 23 and 24 set the proof aside by a claim special to this building."
     },
     {
      "path": "argumentFlow[s03-step-04].label",
@@ -4558,7 +4629,7 @@
      "value": "He must pay rent",
      "claims": [
       {
-       "claim": "must pay rent",
+       "claim": "he must pay rent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4578,7 +4649,7 @@
      "value": "Lives in another person's courtyard",
      "claims": [
       {
-       "claim": "lives in another courtyard",
+       "claim": "lives in another person's courtyard",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4618,25 +4689,14 @@
      "value": "Rabbi Yehuda",
      "claims": [
       {
-       "claim": "Rabbi Yehuda says",
+       "claim": "Rabbi Yehuda is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
-        ],
-        "quote": "ת\"ש רבי יהודה"
-       }
-      },
-      {
-       "claim": "he says",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
          25
         ],
-        "quote": "אומר אף זה"
+        "quote": "רבי יהודה אומר"
        }
       }
      ],
@@ -4649,29 +4709,29 @@
      "value": "This one too, who lives in another person's courtyard without his knowledge, must pay him rent. Rashi explains that he disagrees with the first opinion: the owner of the upper story must pay rent to the owner of the house.",
      "claims": [
       {
-       "claim": "one who lives in another courtyard without knowledge",
+       "claim": "this one too, in another's courtyard without his knowledge",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
-         25
+         26
         ],
-        "quote": "אף זה הדר בחצר חבירו שלא"
+        "quote": "אף זה הדר בחצר חבירו שלא מדעתו"
        }
       },
       {
-       "claim": "must pay rent",
+       "claim": "must pay him rent",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מדעתו צריך להעלות לו שכר"
+        "quote": "צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "disagrees with the first tanna",
+       "claim": "Rashi: he disagrees with the first opinion",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4682,14 +4742,14 @@
        }
       },
       {
-       "claim": "upper owner must pay rent to house owner",
+       "claim": "the upper story owner pays rent to the house owner",
        "hebrew": {
         "src": "r",
         "lines": [
-         50,
-         50
+         49,
+         51
         ],
-        "quote": "העלייה צריך להעלות שכר לבעל"
+        "quote": "דבעל העלייה צריך להעלות שכר לבעל הבית"
        }
       }
      ],
@@ -4702,7 +4762,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 24 to 26 cite Rabbi Yehuda in his own words, so it is a quotation."
+     "note": "Quotation fits because lines 24 to 26 cite the words of Rabbi Yehuda as a new source."
     },
     {
      "path": "argumentFlow[s03-step-05].label",
@@ -4710,14 +4770,14 @@
      "value": "Is one who benefits liable?",
      "claims": [
       {
-       "claim": "is one who benefits liable",
+       "claim": "is he liable",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         26
+         27
         ],
-        "quote": "ש\"מ זה נהנה"
+        "quote": "זה נהנה וזה לא חסר חייב"
        }
       }
      ],
@@ -4750,7 +4810,7 @@
      "value": "Without a loss: liable",
      "claims": [
       {
-       "claim": "without loss liable",
+       "claim": "without a loss: liable",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4770,7 +4830,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara concludes",
+       "claim": "the Gemara draws the conclusion",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4790,25 +4850,14 @@
      "value": "Conclude from this that when this one benefits and that one does not lose, he is liable.",
      "claims": [
       {
-       "claim": "one benefits",
+       "claim": "conclude: benefits without a loss, liable",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         26
-        ],
-        "quote": "ש\"מ זה נהנה"
-       }
-      },
-      {
-       "claim": "other does not lose so liable",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         27,
          27
         ],
-        "quote": "וזה לא חסר חייב"
+        "quote": "ש\"מ זה נהנה וזה לא חסר חייב"
        }
       }
      ],
@@ -4821,7 +4870,7 @@
      "value": "inference",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 26 and 27 draw a rule from Rabbi Yehuda, which is an inference."
+     "note": "Inference fits because lines 26 and 27 draw a general rule out of what Rabbi Yehuda requires."
     },
     {
      "path": "argumentFlow[s03-step-06].label",
@@ -4829,7 +4878,7 @@
      "value": "The walls are blackened",
      "claims": [
       {
-       "claim": "blackened walls",
+       "claim": "the walls are blackened",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4869,7 +4918,7 @@
      "value": "The blackening of the walls",
      "claims": [
       {
-       "claim": "blackening of the walls",
+       "claim": "the blackening of the walls",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4889,7 +4938,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara answers",
+       "claim": "the Gemara answers its own proof",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4909,47 +4958,47 @@
      "value": "It is different there, because of the blackening of the walls. Rashi explains that he blackens the walls of the other, who therefore does lose; but with an old house it is not so.",
      "claims": [
       {
-       "claim": "different because of blackening",
+       "claim": "different because of the blackening of the walls",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "שחרוריתא דאשייתא"
+        "quote": "שאני התם משום שחרוריתא דאשייתא"
        }
       },
       {
-       "claim": "he blackens the walls so he loses",
+       "claim": "Rashi: he blackens the walls",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "שמשחיר לו הכתלים"
+       }
+      },
+      {
+       "claim": "so the other does lose",
        "hebrew": {
         "src": "r",
         "lines": [
          52,
          52
         ],
-        "quote": "לו הכתלים הלכך חסר הוא"
+        "quote": "הלכך חסר הוא"
        }
       },
       {
-       "claim": "old house is different",
+       "claim": "not so with an old house",
        "hebrew": {
         "src": "r",
         "lines": [
          52,
-         52
-        ],
-        "quote": "אבל בית"
-       }
-      },
-      {
-       "claim": "not so in an old house",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         53,
          53
         ],
-        "quote": "ישן לא"
+        "quote": "אבל בית ישן לא"
        }
       }
      ],
@@ -4962,7 +5011,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 27 and 28 set aside the proof by finding a loss, which is a rejection."
+     "note": "Rejection fits because lines 27 and 28 set the proof aside by naming a loss to the owner."
     },
     {
      "path": "difficulty",
@@ -4970,7 +5019,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two sources are each inferred from and answered, so intermediate fits."
+     "note": "Intermediate fits because two opposite proofs are each raised and set aside, with expenses and rent owed by different men."
     },
     {
      "path": "display.hint",
@@ -4978,18 +5027,18 @@
      "value": "If you rebuild another person's house and live in it until he pays you back, do you owe him rent?",
      "claims": [
       {
-       "claim": "rebuilding and living in it until paid",
+       "claim": "rebuild the house and live in it until paid",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "ויושב בה עד שיתן לו יציאותיו"
+        "quote": "בונה בית ויושב בה עד שיתן לו יציאותיו"
        }
       },
       {
-       "claim": "whether rent is owed",
+       "claim": "is rent owed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5009,25 +5058,14 @@
      "value": "A house and an upper story that fell",
      "claims": [
       {
-       "claim": "house and upper story fell",
+       "claim": "a house and an upper story that fell",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "הבית והעלייה"
-       }
-      },
-      {
-       "claim": "that fell",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "שנים שנפלו"
+        "quote": "הבית והעלייה של שנים שנפלו"
        }
       }
      ],
@@ -5040,18 +5078,18 @@
      "value": "The Gemara quotes a mishna about a house and an upper story that belonged to two people and fell. If the owner of the house does not want to build, the owner of the upper story builds the house and lives in it until he is given his expenses. The Gemara infers that he is owed his expenses and that no rent is taken from him, so one who benefits without causing a loss is exempt. It answers that this case is different, because the house is bound to the upper story. The Gemara then brings Rabbi Yehuda: this one too, who lives in another person's courtyard without his knowledge, must pay him rent. That seems to show that he is liable, and the answer is that this case is different because of the blackening of the walls.",
      "claims": [
       {
-       "claim": "two owners and it fell",
+       "claim": "house and upper story of two, fell",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "שנים שנפלו"
+        "quote": "הבית והעלייה של שנים שנפלו"
        }
       },
       {
-       "claim": "house owner does not want to build",
+       "claim": "the house owner does not want to",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5062,29 +5100,29 @@
        }
       },
       {
-       "claim": "upper owner builds and lives there until paid",
+       "claim": "the other builds and lives in it until paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בעל העלייה בונה בית ויושב בה עד שיתן לו יציאותיו"
+       }
+      },
+      {
+       "claim": "expenses are owed, rent not",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
-         21
-        ],
-        "quote": "ויושב בה עד שיתן לו יציאותיו"
-       }
-      },
-      {
-       "claim": "no rent taken",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
          22
         ],
-        "quote": "הא שכרו לא"
+        "quote": "יציאותיו הוא דמחייב ליה בעל הבית הא שכרו לא"
        }
       },
       {
-       "claim": "exempt",
+       "claim": "so exempt",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5095,47 +5133,47 @@
        }
       },
       {
-       "claim": "house bound to upper story",
+       "claim": "different, the house is bound",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "שאני התם דביתא לעלייה משתעבד"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: this one too must pay rent",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
+         26
         ],
-        "quote": "דביתא לעלייה משתעבד"
+        "quote": "רבי יהודה אומר אף זה הדר בחצר חבירו שלא מדעתו צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "Rabbi Yehuda on living in another courtyard",
+       "claim": "seems to show liable",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
-         25
+         26,
+         27
         ],
-        "quote": "אף זה הדר בחצר חבירו"
+        "quote": "זה נהנה וזה לא חסר חייב"
        }
       },
       {
-       "claim": "liable",
+       "claim": "different, blackened walls",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
-         27
-        ],
-        "quote": "וזה לא חסר חייב"
-       }
-      },
-      {
-       "claim": "blackening of walls",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
          28
         ],
-        "quote": "שחרוריתא דאשייתא"
+        "quote": "שאני התם משום שחרוריתא דאשייתא"
        }
       }
      ],
@@ -5148,7 +5186,18 @@
      "value": "The inference that he is exempt rests on what the mishna leaves out: it mentions his expenses and does not mention rent.",
      "claims": [
       {
-       "claim": "expenses mentioned",
+       "claim": "the inference is exemption",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לא חסר פטור"
+       }
+      },
+      {
+       "claim": "expenses are mentioned",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5159,7 +5208,7 @@
        }
       },
       {
-       "claim": "rent not mentioned, so exempt",
+       "claim": "rent is read out of its absence",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5179,7 +5228,7 @@
      "value": "The Gemara finds something special in each case. The house is bound to the upper story, and living in the house blackens its walls.",
      "claims": [
       {
-       "claim": "house bound to upper story",
+       "claim": "the house is bound to the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5190,14 +5239,14 @@
        }
       },
       {
-       "claim": "blackening of walls",
+       "claim": "living there blackens the walls",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         28,
-         28
+         51,
+         52
         ],
-        "quote": "שחרוריתא דאשייתא"
+        "quote": "שמשחיר לו הכתלים"
        }
       }
      ],
@@ -5210,7 +5259,7 @@
      "value": "The first view lets the owner of the upper story live in the house until he is given his expenses, with no word about rent. Rabbi Yehuda requires rent.",
      "claims": [
       {
-       "claim": "lives until paid with no rent",
+       "claim": "first view: he lives there until he gets his expenses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5223,12 +5272,12 @@
       {
        "claim": "Rabbi Yehuda requires rent",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         26,
-         26
+         48,
+         50
         ],
-        "quote": "צריך להעלות לו שכר"
+        "quote": "רבי יהודה אומר כו'. אתנא קמא פליג דבעל העלייה צריך להעלות שכר"
        }
       }
      ],
@@ -5241,23 +5290,34 @@
      "value": "Do these two views about living in a rebuilt house show whether one who benefits without causing a loss must pay?",
      "claims": [
       {
-       "claim": "the house case",
+       "claim": "two views, the second against the first",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         18,
-         18
+         49,
+         49
         ],
-        "quote": "הבית והעלייה"
+        "quote": "אתנא קמא פליג"
        }
       },
       {
-       "claim": "benefit without loss",
+       "claim": "living in the rebuilt house",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
-         23
+         20,
+         21
+        ],
+        "quote": "בונה בית ויושב בה"
+       }
+      },
+      {
+       "claim": "must one who causes no loss pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
         ],
         "quote": "זה נהנה וזה לא חסר"
        }
@@ -5272,25 +5332,36 @@
      "value": "The owner of the house owes the expenses, but the rent would be owed by the other man, the one who lives there. Rashi explains that he is given all his expenses, with no rent taken off.",
      "claims": [
       {
-       "claim": "house owner owes expenses",
+       "claim": "the house owner owes expenses",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          22
         ],
-        "quote": "הוא דמחייב ליה בעל הבית"
+        "quote": "דמחייב ליה בעל הבית"
        }
       },
       {
-       "claim": "he gets all expenses with no rent off",
+       "claim": "rent would be owed by the upper story owner",
        "hebrew": {
         "src": "r",
         "lines": [
-         42,
+         49,
+         50
+        ],
+        "quote": "דבעל העלייה צריך להעלות שכר"
+       }
+      },
+      {
+       "claim": "Rashi: all expenses, no rent taken off",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
          42
         ],
-        "quote": "כל יציאותיו ואינו מנכה לו שכר"
+        "quote": "מדיהיב ליה כל יציאותיו ואינו מנכה לו שכר"
        }
       }
      ],
@@ -5303,18 +5374,18 @@
      "value": "Expenses, yes; rent, no; and black walls.",
      "claims": [
       {
-       "claim": "expenses yes",
+       "claim": "expenses, yes",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
-         21
+         22
         ],
-        "quote": "שיתן לו יציאותיו"
+        "quote": "יציאותיו הוא דמחייב ליה"
        }
       },
       {
-       "claim": "rent no on the first view",
+       "claim": "rent, no",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5337,7 +5408,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "The words rent no hold for the first view only; Rabbi Yehuda on line 26 requires rent. Read as a mnemonic, not recorded as a defect."
+     "note": ""
     },
     {
      "path": "learning.resolution",
@@ -5345,7 +5416,7 @@
      "value": "Neither inference settles the question. Each time the Gemara answers, \"It is different there.\"",
      "claims": [
       {
-       "claim": "first proof answered",
+       "claim": "first inference set aside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5356,7 +5427,7 @@
        }
       },
       {
-       "claim": "second proof answered",
+       "claim": "second inference set aside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5376,25 +5447,25 @@
      "value": "The Gemara sets both inferences aside: in one the house is bound to the upper story, and in the other the walls are blackened.",
      "claims": [
       {
-       "claim": "house bound to upper story",
+       "claim": "in one the house is bound",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "דביתא לעלייה משתעבד"
+        "quote": "לעלייה משתעבד"
        }
       },
       {
-       "claim": "walls blackened",
+       "claim": "in the other the walls are blackened",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "שחרוריתא דאשייתא"
+        "quote": "משום שחרוריתא דאשייתא"
        }
       }
      ],
@@ -5407,7 +5478,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway states the two distinctions of principle, which is conceptual."
+     "note": "Conceptual fits because what remains of lines 18 to 28 is how each case differs, with no ruling drawn."
     },
     {
      "path": "misconceptions[0].correction",
@@ -5415,25 +5486,25 @@
      "value": "The Gemara answers that his case is different, because there the walls are blackened.",
      "claims": [
       {
-       "claim": "the Gemara says it is different",
+       "claim": "the case is different",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "חייב שאני התם"
+        "quote": "שאני התם"
        }
       },
       {
-       "claim": "because of blackened walls",
+       "claim": "there the walls are blackened",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "שחרוריתא דאשייתא"
+        "quote": "משום שחרוריתא דאשייתא"
        }
       }
      ],
@@ -5446,25 +5517,14 @@
      "value": "Rabbi Yehuda's words settle that one who benefits without causing a loss must pay.",
      "claims": [
       {
-       "claim": "Rabbi Yehuda requires rent",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "צריך להעלות לו שכר"
-       }
-      },
-      {
-       "claim": "but the proof is rejected",
+       "claim": "the inference from Rabbi Yehuda does not stand",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "שאני התם"
+        "quote": "חייב שאני התם"
        }
       }
      ],
@@ -5477,14 +5537,14 @@
      "value": "Because there the house is bound to the upper story.",
      "claims": [
       {
-       "claim": "house bound to upper story",
+       "claim": "the house is bound to the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
-         24,
+         23,
          24
         ],
-        "quote": "דביתא לעלייה משתעבד"
+        "quote": "שאני התם דביתא לעלייה משתעבד"
        }
       }
      ],
@@ -5497,14 +5557,25 @@
      "value": "Why does the mishna about the house not show that one who benefits without causing a loss is exempt?",
      "claims": [
       {
-       "claim": "proof of exemption from the mishna",
+       "claim": "it seemed to show exemption",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          23
         ],
-        "quote": "זה נהנה וזה לא חסר פטור"
+        "quote": "ש\"מ זה נהנה וזה לא חסר פטור"
+       }
+      },
+      {
+       "claim": "it does not show it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "שאני התם"
        }
       }
      ],
@@ -5517,7 +5588,7 @@
      "value": "The house is bound to the upper story",
      "claims": [
       {
-       "claim": "house bound to upper story",
+       "claim": "the house is bound to the upper story",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5537,7 +5608,7 @@
      "value": "The blackening of the walls.",
      "claims": [
       {
-       "claim": "blackening of walls",
+       "claim": "the blackening of the walls",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5557,14 +5628,14 @@
      "value": "What loss does the Gemara find in the case of Rabbi Yehuda?",
      "claims": [
       {
-       "claim": "loss found for Rabbi Yehuda case",
+       "claim": "a loss in Rabbi Yehuda's case",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         27,
-         27
+         51,
+         52
         ],
-        "quote": "שאני התם משום"
+        "quote": "שמשחיר לו הכתלים הלכך חסר הוא"
        }
       }
      ],
@@ -5577,7 +5648,7 @@
      "value": "The blackening of the walls",
      "claims": [
       {
-       "claim": "blackening of walls",
+       "claim": "the blackening of the walls",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5597,7 +5668,7 @@
      "value": "It tests the same question with the case of a surrounded field.",
      "claims": [
       {
-       "claim": "the same question of benefit without a loss is tested here",
+       "claim": "the same question, benefit without a loss, is tested here",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5605,17 +5676,6 @@
          23
         ],
         "quote": "זה נהנה וזה לא חסר"
-       }
-      },
-      {
-       "claim": "this section starts right after the field case answer",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         18
-        ],
-        "quote": "בנטירא בר זוזא ת\"ש"
        }
       }
      ],
@@ -5628,18 +5688,18 @@
      "value": "A rebuilt house with the owner of the upper story living in it while he waits for his expenses",
      "claims": [
       {
-       "claim": "upper owner builds and lives in the house",
+       "claim": "he rebuilt the house and lives in it",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בית ויושב בה"
+        "quote": "בעל העלייה בונה בית ויושב בה"
        }
       },
       {
-       "claim": "waiting for expenses",
+       "claim": "waiting for his expenses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5659,7 +5719,7 @@
      "value": "building",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The picture is a rebuilt house, so a building type fits."
+     "note": "Building fits because the item drawn is the two-level house of lines 18 to 21."
     },
     {
      "path": "visualizableElements[1].item",
@@ -5676,6 +5736,17 @@
         ],
         "quote": "שחרוריתא דאשייתא"
        }
+      },
+      {
+       "claim": "through someone living there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "שמשחיר לו הכתלים"
+       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -5687,7 +5758,7 @@
      "value": "object",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Blackened walls are a physical thing to picture, so object fits."
+     "note": "Object fits because the item is a physical thing, the walls named on line 28."
     }
    ]
   },
@@ -5703,82 +5774,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read each authored field against lines in the topic; no old error remains."
+     "note": "Lines 28 to 48: the two scholars asked, the two reports, the beam, the silence, Rabbah: read each authored field against these lines and found no leftover mistake."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked every speaker field against the named speakers on the lines and Rashi."
+     "note": "Speakers checked: Rabbi Ami, Rabbi Chiyya bar Abba, Rav Kahana, Rabbi Abbahu, Rav Pappa, Shmuel and Rabbah as lines 28 to 47 name them."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers across steps, whats, learning and quiz fields."
+     "note": "Compared step speakers with the overview, blocker and quiz of topic 4; the same people are named throughout."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, resolution, anchor and aha with the steps."
+     "note": "Looked at insight, core move, anchor and takeaway of topic 4; none carries a conclusion the lines lack."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway; none claims the question is settled beyond the lines."
+     "note": "On closure, the resolution gives Rav Pappa's account and says Rabbah's statement is cut off."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The cut-off Rabbah statement is not completed in any field beyond the page Rashi."
+     "note": "The last step stops where line 47 stops; its further explanation is Rashi 65 on this page."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each sentence against Gemara and Rashi of this amud, with 20a only for the background item."
+     "note": "Every claim of topic 4 was tied to a quote from its lines or the Rashi under them."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read both quiz questions and answers against their lines."
+     "note": "Quiz answers rest on Shmuel's name on line 43 and the lack of attention on line 46."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "No bottom line is authored for this topic."
+     "note": "The final ruling of topic 4 is empty, which fits since the resolution gives Rav Pappa's account and says Rabbah's statement is cut off."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the whats and daf summary against the lines."
+     "note": "The page summary's sentences on this topic agree with it. Lines 28 to 48: the two scholars asked, the two reports, the beam, the silence, Rabbah."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read every learning field against the steps."
+     "note": "Question, tension, blocker and resolution of topic 4 were read against the Hebrew; the resolution gives Rav Pappa's account and says Rabbah's statement is cut off."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read misconception and correction against the lines."
+     "note": "The misconception text concerns an outright report, and misuse on building in; lines 36 and 40 deny them."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Read the related topic reason against that topic."
+     "note": "The reason points to Rabbi Yehuda in topic 3, lines 24 to 26."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read the visual items against the lines and Rashi."
+     "note": "The visual items are the beam over the skylight on lines 38 to 42, and the silence on line 45."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared every source line link with the words on that line."
+     "note": "Opened every step and quiz link of topic 4; each note's words stand on the line it gives."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source lines fall inside the topic range."
+     "note": "All links of topic 4 lie within lines 28 to 48."
     }
    ],
    "entries": [
@@ -5788,25 +5859,14 @@
      "value": "Rabbi Ami's reply",
      "claims": [
       {
-       "claim": "sent to Rabbi Ami",
+       "claim": "Rabbi Ami replied",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
-        ],
-        "quote": "שלחוה בי רבי אמי"
-       }
-      },
-      {
-       "claim": "his reply",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
          29
         ],
-        "quote": "אמר וכי מה עשה לו"
+        "quote": "רבי אמי אמר"
        }
       }
      ],
@@ -5839,7 +5899,7 @@
      "value": "What loss did he cause him?",
      "claims": [
       {
-       "claim": "what loss did he cause",
+       "claim": "what loss did he cause him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5859,14 +5919,14 @@
      "value": "Rabbi Ami",
      "claims": [
       {
-       "claim": "Rabbi Ami",
+       "claim": "Rabbi Ami is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
+         29
         ],
-        "quote": "בי רבי אמי"
+        "quote": "רבי אמי אמר"
        }
       }
      ],
@@ -5876,10 +5936,10 @@
     {
      "path": "argumentFlow[s04-step-01].text",
      "class": "SEMANTIC",
-     "value": "They sent it to Rabbi Ami's study hall. He said, \"And what did he do to him, what loss did he cause him, and what harm did he do him?\" Rashi explains that the man stayed in a house that is not up for rent.",
+     "value": "They sent the question to Rabbi Ami's study hall: if one lives in another person's courtyard without his knowledge, must he pay him rent? Rashi explains that this is the question from above, when this one benefits and that one does not lose. He said, \"And what did he do to him, what loss did he cause him, and what harm did he do him?\" Rashi explains that the man stayed in a house that is not up for rent.",
      "claims": [
       {
-       "claim": "sent to Rabbi Ami academy",
+       "claim": "sent to Rabbi Ami's study hall",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5890,7 +5950,29 @@
        }
       },
       {
-       "claim": "what did he do, lose, harm",
+       "claim": "the question: courtyard without knowledge, must he pay rent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         45
+        ],
+        "quote": "הדר בחצר חבירו שלא מדעתו צריך להעלות לו שכר"
+       }
+      },
+      {
+       "claim": "Rashi: the question from above",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         55
+        ],
+        "quote": "להא בעיא דלעיל זה נהנה וזה לא חסר מהו"
+       }
+      },
+      {
+       "claim": "\"what did he do, what loss, what harm\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5901,25 +5983,14 @@
        }
       },
       {
-       "claim": "he stayed in a house",
+       "claim": "Rashi: a house not up for rent",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
-         55
-        ],
-        "quote": "זה עמד בבית"
-       }
-      },
-      {
-       "claim": "not up for rent",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         56,
          56
         ],
-        "quote": "דלא קיימא לאגרא"
+        "quote": "זה עמד בבית דלא קיימא לאגרא"
        }
       }
      ],
@@ -5932,7 +6003,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 29 is Rabbi Ami asking what loss was caused, which is framed as a question."
+     "note": "Question fits because Rabbi Ami's whole reply on line 29 is worded as three questions."
     },
     {
      "path": "argumentFlow[s04-step-02].label",
@@ -5940,7 +6011,7 @@
      "value": "No answer yet",
      "claims": [
       {
-       "claim": "let us think it over",
+       "claim": "no answer yet, he will think",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5960,7 +6031,7 @@
      "value": "\"Let us think it over\"",
      "claims": [
       {
-       "claim": "let us think it over",
+       "claim": "\"Let us think it over\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5980,7 +6051,7 @@
      "value": "\"They keep on sending me all this\"",
      "claims": [
       {
-       "claim": "they keep sending me all this",
+       "claim": "\"They keep on sending me all this\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6000,14 +6071,14 @@
      "value": "Would I not have sent it?",
      "claims": [
       {
-       "claim": "would I not have sent",
+       "claim": "would I not have sent it",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
          33
         ],
-        "quote": "טעמא לא שלחנא להו"
+        "quote": "לא שלחנא להו"
        }
       }
      ],
@@ -6020,7 +6091,7 @@
      "value": "Rabbi Chiyya bar Abba",
      "claims": [
       {
-       "claim": "Rabbi Chiyya bar Abba",
+       "claim": "Rabbi Chiyya bar Abba is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6040,7 +6111,7 @@
      "value": "He said, \"Let us think it over.\" They sent it to him again, and he said, \"They keep on sending me all this! If I had found a reason for it, would I not have sent it to them?\"",
      "claims": [
       {
-       "claim": "let us think it over",
+       "claim": "\"Let us think it over\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6055,14 +6126,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         31,
+         30,
          31
         ],
-        "quote": "שלחוה קמיה דרבי חייא בר אבא"
+        "quote": "הדר שלחוה קמיה"
        }
       },
       {
-       "claim": "they keep sending all this",
+       "claim": "\"They keep on sending me all this\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6073,25 +6144,14 @@
        }
       },
       {
-       "claim": "if I had found a reason",
+       "claim": "had I found a reason, would I not have sent it",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         32
-        ],
-        "quote": "אילו אשכחי בה"
-       }
-      },
-      {
-       "claim": "would I not have sent it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
          33
         ],
-        "quote": "טעמא לא שלחנא להו"
+        "quote": "אילו אשכחי בה טעמא לא שלחנא להו"
        }
       }
      ],
@@ -6104,7 +6164,7 @@
      "value": "narrative",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 30 to 33 tell how no answer came, which is narrative."
+     "note": "Narrative fits because lines 30 to 33 tell how the question was sent twice and what he said each time."
     },
     {
      "path": "argumentFlow[s04-step-03].label",
@@ -6112,25 +6172,25 @@
      "value": "Two reports from Rabbi Yochanan",
      "claims": [
       {
-       "claim": "two reports from Rabbi Yochanan",
+       "claim": "two reports",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אתמר רב כהנא א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "the second report",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
-         34
-        ],
-        "quote": "א\"ר יוחנן אינו צריך"
-       }
-      },
-      {
-       "claim": "second report",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         35,
          35
         ],
-        "quote": "אבהו אמר רבי יוחנן"
+        "quote": "רבי אבהו אמר רבי יוחנן"
        }
       }
      ],
@@ -6143,7 +6203,7 @@
      "value": "He need not pay him rent",
      "claims": [
       {
-       "claim": "need not pay",
+       "claim": "he need not pay him rent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6163,7 +6223,7 @@
      "value": "He must pay him rent",
      "claims": [
       {
-       "claim": "must pay",
+       "claim": "he must pay him rent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6183,25 +6243,25 @@
      "value": "Rav Kahana and Rabbi Abbahu, each in the name of Rabbi Yochanan",
      "claims": [
       {
-       "claim": "Rav Kahana",
+       "claim": "Rav Kahana in Rabbi Yochanan's name",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         33
+         34
         ],
-        "quote": "אתמר רב כהנא"
+        "quote": "רב כהנא א\"ר יוחנן"
        }
       },
       {
-       "claim": "Rabbi Abbahu in the name of Rabbi Yochanan",
+       "claim": "Rabbi Abbahu in Rabbi Yochanan's name",
        "hebrew": {
         "src": "g",
         "lines": [
-         35,
+         34,
          35
         ],
-        "quote": "אבהו אמר רבי יוחנן"
+        "quote": "רבי אבהו אמר רבי יוחנן"
        }
       }
      ],
@@ -6214,25 +6274,25 @@
      "value": "Rav Kahana said that Rabbi Yochanan said that he need not pay him rent. Rabbi Abbahu said that Rabbi Yochanan said that he must pay him rent.",
      "claims": [
       {
-       "claim": "Rav Kahana report",
+       "claim": "Rav Kahana: need not pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "רב כהנא א\"ר יוחנן אינו צריך להעלות לו שכר"
+       }
+      },
+      {
+       "claim": "Rabbi Abbahu: must pay",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
-         34
-        ],
-        "quote": "א\"ר יוחנן אינו צריך להעלות לו שכר"
-       }
-      },
-      {
-       "claim": "Rabbi Abbahu report",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         35,
          35
         ],
-        "quote": "אבהו אמר רבי יוחנן צריך להעלות לו שכר"
+        "quote": "רבי אבהו אמר רבי יוחנן צריך להעלות לו שכר"
        }
       }
      ],
@@ -6245,7 +6305,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 33 to 35 set two opposite reports side by side, which is a dispute."
+     "note": "Dispute fits because lines 33 to 35 set two opposite reports of one authority side by side."
     },
     {
      "path": "argumentFlow[s04-step-04].label",
@@ -6258,9 +6318,9 @@
         "src": "g",
         "lines": [
          36,
-         36
+         37
         ],
-        "quote": "לאו בפירוש"
+        "quote": "לאו בפירוש אתמר"
        }
       }
      ],
@@ -6313,7 +6373,7 @@
      "value": "Rav Pappa",
      "claims": [
       {
-       "claim": "Rav Pappa",
+       "claim": "Rav Pappa is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6338,13 +6398,13 @@
         "src": "g",
         "lines": [
          36,
-         36
+         37
         ],
-        "quote": "הא דרבי אבהו לאו בפירוש"
+        "quote": "הא דרבי אבהו לאו בפירוש אתמר"
        }
       },
       {
-       "claim": "it was stated from an inference",
+       "claim": "but from an inference",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6355,14 +6415,14 @@
        }
       },
       {
-       "claim": "Rabbi Abbahu did not hear it outright",
+       "claim": "Rashi: he did not hear it outright from Rabbi Yochanan",
        "hebrew": {
         "src": "r",
         "lines": [
-         58,
-         58
+         57,
+         59
         ],
-        "quote": "בהדיא שמעה רבי אבהו"
+        "quote": "לאו בהדיא שמעה רבי אבהו מיניה דר' יוחנן"
        }
       }
      ],
@@ -6375,7 +6435,7 @@
      "value": "clarification",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 36 and 37 explain the standing of a report, which is a clarification."
+     "note": "Clarification fits because lines 36 and 37 explain what sort of report Rabbi Abbahu's was."
     },
     {
      "path": "argumentFlow[s04-step-05].label",
@@ -6383,14 +6443,14 @@
      "value": "The consecrated stone or beam",
      "claims": [
       {
-       "claim": "consecrated stone or beam",
+       "claim": "a consecrated stone or beam",
        "hebrew": {
         "src": "g",
         "lines": [
-         38,
+         37,
          38
         ],
-        "quote": "או קורה של הקדש"
+        "quote": "נטל אבן או קורה של הקדש"
        }
       }
      ],
@@ -6463,7 +6523,7 @@
      "value": "Mishna, quoted by Rav Pappa",
      "claims": [
       {
-       "claim": "a mishna quoted by Rav Pappa",
+       "claim": "a mishna is quoted",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6471,6 +6531,17 @@
          37
         ],
         "quote": "דתנן נטל אבן"
+       }
+      },
+      {
+       "claim": "within Rav Pappa's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אמר רב פפא הא דרבי אבהו לאו בפירוש אתמר"
        }
       }
      ],
@@ -6480,65 +6551,43 @@
     {
      "path": "argumentFlow[s04-step-05].text",
      "class": "SEMANTIC",
-     "value": "If one took a consecrated stone or beam, he has not misused it. If he gave it to another person, he has misused it and the other has not. If he built it into his house, he has not misused it until he lives under it to the value of a perutah (a small coin). Rashi explains that it speaks of a treasurer.",
+     "value": "If one took a consecrated stone or beam, he has not misused it. If he gave it to another person, he has misused it and the other has not. If he built it into his house, he has not misused it until he lives under it to the value of a perutah (a small coin). Rashi explains that it speaks of a treasurer: the stone was in his possession before too, so taking it is no change, but giving it away takes it out to ordinary use.",
      "claims": [
       {
-       "claim": "took a stone",
+       "claim": "took it: not misused",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
-         37
+         38
         ],
-        "quote": "נטל אבן"
+        "quote": "נטל אבן או קורה של הקדש הרי זה לא מעל"
        }
       },
       {
-       "claim": "consecrated not misused",
+       "claim": "gave it: he misused, the other not",
        "hebrew": {
         "src": "g",
         "lines": [
          38,
-         38
+         39
         ],
-        "quote": "או קורה של הקדש הרי זה לא מעל"
+        "quote": "נתנה לחבירו הוא מעל וחבירו לא מעל"
        }
       },
       {
-       "claim": "gave it, he misused and other did not",
+       "claim": "built it in: not until he lives under it to a perutah's value",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
-         39
-        ],
-        "quote": "לחבירו הוא מעל וחבירו לא מעל"
-       }
-      },
-      {
-       "claim": "built into house not until he lives under it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         40,
-         40
-        ],
-        "quote": "לתוך ביתו הרי זה לא מעל עד שידור תחתיה"
-       }
-      },
-      {
-       "claim": "value of a perutah",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         41,
          41
         ],
-        "quote": "שוה פרוטה"
+        "quote": "בנאה לתוך ביתו הרי זה לא מעל עד שידור תחתיה שוה פרוטה"
        }
       },
       {
-       "claim": "it speaks of a treasurer",
+       "claim": "Rashi: a treasurer",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6546,6 +6595,28 @@
          60
         ],
         "quote": "דבגזבר עסקינן"
+       }
+      },
+      {
+       "claim": "it was in his possession before, no change",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "דמעיקרא נמי ברשותיה הוי כי השתא ולא שינוי הוא"
+       }
+      },
+      {
+       "claim": "giving takes it out to ordinary use",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "וזה שהוציאו לחולין מעל"
        }
       }
      ],
@@ -6558,7 +6629,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 37 to 41 quote a mishna, so it is a quotation."
+     "note": "Quotation fits because lines 37 to 41 cite a mishna about consecrated property after \"as we learned\"."
     },
     {
      "path": "argumentFlow[s04-step-06].label",
@@ -6570,10 +6641,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         42,
+         41,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "על פי ארובה"
        }
       }
      ],
@@ -6586,14 +6657,14 @@
      "value": "And this is when he placed it",
      "claims": [
       {
-       "claim": "this is when he placed it",
+       "claim": "and this is when he placed it",
        "hebrew": {
         "src": "g",
         "lines": [
          41,
          41
         ],
-        "quote": "והוא שהניחה על"
+        "quote": "והוא שהניחה"
        }
       }
      ],
@@ -6610,10 +6681,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         42,
+         41,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "על פי ארובה"
        }
       }
      ],
@@ -6626,7 +6697,7 @@
      "value": "Shmuel",
      "claims": [
       {
-       "claim": "Shmuel said",
+       "claim": "Shmuel is the speaker",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6646,47 +6717,36 @@
      "value": "And this is when he placed it over the opening of a skylight. Rashi explains that he did not fix it into the building, so there is no change, and he has not misused it until he lives under it.",
      "claims": [
       {
-       "claim": "this is when he placed it",
+       "claim": "when he placed it over a skylight",
        "hebrew": {
         "src": "g",
         "lines": [
          41,
-         41
-        ],
-        "quote": "והוא שהניחה על"
-       }
-      },
-      {
-       "claim": "over a skylight",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         42,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "והוא שהניחה על פי ארובה"
        }
       },
       {
-       "claim": "did not fix it into the building",
+       "claim": "Rashi: not fixed into the building, no change",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         64
+        ],
+        "quote": "ולא קבעה בבנין דלא הוי שינוי"
+       }
+      },
+      {
+       "claim": "so no misuse until he lives under it",
        "hebrew": {
         "src": "r",
         "lines": [
          64,
          64
         ],
-        "quote": "בבנין דלא הוי שינוי"
-       }
-      },
-      {
-       "claim": "not misused until he lives under it",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         64,
-         64
-        ],
-        "quote": "לא מעל עד שידור תחתיה"
+        "quote": "הלכך לא מעל עד שידור תחתיה"
        }
       }
      ],
@@ -6699,7 +6759,7 @@
      "value": "qualification",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Shmuel limits the mishna rule to a certain placement, which is a qualification."
+     "note": "Qualification fits because on lines 41 and 42 Shmuel limits the mishna to a beam that is only laid in place."
     },
     {
      "path": "argumentFlow[s04-step-07].label",
@@ -6712,9 +6772,9 @@
         "src": "g",
         "lines": [
          44,
-         44
+         45
         ],
-        "quote": "צריך להעלות"
+        "quote": "צריך להעלות לו שכר"
        }
       }
      ],
@@ -6727,7 +6787,7 @@
      "value": "\"This shows\"",
      "claims": [
       {
-       "claim": "this shows",
+       "claim": "\"This shows\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6747,14 +6807,14 @@
      "value": "He must pay rent",
      "claims": [
       {
-       "claim": "must pay rent",
+       "claim": "he must pay rent",
        "hebrew": {
         "src": "g",
         "lines": [
          44,
-         44
+         45
         ],
-        "quote": "צריך להעלות"
+        "quote": "צריך להעלות לו שכר"
        }
       }
      ],
@@ -6767,14 +6827,14 @@
      "value": "Rabbi Abbahu, in the name of Shmuel",
      "claims": [
       {
-       "claim": "Rabbi Abbahu sat before Rabbi Yochanan",
+       "claim": "Rabbi Abbahu is speaking",
        "hebrew": {
         "src": "g",
         "lines": [
          42,
          42
         ],
-        "quote": "ויתיב רבי אבהו קמיה"
+        "quote": "ויתיב רבי אבהו"
        }
       },
       {
@@ -6785,7 +6845,7 @@
          43,
          43
         ],
-        "quote": "וקאמר משמיה דשמואל"
+        "quote": "משמיה דשמואל"
        }
       }
      ],
@@ -6798,58 +6858,36 @@
      "value": "He sat before Rabbi Yochanan and said: this shows that one who lives in another person's courtyard without his knowledge must pay him rent. Rashi explains that the man in the mishna is liable when he lives under it, although he acted without the knowledge of the consecrated property.",
      "claims": [
       {
-       "claim": "sat before Rabbi Yochanan and said",
+       "claim": "he sat before Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          42,
          42
         ],
-        "quote": "ויתיב רבי אבהו קמיה"
+        "quote": "ויתיב רבי אבהו קמיה דר' יוחנן"
        }
       },
       {
-       "claim": "this shows one who lives in another courtyard",
+       "claim": "this shows: courtyard without knowledge, must pay",
        "hebrew": {
         "src": "g",
         "lines": [
          43,
-         43
+         45
         ],
-        "quote": "זאת אומרת הדר"
+        "quote": "זאת אומרת הדר בחצר חבירו שלא מדעתו צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "without knowledge must pay rent",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         44,
-         44
-        ],
-        "quote": "בחצר חבירו שלא מדעתו צריך להעלות"
-       }
-      },
-      {
-       "claim": "liable when he lives under it",
+       "claim": "Rashi: liable when he lives under it, though without the knowledge of the consecrated property",
        "hebrew": {
         "src": "r",
         "lines": [
          65,
          65
         ],
-        "quote": "מדקתני דכי דר תחתיה חייב"
-       }
-      },
-      {
-       "claim": "though he acted without knowledge",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         65,
-         65
-        ],
-        "quote": "ואע\"ג דשלא מדעת הקדש עבד"
+        "quote": "מדקתני דכי דר תחתיה חייב ואע\"ג דשלא מדעת הקדש עבד"
        }
       }
      ],
@@ -6862,7 +6900,7 @@
      "value": "inference",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Abbahu derives a rent rule from the mishna about the beam, which is an inference."
+     "note": "Inference fits because \"this shows\" on line 43 draws the courtyard rule out of the mishna about the beam."
     },
     {
      "path": "argumentFlow[s04-step-08].label",
@@ -6930,7 +6968,7 @@
      "value": "He paid no attention to him",
      "claims": [
       {
-       "claim": "he paid no attention",
+       "claim": "he paid no attention to him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6950,25 +6988,14 @@
      "value": "Rav Pappa",
      "claims": [
       {
-       "claim": "Rav Pappa account continues",
+       "claim": "the account is Rav Pappa's explanation of the report",
        "hebrew": {
         "src": "g",
         "lines": [
          36,
          36
         ],
-        "quote": "אמר רב פפא"
-       }
-      },
-      {
-       "claim": "no new speaker named at the silence",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         45,
-         45
-        ],
-        "quote": "איהו סבר מדשתיק"
+        "quote": "אמר רב פפא הא דרבי אבהו"
        }
       }
      ],
@@ -6992,29 +7019,18 @@
        }
       },
       {
-       "claim": "Rabbi Abbahu thought silence was agreement",
+       "claim": "he thought silence was agreement",
        "hebrew": {
         "src": "g",
         "lines": [
          45,
-         45
-        ],
-        "quote": "איהו סבר מדשתיק"
-       }
-      },
-      {
-       "claim": "he agreed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         46,
          46
         ],
-        "quote": "מודה ליה"
+        "quote": "איהו סבר מדשתיק מודה ליה"
        }
       },
       {
-       "claim": "not so, paid no attention",
+       "claim": "it is not so, he paid no attention",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7034,7 +7050,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 45 and 46 explain why the silence was misread, which is an explanation."
+     "note": "Explanation fits because lines 45 and 46 say how the mistaken report arose and what the silence meant."
     },
     {
      "path": "argumentFlow[s04-step-09].label",
@@ -7082,18 +7098,7 @@
      "value": "Rav Pappa, citing Rabbah",
      "claims": [
       {
-       "claim": "Rav Pappa account",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "אמר רב פפא"
-       }
-      },
-      {
-       "claim": "citing Rabbah",
+       "claim": "Rabbah is cited",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7101,6 +7106,17 @@
          47
         ],
         "quote": "כדרבה דאמר רבה"
+       }
+      },
+      {
+       "claim": "within Rav Pappa's explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אמר רב פפא"
        }
       }
      ],
@@ -7110,50 +7126,61 @@
     {
      "path": "argumentFlow[s04-step-09].text",
      "class": "SEMANTIC",
-     "value": "This is like Rabbah, for Rabbah said: \"Consecrated property without knowledge\". The sentence is cut off at the end of the amud. Rashi explains that with consecrated property one cannot say \"without knowledge\", since the knowledge of the Divine Presence is there.",
+     "value": "This is like Rabbah, for Rabbah said: \"Consecrated property without knowledge\". The sentence is cut off at the end of the amud. Rashi explains that with consecrated property one cannot say \"without knowledge\", since the knowledge of the Divine Presence is there. It is therefore like using an ordinary person's property with his knowledge, which is not the case of one who lives in a courtyard without the owner's knowledge.",
      "claims": [
       {
-       "claim": "like Rabbah who said consecrated without knowledge",
+       "claim": "like Rabbah, who said",
        "hebrew": {
         "src": "g",
         "lines": [
          47,
          47
         ],
-        "quote": "כדרבה דאמר רבה הקדש שלא מדעת"
+        "quote": "כדרבה דאמר רבה"
        }
       },
       {
-       "claim": "the sentence breaks at the end of the amud",
+       "claim": "\"Consecrated property without knowledge\", where the sentence stops",
        "hebrew": {
         "src": "g",
         "lines": [
-         48,
-         48
+         47,
+         47
         ],
-        "quote": "כהדיוט"
+        "quote": "הקדש שלא מדעת"
        }
       },
       {
-       "claim": "cannot say without knowledge",
+       "claim": "Rashi: one cannot say \"without knowledge\", the Divine Presence knows",
        "hebrew": {
         "src": "r",
         "lines": [
          65,
          65
         ],
-        "quote": "בהקדש ליכא למימר שלא מדעת"
+        "quote": "בהקדש ליכא למימר שלא מדעת דדעת שכינה איכא"
        }
       },
       {
-       "claim": "knowledge of the Divine Presence is there",
+       "claim": "so it is like an ordinary person's with his knowledge",
        "hebrew": {
         "src": "r",
         "lines": [
          65,
          65
         ],
-        "quote": "דדעת שכינה איכא"
+        "quote": "הלכך כהדיוט מדעת דמי"
+       }
+      },
+      {
+       "claim": "the courtyard case is without the owner's knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "הדר בחצר חבירו שלא מדעתו"
        }
       }
      ],
@@ -7166,7 +7193,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 47 brings Rabbah as the grounds for not accepting the inference, which is a reason."
+     "note": "Reason fits because \"like Rabbah\" on line 47 is brought to support setting the comparison aside."
     },
     {
      "path": "difficulty",
@@ -7174,7 +7201,7 @@
      "value": "advanced",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Conflicting reports, a mishna on misuse and an inference from silence make this advanced."
+     "note": "Advanced fits because a report is traced through a mishna on misuse, a limit on it, an inference and a silence."
     },
     {
      "path": "display.hint",
@@ -7182,7 +7209,7 @@
      "value": "When someone hears a statement and stays silent, does that mean that he agrees?",
      "claims": [
       {
-       "claim": "he was silent",
+       "claim": "silence after a statement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7193,14 +7220,14 @@
        }
       },
       {
-       "claim": "silence was taken as agreement but was not",
+       "claim": "does it mean he agrees",
        "hebrew": {
         "src": "g",
         "lines": [
-         46,
+         45,
          46
         ],
-        "quote": "ולא היא אשגוחי לא אשגח ביה"
+        "quote": "מדשתיק מודה ליה"
        }
       }
      ],
@@ -7218,9 +7245,9 @@
         "src": "g",
         "lines": [
          34,
-         34
+         35
         ],
-        "quote": "א\"ר יוחנן אינו צריך"
+        "quote": "א\"ר יוחנן אינו צריך להעלות לו שכר רבי אבהו אמר רבי יוחנן צריך"
        }
       },
       {
@@ -7239,10 +7266,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         42,
+         41,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "שהניחה על פי ארובה"
        }
       }
      ],
@@ -7266,18 +7293,18 @@
        }
       },
       {
-       "claim": "what loss or harm",
+       "claim": "what did he do, what loss or harm",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "ומה חסרו ומה הזיקו"
+        "quote": "מה עשה לו ומה חסרו ומה הזיקו"
        }
       },
       {
-       "claim": "let us think it over",
+       "claim": "\"Let us think it over\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7288,14 +7315,14 @@
        }
       },
       {
-       "claim": "would have answered with a reason",
+       "claim": "had he found a reason he would have sent it",
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         32,
          33
         ],
-        "quote": "טעמא לא שלחנא להו"
+        "quote": "אילו אשכחי בה טעמא לא שלחנא להו"
        }
       },
       {
@@ -7303,10 +7330,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         34,
+         33,
          34
         ],
-        "quote": "אינו צריך להעלות לו שכר"
+        "quote": "רב כהנא א\"ר יוחנן אינו צריך"
        }
       },
       {
@@ -7314,76 +7341,76 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         35,
+         34,
          35
         ],
-        "quote": "צריך להעלות לו שכר"
+        "quote": "רבי אבהו אמר רבי יוחנן צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "not stated outright",
+       "claim": "Rav Pappa: not outright but by inference",
        "hebrew": {
         "src": "g",
         "lines": [
          36,
-         36
+         37
         ],
-        "quote": "לאו בפירוש"
+        "quote": "לאו בפירוש אתמר אלא מכללא אתמר"
        }
       },
       {
-       "claim": "from an inference",
+       "claim": "he sat before Rabbi Yochanan and spoke in Shmuel's name",
        "hebrew": {
         "src": "g",
         "lines": [
-         37,
-         37
+         42,
+         43
         ],
-        "quote": "אלא מכללא אתמר"
+        "quote": "ויתיב רבי אבהו קמיה דר' יוחנן וקאמר משמיה דשמואל"
        }
       },
       {
-       "claim": "in the name of Shmuel",
+       "claim": "the beam mishna shows rent is owed",
        "hebrew": {
         "src": "g",
         "lines": [
          43,
-         43
+         45
         ],
-        "quote": "וקאמר משמיה דשמואל"
+        "quote": "זאת אומרת הדר בחצר חבירו שלא מדעתו צריך להעלות לו שכר"
        }
       },
       {
-       "claim": "Rabbi Yochanan was silent",
+       "claim": "silence taken as agreement",
        "hebrew": {
         "src": "g",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "ושתק ליה"
+        "quote": "ושתק ליה איהו סבר מדשתיק מודה ליה"
        }
       },
       {
-       "claim": "he paid no attention",
+       "claim": "not so, he paid no attention",
        "hebrew": {
         "src": "g",
         "lines": [
          46,
          46
         ],
-        "quote": "אשגוחי לא אשגח ביה"
+        "quote": "ולא היא אשגוחי לא אשגח ביה"
        }
       },
       {
-       "claim": "statement of Rabbah about consecrated property",
+       "claim": "Rabbah on consecrated property, cut off",
        "hebrew": {
         "src": "g",
         "lines": [
          47,
          47
         ],
-        "quote": "דאמר רבה הקדש שלא מדעת"
+        "quote": "כדרבה דאמר רבה הקדש שלא מדעת"
        }
       }
      ],
@@ -7396,25 +7423,25 @@
      "value": "A report given in Rabbi Yochanan's name rested on something he did not say.",
      "claims": [
       {
-       "claim": "report rested on silence",
+       "claim": "a report in Rabbi Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אבהו אמר רבי יוחנן"
+       }
+      },
+      {
+       "claim": "rested on his silence",
        "hebrew": {
         "src": "g",
         "lines": [
          45,
          45
         ],
-        "quote": "מדשתיק"
-       }
-      },
-      {
-       "claim": "not agreement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         46,
-         46
-        ],
-        "quote": "ולא היא"
+        "quote": "סבר מדשתיק"
        }
       }
      ],
@@ -7427,7 +7454,7 @@
      "value": "Rav Pappa traces Rabbi Abbahu's report back to a moment of silence. Rabbi Abbahu read the silence as agreement, and Rav Pappa says that it was not.",
      "claims": [
       {
-       "claim": "traced to an inference",
+       "claim": "the report is traced to an inference",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7443,13 +7470,13 @@
         "src": "g",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "מדשתיק"
+        "quote": "סבר מדשתיק מודה ליה"
        }
       },
       {
-       "claim": "it was not so",
+       "claim": "it was not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7473,10 +7500,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         34,
+         33,
          34
         ],
-        "quote": "אינו צריך להעלות לו שכר"
+        "quote": "רב כהנא א\"ר יוחנן אינו צריך להעלות לו שכר"
        }
       },
       {
@@ -7484,10 +7511,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         35,
+         34,
          35
         ],
-        "quote": "צריך להעלות לו שכר"
+        "quote": "רבי אבהו אמר רבי יוחנן צריך להעלות לו שכר"
        }
       }
      ],
@@ -7500,7 +7527,7 @@
      "value": "How could two people report opposite rulings from Rabbi Yochanan?",
      "claims": [
       {
-       "claim": "Rav Kahana report",
+       "claim": "one report from Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7511,14 +7538,14 @@
        }
       },
       {
-       "claim": "Rabbi Abbahu report",
+       "claim": "the opposite report",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
          35
         ],
-        "quote": "אבהו אמר רבי יוחנן"
+        "quote": "אמר רבי יוחנן צריך"
        }
       }
      ],
@@ -7531,7 +7558,18 @@
      "value": "The statement that rent must be paid was said by Rabbi Abbahu in the name of Shmuel, before Rabbi Yochanan. It came to be reported in the name of Rabbi Yochanan because Rabbi Abbahu took his silence as agreement.",
      "claims": [
       {
-       "claim": "said in the name of Shmuel",
+       "claim": "said by Rabbi Abbahu before Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "רבי אבהו קמיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "in the name of Shmuel",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7542,25 +7580,14 @@
        }
       },
       {
-       "claim": "before Rabbi Yochanan",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         42,
-         42
-        ],
-        "quote": "ויתיב רבי אבהו קמיה"
-       }
-      },
-      {
-       "claim": "silence taken as agreement",
+       "claim": "reported for Rabbi Yochanan through the silence",
        "hebrew": {
         "src": "g",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "איהו סבר מדשתיק"
+        "quote": "איהו סבר מדשתיק מודה ליה"
        }
       }
      ],
@@ -7582,6 +7609,17 @@
         ],
         "quote": "אשגוחי לא אשגח ביה"
        }
+      },
+      {
+       "claim": "not because he agreed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "מודה ליה ולא היא"
+       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -7593,7 +7631,7 @@
      "value": "Rav Pappa explains that Rabbi Abbahu's report was an inference from silence, and that Rabbi Yochanan did not agree. The statement of Rabbah that he then brings is cut off at the end of the amud.",
      "claims": [
       {
-       "claim": "inference from silence",
+       "claim": "the report was an inference",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7604,18 +7642,29 @@
        }
       },
       {
-       "claim": "did not agree",
+       "claim": "from silence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "מדשתיק מודה ליה"
+       }
+      },
+      {
+       "claim": "he did not agree",
        "hebrew": {
         "src": "g",
         "lines": [
          46,
          46
         ],
-        "quote": "ולא היא אשגוחי לא אשגח ביה"
+        "quote": "ולא היא"
        }
       },
       {
-       "claim": "Rabbah statement cut off",
+       "claim": "Rabbah's statement is cut off",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7635,14 +7684,14 @@
      "value": "Rav Pappa explains that Rabbi Abbahu took Rabbi Yochanan's silence as agreement, when in fact Rabbi Yochanan had paid no attention to him.",
      "claims": [
       {
-       "claim": "silence taken as agreement",
+       "claim": "he took the silence as agreement",
        "hebrew": {
         "src": "g",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "איהו סבר מדשתיק"
+        "quote": "איהו סבר מדשתיק מודה ליה"
        }
       },
       {
@@ -7666,7 +7715,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway is a point about how silence can be misread, which is conceptual."
+     "note": "Conceptual fits because the topic teaches how a report can grow from misread silence, without stating a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -7679,9 +7728,9 @@
         "src": "g",
         "lines": [
          36,
-         36
+         37
         ],
-        "quote": "לאו בפירוש"
+        "quote": "לאו בפירוש אתמר"
        }
       },
       {
@@ -7701,9 +7750,9 @@
         "src": "g",
         "lines": [
          45,
-         45
+         46
         ],
-        "quote": "איהו סבר מדשתיק"
+        "quote": "סבר מדשתיק מודה ליה"
        }
       }
      ],
@@ -7716,14 +7765,14 @@
      "value": "Rabbi Abbahu heard Rabbi Yochanan say outright that rent must be paid.",
      "claims": [
       {
-       "claim": "the report was not stated outright",
+       "claim": "he did not in fact hear it outright",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         36,
-         36
+         57,
+         58
         ],
-        "quote": "לאו בפירוש"
+        "quote": "לאו בהדיא שמעה רבי אבהו"
        }
       }
      ],
@@ -7736,36 +7785,25 @@
      "value": "The mishna says that he has not misused it until he lives under it to the value of a perutah, and Shmuel says that this is when he placed it over a skylight.",
      "claims": [
       {
-       "claim": "not until he lives under it",
+       "claim": "not misused until he lives under it to a perutah's value",
        "hebrew": {
         "src": "g",
         "lines": [
          40,
-         40
+         41
         ],
-        "quote": "עד שידור תחתיה"
+        "quote": "לא מעל עד שידור תחתיה שוה פרוטה"
        }
       },
       {
-       "claim": "value of a perutah",
+       "claim": "Shmuel: when he placed it over a skylight",
        "hebrew": {
         "src": "g",
         "lines": [
          41,
-         41
+         42
         ],
-        "quote": "שוה פרוטה"
-       }
-      },
-      {
-       "claim": "when placed over a skylight",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         41,
-         41
-        ],
-        "quote": "והוא שהניחה על"
+        "quote": "ואמר שמואל והוא שהניחה על פי ארובה"
        }
       }
      ],
@@ -7778,14 +7816,14 @@
      "value": "The mishna says that a person has misused a consecrated beam as soon as he builds it into his house.",
      "claims": [
       {
-       "claim": "built into house is not misuse yet",
+       "claim": "building it in is not at once misuse in the mishna",
        "hebrew": {
         "src": "g",
         "lines": [
-         40,
+         39,
          40
         ],
-        "quote": "לתוך ביתו הרי זה לא מעל"
+        "quote": "בנאה לתוך ביתו הרי זה לא מעל"
        }
       }
      ],
@@ -7818,14 +7856,25 @@
      "value": "Whose view did Rabbi Abbahu give when he sat before Rabbi Yochanan and said that rent must be paid?",
      "claims": [
       {
-       "claim": "Rabbi Abbahu sat and said",
+       "claim": "he sat before Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          42,
          42
         ],
-        "quote": "ויתיב רבי אבהו קמיה"
+        "quote": "ויתיב רבי אבהו קמיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "and said rent must be paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         45
+        ],
+        "quote": "הדר בחצר חבירו שלא מדעתו צריך להעלות לו שכר"
        }
       }
      ],
@@ -7858,14 +7907,25 @@
      "value": "Because he paid no attention to Rabbi Abbahu, and not because he agreed.",
      "claims": [
       {
-       "claim": "he paid no attention, not agreement",
+       "claim": "he paid no attention",
        "hebrew": {
         "src": "g",
         "lines": [
          46,
          46
         ],
-        "quote": "ולא היא אשגוחי לא אשגח ביה"
+        "quote": "אשגוחי לא אשגח ביה"
+       }
+      },
+      {
+       "claim": "not because he agreed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "ולא היא"
        }
       }
      ],
@@ -7878,7 +7938,18 @@
      "value": "According to Rav Pappa, why was Rabbi Yochanan silent?",
      "claims": [
       {
-       "claim": "Rabbi Yochanan silence",
+       "claim": "Rav Pappa is explaining",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אמר רב פפא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan was silent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7898,14 +7969,14 @@
      "value": "He paid no attention to him",
      "claims": [
       {
-       "claim": "he paid no attention",
+       "claim": "he paid no attention to him",
        "hebrew": {
         "src": "g",
         "lines": [
          46,
          46
         ],
-        "quote": "אשגוחי לא אשגח ביה"
+        "quote": "לא אשגח ביה"
        }
       }
      ],
@@ -7918,25 +7989,14 @@
      "value": "Rabbi Yehuda speaks there of one who lives in another person's courtyard without his knowledge.",
      "claims": [
       {
-       "claim": "the same case of living in another courtyard without knowledge",
+       "claim": "the same case of living in a courtyard without knowledge",
        "hebrew": {
         "src": "g",
         "lines": [
          43,
-         43
-        ],
-        "quote": "זאת אומרת הדר"
-       }
-      },
-      {
-       "claim": "the courtyard words continue",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         44,
          44
         ],
-        "quote": "בחצר חבירו שלא מדעתו"
+        "quote": "הדר בחצר חבירו שלא מדעתו"
        }
       }
      ],
@@ -7960,25 +8020,25 @@
        }
       },
       {
-       "claim": "placed over a skylight",
+       "claim": "laid over a skylight",
        "hebrew": {
         "src": "g",
         "lines": [
-         42,
+         41,
          42
         ],
-        "quote": "פי ארובה"
+        "quote": "שהניחה על פי ארובה"
        }
       },
       {
-       "claim": "lives under it",
+       "claim": "a man living under it",
        "hebrew": {
         "src": "g",
         "lines": [
          40,
          40
         ],
-        "quote": "שידור תחתיה"
+        "quote": "עד שידור תחתיה"
        }
       }
      ],
@@ -7991,7 +8051,7 @@
      "value": "object",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A beam over a skylight is a physical thing, so object fits."
+     "note": "Object fits because the item drawn is the physical beam lying over the opening on lines 38 to 42."
     },
     {
      "path": "visualizableElements[1].item",
@@ -8006,11 +8066,11 @@
          42,
          42
         ],
-        "quote": "ויתיב רבי אבהו קמיה"
+        "quote": "ויתיב רבי אבהו קמיה דר' יוחנן"
        }
       },
       {
-       "claim": "silence",
+       "claim": "who stays silent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -8030,7 +8090,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The moment of speaking before a silent teacher is a scene."
+     "note": "Scene fits because lines 42 to 45 describe one man seated before another, speaking and getting no reply."
     }
    ]
   }

@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-42b-c4",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: Rabbi Akiva's own objection (payment from the body, bring it to court) is turned on his use of the verse for a slave. 3-5: Rav Shmuel bar Rav Yitzchak: owner slaughtered first. 6-7: the same could be said for Rabbi Eliezer; Rabbi Akiva thought he had a better reason. 8-14: why Rabbi Eliezer did not answer so; reply on his behalf. 14-15: the same holds for Rabbi Akiva. 15-20: Rav Asi from Rabbi Yosei bar Chanina: best property. 20-24: Rabbi Zeira objects from a baraita. 24-29: Rava. 29-41: baraita supporting Rava. 41-46: Rabbi Akiva on a man or a woman, damages to heirs. 46-47: objection that a husband inherits. 47-49: Reish Lakish: only kofer. 49-50: verse. 50-53: damages too? baraita on a struck woman, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Akiva limits Reish Lakish's statement to kofer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "דברי ר\"ע אמר ריש לקיש לא אמר אלא בכופר"
+   },
+   "problem": "Throughout this topic the two names are swapped. Rabbi Akiva asks and answers the baraita's question, and he is the one whose view and words are challenged; Reish Lakish is the one who limits Rabbi Akiva's statement to kofer.",
+   "fix": "Swap the names: the baraita's speaker and the statement about heirs and inheritance are Rabbi Akiva's; 'He said it only about kofer' is Reish Lakish explaining Rabbi Akiva."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Reish Lakish's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ובנזקין לא אמר ר\"ע והתניא"
+   },
+   "problem": "No line of the page states a halachic ruling, and the discussion is still being challenged where the amud ends.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר לך התם הוא דנתכוון"
+   },
+   "problem": "This reply is the Gemara answering on behalf of Rabbi Eliezer ('he could tell you'). Rava is not named on these lines.",
+   "fix": "Gemara, answering for Rabbi Eliezer"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Zeira objects from a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תבריה ר\"ע לגזיזיה דתניא"
+   },
+   "problem": "Rabbi Zeira's source is a baraita (דתניא), not a Mishnah. The same topic's quiz answer calls it a baraita.",
+   "fix": "Rabbi Zeira objects from a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number; same-screen contradiction",
+   "quote": "The first three explanations are challenged.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אלא אמר רבא אצטריך"
+   },
+   "problem": "Only two explanations of Rabbi Akiva's verse come before Rava's: the slaughtered ox and Rav Asi's. The page summary also names only those two.",
+   "fix": "The first two explanations are challenged.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Reish Lakish explains that kofer is paid only after death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הואיל ואין משתלם אלא לאחר מיתה"
+   },
+   "problem": "This is on lines 47 to 49, in the third topic, outside this topic's range 29 to 41, and has nothing to do with this baraita.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a tam is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כופר ותם פטור"
+   },
+   "problem": "Rashi says a mu'ad pays kofer and a tam is exempt.",
+   "fix": "a tam is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "go to her heirs\" - and not to her husband.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "קודם שנגמר דינו אצטריך ליה קרא"
+   },
+   "problem": "The English belongs to another Rashi line. This line says he slaughtered it before its judgment was completed, so a verse is needed to exempt him.",
+   "fix": "\"and slaughtered it\" - before its judgment was completed, a verse is needed to exempt him. \"If so\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and slaughtered it\" - before its judgment was completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ליורשיה. ולא לבעלה"
+   },
+   "problem": "The English belongs to another Rashi line. This line says the damages go to her heirs and not to her husband.",
+   "fix": "\"to her heirs\" - and not to her husband. [\"And he shall inherit her\"] -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "he is liable without a verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "נמי בלא קרא מיפטר"
+   },
+   "problem": "מיפטר means he is exempt, not liable.",
+   "fix": "he is exempt even without a verse,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "that a husband does inherit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "דאין הבעל יורש"
+   },
+   "problem": "Rashi says a husband does not inherit property due to come.",
+   "fix": "that a husband does not inherit"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 483,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Sources cited outside the page (mishna 33a, Bava Batra 113) were not opened."
+ ]
+}

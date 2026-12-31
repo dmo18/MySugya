@@ -1,0 +1,319 @@
+{
+ "reviewId": "mc1-105b-c4",
+ "daf": "105b",
+ "pageReading": "Lines 1-4: Rava's question (continued from 105a) whether a false oath about chametz still present, now mere dust, denies money. Lines 4-15: obvious to Rabbah, from his cases of one accused of stealing an ox who claims to be an unpaid guardian, paid guardian or borrower; he is liable although the ox stands there. Lines 15-21: Rava states this; Rav Amram objects from a baraita excluding one who admits the main point; Rava: the baraita is where he says here it is, mine is in a swamp. Lines 22-26: how sale, gift and finding claims admit (Shmuel's father). Lines 26-32: ben Azzai's three oaths; objection and emendation; Rav Ami citing Rabbi Chanina exempts, Shmuel makes liable; single witness dispute on something causing money. Lines 32-37: Rav Sheshet, support from a baraita, rejected and reconciled (witnesses or admission). Lines 38-42: Rami bar Chama objects; swamp answer; Rav Idi bar Avin on denying a loan, cut off before the deposit clause (catchword line 43).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel quotes Rabbi Chanina: to exempt. Rav Ami says: to make liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "רב אמי אמר רבי חנינא לפטור ושמואל אמר לחיוב"
+   },
+   "problem": "Rav Ami quotes Rabbi Chanina to exempt; Shmuel says to make liable. The names are swapped.",
+   "fix": "Rav Ami quotes Rabbi Chanina: to exempt. Shmuel says: to make liable."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel, quoting Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "רב אמי אמר רבי חנינא לפטור"
+   },
+   "problem": "The exempting view is Rav Ami quoting Rabbi Chanina.",
+   "fix": "Rav Ami, quoting Rabbi Chanina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ושמואל אמר לחיוב"
+   },
+   "problem": "The view that makes him liable is Shmuel's.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ami takes them as liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ושמואל אמר לחיוב"
+   },
+   "problem": "It is Shmuel who says liable; Rav Ami is the one who reports Rabbi Chanina's exemption.",
+   "fix": "Rav Ami, quoting Rabbi Chanina, takes the oaths as exempt, and Shmuel takes them as liable."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ami, quoting Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לא בה ולא במוצאה קושטא אשתבע"
+   },
+   "problem": "The objection that he swore truthfully is the anonymous Gemara's, before any amora is named.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבי אלעזר בר' שמעון מחייב"
+   },
+   "problem": "No ruling is stated on the page, the dispute is left open, and the named Tanna is Rabbi Elazar son of Rabbi Shimon, not Rabbi Shimon.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Rav Sheshet says that one who denies a deposit becomes a robber over it and is liable for accidents.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב ששת הכופר בפקדון"
+   },
+   "problem": "This topic ends at line 26; Rav Sheshet's ruling and its swamp qualification (lines 32 to 42) belong to the fourth topic and are presented as part of Rav Amram's exchange.",
+   "fix": "Delete the last two sentences of this field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "they are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "כי תניא ההיא דקאמר ליה הילך כי קאמינא דקיימא באגם"
+   },
+   "problem": "Rava distinguishes two cases, the baraita's and his own, not three.",
+   "fix": "Rava says that these are two different cases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 unidentified 'the three'",
+   "quote": "Rava separates the three by where the ox is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "כי תניא ההיא דקאמר ליה הילך כי קאמינא דקיימא באגם"
+   },
+   "problem": "Only two cases are separated (the baraita and Rava's); 'the three' refers to nothing.",
+   "fix": "Rava separates the two by where the ox is",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "so the Mishnah says \"and he denied it\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "תלמוד לומר וכחש בה"
+   },
+   "problem": "'And he denied it' is the Torah verse (Leviticus 5:22) cited by the baraita with talmud lomar, not a Mishnah.",
+   "fix": "so the verse says \"and he denied it\""
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "From what does the man obligated himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "שהרי פטר עצמו"
+   },
+   "problem": "The man exempts himself by his claim; he does not obligate himself.",
+   "fix": "From what does the man exempt himself by claiming to be a paid guardian, and from what by claiming to be an unpaid guardian?"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "A borrower is obligated when it died because of work",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שואל פטור במתה מחמת מלאכה"
+   },
+   "problem": "The Hebrew says a borrower is exempt.",
+   "fix": "A borrower is exempt when it died because of work"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "only to swear an oath. And even though one could say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לאוספו אל ביתך שהרי מכיר"
+   },
+   "problem": "This English belongs to another line (entry 42); this line says he should not have taken it into his house, since he recognized it.",
+   "fix": "have taken it into your house, for you recognized"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "have taken it into your house, for you recognized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אלא שבועה ואע\"ג דאיכא למימר"
+   },
+   "problem": "This English belongs to entry 26; this line says 'only to an oath, and even though one could say'.",
+   "fix": "only to swear an oath. And even though one could say"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "I swear that I do know any testimony for you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שבועה שאיני יודע לך עדות"
+   },
+   "problem": "The oath is that he does not know any testimony.",
+   "fix": "\"I swear that I do not know any testimony for you.\" \"Exempt\" -"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-105b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "liable</b> only <b>for</b> damage",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-105b-l37",
+    "quote": "אֲתוֹ\nעֵדִים – חַיָּיב בְּאוּנְסִין"
+   },
+   "problem": "The added 'only' is not in the Hebrew and suggests that he does not also owe the item itself.",
+   "fix": "he is liable for accidents",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 653,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Vilna page layout and Hebrew letters against a printed edition"
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "reviewId": "mc1-48b-c5",
+ "daf": "48b",
+ "pageReading": "Lines 1-5: completes the statement of Rava, or some say Rav Pappa, begun on 48a: two people with equal standing are liable if they injured each other and exempt if injured by one another; by inference, if only one had permission he is exempt and the other liable. Lines 5-15: Mishnah clause on an ox fouling the water of a pit; Rava limits it to the time of the fall, because afterwards ox is a pit and water is utensils; this fits Shmuel and not Rav, so Rava is restated: with its body liable, by its smell exempt as mere gerama. Lines 15-26: father or son in the pit, kofer; but it is a tam. Rav: mu'ad for falling on people in pits; then it is liable to death; Rav Yosef: it saw grass and fell. Shmuel: Rabbi Yosei HaGelili, half kofer. Ulla: Rabbi Yosei HaGelili holding like Rabbi Tarfon, full kofer. Father or son fits Ulla; for Shmuel it is the usual way. Lines 26-52: brought in with permission; Rav rules like the first Tanna, Shmuel like Rabbi. A two-clause baraita (guard it; I will guard it) yields opposite inferences for silence. Rabbi Elazar: two teachers. Rava: all Rabbis, second phrase for symmetry. Rav Pappa: all Rabbi, with Rabbi Tarfon; guard it means no place transferred and full damage, silence means partners' courtyard and half damage. Lines 52-56: Mishnah: ox aiming at its fellow that struck a woman, exempt from payment for offspring; a person pays; assessed by her worth before and after birth; Rabban Shimon ben Gamliel's words are cut off, and the last line is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The baraita's two halves lead to opposite inferences about a case where nothing was said. Rabbi Elazar divides the baraita between two teachers, while Rava and Rav Pappa each give the whole of it to one view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מי ששנה זו לא שנה זו"
+   },
+   "problem": "These sentences belong to the 'bring in your ox' topic (lines 28 to 52). Nothing on lines 1 to 5 is a baraita with two halves or names Rabbi Elazar.",
+   "fix": "Delete both sentences from this topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav Pappa, and some say Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שניהם ברשות"
+   },
+   "problem": "The formula at the foot of 48a (context line 49) is 'Rava said, and some say Rav Pappa' (דאמר רבא ואיתימא רב פפא). The speaker label reverses the main attribution and the alternative one.",
+   "fix": "Rava, and some say Rav Pappa (continued from 48a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9",
+   "quote": "Rav Pappa said that if a person entered a homeowner's courtyard without permission and injured the homeowner, or the homeowner was injured by him, he is liable, and Rava limited part of this ruling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שניהם ברשות"
+   },
+   "problem": "The context lines of 48a (45 to 47) say ואמר רבא נכנס and then א\"ר פפא לא אמרן אלא: Rava gives the ruling and Rav Pappa limits it. The names are reversed.",
+   "fix": "Rava said that if a person entered ... he is liable, and Rav Pappa limited part of this ruling."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9",
+   "quote": "introduces a statement of Rav Pappa, and some say of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שניהם ברשות"
+   },
+   "problem": "48a (context line 49) reads דאמר רבא ואיתימא רב פפא. The attribution is reversed.",
+   "fix": "introduces a statement of Rava, and some say of Rav Pappa"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "If so, the ox is exempt to be put to death.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "בר קטלא הוא"
+   },
+   "problem": "The Gemara objects that such an ox is liable to be put to death. The text says the opposite and destroys the objection.",
+   "fix": "If so, the ox is liable to be put to death."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A baraita has three cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כנוס שורך ואני אשמרנו"
+   },
+   "problem": "The baraita has two cases: 'guard it' and 'I will guard it'.",
+   "fix": "A baraita has two cases."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three halves point to opposite rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "רישא רבנן וסיפא רבי"
+   },
+   "problem": "There is a first clause and a last clause, two halves, not three.",
+   "fix": "the two halves point to opposite rules"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different teachers taught them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מי ששנה זו לא שנה זו"
+   },
+   "problem": "Rabbi Elazar divides the baraita between two teachers; Rashi names them as the Rabbis and Rabbi.",
+   "fix": "two different teachers taught them"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מי ששנה זו לא שנה זו"
+   },
+   "problem": "Rabbi Elazar's answer is two teachers, one for each half.",
+   "fix": "two teachers"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita's three halves lead to opposite inferences about a case where nothing was said. Rabbi Elazar divides the baraita between three teachers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רישא רבנן וסיפא רבי"
+   },
+   "problem": "The baraita has two halves and Rabbi Elazar gives them to two teachers.",
+   "fix": "The baraita's two halves ... between two teachers"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita is broken in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "תברא מי ששנה זו לא שנה זו"
+   },
+   "problem": "The baraita is split into two: this clause and that clause. The step's own label says 'Two teachers'.",
+   "fix": "The baraita is broken in two"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: a ruling the topic's lines do not state",
+   "quote": "The halacha is in accordance with Rabbi Tarfon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "וסבר לה כר' טרפון"
+   },
+   "problem": "No one here rules like Rabbi Tarfon. Rav Pappa only says that Rabbi, on his reading of the baraita, holds like him, and the halakha dispute of Rav and Shmuel (first Tanna or Rabbi) is left open.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "In the baraita's two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מתני' שור שהיה מתכוין"
+   },
+   "problem": "The two cases are stated in the Mishnah, not in a baraita.",
+   "fix": "In the Mishnah's two cases"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabban Shimon ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "ואדם שהיה מתכוין לחבירו"
+   },
+   "problem": "This is the anonymous Mishnah. Rabban Shimon ben Gamliel first speaks at the end of line 55.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite meaning",
+   "quote": "did not liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ולא פטר"
+   },
+   "problem": "פטר means exempt: for the owner's property, learned from 'his ox', the Torah did not exempt utensils. The English says it did not make him liable for them.",
+   "fix": "and [the Torah] did not exempt"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "as we set it up for regel, where it trampled a child",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דאמר פטור מזה ומזה"
+   },
+   "problem": "This line cites page 44a, where Rav says he is exempt from this and from that. The English belongs to Rashi line 44.",
+   "fix": "page 44a) say that he is exempt from this and from that,"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "say that he is exempt from this and from that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דאוקמינן ברגל שדרסה"
+   },
+   "problem": "This line says that we set it up for regel that trampled a child. The English belongs to Rashi line 35, and here it seems to deny kofer where Rashi affirms it.",
+   "fix": "as we set it up for regel, where it trampled a child"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "since whenever it does see",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "כל כמה דלא חזי"
+   },
+   "problem": "Rashi says that as long as it does not see grass it has not been made a mu'ad. The English drops the negative and reverses the statement.",
+   "fix": "since whenever it does not see"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 597,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Rashi's references to other pages (32a, 41a, 42a, 44a) and the full text of 48a and 49a beyond the context lines."
+ ]
+}

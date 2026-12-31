@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-79a-c3",
+ "daf": "79a",
+ "pageReading": "Lines 1-4: end of the baraita begun on 78b: consecrating, credit, exchange, gift, debt, payment for credit, presents; he pays four and five. Lines 4-12: the Gemara asks what it teaches: the first clause, agency for transgression from the verse's pairing of slaughter and sale; the later clause, a sale to Heaven equals a sale to an ordinary person. Lines 12-23, Mishnah: he pays if theft or slaughter/sale was outside the owner's domain, exempt if all inside; pulled and died inside exempt, lifted or taken out liable; the same when it was given to a kohen, creditor or guardians (Rashi: by the owner, or, mainly, by the thief). Lines 23-24: Ameimar asks if pulling was instituted for guardians. Lines 24-26: Rav Yeimar proves it from the Mishnah. Lines 26-28: Ameimar says it was a thief, and the repeated clause is a thief who stole from a guardian's house. Lines 28-30: Rav Ashi rejects this, and the Gemara concludes that pulling was instituted. Lines 30-31: Rabbi Elazar agrees. Lines 31-33: a baraita agrees and adds that rental is acquired by money, document and possession. Lines 33-34: rental of what? If we say, cut off; line 34 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source credited (wrong layer)",
+   "quote": "the Mishnah puts slaughter and sale together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "וטבחו ומכרו"
+   },
+   "problem": "The words are the verse's (Exodus 21:37), not a Mishnah's; step 5 and the quiz answer of the same topic say the verse.",
+   "fix": "the verse puts slaughter and sale together"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Just as the Sages instituted pulling for buyers, so they instituted pulling for guardians.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "כדרך שתיקנו משיכה בלקוחות"
+   },
+   "problem": "This is Rabbi Elazar's statement and the baraita on lines 30 to 32, in the third topic. Nothing on lines 1 to 12 speaks of pulling or guardians.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara explains three clauses of the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואשמעינן סיפא"
+   },
+   "problem": "The Gemara explains two clauses only, the first (another person slaughtered) and the later one (consecrated), as the next sentence itself lists.",
+   "fix": "The Gemara explains two clauses of the baraita."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "משלם תשלומי ארבעה וחמשה"
+   },
+   "problem": "The ruling is the end of the baraita's own sentence. The Gemara starts to speak only at מאי קמ\"ל.",
+   "fix": "Baraita (continued from 78b)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar brings a proof from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אמר רב יימר ת\"ש"
+   },
+   "problem": "Rav Yeimar brings the proof. Rabbi Elazar speaks only on line 30.",
+   "fix": "Rav Yeimar brings a proof from the Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אמר רב יימר ת\"ש"
+   },
+   "problem": "The proof from the Mishnah is Rav Yeimar's, as the source note on the same step says.",
+   "fix": "Rav Yeimar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar and a baraita say the same.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר ר' אלעזר כדרך שתיקנו"
+   },
+   "problem": "The supporting statement is Rabbi Elazar's.",
+   "fix": "Rabbi Elazar and a baraita say the same."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar and a baraita say so too",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר ר' אלעזר כדרך שתיקנו"
+   },
+   "problem": "The supporting statement is Rabbi Elazar's.",
+   "fix": "Rabbi Elazar and a baraita say so too"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "איתמר נמי אמר ר' אלעזר"
+   },
+   "problem": "The statement introduced by 'it was also stated' is Rabbi Elazar's, as the step's own source note says.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "it died in the owner's domain: obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ברשות הבעלים פטור"
+   },
+   "problem": "The Mishnah quoted here says exempt when the animal died in the owner's domain. The proof depends on that exemption.",
+   "fix": "it died in the owner's domain: exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 a ruling the page does not state",
+   "quote": "The halacha follows Rav Yeimar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "תיקנו משיכה בשומרין ש\"מ"
+   },
+   "problem": "No line says that the halacha follows Rav Yeimar. The Gemara only concludes from the Mishnah that pulling was instituted for guardians.",
+   "fix": "The Gemara concludes that the Sages instituted pulling for guardians."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew; P7",
+   "quote": "and did receive money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולא קיבל דמים"
+   },
+   "problem": "Rashi says he did not receive money. The negative was dropped.",
+   "fix": "and did not receive money"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line; P7",
+   "quote": "guardians, are they liable when it died in its usual way? And further,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "גנב מושכו ויוצא פטור"
+   },
+   "problem": "This English belongs to Rashi line 21. Line 7 explains that the one pulling is the thief and that he is exempt.",
+   "fix": "a thief. \"He was\" - the thief, pulling it and going out; he is exempt"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line; P7",
+   "quote": "a thief. \"He was\" - the thief, pulling it and going out; he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שומרים מי חייבי במתה כדרכה"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 21 asks whether the other guardians are liable when the animal died in its usual way.",
+   "fix": "guardians, are they liable when it died in its usual way? And further,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling; P7",
+   "quote": "can be said to be exempt for unavoidable accidents",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מצי למימר חייב באונסין"
+   },
+   "problem": "Rashi says a borrower can be called liable for unavoidable accidents, in contrast to the other guardians.",
+   "fix": "can be said to be liable for unavoidable accidents"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 195,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's reference to Kiddushin 25b, which is outside the packet"
+ ]
+}

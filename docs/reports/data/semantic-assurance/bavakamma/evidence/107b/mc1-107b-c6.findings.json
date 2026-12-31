@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-107b-c6",
+ "daf": "107b",
+ "pageReading": "Lines 1-3 finish Rami bar Chama: four guardians need partial denial and admission. 3-9 Rava sources each: unpaid (this is it), paid (giving), borrower (and), renter (like one of them). 9-14 Rabbi Chiya bar Yosef: false theft claim liable only if he misappropriated, from the verse. 14-20 Rabbi Chiya bar Abba: Rabbi Yochanan, animal at its trough; Rabbi Zeira asks whether only then. 20-29 Rabbi Chiya bar Abba offers lost-then-stolen exemption; Rabbi Zeira deflects; Rabbi Avin's report agrees. 29-33 Rav Sheshet: misappropriated, exempt. 33-41 Rav Nachman objects from three oaths; 41-45 Rav Sheshet answers. 45-48 Rami bar Chama: money or oath exempts from the fifth; case cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Nachman says that when one claims that a thief took a deposit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     34
+    ],
+    "quote": "אמר רב ששת"
+   },
+   "problem": "Rav Sheshet and Rav Nachman are swapped throughout this topic. Rav Sheshet states that one who misappropriated is exempt and compares the oath to the negligence oath; Rav Nachman objects from the three oaths (אמר ליה רב נחמן והלא שלש שבועות).",
+   "fix": "Exchange the two names everywhere in the topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זו לא שמעתי"
+   },
+   "problem": "The reply 'I have not heard this, but I heard something like it' is Rabbi Chiya bar Abba's answer to Rabbi Zeira's question.",
+   "fix": "Rabbi Chiya bar Abba"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Chiya's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רב ששת"
+   },
+   "problem": "Nothing on the page rules for Rabbi Chiya bar Yosef; Rav Sheshet disputes it and the discussion states no ruling. 'Rabbi Chiya' is also ambiguous between two sages.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reach the other four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואלו הן שומר חנם והשואל נושא שכר"
+   },
+   "problem": "There are four guardians in all, so only three others besides the unpaid guardian.",
+   "fix": "reach the other three?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The same three oaths can be read in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "והלא שלש שבועות משביעין אותו"
+   },
+   "problem": "This sentence about Rav Nachman, Rav Sheshet and the three oaths belongs to lines 33 to 45, not to this topic (lines 1 to 9).",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "\"Exempt\" here means obligated from double payment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "פטור מכפל"
+   },
+   "problem": "Exempt means freed from double payment, not obligated.",
+   "fix": "\"Exempt\" here means exempt from double payment."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the exemption itself is already known",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "דקיימא לן בפרק מרובה"
+   },
+   "problem": "The Gemara here states no such thing; it only asks the question. That the exemption is already known is Rashi's explanation.",
+   "fix": "Rashi explains that the exemption itself is already known, and that the question is what causes it."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in \"HaMafkid\" (there) that this \"shall approach\" is for an oath,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אלא בטענת גנב וזה קודם שטען"
+   },
+   "problem": "The English belongs to Rashi line 45; this line says something else entirely.",
+   "fix": "through a claim of theft, and this one, before he made"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "through a claim of theft, and this one, before he made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בהמפקיד (שם) דהאי ונקרב לשבועה"
+   },
+   "problem": "The English belongs to Rashi line 17; this line says that in HaMafkid this 'shall approach' is for an oath.",
+   "fix": "in \"HaMafkid\" (there) that this \"shall approach\" is for an oath,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "and he is liable for double payment; and the same is true",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ולא מיחייב ליה כפל"
+   },
+   "problem": "The Hebrew says he is not liable for double payment.",
+   "fix": "and he is not liable for double payment; and the same is true of one who lays"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "he is exempt, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "חייב דכתיב על כל דבר פשע"
+   },
+   "problem": "The Hebrew says he is liable, not exempt.",
+   "fix": "he is liable, as it is written, \"for every matter of negligence\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Exodus verse numbers checked from memory only",
+  "Cross-references to other dapim in Rashi and the Sefaria English not looked up"
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-114a-c4",
+ "daf": "114a",
+ "pageReading": "1-4: end of the reason from 113b (on one witness's word); only one witness, not two; only in village courts, since the government court also only imposes an oath. 4-8: Rav Ashi reports the question about an important person; teiku. 9-16: Rav Ashi: one who sells land bordering a fellow Jew to a non-Jew is excommunicated, not for the neighbor's law but for setting a lion on the border, until he accepts the harm. 16-26 Mishnah: goods exchanged by customs collectors or bandits are his, since owners despair; saved goods and bees only if they despaired; Rabbi Yochanan ben Beroka on a woman or minor believed, walking in and paying damage, not cutting the branch; his son Rabbi Yishmael allows cutting and paying. 26-29: baraita, two versions: despair alone does not acquire, or does. 29-35: Rav Ashi limits the first rule to a non-Jewish bandit; Rav Yosef objects that the reverse is more reasonable; the statement is moved to the later rule. 35-43: Mishnah of hides: first opinion thief acquires and robber not, Rabbi Shimon the reverse; Ulla: only where unspecified; Rabbah: even where known; Abaye cites the Mishnah for Ulla; Rabbah has another wording. 43-52: whose view is our Mishnah, and the baraita of consecration; Ulla: known despair; Rabbah: armed bandit and Rabbi Shimon, two kinds of robber; or the baraita is Rabbi, thief like robber. Cut at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "יוחנן בן ברוקה נאמנת אשה או קטן"
+   },
+   "problem": "The one who says a woman or a minor is believed is Rabbi Yochanan ben Beroka. The names of father and son are swapped.",
+   "fix": "Rabbi Yochanan ben Beroka"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan, son of Rabbi Yishmael ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ר' ישמעאל בנו של ר' יוחנן בן ברוקה אומר אף קוצץ"
+   },
+   "problem": "The one who allows cutting the branch is Rabbi Yishmael, son of Rabbi Yochanan ben Beroka; the names are swapped.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan his son says that he may even cut it and pay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ר' ישמעאל בנו של ר' יוחנן בן ברוקה אומר אף קוצץ"
+   },
+   "problem": "The son is Rabbi Yishmael, not Rabbi Yochanan.",
+   "fix": "Rabbi Yishmael his son says that he may even cut it and pay"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ר' ישמעאל בנו של ר' יוחנן בן ברוקה אומר אף קוצץ"
+   },
+   "problem": "The view that allows cutting is Rabbi Yishmael's, not Rabbi Yochanan's.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "Ulla and Rabbah can each explain the Mishnah and the baraita: Ulla through despair that is known, and Rabbah through an armed bandit according to Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לא מצי משתמיט להו ומצי לאסהודי תיקו"
+   },
+   "problem": "This topic (lines 1 to 8) is about testimony and ends with teiku. Ulla and Rabbah belong to lines 43 to 51, another topic.",
+   "fix": "Delete the sentence; end at \"The Gemara leaves the question standing.\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, giving the restated version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מתקיף לה רב יוסף אדרבה איפכא מסתברא"
+   },
+   "problem": "The objection is Rav Yosef's, and it comes before the statement is restated.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מפני שהבעלים מתייאשין מהן"
+   },
+   "problem": "The words \"these are his, because the owners despair\" are the Mishnah's (מתני', lines 16 to 19), quoted again on lines 29 to 30, not a baraita's.",
+   "fix": "the Mishnah's words"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided dispute presented as decided",
+   "quote": "The halacha follows Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ר\"ש אומר חילוף הדברים של גזלן מחשבה מטמאתן"
+   },
+   "problem": "The topic's lines report Rabbi Shimon as one side of a dispute and never rule like him; the field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "The Mishnah disagrees with Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא תיפלוג עליה דעולא דתנן במתני' כוותיה"
+   },
+   "problem": "Abaye argues that the Mishnah is in accordance with Ulla, as the step's own text says.",
+   "fix": "The Mishnah supports Ulla"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides give opposite rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ר\"ש אומר חילוף הדברים"
+   },
+   "problem": "The dispute has two sides, the first opinion and Rabbi Shimon, who says the reverse.",
+   "fix": "The two sides give opposite rulings"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "their despair is not despair. A customs collector is a robber; bandits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "היאך ביאוש ושינוי רשות"
+   },
+   "problem": "The English belongs to another comment (entry 63). This line says that the other person acquired them by despair and a change of possession, nearly the opposite.",
+   "fix": "this other person acquired them through despair and a change of possession. \"If"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "this other person acquired them through despair and a change of possession. \"If",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "יאושן יאוש: מוכס גזלן לסטים"
+   },
+   "problem": "The English belongs to entry 11. This line, completing \"there is no\" from entry 62, says their despair is not despair, then that the customs collector is a robber and bandits (are a thief).",
+   "fix": "their despair is not despair. A customs collector is a robber; bandits"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "the baraita agrees with our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ופליגא ברייתא אמתני"
+   },
+   "problem": "Rashi says that the baraita disagrees with the Mishnah.",
+   "fix": "and the baraita disagrees with our Mishnah"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "he does despair",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "מיניה לא מייאש"
+   },
+   "problem": "Rashi says the owner does not despair, because he knows who took it. The negative is dropped.",
+   "fix": "he does not despair"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 785,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "Whether the rules on walking into another's field and not cutting the branch (lines 23 to 25) are Rabbi Yochanan ben Beroka's own words or the anonymous Mishnah's: the page does not decide it, so the speaker 'Mishnah' on that step is not filed.",
+  "Verse, Mishnah and Talmud references were checked from memory only, with no outside source opened."
+ ]
+}

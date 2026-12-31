@@ -1,0 +1,447 @@
+{
+ "reviewId": "mc1-57b-c4",
+ "daf": "57b",
+ "pageReading": "Lines 1 to 9: the continuation of Abaye's objection to Rav Yosef from a baraita (no double payment for a paid guardian), answered: he pays double only for the armed bandit claim. Lines 9 to 20: Abaye objects from the kal vachomer for a borrower; answer: the principal without an oath is stricter than double with an oath. Lines 20 to 29: proof from the rented cow, assuming Rabbi Yehuda, concluding an armed bandit is a thief. Lines 29 to 36: rejected by Rabbi Meir, by Rabbah bar Avuh's switched version, or by Rabbi Zeira's case of a bandit found unarmed. Lines 36 to 45: an animal that fell into a garden; Rav: it was struck; objection about eating; the link to Rav's reasoning is rejected; the amud breaks off at Rather.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's range",
+   "quote": "The Gemara limits Rav's claim \"it should not have eaten\" to the case where the animal itself was hurt",
+   "problem": "The first topic (lines 1 to 20) ends with a sentence about Rav and the animal, which is the content of the third topic (lines 36 to 45).",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "היה לה שלא תאכל"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The suggestion assumes that this follows Rabbi Zeira",
+   "problem": "The assumption is that the teaching follows Rabbi Yehuda, who says a renter is like a paid guardian.",
+   "fix": "follows Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "סברוה כרבי יהודה דאמר שוכר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that the renter claimed an armed bandit",
+   "problem": "The one who explains that the renter claimed an armed bandit is Rabbi Zeira.",
+   "fix": "Rabbi Zeira says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבי זירא אמר הכא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "the teaching follows Rabbi Zeira, who says that a renter is like a paid guardian",
+   "problem": "The Hebrew names Rabbi Yehuda, not Rabbi Zeira.",
+   "fix": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "סברוה כרבי יהודה דאמר שוכר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Do you think that it follows Rabbi Zeira",
+   "problem": "The Gemara asks about Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "כר\"י דאמר שוכר כנושא שכר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira says: like an unpaid guardian",
+   "problem": "In the switched version Rabbi Yehuda says like an unpaid guardian, and the teaching then follows Rabbi Yehuda (Rashi 46). The step also says it follows Rabbi Zeira.",
+   "fix": "Rabbi Yehuda says: like an unpaid guardian; the teaching follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ר\"י אומר כשומר חנם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "problem": "The speaker of this step is Rabbi Zeira.",
+   "fix": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבי זירא אמר הכא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "by Rabbi Yehuda's case of a bandit found to be unarmed",
+   "problem": "The case is Rabbi Zeira's.",
+   "fix": "Rabbi Zeira's case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבי זירא אמר הכא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda keeps the claim of an armed bandit",
+   "problem": "It is Rabbi Zeira who keeps the claim of an armed bandit.",
+   "fix": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבי זירא אמר הכא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that the renter claimed an armed bandit",
+   "problem": "Both sentences give Rabbi Zeira's answer to Rabbi Yehuda.",
+   "fix": "Rabbi Zeira in both sentences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבי זירא אמר הכא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira says like an unpaid guardian",
+   "problem": "It is Rabbi Yehuda who says like an unpaid guardian in this version.",
+   "fix": "Rabbi Yehuda says like an unpaid guardian.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ר\"י אומר כשומר חנם"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "How does Rabbi Yehuda explain the case of the renter?",
+   "problem": "The explanation asked about is Rabbi Zeira's.",
+   "fix": "How does Rabbi Zeira explain the case of the renter?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבי זירא אמר הכא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the lines",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "problem": "The page states no ruling for any opinion; the topic only examines a proof.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר\"מ אומר כשומר שכר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a borrower never has a double payment",
+   "problem": "The Gemara's lines 15 to 18 do not say this; it is Rashi's explanation.",
+   "fix": "Rashi explains that a borrower never has a double payment...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "תאמר בשואל שאין בו כפל"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word: obligate for exempt",
+   "quote": "does not let it obligated an animal that harmed others",
+   "problem": "The point is that the claim does not exempt an animal that harmed others; the text says obligate (and is ungrammatical).",
+   "fix": "does not let it exempt an animal that harmed others",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לאזוקי היא אחריני דפטירה לשלומי"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "tried by three opposite sides",
+   "problem": "Only two sides are named and exist: the owner of the produce and the owner of the animal.",
+   "fix": "two opposite sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "דאיתזקא היא דמצי א\"ל מריה דפירי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "Wrong speaker; same-screen contradiction",
+   "quote": "Gemara",
+   "problem": "The interpretation that the animal was struck is Rav's, named on these lines; the step credits the Gemara.",
+   "fix": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב בנחבטה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation reversed",
+   "quote": "and I do know where it is taught",
+   "problem": "Rashi says he does not know where it is taught.",
+   "fix": "and I do not know where it is taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולא ידענא היכא תניא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exempt given as obligated",
+   "quote": "who is obligated for them",
+   "problem": "Rashi says the paid guardian is exempt from them.",
+   "fix": "who is exempt for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שפטור עליהן"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "in which he would be exempt? He is liable for theft! Rather, certainly",
+   "problem": "The English belongs to line 41; line 29 says 63b, therefore it is a fine because of the oath.",
+   "fix": "63b); therefore it is a fine because of the oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "הלכך קנסא משום שבועה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "63b); therefore it is a fine because of the oath",
+   "problem": "The English belongs to line 29; line 41 says: that he would be exempt? He is liable for theft! Rather, certainly.",
+   "fix": "in which he would be exempt? He is liable for theft! Rather, certainly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הא מיחייב בגניבה אלא ודאי"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[41].links",
+    "rashi[42].links",
+    "rashi[43].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 test, rated low: Rashi shown under an earlier segment of the same comment",
+   "quote": "he claimed that an armed bandit stole it by force",
+   "problem": "These lines explain the case of line 27 (segment l26) but show only under segment l23.",
+   "fix": "Also link them to bavakamma-057b-l26.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "דקטעין לסטים מזויין גנבה בחזקה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Cross-references to other tractates and pages cited by Rashi were not looked up."
+ ]
+}

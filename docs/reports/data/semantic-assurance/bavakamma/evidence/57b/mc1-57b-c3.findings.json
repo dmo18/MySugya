@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-57b-c3",
+ "daf": "57b",
+ "pageReading": "Lines 1-5: the amud opens inside Abaye's objection to Rav Yosef (who says an armed bandit is a thief): a baraita says a paid guardian does not pay double, yet on this view he would when claiming an armed bandit. 5-9: Rav Yosef answers: the unpaid guardian pays double for all claims, the paid one only for that claim. 9-18: Abaye objects from the baraita that derives a borrower's liability for theft and loss from a paid guardian by an irrefutable kal vachomer; the double payment should refute it. 18-20: Rav Yosef: this tanna holds that principal without an oath is stricter than double with an oath. 20-29: suggested support from the renter who paid without swearing, assuming Rabbi Yehuda (renter like paid guardian). 29-36: rejected: Rabbi Meir; or Rabbah bar Avuh's switched version; or Rabbi Zeira: claimed armed, found unarmed. 36-39: animal fell into a garden; Rav: when struck; Gemara in astonishment: and if it ate, not even what it benefited? 39-44: perhaps Rav follows his own view that it should not have eaten; rejected, since that was said where the animal was hurt, not to exempt it for harming others. 44: 'Rather', cut off. 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav Yosef (continued from 57a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דבעו לסייעיה לרב יוסף"
+   },
+   "problem": "The objector is Abaye, not Rav Yosef. Rav Yosef holds that an armed bandit is a thief (Rashi 35, and 57a line 28 where Abaye challenges Rav Yosef), so he cannot be raising objections to that view. The shown English also names Abaye, and step 5, which belongs to the same objection, is labelled Abaye.",
+   "fix": "Abaye (continued from 57a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Abaye (continued from 57a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דבעו לסייעיה לרב יוסף"
+   },
+   "problem": "The answers that defend the view that an armed bandit is a thief are given by Rav Yosef, whose view it is, not by Abaye. The roles are reversed.",
+   "fix": "Rav Yosef (continued from 57a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9",
+   "quote": "Rav Yosef asked Abaye about Rabbi Yochanan's statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דבעו לסייעיה לרב יוסף"
+   },
+   "problem": "The background reverses the two sages. On 57a line 28 Abaye asks Rav Yosef, Rav Yosef explains it as a claim of an armed bandit and says that such a bandit is a thief, and Abaye then begins the objection. Rashi 35 on this amud confirms that the view is Rav Yosef's.",
+   "fix": "Abaye asked Rav Yosef about Rabbi Yochanan's statement ... Rav Yosef explained it ... Abaye then began to raise an objection."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi explains that this is a Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מתניתא היא"
+   },
+   "problem": "Rashi says it is a matnita, a baraita, and that he does not know where it is taught. It is not a Mishnah, and the topic's own opening says that Rashi identifies it as a baraita.",
+   "fix": "Rashi explains that this is a baraita."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "קסבר האי תנא"
+   },
+   "problem": "No line of the topic states a halachic ruling. The topic only answers two objections, ending with what this tanna holds.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Gemara limits Rav's claim \"it should not have eaten\" to the case where the animal itself was hurt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "היכא דאיתזקא היא"
+   },
+   "problem": "This sentence belongs to the topic of the animal in the garden (lines 40 to 44). Nothing in lines 1 to 20 speaks of Rav or of an animal that ate.",
+   "fix": "Delete the last sentence of the field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "who switches the three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר\"מ אומר כשומר שכר ר\"י אומר כשומר חנם"
+   },
+   "problem": "Only two opinions are switched, Rabbi Meir's and Rabbi Yehuda's.",
+   "fix": "who switches the two opinions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "He did not say it to obligated an animal that harms others",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "דפטירה לשלומי מי אמר"
+   },
+   "problem": "The Gemara asks whether Rav said his words to exempt from payment an animal that harms others. The text says obligate, the reverse.",
+   "fix": "He did not say it to exempt an animal that harms others."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "and I would be exempt. \"To the renter\" - for since he paid,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מתניתא היא"
+   },
+   "problem": "This English translates Rashi line 33, not line 1. Line 1 says that the teaching is a baraita whose place Rashi does not know, then opens the next comment.",
+   "fix": "\"No, if you say\", etc. - this is a baraita [and I do not know where it is taught]. \"For all"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "this is a baraita [and I do not know where it is taught]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לשוכר דכיון דשילם"
+   },
+   "problem": "This English translates Rashi line 1, not line 33. Line 33 ends the renter's words and explains why the double payment goes to the renter: because he paid.",
+   "fix": "and I would be exempt. \"To the renter\" - for since he paid,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "who does pay double",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בשומר שכר שאינו משלם כפל"
+   },
+   "problem": "The Hebrew says that the paid guardian does not pay double. The negative is missing, so the line says the opposite.",
+   "fix": "who does not pay double"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "he could liable himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דאי בעי פטר נפשיה"
+   },
+   "problem": "The Hebrew says he could exempt himself. The English says the reverse.",
+   "fix": "that if he wanted, he could exempt himself."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 367,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's references to other pages (Bava Kamma 47b and 63b, Bava Metzia 93a) could not be looked up in the packet."
+ ]
+}

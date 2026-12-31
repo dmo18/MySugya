@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "25b",
- "candidateFingerprint": "e12d8ca479f127fddff26d4e52e5ce9599c595824f8492e42a55bb7c5d9d9cde",
+ "candidateFingerprint": "cd436e70e2c1e86a80ce851c4f7dbaf98d16f4138ede7211268edb51d51afb3e",
  "layerFingerprints": {
-  "writeup": "52527821c42bca2054c2bdc041075dec68760975e87825a0224b34bdefede211",
+  "writeup": "e0e6f272078b765e4b0d94d477b59dc6a8672b764bd962a1709ec28654c48f64",
   "rashiEn": "b4ccccd7afb51d277919f218c1b33a9d92f348ffe105f35c8af181c9a22f593d",
   "rashiLink": "540314060c3628c48ce2d8ee0883680a763178694e94766012526345318dd653",
-  "segmentEn": "99a94c9c1c765698a5b40038c56869674d49853a5a819b5a0a55788a45acce20",
+  "segmentEn": "d6bfa8f82e714ee7d3f7b1459b9b03f9f785a500bff69b88bbd1b76368a05e52",
   "layout": "a1c4440a3a7920538a44c45e29b5a2d0f7179f267ef49247845c5f2dd2a2f566",
   "rashiHe": "f1c1aa9e7be0db9a6f5ef1333035762564124676c123592cdd388aa526742015"
  },
@@ -78,12 +78,79 @@
     "handback": "4d35288291d2723e390b70ed98631b235a7507fa9823ac50c1549ca57522a2fc"
    },
    "ledgerEntries": 290,
-   "ledgerClaims": 410,
+   "ledgerClaims": 410
+  },
+  {
+   "reviewId": "mc1-25b-c3",
+   "contextId": "a2b9227e077f16ff1",
+   "role": "confirmation",
+   "candidateFingerprint": "cd436e70e2c1e86a80ce851c4f7dbaf98d16f4138ede7211268edb51d51afb3e",
+   "reviewerModel": "opus",
+   "agentId": "a2b9227e077f16ff1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "866d9610dff62f04c9cc943bfa8ab235266e42464df91d7f99f9a6e836aec9a6",
+    "handback": "72d11669a29b523972b9075f6bbe368a231780402f444b1232fed0a968ba1f86",
+    "key": "ea743a367c2e2fc349f6eeba3aeea71566169e266abb261169ba3ce8737c97df"
+   }
+  },
+  {
+   "reviewId": "mc1-25b-c4",
+   "contextId": "acadec19027473323",
+   "role": "confirmation",
+   "candidateFingerprint": "cd436e70e2c1e86a80ce851c4f7dbaf98d16f4138ede7211268edb51d51afb3e",
+   "reviewerModel": "sonnet",
+   "agentId": "acadec19027473323",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2cdeac69d53e28b370133784bff19f770f3d561caea2b346f1bd37a33124a219",
+    "handback": "8baf12506ca89c3c9edf103ce3c000daf6ff5d6b223bb8394faf39febd3a2249",
+    "key": "b3563c624d37e9109cfb8b2b0fe3bfeda649eee1946485bf04a94d9f740c09cc"
+   }
+  },
+  {
+   "reviewId": "mc1-25b-l2",
+   "contextId": "a478ba2c854d68d3f",
+   "role": "ledger",
+   "candidateFingerprint": "cd436e70e2c1e86a80ce851c4f7dbaf98d16f4138ede7211268edb51d51afb3e",
+   "reviewerModel": "opus",
+   "agentId": "a478ba2c854d68d3f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "36f5b44a95197051989de78f8d5a3fb2d8c7fd57be9b9fb881e67ad54ca73158",
+    "handback": "a7bb1b13a7c4c4dc634e62c03e4f9a826f7cdbdae01933b52f54ed3a388b9b2c"
+   },
+   "ledgerEntries": 290,
+   "ledgerClaims": 491,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "d0345a2a81f5a94ebfcebae0ae0d76144ad21139388f65910004820d6ee600a2",
- "independentRulingsSha256": "bf45adc3ff88cc1fbeae568185f47ae1a71e79fcacc067ce7f8e00fd6d573311",
+ "adjudicationSha256": "330f63229fdb0e984e4b41f7194755724769d32954a42ce938c611d0984ec074",
+ "independentRulingsSha256": "94277a5a3acb22e5d2b02a71ba47597b2a0d4249b20d6d5838e998276cc26b8b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -101,10 +168,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
-  "Printed Gemara line 47 reads 'eino din' in the scan and 'einan din' in our page view. The study text is right; logged as spelling and left."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Printed Gemara line 47 reads 'eino din' in the scan and 'einan din' in our page view. The study text is right; logged as spelling and left.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

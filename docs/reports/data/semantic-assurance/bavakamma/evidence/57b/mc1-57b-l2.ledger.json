@@ -1,0 +1,6274 @@
+{
+ "module": "bavakamma",
+ "daf": "57b",
+ "candidateFingerprint": "651ef526b821bed62b7b3307a5990d24edd6a3a9ad6b5c845696acd0067bbbd3",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-057b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 20
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "57a",
+    "startVilnaLine": 28,
+    "endVilnaLine": 37,
+    "justification": "57a lines 28 to 36 hold the exchange of Abaye with Rav Yosef and end with the formula of an objection; 57b opens inside the teaching that objection quotes, with no new speaker formula."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read each step against lines 1 to 20; the two objections and two replies match the Hebrew."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Steps 1, 2, 4 and 6 Abaye, 3 and 7 Rav Yosef, both marked as continued from 57a, where line 28 names them."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step speakers compared with the prerequisite item and whats; no two fields name different speakers."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Memory anchor, aha moment, takeaway and quiz answers all give the oath distinction of lines 19 to 20."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says only that both objections are answered, which lines 5 and 18 show; it does not settle the bandit question."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing from 58a; the topic ends at line 20."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The added facts (baraita, borrower never has double, false oath and witnesses) are in Rashi 1, 14 to 18 and 22 to 28."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items checked: all claims against one claim, and the principal without an oath."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, right for an analytical exchange."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary sentences one to three match lines 1 to 20."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Eight learning fields read one by one; each fits lines 2 to 20."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The one misconception is refuted by line 9."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Reason for topic s02 fits line 20, shall we say it supports him."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Two contrasts, guardians on lines 6 to 9 and oath on lines 19 to 20, both accurate."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "All step and quiz links from line 1 to line 20 hold the words their notes name."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Highest link is line 20 and the lowest line 1; the shared line 20 is declared."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "An unpaid guardian, who watches another's item without pay.",
+     "claims": [
+      {
+       "claim": "the guardian who watches for nothing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אמרת בשומר חנם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שומר חנם",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "בשומר חנם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "shomer chinam",
+     "claims": [
+      {
+       "claim": "reads shomer chinam",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l01",
+        "quote": "בְּשׁוֹמֵר חִנָּם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A paid guardian. He is exempt if the item is broken or dies, and liable for theft and loss.",
+     "claims": [
+      {
+       "claim": "a paid guardian is exempt if it is broken or dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומה שומר שכר שפטר בו שבורה ומתה"
+       }
+      },
+      {
+       "claim": "he is liable for theft and loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "חייב בגניבה ואבידה"
+       }
+      },
+      {
+       "claim": "Rashi: the exemption is written about him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שפטר בו שבורה ומתה. דכתיב ביה ומת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שומר שכר",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שומר שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "shomer sachar",
+     "claims": [
+      {
+       "claim": "reads shomer sachar",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l09",
+        "quote": "שׁוֹמֵר שָׂכָר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The double payment.",
+     "claims": [
+      {
+       "claim": "double payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "תשלומי כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תשלומי כפל",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "תשלומי כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "tashlumei chefel",
+     "claims": [
+      {
+       "claim": "reads tashlumei chefel",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l01",
+        "quote": "תַּשְׁלוּמֵי כֶפֶל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "An armed bandit.",
+     "claims": [
+      {
+       "claim": "armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "לסטים מזויין",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "listim mezuyan",
+     "claims": [
+      {
+       "claim": "reads listim mezuyan",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l03",
+        "quote": "לִסְטִים מְזוּיָּין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "An argument from a lighter case to a stricter one.",
+     "claims": [
+      {
+       "claim": "the argument is called kal vachomer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמרת ק\"ו"
+       }
+      },
+      {
+       "claim": "from the guardian who is exempt for broken and dead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שומר שכר שפטר בו שבורה ומתה"
+       }
+      },
+      {
+       "claim": "to the borrower who is liable for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "שואל שחייב בשבורה ומתה אינו דין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "קל וחומר",
+     "claims": [
+      {
+       "claim": "the term written out in the pointed text",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l09",
+        "quote": "קַל וָחוֹמֶר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "kal vachomer",
+     "claims": [
+      {
+       "claim": "reads kal vachomer",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l09",
+        "quote": "אָמַרְתָּ קַל וָחוֹמֶר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "The principal: the value of the item itself, without the double payment.",
+     "claims": [
+      {
+       "claim": "the principal, set against the double payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קרנא בלא שבועה עדיפא מכפילא"
+       }
+      },
+      {
+       "claim": "Rashi: the principal is what a guilty guardian owes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "בקרנא ומי שאינו בא לגנוב את הקרן לא ישלם כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "קרנא",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קרנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "karna",
+     "claims": [
+      {
+       "claim": "reads karna",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-057b-l18",
+        "quote": "קַרְנָא בְּלֹא שְׁבוּעָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with an objection to the view that an armed bandit counts as a thief, from a teaching that a paid guardian does not pay the double payment. The answer is that he does pay double in one case, when he claims that an armed bandit took the item. A second objection comes from the kal vachomer that makes a borrower liable for theft and loss, and the answer is that this tanna holds that the principal without an oath is stricter than double with an oath. The Gemara then looks for support in the case of a renter who paid for a stolen cow without swearing. It rejects the support in three ways: by Rabbi Meir's opinion, by the version of Rabbah bar Avuh, and by Rabbi Zeira's case of a bandit found to be unarmed. The last topic is an animal that fell into a garden and benefited, which Rav explains as an animal struck in the fall. The Gemara asks whether the owner pays if the animal ate, rejects one suggestion about Rav, and is cut off after the word \"Rather\".",
+     "claims": [
+      {
+       "claim": "the teaching: a paid guardian does not pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תאמר בשומר שכר שאינו משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "the objection to the view that an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי ס\"ד לסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "the answer: he pays double only for the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שאינו משלם תשלומי כפל אלא בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "second objection from the kal vachomer about a borrower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "שואל שחייב בשבורה ומתה אינו דין שחייב בגניבה ואבידה"
+       }
+      },
+      {
+       "claim": "answer: principal without oath is stricter than double with oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "קסבר האי תנא קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      },
+      {
+       "claim": "support is sought from a renter who paid without swearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         22
+        ],
+        "quote": "לימא מסייע ליה השוכר פרה מחבירו ונגנבה ואמר הלה הריני משלם ואיני נשבע"
+       }
+      },
+      {
+       "claim": "rejection by Rabbi Meir's opinion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דלמא כר\"מ ס\"ל"
+       }
+      },
+      {
+       "claim": "rejection by the version of Rabbah bar Avuh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "איבעית אימא כדמחליף רבה בר אבוה ותני"
+       }
+      },
+      {
+       "claim": "rejection by Rabbi Zeira's unarmed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "רבי זירא אמר הכא במאי עסקינן בטוען טענת לסטים מזויין ונמצא לסטים שאינו מזויין"
+       }
+      },
+      {
+       "claim": "an animal fell into a garden and benefited; Rav: when struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         38
+        ],
+        "quote": "נפלה לגינה ונהנית משלמת מה שנהנית: אמר רב בנחבטה"
+       }
+      },
+      {
+       "claim": "the question whether there is payment if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה משלמת"
+       }
+      },
+      {
+       "claim": "the suggestion about Rav is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אמרי הכי השתא אימור דאמר רב התם"
+       }
+      },
+      {
+       "claim": "cut off after the word Rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מי אמר אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Unpaid guardian and paid guardian",
+     "claims": [
+      {
+       "claim": "the unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא אם אמרת בשומר חנם"
+       }
+      },
+      {
+       "claim": "the paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "תאמר בשומר שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If you say of an unpaid guardian",
+     "claims": [
+      {
+       "claim": "if you say of an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אם אמרת בשומר חנם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Will you say of a paid guardian",
+     "claims": [
+      {
+       "claim": "will you say of a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כפל תאמר בשומר שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye (continued from 57a)",
+     "claims": [
+      {
+       "claim": "the previous amud ends as Abaye objects to Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "גנב הוא איתיביה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Abaye is the one speaking to Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"ל אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Continued speaker label under precedent P15; the amud opens with no new speaker formula."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "The teaching says: No. If you say this of an unpaid guardian, who pays the double payment, will you say it of a paid guardian, who does not pay the double payment? Rashi explains that this is a baraita.",
+     "claims": [
+      {
+       "claim": "an unpaid guardian pays the double payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אם אמרת בשומר חנם שכן משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "a paid guardian does not pay it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תאמר בשומר שכר שאינו משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "Rashi: this is a baraita",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מתניתא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 3 are the words of a teaching being quoted, before the objection from it begins with the words if you think."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "A paid guardian would pay double",
+     "claims": [
+      {
+       "claim": "it turns out a paid guardian pays double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "נמצא בשומר שכר משלם תשלומי כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If you think an armed bandit",
+     "claims": [
+      {
+       "claim": "if you think an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ואי ס\"ד לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A paid guardian would pay",
+     "claims": [
+      {
+       "claim": "a paid guardian would pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בשומר שכר משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye (continued from 57a)",
+     "claims": [
+      {
+       "claim": "the objection opened on 57a goes on here",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איתיביה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Abaye is the one speaking to Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Continued speaker label under P15; the reply he said to him on line 5 confirms that the objector is still speaking."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "If you think that an armed bandit is a thief, it turns out that a paid guardian does pay the double payment, when he claims that an armed bandit took the item.",
+     "claims": [
+      {
+       "claim": "if an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי ס\"ד לסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "a paid guardian does pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "נמצא בשומר שכר משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "when he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 5 draw from the opposing view a result that contradicts the quoted teaching, which is an objection."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "All his claims, or one claim",
+     "claims": [
+      {
+       "claim": "for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בכל טענותיו"
+       }
+      },
+      {
+       "claim": "only for one claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אלא בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Double for all his claims",
+     "claims": [
+      {
+       "claim": "double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "משלם תשלומי כפל בכל טענותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Only the armed bandit claim",
+     "claims": [
+      {
+       "claim": "only the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אלא בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef (continued from 57a)",
+     "claims": [
+      {
+       "claim": "the person objected to replies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל הכי"
+       }
+      },
+      {
+       "claim": "the one Abaye addresses is Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "This is what the teaching says: an unpaid guardian pays double for all his claims, but a paid guardian pays double only when he claims an armed bandit. Rashi explains that \"all his claims\" means every claim of a thief, armed or not.",
+     "claims": [
+      {
+       "claim": "this is what the teaching says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "הכי קאמר"
+       }
+      },
+      {
+       "claim": "an unpaid guardian pays double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בשומר חנם שכן משלם תשלומי כפל בכל טענותיו"
+       }
+      },
+      {
+       "claim": "a paid guardian only for an armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "בשומר שכר שאינו משלם תשלומי כפל אלא בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "Rashi: all claims of a thief, armed or not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כל טענות שעל ידי גנב בין מזויין ובין שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Not a defect: Rashi 5 to 6 also gives the reason a paid guardian pays no double for an unarmed thief (he was not exempting himself from the principal). The field does not state it, but the step can be followed without it: the glossary says he is liable for theft, and step 6 gives the same principle for the borrower."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "He said to him, this is what it says, on lines 5 to 9 rereads the teaching and so answers the objection."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Another teaching: the borrower",
+     "claims": [
+      {
+       "claim": "a teaching about broken or dead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונשבר או מת"
+       }
+      },
+      {
+       "claim": "it concerns the borrower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שואל שחייב בשבורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"And it is broken or dies\"",
+     "claims": [
+      {
+       "claim": "the verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונשבר או מת אין לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Theft and loss, from where?",
+     "claims": [
+      {
+       "claim": "theft and loss, from where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "גניבה ואבידה מנין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye (continued from 57a)",
+     "claims": [
+      {
+       "claim": "an objection by the same objector",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "איתיביה"
+       }
+      },
+      {
+       "claim": "Abaye is the one speaking to Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"ל אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "He raises an objection from a teaching on \"and it is broken or dies\". From that verse I have only broken and dead. From where do we know theft and loss?",
+     "claims": [
+      {
+       "claim": "an objection from the teaching on and it is broken or dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "איתיביה ונשבר או מת"
+       }
+      },
+      {
+       "claim": "I have only broken and dead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אין לי אלא שבורה ומתה"
+       }
+      },
+      {
+       "claim": "from where theft and loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "גניבה ואבידה מנין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 9 opens with the Gemara's formula for raising an objection from a teaching, and lines 10 to 11 start quoting it."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "From the paid guardian to the borrower",
+     "claims": [
+      {
+       "claim": "starts from the paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומה שומר שכר"
+       }
+      },
+      {
+       "claim": "arrives at the borrower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שואל שחייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Exempt for broken and dead",
+     "claims": [
+      {
+       "claim": "exempt for broken and dead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שפטר בו שבורה ומתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The borrower is liable for broken",
+     "claims": [
+      {
+       "claim": "the borrower is liable for broken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שואל שחייב בשבורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "It has no refutation",
+     "claims": [
+      {
+       "claim": "it has no refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "שאין עליו תשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "The teaching, quoted in the objection",
+     "claims": [
+      {
+       "claim": "the derivation is inside the quoted teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "איתיביה ונשבר או מת אין לי אלא שבורה ומתה גניבה ואבידה מנין אמרת ק\"ו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "A paid guardian is exempt for broken and dead and is liable for theft and loss. A borrower is liable for broken and dead, so is it not logical that he is liable for theft and loss? The teaching adds: this is a kal vachomer that has no refutation.",
+     "claims": [
+      {
+       "claim": "a paid guardian is exempt for broken and dead, liable for theft and loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ומה שומר שכר שפטר בו שבורה ומתה חייב בגניבה ואבידה"
+       }
+      },
+      {
+       "claim": "a borrower, liable for broken and dead, is surely liable for theft and loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "שואל שחייב בשבורה ומתה אינו דין שחייב בגניבה ואבידה"
+       }
+      },
+      {
+       "claim": "a kal vachomer that has no refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וזהו ק\"ו שאין עליו תשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11 to 15 derive the borrower's liability for theft and loss by a kal vachomer from the paid guardian."
+    },
+    {
+     "path": "argumentFlow[s01-step-06].label",
+     "class": "SEMANTIC",
+     "value": "There should be a refutation",
+     "claims": [
+      {
+       "claim": "why has it no refutation; it can be refuted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אמאי אין עליו תשובה איכא למפרך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Why is there no refutation?",
+     "claims": [
+      {
+       "claim": "why is there no refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אמאי אין עליו תשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A paid guardian pays",
+     "claims": [
+      {
+       "claim": "a paid guardian pays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לשומר שכר שכן משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye (continued from 57a)",
+     "claims": [
+      {
+       "claim": "the objector speaks until the reply on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לסטים מזויין א\"ל קסבר"
+       }
+      },
+      {
+       "claim": "Abaye is the one speaking to Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].text",
+     "class": "SEMANTIC",
+     "value": "If you think that an armed bandit is a thief, why does it have no refutation? One can refute it: a paid guardian pays double when he claims an armed bandit. Rashi explains that a borrower never has a double payment, since he is liable for accidents and owes the principal even when he claims that an armed bandit took the item.",
+     "claims": [
+      {
+       "claim": "if an armed bandit is a thief, why no refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ואי ס\"ד לסטים מזויין גנב הוא אמאי אין עליו תשובה"
+       }
+      },
+      {
+       "claim": "a paid guardian pays double when he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מה לשומר שכר שכן משלם תשלומי כפל בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "Rashi: a borrower never has double, as he is liable for accidents",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "בשואל שאין בו כפל לעולם דהא מיחייב באונסין"
+       }
+      },
+      {
+       "claim": "Rashi: he owes the principal even when he claims an armed bandit took it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "וכי נמי טעין לסטים מזויין נטלו הימנו הוה מיחייב נפשיה בקרנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 15 to 18 offer a refutation of the kal vachomer in order to challenge the opposing view, which is an objection."
+    },
+    {
+     "path": "argumentFlow[s01-step-07].label",
+     "class": "SEMANTIC",
+     "value": "The principal without an oath",
+     "claims": [
+      {
+       "claim": "the principal without an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קרנא בלא שבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The principal without an oath",
+     "claims": [
+      {
+       "claim": "the principal without an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "תנא קרנא בלא שבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "With an oath",
+     "claims": [
+      {
+       "claim": "with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "בשבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef (continued from 57a)",
+     "claims": [
+      {
+       "claim": "the reply to the objector",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "א\"ל קסבר"
+       }
+      },
+      {
+       "claim": "the one Abaye addresses is Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].text",
+     "class": "SEMANTIC",
+     "value": "This tanna holds that the principal without an oath is stricter than the double payment with an oath. Rashi explains that the borrower is liable for broken and dead without any false oath, while the double payment does not apply to guardians until one swears falsely that the item was stolen and witnesses then come.",
+     "claims": [
+      {
+       "claim": "this tanna holds the principal without an oath is stricter than double with one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "קסבר האי תנא קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      },
+      {
+       "claim": "Rashi: the borrower is liable for broken and dead with no false oath",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שואל עדיף שמתחייב בשבורה ומתה בלא שום שבועת שקר"
+       }
+      },
+      {
+       "claim": "Rashi: no double for guardians until a false oath and then witnesses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "דכפל אינו בשומרין עד שישבע לשקר שנגנבה הימנו ואח\"כ באו עדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "He said to him, this tanna holds, on lines 18 to 20 replies to the second objection."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Following two objections that both turn on when each guardian owes double, principal or an oath makes this topic hard."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a paid guardian can sometimes owe a double payment, is he still the lighter case compared with a borrower?",
+     "claims": [
+      {
+       "claim": "a paid guardian sometimes owes double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לשומר שכר שכן משלם תשלומי כפל בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "the comparison treats him as lighter than the borrower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "שואל שחייב בשבורה ומתה אינו דין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "If an armed bandit counts as a thief: two objections",
+     "claims": [
+      {
+       "claim": "if an armed bandit counts as a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "לסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "first objection: a paid guardian would pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "נמצא בשומר שכר משלם"
+       }
+      },
+      {
+       "claim": "second objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "איתיביה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens in the middle of a teaching, which Rashi identifies as a baraita. It says that an unpaid guardian pays the double payment (kefel) and a paid guardian does not. The objection is that if an armed bandit counts as a thief, a paid guardian does pay double, when he claims that an armed bandit took the item. The answer is that the teaching means this: an unpaid guardian pays double for all his claims, but a paid guardian only when he claims an armed bandit. A second objection comes from a teaching that learns a borrower's liability for theft and loss from a paid guardian, and says that this kal vachomer (an argument from the lighter case to the stricter one) has no refutation. If an armed bandit is a thief, there should be a refutation: a paid guardian has a double payment. The answer is that this tanna holds that paying the principal without an oath is stricter than paying double with an oath.",
+     "claims": [
+      {
+       "claim": "Rashi identifies the teaching as a baraita",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מתניתא היא"
+       }
+      },
+      {
+       "claim": "an unpaid guardian pays double and a paid one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "אם אמרת בשומר חנם שכן משלם תשלומי כפל תאמר בשומר שכר שאינו משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "if an armed bandit is a thief a paid guardian does pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ואי ס\"ד לסטים מזויין גנב הוא נמצא בשומר שכר משלם תשלומי כפל בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "unpaid: double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תשלומי כפל בכל טענותיו"
+       }
+      },
+      {
+       "claim": "paid: only when he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "בשומר שכר שאינו משלם תשלומי כפל אלא בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "the borrower's liability is learned from a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "שואל שחייב בשבורה ומתה אינו דין שחייב בגניבה ואבידה"
+       }
+      },
+      {
+       "claim": "a kal vachomer with no refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וזהו ק\"ו שאין עליו תשובה"
+       }
+      },
+      {
+       "claim": "there should be a refutation, his double payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איכא למפרך מה לשומר שכר שכן משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "the tanna holds the principal without an oath is stricter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "קסבר האי תנא קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The double payment is not treated as the stricter law here. What counts for this tanna is that the borrower pays the principal without an oath.",
+     "claims": [
+      {
+       "claim": "double payment is outweighed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "עדיפא מכפילא"
+       }
+      },
+      {
+       "claim": "the borrower pays the principal with no oath",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שואל עדיף שמתחייב בשבורה ומתה בלא שום שבועת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Each teaching is read again. The first contrasts double payment for all claims with double payment for one claim. The second holds that the borrower's payment of the principal without an oath outweighs the paid guardian's double payment with an oath.",
+     "claims": [
+      {
+       "claim": "the first teaching: all claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שכן משלם תשלומי כפל בכל טענותיו"
+       }
+      },
+      {
+       "claim": "against one claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שאינו משלם תשלומי כפל אלא בטוען"
+       }
+      },
+      {
+       "claim": "the second: principal without oath outweighs double with oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      },
+      {
+       "claim": "Rashi: that is the borrower against the paid guardian",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שואל עדיף שמתחייב בשבורה ומתה בלא שום שבועת שקר משומר שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "If an armed bandit is a thief, a paid guardian who claims that an armed bandit took the item pays the double payment. One teaching says that a paid guardian does not pay double, and another says that a comparison with him has no refutation.",
+     "claims": [
+      {
+       "claim": "if a bandit is a thief, a paid guardian who claims one pays double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "לסטים מזויין גנב הוא נמצא בשומר שכר משלם תשלומי כפל בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "one teaching says he does not pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשומר שכר שאינו משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "the other says the comparison has no refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ק\"ו שאין עליו תשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Can an armed bandit count as a thief if a teaching says that a paid guardian does not pay double?",
+     "claims": [
+      {
+       "claim": "can an armed bandit be a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי ס\"ד לסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "when the teaching says a paid guardian does not pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שכר שאינו משלם תשלומי כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The words \"does not pay double\" sound complete. The answer adds one exception to them: a paid guardian does pay double when he claims that an armed bandit took the item.",
+     "claims": [
+      {
+       "claim": "the bare words does not pay double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שאינו משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "the answer adds the exception of the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "כפל אלא בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The principal without an oath outweighs double with an oath.",
+     "claims": [
+      {
+       "claim": "the principal without an oath outweighs double with one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both objections receive an answer. In the first teaching, a paid guardian does pay double in one case, the claim of an armed bandit. In the second, the double payment is not a refutation, since this tanna holds that the principal without an oath is stricter.",
+     "claims": [
+      {
+       "claim": "first answer: double in one case, the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שאינו משלם תשלומי כפל אלא בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "second answer: the principal without an oath is stricter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "א\"ל קסבר האי תנא קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      },
+      {
+       "claim": "Rashi: the double payment is no stringency",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אין זה חומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In the view given here to the tanna, paying the principal without an oath is stricter than paying double with an oath, so the borrower remains the stricter case.",
+     "claims": [
+      {
+       "claim": "the view given to this tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "קסבר האי תנא"
+       }
+      },
+      {
+       "claim": "principal without oath is stricter than double with oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      },
+      {
+       "claim": "Rashi: the borrower is the stricter case",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שואל עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states an idea about what makes a payment stricter, ascribed to this tanna, and gives no practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The answer says that he does pay double when he claims that an armed bandit took the item. An unpaid guardian pays double for all his claims.",
+     "claims": [
+      {
+       "claim": "he pays double when he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "an unpaid guardian pays double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בשומר חנם שכן משלם תשלומי כפל בכל טענותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "After the first answer, a paid guardian still never pays the double payment.",
+     "claims": [
+      {
+       "claim": "the first answer, which gives him double in one case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "בשומר שכר שאינו משלם תשלומי כפל אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A stated misconception; the quote is the line that refutes it."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (57a): Abaye asked Rav Yosef about Rabbi Yochanan's statement that one who claims that a lost item was stolen pays the double payment. Rav Yosef explained it as a claim that an armed bandit took it, and said that an armed bandit counts as a thief since he hides from people. Abaye then began to raise an objection.",
+     "claims": [
+      {
+       "claim": "Abaye asked Rav Yosef",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"ל אביי לרב יוסף"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Yochanan: one who claims a lost item was stolen pays double",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         30,
+         32
+        ],
+        "quote": "אמר רבי יוחנן הטוען טענת גנב באבידה משלם תשלומי כפל"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Yosef explains it as a claim of an armed bandit",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "הכא במאי עסקינן כגון שטוען טענת לסטים מזויין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "he counts as a thief since he hides from people",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לסטים מזויין כיון דמיטמר מאינשי גנב הוא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "an objection then begins",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איתיביה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "An unpaid guardian pays double for all his claims. A paid guardian pays double only when he claims that an armed bandit took the item.",
+     "claims": [
+      {
+       "claim": "unpaid: double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "חנם שכן משלם תשלומי כפל בכל טענותיו"
+       }
+      },
+      {
+       "claim": "paid: only for the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שכר שאינו משלם תשלומי כפל אלא בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the first answer, how do an unpaid guardian and a paid guardian differ about the double payment?",
+     "claims": [
+      {
+       "claim": "the first answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "א\"ל הכי קאמר"
+       }
+      },
+      {
+       "claim": "contrasts the two guardians",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "תאמר בשומר שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Double for all his claims",
+     "claims": [
+      {
+       "claim": "double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כפל בכל טענותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Only the armed bandit claim",
+     "claims": [
+      {
+       "claim": "only the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אלא בטוען טענת לסטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "This tanna holds that the principal without an oath is stricter than the double payment with an oath.",
+     "claims": [
+      {
+       "claim": "this tanna holds the principal without an oath is stricter than double with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "קסבר האי תנא קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the paid guardian's double payment not refute the kal vachomer about the borrower?",
+     "claims": [
+      {
+       "claim": "the double payment as a refutation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איכא למפרך מה לשומר שכר שכן משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "of the kal vachomer about the borrower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שואל שחייב בשבורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The principal without an oath",
+     "claims": [
+      {
+       "claim": "the principal without an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קרנא בלא שבועה עדיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It looks for support for the view that an armed bandit is a thief.",
+     "claims": [
+      {
+       "claim": "shall we say it supports",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לימא מסייע ליה"
+       }
+      },
+      {
+       "claim": "the view that an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An unpaid guardian who pays double for every claim of a thief, beside a paid guardian who pays double only for the claim of an armed bandit",
+     "claims": [
+      {
+       "claim": "unpaid: double for all his claims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בשומר חנם שכן משלם תשלומי כפל בכל"
+       }
+      },
+      {
+       "claim": "Rashi: every claim of a thief",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כל טענות שעל ידי גנב"
+       }
+      },
+      {
+       "claim": "paid: only the armed bandit claim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "בשומר שכר שאינו משלם תשלומי כפל אלא בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 6 to 9 set the unpaid guardian's all claims against the paid guardian's one claim, so a side by side contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A borrower paying the principal without an oath, beside a paid guardian paying double with an oath",
+     "claims": [
+      {
+       "claim": "the principal without an oath against double with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "קרנא בלא שבועה עדיפא מכפילא בשבועה"
+       }
+      },
+      {
+       "claim": "Rashi: the borrower",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שואל עדיף שמתחייב"
+       }
+      },
+      {
+       "claim": "Rashi: the paid guardian's double payment",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "שיש בשומר שכר כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 19 to 20 weigh the principal without an oath against double with an oath, so two figures side by side fit."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-057b-s02",
+   "lineRange": {
+    "startVilnaLine": 20,
+    "endVilnaLine": 36
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Six steps read against lines 20 to 36; the direction of the proof and each rejection is right."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rabbi Zeira on line 34 and Rabbah bar Avuh on line 32 are named as printed."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The usual and switched opinions of Rabbi Meir and Rabbi Yehuda are kept apart in steps 2, 4 and 5, whats and the quiz."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "No secondary field keeps the rejected conclusion of line 29 as final."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says rejected with three readings and no choice, as lines 29 to 36 leave it."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The topic ends at line 36, well before the foot; nothing imported."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Rav Yosef as him, ownership of the stolen cow and force are in Rashi 33 to 35 and 42."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Switched opinions match lines 33 to 34 and Rabbi Zeira's case matches lines 35 to 36."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; no ruling is stated in these lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's three ways of rejection match lines 30, 32 and 34."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Tension, move, blocker, anchor and takeaway compared with lines 21 to 36; all fit."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Rashi 49 to 50 refutes the misconception about Rabbi Zeira."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The reason for topic s01 fits the objections on lines 3 and 9 of this amud."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The sequence follows lines 20 to 23 and the contrast lines 35 to 36."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links on lines 20 to 36 opened one by one; each line carries the words of its note."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Links run from line 20 to line 36, the declared range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "The renter who paid without swearing",
+     "claims": [
+      {
+       "claim": "one rents a cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "השוכר פרה מחבירו"
+       }
+      },
+      {
+       "claim": "pays without swearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הריני משלם ואיני נשבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Shall we say it supports him?",
+     "claims": [
+      {
+       "claim": "shall we say it supports him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לימא מסייע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"I will pay\"",
+     "claims": [
+      {
+       "claim": "I will pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "הריני משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "The thief is found",
+     "claims": [
+      {
+       "claim": "the thief is found",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "נמצא הגנב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a teaching",
+     "claims": [
+      {
+       "claim": "the Gemara introduces it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לימא מסייע"
+       }
+      },
+      {
+       "claim": "and cites a teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "השוכר פרה מחבירו ונגנבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Shall we say that this supports him? One rents a cow from another and it is stolen, and he says, \"I will pay and I will not swear\". Afterward the thief is found. The thief pays the double payment to the renter. Rashi explains that \"him\" is Rav Yosef, who is supported in saying that an armed bandit is a thief, and that the double payment goes to the renter since, once he paid, the stolen cow is his.",
+     "claims": [
+      {
+       "claim": "shall we say this supports him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לימא מסייע ליה"
+       }
+      },
+      {
+       "claim": "one rents a cow and it is stolen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "השוכר פרה מחבירו ונגנבה"
+       }
+      },
+      {
+       "claim": "I will pay and I will not swear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ואמר הלה הריני משלם ואיני נשבע"
+       }
+      },
+      {
+       "claim": "the thief is found and pays double to the renter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ואח\"כ נמצא הגנב משלם תשלומי כפל לשוכר"
+       }
+      },
+      {
+       "claim": "Rashi: support that an armed bandit is a thief",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "מסייע ליה. דלסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "Rashi: him is Rav Yosef",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דבעו לסייעיה לרב יוסף"
+       }
+      },
+      {
+       "claim": "Rashi: once he paid, the stolen cow is his",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דכיון דשילם נמצאת הגניבה שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 20 opens with shall we say it supports him and brings a teaching as backing."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "He could have sworn",
+     "claims": [
+      {
+       "claim": "if he wanted he could exempt himself with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דאי בעי פטר ליה נפשיה בשבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A renter is like a paid guardian",
+     "claims": [
+      {
+       "claim": "a renter is like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "שוכר כנושא שכר דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It follows that if he wanted",
+     "claims": [
+      {
+       "claim": "it follows that if he wanted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מכלל דאי בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara reports the assumption of the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "סברוה כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "They assumed that the teaching follows Rabbi Yehuda, who says that a renter is like a paid guardian. And since it says \"I will pay and I will not swear\", it follows that if he wanted, he could exempt himself with an oath.",
+     "claims": [
+      {
+       "claim": "they assumed it follows Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "סברוה כרבי יהודה"
+       }
+      },
+      {
+       "claim": "who says a renter is like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דאמר שוכר כנושא שכר דמי"
+       }
+      },
+      {
+       "claim": "since it says I will pay and I will not swear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ומדקתני ואמר הריני משלם ואיני נשבע"
+       }
+      },
+      {
+       "claim": "he could have exempted himself with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "מכלל דאי בעי פטר ליה נפשיה בשבועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 24 to 26 use the words since it teaches and it follows, the marks of an inference from wording."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "So an armed bandit is a thief",
+     "claims": [
+      {
+       "claim": "conclude an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He claims an armed bandit",
+     "claims": [
+      {
+       "claim": "he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "טעין טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The thief pays double",
+     "claims": [
+      {
+       "claim": "the thief pays double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "נמצא הגנב משלם תשלומי כפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "An armed bandit is a thief",
+     "claims": [
+      {
+       "claim": "an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks for the case and concludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ה\"ד כגון"
+       }
+      },
+      {
+       "claim": "the conclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "What is the case? He claims that an armed bandit took it, and the teaching says that when the thief is found he pays the double payment to the renter. Conclude from this that an armed bandit is a thief. Rashi explains that such a renter is liable for theft, so the claim that would exempt him must be that an armed bandit took the cow by force.",
+     "claims": [
+      {
+       "claim": "the case: he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ה\"ד כגון דקא טעין טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "the thief when found pays double to the renter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "וקתני ואח\"כ נמצא הגנב משלם תשלומי כפל לשוכר"
+       }
+      },
+      {
+       "claim": "conclude an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "Rashi: he is liable for theft, so he claimed an armed bandit by force",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "הא מיחייב בגניבה אלא ודאי דקטעין לסטים מזויין גנבה בחזקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 26 to 29 work out the case and end with conclude from this, so the step is an inference."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Perhaps it follows Rabbi Meir",
+     "claims": [
+      {
+       "claim": "perhaps it follows Rabbi Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דלמא כר\"מ ס\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Do you think Rabbi Yehuda?",
+     "claims": [
+      {
+       "claim": "do you think it is Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מי סברת כר\"י"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Perhaps Rabbi Meir",
+     "claims": [
+      {
+       "claim": "perhaps Rabbi Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דלמא כר\"מ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אמרי מי סברת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Do you think that it follows Rabbi Yehuda, who says that a renter is like a paid guardian? Perhaps it follows Rabbi Meir, who says that a renter is like an unpaid guardian. Rashi explains that he could then exempt himself even with a thief who was not armed.",
+     "claims": [
+      {
+       "claim": "do you think Rabbi Yehuda, a renter is like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מי סברת כר\"י דאמר שוכר כנושא שכר דמי"
+       }
+      },
+      {
+       "claim": "perhaps Rabbi Meir, a renter is like an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דלמא כר\"מ ס\"ל דאמר שוכר כשומר חנם דמי"
+       }
+      },
+      {
+       "claim": "Rashi: he could exempt himself even with an unarmed thief",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "ובגנב שאינו מזויין הוה פטר נפשיה מעיקרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Do you think, perhaps, on lines 29 to 31 takes away the assumption the support stood on, which is a rejection."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "The opinions switched",
+     "claims": [
+      {
+       "claim": "the opinions are switched",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "כדמחליף רבה בר אבוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar Avuh switches them",
+     "claims": [
+      {
+       "claim": "Rabbah bar Avuh switches them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "כדמחליף רבה בר אבוה ותני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir: like a paid guardian",
+     "claims": [
+      {
+       "claim": "Rabbi Meir: like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ר\"מ אומר כשומר שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: an unpaid guardian",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda: like an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ר\"י אומר כשומר חנם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing Rabbah bar Avuh",
+     "claims": [
+      {
+       "claim": "the Gemara offers another answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "איבעית אימא"
+       }
+      },
+      {
+       "claim": "citing Rabbah bar Avuh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "רבה בר אבוה ותני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "If you wish, say that it follows the version of Rabbah bar Avuh, who switches the opinions and teaches: How does a renter pay? Rabbi Meir says: like a paid guardian. Rabbi Yehuda says: like an unpaid guardian. Rashi explains that the teaching then does follow Rabbi Yehuda, and speaks of a thief who was not armed.",
+     "claims": [
+      {
+       "claim": "if you wish, say it follows Rabbah bar Avuh, who switches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "איבעית אימא כדמחליף רבה בר אבוה ותני"
+       }
+      },
+      {
+       "claim": "how does a renter pay; Rabbi Meir: like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "שוכר כיצד משלם ר\"מ אומר כשומר שכר"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: like an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ר\"י אומר כשומר חנם"
+       }
+      },
+      {
+       "claim": "Rashi: it is Rabbi Yehuda, with an unarmed thief",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         47
+        ],
+        "quote": "לעולם ר\"י היא ובגנב שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "If you wish, say, on line 32 introduces a second way to read the teaching beside the first rejection."
+    },
+    {
+     "path": "argumentFlow[s02-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Claimed armed, found unarmed",
+     "claims": [
+      {
+       "claim": "claimed armed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "found unarmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He claims an armed bandit",
+     "claims": [
+      {
+       "claim": "he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "עסקינן בטוען טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The bandit was not armed",
+     "claims": [
+      {
+       "claim": "the bandit was not armed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "רבי זירא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "Here we are dealing with one who claims that an armed bandit took it, and it was found to be a bandit who was not armed. Rashi explains that a renter can be like a paid guardian and there is still no support, since the double payment here is paid by an unarmed bandit.",
+     "claims": [
+      {
+       "claim": "here he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "הכא במאי עסקינן בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "and it was found to be an unarmed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ונמצא לסטים שאינו מזויין"
+       }
+      },
+      {
+       "claim": "Rashi: a renter is like a paid guardian and still no support",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "לעולם כשומר שכר דמי ואפי' הכי לא תסייעיה"
+       }
+      },
+      {
+       "claim": "Rashi: the double payment is said of an unarmed bandit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "דקתני כפל בלסטים שאינו מזויין קאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Zeira on lines 34 to 36 gives a further reading of the teaching that needs neither Rabbi Meir nor the switched version."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic asks the learner to track a chain of assumptions and three separate ways of undoing it on lines 23 to 36."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a renter could have sworn and been exempt, what must he have claimed happened to the cow?",
+     "claims": [
+      {
+       "claim": "he could have sworn and been exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דאי בעי פטר ליה נפשיה בשבועה"
+       }
+      },
+      {
+       "claim": "the question what the case is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ה\"ד כגון דקא טעין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The stolen rented cow: does it show that an armed bandit is a thief?",
+     "claims": [
+      {
+       "claim": "the stolen rented cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "השוכר פרה מחבירו ונגנבה"
+       }
+      },
+      {
+       "claim": "does it show an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara suggests support from a teaching: a man rented a cow, it was stolen, and he said, \"I will pay and I will not swear\". The thief was then found, and he pays the double payment to the renter. The suggestion assumes that this follows Rabbi Yehuda, who says that a renter is like a paid guardian, and that this renter could have exempted himself with an oath. That fits a claim that an armed bandit took the cow, and since the thief pays double, an armed bandit would be a thief. The Gemara rejects this: perhaps the teaching follows Rabbi Meir, who says that a renter is like an unpaid guardian. Or it can be read by the version of Rabbah bar Avuh, who switches the two opinions. Rabbi Zeira says that the renter claimed an armed bandit, and the bandit was found to be unarmed.",
+     "claims": [
+      {
+       "claim": "a rented cow is stolen and he says he will pay and not swear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         22
+        ],
+        "quote": "לימא מסייע ליה השוכר פרה מחבירו ונגנבה ואמר הלה הריני משלם ואיני נשבע"
+       }
+      },
+      {
+       "claim": "the thief pays double to the renter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "נמצא הגנב משלם תשלומי כפל לשוכר"
+       }
+      },
+      {
+       "claim": "assumed to follow Rabbi Yehuda, like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "סברוה כרבי יהודה דאמר שוכר כנושא שכר דמי"
+       }
+      },
+      {
+       "claim": "he could have exempted himself with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דאי בעי פטר ליה נפשיה בשבועה"
+       }
+      },
+      {
+       "claim": "that fits a claim of an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כגון דקא טעין טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "so an armed bandit would be a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים מזויין גנב הוא"
+       }
+      },
+      {
+       "claim": "rejected: perhaps Rabbi Meir, like an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דלמא כר\"מ ס\"ל דאמר שוכר כשומר חנם דמי"
+       }
+      },
+      {
+       "claim": "or the switched version of Rabbah bar Avuh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "איבעית אימא כדמחליף רבה בר אבוה"
+       }
+      },
+      {
+       "claim": "Rabbi Zeira: claimed armed, found unarmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "רבי זירא אמר הכא במאי עסקינן בטוען טענת לסטים מזויין ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira keeps the claim of an armed bandit and still removes the support: what the renter claimed and what was found are not the same.",
+     "claims": [
+      {
+       "claim": "the claim of an armed bandit stays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי עסקינן בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "what was found differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ונמצא לסטים שאינו"
+       }
+      },
+      {
+       "claim": "Rashi: the support is removed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "ואפי' הכי לא תסייעיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara questions the assumptions behind the support: perhaps a renter is like an unpaid guardian, or perhaps the bandit who was found was not armed.",
+     "claims": [
+      {
+       "claim": "the assumption is questioned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מי סברת כר\"י"
+       }
+      },
+      {
+       "claim": "perhaps a renter is like an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "דאמר שוכר כשומר חנם דמי"
+       }
+      },
+      {
+       "claim": "perhaps the bandit was not armed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The renter could have exempted himself with an oath, and still the one who took the cow pays double. If a renter is like a paid guardian, this seems to show an armed bandit paying double, as a thief does.",
+     "claims": [
+      {
+       "claim": "he could have exempted himself with an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "מכלל דאי בעי פטר ליה נפשיה בשבועה"
+       }
+      },
+      {
+       "claim": "the one who took it pays double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "נמצא הגנב משלם תשלומי כפל"
+       }
+      },
+      {
+       "claim": "if a renter is like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "שוכר כנושא שכר"
+       }
+      },
+      {
+       "claim": "this seems to show an armed bandit paying as a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the double payment for the stolen rented cow show that an armed bandit counts as a thief?",
+     "claims": [
+      {
+       "claim": "the double payment for the rented cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "משלם תשלומי כפל לשוכר"
+       }
+      },
+      {
+       "claim": "whether an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Two different people could be asked for payment here. The renter chooses to pay the owner, and afterward the thief pays the double payment to the renter.",
+     "claims": [
+      {
+       "claim": "the renter chooses to pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הריני משלם ואיני נשבע"
+       }
+      },
+      {
+       "claim": "afterward the thief pays double to the renter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ואח\"כ נמצא הגנב משלם תשלומי כפל לשוכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Claimed armed, found unarmed.",
+     "claims": [
+      {
+       "claim": "claimed armed, found unarmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "בטוען טענת לסטים מזויין ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The support is rejected. The Gemara gives three other ways to read the teaching: by Rabbi Meir's opinion, by Rabbah bar Avuh's switched version, or by Rabbi Zeira's case of a bandit found to be unarmed. It does not choose between them.",
+     "claims": [
+      {
+       "claim": "the support is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אמרי מי סברת כר\"י"
+       }
+      },
+      {
+       "claim": "by Rabbi Meir's opinion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כר\"מ ס\"ל דאמר"
+       }
+      },
+      {
+       "claim": "by the switched version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "איבעית אימא כדמחליף רבה בר אבוה ותני"
+       }
+      },
+      {
+       "claim": "by Rabbi Zeira's case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "רבי זירא אמר הכא במאי עסקינן בטוען טענת לסטים מזויין ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "That the Gemara does not choose rests on lines 29 to 36 as a whole: no deciding formula follows any of the three."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The teaching about the rented cow supports the view that an armed bandit is a thief only on certain assumptions, and the Gemara offers readings without them.",
+     "claims": [
+      {
+       "claim": "the support rests on an assumption",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "סברוה כרבי יהודה"
+       }
+      },
+      {
+       "claim": "that supports an armed bandit being a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ש\"מ לסטים מזויין גנב"
+       }
+      },
+      {
+       "claim": "a reading without it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דלמא כר\"מ ס\"ל"
+       }
+      },
+      {
+       "claim": "a reading with an unarmed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway describes how far a proof reaches and which assumptions it needs, not a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira says that the renter claimed an armed bandit and the bandit was found to be unarmed. Rashi explains that this works even if a renter is like a paid guardian.",
+     "claims": [
+      {
+       "claim": "claimed an armed bandit, found unarmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "בטוען טענת לסטים מזויין ונמצא לסטים שאינו מזויין"
+       }
+      },
+      {
+       "claim": "Rashi: this works though a renter is like a paid guardian",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "לעולם כשומר שכר דמי ואפי' הכי לא תסייעיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira must say that a renter is like an unpaid guardian in order to reject the support.",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira's rejection keeps the renter like a paid guardian",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "ר' זירא אמר. לעולם כשומר שכר דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A stated misconception; the quote is the Rashi that refutes it."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir says like a paid guardian, and Rabbi Yehuda says like an unpaid guardian.",
+     "claims": [
+      {
+       "claim": "Rabbi Meir: like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ר\"מ אומר כשומר שכר"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: like an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ר\"י אומר כשומר חנם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In Rabbah bar Avuh's version, who says that a renter pays like a paid guardian, and who says like an unpaid guardian?",
+     "claims": [
+      {
+       "claim": "the version of Rabbah bar Avuh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "כדמחליף רבה בר אבוה ותני"
+       }
+      },
+      {
+       "claim": "how does a renter pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "שוכר כיצד משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir: like a paid guardian",
+     "claims": [
+      {
+       "claim": "Rabbi Meir: like a paid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ר\"מ אומר כשומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: an unpaid guardian",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda: an unpaid guardian",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ר\"י אומר כשומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The renter claimed that an armed bandit took the cow, and it was found to be a bandit who was not armed.",
+     "claims": [
+      {
+       "claim": "he claimed an armed bandit took it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "בטוען טענת לסטים"
+       }
+      },
+      {
+       "claim": "found to be a bandit not armed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rabbi Zeira explain the case of the renter?",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira explains the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "רבי זירא אמר הכא במאי עסקינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He claims an armed bandit",
+     "claims": [
+      {
+       "claim": "he claims an armed bandit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "טענת לסטים מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The bandit was not armed",
+     "claims": [
+      {
+       "claim": "the bandit was not armed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It raises objections to the view that an armed bandit is a thief.",
+     "claims": [
+      {
+       "claim": "the view that an armed bandit is a thief",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "לסטים מזויין גנב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The objections themselves stand on lines 1 to 20 of this same amud (line 3 if you think, line 9 he objected), outside this topic's range; only the view objected to can be quoted here."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A rented cow is stolen, the renter pays the owner without swearing, the thief is found, and the thief pays double to the renter",
+     "claims": [
+      {
+       "claim": "a rented cow is stolen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "השוכר פרה מחבירו ונגנבה"
+       }
+      },
+      {
+       "claim": "the renter pays without swearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ואמר הלה הריני משלם ואיני נשבע"
+       }
+      },
+      {
+       "claim": "the thief is found and pays double to the renter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ואח\"כ נמצא הגנב משלם תשלומי כפל לשוכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 to 23 tell events in order: rental, theft, payment, the thief found, double payment."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The armed bandit whom the renter claimed, beside the unarmed bandit who was found",
+     "claims": [
+      {
+       "claim": "the armed bandit he claimed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "בטוען טענת לסטים מזויין"
+       }
+      },
+      {
+       "claim": "the unarmed bandit found",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ונמצא לסטים שאינו מזויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Zeira on lines 35 to 36 sets what was claimed against what was found, which a contrast shows."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-057b-s03",
+   "lineRange": {
+    "startVilnaLine": 36,
+    "endVilnaLine": 45
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Six steps read against lines 36 to 45; struck, ate, own reasoning, rejection and rather are all right."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav speaks only on line 38; the question on the eating is given to the Gemara, as Rashi 59 reads it."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Learning blocker and step 3 agree that the eating line is the Gemara's, not Rav's."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "No field keeps the rejected link between Rav's words and the garden case as true."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says the suggestion is rejected and the sentence cut off; no answer is claimed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Step 6, whats and resolution say only that rather is cut off; the reading given on 58a is not mentioned."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The courtyard case and the pressed produce come from Rashi 57 to 65 and are credited to Rashi where stated."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Answers match line 38 and lines 41 to 43."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, as the discussion is cut off."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The last two summary sentences match lines 36 to 44."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Each learning field compared with lines 37 to 44; the open question stays open."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Lines 40 to 44 refute the misconception."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "There is no related topic entry here."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The fall follows Rashi 57 to 59 and the contrast lines 41 to 44."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links on lines 36 to 44 each hold the words of their note."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Links run from line 36 to line 44, inside the range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "It fell into a garden",
+     "claims": [
+      {
+       "claim": "it fell into a garden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נפלה לגינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It fell into a garden",
+     "claims": [
+      {
+       "claim": "it fell into a garden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מזויין: נפלה לגינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It pays for what it benefited",
+     "claims": [
+      {
+       "claim": "it pays for what it benefited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלמת מה שנהנית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an anonymous quotation before Rav speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נפלה לגינה ונהנית"
+       }
+      },
+      {
+       "claim": "Rav comes only afterward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "If it fell into a garden and benefited, it pays for what it benefited.",
+     "claims": [
+      {
+       "claim": "it fell into a garden and benefited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נפלה לגינה ונהנית"
+       }
+      },
+      {
+       "claim": "it pays for what it benefited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלמת מה שנהנית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 37 state the garden rule as the text on which Rav then comments, so it is a quotation."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Struck in the fall",
+     "claims": [
+      {
+       "claim": "when it was struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בנחבטה"
+       }
+      },
+      {
+       "claim": "Rashi: when it hit the produce",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         58
+        ],
+        "quote": "כשחבטה על התבואה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "When it was struck",
+     "claims": [
+      {
+       "claim": "when it was struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בנחבטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav",
+     "claims": [
+      {
+       "claim": "Rav said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "This speaks of an animal that was struck. Rashi explains that it hit the produce, pressed it into the ground and ruined it, and the animal benefited by not being hurt by the ground.",
+     "claims": [
+      {
+       "claim": "Rav: it was struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רב בנחבטה"
+       }
+      },
+      {
+       "claim": "Rashi: it hit the produce, sank it into the ground and ruined it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         58
+        ],
+        "quote": "כשחבטה על התבואה שיקעתן בקרקע והפסידם"
+       }
+      },
+      {
+       "claim": "Rashi: it benefited by not being hurt by the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "והיא נהנית שלא לקתה מקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav on line 38 says which case the quoted rule speaks of, which is an interpretation."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "But if it ate?",
+     "claims": [
+      {
+       "claim": "but if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אבל אכלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "But if it ate",
+     "claims": [
+      {
+       "claim": "but if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בנחבטה אבל אכלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It does not pay",
+     "claims": [
+      {
+       "claim": "it does not pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אינה משלמת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Rashi: the Gemara objects",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "ופרכינן אבל אכלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "But if it ate, does it not pay even for what it benefited? Rashi explains that this is an objection said in astonishment.",
+     "claims": [
+      {
+       "claim": "but if it ate, not even for what it benefited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה משלמת"
+       }
+      },
+      {
+       "claim": "Rashi: an objection, in astonishment",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "ופרכינן אבל אכלה אפי' מה שנהנית לא משלמת בתמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi on lines 38 to 39 says and we object, in astonishment, so the step is an objection."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Rav's own reasoning",
+     "claims": [
+      {
+       "claim": "Rav by his own reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רב לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav follows his reasoning",
+     "claims": [
+      {
+       "claim": "Rav follows his reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לימא רב לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"It should not have eaten\"",
+     "claims": [
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara's suggestion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לימא רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Shall we say that Rav is following his own reasoning, for Rav said, \"it should not have eaten\"? This suggestion is rejected in the next step. Rashi explains that Rav said it about one who brought his produce into another's courtyard without permission, and that here the owner of the animal would say: it fell by accident, and as for its eating, it should not have eaten, and what can I do?",
+     "claims": [
+      {
+       "claim": "shall we say Rav follows his reasoning, it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "לימא רב לטעמיה דאמר רב היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "rejected next",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמרי הכי השתא"
+       }
+      },
+      {
+       "claim": "Rashi: said of one who brought produce into another's courtyard without permission",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         61
+        ],
+        "quote": "גבי הכניס פירותיו לחצר חבירו שלא ברשות"
+       }
+      },
+      {
+       "claim": "Rashi: here the animal's owner says it fell by accident",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         64
+        ],
+        "quote": "והכא נמי אמר בעל הבהמה בירידתה אנוסה היא שהרי נפלה"
+       }
+      },
+      {
+       "claim": "Rashi: in eating, it should not have eaten, and what can I do",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         65,
+         65
+        ],
+        "quote": "ובאכילתה היה לה שלא תאכל ומה אני יכול לעשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Shall we say, on line 39, puts forward an explanation that has not yet been accepted, a proposal."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Hurt itself, or harmed others",
+     "claims": [
+      {
+       "claim": "hurt itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "harmed others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Where it was hurt",
+     "claims": [
+      {
+       "claim": "where it was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "דאיתזקא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"It should not have eaten\"",
+     "claims": [
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "היה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Exempt from paying?",
+     "claims": [
+      {
+       "claim": "exempt from paying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דפטירה לשלומי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמרי הכי השתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "How can you compare? Rav said \"it should not have eaten\" there, where the animal itself was hurt, since the owner of the produce can say to him, \"I will not pay, it should not have eaten\". But did he say that it is exempt from paying when it harms others?",
+     "claims": [
+      {
+       "claim": "how can you compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הכי השתא"
+       }
+      },
+      {
+       "claim": "Rav said it there where the animal was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "אימור דאמר רב התם היה לה שלא תאכל היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "the owner of the produce says I will not pay, it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "דמצי א\"ל מריה דפירי לא משלמנא היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "did he say it is exempt when it harms others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי מי אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "How can you compare, on line 40, throws out the suggested likeness between the two cases, a rejection."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Rather",
+     "claims": [
+      {
+       "claim": "rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מי אמר אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather",
+     "claims": [
+      {
+       "claim": "rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אמר אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous text goes on after its question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מי אמר אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara begins again with \"Rather\", and the sentence is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "begins again with rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מי אמר אלא"
+       }
+      },
+      {
+       "claim": "the catchword alone follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 45 is only the catchword; the field does not say what follows."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The single word rather on line 44 leaves the rejected suggestion and starts something new that is not on this amud."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One suggestion and one distinction on lines 38 to 44, easier to follow than the oath argument earlier on the amud."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Can the claim \"it should not have eaten\" help the owner of the animal that did the eating?",
+     "claims": [
+      {
+       "claim": "the claim it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "whether it exempts an animal that harms others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי מי אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The animal that fell into a garden: Rav on what it benefited",
+     "claims": [
+      {
+       "claim": "an animal that fell into a garden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נפלה לגינה"
+       }
+      },
+      {
+       "claim": "Rav on what it benefited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "משלמת מה שנהנית: אמר רב בנחבטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The rule is quoted that if an animal fell into a garden and benefited, its owner pays for what it benefited. Rav says that this speaks of an animal that was struck in the fall. Rashi explains that it landed on the produce, and its benefit is that it was not hurt by the ground. The Gemara asks: but if it ate, does he not pay even for what it benefited? It suggests that Rav is following his own reasoning, for he said, \"it should not have eaten\". The Gemara rejects the comparison: Rav said that where the animal itself was hurt, so that the owner of the produce can refuse to pay. He did not say it to exempt an animal that harms others. The amud ends with the word \"Rather\", and the discussion continues.",
+     "claims": [
+      {
+       "claim": "fell into a garden and benefited, pays for the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נפלה לגינה ונהנית משלמת מה שנהנית"
+       }
+      },
+      {
+       "claim": "Rav: when struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רב בנחבטה"
+       }
+      },
+      {
+       "claim": "Rashi: it landed on the produce",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         58
+        ],
+        "quote": "כשחבטה על התבואה"
+       }
+      },
+      {
+       "claim": "Rashi: its benefit is not being hurt by the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "והיא נהנית שלא לקתה מקרקע"
+       }
+      },
+      {
+       "claim": "but if it ate, not even the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה משלמת"
+       }
+      },
+      {
+       "claim": "Rav follows his own reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "לימא רב לטעמיה דאמר רב היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "rejected: there the animal itself was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "הכי השתא אימור דאמר רב התם היה לה שלא תאכל היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "so the owner of the produce can refuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "דמצי א\"ל מריה דפירי לא משלמנא"
+       }
+      },
+      {
+       "claim": "not to exempt an animal that harms others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי מי אמר"
+       }
+      },
+      {
+       "claim": "the amud ends with rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מי אמר אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same words are tried by two opposite sides: the owner of the produce whose food hurt an animal, and the owner of an animal that ate someone's food.",
+     "claims": [
+      {
+       "claim": "one side: the owner of produce that hurt an animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "מריה דפירי לא משלמנא היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "the other side in Rashi: the owner of the animal that ate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         65
+        ],
+        "quote": "אמר בעל הבהמה בירידתה אנוסה היא שהרי נפלה ובאכילתה היה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara tries to explain this from Rav's own words, \"it should not have eaten\", and then separates the cases: there the animal was hurt, and here it harms others.",
+     "claims": [
+      {
+       "claim": "explained by Rav's own words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רב לטעמיה דאמר רב היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "there the animal was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "here it harms others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The rule says that the owner pays for what the animal benefited. If Rav applies it to the fall, it sounds as if there is no payment for the benefit of eating.",
+     "claims": [
+      {
+       "claim": "the rule: payment for the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ונהנית משלמת מה שנהנית"
+       }
+      },
+      {
+       "claim": "Rav applies it to the fall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בנחבטה"
+       }
+      },
+      {
+       "claim": "it sounds as if eating brings no payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה משלמת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When Rav explains the benefit as the animal not being hurt in the fall, does he mean that the owner pays nothing if the animal ate?",
+     "claims": [
+      {
+       "claim": "Rashi: the benefit is not being hurt by the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "נהנית שלא לקתה מקרקע"
+       }
+      },
+      {
+       "claim": "does nothing apply if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The line \"but if it ate, it does not pay even for what it benefited\" can look like Rav's ruling. Rashi reads it as the Gemara's objection, said in astonishment.",
+     "claims": [
+      {
+       "claim": "the line that can look like a ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה משלמת"
+       }
+      },
+      {
+       "claim": "Rashi: an objection in astonishment",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "ופרכינן אבל אכלה אפי' מה שנהנית לא משלמת בתמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"It should not have eaten\": said where the animal was hurt, not where it harmed others.",
+     "claims": [
+      {
+       "claim": "said where the animal was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "התם היה לה שלא תאכל היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "not where it harmed others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The suggestion that Rav is following his own reasoning is rejected. The next sentence begins with \"Rather\" and is cut off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "the suggestion about Rav is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "לימא רב לטעמיה דאמר רב היה לה שלא תאכל אמרי הכי השתא"
+       }
+      },
+      {
+       "claim": "the next sentence begins with rather and is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מי אמר אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara limits Rav's claim \"it should not have eaten\" to the case where the animal itself was hurt, and does not let it exempt an animal that harmed others.",
+     "claims": [
+      {
+       "claim": "limited to where the animal was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "אימור דאמר רב התם היה לה שלא תאכל היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "does not exempt an animal that harmed others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי מי אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway marks the limit of an argument (hurt itself against harmed others) and gives no ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects this. Rav said those words where the animal itself was hurt, and the owner of the produce uses them to refuse to pay.",
+     "claims": [
+      {
+       "claim": "the Gemara rejects this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הכי השתא אימור"
+       }
+      },
+      {
+       "claim": "Rav said it where the animal was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "דאמר רב התם היה לה שלא תאכל היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "the owner of the produce uses it to refuse payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "דמצי א\"ל מריה דפירי לא משלמנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav's words \"it should not have eaten\" free the owner of an animal that ate from someone's garden.",
+     "claims": [
+      {
+       "claim": "the rejected idea that it is exempt when it harms others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי מי אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A stated misconception; the quote is the rhetorical question that refutes it."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The benefit when it was struck in the fall. Rashi explains that it was not hurt by the ground.",
+     "claims": [
+      {
+       "claim": "when it was struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רב בנחבטה"
+       }
+      },
+      {
+       "claim": "Rashi: it was not hurt by the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "שלא לקתה מקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav, what kind of benefit is the owner paying for when the animal falls into a garden?",
+     "claims": [
+      {
+       "claim": "payment for benefit after falling into a garden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נפלה לגינה ונהנית משלמת מה שנהנית"
+       }
+      },
+      {
+       "claim": "Rav explains it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "When it was struck",
+     "claims": [
+      {
+       "claim": "when it was struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בנחבטה אבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Where the animal itself was hurt. The owner of the produce can use it to say that he will not pay.",
+     "claims": [
+      {
+       "claim": "where the animal was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "the owner of the produce says he will not pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "מריה דפירי לא משלמנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In which case did Rav say \"it should not have eaten\", and who can use this claim?",
+     "claims": [
+      {
+       "claim": "Rav said it should not have eaten there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "דאמר רב התם היה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "someone can say this to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "דמצי א\"ל מריה דפירי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Where it was hurt",
+     "claims": [
+      {
+       "claim": "where it was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "דאיתזקא היא דמצי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"It should not have eaten\"",
+     "claims": [
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "משלמנא היה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An animal falling into a garden and landing on the produce, which keeps it from being hurt by the ground",
+     "claims": [
+      {
+       "claim": "an animal falls into a garden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נפלה לגינה"
+       }
+      },
+      {
+       "claim": "Rashi: it lands on the produce",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         58
+        ],
+        "quote": "כשחבטה על התבואה"
+       }
+      },
+      {
+       "claim": "Rashi: it is not hurt by the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "נהנית שלא לקתה מקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The fall, the produce beneath and the unhurt animal in Rashi 57 to 59 make one picture, so scene fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "An animal hurt by eating someone's produce, beside an animal that harms someone's produce by eating it",
+     "claims": [
+      {
+       "claim": "an animal hurt by eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "היכא דאיתזקא היא"
+       }
+      },
+      {
+       "claim": "Rashi: it ate the produce and got loose bowels",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "אבל אכלה והתריזה"
+       }
+      },
+      {
+       "claim": "an animal that harms others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 41 to 44 separate an animal that was hurt from one that harms others, so a contrast fits."
+    }
+   ]
+  }
+ ]
+}

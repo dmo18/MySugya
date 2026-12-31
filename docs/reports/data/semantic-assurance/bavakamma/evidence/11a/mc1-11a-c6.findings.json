@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-11a-c6",
+ "daf": "11a",
+ "pageReading": "Lines 1-2 finish the baraita: witnesses (first view) or bring the carcass to court (Abba Shaul). Lines 2-5 the Gemara first proposes a dispute about who bears the carcass's lost value, rejects it: all say the harmed party, they disagree about the effort of retrieval. Lines 5-7 baraita of Others on the pit owner raising the ox. Lines 8-13 Abaye asks Rava when the effort matters; Rava: when the price is the same in the pit and at its edge; saying about a beam. Lines 14-18 Shmuel on appraisal and the dilemma about a borrower. Lines 19-23 axe story, then Rav's silence. Lines 23-27 Ulla/Rabbi Elazar versus Rav Pappi, ruling: not for thief or robber, yes for borrower. Lines 27-32 Ulla/Rabbi Elazar on an afterbirth over two days; Rava: concern from first, count from second. Lines 32-36 what is new given the Mishnah; answer begins and is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava asks Abaye",
+   "problem": "Abaye asks Rava and Rava answers. The write-up reverses them in the summary of the topic, both step speakers, the core move and the correction.",
+   "fix": "Abaye asks Rava; Rava answers. In step speakers: 'Abaye to Rava' and 'Rava'; in coreMove and the correction, 'Rava'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר ליה אביי לרבא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rava's view is the halacha.",
+   "problem": "No line states any ruling following Rava; the passage only explains when the rule about the carcass is needed.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "טרח א\"ל לא צריכא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Baraita (continued from 10b)",
+   "problem": "The rejection 'No, everyone agrees' is the Gemara's own answer, not part of the baraita.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לא דכ\"ע דניזק"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Abba disagrees with me",
+   "problem": "The Hebrew says Abba agrees. The same topic's step says 'agrees'.",
+   "fix": "and Abba agrees with me",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ואבא מודה לי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opposite ways",
+   "problem": "The Gemara offers only two readings of Shmuel's words about the borrower: one values or one does not.",
+   "fix": "can be read in two opposite ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אף לשואל אין שמין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The first view reads the word as \"witness\", and Abba Shaul reads it as \"the torn animal\".",
+   "problem": "This sentence belongs to the baraita at lines 1 to 2 and has nothing to do with the afterbirth topic.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "חומרא דאתי לידי קולא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that she makes pure things that she touched on the first day impure.",
+   "problem": "The Gemara says only that she must be concerned. That pure things she touches on the first day are made impure is Rashi's explanation.",
+   "fix": "Rashi explains that she makes impure the pure things that she touches on the first day.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "לטמא טהרות שתגע בראשון"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "the days of purity would not begin until the next day",
+   "problem": "The English belongs to another Rashi line (52). This line reads 'my teacher: Is it not that they disagree about this'.",
+   "fix": "my teacher: \"Is it not this that they disagree about\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מורי: מאי לאו בהא קמיפלגי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "my teacher: \"Is it not this that they disagree about\" -",
+   "problem": "The English belongs to another Rashi line (6). This line says the days of purity do not begin until the next day, and explains 'she must be concerned'.",
+   "fix": "the days of purity would not begin until the next day: \"She must be concerned\" - to make impure the pure things that she touches on the first day:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ימי טהרה עד למחר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "for a borrower too one does value",
+   "problem": "The Hebrew says one does NOT value for a borrower; this is the second side of the dilemma.",
+   "fix": "for a borrower too one does not value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אף לשואל אין שמין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning",
+   "quote": "it is not forbidden by the slaughter of the mother",
+   "problem": "The Hebrew says the young is not permitted by the mother's slaughter; the English says it is not forbidden.",
+   "fix": "and it is not permitted by the slaughter of the mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ואינו ניתר בשחיטת האם"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "said calmly",
+   "problem": "בניחותא means the line is said as a statement, not as an objection. 'Said calmly' does not convey this.",
+   "fix": "said as a statement, not as an objection",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בניחותא: כסף ישיב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "\"It may not\" - all of it",
+   "problem": "The lemma אסורה means 'forbidden'; 'It may not' is an unfinished phrase.",
+   "fix": "\"It is forbidden\" - all of it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אסורה. כולה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 456,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Nidda 24b and 29a references in the shown English gloss on line 27: the sources are not in the packet."
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-47b-c3",
+ "daf": "47b",
+ "pageReading": "Lines 1-7: end of the Mishnah begun on 47a. Ox brought in without permission: gored by the homeowner's ox or bitten by his dog, exempt; it gores his ox or fouls his pit water, liable; his father or son in the pit, kofer; with permission the courtyard owner is liable. Rabbi: in all of them not liable until he accepts to guard. Lines 7-20: the Gemara infers from the potter clause that with permission the potter is not liable, which is Rabbi; the next clause is the Rabbis; the last is Rabbi. Rabbi Zeira: two teachers. Rava: all the Rabbis, and the courtyard owner accepted to guard the pots even from wind. Lines 20-36: Rav limits the produce clause to slipping, since it should not have eaten. Rav Sheshet objects from the poison baraita (22-25); two answers (25-28). Objection from the woman grinding wheat (28-30), answered as slipping, with an exchange on the word bahen (30-33). Objection from the ox that ate wheat (33-35); Rava: with permission he accepted to guard it even if it strangled itself (35-36). Lines 36-42: did he accept guarding from his own only or from the world at large? Rav Yehuda bar Simon's teaching on an ox from elsewhere; courtyard owner reading proposed, rejected for the owner of the ox; a question on that is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "of the Rabbis: one master holds that the Rabbis disagree with",
+   "problem": "The English does not translate this line. It is the English of Rashi line 14. The line says that the Gemara asks about the kofer: the ox is a tam, so why state it this way.",
+   "fix": "kofer\" - in the Gemara it asks: but [the ox] is a tam [an ox that has not gored three times], and why does [the Mishnah] state it this way? Gemara: \"The reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בגמ' פריך הא תם הוא ואמאי נקט הכי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "in the Gemara it asks: but [the ox] is a tam",
+   "problem": "The English is that of Rashi line 2 (kofer, tam). This line speaks of two tannaim, one of whom holds that the Rabbis disagree with Rabbi.",
+   "fix": "of the Rabbis: one master holds that the Rabbis disagree with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דרבנן מר סבר פליגי רבנן עליה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "since when nothing is specified he rejects upon himself",
+   "problem": "The Hebrew says he accepts upon himself to guard; the English says he rejects.",
+   "fix": "since when nothing is specified he accepts upon himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דבסתמא קביל עליה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "that his ox will gore it and his dog will not bite it",
+   "problem": "The first negative is lost: the guarding is that his ox will not gore it.",
+   "fix": "that his ox will not gore it and his dog will not bite it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שלא יגחנו שורו ולא ישכנו כלבו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah leaves three opinions side by side",
+   "problem": "Only two opinions stand in the Mishnah, the first opinion and Rabbi Yehuda HaNasi, and the sentence itself lists only two.",
+   "fix": "The Mishnah leaves two opinions side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואם הכניס ברשות בעל החצר חייב רבי אומר בכולן אינו חייב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "baraita",
+   "problem": "These words are part of the Mishnah, before the Gemara opens on line 7. No baraita is quoted here.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "נפל לבורו והבאיש מימיו חייב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The Mishnah's first opinion makes the owner of the courtyard liable when the ox was brought in with permission. Rabbi Yehuda HaNasi requires that he accept the guarding upon himself.",
+   "problem": "These two sentences repeat the previous topic's takeaway about the ox, on lines outside this topic (lines 5 to 7). This topic and this insight are about Rava's reading of the pots, so the ox case is foreign to it and blurs Rava's point.",
+   "fix": "End the field after \"Come in and I will guard it for you\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for the one who answered",
+   "problem": "The page names Rav as the speaker of this limitation.",
+   "fix": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב לא שנו אלא שהוחלקה בהן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "problem": "Rav Sheshet, not Rava, says that Rav was dozing, cites the baraita about poison and infers liability for produce. The page summary itself credits Rav Sheshet.",
+   "fix": "Rav Sheshet in each of these places (in the overview: \"Rav Sheshet says that Rav said this while dozing\").",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים ושכיב רב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[11].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheshet",
+   "problem": "Rava, not Rav Sheshet, gives the answer that separates a case with permission from one without.",
+   "fix": "Rava in each of these places (in the overview: \"Rava answers that with permission he accepted to guard the ox\").",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It suggests this reading of the teaching and then accepts it",
+   "problem": "The Gemara says no and rejects the courtyard owner reading. The field also contradicts its own next clause and the topic's resolution.",
+   "fix": "It suggests this reading of the teaching and then rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמרי לא פטור בעל השור וחייב בעל השור"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3",
+   "quote": "The halacha follows Rav Yehuda bar Simon.",
+   "problem": "No such ruling is on the page. Rav Yehuda bar Simon only recites a teaching, and the question is cut off unresolved at the foot of the amud, so the field must be empty.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ואי בעל השור מאי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear pronoun",
+   "quote": "it ate wheat, had diarrhea and died, he is exempt",
+   "problem": "\"He\" follows \"one brought his ox\", so it can be heard as the owner of the ox. The one exempt is the homeowner, as the next sentence lets a reader work out.",
+   "fix": "the homeowner is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "והתריז ומת פטור ואם הכניס ברשות בעל החצר חייב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear pronoun, compare P21",
+   "quote": "gore it and his dog",
+   "problem": "\"It\" has no named referent in this topic; Rashi's example is the ox that was brought in.",
+   "fix": "that his ox will not gore the ox that was brought in and his dog will not bite it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כנוס שורך ואני אשמרנו"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Whether anforda is Rashi's exact Old French word",
+  "writeupFieldsChecked is an approximate count; every authored field was read"
+ ]
+}

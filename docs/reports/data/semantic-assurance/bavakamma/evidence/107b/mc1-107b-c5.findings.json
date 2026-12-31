@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-107b-c5",
+ "daf": "107b",
+ "pageReading": "Lines 1-9: end of Rami bar Chama's teaching (begun 107a): four guardians require partial denial and partial admission. Rava gives the sources: unpaid guardian explicit in 'this is it', paid guardian by 'giving', borrower by the added vav, renter like one or the other. Lines 9-14: Rabbi Chiya bar Yosef: one who claims theft is liable (for double, Rashi) only if he misappropriated it, inferred from the verse. Lines 14-20: Rabbi Chiya bar Abba reports Rabbi Yochanan: taught of an animal at its trough; Rabbi Zeira asks, only there or even there. Lines 20-25: a proof from one who swore lost and then stolen and is exempt, perhaps because he acquired it by the first oath; rejected, since he had discharged his duty to the owner. Lines 25-29: Rabbi Avin, Rabbi Ile'a, Rabbi Yochanan give that very reason. Lines 29-33: Rav Sheshet: once he misappropriated it he is exempt. Lines 33-41: Rav Nachman objects from three oaths, comparing the second with the third. Lines 41-45: Rav Sheshet compares the second with the first, exempt from double. Lines 45-48: Rami bar Chama asks whether the money or the oath that brings double payment exempts from the fifth; the Gemara begins a case, stolen and then lost, cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "when it is standing at its trough\" - and all the more so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "שנשבע לשקר שהרי שלח בה יד"
+   },
+   "problem": "The English belongs to entry 21, not to this line. The Hebrew says that he swore falsely, since he did lay his hand on it.",
+   "fix": "that he swore falsely, since he did lay his hand on it."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that he swore falsely, since he did lay his hand on it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "עומדת על אבוסה קאמר. וכל שכן"
+   },
+   "problem": "The English belongs to entry 12, not to this line. The Hebrew finishes the quoted words \"standing at its trough\" and adds \"and all the more so\".",
+   "fix": "when it is standing at its trough\" - and all the more so"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and he is liable for double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ולא מיחייב ליה כפל"
+   },
+   "problem": "The negative is dropped. Rashi says he is not liable for double payment, because he was denying about what is already his own.",
+   "fix": "and he is not liable for double payment"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is liable from double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "פטור מכפל"
+   },
+   "problem": "The Hebrew says exempt, and the English says liable.",
+   "fix": "he is exempt from double payment"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Avin bar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "וא\"ר חייא בר יוסף"
+   },
+   "problem": "The page names Rabbi Chiya bar Yosef (line 9) and Rabbi Chiya bar Abba (lines 15 to 17). No Rabbi Avin bar Yosef or Rabbi Avin bar Abba is on the page, and the summary and topic 3 name Rabbi Chiya bar Yosef correctly.",
+   "fix": "Rabbi Chiya bar Yosef and Rabbi Chiya bar Abba, in each place respectively"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "איתמר נמי א\"ר אבין"
+   },
+   "problem": "The second report (\"it was also stated\") is given by Rabbi Avin, citing Rabbi Ile'a in the name of Rabbi Yochanan, not by Rabbi Chiya.",
+   "fix": "Rabbi Avin"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "and witnesses come, he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "עדים פטור"
+   },
+   "problem": "Rabbi Yochanan rules that he is exempt. Rashi: exempt from the double payment.",
+   "fix": "and witnesses come, he is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "stands between three other oaths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "שלש שבועות משביעין אותו"
+   },
+   "problem": "There are three oaths in all, so the oath about misappropriating stands between two others.",
+   "fix": "stands between two other oaths"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שבועה שלא שלחתי בה יד דומיא דשלא"
+   },
+   "problem": "Only two readings are on the page: Rav Nachman's comparison with the oath about possession and Rav Sheshet's with the oath about negligence. The sentence itself lists only two.",
+   "fix": "can be read in two ways"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a guardian who misappropriated the deposit is a robber",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "דנעשה גזלן עליה"
+   },
+   "problem": "This is Rashi's explanation. The Gemara on these lines does not say it, and the topic's learningBlocker credits Rashi.",
+   "fix": "Rashi explains that a guardian who misappropriated the deposit is a robber and is liable for accidents."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3",
+   "quote": "Rav Nachman's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר ליה לא"
+   },
+   "problem": "No ruling is stated on the page. Rav Sheshet answers Rav Nachman's objection and has the last word, so the field also contradicts the topic's own resolution.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "one explicit phrase about the unpaid guardian is carried to the paid guardian by a shared word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "יליף נתינה נתינה משומר חנם"
+   },
+   "problem": "This sentence belongs to the first topic (lines 3 to 7) and has nothing to do with the question about the added fifth on lines 45 to 48.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rami bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "היכי דמי כגון שטען"
+   },
+   "problem": "The example answers the Gemara's own \"what is the case\", and the topic elsewhere says that the Gemara begins to describe it. Rami bar Chama is named only for the question on lines 45 to 46.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 538,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi and Gemara cross references to other pages (57b, 65b, 106a, Bava Metzia 41b) were not opened, since only the packet may be used."
+ ]
+}

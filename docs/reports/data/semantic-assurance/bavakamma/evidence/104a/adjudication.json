@@ -122,6 +122,135 @@
     "severity": "S1",
     "reason": "Reports the planted change at this path; the clean text there does not carry it."
    }
+  },
+  "mc1-104a-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[9].en. The clean text there reads: \"[he obliges him] even though he did not swear\", is not a refutation,\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[34].en. The clean text there reads: \"our mishnah, that once he gave it to him the robber is exempt, he says about a case where\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[41].en. The clean text there reads: \"Do not explain it as a case where he appointed him before witnesses, but rather\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[44].en. The clean text there reads: \"you want to send anything to so-and-so, send it with me:\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes the mishnah's words, \"he may not give it, not to his son and not to his agent\", and brings a dispute about an agent who was appointed before witnesses. Rav Chisda says that he is an \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (layer-swap) at sugyot[1].argumentFlow[4].speaker. The clean text there reads: \"Mishnah, quoted by the Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[2].learning.ahaMoment. The clean text there reads: \"The mishnah left out the agent before witnesses although, in this explanation, he can be an agent. The case is missing because it needs a distinction.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-number) at sugyot[2].learning.learningBlocker. The clean text there reads: \"Rabbi Shimon ben Elazar's \"exempt\" covers two cases. Rashi explains that in the second, the robber is exempt because the one who was robbed took the money from the agent; if it was lost by an accident\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (speaker-swap) at sugyot[2].argumentFlow[4].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].display.title. The clean text there reads: \"Rabbi Yochanan and Rabbi Elazar on the agent before witnesses\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yochanan and Rabbi Elazar both say that an agent who was appointed before witnesses is an agent. If our mishnah is raised as a difficulty, there are two ways to explain it. In the first, the mis\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   }
+  },
+  "mc1-104a-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[0].argumentFlow[1].text. The clean text there reads: \"Rather, our mishnah is different. The robber knows whom he robbed and has admitted it to him, and the money can be returned to its owner. Rashi explains that the mishnah is then the view of everyone.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (out-of-range) at sugyot[0].learning.ahaMoment. The clean text there reads: \"The owner is treated as having said \"let it be mine in your hand\" in both cases. What changes the law is that the one who swore needs atonement.\"."
+   },
+   "F4": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P21: whats and step 1 speak of \"the two people\" and \"both of them\" (Rashi \"לשניהם\") without saying who they are. Only the background item of the same topic identifies them (one of whom he robbed, not knowing which), so it is at most S3."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes the mishnah's words, \"he may not give it, not to his son and not to his agent\", and brings a dispute about an agent who was appointed before witnesses. Rav Chisda says that he is an \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[2].learning.learningBlocker. The clean text there reads: \"Rabbi Shimon ben Elazar's \"exempt\" covers two cases. Rashi explains that in the second, the robber is exempt because the one who was robbed took the money from the agent; if it was lost by an accident\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yochanan and Rabbi Elazar both say that an agent who was appointed before witnesses is an agent. If our mishnah is raised as a difficulty, there are two ways to explain it. In the first, the mis\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yochanan and Rabbi Elazar both say that an agent who was appointed before witnesses is an agent. If our mishnah is raised as a difficulty, there are two ways to explain it. In the first, the mis\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[10].en. The clean text there reads: \"for there it is the law that, even though he does not swear,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[22].en. The clean text there reads: \"of the borrower, to make him liable for accidents, until he says\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[37].en. The clean text there reads: \"from an accident on the way. The reason is that the one who was robbed took it; but\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[34].en. The clean text there reads: \"our mishnah, that once he gave it to him the robber is exempt, he says about a case where\"."
+   }
   }
  }
 }

@@ -1,0 +1,531 @@
+{
+ "reviewId": "mc1-67b-c4",
+ "daf": "67b",
+ "pageReading": "Lines 1-2 end the comparison (no remedy before or after ye'ush). Lines 2-5 Rava derives from 'his offering, not a stolen one' that ye'ush does not acquire. Lines 5-8 the Gemara objects from Rava's other statement: he retracted, or Rav Pappa said one. Lines 8-13 Mishnah quoted; why not learn ox from Shabbat; Rava: ox and sheep twice. Lines 13-27 which is extra: end pair (would pay nine; tachtav used by baraita), start pair (would need two animals), finally ox of the end and sheep of the start. Lines 28-30 Mishnah: thief after thief; Rav: only before ye'ush. Lines 30-33 Rav Sheshet: Rav said it dozing; baraita of Rabbi Akiva; when? before ye'ush, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "The verse could have been written without \"ox\" at its end and \"sheep\" at its beginning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "שור דסיפא ושה דרישא"
+   },
+   "problem": "Topic 1 (lines 1 to 8) is about ye'ush and Rava; this sentence belongs to the next topic (lines 24 to 27).",
+   "fix": "Delete the sentence from topic 1."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Ulla.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וש\"מ יאוש לא קני"
+   },
+   "problem": "No line of the topic states a halacha in favor of Ulla; the lines only conclude that ye'ush does not acquire.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the opening of the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ומדת תשלומי ארבעה וחמשה"
+   },
+   "problem": "Line 8 quotes the Mishnah, not a baraita; the speaker field itself says Mishnah.",
+   "fix": "The Gemara quotes the opening of the Mishnah's words."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "\"ox\" and \"sheep\", \"ox\" and \"sheep\", three times",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067b-l11",
+    "quote": "שְׁנֵי פְּעָמִים"
+   },
+   "problem": "Rava says twice, not three times.",
+   "fix": "Say twice."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "liable only if he steals three animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "עד דגניב תרי"
+   },
+   "problem": "The Gemara asks about stealing two animals.",
+   "fix": "Say two animals."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "not liable until he steals three and slaughters them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "עד דגניב תרי וטבח להו"
+   },
+   "problem": "The Hebrew says two.",
+   "fix": "until he steals two and slaughters them; and 'why one might think of two animals'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "not until he steals three, and slaughters one and sells one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "דגניב תרי וטבח חד ומזבין חד"
+   },
+   "problem": "The Hebrew says two.",
+   "fix": "until he steals two, slaughters one and sells one."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואימא הוה אמינא"
+   },
+   "problem": "This question is the anonymous Gemara's; Rava is not speaking here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the three mentions would mean one for the ox and one for the sheep",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "תרי זימני תחתיו"
+   },
+   "problem": "Rashi speaks of two mentions of 'in place of it'.",
+   "fix": "the two mentions"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "Why do I need the three extra words?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ושה דרישא למה לי"
+   },
+   "problem": "Two words are extra: 'ox' at the end and 'sheep' at the beginning.",
+   "fix": "the two extra words"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "Which three words does the Gemara finally say are extra?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "שור דסיפא ושה דרישא"
+   },
+   "problem": "Only two words are named.",
+   "fix": "Which two words"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wrong number, image note",
+   "quote": "The verse in three halves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "שור דסיפא ושה דרישא"
+   },
+   "problem": "A verse has a first part and an end, two halves.",
+   "fix": "The verse in two halves"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "reversed word",
+   "quote": "The baraita accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ת\"ל תחתיו"
+   },
+   "problem": "The baraita rejects the idea that weak animals may be paid; 'accepts' says the opposite.",
+   "fix": "The baraita rejects this"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Akiva says that Rav must have said this while dozing and lying down. He quotes a baraita in which Rav Sheshet explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים ושכיב רב"
+   },
+   "problem": "The names are swapped: Rav Sheshet makes the remark and cites a baraita in which Rabbi Akiva explains. 'Rabbi Akiva begins to ask when' is also Rav Sheshet's analysis.",
+   "fix": "Rav Sheshet says Rav said this while dozing; he cites a baraita in which Rabbi Akiva explains; Rav Sheshet asks when."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב ששת אמינא"
+   },
+   "problem": "Rav Sheshet says Rav was dozing.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet, in a baraita cited against Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דתניא אמר ר' עקיבא"
+   },
+   "problem": "The baraita's speaker is Rabbi Akiva.",
+   "fix": "Rabbi Akiva, in a baraita cited by Rav Sheshet"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים"
+   },
+   "problem": "The 'When?' analysis is Rav Sheshet's argument, not part of Rabbi Akiva's baraita.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים ושכיב רב"
+   },
+   "problem": "Both fields make Rabbi Akiva the one objecting to Rav; it is Rav Sheshet, citing Rabbi Akiva's baraita.",
+   "fix": "Rav Sheshet's objection, from Rabbi Akiva's words."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet is not speaking about one who steals from a thief. He explains the fourfold or fivefold payment, and Rabbi Akiva uses his words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דתניא אמר ר' עקיבא"
+   },
+   "problem": "Names swapped.",
+   "fix": "Rabbi Akiva is not speaking about one who steals from a thief; Rav Sheshet uses his words."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Akiva: Rav said this while dozing and lying down.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב ששת אמינא"
+   },
+   "problem": "The remark is Rav Sheshet's.",
+   "fix": "Rav Sheshet: Rav said this while dozing."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "What reason does Rav Sheshet give for the fourfold or fivefold payment?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמר ר' עקיבא מפני מה אמרה תורה"
+   },
+   "problem": "The reason is Rabbi Akiva's.",
+   "fix": "What reason does Rabbi Akiva give"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "had an effect. \"If we say before ye'ush\" - [that is when] he sold it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "משתמעי בין אשור בין אשה"
+   },
+   "problem": "The English belongs to line 19; this line says 'would be meant both for the ox and for the sheep. Negidim'.",
+   "fix": "would be meant both for the ox and for the sheep. \"Negidim\" -"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "would be meant both for the ox and for the sheep. \"Negidim\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אילימא לפני יאוש"
+   },
+   "problem": "The English belongs to line 6; this line says 'his actions. If we say before ye'ush: he sold it'.",
+   "fix": "had an effect. \"If we say before ye'ush\" - [that is when] he sold it."
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "\"in place of the sheep\"; and this is why \"ox or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "או שה דרישא למימר"
+   },
+   "problem": "The line says 'or sheep' at the beginning, to say that even though one; the English is another line's.",
+   "fix": "or sheep\" at the beginning, to say that even though one"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "or sheep\" at the beginning is needed, to say that even though it is one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "תחת השה ולהכי אצטריך"
+   },
+   "problem": "The line says 'in place of the sheep; and this is why ox or'.",
+   "fix": "\"in place of the sheep\"; and this is why \"ox or"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed word",
+   "quote": "he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הוא דגנב מחייב"
+   },
+   "problem": "מחייב means he is liable.",
+   "fix": "he is liable"
+  },
+  {
+   "id": "F27",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-067b-l09].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "wrong verse number",
+   "quote": "(Deuteronomy 5:13)",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067b-l09",
+    "quote": "מִשַּׁבָּת"
+   },
+   "problem": "The quoted words 'the seventh day is Sabbath... your ox' are Deuteronomy 5:14; 5:13 is 'six days you shall labor'.",
+   "fix": "(Deuteronomy 5:14)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 471,
+  "rashiLinesChecked": 20,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether Rava's 'from here' source is a baraita as the Sefaria English says",
+  "Printed-edition spelling against a scan"
+ ]
+}

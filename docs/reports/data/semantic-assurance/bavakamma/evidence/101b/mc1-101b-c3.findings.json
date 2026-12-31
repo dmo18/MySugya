@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-101b-c3",
+ "daf": "101b",
+ "pageReading": "Lines 1-2: Rava raises a contradiction. A mishna has a garment dyed with orla peels burned, so appearance counts. Lines 2-8: against it, a quarter-log of blood absorbed in a house: impure, or some say pure, with no dispute (vessels there from the start, or that came at the end); absorbed in a garment: if washing brings out a quarter-log it is impure, if not pure. Rashi: the house is pure though the stain is seen, so appearance does not count; the garment itself is impure. Lines 8-9: Rav Kahana answers that this is a leniency about tevusah blood, which is rabbinic. Lines 9-13: Rava raises a second contradiction: setis and kotzah that grew by themselves have Sabbatical sanctity and removal, so wood has sanctity. Lines 13-16: but reed and vine leaves gathered for wood do not. Lines 16-18: he answers from 'for eating': benefit and using up together; wood is excluded because its benefit follows. Lines 18-19: objection from torch wood. Line 19: Rava said, cut off. Line 20: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "רבא רמי תנן"
+   },
+   "problem": "The one who raises the contradiction is Rava, not Rav Kahana. Rav Kahana is the one who answers. Step 4 of the same topic and the page summary name Rava.",
+   "fix": "Rava (raises the contradiction, cites the mishna and the other teaching)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר רב כהנא מקולי רביעיות שנו"
+   },
+   "problem": "The answer that this is one of the leniencies about quarter-logs, about tevusah blood, is said by Rav Kahana, not Rava. Rava is the one who raised the contradiction.",
+   "fix": "Rav Kahana (answers, limits the teaching, separates the two teachings)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+   },
+   "problem": "No line of the topic states a halachic ruling, and Rava only raises a contradiction here. The ruling is invented.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "\"if not, it is impure\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואם לאו טהורה"
+   },
+   "problem": "The teaching says that if a quarter-log does not come out it is pure. The text says impure, which also removes the difficulty.",
+   "fix": "\"if not, it is pure\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava sets three more teachings against each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבא רמי תנן ממין הצובעין"
+   },
+   "problem": "Rava sets two teachings against each other here: the mishna about dye plants and the teaching about reed and vine leaves.",
+   "fix": "Rava sets two more teachings against each other"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Rav Kahana separates the two teachings: the lenient one about blood in a garment speaks of tevusah blood, which is a rabbinic matter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רב כהנא מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+   },
+   "problem": "This sentence belongs to the previous topic about blood. In the Sabbatical year topic it makes \"the two teachings\" look like the dye plants and the leaves, and Rav Kahana says nothing on those lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Hebrew word bi'ur is used in three ways here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "במי שהנאתו וביעורו שוין"
+   },
+   "problem": "The word has two uses on these lines, removal in the mishna and using up in the answer, and the field itself lists only two.",
+   "fix": "The Hebrew word bi'ur is used in two ways here"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, field contradicts itself",
+   "quote": "Rashi explains three rules about the dye plants here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "שאין עושין מהן סחורה"
+   },
+   "problem": "The sentence announces three rules and gives two: no business (Rashi 29) and removal when the time comes (Rashi 32).",
+   "fix": "Rashi explains two rules about the dye plants here"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that dye plants are such a thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אבל מיני צבעים בשעת רתיחת היורה כלה השורש וקולט הצבע נמצאו הנאתן וביעורן שוה"
+   },
+   "problem": "The Gemara only says that wood is excluded. That the benefit and using up of dye plants come together is Rashi's explanation, as step 4 and the aha moment say.",
+   "fix": "Rashi explains that dye plants are such a thing"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is not something that counts.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שאם יתנו מים במדה ימצאו"
+   },
+   "problem": "This is the English of Rashi line 20, not of this line. This line says that if they put in water by measure, they will find [a quarter-log more].",
+   "fix": "of blood\" - that if they put in water by measure, they will find"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that if they put in water by measure, they will find",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לאו מילתא היא מקולי רביעיות"
+   },
+   "problem": "This is the English of Rashi line 11. This line finishes \"appearance is not something that counts\" and opens the comment on the leniencies of quarter-logs.",
+   "fix": "is not something that counts. \"From the leniencies of quarter-logs\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"And if not, it is impure\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ואם לאו טהור"
+   },
+   "problem": "The Hebrew says pure; the English says impure.",
+   "fix": "\"And if not, it is pure\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "because it did form a roof over a quarter-log",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שלא האהיל על רביעית"
+   },
+   "problem": "The negative is dropped. The house is pure because it did not form a roof over a quarter-log, since the blood had already become less.",
+   "fix": "because it did not form a roof over a quarter-log"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 considered, rated S3",
+   "quote": "He explains that \"pure\" is said of the house, and that the garment itself is impure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14,
+     15
+    ],
+    "quote": "הבית שלא האהיל על רביעית שכבר חסר בהבלעו בכסות אבל הכסות טמא שתחלת נגיעה ברביעית"
+   },
+   "problem": "The topic never says that the garment was brought into a house, nor why the house is pure and the garment impure (the blood was already less than a quarter-log when under the roof, but the garment first touched a full one). The main clash can still be followed.",
+   "fix": "Add: the garment was brought into the house; the house did not cover a full quarter-log, but the garment had touched one.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 268,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Whether the contrasting teachings are a mishna or a baraita, and the exact chapter numbers of the mishnayot cited in the shown English: the page does not show it.",
+  "The identification of the dye plants setis and kotzah in the shown English against outside sources."
+ ]
+}

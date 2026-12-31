@@ -1,0 +1,347 @@
+{
+ "reviewId": "mc1-25a-c4",
+ "daf": "25a",
+ "pageReading": "Lines 1-7 Mishnah: Rabbi Tarfon derives goring from trampling (keren from regel) for full damage on the injured party's property; the Sages answer dayo, half damage. Lines 7-23 Gemara: does Rabbi Tarfon reject dayo, which a baraita learns from Miriam? He rejects it only where it undoes the kal vachomer (goring); the Rabbis say the seven days are written, and both sides read the two verses. Lines 23-34: Rav Pappa asks Abaye about a tanna on a zav's semen who seems to ignore dayo; reply: the verse does not say 'and not something else', so touch needs no kal vachomer. Lines 34-43: which tanna says carrying? Not Rabbi Eliezer or Rabbi Yehoshua; rather the tanna of the mishnah 'above them', cut off, catchword zovo.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 bottom line",
+   "quote": "Rabbi Tarfon's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמרו לו דיו לבא מן הדין להיות"
+   },
+   "problem": "The Mishnah states no ruling for Rabbi Tarfon; his view is one side of a dispute with the Sages, who answer half damage.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Where it does not undo the kal vachomer, he rejects it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "היכא דלא מפריך ק\"ו אית ליה דיו"
+   },
+   "problem": "The Gemara says the opposite: where the rule does not undo the kal vachomer, Rabbi Tarfon accepts it.",
+   "fix": "Where it does not undo the kal vachomer, he accepts it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אבל הכא חצי נזק כתיב ואתא ק\"ו ואייתי"
+   },
+   "problem": "This distinction is the Gemara's own answer; the baraita ended with the Miriam derivation on lines 8 to 12.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Rav Pappa's question depends on whether the kal vachomer is needed to teach that the semen of a zav makes impure by touch.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וכי תימא למגע לא אצטריך ק\"ו"
+   },
+   "problem": "This topic (lines 7 to 23) says nothing of Rav Pappa's question or the semen of a zav; the sentence belongs to the next topic.",
+   "fix": "Delete the sentence from this field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rav Pappa tells Rabbi Eliezer of a Tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "א\"ל רב פפא לאביי"
+   },
+   "problem": "Rav Pappa speaks to Abaye, not to Rabbi Eliezer.",
+   "fix": "Rav Pappa tells Abaye of a Tanna"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rav Pappa, to Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "א\"ל רב פפא לאביי"
+   },
+   "problem": "The person addressed is Abaye.",
+   "fix": "Rav Pappa, to Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "It is not Abaye, and it is not Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לא ר\"א ולא רבי יהושע"
+   },
+   "problem": "The Gemara rules out Rabbi Eliezer and Rabbi Yehoshua, not Abaye.",
+   "fix": "It is not Rabbi Eliezer, and it is not Rabbi Yehoshua"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "the Gemara rules out Abaye and Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לא ר\"א ולא רבי יהושע"
+   },
+   "problem": "The one ruled out with Rabbi Yehoshua is Rabbi Eliezer.",
+   "fix": "the Gemara rules out Rabbi Eliezer and Rabbi Yehoshua"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Not Abaye and not Rabbi Yehoshua.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לא ר\"א ולא רבי יהושע"
+   },
+   "problem": "The Hebrew names Rabbi Eliezer, not Abaye.",
+   "fix": "Not Rabbi Eliezer and not Rabbi Yehoshua."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואין מטמא במשא דברי רבי אליעזר"
+   },
+   "problem": "The view that it makes impure by touch and not by carrying is Rabbi Eliezer's, not Abaye's.",
+   "fix": "Rabbi Eliezer; Rabbi Yehoshua, in speaker, label and text."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Abaye says that it makes impure by touch",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואין מטמא במשא דברי רבי אליעזר"
+   },
+   "problem": "Both the misconception and the correction name Abaye where the Mishnah quoted names Rabbi Eliezer.",
+   "fix": "Name Rabbi Eliezer in both the misconception and the correction."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and same-screen contradiction",
+   "quote": "The Tanna of a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "תנא הוא דתנן למעלה מהן"
+   },
+   "problem": "The Gemara introduces this source with the Mishnah formula, and the step's own text calls it a Mishnah.",
+   "fix": "The Tanna of a Mishnah"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four main sources of impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "משלשה אבות הטומאות"
+   },
+   "problem": "Rashi says three main sources of impurity, and the step itself lists three.",
+   "fix": "three main sources of impurity"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "of an egg that is spoiled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ביצה שאינה מוזרת"
+   },
+   "problem": "The Hebrew says an egg that is not spoiled.",
+   "fix": "of an egg that is not spoiled."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "spits on the impure person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "וכי ירוק הזב בטהור"
+   },
+   "problem": "The zav spits on the pure person.",
+   "fix": "\"And if the zav spits on the pure person\""
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "occurrence\" is written; both an impure man and a pure man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שיהא טמא בזב: וקמייתי לה בין"
+   },
+   "problem": "The English of this line belongs to another line (it stands swapped with line 42).",
+   "fix": "that it be impure from a zav? \"And he brings it both"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "that it be impure from a zav? \"And he brings it both",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לילה כתיב בין בטמא בין בטהור"
+   },
+   "problem": "The English of this line belongs to line 37.",
+   "fix": "occurrence\" is written; both an impure man and a pure man"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 489,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Niddah, Torat Kohanim and Kelim references in Rashi were not looked up outside the packet."
+ ]
+}

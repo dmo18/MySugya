@@ -1,0 +1,319 @@
+{
+ "reviewId": "mc1-102b-c4",
+ "daf": "102b",
+ "pageReading": "Lines 1-11: two baraitot on an agent who bought the wrong grain (loss his; profit his or shared); R. Yochanan: R. Meir and R. Yehuda; R. Elazar objects and reads both as R. Meir, eating versus trade. 11-17: the West laughs at R. Yochanan; Rav Shmuel bar Sasrati objects even for wheat for wheat; R. Abbahu: agency. 17-25: R. Abbahu's support from the mishnah and the dyer. 25-35: R. Abba rejects (intent); R. Zeira objects, Abaye answers; Rav Oshaya objects from valuations; R. Abba: as if transferred. 36-45: baraita on buying a field in another's name; Rav Sheshet: Exilarch; challenge from the West answered; latter clause difficulty; Abaye's reading cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מתקיף לה רב שמואל בר ססרטי"
+   },
+   "problem": "The wheat-for-wheat objection is Rav Shmuel bar Sasrati's, not Rav Oshaya's (the step's own source note says so).",
+   "fix": "Rav Shmuel bar Sasrati"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Sasrati",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "אמר רבי אבהו שאני חטין וחטין"
+   },
+   "problem": "The support from the mishnah (תדע דתנן) continues Rabbi Abbahu's answer; Rav Shmuel bar Sasrati was the objector.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Sasrati",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב אושעיא והלא חייבי ערכין"
+   },
+   "problem": "The objection from those who owe valuations is Rav Oshaya's.",
+   "fix": "Rav Oshaya"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira and Rav Shmuel bar Sasrati object to that reason, and Abaye answers Rabbi Zeira. After Rav Shmuel bar Sasrati's objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב אושעיא והלא חייבי ערכין"
+   },
+   "problem": "The second objection to Rabbi Abba's reason is Rav Oshaya's, not Rav Shmuel bar Sasrati's.",
+   "fix": "Rabbi Zeira and Rav Oshaya object; after Rav Oshaya's objection"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Sasrati's objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב אושעיא והלא חייבי ערכין"
+   },
+   "problem": "These fields credit Rav Oshaya's objection about valuations to Rav Shmuel bar Sasrati.",
+   "fix": "Rav Oshaya's objection"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the arrangement was for half the profit.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "למחצית שכר"
+   },
+   "problem": "The Gemara on this amud does not say the arrangement was for half the profit; Rashi says it.",
+   "fix": "Rashi explains that the arrangement was for half the profit."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rabbi Elazar's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ולא קשיא כאן לאכילה כאן לסחורה"
+   },
+   "problem": "No line of the topic rules like Rabbi Elazar; the page only gives his explanation.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "If the Exilarch wants neither the honor nor the disgrace, why should he be compelled to sell? Abaye's explanation is cut off at the foot of the amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לא יקרייכו בעינא ולא"
+   },
+   "problem": "The takeaway of the agency and consecration topic (lines 11 to 35) ends with the Exilarch question of lines 42 to 45, which belongs to the next topic.",
+   "fix": "Delete the two Exilarch sentences."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "tests Rav Sheshet's reading in three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אלא אימא סיפא על מנת כופין"
+   },
+   "problem": "The Gemara raises two difficulties (the people of the West, then the latter clause), not three.",
+   "fix": "tests Rav Sheshet's reading in two places"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Shall we say that this agrees with the people of the West",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "לימא פליגא דבני מערבא"
+   },
+   "problem": "The Gemara asks whether this disagrees with the people of the West (פליגא).",
+   "fix": "Shall we say that this disagrees with the people of the West"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "his will. So it does not depend on what he has in mind.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שינוי קונה בתרייתא"
+   },
+   "problem": "The English belongs to a different Rashi line and says nothing that this line says.",
+   "fix": "a change acquires; the last is Rabbi Yehuda, [who said] a change does not acquire. And even so, if"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "a change acquires; the last is Rabbi Yehuda",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "אלמא לאו משום דעתו"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "his will. So it does not depend on what he has in mind."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "Exilarch I am buying it. And he meant to make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "מצוה קעבידנא דיהיבנא להקדש"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "is a mitzvah that I am doing, that I give to the Temple treasury."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "is a mitzvah that I am doing, that I give to the Temple treasury.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "גלותא אני לוקחה ונתכוון להטיל"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "Exilarch I am buying it. And he meant to make"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "The Exilarch is compelled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אין כופין ריש גלותא"
+   },
+   "problem": "The Hebrew says the Exilarch is not compelled.",
+   "fix": "Exilarch. \"The Exilarch is not compelled\" - to go back"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Tosefta and Arakhin folio citations in the shown English could not be looked up beyond the packet."
+ ]
+}

@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "20b",
- "candidateFingerprint": "4096f40a34044c71ca3264db1c3bf9eca7a9bfc8b15a46831136ed10cdf09cbe",
+ "candidateFingerprint": "af2b6db75380550645285bb7434727acfdf640eaf21b2349517496b92b728a21",
  "layerFingerprints": {
-  "writeup": "b35d0736b523c8a2b9f6562318cc6cf827a14d0be939c13401bad76b617f9ce8",
+  "writeup": "695707710b1eb328e7fcc8182588a20750ef7918e91806e7e46830fead95d0b4",
   "rashiEn": "2a139e4f1aca9b3decb6f887bf4bb62b0b70bc39f2fe338f6c2127e6f73bac7c",
   "rashiLink": "b5d7403c87e8577efb7fb271aafee03d06f367ebcba0d5500d93e6c120256e8b",
-  "segmentEn": "230a8c40f75ccf6a8e0a48cfd1b809bf2c7ba441e7628bb68d55680382e415ff",
+  "segmentEn": "158632a328fbe5a67477895ba8b1c1666050909eb7887b72dcd1936a704be0f0",
   "layout": "2c30270ec32152a762c7595e30b9cbbe5bfc8db43537ffd18624c6d813601f73",
   "rashiHe": "4fc5e88114d62a7b355d81c336c790b0d38e39e49c639ff5d6a294939f43653f"
  },
@@ -78,18 +78,94 @@
     "handback": "b7e48d16cd7d1358c038b52d6c1478eb5eab7d29cac4bf32ad644729c2967cbe"
    },
    "ledgerEntries": 291,
-   "ledgerClaims": 461,
+   "ledgerClaims": 461
+  },
+  {
+   "reviewId": "mc1-20b-c3",
+   "contextId": "abdf5dd58cfcaf1ba",
+   "role": "confirmation",
+   "candidateFingerprint": "af2b6db75380550645285bb7434727acfdf640eaf21b2349517496b92b728a21",
+   "reviewerModel": "opus",
+   "agentId": "abdf5dd58cfcaf1ba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "009a97635d6718724f55619ea5c20c7d2a8951bc0f6a3b6211fb4ec00c5e71c4",
+    "handback": "d42e6d64091b7f62d546bd3a25b14a8929491e8fe1123ff4e23ae876719e3ad2",
+    "key": "4d3a81bed75a2114b5d870db9637bd3326fa7f9dd4adb58be33fab82b00919af"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-c4",
+   "contextId": "a9832a8cedd3e2e52",
+   "role": "confirmation",
+   "candidateFingerprint": "af2b6db75380550645285bb7434727acfdf640eaf21b2349517496b92b728a21",
+   "reviewerModel": "sonnet",
+   "agentId": "a9832a8cedd3e2e52",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F18"
+    ]
+   },
+   "evidence": {
+    "findings": "651afaff220c4c840d173a19ca159984bf6083406f7705a4a57454cc52f4dba7",
+    "handback": "b949322e8c26996d27af9c85dd209b1c9b782d0d832f33e57451f18904f5c2c4",
+    "key": "648db57df383f73e520a2ae5bd48cea624547b0173b37dd6ae56f45f933bd2a7"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-l2",
+   "contextId": "a1c94ad83540a45b0",
+   "role": "ledger",
+   "candidateFingerprint": "af2b6db75380550645285bb7434727acfdf640eaf21b2349517496b92b728a21",
+   "reviewerModel": "opus",
+   "agentId": "a1c94ad83540a45b0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c3f9b6e6f310b674a0e5f91b7f19b0e577838775a1e81a2219b4efd43a56f405",
+    "handback": "5cd45c3cae6e0bea7cfe7aae110ececfdc846d14adebda6bc74250250d8063ec"
+   },
+   "ledgerEntries": 291,
+   "ledgerClaims": 468,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "fcb6382ee363c05046d61682335894c84f25108543cd2b08a61aef8b913f94f6",
- "independentRulingsSha256": "392a8192a3c9822d914ed80092012b7a655481300f062b1c290543d7259f86fc",
+ "adjudicationSha256": "d70ca30e14acf73a5fe359ac1d67e8a070ebb50172c55c244c00543e182e314f",
+ "independentRulingsSha256": "c069540878de60d998396ba676599f47d70a2f9930b621798a60267f657c8b1a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 3
  },
- "ownerLayerFlags": [],
+ "ownerFlaggedFindings": [
+  "mc1-20b-c4 F18"
+ ],
+ "ownerLayerFlags": [
+  "mc1-20b-c4 F18 segments[bavakamma-020b-l24].en: 'Even this one' is the upper-story owner himself; Rabbi Yehuda offers no proof from a separate halakha about squatters. Independent ruling S2: 'אף זה הדר בחצר חבירו' says this man too is as one living in another's courtyard; Sefaria adds 'A proof ... is from the halakha', an argument from a settled squatter law that the Hebrew does not make and that is the very question under discussion. Rashi only says Rabbi Yehuda disagrees ('אתנא קמא פליג')."
+ ],
  "limitations": [
   "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
   "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
@@ -98,10 +174,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

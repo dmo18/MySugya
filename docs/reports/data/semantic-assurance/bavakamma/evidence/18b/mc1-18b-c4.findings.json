@@ -1,0 +1,328 @@
+{
+ "reviewId": "mc1-18b-c4",
+ "daf": "18b",
+ "pageReading": "Lines 1-3: end of the 18a challenge to R. Elazar (did you hear it), then R. Elazar speaks of a warned case, disputing whether pebbles can be warned. 4-7: Rava asked this, so it seems to depend on them. 7-13: Rava asks within the Rabbis; here both follow Sumakhos and differ as R. Tarfon and the Rabbis over an unusual act. 13-18: R. Tarfon also from the body, by dayyo, which he keeps where the kal vachomer is not refuted. 18-21: Rava's question, keren or regel. 21-25: hopping, rejected as one time. 25-30: dung on dough, rejected; unusual answered by tight place; why dung was needed. 30-34: rooster, and Rav Yosef's report of horse and donkey; three times proposed, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "of regel and become a derivative of keren, and they have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מי שמעת ליה"
+   },
+   "problem": "The English belongs to Rashi line 17; line 1 says 'Did you hear him: this one never had the status of a tam, and if as pebbles in'.",
+   "fix": "\"Did you hear him\" - for this one never had the status of a tam. And if it is as pebbles in"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for this one never had the status of a tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דרגל ונעשה תולדה"
+   },
+   "problem": "The English belongs to Rashi line 1; line 17 speaks of leaving regel and becoming a derivative of keren.",
+   "fix": "of regel and become a derivative of keren, and they have"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "he said full damage for pebbles, about a dog that took a cake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "קמייתא אייעד ליה"
+   },
+   "problem": "The English is that of Rashi line 60; line 44 says that from the first time it was already warned and even so does not.",
+   "fix": "first time it was already warned, and even so one"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "first time it was already warned, and even so one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אמר נזק שלם בצרורות"
+   },
+   "problem": "The English is that of Rashi line 44; line 60 says he said full damage for pebbles about the dog with the cake, and here teaches half.",
+   "fix": "he said full damage for pebbles, about a dog that took a cake, and here he teaches half the damage: we must say that the one above is set up as we set it up at first, where it acted in an unusual way with the coal,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for it is its way to drop dung onto dough",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דאין דרכה להטיל גללים"
+   },
+   "problem": "Rashi says it is NOT its way to drop dung onto dough.",
+   "fix": "for it is not its way to drop dung onto dough"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "One might have said that dung, which is drawn after the animal's body, is like its body.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הואיל ובתר גופיה"
+   },
+   "problem": "The dung teaching stands on lines 29-30, outside this topic's range of lines 1-13, and has nothing to do with its takeaway.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three situations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "היכא דמפריך קל וחומר"
+   },
+   "problem": "The Gemara separates two situations only: where the kal vachomer is refuted and where it is not.",
+   "fix": "The Gemara separates two situations"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "The three sides of the inference",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מקרן מרשות הרבים"
+   },
+   "problem": "Only two sides are named (keren in the public domain and the courtyard of the damaged party); the inference has no third side here.",
+   "fix": "The two sides of the inference",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that this is so here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "היכא דלא מפריך"
+   },
+   "problem": "The Gemara only states the general rule; applying it here (full damage from the kal vachomer, from its body by 'it is enough') is Rashi's.",
+   "fix": "Rashi explains that this is so here"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Tarfon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אית ליה דיו"
+   },
+   "problem": "None of the topic's lines states a ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It accepts this: it was one time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לא בחד זימנא"
+   },
+   "problem": "The Gemara rejects the three-times reading (לא); it does not accept it.",
+   "fix": "It rejects this: it was one time"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Yosef's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "בעי רבא יש העדאה"
+   },
+   "problem": "The question about warning for pebbles is Rava's, not Rav Yosef's.",
+   "fix": "Rava's question"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava said that the school of Rav say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואמר רב יוסף אמרי"
+   },
+   "problem": "Rav Yosef, not Rava, reports the school of Rav.",
+   "fix": "Rav Yosef said that the school of Rav say"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, quoting the school of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואמר רב יוסף אמרי"
+   },
+   "problem": "The speaker on these lines is Rav Yosef.",
+   "fix": "Rav Yosef, quoting the school of Rav"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef, quoting the school of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מאי לאו כגון"
+   },
+   "problem": "The 'is it not that it did so three times' proposal is the Gemara's, not Rav Yosef's report of the school of Rav.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 unnamed person, premise given in another field",
+   "quote": "Did you hear him say it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מי שמעת ליה"
+   },
+   "problem": "The step does not say who 'him' is (Rabbi Yehuda) or what 'it' is; only the background item does, and a learner may take it for Rabbi Elazar.",
+   "fix": "Did you hear Rabbi Yehuda say that the tam side remains, where the animal was mu'ad from its start?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 632,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rabbi Elazar's identity beyond Rashi's view; no outside editions consulted."
+ ]
+}

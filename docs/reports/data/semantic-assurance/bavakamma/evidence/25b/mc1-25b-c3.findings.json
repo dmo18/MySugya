@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-25b-c3",
+ "daf": "25b",
+ "pageReading": "Lines 1-3: end of a Mishnah quoted from 25a: ziva of a zav, spittle, semen, urine and niddah blood impart impurity by touch and carrying. 3-5: perhaps the semen does so only because of drops of ziva? Then it should be taught beside ziva; it is beside spittle because it comes from spittle (Rashi: the derivation above). 5-13: Rav Acha of Difti to Ravina: a baraita learns mat with a corpse by kal vachomer from small flasks and a zav, for evening and for seven days, though dayo could exclude the seven. 13-22: Ravina: Rav Nachman bar Zecharya already put this to Abaye, who said the kal vachomer is for a mat with a creeping animal, and the corpse is learned from 'garment and leather'. 22-30: the words must be free, else lentil against olive refutes; the creeping animal is juxtaposed to semen, so they are free. 30-40: only one side; the corpse is juxtaposed to semen too, so both sides. 40-44: fine for 'place it in its own place', but for 'from it and from it'? Rava: 'wash your garments on the seventh day', no corpse impurity under seven. 44-47: let shen and regel be liable in the public domain by kal vachomer from keren; the verse 'in another's field' excludes it. 48: catchword, the discussion continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's words given to the Gemara)",
+   "quote": "The Gemara states that this is the derivation from what is pure in a pure person.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כדגמרינן לעיל"
+   },
+   "problem": "The Gemara here says only that it comes from his spittle. That this is the derivation of what is pure in a pure person is Rashi's explanation.",
+   "fix": "Rashi explains that this is the derivation from what is pure in a pure person."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha of Difti brings Rav Nachman bar Zecharya a tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אחא מדפתי לרבינא"
+   },
+   "problem": "Rav Acha speaks to Ravina. The field swaps Ravina and Rav Nachman bar Zecharya, also in its later sentence 'Rav Nachman bar Zecharya answers that Ravina already raised this to Abaye'. It was Rav Nachman bar Zecharya who raised it to Abaye, and Ravina who reports that.",
+   "fix": "Rav Acha of Difti brings Ravina a tanna ... Ravina answers that Rav Nachman bar Zecharya already raised this to Abaye."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person addressed, P8",
+   "quote": "Rav Acha of Difti, to Rav Nachman bar Zecharya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אחא מדפתי לרבינא"
+   },
+   "problem": "The Hebrew says that he spoke to Ravina, and the step's own source note says so too.",
+   "fix": "Rav Acha of Difti, to Ravina"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, quoted by Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ק\"ו דתניא"
+   },
+   "problem": "This step is the baraita, introduced by 'as it is taught' and quoted by Rav Acha as his evidence. Abaye has not spoken yet, and his reading replaces exactly this one.",
+   "fix": "A baraita, quoted by Rav Acha of Difti"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (pure for impure)",
+   "quote": "a zav makes a mat pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא טומאת ערב"
+   },
+   "problem": "Rashi says that the zav gives the mat impurity until evening. The text says the opposite.",
+   "fix": "Rashi explains that a zav makes a mat impure, by lying on it, only until evening."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina already raised this to Abaye, and Abaye answered him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ניהליה ר\"נ בר זכריה לאביי"
+   },
+   "problem": "The names are swapped. Ravina is the one answering Rav Acha, and he says that Rav Nachman bar Zecharya raised it to Abaye.",
+   "fix": "Speaker: Ravina. Text: Rav Nachman bar Zecharya already raised this to Abaye, and Abaye answered him."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye, quoted by Rav Nachman bar Zecharya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כבר רמא ניהליה ר\"נ בר זכריה לאביי"
+   },
+   "problem": "The one who reports Abaye's answer here is Ravina, replying to Rav Acha. Rav Nachman bar Zecharya is the one who asked Abaye. The summary says correctly that Ravina reports it.",
+   "fix": "Abaye, quoted by Ravina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 Bottom line",
+   "quote": "The halacha is in accordance with Rav Nachman bar Zecharya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כבר רמא ניהליה ר\"נ בר זכריה לאביי"
+   },
+   "problem": "No line states any ruling. Rav Nachman bar Zecharya only raised a question, and the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three passages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "והוי מופנה משני צדדין"
+   },
+   "problem": "The words are free in two passages, the creeping animal and the corpse. Semen is the source that frees them and is not itself free. 'Three' also contradicts 'free on both sides'.",
+   "fix": "hint: 'one of the two passages'; coreMove: 'in the other two passages'; takeaway: 'in those two passages'."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests outside the topic's range",
+   "quote": "In Abaye's reading, a mat with a creeping animal is learned by a kal vachomer from a zav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "תנא ממפץ בשרץ מייתי לה"
+   },
+   "problem": "This sentence is the previous topic's takeaway. It rests on lines 14 to 22, outside this topic (40 to 44), and placed after Rava's answer it reads as part of this discussion or as its conclusion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "this [mat] is in the category of a garment, and not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "וזה אינו לא בכלל בגד"
+   },
+   "problem": "Rashi says that the mat is not in the category of a garment. The negative was lost, which removes the reason for the question.",
+   "fix": "and this [mat] is not in the category of a garment, and not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "pure\". And even if its mouth is narrow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "וכתיב טמא הוא"
+   },
+   "problem": "The verse says 'it is impure'. With 'pure' the proof that the flask becomes impure in the tent of a corpse is reversed.",
+   "fix": "impure\". And even if its mouth is narrow, it is fit"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "evening. \"The tanna brings it from a mat with a creeping animal\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כלים שבאהל המת"
+   },
+   "problem": "This is the English of line 29. Read on from line 25 it does not give 'like other vessels that are in the tent of a corpse' or the opening words about dayo.",
+   "fix": "vessels that are in the tent of a corpse. \"Let dayo be effective"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "vessels that are in the tent of a corpse. \"Let dayo be effective",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ערב: תנא ממפץ בשרץ מייתי"
+   },
+   "problem": "This is the English of line 26. Read on from line 28 it says 'impurity until vessels that are in the tent of a corpse', and Rashi's opening words on Abaye's answer are missing.",
+   "fix": "evening. \"The tanna brings it from a mat with a creeping animal\" -"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025b-l42].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "that you render impure</b> due to contact",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025b-l42",
+    "quote": "שֶׁאַתֶּם מִטַּמְּאִין"
+   },
+   "problem": "The pointed verb means 'you become impure', not 'you render impure'. The conclusion, no less than seven days, is the same.",
+   "fix": "all impurities that you contract from a corpse",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 492,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verses and the Niddah 55b reference were judged from memory, because no other source may be opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-57a-c3",
+ "daf": "57a",
+ "pageReading": "Lines 1-15: Rav Yosef cites a baraita against Rabbah (finder who returned the item need not deal with it; stolen or lost, he is liable) and reads it as theft from the finder's house (1-4). Rabbah: from where he returned it, at midday; the baraita has two cases, morning and midday (4-11). Rav Yosef objects from 'always liable until he returns it' (11-13); Rabbah concedes for animals, which need extra guarding (14-15); Rashi: that is negligence even for an unpaid guardian. Lines 16-28: Rabbah objects from hashev teshivem, garden and ruin, which must be unguarded, so like an unpaid guardian (16-22). Rav Yosef: guarded, and the novelty is that the owner's knowledge is not needed, as Rabbi Elazar says (22-28). Lines 28-36: Abaye to Rav Yosef from Rabbi Chiyya bar Abba in the name of Rabbi Yochanan, double payment for a false thief claim on a lost item; a paid guardian would owe principal (28-33). Rav Yosef: the claim was an armed bandit (34-35). Abaye: that is a robber (35). Rav Yosef: he hides from people, so a thief (36). A new objection opens and is cut off (36), catchword on 37. The dispute is not decided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "א\"ל אביי לרב יוסף ואת לא"
+   },
+   "problem": "Throughout this topic Rav Yosef and Rabbi Yochanan are exchanged. Abaye speaks to Rav Yosef, who answers him; Rabbi Yochanan is the author of the double payment statement that Rabbi Chiyya bar Abba reports. The summary has it right, so the screen also contradicts itself.",
+   "fix": "Swap the two names in every listed field: Abaye challenges Rav Yosef from Rabbi Chiyya bar Abba in the name of Rabbi Yochanan, and Rav Yosef answers."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "א\"ל ליסטים מזויין גזלן הוא"
+   },
+   "problem": "The objection that an armed bandit is a robber is Abaye's, said to Rav Yosef. Rav Yosef is the one who answers it.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning",
+   "quote": "is trying to obligated himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דהוי בעי למפטר נפשיה"
+   },
+   "problem": "Rashi says the unpaid guardian wanted to exempt himself with the claim of a thief, not obligate himself.",
+   "fix": "is trying to exempt himself"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "א\"ל לעולם לגינתו המשתמרת"
+   },
+   "problem": "No line of the topic, or of the page, rules for Rav Yosef. He only answers an objection, and the dispute stays undecided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the five guardians",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "או אחד מארבעה שומרין"
+   },
+   "problem": "Rashi says one of the four guardians, not five.",
+   "fix": "one of the four guardians"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "the first Mishnah speaks of an item returned at midday",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ותרתי קתני והכי קתני"
+   },
+   "problem": "The source Rabbah explains is the baraita Rav Yosef cites, as the rest of the topic says. It is not a Mishnah.",
+   "fix": "the baraita speaks of an item returned at midday",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Is an armed bandit a robber, as Abaye says, or a thief, since he hides from people, as Rav Yosef says? The amud ends as an objection to Rav Yosef begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לסטים מזויין כיון דמיטמר מאינשי גנב הוא"
+   },
+   "problem": "These sentences belong to the third topic (lines 34 to 36). This topic covers lines 1 to 15, which mention no bandit and no Abaye, and ends with Rabbah's answer about animals.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "to going out, they need extra guarding, and even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שכיח איניש בביתיה אבל בצהרים מצוי במלאכתו בשדה"
+   },
+   "problem": "The English belongs to Rashi line 11. This line says that a person is commonly at home in the morning but at midday is at his work in the field.",
+   "fix": "a person is commonly in his house, but at midday he is to be found at his work in the field. \"Until"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "a person is commonly in his house, but at midday he is to be found at his work in the field",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הן לצאת בעי נטירותא יתירתא"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says the animals are used to going out and need extra guarding.",
+   "fix": "to going out, they need extra guarding, and even if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning, P7",
+   "quote": "to liable himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "טענת גנב. לפטור עצמו"
+   },
+   "problem": "Rashi says the claim of a thief is made to exempt himself. The English says the opposite.",
+   "fix": "to exempt himself"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "the thief is found\": if it is not found",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואם לא ימצא הגנב"
+   },
+   "problem": "The verse Rashi quotes is \"if the thief is not found\". The English of lines 25 and 26 reads \"And if the thief is found\", dropping the negative and reversing the verse.",
+   "fix": "the thief is not found\": if it is not found to be as he said,"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-057a-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "that the deposit was taken by",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-057a-l34",
+    "quote": "כְּגוֹן שֶׁטּוֹעֵן טַעֲנַת"
+   },
+   "problem": "The added gloss calls the item a deposit, but the case is a finder and a lost item (אבידה, line 31).",
+   "fix": "that the lost item was taken by"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-057a-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss sits loosely with Rashi",
+   "quote": "corresponding to that required of a paid bailee",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-057a-l14",
+    "quote": "בָּעֵי נְטִירוּתָא יַתִּירְתָּא"
+   },
+   "problem": "Rashi (lines 7 to 12) says the finder is liable here even as an unpaid guardian, because theft or loss of animals is negligence. The gloss ties the extra guarding to the standard of a paid bailee.",
+   "fix": "they require extra safeguarding, so that their theft or loss is negligence even for an unpaid bailee",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Passages Rashi cites elsewhere (Bava Metzia 94b, Bava Kamma 63b): not in the packet."
+ ]
+}

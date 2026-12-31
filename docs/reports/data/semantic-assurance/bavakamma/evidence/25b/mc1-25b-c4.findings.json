@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-25b-c4",
+ "daf": "25b",
+ "pageReading": "Lines 1-5: the quoted list (zav's ziva, spittle, semen, urine, niddah blood) imparts impurity by touch and carrying; the Gemara asks whether semen is there only for drops of ziva and answers that it is derived from spittle. Lines 5-13: Rav Acha of Difti asks Ravina about a baraita (mat and corpse by kal vachomer) that applies seven days without dayo. Lines 13-22: Ravina cites Abaye, who reads the kal vachomer as about a creeping animal and derives corpse from garment and leather. Lines 22-40: the words must be free; creeping animal and corpse are each compared to semen, so free on both sides. Lines 40-44: dun minah uminah; Rava answers from the verse on the seventh day. Lines 44-47: kal vachomer for shen and regel in the public domain, rejected by 'in another's field'. Line 48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דיו לאפוקי טומאת שבעה א\"ל כבר רמא"
+   },
+   "problem": "The objection that dayo should exclude the seven days is Rav Acha of Difti's continuing question; Ravina is the one who answers it with כבר רמא.",
+   "fix": "Rav Acha of Difti, to Ravina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רבא אמר קרא וכבסתם בגדיכם"
+   },
+   "problem": "The page states no ruling that the halakha follows Rava; he only answers with a verse, and no dispute with him is decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (pure / impure)",
+   "quote": "how long the mat would then be pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "כל טמאות שאתם מטמאין במת לא יהו פחותין משבעה"
+   },
+   "problem": "The two views differ about how long the mat stays impure, not pure.",
+   "fix": "how long the mat would then be impure"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that because of this decree of the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "וגזירת הכתוב הוא דלא אמרינן ביה"
+   },
+   "problem": "The statement that by decree of the verse we do not say 'learn from it and from it' is Rashi's; the Gemara only brings Rava's verse.",
+   "fix": "Rashi explains that because of this decree of the verse, we do not say \"learn from it and from it\" here."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "All impurities that you contract from a corpse are to be no less than seven days.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "כל טמאות שאתם מטמאין במת לא יהו פחותין משבעה"
+   },
+   "problem": "The last sentence is Rava's teaching on lines 43-44, outside this topic (22-40); it appears unattributed and unconnected to the question of free words.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "\"Garment\" and \"leather\" are written about semen, and a creeping animal and a corpse are both compared to semen, so in those two passages the words are free for the comparison.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "בשכבת זרע וכל בגד וכל עור"
+   },
+   "problem": "This belongs to the discussion on lines 25-40; the topic on lines 1-5 is only about where semen stands in the list.",
+   "fix": "End the field after 'shows his reason.'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in the other three passages they are free",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ש\"מ לאפנויי והוי מופנה משני צדדין"
+   },
+   "problem": "There are three passages in all, semen being one; the words are free in the other two (creeping animal and corpse), both sides of the comparison.",
+   "fix": "in the other two passages they are free"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so in those three passages the words are free for the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ש\"מ לאפנויי והוי מופנה משני צדדין"
+   },
+   "problem": "It says the words are free in three passages including semen; only the creeping animal and corpse passages have free words.",
+   "fix": "so in the passages on a creeping animal and a corpse the words are free for the comparison"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "this [mat] is in the category of a garment, and not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וזה אינו לא בכלל בגד ולא"
+   },
+   "problem": "Rashi says the mat is in neither the category of garment nor of leather nor of wooden vessel; the English says it is a garment.",
+   "fix": "Midian, \"and every garment and every article of leather\" etc. (Numbers 31), and this [mat] is neither in the category of a garment, nor"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (pure / impure)",
+   "quote": "that it too becomes pure in the tent of a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "שאפי' הוא מטמא באהל המת"
+   },
+   "problem": "מטמא means becomes impure, not pure.",
+   "fix": "that it too becomes impure in the tent of a corpse? \"Small"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "makes impure in the size of a lentil, and that is fit to go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "כלומר והאי תנא מפץ בשרץ הוא"
+   },
+   "problem": "The English is the translation of line 37, not of this line (the two appear swapped), so the comment reads as nonsense.",
+   "fix": "meaning: and this tanna, it is a mat with a creeping animal that"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "meaning: and this tanna, it is a mat with a creeping animal that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מטמא בכעדשה וראוי הוא ליכנס"
+   },
+   "problem": "The English is the translation of line 34; this line says a creeping animal imparts impurity in the size of a lentil.",
+   "fix": "makes impure in the size of a lentil, and that is fit to go"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed Hebrew against a scan of the page",
+  "Verse wording beyond memory of Leviticus, Numbers and Exodus"
+ ]
+}

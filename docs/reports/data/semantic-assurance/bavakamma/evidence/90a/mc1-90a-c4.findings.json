@@ -1,0 +1,364 @@
+{
+ "reviewId": "mc1-90a-c4",
+ "daf": "90a",
+ "pageReading": "Lines 1-2: Rava's rule (consecration, chametz, freeing remove a lien). 2-4: is it a tannaitic dispute? No, the Sages strengthened a husband's lien. 4-7: or none accepts the Usha ordinance and they dispute whether ownership of produce is like ownership of the body. 7-20: baraita of the slave sold with thirty days' service: R. Meir first, R. Yehuda second, R. Yosei both (doubt), R. Eliezer neither. 20-21: Rava gives R. Eliezer's reason. 21-24: Ameimar follows R. Eliezer. 24-30: baraita of half slave and slave of two partners is R. Eliezer (Rav Mordekhai to Rav Ashi in Rava's name). 30-37: Mishnah of payments, unfinished; line 37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "slave of three partners",
+   "problem": "The baraita speaks of a slave of two partners, not three (the visual items and the tension also say three partners).",
+   "fix": "a slave of two partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "של שני שותפין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 89b)",
+   "problem": "The alternative explanation is the Gemara's own, not Rava's; Rava's words end with his rule on lines 1 to 2.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואיבעית אימא דכולי עלמא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "None of them rejects the ordinance of Usha",
+   "problem": "The second explanation says none of these tannaim accepts the ordinance of Usha.",
+   "fix": "None of them accepts the ordinance of Usha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לית להו להני תנאי תקנת אושא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this applies only to sanctity of the body itself",
+   "problem": "The limit to sanctity of the body is Rashi's; the Gemara says only that consecration removes a lien.",
+   "fix": "Rashi explains that this applies only to sanctity of the body itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ודוקא קדושת הגוף אבל קדושת דמים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rava's view is the halacha.",
+   "problem": "No line of the topic states that the halacha follows Rava.",
+   "fix": "(leave empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הקדש חמץ ושחרור מפקיעין מידי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says both, and Rava says neither",
+   "problem": "The one who says neither is Rabbi Eliezer; Rava only gives his reason.",
+   "fix": "Rabbi Yosei says both, and Rabbi Eliezer says neither",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אליעזר אומר שניהם אינן בדין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer finds Rava's reason in the verse",
+   "problem": "Reversed: Rava finds Rabbi Eliezer's reason in the verse.",
+   "fix": "Rava finds Rabbi Eliezer's reason in the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר רבא מ\"ט דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer explains Rava from a verse instead",
+   "problem": "Reversed: Rava explains Rabbi Eliezer from a verse.",
+   "fix": "Rava explains Rabbi Eliezer from a verse instead.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר רבא מ\"ט דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei and Rava look at the same two people",
+   "problem": "The opinion that includes neither is Rabbi Eliezer's, not Rava's.",
+   "fix": "Rabbi Yosei and Rabbi Eliezer look at the same two people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אליעזר אומר שניהם אינן בדין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, in the baraita",
+   "problem": "The baraita's fourth opinion is Rabbi Eliezer's.",
+   "fix": "Rabbi Eliezer, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אליעזר אומר שניהם אינן בדין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What is Rava's reason?",
+   "problem": "Rava asks for and gives Rabbi Eliezer's reason; the step names Rabbi Eliezer as speaker and Rava as the one explained.",
+   "fix": "Speaker: Rava. What is Rabbi Eliezer's reason?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר רבא מ\"ט דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "How does Rabbi Eliezer explain Rava's view",
+   "problem": "Reversed: Rava explains Rabbi Eliezer's view that neither is in the law.",
+   "fix": "How does Rava explain Rabbi Eliezer's view that neither of them is in this law?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר רבא מ\"ט דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "As Rabbi Eliezer reads \"his money\" as his alone, so \"his slave\" is read here as his alone.",
+   "problem": "The Mishnah topic's takeaway ends with the previous topic's point about Rabbi Eliezer, which the Mishnah does not say.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יהודה אומר משום ר' יוסי"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "two days, he is not put to death, as it is written (Exodus",
+   "problem": "The English belongs to a different Rashi line; this line is about an ox designated as security and then consecrated.",
+   "fix": "\"Consecration\": if one designated his ox as security for his creditor, and the borrower then consecrated it with sanctity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "עשה שורו אפותיקי לבעל חובו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "if one designated his ox as security for his creditor",
+   "problem": "The English belongs to a different Rashi line; this line says he is not put to death, as it is written.",
+   "fix": "two days, he is not put to death, as it is written (Exodus",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "יומים חי אינו נהרג דכתיב"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is forbidden for the altar",
+   "problem": "Rashi says the ox is permitted for the altar.",
+   "fix": "it is permitted for the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ומותר למזבח"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "so that it does still need",
+   "problem": "Rashi says that once given as a pledge it does not still need to be collected.",
+   "fix": "so that it does not still need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נכרי דלא מחוסר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi on 89b cited in the sugyot[0] background item is not in the packet",
+  "Letters of the Hebrew against a printed Vilna"
+ ]
+}

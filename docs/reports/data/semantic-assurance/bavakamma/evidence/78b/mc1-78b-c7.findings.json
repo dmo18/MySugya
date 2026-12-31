@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-78b-c7",
+ "daf": "78b",
+ "pageReading": "1: end of the 78a sentence, conceived from a kalut, following Rabbi Shimon. 1-8: Rava asks if a thief who stole a bull set aside for a burnt offering vow can repay a sheep (Rabbis) or bird (Rabbi Elazar ben Azarya), quoting the Mishnah; name of burnt offering, or best mitzvah; he resolves that he can. 8-10: Rav Acha son of Rav Ika teaches it as a direct ruling. 10-12: Mishnah, double payment only. 12-14: Rav, a part permitted by slaughter; Levi, even fleece. 14-19: baraita of the first tanna, Rabbi, Rabbi Shimon ben Elazar, against Rav. 19-22: Rav follows another baraita of Rabbi Shimon ben Elazar. 22-30: reasons of the four opinions, and two tannaim report Rabbi Shimon ben Elazar. 30-35: partners who stole, exempt or liable; Rav Nachman's first answer, Rava's objection, second answer by the fellow's knowledge. 35-41: Rabbi Yirmeya on thirty days, work, fetus; two versions; teiku. 41-43: Rav Pappa on a part cut off; teiku. 43-44: baraita on giving to another begins and is cut off, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ika ben Azarya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ר\"א בן עזריה אומר"
+   },
+   "problem": "The tanna who allows a bird is Rabbi Elazar ben Azarya (pointed text: רבי אלעזר בן עזריה). No \"Rav Ika ben Azarya\" exists on the page.",
+   "fix": "Rabbi Elazar ben Azarya"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha son of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "רב אחא בריה דרב איקא"
+   },
+   "problem": "The one who teaches the ruling explicitly is Rav Acha son of Rav Ika, not son of Rabbi Elazar.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דתנן הרי עלי עולה"
+   },
+   "problem": "The step quotes a Mishnah, introduced by דתנן. Rav Acha speaks only from line 8.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "Rava rules that a thief who stole a bull set aside for a vow of a burnt offering can free himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "גנב פטר עצמו בכבש לרבנן"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 1 to 10). It has nothing to do with horn, fleece or holding back a part and stands on no line of this topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rabbi Yehuda HaNasi, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מיתיבי מכרה חוץ מידה"
+   },
+   "problem": "Rabbi speaks inside the baraita raised as an objection, not in the Mishnah of lines 10 to 12.",
+   "fix": "Rabbi Yehuda HaNasi, in the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "It is partners who stole that it calls obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ושותפים שגנבו פטורים"
+   },
+   "problem": "The baraita calls partners who stole exempt. The text says the opposite.",
+   "fix": "It is partners who stole that it calls exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "The halacha follows Rabbi Yirmeya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "דמי תיקו"
+   },
+   "problem": "Rabbi Yirmeya only asks a question, and it ends in teiku. The page gives no ruling, and the topic itself says the matter is unresolved.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "איכא דאמרי"
+   },
+   "problem": "There are two versions: the first and the one opened by \"there are those who say\". The field itself lists only two.",
+   "fix": "The two versions of the question"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three views of a fetus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "דעובר לאו ירך אמו"
+   },
+   "problem": "The page has two views: a fetus is its mother's thigh (line 37), or it is not (line 38).",
+   "fix": "the two views of a fetus"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides of Rav Pappa's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מי אמרינן מאי דגנב הא לא זבין או דלמא"
+   },
+   "problem": "The question has two sides (מי אמרינן, או דלמא), and the answer gives two.",
+   "fix": "What are the two sides of Rav Pappa's question"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "Rabbi Shimon permits it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "קאסר ליה ר\"ש"
+   },
+   "problem": "קאסר means he forbids it. Rabbi Yehoshua, who disagrees, is the one who permits.",
+   "fix": "Rabbi Shimon forbids it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "you do work with it, the work is mine. Is that holding back or not?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אפילו גיזותיה הוי שיור"
+   },
+   "problem": "The helper English belongs to entry 61. This line says that for Levi even the fleece counts as holding back, then opens the next comment.",
+   "fix": "even its fleece counts as holding back. \"That [if it is missing] prevents"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "even its fleece counts as holding back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "תעשה בה מלאכה המלאכה היא שלי"
+   },
+   "problem": "The helper English belongs to entry 34. This line is about keeping the work, the fetus as its mother's thigh, and one who stole and gave to another.",
+   "fix": "you do work with it, the work is mine. Is that holding back or not? \"A fetus is its mother's thigh\" - this is a dispute in Temurah (30b, 31a). \"He stole and gave to another"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "its fleece does count as holding back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "גיזותיה לא הוי שיור"
+   },
+   "problem": "The Hebrew says the fleece does not count as holding back, because it stands to be shorn.",
+   "fix": "its fleece does not count as holding back"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Passages cited from other tractates and pages (Bekhorot, Menachot, Temurah, 71a, 106b) were not looked up, because only the packet may be opened."
+ ]
+}

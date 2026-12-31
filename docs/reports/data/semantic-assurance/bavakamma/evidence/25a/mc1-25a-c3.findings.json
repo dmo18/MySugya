@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-25a-c3",
+ "daf": "25a",
+ "pageReading": "Lines 1-7 (Mishnah, continued from 24b): Rabbi Tarfon derives goring from walking instead of from goring; the Sages answer dayo, half damage on the injured party's property as in the public domain. Lines 7-12: the Gemara asks how Rabbi Tarfon can lack dayo, which a baraita learns from Miriam (seven for a father, fourteen for the Divine Presence, but dayo). Lines 12-18: he drops dayo only where it undoes the kal vachomer; Miriam's seven were not written so seven remain, while half damage is written so nothing new would remain. Lines 18-23: the Sages say the seven are written in tisager; Rabbi Tarfon uses it to teach dayo; the Sages cite vatisager; Rabbi Tarfon uses that to teach dayo in general, not only for the honor of Moses. Lines 23-34: Rav Pappa tells Abaye of a Tanna who does not use dayo, learning touch and carrying for the semen of a zav; touch is said to need the kal vachomer because of mikreh laila; the reply is that \"and not something else\" is not written. Lines 34-42: which Tanna says carrying? Not Rabbi Eliezer (touch only) and not Rabbi Yehoshua (only because of drops of discharge), but the Tanna of a Mishnah, \"above them\", cut off. Line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that in the end, without goring in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דסוף סוף אי לאו קרן"
+   },
+   "problem": "This explanation is Rashi's (entry 3), not the Gemara's. The lines of this topic are Mishnah only.",
+   "fix": "Rashi explains that in the end, without goring in the public domain, there would be no basis for the kal vachomer"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "For Rabbi Tarfon, \"it is enough\" may limit what a kal vachomer teaches, but it is not used where it would undo the kal vachomer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "כי לית ליה דיו היכא דמפריך"
+   },
+   "problem": "This is the Gemara's later answer on lines 12 and 13, in the next topic. Nothing in lines 1 to 7 of the Mishnah says it.",
+   "fix": "Delete this sentence from the first topic."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides then explain the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ורבנן שבעה דשכינה"
+   },
+   "problem": "There are only two sides on these lines, the Sages and Rabbi Tarfon.",
+   "fix": "the two sides then explain the verses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ור\"ט ההוא דאפי' בעלמא"
+   },
+   "problem": "The line names Rabbi Tarfon as the one giving this answer. It is not part of a baraita.",
+   "fix": "Rabbi Tarfon"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "he rejects it where it does not undo the kal vachomer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "היכא דלא מפריך ק\"ו אית ליה דיו"
+   },
+   "problem": "The Gemara says the opposite: where the rule does not undo the kal vachomer, Rabbi Tarfon accepts it.",
+   "fix": "he accepts it where it does not undo the kal vachomer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כתיב קרא אחרינא ותסגר מרים"
+   },
+   "problem": "Two phrases are listed, and the Gemara cites two: \"let her be shut up\" and one other verse.",
+   "fix": "The two phrases"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person addressed (P8)",
+   "quote": "Rav Pappa tells Rabbi Yehoshua of a Tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "א\"ל רב פפא לאביי"
+   },
+   "problem": "Rav Pappa speaks to Abaye, not to Rabbi Yehoshua.",
+   "fix": "Rav Pappa tells Abaye of a Tanna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person addressed (P8)",
+   "quote": "Rav Pappa, to Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "א\"ל רב פפא לאביי"
+   },
+   "problem": "Rav Pappa speaks to Abaye.",
+   "fix": "Rav Pappa, to Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ורבי יהושע אומר אף מטמא במשא"
+   },
+   "problem": "The view that this semen makes impure by carrying because of drops of discharge is Rabbi Yehoshua's, and he is the one ruled out with Rabbi Eliezer. Abaye is an amora and is only the person Rav Pappa addresses. The summary names Rabbi Yehoshua correctly, so the screen also contradicts itself.",
+   "fix": "Rabbi Yehoshua, in every listed field"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אלא האי תנא הוא דתנן"
+   },
+   "problem": "No line of this topic states a halachic ruling, the view is not Abaye's, and the topic is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate the line",
+   "quote": "the semen of a zav, from where do we know that the drop",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שבעה דשכינה כו': הכא חצי נזק"
+   },
+   "problem": "The English belongs to entry 17. This line is about the seven days for the Divine Presence and half the damage.",
+   "fix": "the seven for the Divine Presence, etc. \"Here, half the damage"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate the line",
+   "quote": "the seven for the Divine Presence, etc. \"Here, half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "קריו של זב מניין שתהא הטיפה"
+   },
+   "problem": "The English belongs to entry 8. This line is about the drop of a zav's semen.",
+   "fix": "the semen of a zav, from where do we know that the drop"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (dropped negative)",
+   "quote": "the kal vachomer has taught us anything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא אגמרינן ק\"ו מידי"
+   },
+   "problem": "The Hebrew says the kal vachomer has not taught us anything. The negative is missing.",
+   "fix": "at half the damage, the kal vachomer has not taught us anything."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, pure and impure reversed",
+   "quote": "is in the impure person's hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שביד הטהור כדדרשינן"
+   },
+   "problem": "The Hebrew says what is in the hand of the pure person, on whom the zav spat.",
+   "fix": "is in the pure person's hand, as we expound in tractate Niddah"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025a-l30].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss does not fit the Hebrew",
+   "quote": "to experience the emission, but the verse is",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025a-l30",
+    "quote": "מִי שֶׁקִּרְיוֹ גּוֹרֵם לוֹ"
+   },
+   "problem": "In the Hebrew the emission is itself the cause (his emission causes it for him), namely of his impure state. The shown English makes the emission the thing caused by some other happening. The write-up reads it correctly.",
+   "fix": "someone whose emission causes him to be impure, excluding this zav, whose emission is not the cause, but another matter, his discharge, caused it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 489,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Outside sources (Niddah, Kelim, Torat Kohanim), beyond what the packet shows.",
+  "Hebrew letters against a printed page."
+ ]
+}

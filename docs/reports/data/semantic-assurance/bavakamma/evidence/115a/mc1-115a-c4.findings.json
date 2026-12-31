@@ -1,0 +1,335 @@
+{
+ "reviewId": "mc1-115a-c4",
+ "daf": "115a",
+ "pageReading": "Lines 1-3: end of the ruling that a householder who does not usually sell needs no further search; perhaps he sold for money; Rav Ashi: a report of theft in the city. 3-19: thief sold, later identified: Rav (Rabbi Chiyya) claim with the first, Rabbi Yochanan (Rabbi Yannai) with the second; Rav Yosef no dispute (despair); Abaye objects from gifts (Mishnah, Rav), answered; Abaye's view: dispute is Rav Chisda; Rav Zevid: despair in buyer's hand. 19-28: Rav Pappa: market provision; Rav Huna and Chanan; Rava on a notorious thief. 28-41: debt, store credit, pledge, sale; halakha; Avimi, Ravina, Rav Kohen, Rabbi Abbahu. 41-47: scroll sold twice, Abaye then Rava. 47-49: Mishnah of wine and honey, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "משמיה דרבי ינאי"
+   },
+   "problem": "Rabbi Yochanan speaks in the name of Rabbi Yannai, not Rav Zevid.",
+   "fix": "in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "רב זביד אמר"
+   },
+   "problem": "The explanation of despair in the buyer's hand is Rav Zevid's, not Rabbi Yannai's.",
+   "fix": "Rav Zevid"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah called baraita)",
+   "quote": "The baraita about the innards of a cow",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-115a-l09b",
+    "quote": "דִּתְנַן, אָמַר לוֹ"
+   },
+   "problem": "The source is introduced by ditnan, a Mishnah, and the step's own speaker says Mishnah.",
+   "fix": "The Mishnah about the innards of a cow"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The Mishnah describes a man who pours out his own wine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "וזה בא בכדו"
+   },
+   "problem": "This sentence belongs to the honey Mishnah on lines 47 to 49, outside this topic (lines 3 to 19).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "worth three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאתן במאה"
+   },
+   "problem": "The pledge is worth two hundred for a loan of one hundred, not three hundred.",
+   "fix": "worth two hundred"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שוה מאה במאתן"
+   },
+   "problem": "The sale is of an item worth one hundred sold for two hundred, not three hundred; Rava's buyer takes two hundred.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משכנתא שוי"
+   },
+   "problem": "Only two cases are named and described (the pledge and the sale).",
+   "fix": "are two different cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Avimi bar Nazi's three loans",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אוזפיה ארבעה זוזי אחריני"
+   },
+   "problem": "There are two loans of four zuz each, not three.",
+   "fix": "Avimi bar Nazi's two loans"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר אביי ליזיל"
+   },
+   "problem": "This ruling is stated by Abaye, as the label itself says.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rava accepts Abaye's ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מתקיף לה רבא"
+   },
+   "problem": "Rava objects to Abaye's ruling and rejects it (ela).",
+   "fix": "Rava rejects Abaye's ruling"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אלא אמר רבא"
+   },
+   "problem": "No words on the page rule that the halakha follows Rava.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation (P7)",
+   "quote": "we do say that the buyer returns",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא אמרינן יחזיר לוקח"
+   },
+   "problem": "Rashi says we do NOT say that the buyer returns the utensils for free.",
+   "fix": "we do not say that the buyer returns the utensils for free"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "hold like Rav Chisda, and about the stolen cloak",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "על הטבח הוא"
+   },
+   "problem": "The English of line 17 is the English of line 33; line 17 says the claim is on the butcher and that Rav follows his own reasoning.",
+   "fix": "is on the butcher. Rav follows his own reasoning, for he said"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "are on the butcher. Rav follows his own reasoning, for he said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אית להו דרב חסדא"
+   },
+   "problem": "The English of line 33 is the English of line 17.",
+   "fix": "hold like Rav Chisda, and about the stolen cloak"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "of equal value\" - it is not usual to do so,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "לעולם בדלפני יאוש"
+   },
+   "problem": "The English of line 32 is the English of line 58.",
+   "fix": "really they disagree about before despair, and both of them"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "really they disagree about before despair, and both of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אין דרך לעשות כן"
+   },
+   "problem": "The English of line 58 is the English of line 32.",
+   "fix": "\"Of equal value\" - it is not usual to do so,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 363,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Chullin 132a and 111b references in the English were not checked outside the packet."
+ ]
+}

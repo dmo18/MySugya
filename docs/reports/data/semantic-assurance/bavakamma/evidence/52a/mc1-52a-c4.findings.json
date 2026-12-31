@@ -1,0 +1,355 @@
+{
+ "reviewId": "mc1-52a-c4",
+ "daf": "52a",
+ "pageReading": "Lines 1-5: the Gemara completes R. Yehoshua ben Levi (from 51b): handing the key acquires; asks how, answers possession, key is like saying go take possession. Lines 5-10: Reish Lakish for R. Yannai: flock acquired by handing the mashkukhit; answered as pulling. Lines 10-14: bell, or R. Yaakov's leading goat; Galilean before Rav Chisda. Lines 14-23: Mishnah on covered pit, digging sound, gear, deaf or young ox, people. Lines 24-27: Rav, Shmuel, R. Yochanan on the time the first is exempt. Lines 27-30: rotted from inside. Lines 30-38: oxen and camels dilemma. Lines 39-42: proof from the Mishnah, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yaakov says in the name of Rabbi Yannai that one who sells a flock",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ריש לקיש משום ר' ינאי המוכר"
+   },
+   "problem": "The flock ruling is stated by Reish Lakish in the name of Rabbi Yannai, not by Rabbi Yaakov.",
+   "fix": "Reish Lakish says in the name of Rabbi Yannai that one who sells a flock ..."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Reish Lakish says it is the goat that goes at the head of the flock",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ר' יעקב אומר עיזא דאזלא בריש"
+   },
+   "problem": "Rabbi Yaakov, not Reish Lakish, explains mashkuchit as the leading goat.",
+   "fix": "Rabbi Yaakov says it is the goat that goes at the head of the flock"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish, in the name of Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אי בכספא ליקני בכספא"
+   },
+   "problem": "The question about the key is the anonymous Gemara's, on Rabbi Yehoshua ben Levi's ruling. Reish Lakish only starts on line 5.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yaakov, in the name of Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ריש לקיש משום ר' ינאי"
+   },
+   "problem": "The speaker on lines 5 and 6 is Reish Lakish.",
+   "fix": "Reish Lakish, in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ר' יעקב אומר עיזא"
+   },
+   "problem": "The goat explanation is Rabbi Yaakov's.",
+   "fix": "Rabbi Yaakov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P3",
+   "quote": "Rabbi Yaakov, in the name of Rabbi Yannai: when one sells a flock",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ריש לקיש משום ר' ינאי"
+   },
+   "problem": "The ruling is credited to the wrong amora.",
+   "fix": "Reish Lakish, in the name of Rabbi Yannai: ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish says it is the goat that goes at the head of the flock",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ר' יעקב אומר עיזא"
+   },
+   "problem": "Rabbi Yaakov gives the goat explanation.",
+   "fix": "Rabbi Yaakov says it is the goat ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states the first case: an ox at the edge of the pit heard the hammer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "ושור הולך על שפת הבור ושמע קול הפטיש"
+   },
+   "problem": "The ox at the edge hearing the hammer and the owner's liability are Rashi's explanation; the Mishnah and Gemara on this page do not state them.",
+   "fix": "Rashi explains the first case: ..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word reverses the ruling",
+   "quote": "Liable for the animal, liable for the gear.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "חייב על הבהמה ופטור על"
+   },
+   "problem": "The Mishnah exempts for the gear.",
+   "fix": "Liable for the animal, exempt for the gear."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "In the Mishnah's case of an animal that falls in with its gear, he is liable for the animal and exempt for the gear.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "חייב על הבהמה ופטור על"
+   },
+   "problem": "This topic (lines 24 to 27) does not discuss the gear; the sentence belongs to lines 20 to 22.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives the four opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אמר רב בכדי שידע ושמואל אמר בכדי שיודיעוהו ורבי"
+   },
+   "problem": "There are three opinions: Rav, Shmuel and Rabbi Yochanan.",
+   "fix": "The Gemara gives the three opinions"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A time line with four end points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "שידע ושמואל אמר בכדי שיודיעוהו ורבי"
+   },
+   "problem": "Only three time limits exist, and the item itself lists three.",
+   "fix": "A time line with three end points"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the page does not state",
+   "quote": "Rabbi Yitzchak's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר ר' יצחק בר בר חנה שהתליע מתוכו"
+   },
+   "problem": "The page states no halachic ruling for Rabbi Yitzchak, and the topic ends unresolved.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "he should have placed guards over it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "כשהמקום נפרע משונאי ישראל"
+   },
+   "problem": "Line 15 is about God punishing Israel; its English is that of line 63 (the two are swapped).",
+   "fix": "when God exacts punishment from the enemies of Israel, He appoints"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "when God exacts punishment from the enemies of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "ליה לאותובי שומרים עילויה"
+   },
+   "problem": "Line 63 is about guards, weakening the cover and oxen falling in; its English is that of line 15 (swapped).",
+   "fix": "he should have placed guards over it. \"And weakened it\" ..."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "And until when is the first liable?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "וראשון עד אימת מיפטר"
+   },
+   "problem": "מיפטר means exempt, not liable.",
+   "fix": "\"And until when is the first exempt?\""
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "he did come and see it, he is liable for his share",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "שלא בא וראהו חייב בחלקו"
+   },
+   "problem": "The Hebrew says he did not come and see it.",
+   "fix": "he did not come and see it, he is liable for his share"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 581,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna image"
+ ]
+}

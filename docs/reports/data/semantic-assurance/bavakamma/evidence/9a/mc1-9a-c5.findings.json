@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-9a-c5",
+ "daf": "9a",
+ "pageReading": "Lines 1-7: end of Abaye's case from 8b: field sold without a guarantee, claimants come; buyer may back out until he takes possession (walks the borders), not after, since he accepted a tied sack. Only without a guarantee; some say even with one, since the seller says show me your deed of seizure. 7-12: Rav Huna: either money or the best. Rav Nachman objects: yashiv includes even bran. Answer: he has neither; novelty: he need not sell it. 12-35: Rav Asi: money is like land. For the best? That is Rav Huna. Two brothers, land and money? Obvious, or the opposite is true. Two brothers, one share taken? Rav Asi already said it: Rav, division cancelled (heirs); Shmuel, he gave up (buyers without a guarantee); Rav Asi, quarter in land and quarter in money (doubt). Back to the best: say, and so said Rav Asi. 35-37: Rabbi Zeira in the name of Rav Huna: for a mitzvah up to a third; what third? Cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that one could have said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דיש לומר הואיל וסופו לחזור עליו"
+   },
+   "problem": "The thought that he should back out now because in the end the claim comes back to the seller is Rashi's explanation. The Gemara has only the seller's words.",
+   "fix": "Rashi explains that one could have said"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רב הונא אמר או כסף"
+   },
+   "problem": "The rule of either money or the best land is Rav Huna's, and the answer about one who does not have them defends Rav Huna. The topic gives it to Rav Nachman, against the Hebrew, the page summary and topic 3.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "איתיביה רב נחמן לרב הונא"
+   },
+   "problem": "Rav Nachman raises the objection to Rav Huna, not the other way round.",
+   "fix": "Rav Nachman (whats: Rav Nachman objects from a baraita)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "in the end rejects that Rav Asi said the same thing as Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אימא וכן אמר רב אסי"
+   },
+   "problem": "The Gemara ends by accepting that Rav Asi said the same as Rav Huna. The field also contradicts the topic's resolution.",
+   "fix": "and in the end accepts that Rav Asi said the same thing as Rav Huna"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Huna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "היינו דרב הונא אימא וכן אמר רב אסי"
+   },
+   "problem": "No line of the topic rules the halacha like Rav Huna. It says only that Rav Asi said the same.",
+   "fix": "Leave empty, or state only that Rav Asi says money is like land for paying with the best"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "Brothers who divided an inheritance: Rav sees them as heirs, Shmuel sees them as buyers without a guarantee, and Rav Asi is not sure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "במצוה עד שליש מאי שליש"
+   },
+   "problem": "The dispute about brothers belongs to the previous topic (lines 23 to 33) and has nothing to do with the third for a mitzvah.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "divided into four parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "עד שליש מאי שליש"
+   },
+   "problem": "The topic is about a third, so the picture must have three parts, not four.",
+   "fix": "A pile of coins divided into three parts"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "He does have them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בדלית ליה. לא כסף ולא שדות"
+   },
+   "problem": "דלית ליה means he does not have. The English says the opposite and contradicts its own next words.",
+   "fix": "\"He does not have them\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"This is why I took\" etc.: \"About two brothers who divided\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לא ברא. בתמיה כלומר בעל כספים"
+   },
+   "problem": "This is the English of Rashi line 32. The Hebrew here is: not a son, said in wonder, that is to say the one who has the money.",
+   "fix": "not a son\" - said in wonder. That is to say, is the one who has the money"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "not a son\" - said in wonder. That is to say, is the one who has the money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "להכי שקלי כו': לשני אחין שחלקו"
+   },
+   "problem": "This is the English of Rashi line 27. The Hebrew here is the headings This is why I took and About two brothers who divided.",
+   "fix": "\"This is why I took\" etc.: \"About two brothers who divided\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "should not be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא ליחייב דאמר ליה לבעל קרקע"
+   },
+   "problem": "לא ליחייב means he should not be obligated. The English says he should have to pay, which reverses the objection.",
+   "fix": "should not be obligated"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 416,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's Yevamot citation against its source"
+ ]
+}

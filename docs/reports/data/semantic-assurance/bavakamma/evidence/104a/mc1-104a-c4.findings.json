@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-104a-c4",
+ "daf": "104a",
+ "pageReading": "Line 1 ends the baraita from 103b (he already admitted on his own). Lines 1-7: Rava: our mishnah differs, he knows whom he robbed and admitted, so it is as if the owner said let it be in your hand; if he swore he needs atonement and must bring it to him, otherwise it is a deposit. Lines 8-14: agent appointed before witnesses, Rav Chisda yes, Rabbah no, with reasons. Lines 14-21: mishnah of the borrowed cow, exempt, difficulty for Rav Chisda, answered as hired worker or lekito. Lines 21-32: our mishnah raised too, same answer; why agent of court: clear-cut. Lines 32-36: excludes Rabbi Shimon ben Elazar. Lines 36-39: Rabbi Yochanan and Rabbi Elazar say he is an agent; mishnah is an offered go-between, or as Rav Chisda. Line 39: Rav Yehuda said Shmuel said, cut off; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 103b)",
+   "problem": "\"Let it be mine in your hand\" is part of Rava's explanation, which opens at line 1, not of the baraita from 103b.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא אמר רבא שאני"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the mishnah is then the view of everyone.",
+   "problem": "The Gemara says only that our mishnah is different; that it is the view of everyone is Rashi's statement.",
+   "fix": "Rashi explains that the mishnah is then the view of everyone.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דברי הכל היא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Rav Chisda and Rabbah differ over what an appointment before witnesses says",
+   "problem": "The dispute of Rav Chisda and Rabbah belongs to the next topic (lines 8 to 14) and has nothing to do with Rava's distinction here.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב חסדא אמר הוי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 premise given only in another field",
+   "quote": "he is not free of punishment until he pays both of them",
+   "problem": "Neither field says who the two are (two people, one of whom he robbed, without knowing which); only the background item does.",
+   "fix": "Name the two: the two people one of whom he robbed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "It was sent with an agent and died, and the borrower is obligated.",
+   "problem": "The mishnah rules that the borrower is exempt.",
+   "fix": "It was sent with an agent and died, and the borrower is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "שואל ומתה פטור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "covers three cases",
+   "problem": "The baraita lists two cases, joined by one \"or\": appointed by the one robbed, or appointed by the robber and then taken by the other.",
+   "fix": "covers two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ולא עשאו גזלן או עשאו גזלן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Yehuda",
+   "problem": "The second explanation follows Rav Chisda, not Rav Yehuda.",
+   "fix": "Rav Chisda (label: As Rav Chisda explained)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כדרב חסדא בשכירו ולקיטו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Chisda",
+   "problem": "The statement in Shmuel's name at the foot of the amud is Rav Yehuda's, not Rav Chisda's.",
+   "fix": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "א\"ר יהודה אמר שמואל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the topic's lines",
+   "quote": "Rav Yehuda's view is the halacha.",
+   "problem": "No line states any halachic ruling; Rav Yehuda's statement is only introduced and cut off.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "א\"ר יהודה אמר שמואל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "even though he does swear",
+   "problem": "The Hebrew says he does not swear; the English drops the negation.",
+   "fix": "even though he does not swear,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דאע\"ג דלא משתבע"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 translation of a different line",
+   "quote": "from an accident on the way. The reason is that the one who was robbed took it; but",
+   "problem": "This is the translation of Rashi line 37, not of this line; the two appear swapped.",
+   "fix": "of the borrower, to make him liable for accidents, until he says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שואל להתחייב באונסים עד שיאמר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 translation of a different line",
+   "quote": "of the borrower, to make him liable for accidents, until he says",
+   "problem": "This is the translation of Rashi line 22, not of this line.",
+   "fix": "from an accident on the way. The reason is that the one who was robbed took it; but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מאונס הדרך טעמא דנטל הנגזל הא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "the robber is liable",
+   "problem": "נפטר means the robber is exempt (released), not liable.",
+   "fix": "the robber is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דמשנתן לו נפטר גזלן"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 513,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta reference (10:11) in the shown English: no such source on the page."
+ ]
+}

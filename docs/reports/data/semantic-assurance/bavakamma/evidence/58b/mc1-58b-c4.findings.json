@@ -1,0 +1,359 @@
+{
+ "reviewId": "mc1-58b-c4",
+ "daf": "58b",
+ "pageReading": "Lines 1: end of the question about guarding, teiku; Mishnah quoted, How does it pay. 2-4 Rav Mattana: uvi'er bisde acher teaches assessment by another field. 4-7 objection: needed to exclude public domain; answered by wording. 7-11 perhaps only assessment; placement with uvi'er teaches both. 11-14 how to assess: R. Yosei bar Chanina seah in sixty, R. Yannai tarkav in sixty, Chizkiyah stalk in sixty. 14-18 baraita of kav or two kav objects; answered in sixty. 18-22 baraita not kav, not beit kor; Rav Pappa. 22-27 Rav Huna bar Manoach objects and rereads in the name of Rav Acha b. Rav Ika. 28-33 cut palm: Exilarch a third of 100; Rav Nachman in sixty. 33-34 Rava objects. 34-45 Abaye asks Rava about the vineyard baraita and answers from the baraita on a sapling (R. Yosei) and young grain (R. Yosei HaGelili, Sages). 46 catchword; discussion continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yosei",
+   "problem": "The one who objects to Rav Nachman and whom Abaye answers is Rava (אמר ליה אביי לרבא), not Rabbi Yosei.",
+   "fix": "Rava (in every listed field)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "א\"ל רבא אם"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, in the baraita",
+   "problem": "The baraita about the broken sapling is stated by Rabbi Yosei, not Rava.",
+   "fix": "Rabbi Yosei, in the baraita that Abaye quotes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "קטמה נטיעה רבי יוסי אומר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rava HaGelili",
+   "problem": "The Tanna is Rabbi Yosei HaGelili; there is no Rava HaGelili here.",
+   "fix": "Rabbi Yosei HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "רבי יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya (continued from 58a)",
+   "problem": "The derivation from 'and it feeds in another field' is Rav Mattana's, not Rabbi Yirmeya's.",
+   "fix": "Rav Mattana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב מתנה דאמר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "Rabbi Yirmeya's view is the halacha.",
+   "problem": "Rabbi Yirmeya only asked a question, which stands undecided; the page states no ruling in his name.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בגוה תיקו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In Rav Huna bar Manoach's explanation, assessing in sixty stands between two assessments that are rejected",
+   "problem": "The first topic's takeaway states Rav Huna bar Manoach's reading, which stands on lines 24 to 27 in the second topic, outside lines 1 to 11.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אמר רב הונא בר מנוח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "stands between three assessments that are rejected",
+   "problem": "Only two assessments are rejected: a kav by itself and a kav in a beit kor.",
+   "fix": "stands between two assessments that are rejected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בבית כור מפני שפוגם ניזק אלא בששים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a kav or three",
+   "problem": "The baraita speaks of a kav or two kav, not three.",
+   "fix": "a kav or two kav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "קב או קביים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The second baraita accepts one assessment because it benefits",
+   "problem": "The baraita rejects both assessments (we do not assess), it does not accept them.",
+   "fix": "The second baraita rejects one assessment because it benefits \"him\" and another because it harms \"him\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אין שמין קב מפני שמשביחו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "then reads three baraitot",
+   "problem": "Only two baraitot are read in this topic (מיתיבי and תנו רבנן).",
+   "fix": "and then reads two baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "בששים קלחים מיתיבי אכלה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The second is explained in three ways",
+   "problem": "The second baraita is explained in two ways, by Rav Pappa and by Rav Huna bar Manoach.",
+   "fix": "The second is explained in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מאי קאמר א\"ר פפא ה\"ק"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara asks what the Mishnah is saying.",
+   "problem": "The Gemara is asking about the baraita just quoted (תנו רבנן), not a Mishnah.",
+   "fix": "The Gemara asks what the baraita is saying.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ת\"ר אין שמין קב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Rather, we assess how much sixty se'ah are worth,",
+   "problem": "The line reads 'and to take care with her: to be watchful and careful; How do we assess: the beit se'ah'; the English shown belongs to another line.",
+   "fix": "\"And to take care with her\" - to be watchful and careful with her. \"How do we assess\" - the beit se'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "להשמר ולהזהר בה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"And to take care with her\" - to be watchful and careful with her.",
+   "problem": "The line says 'rather, we assess how much sixty se'ah are worth'; the English shown belongs to another line.",
+   "fix": "Rather, we assess how much sixty se'ah are worth,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שמין ששים סאים כמה שוין"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to be lenient with the one who did the damage.",
+   "problem": "The line says 'measures like it. It pays their value - as'; the English shown belongs to another line.",
+   "fix": "measures like it. \"It pays their value\" - as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שיעורין כמותו: משלם דמיהן"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "measures like it. \"It pays their value\" - as",
+   "problem": "The line says 'to be lenient with the one who did the damage. About damage done by his property'; the English shown belongs to another line.",
+   "fix": "to be lenient with the one who did the damage. \"About damage done by his property\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "להקל על המזיק"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "while a rich person who wants a large piece of land pays much more than its value",
+   "problem": "Rashi says this about a kor in sixty kor; the sentence runs it together with sixty kav and never says which case it explains.",
+   "fix": "and with sixty kor, a rich person who wants a large piece of land pays much more than its value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לפי שאדם המשופע"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 499,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Exodus 22:4 wording checked from memory only",
+  "Rashi Ketubot reference not verified beyond this page"
+ ]
+}

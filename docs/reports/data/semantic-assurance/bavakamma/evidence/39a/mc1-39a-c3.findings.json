@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-39a-c3",
+ "daf": "39a",
+ "pageReading": "Lines 1-2: the end of an answer begun on 38b by Abaye, so that a sinner not gain; the Gemara asks that he give it to the poor; Rav Mari answers that it would be money without claimants (Rashi: he can put off any poor person who sues). Lines 3-11, Mishnah: a competent person's ox that gored the ox of a deaf-mute, incompetent person or minor, liable; the reverse, exempt; when their ox gored, the court appoints a steward and warning is given before him; on recovery or majority Rabbi Meir returns the ox to tam status and Rabbi Yosei keeps its status; a stadium ox is not put to death, from the verse. Lines 12-18: the first part implies no steward for a tam, the later part implies one. Lines 18-22: Rava, the later part is about oxen known as gorers, to make them mu'ad so that the next goring is paid from the best property. Lines 22-24: whose best property, the orphans' (Rabbi Yochanan) or the steward's (Rabbi Yosei bar Chanina). Lines 24-28: objection from Rav Asi and Rabbi Yochanan on not dealing with orphans' property except for interest or a ketubah. Lines 28-30: reverse the names. Lines 30-34: Rava rejects this; do not reverse, one who causes damage is different. Lines 34-36: Rabbi Yochanan's reason begins and is cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב מרי משום דהוי ממון שאין לו תובעים"
+   },
+   "problem": "The answer that the money has no claimants is given by Rav Mari, not Abaye. The summary and the topic tag name him correctly, so the screen also contradicts itself.",
+   "fix": "Rav Mari in every one of these fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב מרי משום דהוי ממון שאין לו תובעים"
+   },
+   "problem": "The words that open the amud continue Abaye's answer: the context lines of 38b end with אמר אביי כדי שלא. Rav Mari speaks only afterwards, on lines 1 to 2, in answer to the question about the poor.",
+   "fix": "Abaye (continued from 38b); Abaye began to answer."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב מרי משום דהוי ממון שאין לו תובעים"
+   },
+   "problem": "The lines state no halachic ruling and do not decide for anyone. The answer on these lines is also not Abaye's.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בית דין מעמידין להן אפוטרופוס ומעידין להן בפני אפוטרופוס"
+   },
+   "problem": "The appointment of a steward is the anonymous Mishnah's rule. Rabbi Meir is named only for the ox going back to its tam status (line 9), and the topic itself says that he and Rabbi Yosei do not dispute the appointment.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Because the Mishnah says \"if it gores\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שנאמר כי יגח ולא שיגיחוהו"
+   },
+   "problem": "The words \"if it gores\" are a verse that the Mishnah cites with שנאמר, not the Mishnah's own words. The topic's whats says correctly that the verse says it.",
+   "fix": "Because the verse says \"if it gores\", and not when others make it gore."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "obligated these owners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שור של חרש שוטה וקטן שנגח שור של פקח פטור"
+   },
+   "problem": "The Mishnah exempts these owners. The word reverses the ruling and removes the contradiction the topic is about.",
+   "fix": "How can the Mishnah exempt these owners and also have the court appoint a steward for them?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three parts do not contradict each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אימא סיפא שור של חרש שוטה וקטן שנגח"
+   },
+   "problem": "The Gemara sets two parts against each other, the first part and the later part (סיפא), not three. Rashi 25 says the same: רישא לסיפא.",
+   "fix": "the two parts do not contradict each other"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "According to Rava, the steward in the Mishnah is appointed for oxen known as gorers, to make them mu'ad.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואם הוחזקו נגחנין מעמידין להם אפוטרופוס"
+   },
+   "problem": "This is Rava's explanation on lines 18 to 22, which belongs to the previous topic. It stands on lines outside this topic's range and does not follow from the cut-off sentence before it.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שור של חרש שנגח לשור של פקח פטור"
+   },
+   "problem": "The Hebrew says exempt (פטור); the English says the opposite.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text for the line, P7",
+   "quote": "and so that [the injured person] may collect half his damage from its body.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מועד שיצא מרשות זה ונכנס ליד"
+   },
+   "problem": "The English belongs to Rashi line 35. This line speaks of a mu'ad that left one domain and came into the hands of other owners.",
+   "fix": "a mu'ad that left the domain of this one and came into the hands"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text for the line, P7",
+   "quote": "a mu'ad that left the domain of this one and came into the hands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ויגבה חצי נזקו מגופו: הכי קאמר"
+   },
+   "problem": "The English belongs to Rashi line 28. This line speaks of collecting half the damage from the ox's body and then opens the comment \"This is what it says\".",
+   "fix": "and so that [the injured person] may collect half his damage from its body. \"This is what it says\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "We do deal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "מעלייה: אין נזקקין. ב\"ד לנכסי"
+   },
+   "problem": "The heading is אין נזקקין, \"we do not deal\". The English drops the negative.",
+   "fix": "\"We do not deal\" - the court [does not deal] with the property"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 493,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's references to 14b and Arakhin against their sources"
+ ]
+}

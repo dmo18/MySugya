@@ -1,0 +1,649 @@
+{
+ "reviewId": "mc1-117b-c9",
+ "daf": "117b",
+ "pageReading": "Lines 1-4: continuing from 117a, Rabbi Yochanan finds a snake around Rav Kahana's cave; it opens only when he asks that the disciple enter to the teacher; he prays and raises Rav Kahana. Lines 4-11: Rabbi Yochanan invites him back; Rav Kahana asks that he not die again; Rabbi Yochanan wakes him, asks his doubts, Rav Kahana resolves them; Rabbi Yochanan: it is theirs. Lines 11-22: informer who showed Rabbi Abba's silk; judge mishnah set aside by Rav via Rabbi Ile'a; Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat hold him liable. Lines 22-32: silver cup (Rabba, Abaye, Rav Ashi) and captives purse (Rava, Abaye). Lines 32-42: donkey on ferry; Rabba's pursuer rules. Lines 42-54: Mishnah on flooded field; Rabbi Elazar against the Sages, two hermeneutics; cow baraita; Rav Pappa's answer cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana asks it to open for a teacher coming to a disciple",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "Rabbi Yochanan asks it to open, raises Rav Kahana, asks him his doubts, Rav Kahana answers them, and Rabbi Yochanan says \"I said it was yours; it is theirs\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "הרב אצל תלמיד"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "What does Rav Kahana have to say before he can enter",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "What does Rabbi Yochanan have to say before he can enter, and what does he learn afterward?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "הרב אצל תלמיד"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rav Kahana first asks to enter as a teacher",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "Rabbi Yochanan first asks to enter as a teacher, then as a colleague.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "הרב אצל תלמיד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Afterward he brings his doubts to Rabbi Yochanan, who resolves them",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "Rabbi Yochanan asks to enter as a disciple; afterward he brings his doubts to Rav Kahana, who resolves them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שייליה כל ספיקא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Yochanan is raised, and all of Rav Kahana's doubts are resolved",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say. The condition about not dying again is Rav Kahana's.",
+   "fix": "Rav Kahana is raised and all of Rabbi Yochanan's doubts are resolved; the condition is Rav Kahana's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     9
+    ],
+    "quote": "בעא רחמי ואוקמיה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "he called himself the disciple and Rabbi Yochanan the teacher",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "Rabbi Yochanan entered when he called himself the disciple and Rav Kahana the teacher, and Rabbi Yochanan said \"it is theirs\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "הרב אצל תלמיד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rav Kahana asks, and Rabbi Yochanan answers every doubt",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "Rabbi Yochanan asks, and Rav Kahana answers every doubt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שייליה כל ספיקא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as part of Rabbi Yochanan's own words",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say. The phrase is Rav Kahana's reply to the invitation.",
+   "fix": "It is part of Rav Kahana's words: a miracle happened to him, and he will not go unless Rabbi Yochanan can pray for this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אי מצית למיבעי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana said to it",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say.",
+   "fix": "Rabbi Yochanan said to it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "הרב אצל תלמיד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "problem": "The write-up swaps the two sages: Rabbi Yochanan speaks to the snake, enters and raises Rav Kahana, who had died (117a), as the shown English and the page summary say. The man who says he would not have been offended had he known is Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דדרכיה דמר הכי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "problem": "The one asking not to die again is Rav Kahana, who had died.",
+   "fix": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רחמי דתו לא שכיבנא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rashi explains that he feared Rav Kahana would be angry with him",
+   "problem": "The speaker who fears dying again is Rav Kahana, fearing Rabbi Yochanan's anger.",
+   "fix": "Rashi explains that Rav Kahana feared Rabbi Yochanan would be angry with him and he would die again.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תכעוס עלי ואמות"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan's condition",
+   "problem": "The condition is Rav Kahana's.",
+   "fix": "Rav Kahana's condition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רחמי דתו לא שכיבנא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Yochanan resolved them for him",
+   "problem": "Rabbi Yochanan asked Rav Kahana his doubts and Rav Kahana resolved them, as the page summary and the shown English say.",
+   "fix": "He asked him about every doubt that he had, and Rav Kahana resolved them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ופשטינהו ניהליה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "problem": "The Gemara names Rabbi Yochanan as the speaker.",
+   "fix": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "היינו דאמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "This is what Rav Kahana said",
+   "problem": "The Hebrew says Rabbi Yochanan said it.",
+   "fix": "This is what Rabbi Yochanan said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "היינו דאמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person; previous amud context",
+   "quote": "thought that he was laughing at him. He was hurt, and Rabbi Yochanan died",
+   "problem": "The context lines of 117a show Rabbi Yochanan thought Rav Kahana, the newcomer from Babylonia, was laughing at him, was hurt, and Rav Kahana died. The item swaps them.",
+   "fix": "Rabbi Yochanan saw that Rav Kahana's lips were parted, thought Rav Kahana was laughing at him and was hurt, and Rav Kahana died.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הרב אצל תלמיד"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Yochanan agreed without any condition to go back with Rav Kahana",
+   "problem": "It is Rav Kahana who is invited and sets the condition.",
+   "fix": "Rav Kahana agreed without any condition to go with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רחמי דתו לא שכיבנא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "only if Rav Kahana could pray that he not die again",
+   "problem": "It is Rav Kahana who says he will go only if Rabbi Yochanan can pray.",
+   "fix": "Rav Kahana said he would go only if Rabbi Yochanan could pray that he not die again.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אי מצית למיבעי"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana used to say",
+   "problem": "The saying is Rabbi Yochanan's.",
+   "fix": "Rabbi Yochanan used to say that the Torah belonged to the people of the Land of Israel, but it belongs to the people of Babylonia.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "היינו דאמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Those three held the man liable",
+   "problem": "Only two judges, Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, held him liable.",
+   "fix": "Those two held the man liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אליקים ורבי אלעזר"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three judges",
+   "problem": "The judges who held him liable are two.",
+   "fix": "the two judges",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אליקים ורבי אלעזר"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Chanina.",
+   "problem": "The page states no such ruling and records no dispute involving Rabbi Chanina.",
+   "fix": "Empty, or: Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat held the man liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "חייבי' ממתני' אם מחמת"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's lines",
+   "quote": "The man who showed Rabbi Abba's silk was held liable",
+   "problem": "This sentence belongs to the earlier topic (lines 11 to 22) and has nothing to do with the donkey or the pursuer rules.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רודף שהיה רודף אחר חבירו"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The pursuer is obligated too",
+   "problem": "The pursuer is exempt from paying for the vessels, not obligated.",
+   "fix": "The pursuer is exempt too, but for a different reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "פטור שהרי מתחייב בנפשו"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah",
+   "problem": "The case is narrated by the Gemara; Rabbah only appears when it comes before him.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ההוא גברא דאקדים"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object",
+   "quote": "the two ways of reading the Mishnahs",
+   "problem": "The two methods are applied to the verses (וכחש, בפקדון), not to Mishnahs.",
+   "fix": "the two ways of reading the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "דרש ריבויי ומיעוטי"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "go into exile the way other people go into exile",
+   "problem": "The English belongs to another line; this line says the miracle's time passed and he will not go with him any more.",
+   "fix": "to me, it has passed, and I will not go with you any more, lest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ניסא חליף ולא אלך"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "I will not go with you any more",
+   "problem": "The English belongs to line 7; this line says he did not go into exile the way other people do.",
+   "fix": "go into exile the way other people go into exile, for it was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כדגלו שאר אינשי"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is exempt",
+   "problem": "The Hebrew says liable; the English says exempt.",
+   "fix": "he is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "חייב: שנשא ונתן"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 bracketed addition",
+   "quote": "if I raise difficulties to you [I will die], I will go with you",
+   "problem": "The bracket turns the line into 'if I will die, I will go', while the sense is that he will go if he will not die when he raises difficulties.",
+   "fix": "[that I not die] if I raise difficulties against you, I will go with you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אי אקשינא לך אזלינא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "its bank was raised",
+   "problem": "Rashi describes a high river bank that the water undermines; 'was raised' suggests someone raised it.",
+   "fix": "its bank is high",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "והגביה שפתו"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse text of Leviticus 5:21-24 and Exodus 22 checked from memory only",
+  "Jerusalem Talmud and Pesachim citations in Rashi not looked up"
+ ]
+}
