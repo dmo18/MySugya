@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-64b-c5",
+ "reviewerId": "mc1-64b-c5",
+ "daf": "64b",
+ "pageReading": "Line 1: end of Rabbi Yosei's ruling from 64a, if the second is superior he brings it. Lines 1-3: Rava: the Mishnah reads like Rav, the baraita like Rabbi Yochanan. Lines 3-5: Mishnah: the new goat stands in place of the dead one, so the other stays as it stood. Lines 5-9: baraita: which 'second' is meant; 'stood alive' excludes the one whose partner died, since it already stood. Lines 9-14: Gemara objects to Rav from Rabbi Yehuda in the Mishnah: blood spilled, scapegoat dies; why, if living animals are not rejected? Lines 14-16: Rav: I spoke according to the Rabbis. Lines 16-18: for Rav this is the dispute of Rabbi Yehuda and the Rabbis; for Rabbi Yochanan what is it? Rava: we said the Mishnah reads like Rav. Lines 18-21: from 'a communal sin-offering does not die' infer that an individual's does; fine for Rabbi Yochanan, like Rabbi Abba in the name of Rav, whose statement is cut off. Line 22 is the catchword. Left open: the difficulty for Rav from this inference.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew; P7",
+   "quote": "and we do say it becomes rejected",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ולא אמרינן ידחה"
+   },
+   "problem": "The negative is dropped. Rashi says the other goat stays in its sanctity and we do NOT say it is rejected.",
+   "fix": "and we do not say it becomes rejected"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "agree that if atonement was achieved through the one not lost, meaning the second one set aside last,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ר' יהודה עלייהו בהך סיפא דקתני"
+   },
+   "problem": "This is the English of Rashi line 36, not of this line. The Hebrew asks on what Rabbi Yehuda disagrees with the Rabbis in this latter clause.",
+   "fix": "Rabbi Yehuda disagree with them in this latter clause that states"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "Rabbi Yehuda disagree with them in this latter clause that states",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מודים שאם נתכפר בשאינה אבודה דהיינו שניה"
+   },
+   "problem": "This is the English of Rashi line 25. The Hebrew here gives what all agree on: if atonement came through the one that was not lost, the second one set aside last. Rabbi Yehuda is not in this line.",
+   "fix": "agree that if atonement was achieved through the one not lost, meaning the second one set aside last,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word; P7",
+   "quote": "in the corresponding communal case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דאילו דיחיד כי"
+   },
+   "problem": "The Hebrew says an individual's sin-offering; the communal one is precisely the one that does not die.",
+   "fix": "you find that in the corresponding individual's case,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The inference that an communal's sin-offering in such a case dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "הא דיחיד כי האי גוונא מתה"
+   },
+   "problem": "The Gemara infers that an individual's sin-offering dies; the Mishnah says a communal one does not.",
+   "fix": "The inference that an individual's sin-offering in such a case dies"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "The baraita: the other goat stays as it stood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מתניתין כוותיה דרב דקתני אם של שם מת"
+   },
+   "problem": "This step is Rava's reading of the Mishnah, which supports Rav. The baraita supports Rabbi Yochanan and says the reverse.",
+   "fix": "The Mishnah: the other goat stays as it stood"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong layer",
+   "quote": "Rava, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תנן ועוד אמר רבי יהודה"
+   },
+   "problem": "The objection is raised by the Gemara from the Mishnah (we learned, tenan), not by Rava from a baraita.",
+   "fix": "Gemara, citing the Mishnah (Rabbi Yehuda)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "since a individual sin-offering does not die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שני ירעה שאין חטאת צבור מתה"
+   },
+   "problem": "Rashi gives the Rabbis' reason as a communal sin-offering does not die. An individual's does die in such a case.",
+   "fix": "since a communal sin-offering does not die"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rabbi Abba in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אמר רבא הא אמרינן דייקא"
+   },
+   "problem": "The answer is said by Rava. Rabbi Abba is cited only later, on lines 20 and 21, and the step's own text names Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "הא אמרינן דייקא מתני' כוותיה דרב"
+   },
+   "problem": "No line rules the halacha like Rava. He only says which source reads like which view, and the topic's resolution says the amud decides nothing.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states the two views",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "דאמר ירעה דמתניתין אשני שבזוג ראשון"
+   },
+   "problem": "On this amud it is Rashi (lines 13 to 15, 23 to 24 and 26 to 27), not the Gemara, who sets out which goat grazes for Rav and for Rabbi Yochanan.",
+   "fix": "as Rashi states the two views"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-064b-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "an individual in a comparable case is killed",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-064b-l18",
+    "quote": "הָא דְּיָחִיד כִּי הַאי"
+   },
+   "problem": "The added gloss says the individual's sin-offering is killed. The Hebrew says it dies, and the same segment's bold text correctly has left to die.",
+   "fix": "an individual in a comparable case is left to die"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 171,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Rashi's citation of Temurah 23a and the full Mishnah wording, which are not in the packet."
+ ]
+}

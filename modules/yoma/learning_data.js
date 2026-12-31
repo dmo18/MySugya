@@ -5307,9 +5307,9 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Take for yourself: R. Yoshiya and R. Yonatan, Abba Chanan's ark verses, and the inauguration verse",
-          oneLine: "For the view that 'take for yourself' means communal property, the Gemara cites the R. Yoshiya - R. Yonatan baraita and Abba Chanan's two ark verses, then answers that the dispute concerns only takings and makings in general, while at the inauguration Aaron's 'take for yourself a calf' means from his own.",
-          shortSummary: "The Gemara asks what can be said according to the one who holds these phrases mean communal property. A baraita: R. Yoshiya says 'take for yourself' and 'make for yourself' mean from your own and 'they shall take to you' means communal; R. Yonatan says 'take for yourself' and 'they shall take to you' are both communal, and 'take for yourself' means, as it were, 'I want it from yours more than from theirs.' Abba Chanan contrasts two ark verses: one refers to when Israel do the will of the Omnipresent, the other to when they do not. The Gemara answers that they disagree only about takings and makings in general; at the inauguration Israel are told 'take a goat kid' and Aaron 'take for yourself a calf', so 'take for yourself' there means from your own.",
-          whats: "The amud opens with a question: according to the one who says these phrases mean communal property, what is there to say? A baraita is cited. R. Yoshiya: 'take for yourself' means from your own, 'make for yourself' means from your own, and 'they shall take to you' means communal. R. Yonatan: both 'take for yourself' and 'they shall take to you' are communal; the verse says 'take for yourself' to mean, as it were, 'I want it from yours more than from theirs.' Abba Chanan said in the name of R. Elazar: one verse says 'and make for yourself an ark of wood' and another says 'and they shall make an ark of acacia wood'; here it refers to when Israel do the will of the Omnipresent, there to when they do not (Rashi: when they do His will, the work is called by their name). The Gemara answers (Rashi: this is an answer) that they disagree only about takings in general, such as 'take for yourself spices', and makings in general, such as 'make for yourself two silver trumpets', but in these cases the verse specifies that it is from your own. At the inauguration it is written 'to the children of Israel speak, saying: take a goat kid for a sin-offering' and 'he said to Aaron: take for yourself a calf for a sin-offering'; why is this needed? Learn from it that 'take for yourself' means from your own. Rashi: the verse changed its wording within the speech from how it began.",
+          oneLine: "What is derived from the inauguration is the High Priest's seven days of separation before Yom Kippur. For the view that 'take for yourself' means communal property, the Gemara cites the R. Yoshiya - R. Yonatan baraita and Abba Chanan's two ark verses, then answers that the dispute concerns only takings and makings in general, while at the inauguration Aaron's 'take for yourself a calf' means from his own.",
+          shortSummary: "What is derived from the inauguration is the High Priest's seven days of separation before Yom Kippur. The Gemara asks what can be said according to the one who holds these phrases mean communal property. A baraita: R. Yoshiya says 'take for yourself' and 'make for yourself' mean from your own and 'they shall take to you' means communal; R. Yonatan says 'take for yourself' and 'they shall take to you' are both communal, and 'take for yourself' means, as it were, 'I want it from yours more than from theirs.' Abba Chanan contrasts two ark verses: one refers to when Israel do the will of the Omnipresent, the other to when they do not. The Gemara answers that they disagree only about takings and makings in general; at the inauguration Israel are told 'take a goat kid' and Aaron 'take for yourself a calf', so 'take for yourself' there means from your own.",
+          whats: "What is derived from the inauguration is the High Priest's seven days of separation before Yom Kippur. The amud opens with a question: according to the one who says these phrases mean communal property, what is there to say? A baraita is cited. R. Yoshiya: 'take for yourself' means from your own, 'make for yourself' means from your own, and 'they shall take to you' means communal. R. Yonatan: both 'take for yourself' and 'they shall take to you' are communal; the verse says 'take for yourself' to mean, as it were, 'I want it from yours more than from theirs.' Abba Chanan said in the name of R. Elazar: one verse says 'and make for yourself an ark of wood' and another says 'and they shall make an ark of acacia wood'; here it refers to when Israel do the will of the Omnipresent, there to when they do not (Rashi: when they do His will, the work is called by their name). The Gemara answers (Rashi: this is an answer) that they disagree only about takings in general, such as 'take for yourself spices', and makings in general, such as 'make for yourself two silver trumpets', but in these cases the verse specifies that it is from your own. At the inauguration it is written 'to the children of Israel speak, saying: take a goat kid for a sin-offering' and 'he said to Aaron: take for yourself a calf for a sin-offering'; why is this needed? Learn from it that 'take for yourself' means from your own. Rashi: the verse changed its wording within the speech from how it began.",
           hint: "If 'take for yourself' can mean communal property, why does the inauguration verse's 'take for yourself a calf' to Aaron, after 'take a goat kid' to Israel, still mean the calf is from Aaron's own?"
         },
         learning: {
@@ -5353,7 +5353,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "According to the communal view, what is there to say?",
             speaker: "Gemara",
-            text: "According to the one who says these phrases mean communal property, what is there to say?",
+            text: "According to the one who says these phrases mean communal property, what is there to say? The question is about the source for the High Priest's seven days of separation before Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5383,7 +5383,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Abba Chanan: two ark verses",
             speaker: "Abba Chanan in the name of R. Elazar",
-            text: "One verse says 'and make for yourself an ark of wood', another 'and they shall make an ark of acacia wood'. How so? One refers to when Israel do the will of the Omnipresent, the other to when they do not. Rashi: when they do His will, the work is called by their name.",
+            text: "One verse says 'and make for yourself an ark of wood', another 'and they shall make an ark of acacia wood'. How so? One refers to when Israel do the will of the Omnipresent, the other to when they do not. Rashi: when they do His will, the work is called by their name, as in 'they shall make'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5413,7 +5413,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Inauguration: 'take for yourself a calf'",
             speaker: "Gemara",
-            text: "Since it is written 'to the children of Israel speak, saying: take a goat kid for a sin-offering' and 'he said to Aaron: take for yourself a calf for a sin-offering', why is it needed? Learn from it: 'take for yourself' means from your own.",
+            text: "Since it is written 'to the children of Israel speak, saying: take a goat kid for a sin-offering' and 'he said to Aaron: take for yourself a calf for a sin-offering', why is it needed? Learn from it: 'take for yourself' means from your own. So Aaron's calf at the inauguration was his own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5445,7 +5445,7 @@ const DAF_CONTENT = {
           "yoma-003a-s03"
         ],
         prerequisiteKnowledge: [
-          "Background only, from the end of the previous amud: R. Abbahu derived Yom Kippur from the inauguration as 'his bull and ram' from 'his bull and ram', excluding Atzeret and Rosh Hashana as communal, and the Gemara noted that this works for the one who holds 'take for yourself' means from your own."
+          "Background only, from the end of the previous amud: R. Abbahu derived the High Priest's seven days of separation before Yom Kippur from the inauguration by comparing 'his bull and ram' on one with 'his bull and ram' on the other, excluding Atzeret and Rosh Hashana as communal, and the Gemara noted that this works for the one who holds 'take for yourself' means from your own."
         ],
         misconceptions: [
           {
@@ -5526,19 +5526,19 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Yom Kippur's 'which is his'; Rav Ashi's bull-and-ram pair; Ravina in two versions",
-          oneLine: "The Gemara reads 'the bull of the sin-offering which is his' as meaning from Aaron's own; Rav Ashi derives Yom Kippur's bull-and-ram pair from the inauguration's, excluding Rosh Hashana and Atzeret; Ravina derives service by the High Priest from service by the High Priest, or, as some report, first service in a place from first service in a place.",
-          shortSummary: "Continuing its answer, the Gemara notes that Yom Kippur's verses give Aaron a bull for a sin-offering and take two goats from the congregation, so 'the bull of the sin-offering which is his' teaches that 'his' means from his own. Rav Ashi derives bull for a sin-offering and ram for a burnt-offering from the same pair, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. Ravina derives service by the High Priest from service by the High Priest, excluding all the earlier difficulties. Some report that Ravina said first service from first service; since first by the High Priest would repeat the first version, the Gemara explains it as first service in a place.",
-          whats: "Yom Kippur: since it is written 'with this Aaron shall come into the Sanctuary, with a bull for a sin-offering' and 'from the congregation of the children of Israel he shall take two goats for a sin-offering', why is 'and he shall offer the bull of the sin-offering which is his' needed? Learn from it that this 'his' means from his own. Rav Ashi said: we derive bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. Rashi: on Yom Kippur the bull for a sin-offering and ram for a burnt-offering are the High Priest's individual offering, and on the eighth day of the inauguration there was likewise a calf for a sin-offering and a ram for a burnt-offering. Ravina said: we derive service by the High Priest from service by the High Priest, excluding all our difficulties, which are not service by the High Priest (Rashi cites 'and Aaron drew near to the altar'). Some say Ravina said: we derive first service from first service, excluding those that are not first. The Gemara asks what 'first' means: if first by the High Priest, that is the first version; rather, first service in a place from first service in a place. Rashi: the first Yom Kippur was the first service in the innermost place, where no one had entered for service before, and the eighth day of the inauguration was the first service on the outer altar; Moses's service during the seven days does not count, since he served in a white robe rather than priestly garments.",
+          oneLine: "What is derived from the inauguration is the High Priest's seven days of separation before Yom Kippur. The Gemara reads 'the bull of the sin-offering which is his' as meaning from Aaron's own. To show why the separation applies to Yom Kippur and not to other days, Rav Ashi matches the bull and ram of the two occasions; Ravina matches service by the High Priest or, as some report, first service in a place.",
+          shortSummary: "What is derived from the inauguration is the High Priest's seven days of separation before Yom Kippur. Continuing its answer, the Gemara notes that Yom Kippur's verses give Aaron a bull for a sin-offering and take two goats from the congregation, so 'the bull of the sin-offering which is his' teaches that 'his' means from his own. Rav Ashi derives bull for a sin-offering and ram for a burnt-offering from the same pair, excluding Rosh Hashana and Atzeret, where both are burnt-offerings, so the separation does not apply to them. Ravina derives service by the High Priest from service by the High Priest, excluding all the earlier difficulties. Some report that Ravina said first service from first service; since first by the High Priest would repeat the first version, the Gemara explains it as first service in a place.",
+          whats: "What is derived from the inauguration is the High Priest's seven days of separation before Yom Kippur. On Yom Kippur, since it is written 'with this Aaron shall come into the Sanctuary, with a bull for a sin-offering' and 'from the congregation of the children of Israel he shall take two goats for a sin-offering', why is 'and he shall offer the bull of the sin-offering which is his' needed? Learn from it that this 'his' means from his own. Rav Ashi said: we derive bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. The matching offerings show that the seven days of separation apply to Yom Kippur and not to Rosh Hashana or Atzeret. Rashi: on Yom Kippur the bull for a sin-offering and ram for a burnt-offering are the High Priest's individual offering, and on the eighth day of the inauguration there was likewise a calf for a sin-offering and a ram for a burnt-offering. Ravina said: we derive service by the High Priest from service by the High Priest, excluding all our difficulties, which are not service by the High Priest (Rashi cites 'and Aaron drew near to the altar'). Some say Ravina said: we derive first service from first service, excluding those that are not first. The Gemara asks what 'first' means: if first by the High Priest, that is the first version; rather, first service in a place from first service in a place. Rashi: the first Yom Kippur was the first service in the innermost place, where no one had entered for service before, and the eighth day of the inauguration was the first service on the outer altar; Moses's service during the seven days does not count, since he served in a white robe rather than priestly garments.",
           hint: "Why does the Gemara reject reading Ravina's 'first service' as first service by the High Priest, and how does it explain it instead?"
         },
         learning: {
-          learnerQuestion: "Besides 'which is his', what do Rav Ashi and Ravina point to that Yom Kippur shares with the inauguration and the excluded days lack?",
+          learnerQuestion: "Besides 'which is his', what do Rav Ashi and Ravina point to that Yom Kippur shares with the inauguration and other days lack, so that only Yom Kippur needs the High Priest's separation?",
           coreTension: "Each statement here names a different feature shared by Yom Kippur and the inauguration, and the alternate report of Ravina must be read so that it does not repeat his first version.",
           coreMove: "Rav Ashi matches the offering pair (bull for a sin-offering, ram for a burnt-offering); Ravina matches service by the High Priest; the alternate report is explained as first service in a place, since first by the High Priest would be identical to the first version.",
-          resolution: "The Gemara concludes that 'his' in the Yom Kippur verse means from his own. Rav Ashi excludes Rosh Hashana and Atzeret; Ravina excludes all the earlier difficulties as not service by the High Priest; in the other report he excludes those that are not first service in a place.",
+          resolution: "The Gemara concludes that 'his' in the Yom Kippur verse means from his own. Rav Ashi excludes Rosh Hashana and Atzeret from the separation; Ravina excludes all the earlier difficulties as not service by the High Priest; in the other report he excludes those that are not first service in a place.",
           takeaway: {
             type: "derivation_principle",
-            text: "Here Yom Kippur is matched to the inauguration in several ways by different speakers: 'which is his' (the Gemara), the bull-and-ram pair (Rav Ashi), service by the High Priest (Ravina), and, in another report of Ravina, first service in a place."
+            text: "To derive the High Priest's seven days of separation, Yom Kippur is matched to the inauguration in several ways by different speakers: 'which is his' (the Gemara), the bull-and-ram pair (Rav Ashi), service by the High Priest (Ravina), and, in another report of Ravina, first service in a place."
           },
           reasoningPattern: {
             id: "converging_arguments",
@@ -5569,7 +5569,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Yom Kippur: 'the bull of the sin-offering which is his'",
             speaker: "Gemara",
-            text: "Since it is written 'with this Aaron shall come... with a bull for a sin-offering' and 'from the congregation of the children of Israel he shall take two goats for a sin-offering', why is 'and he shall offer the bull of the sin-offering which is his' needed? Learn from it: this 'his' means from his own.",
+            text: "Since it is written 'with this Aaron shall come... with a bull for a sin-offering' and 'from the congregation of the children of Israel he shall take two goats for a sin-offering', why is 'and he shall offer the bull of the sin-offering which is his' needed? Learn from it: this 'his' means from his own. So the bull is the High Priest's own, as Aaron's calf was at the inauguration, and the comparison between the two stands.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5584,7 +5584,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Rav Ashi: bull and ram from bull and ram",
             speaker: "Rav Ashi",
-            text: "We derive bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering, excluding Rosh Hashana and Atzeret, where both are burnt-offerings.",
+            text: "We derive bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. The matching offerings show that the seven days of separation apply to Yom Kippur and not to Rosh Hashana or Atzeret.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5599,7 +5599,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Ravina: High Priest service from High Priest service",
             speaker: "Ravina",
-            text: "We derive service by the High Priest from service by the High Priest, excluding all our difficulties, which are not service by the High Priest.",
+            text: "We derive service by the High Priest from service by the High Priest, excluding all our difficulties, which are not service by the High Priest. These include Rosh Hashana and Atzeret, the days that Rav Ashi excluded. Rashi cites the inauguration verse 'and Aaron drew near to the altar'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5614,7 +5614,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Some say: first service from first service",
             speaker: "Ravina (as some report)",
-            text: "Some say Ravina said: we derive first service from first service, excluding those that are not first.",
+            text: "Some say Ravina said: we derive first service from first service, excluding those that are not first. This too is to show why the separation applies to Yom Kippur and not to other days.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5629,7 +5629,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is 'first'?",
             speaker: "Gemara",
-            text: "What is 'first'? If first by the High Priest, that is the first version.",
+            text: "What is 'first'? If first by the High Priest, that is the first version. Rashi: that would match the first Yom Kippur, the first service with communal offerings placed on the High Priest, to the eighth day of the inauguration, the first service ever done by a High Priest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5698,7 +5698,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "How does Rav Ashi's statement exclude Rosh Hashana and Atzeret?",
-            answer: "He derives bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering; on Rosh Hashana and Atzeret both of them are burnt-offerings, so they are excluded.",
+            answer: "He derives bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering; on Rosh Hashana and Atzeret both of them are burnt-offerings, so they are excluded. So the separation learned from the inauguration applies to Yom Kippur and not to them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5750,9 +5750,9 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rav Dimi's report: one case or two derived from the inauguration?",
-          oneLine: "Rav Dimi reports that R. Yochanan taught one case from 'to do, to atone' (Yom Kippur) and R. Yehoshua ben Levi taught two (the heifer and Yom Kippur); the Gemara answers the mishna's seven days before the heifer as a mere added stringency, and a two-case statement in R. Yochanan's name as his teacher's.",
+          oneLine: "Rav Dimi reports what is learned about separation from the inauguration verse 'to do, to atone': R. Yochanan taught one case (Yom Kippur) and R. Yehoshua ben Levi taught two (the heifer and Yom Kippur). The Gemara answers the mishna's seven days before the heifer as a mere added stringency, and a two-case statement in R. Yochanan's name as his teacher's.",
           shortSummary: "When Rav Dimi came he said: R. Yochanan taught one case, 'to do, to atone' referring to the acts of Yom Kippur; R. Yehoshua ben Levi taught two, 'to do' for the acts of the heifer and 'to atone' for the acts of Yom Kippur. The Gemara challenges R. Yochanan from the mishna's seven days before burning the heifer and answers: a mere added stringency. It challenges again from R. Minyomi bar Chilkiya's report of R. Yochanan teaching two cases and answers: that is his teacher's, as Ravin reported R. Yochanan saying it in the name of R. Yishmael.",
-          whats: "When Rav Dimi came he said: R. Yochanan taught one and R. Yehoshua ben Levi taught two. R. Yochanan: 'to do, to atone' - these are the acts of Yom Kippur (Rashi: he expounds only one separation from this verse). R. Yehoshua ben Levi: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur. The Gemara asks: did R. Yochanan teach only one? But we learned seven days before Yom Kippur and seven days before burning the heifer. Answer: a mere added stringency (Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it). The Gemara asks again: R. Minyomi bar Chilkiya said in the name of R. Machseya bar Idi in the name of R. Yochanan: 'as was done this day, the Lord commanded to do, to atone for you' - 'to do' is the acts of the heifer, 'to atone' the acts of Yom Kippur. Answer: that is his teacher's, for when Ravin came he said that R. Yochanan said in the name of R. Yishmael: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
+          whats: "The topic is which acts need seven days of separation. When Rav Dimi came he said: R. Yochanan taught one and R. Yehoshua ben Levi taught two. R. Yochanan: 'to do, to atone' - these are the acts of Yom Kippur (Rashi: he expounds only one separation from this verse). R. Yehoshua ben Levi: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur. The Gemara asks: did R. Yochanan teach only one? But we learned seven days before Yom Kippur and seven days before burning the heifer. Answer: a mere added stringency (Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it). The Gemara asks again: R. Minyomi bar Chilkiya said in the name of R. Machseya bar Idi in the name of R. Yochanan: 'as was done this day, the Lord commanded to do, to atone for you' - 'to do' is the acts of the heifer, 'to atone' the acts of Yom Kippur. Answer: that is his teacher's, for when Ravin came he said that R. Yochanan said in the name of R. Yishmael: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
           hint: "If R. Yochanan derives only Yom Kippur from 'to do, to atone', how does the Gemara account for the mishna's seven days before burning the heifer and for the two-case statement in his name?"
         },
         learning: {
@@ -5790,7 +5790,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "Rav Dimi's report",
             speaker: "Rav Dimi",
-            text: "R. Yochanan taught one: 'to do, to atone' - the acts of Yom Kippur. R. Yehoshua ben Levi taught two: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
+            text: "The question is which acts need seven days of separation, learned from the inauguration verse 'to do, to atone'. R. Yochanan taught one: 'to do, to atone' - the acts of Yom Kippur. R. Yehoshua ben Levi taught two: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5824,7 +5824,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-003b-l41",
+                lineId: "yoma-003b-l40",
                 vilnaLine: 41,
                 note: "'maalah be'alma'"
               }
@@ -5918,7 +5918,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-003b-l41",
+                lineId: "yoma-003b-l40",
                 vilnaLine: 41
               }
             ]
@@ -6011,7 +6011,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "All that is written at the inauguration is indispensable",
             speaker: "Reish Lakish",
-            text: "From where do you derive it? From the inauguration. If so, just as at the inauguration all that is written there is indispensable, so here too all that is written should be indispensable.",
+            text: "From where do you derive the separation? From the inauguration. If so, just as at the inauguration all that is written there is indispensable, so here too all that is written should be indispensable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6026,7 +6026,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "'They prepare', not 'they separate'",
             speaker: "Reish Lakish",
-            text: "And if you say that is so, but we learned 'they prepare another priest in his place' and it does not teach 'they separate'. And if you say 'they prepare' means 'they separate', let it say 'prepare' for both or 'separate' for both.",
+            text: "And if you say that is so, but we learned 'they prepare another priest in his place' and it does not teach 'they separate'. Rashi: if the High Priest is disqualified, this one serves without separation, so the separation is not indispensable. And if you say 'they prepare' means 'they separate', let it say 'prepare' for both or 'separate' for both.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6041,7 +6041,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "R. Yochanan asks Reish Lakish's source",
             speaker: "R. Yochanan",
-            text: "Rather, from where do you derive it?",
+            text: "Rather, from where do you, Reish Lakish, derive the separation?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6056,7 +6056,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Reish Lakish: from Sinai",
             speaker: "Reish Lakish",
-            text: "'And the glory of the Lord rested on Mount Sinai, and the cloud covered it six days, and He called to Moses on the seventh day.' Since the seventh day is stated, what is 'six days'? This is a binyan av: whoever enters the camp of the Shechinah requires six days of separation. Rashi: the cloud covered Moses.",
+            text: "'And the glory of the Lord rested on Mount Sinai, and the cloud covered it six days, and He called to Moses on the seventh day.' Since the seventh day is stated, what is 'six days'? This is a binyan av: whoever enters the camp of the Shechinah requires six days of separation. Rashi: the cloud covered Moses. We find that he withdrew before he entered the camp of the Shechinah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -180242,7 +180242,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "Which source supports Rav, who says living animals are not rejected, and which supports Rabbi Yochanan, who says they are?",
           coreTension: "Rav says living animals are not rejected and Rabbi Yochanan says they are. As Rashi explains it, for Rav the Rabbis have the second goat of the first pair offered and the second of the second pair graze, while Rabbi Yochanan reads the Mishnah's 'it shall graze' as the second goat of the first pair. Rava finds the Mishnah on one side and the baraita on the other.",
-          coreMove: "Rava reads each source closely. The Mishnah gives the new goat only the place of the one that died, so the other stays as it stood (Rashi: in its sanctity, and we do not say it is rejected); that is like Rav. The baraita reads 'it shall be stood alive' as excluding the goat whose partner died, because that goat already stood; that is like Rabbi Yochanan. The Gemara then tests each view against the Mishnah's other clauses. Rabbi Yehuda's ruling that the scapegoat dies if the blood spilled fits Rabbi Yochanan, and Rav answers that he spoke only according to the Rabbis. The dispute of Rabbi Yehuda and the Rabbis fits Rav, and for Rabbi Yochanan Rava only repeats that the Mishnah reads like Rav. The inference that an individual's sin-offering in such a case dies fits Rabbi Yochanan.",
+          coreMove: "Rava reads each source closely. The Mishnah gives the new goat only the place of the one that died, so the other stays as it stood (Rashi: in its sanctity, and we do not say it is rejected); that is like Rav. The baraita reads 'it shall be stood alive' as excluding the goat whose partner died, because that goat already stood; that is like Rabbi Yochanan. The Gemara then tests each view against the Mishnah's other clauses. Rabbi Yehuda's ruling that the scapegoat dies if the blood spilled fits Rabbi Yochanan, and Rav answers that he spoke only according to the Rabbis. The dispute of Rabbi Yehuda and the Rabbis fits Rav, and for Rabbi Yochanan Rava only repeats that the Mishnah reads like Rav. The inference that an individual's sin-offering in such a case dies fits Rabbi Yochanan: for him the goat of the first pair was rejected and atonement came through the second pair, and all agree that such an animal dies.",
           resolution: "The amud does not decide between Rav and Rabbi Yochanan. Rav's answer is that he spoke according to the Rabbis, and Rava repeats that the Mishnah reads like Rav. The last test is unfinished: the statement of Rabbi Abba in the name of Rav is cut off at the foot of the amud.",
           takeaway: {
             type: "conceptual",
@@ -180345,7 +180345,7 @@ const DAF_CONTENT = {
           {
             type: "explanation",
             speaker: "Gemara",
-            text: "How is this implied? 'It shall be stood alive', and not one that already stood. Rashi: that goat stood, was rejected through its partner's death, and now comes to stand again; the verse means one standing, not two.",
+            text: "How is this implied? 'It shall be stood alive', and not one that already stood. Rashi: that goat stood, was rejected through its partner's death, and now comes to stand again; the verse means one standing, not two. So the goat whose partner died is not offered, and the 'second' that grazes is the second of the first pair, as Rabbi Yochanan says.",
             id: "yoma-064b-l08",
             label: "How 'it shall be stood alive' shows this",
             sourceRefs: [
@@ -180359,7 +180359,7 @@ const DAF_CONTENT = {
           {
             type: "objection",
             speaker: "Gemara, citing Rabbi Yehuda in the Mishnah",
-            text: "We learned: Rabbi Yehuda further said that if the blood spilled, the scapegoat dies, and if the scapegoat died, the blood is spilled out. This is fine for Rabbi Yochanan, who says living animals are rejected; for that reason the scapegoat dies. But for Rav, who says living animals are not rejected, why does the scapegoat die?",
+            text: "We learned: Rabbi Yehuda further said that if the blood spilled, the scapegoat dies, and if the scapegoat died, the blood is spilled out. This is fine for Rabbi Yochanan, who says living animals are rejected; for that reason the scapegoat dies, since it is rejected once its partner's blood spilled. But for Rav, who says living animals are not rejected, why does the scapegoat die?",
             id: "yoma-064b-l09",
             label: "An objection to Rav from Rabbi Yehuda",
             sourceRefs: [
@@ -180383,7 +180383,7 @@ const DAF_CONTENT = {
           {
             type: "answer",
             speaker: "Rav",
-            text: "Rav could say to you: I did not speak according to Rabbi Yehuda; I spoke according to the Rabbis. Rashi: since Rabbi Yehuda adds 'and furthermore' to teach that living animals are rejected, he must have heard the Rabbis say that the second of the first pair is offered, since living animals are not rejected, and that the second of the second pair grazes, since a communal sin-offering does not die.",
+            text: "Rav could say to you: I did not speak according to Rabbi Yehuda; I spoke according to the Rabbis. Rashi: since Rabbi Yehuda adds 'and furthermore' to teach that living animals are rejected, he must have heard the Rabbis say that the second of the first pair is offered, since living animals are not rejected, and that the second of the second pair grazes, since a communal sin-offering does not die. Rabbi Yehuda differs with them on both points: a communal sin-offering does die, and the one that dies is the second of the first pair, while the second of the second pair is offered.",
             id: "yoma-064b-l14",
             label: "Rav: I spoke according to the Rabbis",
             sourceRefs: [
@@ -180397,7 +180397,7 @@ const DAF_CONTENT = {
           {
             type: "question",
             speaker: "Gemara",
-            text: "This is fine for Rav: this is what Rabbi Yehuda and the Rabbis dispute. But according to Rabbi Yochanan, what do they dispute? Rashi: he says that the Rabbis too have the second of the first pair graze, so on what does Rabbi Yehuda differ from them in the later clause, 'and furthermore'?",
+            text: "This is fine for Rav: this is what Rabbi Yehuda and the Rabbis dispute, whether the goat whose partner is gone is rejected. But according to Rabbi Yochanan, what do they dispute? Rashi: he says that the Rabbis too have the second of the first pair graze, so on what does Rabbi Yehuda differ from them in the later clause, 'and furthermore'?",
             id: "yoma-064b-l16",
             label: "What do they dispute according to Rabbi Yochanan?",
             sourceRefs: [
@@ -180449,7 +180449,7 @@ const DAF_CONTENT = {
           {
             type: "support",
             speaker: "Gemara, citing Rabbi Abba in the name of Rav",
-            text: "This is fine for Rabbi Yochanan, in accordance with what Rabbi Abba said in the name of Rav; the quotation is cut off at the foot of the amud. Rashi explains: Rabbi Yochanan takes the Mishnah's 'it shall graze' as the second of the first pair. An individual's in such a case would die, because atonement came through the animal that was not lost while the rejected one is still alive, and all agree that such an animal dies.",
+            text: "This is fine for Rabbi Yochanan, in accordance with what Rabbi Abba said in the name of Rav; the quotation is cut off at the foot of the amud. Rashi gives the rule: one set aside a sin-offering, it was lost, and he set aside another; if he then achieved atonement with that other one, all agree that the first dies. Rabbi Yochanan takes the Mishnah's 'it shall graze' as the second of the first pair. That goat is like the first animal: it was rejected, and atonement came through the second pair while it is still alive. So an individual's in such a case would die, and the Mishnah gives the reason that a communal one does not.",
             id: "yoma-064b-l20",
             label: "The inference fits Rabbi Yochanan",
             sourceRefs: [

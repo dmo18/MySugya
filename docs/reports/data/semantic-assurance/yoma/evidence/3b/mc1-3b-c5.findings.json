@@ -1,0 +1,370 @@
+{
+ "reviewId": "mc1-3b-c5",
+ "reviewerId": "mc1-3b-c5",
+ "daf": "3b",
+ "pageReading": "1-2: for the view that these phrases mean communal property, what can be said? 2-7: baraita: R. Yoshiya: take/make for yourself are from your own, 'they shall take to you' is communal; R. Yonatan: both takings are communal, 'for yourself' means as it were I want yours more than theirs. 7-12: Abba Chanan in the name of R. Elazar reconciles two ark verses by whether Israel do God's will. 12-20: they disagree only about takings and makings in general; at the inauguration the change of wording to Aaron shows the calf is his own. 20-25: on Yom Kippur 'which is his' shows the bull is his own. 25-28 Rav Ashi: bull for sin-offering and ram for burnt-offering, excluding Rosh Hashana and Atzeret. 28-30 Ravina: High Priest service; 30-35 other version: first service, explained as first in a place. 35-40 Rav Dimi: R. Yochanan one case (Yom Kippur), R. Yehoshua ben Levi two (heifer, Yom Kippur). 40-41: the mishna's seven days for the heifer are only an added stringency. 41-45: the two-case statement in R. Yochanan's name is his teacher's, R. Yishmael. 45-50: Reish Lakish to R. Yochanan: if from the inauguration, everything written is indispensable, but the mishna says 'prepare' another priest, not 'separate'. 50-53: Reish Lakish's own source is Sinai: six days of cloud, six days of separation. 53-54: but we learned seven; the mishna is R. Yehuda ben Beteira, who is concerned about the impurity of... (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Elazar",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-003b-l02",
+    "quote": "דברי רבי יאשיה"
+   },
+   "problem": "The baraita's first view belongs to R. Yoshiya. The topic gives it to R. Elazar throughout, against the shown English, the summary, the glossary and the step's own source note.",
+   "fix": "R. Yoshiya (in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of R. Yoshiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אבא חנן אמר משום ר' אלעזר"
+   },
+   "problem": "Abba Chanan speaks in the name of R. Elazar, not R. Yoshiya.",
+   "fix": "Abba Chanan in the name of R. Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "For R. Yochanan as presented here, only Yom Kippur is derived from 'to do, to atone'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מתני חדא לעשות לכפר אלו מעשה יום הכפורים"
+   },
+   "problem": "The second sentence of this takeaway (R. Yochanan's one case, the heifer's stringency, his teacher R. Yishmael) is the content of lines 35 to 45, the third topic. Nothing in lines 1 to 19 says it.",
+   "fix": "Delete the second sentence; end at 'the calf is from Aaron's own.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 under P3",
+   "quote": "The halacha follows Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "רב אשי אמר דנין פר לחטאת"
+   },
+   "problem": "No line rules for Rav Ashi. The page lists his statement and Ravina's side by side and decides nothing.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "because they were stringent to deliberately render impure the priest who burns it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מפני הקל שהקילו בה לטמא מדעת הכהן השורפה"
+   },
+   "problem": "Rashi says they were lenient in this, and therefore added stringencies. 'Stringent' reverses the reason and contradicts the glossary and step 3.",
+   "fix": "because they were lenient to deliberately render impure the priest who burns it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "seven days of separation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "שכל הנכנס במחנה שכינה טעון פרישת ששה"
+   },
+   "problem": "The cloud covered six days and Reish Lakish derives six days of separation. The topic says seven for both throughout, so the objection 'but we learned seven' makes no sense ('seven days in the mishna, not seven'), and it contradicts the summary and glossary.",
+   "fix": "Six days of cloud, 'what is six days?', six days of separation, and 'we learned seven days in the mishna, not six'. Only the mishna's number and 'the seventh day' stay seven."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "א\"ל ריש לקיש לרבי יוחנן מהיכא קא ילפת לה"
+   },
+   "problem": "Reish Lakish says this to R. Yochanan; the step's own source note says so.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in the Kohen Gadol, this replacement may serve without having undergone separation.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ואם בשביל ששימש משה כל שבעת"
+   },
+   "problem": "This is the English of Rashi line 43. Line 29 opens the point about Moses serving all seven days.",
+   "fix": "And if [you object] that Moses served throughout all seven"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "And if [you object] that Moses served throughout all seven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בכהן גדול ישמש זה בלא פרישה"
+   },
+   "problem": "This is the English of Rashi line 29. Line 43 says that if the High Priest is disqualified this replacement serves without separation.",
+   "fix": "in the Kohen Gadol, this replacement may serve without having undergone separation."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "all that is written is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "מלואים כל הכתוב מעכב בהן"
+   },
+   "problem": "מעכב means the detail is indispensable; the English says the opposite.",
+   "fix": "at the inauguration all that is written is indispensable [so too here] -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "And it does teach they separate him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ולא קתני מפרישין"
+   },
+   "problem": "The Hebrew has ולא: the mishna does NOT teach 'they separate'. The proof that the replacement serves without separation depends on it.",
+   "fix": "'And it does not teach they separate him' - [proving that] if a disqualification occurs"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, idiom rendered literally",
+   "quote": "Until here they do not disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "עד כאן לא פליגי"
+   },
+   "problem": "The phrase opens 'they disagree only about...' (completed by אלא in the Gemara). Rendered literally it sounds as if they do not disagree.",
+   "fix": "'They disagree only [about takings and makings in general]' - this is the resolution:",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, actor blurred",
+   "quote": "allowing the priest who burns [the red heifer] to become deliberately impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לטמא מדעת הכהן השורפה"
+   },
+   "problem": "Rashi says they (the Sages) deliberately render the priest impure, as the write-up has it; the English makes it the priest becoming impure.",
+   "fix": "to deliberately render impure the priest who burns [the red heifer],",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, wording",
+   "quote": "even though it is, as it were, impossible to say such a thing of God",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כאילו (אי) אפשר לומר כן"
+   },
+   "problem": "The print brackets אי for deletion: 'we are forced to say so, as if it were possible to say so'. The English follows the bracketed word and adds 'even though'. The general sense is close.",
+   "fix": "we are forced to say this, as if it were possible to say so; and so it is with every 'kivyachol'",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer not credited on this field",
+   "quote": "the verse changed its wording within the speech from how it began",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דשני קרא בדיבוריה ממה שהתחיל לדבר"
+   },
+   "problem": "This explanation of the question is Rashi's, but the sentence runs on from 'The Gemara states' without naming Rashi. The topic's 'whats' credits him.",
+   "fix": "Rashi explains: the verse changed its wording within the speech from how it began.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The comparison rests on his own bull and ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא למ\"ד משל צבור מאי איכא למימר"
+   },
+   "problem": "The comparison of 'his bull and ram' stands at the foot of the previous amud (3a lines 17 to 20) and is stated here outside the background item, unmarked. The premise is also in the background item and this page's lines 25 to 26 have a like comparison.",
+   "fix": "Mark it as background from the previous amud, or leave it to the background item",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-003b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 inconsistent name",
+   "quote": "That which Rabbi Manyumei cited in the name of Rabbi",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-003b-l41",
+    "quote": "רבי מניומי בר חלקיה"
+   },
+   "problem": "The gloss spells the name Manyumei while the same segment translates it Minyomi, so it can look like another person.",
+   "fix": "That which Rabbi Minyomi cited in the name of Rabbi Yochanan"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 426,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether related topic ids on other amudim exist and fit (they are not in the packet)",
+  "Rashi's and the Gemara's readings against other editions"
+ ]
+}

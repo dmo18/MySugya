@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-3b-c7",
+ "reviewerId": "mc1-3b-c7",
+ "daf": "3b",
+ "pageReading": "Lines 1-2: the amud opens mid-discussion: on the view that such phrases mean communal property, what can be said? 2-7 baraita (דתניא): R. Yoshiya, take/make for yourself is personal, 'they shall take to you' communal; R. Yonatan, both communal, 'take for yourself' meaning as it were I want yours more than theirs. 7-12 Abba Chanan in the name of R. Elazar: two ark verses, Israel doing or not doing God's will (Rashi: when they do, the work is called by their name). 12-16 Gemara answers: they dispute only general takings and makings; here the verse specifies. 16-20 inauguration: Israel 'take a goat', Aaron 'take for yourself a calf', so his own. 20-25 Yom Kippur: 'the bull which is his', so his own. 25-28 Rav Ashi: bull sin-offering and ram burnt-offering, excluding Rosh Hashana and Atzeret. 28-30 Ravina: High Priest service. 30-35 other report: first service, explained as first in a place. 35-40 Rav Dimi: R. Yochanan one case (Yom Kippur), R. Yehoshua ben Levi two (heifer, Yom Kippur). 40-41 objection from seven days before the heifer; answer: mere stringency. 41-43 objection: R. Minyomi bar Chilkiya, R. Machseya bar Idi, R. Yochanan teach two; 44-45 answer: his teacher's, Ravin reports it in the name of R. Yishmael. 45-50 Reish Lakish to R. Yochanan: from the inauguration? then all written is indispensable, but the mishna says 'prepare', not 'separate'. 50-53 R. Yochanan asks his source: Sinai, six days of cloud, six days of separation. 53 but we learned seven; the mishna is R. Yehuda ben Beteira, who is concerned (54, catchword) for impurity of; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer named; the text is a baraita",
+   "quote": "R. Yoshiya - R. Yonatan Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "דתניא קח לך משלך"
+   },
+   "problem": "The Gemara introduces the dispute with דתניא, so it is a baraita, as every other field says. Calling it a Mishnah credits the wrong layer.",
+   "fix": "the R. Yoshiya - R. Yonatan baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (R. Yoshiya, R. Yonatan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא למ\"ד משל צבור מאי איכא למימר"
+   },
+   "problem": "The opening question is the Gemara's. The baraita is only cited after it, from דתניא on line 2.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Ravina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "רבינא אמר דנין עבודה בכהן גדול"
+   },
+   "problem": "No line of the topic states a ruling. Rav Ashi and Ravina only give different grounds for one derivation, and the topic's own notes say the page does not choose among them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic range",
+   "quote": "Reish Lakish argues that deriving the separation from the inauguration would make all that is written there indispensable, which the mishna's 'they prepare another priest' does not fit; he derives the separation from Sinai instead.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ריש לקיש לרבי יוחנן מהיכא קא ילפת לה"
+   },
+   "problem": "This topic owns lines 20 to 34. Reish Lakish's challenge and his Sinai source stand on lines 45 to 52, in the last topic.",
+   "fix": "Delete the sentence about Reish Lakish; end the takeaway after 'first service in a place.'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yishmael said in the name of R. Machseya bar Idi in the name of R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "והא א\"ר מניומי בר חלקיה א\"ר מחסיא בר אידי א\"ר יוחנן"
+   },
+   "problem": "The two names are exchanged through the whole topic. R. Minyomi bar Chilkiya transmits the challenge statement (lines 41 to 42); R. Yochanan's teacher, in whose name Ravin reports it, is R. Yishmael (line 44: משום רבי ישמעאל). The page summary has it right.",
+   "fix": "Challenge: 'R. Minyomi bar Chilkiya said in the name of R. Machseya bar Idi in the name of R. Yochanan'. Answer: Ravin reported R. Yochanan saying it in the name of his teacher, R. Yishmael. Exchange the names in every listed field."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "deliberately render pure the priest who burns the heifer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מפני הקל שהקילו בה לטמא מדעת הכהן השורפה"
+   },
+   "problem": "Rashi says they were lenient to make the burning priest impure (לטמא) deliberately. The answer says pure, against Rashi and against the topic's other fields.",
+   "fix": "deliberately render impure the priest who burns the heifer"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "requires seven days of separation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "שכל הנכנס במחנה שכינה טעון פרישת ששה"
+   },
+   "problem": "The verse says the cloud covered six days (ששת ימים, line 51) and the binyan av requires six days of separation. The topic says seven throughout, so the objection 'but we learned seven' has nothing to object to ('seven days in the mishna, not seven'). The page summary, glossary and concept label say six.",
+   "fix": "Six days of cloud, 'what is six days?', six days of separation, 'seven days in the mishna, not six'. Keep seven only for the seventh day of the call and for the mishna's seven days."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "vestments; whereas Moses [wore] a plain white robe, which was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ממה שהתחיל לדבר דנין פר לחטאת"
+   },
+   "problem": "The English belongs to Rashi line 32. This line says 'from how it had begun speaking' and opens the comment 'we derive a bull for a sin-offering'.",
+   "fix": "how it had begun speaking. 'We derive a bull for a sin-offering"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "how it had begun speaking. 'We derive a bull for a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כהונה ושל משה בחלוק לבן שלא"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says that Moses served in a white robe that was not [valid except temporarily].",
+   "fix": "vestments; whereas Moses [wore] a plain white robe, which was"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "allowing the priest who burns [the red heifer] to become deliberately pure,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שהקילו בה לטמא מדעת הכהן השורפה"
+   },
+   "problem": "לטמא means to make impure: the priest who burns the heifer was deliberately made impure. The English says the opposite.",
+   "fix": "to deliberately render impure the priest who burns [the red heifer],"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "'And it does teach they separate him'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ולא קתני מפרישין"
+   },
+   "problem": "ולא קתני means 'and it does not teach'. The dropped 'not' reverses the proof: the mishna's silence is what shows that the replacement serves without separation.",
+   "fix": "'And it does not teach they separate him'"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "here it refers to when Israel do the will of the Omnipresent, there to when they do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בזמן שהן עושין רצונו של מקום נקראת העבודה על שמם"
+   },
+   "problem": "The field quotes 'make for yourself' first and 'they shall make' second, then says 'here' they do His will and 'there' they do not, which reads as pairing 'make for yourself' with doing His will. By Rashi it is the reverse. The Rashi note beside it, and step-03, supply the right pairing.",
+   "fix": "'they shall make' refers to when Israel do the will of the Omnipresent, 'make for yourself' to when they do not",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, at most S3",
+   "quote": "from where do you derive it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מהיכא קא ילפת לה ממלואים"
+   },
+   "problem": "No field of this topic says whose separation is meant or that it is before Yom Kippur; the earlier topics say it. A reader who opens this topic alone must infer it.",
+   "fix": "from where do you derive the High Priest's separation before Yom Kippur?",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P18, Hebrew term without a gloss",
+   "quote": "excluding Rosh Hashana and Atzeret",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לאפוקי ראש השנה ועצרת"
+   },
+   "problem": "Atzeret is never explained anywhere in our text on this page; a reader who is not learned may not know that it is Shavuot.",
+   "fix": "excluding Rosh Hashana and Atzeret (Shavuot)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 400,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed page, and related topic ids on other amudim: not in the packet.",
+  "Verse citations were checked from memory of the verses, since the folder has no Bible text."
+ ]
+}

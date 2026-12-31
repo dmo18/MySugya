@@ -1,0 +1,27 @@
+Blind review mc1-64b-c6 (Yoma 64b) is done. I wrote /tmp/rv/64b-c6/findings.json, and reviewer_selfcheck.py reports OK.
+
+Covered: all 7 Gemara segments with their shown English, all 44 Rashi lines (Hebrew, helper English and links), the summary, glossary and every authored field of the single topic, its line range (1 to 21) and source links.
+
+Counts: S1 = 11, S2 = 3, S3 = 1 (15 findings).
+
+Main S1 findings:
+- argumentFlow[5].speaker says "Rav", but the Gemara raises the objection against Rav.
+- argumentFlow[3].speaker says Rabbi Yehuda in the Mishnah, but the step quotes the baraita.
+- argumentFlow[4].text and ahaMoment say "not three" standings; Rashi says not two.
+- takeaway and misconceptions[0] swap Mishnah and baraita.
+- misconceptions[2] says "communal" where it means "individual".
+- visualizableElements[2] says Rabbi Yehuda has three cases; there are two.
+- Rashi 15 says "individual" where the Hebrew says communal.
+- Rashi 17 says "does die" where the Hebrew says does not die.
+- The English of Rashi 21 and Rashi 28 is swapped (two findings).
+
+S2 findings:
+- finalRuling "Rava's view is the halacha" has no basis on the page.
+- "three sources" in ahaMoment (marked doubtful).
+- "three views" in visualizableElements[1] (marked doubtful).
+
+S3: the source link on argumentFlow[4] gives line 8, but the quoted words stand on line 9.
+
+I found nothing to file against the shown Sefaria English, Rashi placement or the line range. Not checked: text of 64a and 65a beyond the context lines in the packet. The Leviticus 16:10 citation was checked only from my own knowledge of the verse.
+
+Review id: mc1-64b-c6. S1: 11, S2: 3, S3: 1.

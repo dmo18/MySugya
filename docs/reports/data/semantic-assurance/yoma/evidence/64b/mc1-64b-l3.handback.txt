@@ -1,0 +1,6 @@
+mc1-64b-l3 ledger audit, Yoma 64b, repaired page.
+Changed on the page: one value, argumentFlow[yoma-064b-l01a].text, now 'If the second was superior to it, he brings the second.' I updated its value, re-quoted it from line 1, removed its S3 (the korban pesach wording is gone) and updated the matching sweep note.
+Entries filled: 102 of 102. Claims quoted: 187. Defects: S1 0, S2 0, S3 0.
+Checker: ledger-check FAIL with one problem: candidateFingerprint differs from the live page. The checker does not print the value it wants, and packet.json does not carry it, so I left the old one (2823a4e816d7e03f6588825f63110d849fb6b4e25a7232658a77a78dca8c723c) and did not guess. The lead needs to set it and rerun; I cannot tell whether other checks run before this one passes.
+Outside the write-up (owner layer, unchanged): segment yoma-064b-l18 English says 'is killed' where the Hebrew says מתה, left to die.
+Ledger: /tmp/rv/64b-l3/ledger.json
