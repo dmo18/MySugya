@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-93a-c5",
+ "daf": "93a",
+ "pageReading": "Lines 1-2 finish a verse Rabbah bar Mari began on 92b. 2-5 Rava asks for the source of 'after owners of property drag wood'; answer: Lot who went with Abram. 5-9 Rav Chanan: one who hands judgment over is punished first (Sarai), where there is judgment on earth. 9-13 Rabbi Yitzchak: woe to the one who cries out; baraita: both, but they hurry with the crier. 13-20 Rabbi Yitzchak: an ordinary person's curse, Abimelech, Sarah, Isaac. 20-23 Rabbi Abbahu: be of the pursued, doves and pigeons. 24-31 Rav Asi bar Chama asks Rava reisha against seifa; limbs; pain; silence; Rav Sheshet: family blemish. 31-34 Rabbi Oshaya, Rava, Rabbi Yochanan (yes like no). 35-38 baraita supports. 38-39 mishna 'break my jug' against 'to guard and not to tear'. 39-40 Rav Huna: came to his hand or not. 40-41 Rabbah objects; 41-42 for guarding or for tearing. 43-45 the charity purse in Pumbedita, Rav Yosef liable, Abaye objects, fixed amount. 46 end of chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word, P7",
+   "quote": "On condition to be liable?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חובל על מנת לפטור"
+   },
+   "problem": "The Hebrew says \"on condition to be exempt\".",
+   "fix": "\"On condition to be exempt?\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "and even if it came into his hand from the start in order",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "חייב בפשיעה ולא כשהפקידו אצלו"
+   },
+   "problem": "The Hebrew says he is liable for negligence, and not when it was deposited with him in order to destroy; the English belongs to line 35 and reverses the comment.",
+   "fix": "he is liable for negligence, and not when he deposited it with him"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "he is liable for negligence, and not when he deposited it with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ואפילו אתא לידיה מעיקרא"
+   },
+   "problem": "The Hebrew says \"and even if it came into his hand from the start in order\" to destroy; the English belongs to line 27 and reverses the comment.",
+   "fix": "and even if it came into his hand from the start in order"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "gives the Mishnah about Lot as the source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דכתיב וגם ללוט ההולך את אברם"
+   },
+   "problem": "Rabbah bar Mari quotes a verse of the Torah, not a Mishnah.",
+   "fix": "gives the verse about Lot as the source"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 P3 invented ruling",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מנא הא מילתא דאמרי אינשי"
+   },
+   "problem": "The topic is about the source of a popular saying; no halacha is stated and Rava only asks.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     13
+    ],
+    "quote": "ואמר רבי יצחק לעולם אל תהי"
+   },
+   "problem": "\"Woe to the one who cries out\" and the teaching about the curse of an ordinary person are Rabbi Yitzchak's, not Rabbi Abbahu's. The summary has it right.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רבי אבהו לעולם יהא אדם"
+   },
+   "problem": "\"Be among the pursued\" is Rabbi Abbahu's teaching, not Rabbi Yitzchak's.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "For Rabbi Yochanan and the baraita, there is a \"yes\" that is like a \"no\" and a \"no\" that is like a \"yes\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יוחנן אמר יש הן שהוא כלאו"
+   },
+   "problem": "This sentence belongs to the next topic (lines 33 to 38); nothing on lines 5 to 23 says it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רב הונא לא קשיא"
+   },
+   "problem": "The answer is Rav Huna's, not the mishna's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "This accepts Rav Huna's answer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר ליה רבה לשמור דאתי לידיה משמע"
+   },
+   "problem": "Rabbah objects to Rav Huna: \"to guard\" already means that it came into his hand, so he gives another answer.",
+   "fix": "This rejects Rav Huna's answer."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 610,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

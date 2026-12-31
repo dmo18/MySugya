@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "93a",
- "candidateFingerprint": "7327d5a89c152958a742d530913caf7a1fd8ef8ebf901730b7d58b50248240bc",
+ "candidateFingerprint": "40000f4ae240c3dfb2090fcb76a869339bcc5c725991121f5b2a7ec4a9a76d5a",
  "layerFingerprints": {
-  "writeup": "367d9d3c6f9bad7fb4e2a1ac1c65db3c189f3d3a72f485f7c7e98dba1aff84e1",
+  "writeup": "1bc3196a18207fa09e1322cd7889a5b3d713832ca013d67dc84e1c90261a78c4",
   "rashiEn": "830da899bd3fc7bffa844078cf5bd28ac12c4fbbbe8a194a79bb5ed9087c4c56",
   "rashiLink": "72408c80c44a532a703d26d51faa7cbbec926da02b72029624461e77b71b34b6",
   "segmentEn": "2f0fc6e2d310779f508c0b7e720a5401fa33a3c16b64c57e15c25ebdde2530e7",
@@ -145,12 +145,79 @@
     "handback": "96156a647a99c617cf686ac0741d1bff9afb11193b4ae16f205c02fb737993bd"
    },
    "ledgerEntries": 340,
-   "ledgerClaims": 470,
+   "ledgerClaims": 470
+  },
+  {
+   "reviewId": "mc1-93a-c5",
+   "contextId": "a685bc8fd3126f7b9",
+   "role": "confirmation",
+   "candidateFingerprint": "40000f4ae240c3dfb2090fcb76a869339bcc5c725991121f5b2a7ec4a9a76d5a",
+   "reviewerModel": "opus",
+   "agentId": "a685bc8fd3126f7b9",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b9fdaeab92598aade52df5d5a3487687c7b88e52f305cb7516187f2bb4b785a4",
+    "handback": "08c7954d10692ff0d809f8efc14b2aa408832ff01850b6772aa6893adf4735d2",
+    "key": "b89aa288970d982c316f7450fff993446851f82303684cc2f2593eeaede032be"
+   }
+  },
+  {
+   "reviewId": "mc1-93a-c6",
+   "contextId": "a2d06e09a994aa34c",
+   "role": "confirmation",
+   "candidateFingerprint": "40000f4ae240c3dfb2090fcb76a869339bcc5c725991121f5b2a7ec4a9a76d5a",
+   "reviewerModel": "sonnet",
+   "agentId": "a2d06e09a994aa34c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a01607f23f8ebd5c351ada701c42fb00f1cd5f379410fce2e2ae304b29e73ced",
+    "handback": "8639a76573c839959de62fedbd3e9b58089976dd780c752b3bad9e8ee2fbe485",
+    "key": "dffe11dc4889508fa3f6335fce86a514dfdb1c063fa9e819eefa700a40566ebd"
+   }
+  },
+  {
+   "reviewId": "mc1-93a-l3",
+   "contextId": "a8e5f17328a9281eb",
+   "role": "ledger",
+   "candidateFingerprint": "40000f4ae240c3dfb2090fcb76a869339bcc5c725991121f5b2a7ec4a9a76d5a",
+   "reviewerModel": "sonnet",
+   "agentId": "a8e5f17328a9281eb",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e214df7fa68d32b59f30d2a7336d1688839b00ebcb22b3bc1496141e0571d9f0",
+    "handback": "68bfe7b4f87a2e2687d45eb6c125fd0508570e36712e688280fdb232d968528c"
+   },
+   "ledgerEntries": 340,
+   "ledgerClaims": 393,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "bcb9570aef8777ae8014d552664b9bde6d1113d8ceca1c4b4476335893ce86e5",
- "independentRulingsSha256": "cb03df2ca9ecc15cd650278730bff32b078260c7400028769c5c53ac105662a5",
+ "adjudicationSha256": "5ae86f6dee329167b2e8b2c4dafdfc0404054e618901d77b5d9b74d3495dc726",
+ "independentRulingsSha256": "0b3be56415b77e18643add41a5b94b41dee3023d55ed5601a1a7fa672a1ddea0",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -170,6 +237,7 @@
   "The adjudicators' own hand-backs carry the working ids a1 and a2; they are filed as i1 and i2, each with one line above it that says so.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
   "Second version: the English of Rashi line 12 was corrected, haiach is the other person and not 'how so'.",
-  "The ledger of the second version carries over the entries whose text did not change; a fresh auditor reread them and filled the changed ones."
+  "The ledger of the second version carries over the entries whose text did not change; a fresh auditor reread them and filled the changed ones.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that judgment is handed over to Heaven, what \"judgment on earth\" means, who speaks in each exchange, why the baraita on pain answers Rava, and what the two clauses of the mishna say. A Rashi reason shown under another topic was taken out of the steps."
  ]
 }
