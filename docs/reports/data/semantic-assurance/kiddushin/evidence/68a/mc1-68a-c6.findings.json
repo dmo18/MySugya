@@ -1,0 +1,439 @@
+{
+ "reviewId": "mc1-68a-c6",
+ "daf": "68a",
+ "pageReading": "Lines 1-4: the question begun at the foot of 67b continues: even a niddah too, so why did Abaye say all agree that the child of a niddah or sota is no mamzer? Chizkiyya: \"and her niddah shall be upon him\", there is havaya even then. 4-7: the Gemara asks why the others are compared to a wife's sister and not to a niddah; it answers, toward the stringency. 8-11: Rav Acha bar Yaakov, all the more so from yevama; objection, then ordinary prohibitions too. 11-16: Rav Pappa, the beloved and hated wives, in her marriage, and the verse says \"has\". 16-22: for Rabbi Akiva, a widow to a High Priest, as Rabbi Simai reports in a baraita. 22-28: Rabbi Yeshevav's cry; fine if he only excludes Rabbi Simai, but if he states his own wide rule, a non-virgin to a High Priest, a positive command not equal for all. 28-33: the Rabbis, why not positive command cases: two Egyptians are both hated, Egyptian and Israelite are not one people, and \"priest\" is not written. 33-35: Rabbi Akiva, the verse is pressed and left so. 35-39: Mishnah quoted; Canaanite maidservant, Rav Huna, a people like a donkey; betrothal does not take effect with her; then the catchword, sentence left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Chizkiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "קולא וחומרא לחומרא מקשינן"
+   },
+   "problem": "The answer that we compare toward the stringency is the anonymous Gemara answering its own question. Chizkiyya only brings the verse on lines 3 to 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The case that Rabbi Akiva can give for the verse depends on how wide his view is, and that is reported differently by Rabbi Simai and by Rabbi Yeshevav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "ולר' ישבב דאמר"
+   },
+   "problem": "This topic covers lines 8 to 16. The two reports of Rabbi Akiva stand on lines 19 to 26, in the next topic, and nothing in this topic explains them.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yeshevav, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבי סימאי אומר מן הכל"
+   },
+   "problem": "The baraita on lines 19 to 22 is taught by Rabbi Simai. The two reporters are exchanged through this topic. In the Hebrew Rabbi Simai teaches the baraita with the one exception (widow and High Priest), and Rabbi Yeshevav is the one who says \"come, let us cry out\".",
+   "fix": "Rabbi Simai, in a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Simai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ולר' ישבב דאמר בואו ונצווח"
+   },
+   "problem": "\"Come, let us cry out\" is said by Rabbi Yeshevav, not Rabbi Simai.",
+   "fix": "Rabbi Yeshevav; label \"Rabbi Yeshevav's cry\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "following Rabbi Yeshevav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "באלמנה לכ\"ג וכר' סימאי"
+   },
+   "problem": "The widow and High Priest answer follows Rabbi Simai.",
+   "fix": "following Rabbi Simai"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name and direction, P8",
+   "quote": "Rabbi Yeshevav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לר' ישבב אי לאפוקי מדר' סימאי"
+   },
+   "problem": "It is Rabbi Yeshevav who may come only to exclude Rabbi Simai, not the reverse.",
+   "fix": "Exchange the names: fine for Rabbi Yeshevav if he comes only to exclude Rabbi Simai's view."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Yeshevav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי סימאי אומר מן הכל היה ר\"ע עושה ממזר חוץ מאלמנה לכהן גדול"
+   },
+   "problem": "The two reporters are exchanged through this topic. In the Hebrew Rabbi Simai teaches the baraita with the one exception (widow and High Priest), and Rabbi Yeshevav is the one who says \"come, let us cry out\".",
+   "fix": "Exchange the two names in every field listed: Rabbi Simai has the widow, Rabbi Yeshevav taken widely has the non-virgin."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "If Rabbi Simai's report covers even violations of a positive command",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הניחא לר' ישבב"
+   },
+   "problem": "The wide rule covering even a positive command is considered for Rabbi Yeshevav.",
+   "fix": "If Rabbi Yeshevav's report covers even violations of a positive command"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שתי נשים האחת אהובה"
+   },
+   "problem": "The verse speaks of two wives, not three.",
+   "fix": "two wives"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three women from one people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שתי נשים מעם אחד בעינן"
+   },
+   "problem": "The Gemara requires two women from one people.",
+   "fix": "two women from one people"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three peoples and not one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אחת מצרית ואחת ישראלית"
+   },
+   "problem": "One Egyptian and one Israelite are two peoples, not three.",
+   "fix": "two peoples and not one"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Egyptian wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אי שתיהן מצריות שתיהן שנואות"
+   },
+   "problem": "The case is two Egyptian wives; \"both hated\" shows it.",
+   "fix": "two Egyptian wives"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the Gemara rejects that the verse is pressed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שבקיה לקרא דהוי דחיק ומוקי אנפשיה"
+   },
+   "problem": "The Gemara says for Rabbi Akiva that the verse is pressed and is left so. It accepts this and does not reject it; the takeaway of the same topic says so.",
+   "fix": "the Gemara accepts that the verse is pressed"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yeshevav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "עקיבא בעל כורחיך שבקיה לקרא"
+   },
+   "problem": "No line of the topic, or of the page, rules like Rabbi Yeshevav. The passage is an analysis of a verse and gives no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: that betrothal does not take effect with her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     72
+    ],
+    "quote": "שפחה מנלן. דלא תפסי בה קידושי"
+   },
+   "problem": "At the question the Gemara says only \"from where do we know\". That it asks about betrothal is Rashi's explanation, as this topic's learningBlocker says.",
+   "fix": "Rashi explains: that betrothal does not take effect with her."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "about them\" - that it takes effect: \"And is there one beloved before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אתי בק\"ו נייתי בבנין אב במה"
+   },
+   "problem": "This is the English of Rashi line 33. Line 29 says that if it does not come by an all the more so argument, let it come by a general rule.",
+   "fix": "come by an argument of all the more so, let it come by building a general rule: just as"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "come by an argument of all the more so, let it come by building a general rule: just as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "דתפסו: וכי יש אהובה לפני"
+   },
+   "problem": "This is the English of Rashi line 29. Line 33 says that betrothal takes effect with them, and opens the comment on \"is there one beloved before\".",
+   "fix": "about them\" - that it takes effect: \"And is there one beloved before"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "the statement of betrothal does take effect with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "אין המאמר תופס בה"
+   },
+   "problem": "Rashi says the statement of betrothal does NOT take effect with her after chalitza.",
+   "fix": "the statement of betrothal does not take effect with her"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "alone that he agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "ולאו אדרבי סימאי לחודיה פליג"
+   },
+   "problem": "The Hebrew word means disagrees: his dispute is not with Rabbi Simai alone.",
+   "fix": "alone that he disagrees"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise found in other topics of the same page",
+   "quote": "If both wives are Egyptian, both of them are hated.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "דכתיב דור שלישי יבא ולא שני דהוי לה שנואה בנישואיה"
+   },
+   "problem": "No field of this topic says that \"hated\" means a forbidden marriage, or why an Egyptian is a positive command case. Both are explained in the topics it lists as required (s02, s03), so this is rated S3 with doubt.",
+   "fix": "Add: \"hated\" here means that the marriage is forbidden; Rashi: an Egyptian convert may marry in only from the third generation, a positive command.",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-068a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "if he comes to exclude the reason of Rabbi Simai",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-068a-l22",
+    "quote": "אִי לְאַפּוֹקֵי מִדְּרַבִּי סִימַאי קָאָתֵי"
+   },
+   "problem": "The Hebrew says only \"that of Rabbi Simai\"; there is no word for \"reason\" here, though it is shown as translated text. The sense, his opinion, is not harmed.",
+   "fix": "if he comes to exclude the opinion of Rabbi Simai, with \"the opinion of\" not bold"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 547,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse references, Yevamot page numbers and the text of cited verses were checked from memory only, as no other source may be opened.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

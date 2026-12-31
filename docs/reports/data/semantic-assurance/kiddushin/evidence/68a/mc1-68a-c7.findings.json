@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-68a-c7",
+ "daf": "68a",
+ "pageReading": "Lines 1-4: objection that betrothal should fail even with a niddah, against Abaye; Chizkiyya's verse. Lines 4-7: why compare the other relations to a wife's sister and not a niddah; toward stringency. Lines 8-11: Rav Aha bar Yaakov, from yevama to death and karet; objection about ordinary prohibitions. Lines 11-16: Rav Pappa, beloved and hated wives. Lines 16-28: Rabbi Akiva and the verse: widow per Rabbi Simai; Rabbi Yeshevav; non-virgin, a positive command not equal for all. Lines 28-35: why the Rabbis do not use a positive command; Rabbi Akiva leaves the verse pressed. Lines 35-39: Canaanite maidservant, Rav Huna; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the betrothal should not be invalid",
+   "problem": "Rashi says the betrothal should not be valid; the text says the opposite.",
+   "fix": "the betrothal should not be valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא להוו קידושין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The Rabbis do not place the verse in a positive command because each such case misses some of its words",
+   "problem": "This topic covers lines 1 to 7; the sentence belongs to the discussion on lines 28 to 35 and reads here as part of the niddah question.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "נוקמא בחייבי עשה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Rav Huna learns the law of a Canaanite maidservant",
+   "problem": "Rav Huna and the maidservant stand on lines 36 to 38, outside this topic (lines 1 to 7).",
+   "fix": "End the takeaway after the comparison toward the stringency.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב הונא אמר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three wives",
+   "problem": "The verse speaks of two wives, not three.",
+   "fix": "two wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שתי נשים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "can be taken in three ways",
+   "problem": "The Gemara gives two readings (only excluding Rabbi Simai, or his own reasoning), and the sentence itself lists two.",
+   "fix": "can be taken in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אי לאפוקי מדר' סימאי קאתי שפיר אלא אי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah can then speak of an Egyptian or an Edomite",
+   "problem": "Rashi places the verse 'if a man has', not the Mishnah, in the case of an Egyptian or Edomite.",
+   "fix": "the verse can then speak of an Egyptian or an Edomite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שפיר איכא לאוקמא כי תהיין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "with three women standing apart",
+   "problem": "The topic has two cases, a widow and a non-virgin; only two of the three women are labelled and the third has no source.",
+   "fix": "with two women standing apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "בבעולה לכ\"ג"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rav Huna.",
+   "problem": "No line states a ruling; Rav Huna only gives a source and no one disputes him here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב הונא אמר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Those exempt to death",
+   "problem": "The Hebrew means those liable to death, not exempt.",
+   "fix": "Those liable to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "חייבי מיתות וחייבי כריתות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "for Rabbi Yeshevav according to Rabbi Akiva, with an Egyptian or an Edomite within three generations",
+   "problem": "The English does not translate this line; it belongs to the line about Rabbi Yeshevav.",
+   "fix": "we find with a yevama, who is under an ordinary prohibition, and betrothal does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מצינו ביבמה שהיא בלאו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "we found with a yevama, who is under an ordinary prohibition, and betrothal does not",
+   "problem": "The English does not translate this line, which is about Rabbi Yeshevav, an Egyptian and an Edomite.",
+   "fix": "for Rabbi Yeshevav according to Rabbi Akiva, with an Egyptian or an Edomite within three generations, who are liable for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לרבי ישבב אליבא דר\"ע במצרי ואדומי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that betrothal does take effect with those liable for an ordinary",
+   "problem": "Rashi says betrothal does not take effect.",
+   "fix": "that betrothal does not take effect with those liable for an ordinary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שאין קידושין תופסין בחייבי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label",
+   "quote": "Gemara",
+   "problem": "The question is part of Rav Pappa's statement (steps 3 and 5 name Rav Pappa).",
+   "fix": "Rav Pappa",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 missing premise",
+   "quote": "If both wives are Egyptian, both of them are hated.",
+   "problem": "This topic never says that marrying an Egyptian within three generations breaks a positive command, which is why both are hated.",
+   "fix": "Add that an Egyptian within three generations is forbidden by a positive command.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "במצרי ואדומי בתוך שלשה דורות דחייבי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 573,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Outside sources and other editions.",
+  "Yevamot citations quoted by Rashi beyond what the page shows."
+ ]
+}

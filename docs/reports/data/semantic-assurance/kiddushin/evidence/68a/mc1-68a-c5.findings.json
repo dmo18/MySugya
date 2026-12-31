@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-68a-c5",
+ "daf": "68a",
+ "pageReading": "Lines 1-4: challenge 'even a niddah', Abaye's all agree, Chizkiyya's verse. 4-7: compare to niddah or wife's sister; toward stringency. 8-11: Rav Acha bar Yaakov, a fortiori from yevama; objection about other lavin. 11-16: Rav Pappa, beloved and hated wives. 16-22: for Rabbi Akiva, widow to High Priest per Rabbi Simai. 22-28: for Rabbi Yeshevav's report of Akiva; non-virgin to High Priest. 28-35: Rabbis and positive command cases rejected; Akiva is forced to the pressed reading. 35-38: Canaanite maidservant, Rav Huna. 39 catchword; sentence continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yeshevav says that betrothal does not take effect in cases of an ordinary prohibition",
+   "problem": "The question about the verse is asked according to Rabbi Akiva, not Rabbi Yeshevav; the title, hint and learning fields repeat the swap.",
+   "fix": "Rabbi Akiva says betrothal does not take effect in cases of an ordinary prohibition; in what case does he place the verse?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ולר\"ע דאמר אין קידושין תופסין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yeshevav would make a mamzer",
+   "problem": "Rabbi Simai's baraita is about what Rabbi Akiva would render a mamzer, not Rabbi Yeshevav.",
+   "fix": "From every forbidden union Rabbi Akiva would make a mamzer, except a widow with a High Priest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מן הכל היה ר\"ע עושה ממזר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "problem": "The cry against Akiva ben Yosef is Rabbi Yeshevav's; the step names Rabbi Akiva as speaker and the summary says Rabbi Akiva reports Rabbi Yeshevav.",
+   "fix": "Speaker: Rabbi Yeshevav, reporting and attacking Rabbi Akiva's view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ישבב דאמר בואו ונצווח על עקיבא בן יוסף"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "This is fine for Rabbi Akiva",
+   "problem": "These fields swap Rabbi Akiva and Rabbi Yeshevav: the difficulty is for Rabbi Yeshevav's report of Rabbi Akiva, set against Rabbi Simai's report.",
+   "fix": "This is fine according to Rabbi Yeshevav if he only excludes Rabbi Simai; name Yeshevav wherever these say Akiva reports.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "הניחא לר' ישבב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that are not forbidden to the man",
+   "problem": "The Hebrew speaks of relations one is not permitted; the step says not forbidden, the opposite.",
+   "fix": "from any relations in Israel that are not permitted to the man, the child is a mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כל שאין לו ביאה בישראל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered",
+   "quote": "made in three directions",
+   "problem": "Only two comparisons are possible: to a niddah or to a wife's sister.",
+   "fix": "If a comparison can be made in two directions, how does the Gemara decide?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "איכא לאקושה לנדה ואיכא לאקושה לאחות"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor, inconsistent image note",
+   "quote": "A signpost with three arms",
+   "problem": "The note asks for three arms but describes two.",
+   "fix": "A signpost with two arms",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "איכא לאקושה לנדה ואיכא לאקושה לאחות"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "the Gemara chooses the wife's sister because we compare toward the stringency",
+   "problem": "This sentence belongs to lines 5 to 7 (first topic), outside this topic's range of lines 28 to 35, and is unrelated to the question here.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לחומרא מקשינן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling",
+   "quote": "The halacha follows Rav Huna.",
+   "problem": "The page states no ruling; Rav Huna only brings a source verse.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב הונא אמר קרא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara states: that betrothal does not take effect with her.",
+   "problem": "The question step carries Rashi's gloss as a garbled Gemara statement.",
+   "fix": "Rashi explains: from where do we know that betrothal does not take effect with her?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שפחה כנענית מנלן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "it should not be a invalid betrothal",
+   "problem": "Rashi says it should not be betrothal at all; the English says it should not be an invalid betrothal, the opposite.",
+   "fix": "it should not be a betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "לא להוו קידושין"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "if it is a general rule",
+   "problem": "Rashi says if it is NOT a general rule; the English drops the negative.",
+   "fix": "if it is not a general rule",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "אי לאו כללא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "with those liable for an ordinary prohibition: since we can learn from the yevama",
+   "problem": "The English on entry 62 belongs to another line (68); its Hebrew is about a non-virgin to a High Priest being a positive command.",
+   "fix": "\"Does he place it: with a non-virgin to a High Priest\" - for it is a positive command, as it is written, \"a wife in her virginity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "בבעולה לכ\"ג. דעשה הוא דכתיב"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "With a non-virgin to a High Priest",
+   "problem": "The English on entry 68 belongs to entry 62; its Hebrew says they place the verse with ordinary prohibitions since we can learn from the yevama.",
+   "fix": "who place this \"if a man has\" with those liable for an ordinary prohibition: since we can learn from the yevama, by \"just as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "בחייבי לאוין כיון דמצינו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Citations to other tractates in Rashi were not looked up outside the page."
+ ]
+}

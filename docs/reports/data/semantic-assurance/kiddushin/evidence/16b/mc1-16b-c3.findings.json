@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-16b-c3",
+ "daf": "16b",
+ "pageReading": "Lines 1-5: end of Rav Safra's words (a limit below), proved by a baraita: at nine a mole; from nine and a day to twelve and a day a mole, R. Yosei b. R. Yehuda says a sign; at thirteen and a day all say a sign. 5-14: Rav Sheshet objects to Reish Lakish from R. Shimon's four; omission, set time and Rav Safra's defence are turned aside; answer: the master's death is not taught either. 14-20: the four are years, Jubilee, Jubilee of piercing, signs; supported from the end clause. 20-28: Rav Amram objects from 'these', which lists the master's death; Reish Lakish is refuted. 28-31: his kal vachomer is refutable, since signs change the body. 31-37: two baraitot on the maidservant's gift; both by signs, with or without a father. 38-41: hers, to exclude brothers. 41-45: the slave's gift is obvious; Rav Yosef: a yod, a city; Abaye in Rav Sheshet's name: Tutai, not to his creditor. 45-50: the full baraita: first view, R. Meir, R. Shimon. 50-54: derivation from 'send him' and 'from you'; R. Meir counts deduction as sent from you. 54-55: one who flees must complete his time; left open, with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 wrong ruling",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר' יוסי בר' יהודה אומר סימן"
+   },
+   "problem": "The page never rules for Rabbi Yosei son of Rabbi Yehuda. It only records his view against the first one, and the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Safra objects from another baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתיב רב עמרם"
+   },
+   "problem": "The objector is Rav Amram, not Rav Safra.",
+   "fix": "Rav Amram objects from another baraita."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתיב רב עמרם"
+   },
+   "problem": "Every step of this objection is labelled Rav Safra, but Rav Amram raises it.",
+   "fix": "Rav Amram (first step: Baraita, cited by Rav Amram)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "as Rav Amram said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ה\"נ כדרב ספרא"
+   },
+   "problem": "The defence quoted here is that of Rav Safra (signs have a limit below), not of Rav Amram, who is the objector.",
+   "fix": "as Rav Safra said"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting outside the topic range",
+   "quote": "According to the Gemara's answer, when a Hebrew maidservant leaves by signs, her severance gift goes to her father if he is there. If he is not, it is hers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "הא דאיתיה לאב הא דליתיה לאב"
+   },
+   "problem": "This is the answer of the next topic (lines 36 to 37), outside lines 20 to 31, and has nothing to do with refuting Reish Lakish.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the teaching was made long for nothing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "כלומר האריך משנתו חנם"
+   },
+   "problem": "This is the explanation of Rashi. The Gemara has only the words of Rav Yosef about a yod and a city.",
+   "fix": "Rashi explains that the teaching was made long for nothing"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ותניא אידך"
+   },
+   "problem": "Two baraitot are reconciled: one (tani chada) and another (tanya idach). The answer says \"both\".",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Meir disagrees about one who flees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ר\"מ אומר בורח אין מעניקין לו"
+   },
+   "problem": "Rabbi Meir agrees that one who flees is given nothing. He disagrees only about deducting money. The same topic says so elsewhere.",
+   "fix": "Rabbi Meir agrees about one who flees"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "This step is the view of Rabbi Meir. Labelled only \"Baraita\", it seems to contradict the step before it, and \"He\" in the label names nobody.",
+   "fix": "Rabbi Meir, in the baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and since we hold as Rabbi Natan does, \"to him\" comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "לא קתני בהני ד'"
+   },
+   "problem": "The English belongs to Rashi 50. This line says that the master's death is not taught among these four, then opens the comment on years and the Jubilee year.",
+   "fix": "he does not teach it among these four. \"Years and the Jubilee year\" - which comes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he does not teach it among these four.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ומדסבירא לן כרבי נתן"
+   },
+   "problem": "The English belongs to Rashi 30. This line says that since we hold as Rabbi Natan does, \"to him\" comes to exclude the creditor.",
+   "fix": "and since we hold as Rabbi Natan does, \"to him\" comes"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "the father is there, she acquires",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דליתיה לאב"
+   },
+   "problem": "The Hebrew says the father is not there, which is why she acquires the gift.",
+   "fix": "the father is not there, she acquires the severance gift."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "he rejects the deducted payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "The Hebrew says the master accepts the deducted payment and sends him.",
+   "fix": "that he accepts the deducted payment and sends him."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "P21, premise explained only in the previous topic",
+   "quote": "You might say that here too it is as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "דיש לה קצבה למטה"
+   },
+   "problem": "Apart from the wrong name, this topic never says what that view is (signs have a limit below), so the step leans on the topic before it.",
+   "fix": "Add: that signs have a limit below.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 66,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed Vilna",
+  "Whether the Niddah passages Rashi cites read as he says"
+ ]
+}

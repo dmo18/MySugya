@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-54b-c6",
+ "daf": "54b",
+ "pageReading": "Lines 1-9: answer that two Tannaim differ on Rabbi Yehuda; Ulla reports bar Padda on Rabbi Meir (consecrated property: intentional desacralizes, error does not; 'in error' said only about an offering); objection; Ravin's version (about eating). Lines 9-26: Rav Nachman for Rav Adda bar Ahava rules like Rabbi Meir on tithe and Rabbi Yehuda on consecrated property; sources: fourth-year vineyard mishnah and agent-storekeeper mishnah. Lines 26-50: challenges from two gift mishnayot (answered: untithed; bud, not like Rabbi Yosei) and from pulled tithe (conceded to Rabbi Yehuda: one versus two); Gemara asks what number matters; Rav Nachman bar Yitzchak: Bechirata. Line 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "adds a fifth except the owner, for we do not apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אין הקדש מתחלל בשוגג דמקח טעות הוא"
+   },
+   "problem": "The English belongs to another line. This line says he holds that consecrated property does not lose its consecration in error, since it is a mistaken purchase and he is not pleased.",
+   "fix": "for he holds that consecrated property does not lose its consecration in error, for it is a mistaken purchase, since he is not pleased"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "he holds that consecrated property does not lose its consecration in error, for it is a mistaken purchase",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "מוסיף חומש אלא בעלים דלא קרינא"
+   },
+   "problem": "The English belongs to another line. This line says that only the owner adds a fifth, for we do not apply.",
+   "fix": "adds a fifth except the owner, for we do not apply"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "But spending consecrated money does involve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אין בהם מעילה"
+   },
+   "problem": "The Hebrew says אין בהם: spending consecrated money involves no misuse.",
+   "fix": "But spending consecrated money does not involve"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that when someone eats a consecrated loaf",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "האוכל ככר של הקדש"
+   },
+   "problem": "The loaf, every benefit and the spending of money are Rashi's explanation. The Gemara says only that it was said about eating.",
+   "fix": "Rashi explains that when someone eats a consecrated loaf, ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "והלכה כר' יהודה בהקדש"
+   },
+   "problem": "This topic states no ruling. The ruling like Rabbi Yehuda is Rav Adda bar Ahava's, limited to consecrated property, and belongs to the next topic.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "a bud is permitted because it is fruit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "סמדר אסור מפני שהוא פרי"
+   },
+   "problem": "Rabbi Yosei says a bud is forbidden, not permitted.",
+   "fix": "who said that a bud is forbidden because it is fruit"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "a bud of orlah is permitted because it is fruit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "סמדר ערלה אסור מפני שהוא פרי"
+   },
+   "problem": "The Hebrew says אסור, forbidden.",
+   "fix": "a bud of orlah is forbidden because it is fruit"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "תרי סתמי אמר רב נחמן בר יצחק"
+   },
+   "problem": "The question about one or two unattributed teachings is the anonymous Gemara's. Rav Nachman bar Yitzchak speaks only after it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In Ravin's version of bar Padda, Rabbi Meir says that consecrated property used in error does not lose its consecration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "לענין אכילה בלבד"
+   },
+   "problem": "The takeaway adds the previous topic's conclusion (lines 1 to 9), which is no part of this topic's ruling or proofs.",
+   "fix": "Delete the second sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Nachman, in the name of Rav Adda bar Ahava, follows a different Sage in each matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "נחמן אמר רב אדא בר אהבה הלכה כר\"מ"
+   },
+   "problem": "The takeaway repeats the previous topic's ruling, on lines 9 to 13, outside this topic's range.",
+   "fix": "Delete the second sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah chapter and verse numbering in the English was checked from memory only (Maaser Sheni 5:5 citation)"
+ ]
+}

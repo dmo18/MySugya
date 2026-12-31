@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-76a-c7",
+ "daf": "76a",
+ "pageReading": "Lines 1-4 finish a sentence from 75b: the Kutim exempted married widows, reading 'outside' as the woman who sits outside (betrothed only). Lines 5-6: Rabbi Akiva follows his view that a plain prohibition produces a mamzer. Lines 6-13: 'some say' they are not expert in details of mitzvot; Rav Idi bar Avin identifies Rabbi Eliezer from a baraita on Kuti matzah (first view permits, Rabbi Eliezer prohibits, Rabban Shimon ben Gamliel says they are more exacting than Israel). Lines 13-15: here it means betrothal and divorce. Lines 15-18: Rav Nachman in the name of Rabba bar Avuh, mamzerim from a sister and a brother's wife; why two, so it happened. Lines 19-21: Rava, a slave and a maidservant; the same question and answer. Lines 21-33 Mishnah: four mothers who are eight, one more for a Levite or Israelite; no check above altar, platform, Sanhedrin; officers and charity collectors; Rabbi Yosei, archei of Yeshana; Rabbi Chanina ben Antigonus, army list. Lines 33-38: women quarrel over immorality, so a lineage flaw is not heard; men quarrel over lineage, so it is. Lines 38-41: why does she not check him; supports Rav that fit women were not warned. Lines 41-43: Rav Adda bar Ahava twelve, a baraita sixteen; 'granted for Rav Adda' is cut off. Line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and her mother, and so for all of them: \"They do not check from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לנשואין: ויש אומרים. היינו רבי אליעזר"
+   },
+   "problem": "The English belongs to Rashi entry 54. This line finishes \"for marriage\" and opens the comment on \"And some say\" (this is Rabbi Eliezer).",
+   "fix": "for marriage: \"And some say\" - this is Rabbi Eliezer: \"Because they are not expert\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for marriage: \"And some say\" - this is Rabbi Eliezer: \"Because they are not expert\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואמה וכן כולם: אין בודקין מן"
+   },
+   "problem": "The English belongs to Rashi entry 3. This line ends the example of the pair and opens the comment on not checking from the altar.",
+   "fix": "and her mother, and so for all of them: \"They do not check from"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is forbidden\" - to eat on Pesach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מותרת. לאכלה בפסח"
+   },
+   "problem": "The Hebrew says a Kuti's matzah is permitted; the English says forbidden.",
+   "fix": "is permitted\" - to eat on Pesach, and it is not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he does need to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מצת כותי א\"צ לאכול"
+   },
+   "problem": "א\"צ means he does not need to. The negative was lost, which reverses the contrast with the dough of idol worshippers.",
+   "fix": "But with the matzah of a Kuti he does not need to eat"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רב אידי בר אבין רבי אליעזר היא"
+   },
+   "problem": "Rav Idi bar Avin, not Rabba, identifies the \"some say\" as Rabbi Eliezer.",
+   "fix": "Rav Idi bar Avin"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "in the name of Rav Idi bar Avin bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רב נחמן אמר רבה בר אבוה"
+   },
+   "problem": "Rav Nachman speaks in the name of Rabba bar Avuh. The name given is of no one on the page.",
+   "fix": "in the name of Rabba bar Avuh"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Idi bar Avinn Shimon ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "רבן שמעון בן גמליאל"
+   },
+   "problem": "The speaker is Rabban Shimon ben Gamliel; the name is garbled with that of Rav Idi bar Avin.",
+   "fix": "Rabban Shimon ben Gamliel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and they obligated the married women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ופוטרים את הנשואות"
+   },
+   "problem": "The Hebrew says they exempted the married women. The next sentence of the same step also says exempt.",
+   "fix": "and they exempt the married women"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "According to the Mishnah the check covers named mothers on both sides of the bride's family, and it does not go on from the altar, the platform or the Sanhedrin and above.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אין בודקין לא מן המזבח ולמעלה ולא מן הדוכן ולמעלה"
+   },
+   "problem": "This sentence is about the Mishnah of the next topic (lines 21 to 33) and has nothing to do with Rav Nachman and Rava naming two cases.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ארבע אמהות שהן שמנה אמה ואם אמה"
+   },
+   "problem": "The list of mothers is the anonymous Mishnah. Rabbi Chanina ben Antigonus speaks only on lines 31 to 33, about the army list.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions get different kinds of answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואיהי נמי תבדוק"
+   },
+   "problem": "The topic has two questions: why women and not men, and why she does not check him. The next sentence also lists only a first and a second.",
+   "fix": "The two questions get different kinds of answers."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches: four mothers who are sixteen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "במתניתא תנא ד' אמהות שהם שש עשרה"
+   },
+   "problem": "במתניתא תנא introduces a baraita. The Mishnah on this page counts eight, and other fields of the topic say baraita.",
+   "fix": "A baraita teaches: four mothers who are sixteen"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Adda bar Ahava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "בשלמא לרב אדא בר אהבה"
+   },
+   "problem": "The page states no ruling. The Gemara's sentence is cut off and the topic's own resolution says it stays open, so the field must be empty.",
+   "fix": "Leave empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Outside references (Tosefta Pesachim 2:2, Pesachim 40a, Yevamot 49a, Eruvin 59a, Joshua 15) could not be looked up from the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

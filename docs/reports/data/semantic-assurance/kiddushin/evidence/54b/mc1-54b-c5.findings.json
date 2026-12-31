@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-54b-c5",
+ "daf": "54b",
+ "pageReading": "Lines 1: the answer to 54a's question, two Tannaim differ about Rabbi Yehuda's view (Rashi: whether Jerusalem was consecrated). Lines 1 to 6: Ulla in bar Padda's name: for Rabbi Meir hekdesh used intentionally is desacralized, in error not, and 'in error it is' was said only about an offering; the Gemara objects, why an offering if it is not desacralized. Lines 6 to 9: Ravin's version: said only about eating (Rashi: the loaf is gone; spending money is no misuse). Lines 9 to 13: Rav Nachman in the name of Rav Adda bar Ahava: halakha like Rabbi Meir about tithe and like Rabbi Yehuda about hekdesh, each since an unattributed mishnah follows him. Lines 13 to 23: source for tithe, the fourth-year vineyard: Beit Shammai no fifth, no removal, peret and olelot apply; Beit Hillel the fifth and removal apply and all goes to the winepress, learned 'holy' 'holy' from tithe; so they hold tithe is Heaven's property, like Rabbi Meir. Lines 23 to 26: source for hekdesh: sent with a competent agent and remembered, the storekeeper commits misuse. Lines 26 to 33: objection from a gift of second tithe; answer, given untithed. Lines 34 to 40: objection from a gift of fourth-year fruit; answer, given as a bud, unlike Rabbi Yosei, who forbids a bud since it is fruit. Lines 40 to 46: tithe pulled at a sela that rose to two; this one is Rabbi Yehuda, but one unattributed teaching stands against two. Lines 47 to 49: what does number matter; Rav Nachman bar Yitzchak: like Rabbi Meir, since it was learned in Bechirata (Rashi: Eduyot). Line 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (continued from 54a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "עולא משמיה דבר פדא"
+   },
+   "problem": "The words 'they said that it loses its consecration in error only for an offering' (line 4) are part of Ulla's report in the name of bar Padda, begun on this amud in line 2. They are not the Gemara's and do not continue from 54a.",
+   "fix": "Ulla, in the name of bar Padda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ולא אמרו בשוגג מתחלל אלא לענין אכילה בלבד"
+   },
+   "problem": "No ruling is stated in this topic's lines, which only report bar Padda's account of Rabbi Meir. The ruling comes in the next topic (lines 9 to 13), is Rav Nachman's in the name of Rav Adda bar Ahava, and follows Rabbi Yehuda only about consecrated property.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Rav Nachman, in the name of Rav Adda bar Ahava, follows a different Sage in each matter: Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "והלכה כר' יהודה בהקדש"
+   },
+   "problem": "This sentence belongs to the next topic (lines 9 to 13). It is not content of the bar Padda topic.",
+   "fix": "Delete the second sentence; keep only the sentence about Ravin's version."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In Ravin's version of bar Padda, Rabbi Meir says that consecrated property used in error does not lose its consecration, except in the matter of eating.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "כי אתא רבין פריש משמיה דבר פדא"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 6 to 9) and is not part of the ruling topic.",
+   "fix": "Delete the second sentence; keep only Rav Nachman's ruling."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara looks for the three sources.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     24
+    ],
+    "quote": "כר' יהודה בהקדש מאי היא"
+   },
+   "problem": "The Gemara looks for two sources: one like Rabbi Meir about tithe (line 13) and one like Rabbi Yehuda about consecrated property (lines 23 to 24). The same field then lists only two.",
+   "fix": "The Gemara looks for the two sources."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "who said that a bud is permitted because it is fruit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר סמדר אסור מפני שהוא פרי"
+   },
+   "problem": "Rabbi Yosei says that a bud is forbidden, because it is fruit. The text says permitted.",
+   "fix": "who said that a bud is forbidden because it is fruit"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the mishnah of the fourth-year vineyard, which follows Rabbi Meir, was taught in two places.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "כר\"מ סתם לן תרי זמני בשתי מקומות תנא רבי משנה זו דכרם רבעי"
+   },
+   "problem": "The Gemara says only 'here one unattributed teaching and here two'. That the two are the fourth-year vineyard mishnah taught in two places is Rashi's explanation.",
+   "fix": "Rashi explains that the mishnah of the fourth-year vineyard, which follows Rabbi Meir, was taught in two places."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that all of it is Heaven's property, like second tithe,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "האוכל ככר של הקדש דאזל ליה"
+   },
+   "problem": "The English is that of another line (Rashi 27). This line says: one who eats a consecrated loaf, for the consecrated thing is gone.",
+   "fix": "one who eats a loaf of consecrated property, for gone is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one who eats a loaf of consecrated property, for gone is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "כולו ממון גבוה הוא כמעשר שני"
+   },
+   "problem": "The English is that of another line (Rashi 10). This line gives Beit Hillel's reason: all of it is Heaven's property, like second tithe.",
+   "fix": "that all of it is Heaven's property, like second tithe,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "he did commit misuse.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא עשו שליחותן לא מעל"
+   },
+   "problem": "The Hebrew says that if they did not do their errand, the treasurer did not commit misuse. The English says the opposite.",
+   "fix": "he did not commit misuse."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed statement",
+   "quote": "a bud of orlah is permitted because it is fruit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "סמדר ערלה אסור מפני שהוא פרי"
+   },
+   "problem": "Rashi quotes Rabbi Yosei that a bud of orlah is forbidden, because it is fruit. The English says permitted.",
+   "fix": "a bud of orlah is forbidden because it is fruit"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 478,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah tractate references in the shown English and in Rashi's brackets were not looked up in outside sources; the printed Hebrew letters were not compared with a scan."
+ ]
+}

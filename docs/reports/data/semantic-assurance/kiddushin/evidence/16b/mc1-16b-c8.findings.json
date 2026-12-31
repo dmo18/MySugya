@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-16b-c8",
+ "daf": "16b",
+ "pageReading": "Lines 1-5: end of Rav Safra's 'below' and a baraita on two hairs by age. 5-20: Rav Sheshet objects to Reish Lakish from Rabbi Shimon's four; answered that master's death is not counted; proven from the end clause. 20-28: Rav Amram objects from a second baraita; Reish Lakish refuted. 28-31: his kal vachomer is refutable. 31-37: two baraitot on who gets the maidservant's gift, resolved by whether there is a father. 38-45: why each clause is needed; Rav Yosef, Abaye citing Rav Sheshet, Tutai. 45-54: list of recipients, Rabbi Meir, Rabbi Shimon, derivation from 'send him' and 'from you'. 54-55: one who flees must complete; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תיובתא דריש לקיש"
+   },
+   "problem": "The refuted view and the kal vachomer belong to Reish Lakish. Rav Amram is the one who raised the objection against it.",
+   "fix": "Name Reish Lakish as the one refuted and as the author of the kal vachomer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתיב רב עמרם"
+   },
+   "problem": "The objection from the second baraita is Rav Amram's, raised against Reish Lakish, not Reish Lakish's own.",
+   "fix": "Rav Amram objects; the speaker is Rav Amram."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting outside the topic's range",
+   "quote": "The kal vachomer from signs to the father's death is refuted by a difference between them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משום דאיכא למיפרך מה לסימנין"
+   },
+   "problem": "This takeaway carries the previous topic's refutation (lines 28 to 31), which is not part of this topic's discussion of who keeps the gift.",
+   "fix": "Delete the second half of the takeaway, from 'The kal vachomer' on."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "תני חדא ענק עבד עברי"
+   },
+   "problem": "Only two baraitot disagree about the maidservant's gift (tani chada and tanya idach) and are reconciled.",
+   "fix": "the two baraitot"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דתניא בן תשע שנים"
+   },
+   "problem": "The step's words are a baraita cited with detanya, but the Gemara is credited as speaker.",
+   "fix": "Baraita, cited by the Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "יכול לא יהו מעניקים"
+   },
+   "problem": "Rabbi Meir's words here are part of the baraita introduced by the baraita formula on lines 50 and 51, not a Mishnah.",
+   "fix": "Rabbi Meir, in the baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Meir's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "רמ\"א בורח אין מעניקין לו"
+   },
+   "problem": "The page records Rabbi Meir's view but states no ruling in his favor.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing meaning",
+   "quote": "the master rejects the deducted payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "Rashi says the master accepts (mekabel) the deducted payment and sends him.",
+   "fix": "the master accepts the deducted payment and sends him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "that he rejects the deducted payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "Mekabel means accepts, not rejects.",
+   "fix": "that he accepts the deducted payment and sends him."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation, P7",
+   "quote": "he does teach it among these four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "לא קתני בהני"
+   },
+   "problem": "The line says he does not teach the master's death among these four.",
+   "fix": "he does not teach it among these four."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "\"He needs to complete\" - to complete six [years]; and after completing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אלא שכר בטלה כמה שבטלה"
+   },
+   "problem": "This English belongs to the hashlama comment; the line says only payment for lost time, as long as she was idle.",
+   "fix": "only payment for lost work time, for as long as she was idle"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "only payment for lost work time, for as long as she was idle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "להשלים שש ולאחר השלמה"
+   },
+   "problem": "This English belongs to line 40; the line says he must complete six years and after completing.",
+   "fix": "\"He needs to complete\" - to complete six [years]; and after completing,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 674,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Readings against other editions",
+  "Printed line breaks and layout"
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "reviewId": "mc1-63b-c4",
+ "daf": "63b",
+ "pageReading": "Lines 1-11: the Gemara, continuing from 63a, reads the condition as the father's silence, objects from the death of the son, and answers 'that he not object'; then the first clause has one explanation and the middle and last another. Rabbi Yannai says yes; Reish Lakish draws that for him one explains a mishnah with two reasons and one tanna rather than two tannaim and one reason; Rav Yosef bar Ami says one reason: no objection within thirty days. Lines 11-15: Mishnah, a father does not know to whom he betrothed his daughter; one claimant is believed, two both give a get or one gives and one marries. Lines 16-31: Rav, get only; Rav Asi, even to marry, but not where the woman says it; Mishnah challenges Rav, answered by fear of a rival; baraita supports Rav Asi. Lines 31-49: whether she is stoned on the father's word; Rav no, Rav Asi yes but not on her own word, he raises and answers his own difficulty; Rav Chisda no in both, following his view on a child's age; a baraita supporting him begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "we push to explain a Mishnah with three explanations and one tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בתרי טעמא ואליבא דחד תנא"
+   },
+   "problem": "The Hebrew says two explanations and one tanna, against two tannaim and one explanation. There is no three.",
+   "fix": "two explanations and one tanna, and not with two tannaim and one explanation"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explain a Mishnah with three explanations and according to one tanna, and we do not explain it with three tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בתרי טעמא ואליבא דחד תנא"
+   },
+   "problem": "Reish Lakish says two explanations and one tanna, not two tannaim.",
+   "fix": "two explanations ... two tannaim"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Two tannaim, Rashi explains, means that three sages taught the clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ולא מוקמינן בתרי תנאי"
+   },
+   "problem": "Two tannaim are two sages, not three; the same field also sets 'three tannaim' against two explanations.",
+   "fix": "'two tannaim' means two sages"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Mishnah speaks of three different conditions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רישא בחד טעמא ומציעתא וסיפא בחד טעמא"
+   },
+   "problem": "Rabbi Yannai accepts two explanations: the first clause has one, the middle and last share another.",
+   "fix": "two different conditions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the clauses have three different explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רישא בחד טעמא ומציעתא וסיפא בחד טעמא"
+   },
+   "problem": "There are two explanations, not three, for Rabbi Yannai.",
+   "fix": "two different explanations"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "one reading of the Mishnah or three?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בתרי טעמא ואליבא דחד תנא"
+   },
+   "problem": "The Gemara's choice is between one explanation and two.",
+   "fix": "one explanation of the Mishnah or two?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Yosef bar Ami.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "לעולם חד טעמא הוא"
+   },
+   "problem": "Nothing on the page states a ruling; the topic's own resolution says the Gemara does not decide.",
+   "fix": "leave empty"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Asi disagrees that when the woman says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ומודה רב אסי באומרת נתקדשתי"
+   },
+   "problem": "Rav Asi concedes this; he does not disagree.",
+   "fix": "Rav Asi agrees that when the woman says"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "איבעיא להו מהו לסקול"
+   },
+   "problem": "The question is the anonymous Gemara's ('they asked'), not Rav Chisda's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "a Mishnah that agrees with Rav Chisda is being quoted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "תניא כוותיה דרב חסדא"
+   },
+   "problem": "תניא introduces a baraita, not a Mishnah.",
+   "fix": "a baraita that agrees with Rav Chisda"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The words \"that my father wants\" are explained here in more than one way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מהו לסקול על ידו"
+   },
+   "problem": "The takeaway of the stoning topic carries the first topic's takeaway, which lies outside lines 31 to 49.",
+   "fix": "delete the second sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "In this Mishnah one man who says \"I betrothed her\" is believed. When two say so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "נאמן ליתן גט ואין נאמן"
+   },
+   "problem": "The sentences repeat the Mishnah topic's takeaway (lines 11 to 15), outside this topic, and leave 'believed' unqualified right after the dispute about what it means.",
+   "fix": "delete the last two sentences",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer, explanation credited to Rav",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אין אדם חוטא ולא לו"
+   },
+   "problem": "The reasons 'a person does not sin' and 'his desire overcame him' read as the Gemara's explanation of Rav, not Rav's own words.",
+   "fix": "Gemara, explaining Rav",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"he did want\", meaning that he objected",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "לא רצה שמיחה"
+   },
+   "problem": "The Hebrew is 'he did not want'.",
+   "fix": "\"he did not want\", meaning that he objected"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "and gives a get. \"I betrothed my daughter\" - a minor,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "להתירה לאחרים"
+   },
+   "problem": "This English belongs to Rashi line 44; line 30 says 'to permit her to others. GEMARA: Rav said'.",
+   "fix": "to permit her to others. GEMARA: \"Rav said\" -"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "to permit her to others. GEMARA: \"Rav said\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "קדשתי את בתי"
+   },
+   "problem": "This English belongs to line 30; line 44 says 'and gives a get. I betrothed my daughter - a minor'.",
+   "fix": "and gives a get. \"I betrothed my daughter\" - a minor,"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one of the women permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "אחת מן העריות"
+   },
+   "problem": "ערוה is a forbidden relation, not a permitted woman.",
+   "fix": "one of the women forbidden to him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 652,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria verse citation beyond Rashi's Deuteronomy 22 reference was not looked up in a text; checked from memory"
+ ]
+}

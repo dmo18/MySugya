@@ -1,0 +1,413 @@
+{
+ "reviewId": "mc1-65a-c4",
+ "daf": "65a",
+ "pageReading": "Lines 1-9: end of the objection to Abaye from 64b: the middle daughter of the second group should be permitted; answer, that group has only an older and a younger daughter; support, challenge from the middle one of the first group, and the distinction between the two (4-7). Rav Huna son of Rav Yehoshua asks Rava from Passover; Rava answers that the dispute there is about how people speak, with two readings (7-9). Lines 10-16: Mishnah, four cases of claim and denial, each claim binding only the claimant; in the last two older is the mother and younger the daughter. Lines 16-22: Gemara on why each case is needed. Lines 22-29: Rav says we force, Shmuel says we ask; not on the first clause, but on the latter; forcing is questioned since he does not want to be forbidden to her relatives; the statements go together: Shmuel, ask for a bill of divorce; Rav, if he gave it on his own, force the ketubah; Rav Acha bar Adda reports the same in the name of Rav. Lines 29-32: Rav Yehuda on one witness, unsure when both admit; Rav Nachman in the name of Shmuel, no concern even then. Lines 32-36: Rava objects from the Mishnah above; answer, two named witnesses went overseas. Lines 36-43: second objection from the divorced wife at the inn; reply from its latter clause, and explanation that there were witnesses of seclusion and not of intercourse; the view of Beit Shammai is cut off. No ruling is given.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are not alike.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הכי השתא התם תנא קטנה דידה לאיסורא"
+   },
+   "problem": "The Gemara compares two cases only: the middle daughter of the first group and the middle daughter of the second group. The same wrong number stands in whats (\"separates the three\"), coreMove (\"three silences\"), ahaMoment (\"three ways\") and learningBlocker (\"three middle daughters\"), each of which then lists only two.",
+   "fix": "The two are not alike."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates the three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "והוא הדין להך דקשישא מינה הכא אם איתא דאיכא"
+   },
+   "problem": "Only two middle daughters are separated, first group (there) and second group (here).",
+   "fix": "The Gemara separates the two."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three silences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמצעית שבכת ראשונה דודאי ספיקא"
+   },
+   "problem": "There are two silences, one for each group.",
+   "fix": "separates the two silences"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמצעית שבכת ראשונה דודאי ספיקא"
+   },
+   "problem": "The silence is read in two ways, and the sentence itself gives only two.",
+   "fix": "read in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three middle daughters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמצעית שבכת שניה תשתרי"
+   },
+   "problem": "There are two middle daughters under discussion, one in each of two groups.",
+   "fix": "the two middle daughters"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, background contradicts the context lines (P9)",
+   "quote": "three groups of daughters from three wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמצעית שבכת שניה תשתרי"
+   },
+   "problem": "The Mishnah on 64b lines 8 to 9 speaks of two groups of daughters from two wives (שתי כיתי בנות משתי נשים), and Abaye on 64b line 41 limits the dispute to two groups. This page also knows only a first and a second group. \"only about three groups\" in the same item is wrong too.",
+   "fix": "two groups of daughters from two wives; the dispute is only about two groups"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what are the three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מר סבר עד פני הפסח עד קמי פיסחא ומר סבר עד דמיפני פיסחא"
+   },
+   "problem": "Rava gives two readings, one for each master, and the quiz answer gives two.",
+   "fix": "what are the two readings"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three marks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מר סבר עד פני הפסח עד קמי פיסחא ומר סבר עד דמיפני פיסחא"
+   },
+   "problem": "There are two readings and the item describes two marks.",
+   "fix": "with two marks"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Rav Nachman says in Shmuel's name that we are not concerned for a betrothal with one witness, even when both admit it. Rava's two objections are answered by describing the cases differently, and the second explanation is still in progress when the page ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "המקדש בעד אחד אין חוששין לקידושיו"
+   },
+   "problem": "The topic covers lines 10 to 22. Rav Nachman, one witness and the objections of Rava stand on lines 31 to 43, in topic 4, so they are not a takeaway of this Mishnah topic.",
+   "fix": "Delete these two sentences."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הא תו למה לי איידי דתנא הא תנא נמי הא"
+   },
+   "problem": "The question why the last case is needed is asked by the Gemara about the Mishnah, not by the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "ושמואל אמר מבקשין"
+   },
+   "problem": "\"We ask\" is the statement of Shmuel, both in the first report and in the explanation (אמר שמואל מבקשין ממנו). Rav Acha bar Adda only transmits the later report in the name of Rav.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel said that Rav said, and some say that Shmuel said that Rav Hamnuna said that Rav said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר רב אחא בר אדא אמר רב ואמרי לה"
+   },
+   "problem": "The one who transmits the report is Rav Acha bar Adda, not Shmuel. The speaker label of this step (\"Shmuel\") is wrong too.",
+   "fix": "Rav Acha bar Adda said that Rav said, and some say that Rav Acha bar Adda said that Rav Hamnuna said that Rav said"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר רב אחא בר אדא אמר רב ואמרי לה"
+   },
+   "problem": "The report is given by Rav Acha bar Adda in the name of Rav.",
+   "fix": "Rav Acha bar Adda in the name of Rav"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "I do not want to become permitted to her relatives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא ניחא לי דאיתסר בקריבה"
+   },
+   "problem": "He says that he does not want to become forbidden to her relatives. The text says the opposite.",
+   "fix": "I do not want to become forbidden to her relatives"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and source",
+   "quote": "Rava, citing the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "האומר לאשה קדשתיך והיא אומרת לא קדשתני הוא אסור"
+   },
+   "problem": "Rava quotes the Mishnah of this very page (lines 10 to 11), as the text of the step itself says. It is not a baraita.",
+   "fix": "Rava, citing the Mishnah"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Nachman's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "המקדש בעד אחד אין חוששין"
+   },
+   "problem": "No line says that the halacha follows Rav Nachman. The discussion is cut off at the foot of the page and the topic resolution says so, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "all of them are permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "להכי תני אסורות כולן"
+   },
+   "problem": "Rashi quotes \"all of them are forbidden\".",
+   "fix": "this is why it teaches \"all of them are forbidden\""
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of another line, P7",
+   "quote": "to forbid himself: \"And she stayed the night with him at an inn\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "כי אמרה קדשתני דאסרה נפשה אכולי עלמא"
+   },
+   "problem": "This is the English of Rashi line 69. Line 57 explains why a woman would not say \"you betrothed me\" unless she was certain.",
+   "fix": "\"But she\" - when she said \"You betrothed me\", by which she forbade herself to the whole world until he gives her a bill of divorce, if it were not certain to her that he betrothed her she would not have said it, and he should be forbidden, by her word, to her relatives,"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of another line, P7",
+   "quote": "by which she forbade herself to the whole world until he gives her a bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "ולנה עמו בפונדקי"
+   },
+   "problem": "This is the English of Rashi line 57. Line 69 ends the comment that he is believed to forbid himself, and then explains the inn, the witnesses and the one witness.",
+   "fix": "to forbid himself: \"And she stayed the night with him at an inn\" - and even after some time: \"If there are witnesses\" - that she was betrothed by intercourse: \"Rather, is it not with one witness\" - and both of them admit it:"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "since he does want her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "הואיל ואין חפץ בה"
+   },
+   "problem": "Rashi says that he does not want her. The English drops the negative.",
+   "fix": "since he does not want her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 342,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Segment l08 shown English assigns the two readings to Rabbi Meir and Rabbi Yosei by name. The Hebrew says only one master and the other master, and 64b lines 36 to 40 give the views both ways, so the page cannot settle which name goes with which reading.",
+  "The Eduyyot 4:7 citation in the shown English could not be looked up in the packet."
+ ]
+}

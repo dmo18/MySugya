@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-20a-c6",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: end of Rabbi Eliezer's statement in the baraita: leamah teaches sale to relatives, although logic fails because a relative cannot designate. Lines 5-7: Rabbi Meir takes unfit men from Rabbi Eliezer's source and holds like the Rabbis on relatives. Lines 7-13: two baraitot (sale to father not son; neither) reconciled with the Rabbis, who concede where designation is possible. Lines 13-24: baraita on begapo (with his body; Rabbi Eliezer ben Yaakov: alone); Rava, Abaye's objection and answer; Rav Nachman bar Yitzchak explains alone. Lines 25-38: baraita that redemption counts only a maneh (100/200), for a gentile's and a Jew's slave; Abaye and a sage on leniency; baraita on food, drink, bedding. Lines 38-55: proposal to be strict about redemption from Rabbi Yosei son of Rabbi Chanina's chain of losses, with Rav Huna; ends mid-sentence at le'eker, proposal unanswered.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "for she is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שאסורה"
+   },
+   "problem": "Rashi says she is forbidden to his father, not permitted.",
+   "fix": "for she is forbidden"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "the sale of a house, we can be sure that he already sold his daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "השביח שנתייקרה הפעולה או החליף"
+   },
+   "problem": "The English belongs to another comment; this line is about the slave's value rising.",
+   "fix": "gone up in value, for the work has become dearer or he has gained new"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "gone up in value, for the work has become dearer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "ממכר בית אנן סהדי שכבר מכר את בתו"
+   },
+   "problem": "The English belongs to another comment; this line says he had already sold his daughter before borrowing with interest.",
+   "fix": "the sale of a house, we can be sure that he already sold his daughter, if he has a minor daughter, before he borrowed with interest, for it is preferable to him, etc."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "\"He did notice\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "לא הרגיש"
+   },
+   "problem": "The lemma is 'he did not notice'; the negation is dropped.",
+   "fix": "\"He did not notice\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachman bar Yitzchak ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רב נחמן בר יצחק הכי קאמר"
+   },
+   "problem": "The second reading is Rabbi Eliezer ben Yaakov's and Rav Nachman bar Yitzchak explains it. The write-up invents 'Rav Nachman bar Yitzchak ben Yaakov' and has Rabbi Eliezer explaining him.",
+   "fix": "Rabbi Eliezer ben Yaakov says: alone he enters, alone he leaves; Rav Nachman bar Yitzchak explains what he means."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ההוא מלא תצא כצאת העבדים נפקא"
+   },
+   "problem": "The page states no ruling; Abaye only raises an objection, which is answered.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אי מהתם הוה אמינא"
+   },
+   "problem": "This answer to Abaye is the Gemara's (Rava's) discussion, not part of the baraita.",
+   "fix": "Gemara (answering for Rava)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "נמכר במאתים והכסיף"
+   },
+   "problem": "The baraita's figure is two hundred (מאתים), not three hundred.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הני קראי איכא למידרשינהו לקולא ואיכא למידרשינהו לחומרא"
+   },
+   "problem": "The question concerns the two verses 'from the money of his purchase' and 'according to his years', not three.",
+   "fix": "the two verses",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "as a Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "דתניא כי טוב"
+   },
+   "problem": "The Hebrew introduces a baraita (דתניא), not a Mishnah.",
+   "fix": "as a baraita teaches"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside topic range",
+   "quote": "agree that he may where there is a possibility of designation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "מודו רבנן היכא דאיכא צד יעוד"
+   },
+   "problem": "The last sentence summarises the first topic (lines 1-13), which this topic (lines 38-55) does not contain.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "Being stringent with the slave about food and drink spares him suffering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כי היכי דלא ליצטער ליה הא לענין פדיון נחמיר עליה"
+   },
+   "problem": "It is the leniency about food and drink that spares him suffering; stringency is proposed only for redemption.",
+   "fix": "Being lenient with the slave about food and drink spares him suffering."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "clean bread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אוכל פת נקיה"
+   },
+   "problem": "'Clean bread' is a stiff literalism; the sense is fine white bread.",
+   "fix": "fine bread"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse citations checked from memory, not against a Bible text",
+  "Vilna page layout against a scan"
+ ]
+}

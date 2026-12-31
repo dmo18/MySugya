@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-68a-c4",
+ "daf": "68a",
+ "pageReading": "Lines 1-4: the objection from 67b continues: if all forbidden relations are like a wife's sister, betrothal should fail even with a niddah, so why did Abaye say all agree that the child of a niddah or sota is no mamzer? Chizkiyya: 'and her niddah shall be upon him', there is havaya even then. 4-7: Gemara: compare the others to a niddah rather than to a wife's sister? Between leniency and stringency we compare to stringency. 8-11: Rav Acha bar Yaakov: all the more so from a yevama; objection: then ordinary prohibitions too. 11-16: Rav Pappa: the beloved and hated wives, hated in her marriage, and the Torah says 'has'. 16-22: for Rabbi Akiva the verse is a widow to a High Priest, following Rabbi Simai's baraita (profaned, not mamzer). 22-28: Rabbi Yeshevav's cry: if only against Rabbi Simai, fine; if his own wide rule including positive commands, the verse is a non-virgin to a High Priest, a command not equal for all. 28-33: why do the Rabbis not place it in positive commands? Two Egyptians: both hated; Egyptian and Israelite: not one people; non-virgin to High Priest: 'priest' is not written. 33-35: Rabbi Akiva: forced to leave the verse, it is pressed. 35-38: Mishnah lemma; Canaanite maidservant: Rav Huna, 'with the donkey', a people like a donkey; betrothal found not to take effect, sentence cut off. 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "איכא לאקושה לנדה ואיכא לאקושה לאחות"
+   },
+   "problem": "The Gemara names only two possible comparisons, to a niddah and to a wife's sister, not three.",
+   "fix": "If a comparison can be made in two directions, how does the Gemara decide which one to use?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number, contradicts its own list",
+   "quote": "A signpost with three arms",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "איכא לאקושה לנדה ואיכא לאקושה לאחות"
+   },
+   "problem": "There are two comparisons on the page and the item itself lists only two arms.",
+   "fix": "A signpost with two arms"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the betrothal should not be invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "בימי נדותה לא להוו קידושין"
+   },
+   "problem": "Rashi says the betrothal would NOT be a betrothal on this premise. The text says the opposite and breaks the question.",
+   "fix": "the betrothal should not be valid"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "מאי חזית דמקשת להו לאחות אשה"
+   },
+   "problem": "The question beginning מכדי is the anonymous Gemara's, about the comparison to a wife's sister. Chizkiyya spoke only the verse about the niddah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The forbidden relations could be compared to a niddah or to a wife's sister, and the Gemara chooses the wife's sister because we compare toward the stringency.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "קולא וחומרא לחומרא מקשינן"
+   },
+   "problem": "This is the content of lines 4 to 7, the previous topic. It is not part of Rav Acha bar Yaakov's derivation or Rav Pappa's answer on lines 8 to 16.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "following Rabbi Yeshevav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "וכר' סימאי דתניא רבי סימאי אומר"
+   },
+   "problem": "Rabbi Simai and Rabbi Yeshevav are swapped throughout the topic. Rabbi Simai reports the exception of a widow with a High Priest (lines 18 to 22); Rabbi Yeshevav cries out against Akiva ben Yosef and, taken widely, is given the non-virgin (lines 22 to 28).",
+   "fix": "Exchange the two names in every listed field: Rabbi Simai for the widow and the baraita, Rabbi Yeshevav for the cry and the non-virgin."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that ordinary prohibitions are learned from the yevama",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71,
+     72
+    ],
+    "quote": "כיון דגלי לך קרא ביבמה"
+   },
+   "problem": "The Gemara says only that the verse must be left because it is pressed. The learning from the yevama and the Egyptian and non-virgin cases are Rashi's explanation.",
+   "fix": "Rashi explains that ordinary prohibitions are learned from the yevama"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; ruling the page does not state",
+   "quote": "The halacha follows Rabbi Yeshevav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "עקיבא בעל כורחיך שבקיה לקרא"
+   },
+   "problem": "No line of the topic rules like anyone. Rabbi Yeshevav is not even mentioned in the Gemara of these lines; the topic only analyses the verse.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is of another line, P7",
+   "quote": "With a non-virgin to a High Priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ולא בחייבי לאוין: ולר\"ע. דאמר"
+   },
+   "problem": "The English belongs to Rashi 62. This line ends the comment on the later question and opens the comment on Rabbi Akiva.",
+   "fix": "and not about those liable for an ordinary prohibition: \"And according to Rabbi Akiva\" - who said"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is of another line, P7",
+   "quote": "and not about those liable for an ordinary prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "מוקי לה: בבעולה לכ\"ג. דעשה הוא"
+   },
+   "problem": "The English belongs to Rashi 45. This line speaks of the non-virgin and the High Priest and quotes Leviticus 21.",
+   "fix": "does he place it: \"With a non-virgin to a High Priest\" - for it is a positive command, as it is written (Leviticus 21), \"a wife in her virginity"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "like a permitted relative",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "עושה חלוצה כערוה"
+   },
+   "problem": "ערוה is a forbidden relative. The English says the opposite.",
+   "fix": "like a forbidden relative"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "the child is a mamzer but a chalal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דאין הולד ממזר אלא חלל"
+   },
+   "problem": "Rashi says the child is NOT a mamzer but a chalal.",
+   "fix": "the child is not a mamzer but a chalal [of profaned status]"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "He places it in the case of a widow married to a High Priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "בההוא הוא דתפסי קידושי דגלי רחמנא בה דאין הולד ממזר"
+   },
+   "problem": "The question is where betrothal takes effect, but the proof given is only that the child is not a mamzer. No field of this topic says why one shows the other. Rashi supplies it: with her betrothal does take effect, because the Torah revealed that the child is not a mamzer but a chalal.",
+   "fix": "Add: Rashi explains that betrothal takes effect with her, because the Torah showed that her child is not a mamzer but profaned.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise present in the topic only for Rabbi Akiva",
+   "quote": "let them place it in cases of a positive command",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     69
+    ],
+    "quote": "כיון דמצינו למילף ביבמה"
+   },
+   "problem": "The step does not say why the Gemara would prefer a positive command. Rashi: because ordinary prohibitions could be learned from the yevama. The topic gives that premise only when it explains Rabbi Akiva.",
+   "fix": "Add: Rashi explains that we could learn from the yevama that betrothal does not take effect under an ordinary prohibition.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 124,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's citations to other tractates and Abaye's statement in Yevamot could not be opened; judged only from the page."
+ ]
+}

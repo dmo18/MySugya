@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-63b-c1",
+ "daf": "63b",
+ "pageReading": "Lines 1 to 4: the condition is read as \"that my father be silent\"; the last clause (son died, teach the father to refuse) refutes this, since he was already silent, so it means \"that he not object\". Lines 4 to 5: then the first clause has one explanation and the middle and last another; Rabbi Yannai says yes. Lines 5 to 8: Reish Lakish infers that for Rabbi Yannai we prefer two explanations and one tanna over two tannaim and one explanation. Lines 8 to 11: Rav Yosef bar Ami: one explanation, no objection within thirty days. Lines 11 to 15 Mishnah: a father does not know to whom he betrothed his daughter; one claimant is believed; two both give a get, or one gives a get and one marries. Lines 16 to 24: Rav: believed for a get only; Rav Asi: even to marry, but he concedes where the woman does not know; the Mishnah is raised against Rav and answered (the man fears his rival). Lines 24 to 31: a baraita agrees with Rav Asi, and in the woman's case she covers for him. Lines 31 to 36: stoning on the father's word: Rav no, Rav Asi yes. Lines 36 to 42: Rav Asi concedes on her own word, calls his teachings roof breaking, and resolves it: the Torah believed the father, not her. Lines 42 to 46: Rav Chisda: neither, as he holds about a father stating ages. Lines 46 to 49: a baraita agreeing with Rav Chisda begins (13 and 12 years) and is cut off; the last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב יוסף בר אמי אמר לעולם חד טעמא הוא"
+   },
+   "problem": "Reish Lakish and Rav Yosef bar Ami are swapped throughout this topic. Lines 5 to 8: Reish Lakish draws the inference about Rabbi Yannai. Lines 8 to 11: Rav Yosef bar Ami says it is all one explanation, with a thirty day limit. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Give the inference \"learn from this that for Rabbi Yannai\" to Reish Lakish, and the one-explanation, thirty-day reading to Rav Yosef bar Ami, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "שניהם נותנים גט"
+   },
+   "problem": "The Mishnah speaks of two claimants (this one said, and that one said, both of them give a get), not three. The topic also contradicts its own \"both\" and the label \"Two men come\".",
+   "fix": "Say two men, two claimants and two gets; the outcomes are likewise two: both give a get, or one gives a get and the other marries her."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but disagrees that he is not believed to marry her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ומודה רב אסי באומרת"
+   },
+   "problem": "Rav Asi concedes this case; he does not disagree. The sentence reverses his position and contradicts step 4 and the misconception entry.",
+   "fix": "but agrees that he is not believed to marry her when it is the woman who says"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רב אסי אמר אף נאמן לכנוס"
+   },
+   "problem": "The opinion that he is believed even to marry her is Rav Asi's, not the Gemara's.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he is not so brazen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "דלא חציף למימר לפני האב"
+   },
+   "problem": "The reason about brazenness before the father is Rashi's explanation. The Gemara gives no reason for Rav Asi here. The topic's own coreMove credits Rashi.",
+   "fix": "Rashi explains that he is not so brazen"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Asi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תניא כוותיה דרב אסי"
+   },
+   "problem": "The page states no ruling between Rav and Rav Asi; it only brings a baraita that agrees with Rav Asi after Rav's answer. The topic's resolution says that no ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rav separates two parts of the man's claim: he is believed to give a get, where he has nothing to gain, but not to marry her, where desire may have overcome him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "נאמן ליתן גט ואין נאמן לכנוס"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 16 to 18). Nothing in lines 31 to 49 says it, and it is attached here after the closing baraita as if part of the stoning discussion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English contradicts the Hebrew",
+   "quote": "of the last clause holds that it is an expression of \"he will not object\"",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "שירצה אבא כדקתני ומי ששנה זו לא"
+   },
+   "problem": "The English of Rashi lines 16 and 20 is swapped. Line 16 says \"that my father wants, as it is taught, and the one who taught this did not\"; line 20 says \"of the last clause holds that it is an expression of he will not object\". Read in order, the comment gives the wrong tanna the wrong view.",
+   "fix": "Rashi 16: that my father wants\", as it is taught, and the one who taught this [clause] did not. Rashi 20: of the last clause holds that it is an expression of \"he will not object\","
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 dropped negative",
+   "quote": "\"he did want\", meaning that he objected",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "לא רצה שמיחה תוך שלשים"
+   },
+   "problem": "The Hebrew is \"he did not want\". The negative was dropped, which reverses the clause.",
+   "fix": "\"he did not want\", meaning that he objected within thirty [days], she is not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite meaning",
+   "quote": "she has made herself a permitted item",
+   "hebrew": {
+    "src": "r",
+    "lines": 67,
+    "quote": "דשויתא לנפשה חתיכה דאיסורא"
+   },
+   "problem": "The Hebrew says that she made herself a forbidden item. The English says the opposite.",
+   "fix": "she has made herself a forbidden item, for herself"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "is it not logical that we stone?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     65
+    ],
+    "quote": "אלמא לא מחזקינן לה כל כך"
+   },
+   "problem": "The a fortiori cannot be followed, because no field says why a claimant being barred from marrying her makes stoning more likely. Rashi supplies it: where he may marry her we do not hold her so firmly betrothed, and where he may not we were strict and hold her as presumed betrothed.",
+   "fix": "Add: Rashi explains that in the father's case we do not hold her so firmly betrothed as to forbid her to the claimant, while in her own case we do hold her as presumed betrothed and forbid her to him.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, lower level chosen",
+   "quote": "It is really one explanation.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הבן בתוך שלשים מלמדין את האב"
+   },
+   "problem": "The topic does not say how the thirty day limit fits the clause about the son's death, which was the original difficulty. Rashi says that he died within the thirty days, so the father can still object. The timeline item hints at this only in part.",
+   "fix": "Add: Rashi explains that if the son died within the thirty days, we teach the father to object, because he still can.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, lower level chosen",
+   "quote": "a person does not sin when it is not for himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "להתיר אשת איש חנם"
+   },
+   "problem": "No field says what the sin would be. Rashi names it: permitting a married woman to others with no benefit to himself.",
+   "fix": "Add: Rashi explains that the sin would be to permit a married woman for nothing.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 557,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Sefaria English against outside sources; checked only against this page's Hebrew and Rashi"
+ ]
+}

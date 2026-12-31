@@ -54359,7 +54359,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Four are given a severance gift",
             speaker: "Rabbi Shimon, in a baraita cited by Rav Sheshet",
-            text: "Four are given a severance gift, three for a man and three for a woman. You cannot say four for one person, because there are no signs for a man and no piercing for a woman.",
+            text: "Four are given a severance gift, three for a man and three for a woman. You cannot say four for one person, because there are no signs for a man and no piercing for a woman. Rashi explains that for now the four are assumed to be: completing six years, the Jubilee year, the master's death for a pierced slave, and signs for a Hebrew maidservant.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -54533,7 +54533,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "The end of the baraita fits this",
             speaker: "Gemara",
-            text: "This is also reasonable, for the end teaches: you cannot say four for one of them, because there are no signs for a man and no piercing for a woman. If it were so, you would find four for a woman at least. Rashi explains: if he taught the master's death and counted the two Jubilee years as one. Conclude from it.",
+            text: "This is also reasonable, for the end teaches: you cannot say four for one of them, because there are no signs for a man and no piercing for a woman. If it were so, you would find four for a woman at least. Rashi explains: if he taught the master's death and counted the two Jubilee years as one, a woman would have four even without piercing, since a Hebrew maidservant leaves by the master's death without it. Conclude from it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -54565,7 +54565,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (16a): Reish Lakish said that a Hebrew maidservant acquires herself from her master's authority when her father dies. After an objection from a baraita that lists signs and not the father's death, Rav Safra said that signs have no set time above but do have a set time below."
+          "Background from the previous amud (16a): Reish Lakish said that a Hebrew maidservant acquires herself from her master's authority when her father dies. After an objection from the words of the Mishnah, which list signs and not the father's death, Rav Safra said that signs have no set time above but do have a set time below."
         ],
         misconceptions: [
           {
@@ -54781,7 +54781,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The master's death is listed",
             speaker: "Rav Amram",
-            text: "You might say that here too it is as Rav Safra said. But there is the death of the master.",
+            text: "You might say that here too it is as Rav Safra said, that signs have a limit below. But there is the death of the master.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -69043,7 +69043,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Why the verse is still needed",
             speaker: "Gemara",
-            text: "If it were from there, I would have said: let him give him the value of his eye, and let him go free. The verse \"begapo\" teaches us that this is not so. Rashi explains: there is no law of going free through the loss of limbs at all.",
+            text: "If it were from there, I would have said: let him give him the value of his eye, and let him go free. Rashi explains how that would still differ from the slaves in the verse: a slave goes free and takes nothing, but she would go free and also take the value of her eye. The verse \"begapo\" teaches us that this is not so. Rashi explains: there is no law of going free through the loss of limbs at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -69251,7 +69251,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "He fell in value",
             speaker: "Baraita",
-            text: "He was sold for two hundred, lost value, and stood at a maneh. From where do we know that only a maneh is counted for him? The verse says: \"according to his years\".",
+            text: "He was sold for two hundred, lost value, and stood at a maneh. From where do we know that only a maneh is counted for him? The verse says: \"according to his years\". Rashi explains that the years he still has to work are counted at a maneh, as if he had been sold for a maneh.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -69711,7 +69711,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A sin done twice",
             speaker: "Rav Huna, cited by the Gemara",
-            text: "It is as Rav Huna said: once a person commits a sin and repeats it, it is permitted to him.",
+            text: "It is as Rav Huna said: once a person commits a sin and repeats it, it is permitted to him. Rashi explains the two wordings: \"he did not notice\" means only if he did not notice, while \"it does not come to his hand until\" takes for granted that he will not repent until he receives more punishment. That fits a person who has already repeated his sin.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -202726,7 +202726,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Intentionally and in error",
             speaker: "Ulla, in the name of bar Padda",
-            text: "Rabbi Meir would say: consecrated property used intentionally loses its consecration, and used in error it does not lose its consecration. Rashi gives the reason: it is a mistaken purchase.",
+            text: "Rabbi Meir would say: consecrated property used intentionally loses its consecration, and used in error it does not lose its consecration. Rashi gives the reason: using it in error is like a mistaken purchase, since the person is not pleased that consecrated property should lose its consecration through him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -202968,7 +202968,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Gifts to the poor or all to the winepress",
             speaker: "Beit Shammai; Beit Hillel",
-            text: "Beit Shammai say that it has peret (grapes that fall during the harvest) and it has olelot (clusters without side branches). Beit Hillel say that all of it goes to the winepress. Rashi explains that for Beit Shammai the poor eat these grapes in Jerusalem or redeem them and take up the money.",
+            text: "Beit Shammai say that it has peret (grapes that fall during the harvest) and it has olelot (clusters without side branches). Beit Hillel say that all of it goes to the winepress. Rashi explains that Beit Hillel hold that all of it is Heaven's property, like second tithe, so it is not called \"your vineyard\" and nothing is left for the poor. Rashi explains that for Beit Shammai the poor eat these grapes in Jerusalem or redeem them and take up the money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -203058,7 +203058,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The storekeeper commits misuse",
             speaker: "Gemara, citing a mishnah",
-            text: "Which teaching follows Rabbi Yehuda about consecrated property? A mishnah: if he sent it with a competent person and remembered before he reached the storekeeper, the storekeeper commits misuse when he spends it. Rashi explains that the treasurer and the agent both remembered, so they acted intentionally, while the storekeeper acted in error. From this we see that consecrated property loses its consecration in error and not intentionally.",
+            text: "Which teaching follows Rabbi Yehuda about consecrated property? A mishnah: if he (the treasurer, as Rashi explains) sent consecrated property with a competent person as his agent, and remembered that it was consecrated before the agent reached the storekeeper, the storekeeper commits misuse when he spends it. Rashi explains that the treasurer and the agent both remembered, so they acted intentionally, while the storekeeper acted in error. From this we see that consecrated property loses its consecration in error and not intentionally.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -203285,7 +203285,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Fourth-year fruit given as a gift",
             speaker: "Gemara",
-            text: "Come and hear: one who redeems his fourth-year planting adds a fifth to it, whether it was from his own or was given to him as a gift. If this is Rabbi Meir's view, can he give it to him, when they learn \"holy\", \"holy\" from tithe? Rather, is it not Rabbi Yehuda's?",
+            text: "Come and hear: one who redeems his fourth-year planting adds a fifth to it, whether it was from his own or was given to him as a gift. If this is Rabbi Meir's view, can he give it to him, when they learn \"holy\", \"holy\" from tithe? Rashi explains that this Tanna must learn fourth-year fruit from tithe, since otherwise from where do we know its added fifth? So for Rabbi Meir it too would be Heaven's property, which cannot be given as a gift. Rather, is it not Rabbi Yehuda's?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240107,7 +240107,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "No objection for thirty days",
             speaker: "Rav Yosef bar Ami",
-            text: "It is really one explanation. \"On condition that my father wants\" means on condition that my father not object from now until thirty days.",
+            text: "It is really one explanation. \"On condition that my father wants\" means on condition that my father not object from now until thirty days. Rashi explains how this fits every clause: if thirty days passed and he did not object, she is betrothed. If the father died within them, no one is left to object. If the son died within them, the father can still object, so we teach him to.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240560,7 +240560,7 @@ const DAF_CONTENT = {
             id: "s03-step-06",
             type: "answer",
             label: "With a rival, he is afraid",
-            speaker: "Rav",
+            speaker: "Gemara, on behalf of Rav",
             text: "Rav could say to you: it is different there. Since there is another man with him, he is afraid. Rashi explains: afraid that the father may recognize that the other man betrothed her and not he.",
             sourceRefs: [
               {
@@ -240900,7 +240900,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Should she not certainly be stoned?",
             speaker: "Rav Asi",
-            text: "Where a man who comes to marry her may marry her, you said that we stone. Where a man who comes to marry her may not marry her, is it not logical that we stone? Rashi explains that the first is the father's case, and the second is a woman who said that she was betrothed and does not know to whom.",
+            text: "Where a man who comes to marry her may marry her, you said that we stone. Where a man who comes to marry her may not marry her, is it not logical that we stone? Rashi explains that the first is the father's case, and the second is a woman who said that she was betrothed and does not know to whom. In the father's case we do not hold her so firmly betrothed as to forbid her to the claimant, and still we stone. In her own case we were strict, held her as presumed betrothed and forbade her to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -247558,7 +247558,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Which clause is it about?",
             speaker: "Gemara",
-            text: "To what does this refer? If you say to the first clause, there is neither forcing nor asking there. Rashi explains that she does not need a bill of divorce from him, since the Mishnah teaches that she is permitted to his relatives.",
+            text: "To what does this refer? If you say to the first clause, there is neither forcing nor asking there. Rashi explains that she does not need a bill of divorce from him, since the Mishnah teaches that she is permitted to his relatives. If she needed one, she would be his divorced wife, and so forbidden to his brother.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -247883,7 +247883,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Rava's first source",
             speaker: "Rava, citing the Mishnah",
-            text: "Rava objected to Rav Nachman from the Mishnah: if a man says to a woman \"I betrothed you\" and she says \"You did not betroth me\", he is forbidden to her relatives and she is permitted to his. If there are witnesses, why is she permitted to his relatives? If there are no witnesses, why is he forbidden to her relatives? Is it not a case of one witness?",
+            text: "Rava objected to Rav Nachman from the Mishnah: if a man says to a woman \"I betrothed you\" and she says \"You did not betroth me\", he is forbidden to her relatives and she is permitted to his. If there are witnesses, why is she permitted to his relatives? If there are no witnesses, why is he forbidden to her relatives? Rashi explains that with no witnesses it is not a betrothal even according to his own words, so his admission would not forbid him. Is it not a case of one witness?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -259108,7 +259108,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Beloved and hated before God?",
             speaker: "Rav Pappa",
-            text: "Is there one who is hated before God and one who is beloved before God? Rashi explains: is the husband's love or hatred important before God, so as to change the law of inheritance because of it?",
+            text: "Is there one who is hated before God and one who is beloved before God? Rashi explains that the verse goes on to say that the husband may not give the firstborn's right to the son of the beloved wife. He asks: is the husband's love or hatred important before God, so as to change the law of inheritance because of it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -259307,7 +259307,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A widow and a High Priest",
             speaker: "Gemara",
-            text: "He places it in the case of a widow married to a High Priest, following Rabbi Simai.",
+            text: "He places it in the case of a widow married to a High Priest, following Rabbi Simai. Rashi explains that betrothal does take effect with her, because the Torah showed that her child is not a mamzer but profaned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -293715,7 +293715,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Rabbi Akiva follows his own view",
             speaker: "Gemara",
-            text: "Rabbi Akiva follows his own reasoning, for he says that there is a mamzer from those liable for a plain prohibition. A mamzer is a person whose birth disqualifies them from marrying into the community.",
+            text: "Rabbi Akiva follows his own reasoning, for he says that there is a mamzer from those liable for a plain prohibition. A mamzer is a person whose birth disqualifies them from marrying into the community. This is the problem with exempting the married widows: Rashi explains that for Rabbi Akiva the children of a union under a plain prohibition are mamzerim, and here the widow marries a stranger without chalitza.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -293862,7 +293862,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Betrothal and divorce",
             speaker: "Gemara",
-            text: "The answer is that they are not expert in the laws of betrothal and divorce.",
+            text: "The answer is that they are not expert in the laws of betrothal and divorce. Rashi explains the concern: a woman among their ancestors may have been betrothed to one man, been told that it was not a betrothal, and married another while possibly still a married woman.",
             sourceRefs: [
               {
                 sourceType: "gemara",

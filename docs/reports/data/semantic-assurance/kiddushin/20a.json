@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "20a",
- "candidateFingerprint": "7de96403d48cf6adb1fde8eae1d4249ce19f8bf9d0f174907155b74395a9acc2",
+ "candidateFingerprint": "cce2bc4f82f3f25ea233bd7592cccf8be4e0d86f151bc0caa0739d250aa79991",
  "layerFingerprints": {
-  "writeup": "f384f9b351a3fd0b303231f4c94767de690ef17bba75786a2cbf04cfb31be450",
+  "writeup": "2f576eb54263310ae0593c6eca58abbc7a0eb35c70a52b0fa79a8e5ea543210a",
   "rashiEn": "972725d42d57540326c56fdc31508559b46a9991f9675aa63a8c3223d9656c71",
   "rashiLink": "2941a4256701d7ad300660680806e2de65db97028a9a8e4d2266d0c4b9c73139",
-  "segmentEn": "69a2f1b3a156d147233db7cab4d3b2f71960e76be97e109334cb74ad043cd030",
+  "segmentEn": "07e5c6747152f881355ab97730bc70eb5e5e5d2eedf0d6cb238a852cc8d9b142",
   "layout": "da01738a62f9e0f2e35de157a18f4cea38b632b82344806287c0facdfba45846",
   "rashiHe": "f9eea5472f087a85150a2b574694127e9a8f66859f413549e5b12070e1bc336d"
  },
@@ -130,16 +130,128 @@
     "handback": "278a16e67c603e41aaa308ba8c21c696aea02f143eb5e67768b097a82d74eb1d"
    },
    "ledgerEntries": 377,
-   "ledgerClaims": 557,
+   "ledgerClaims": 557
+  },
+  {
+   "reviewId": "mc1-20a-c3",
+   "contextId": "ab39ab0f8f8f42f55",
+   "role": "discovery",
+   "candidateFingerprint": "c93bb9ce94ca69f96228929bf5a863f7cc160d14fba4256ef1d3b3f8d348a052",
+   "reviewerModel": "opus",
+   "agentId": "ab39ab0f8f8f42f55",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "44efe4c2bc8b9b24b9b6c69fe72952b8fef75f48a16c18f09aaf6bf7e72bbe5f",
+    "handback": "b94a9ee03bf977726c2f97a95d948a2ad05088a240eb6cbba45e9f0dcc1ab23e",
+    "key": "11072c76f465d7a900f9b994388b7d1018b8ee6a407cc5d2074172f8c65d5a98"
+   }
+  },
+  {
+   "reviewId": "mc1-20a-c4",
+   "contextId": "a39349e8b02095a53",
+   "role": "discovery",
+   "candidateFingerprint": "c93bb9ce94ca69f96228929bf5a863f7cc160d14fba4256ef1d3b3f8d348a052",
+   "reviewerModel": "sonnet",
+   "agentId": "a39349e8b02095a53",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "683b04128027868b367e056a39c51dc3d3ce758f80a5033cd41bba53575f865c",
+    "handback": "5462c039fe20c4e6a624dde2ad796d93f397770ca807ba6a8662bdc0c6352fc0",
+    "key": "8b30799b4ba49c18af19203b8b320dcae496275537fd3301b8b7ad08f279a038"
+   }
+  },
+  {
+   "reviewId": "mc1-20a-c5",
+   "contextId": "a670a5b68c5c30cb5",
+   "role": "confirmation",
+   "candidateFingerprint": "cce2bc4f82f3f25ea233bd7592cccf8be4e0d86f151bc0caa0739d250aa79991",
+   "reviewerModel": "opus",
+   "agentId": "a670a5b68c5c30cb5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "0371d49ebe49ed46952ce129866c9caabc370ea6c0e6db954502e46cf7f692fe",
+    "handback": "bcfbdc9a7f1c054e438b8c9d1359de6b82b2b0f77808a4fd66bdd4e387e1845d",
+    "key": "2a365bdc569ef852018bab39d79a45f05ce58e6cad79e630b0c08fd8ac649061"
+   }
+  },
+  {
+   "reviewId": "mc1-20a-c6",
+   "contextId": "a09ad970b5d10b9e0",
+   "role": "confirmation",
+   "candidateFingerprint": "cce2bc4f82f3f25ea233bd7592cccf8be4e0d86f151bc0caa0739d250aa79991",
+   "reviewerModel": "sonnet",
+   "agentId": "a09ad970b5d10b9e0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "87fd4cfcc5b0cb1dea43e60f1fb4f3ef96678eac0e26468c730cedffc45f6570",
+    "handback": "81376268bdb6d3ef195aeee919c5ee2ff31d6848e8badce47c0a328003d9576e",
+    "key": "8225fdc8cfb1e67b5ab76cc9b21c1edb01657a460e360c817ec7a3f38c5d85f0"
+   }
+  },
+  {
+   "reviewId": "mc1-20a-l3",
+   "contextId": "a620a67378ff05294",
+   "role": "ledger",
+   "candidateFingerprint": "cce2bc4f82f3f25ea233bd7592cccf8be4e0d86f151bc0caa0739d250aa79991",
+   "reviewerModel": "opus",
+   "agentId": "a620a67378ff05294",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "caa8faa54cd64d4c13b215bf1c6c0f629985e9af31f130684981140ab9ce2ef3",
+    "handback": "24d9f4c5dbea51f79c8cd3bb9f12bb34cb95d1b6eaab5db26a56006f1548f1a0"
+   },
+   "ledgerEntries": 377,
+   "ledgerClaims": 558,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7e51f2d2abd4f338060d9d33ccaf3ce0bcd8c800c6ce0904c5fb80c2698295d1",
- "independentRulingsSha256": "5de23bfc350be397564270f5b9e2eaea2aa8d89164e691cdf7ba15759a490197",
+ "adjudicationSha256": "f04f6b656e15376e69ef4cb73dc38ac9744a572c1bdb894f0c55112b517e5697",
+ "independentRulingsSha256": "40790be7642ceca026147a5f002be4786590ce5f3dc7a32840542bbcaa37c0a3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 2
  },
  "ownerFlaggedFindings": [
   "mc1-20a-d1 F13",
@@ -156,10 +268,8 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "Adjudicator mc1-20a-i3 ruled only on reviewer S3 findings of an earlier version, in one session that did the same for four other pages."
+ ]
 }

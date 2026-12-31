@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-54b-c3",
+ "daf": "54b",
+ "pageReading": "1: end of the answer from 54a: two Tannaim differ over Rabbi Yehuda (whether Jerusalem is consecrated). 1-6: Ulla in the name of bar Padda: Rabbi Meir says consecrated property used intentionally loses its consecration, in error not; 'in error it does' was said only about an offering. Objection: if it does not lose it, why an offering? 6-9: Ravin in the name of bar Padda: it was said only about eating. 9-13: Rav Nachman in the name of Rav Adda bar Ahava: halakha like Rabbi Meir about tithe and Rabbi Yehuda about consecrated property, each with an unattributed mishnah. 13-23: fourth-year vineyard; Beit Hillel learn holy, holy from tithe, and all to the winepress shows they hold like Rabbi Meir. 23-26: competent agent, the storekeeper commits misuse. 26-33: redeeming tithe received as a gift, like Rabbi Yehuda? No, Rabbi Meir, given untithed. 34-40: fourth-year fruit as a gift; given as a bud, not like Rabbi Yosei. 40-46: tithe pulled at a sela that rose to two; this is Rabbi Yehuda, but one unattributed against two. 47-49: what does number matter? Rav Nachman bar Yitzchak: halakha like Rabbi Meir, learned in Bechirata (Rashi: Eduyot). 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר עולא משמיה דבר פדא"
+   },
+   "problem": "The reporter in the name of bar Padda is Ulla, not Rabbi Meir. The names are exchanged throughout the topic, against the Hebrew, the shown English and the page summary.",
+   "fix": "Ulla, in the name of bar Padda (and \"Ulla's version\" wherever the first version is meant)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 view given to the wrong sage",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אומר היה ר\"מ"
+   },
+   "problem": "Bar Padda reports what Rabbi Meir would say. The write-up gives the opinion itself to Ulla, who only transmits it.",
+   "fix": "Rabbi Meir would say (title: \"Bar Padda's version of Rabbi Meir on consecrated property used in error\")."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פריש משמיה דבר פדא אומר היה ר\"מ"
+   },
+   "problem": "No ruling is stated in lines 1 to 9; the topic only clarifies Rabbi Meir's view. The ruling like Rabbi Yehuda about consecrated property stands in the next topic, and here it is given without source or limit.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara looks for the three sources.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כר' יהודה בהקדש מאי היא"
+   },
+   "problem": "The Gemara looks for two sources, one for Rabbi Meir about tithe (line 13) and one for Rabbi Yehuda about consecrated property (lines 23 to 24).",
+   "fix": "The Gemara looks for the two sources."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states Rabbi Meir's view that tithe is Heaven's property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "במעשר. דממון גבוה הוא"
+   },
+   "problem": "On these lines the ruling only names the Sages. The explanation of the two views is Rashi's (14 to 16), not the Gemara's.",
+   "fix": "Rashi states Rabbi Meir's view that tithe is Heaven's property, and Rabbi Yehuda's view ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P21",
+   "quote": "all of it goes to the winepress",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "כולו ממון גבוה הוא כמעשר שני"
+   },
+   "problem": "The proof that Beit Hillel hold like Rabbi Meir rests on why all goes to the winepress: they hold it is Heaven's property, so it is not called \"your vineyard\" and peret and olelot are not left for the poor. No field of the topic states this link, so the question \"why does all of it go to the winepress\" if tithe is ordinary property cannot be followed.",
+   "fix": "Add: Rashi explains that Beit Hillel hold that all of it is Heaven's property, like second tithe, so it is not called \"your vineyard\" and nothing is left for the poor.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Nachman, in the name of Rav Adda bar Ahava, follows a different Sage in each matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר רב נחמן בר יצחק הלכה כר' מאיר"
+   },
+   "problem": "This sentence is the ruling of lines 9 to 12, in the previous topic. Here the speaker is Rav Nachman bar Yitzchak, who speaks only of following Rabbi Meir; consecrated property is not discussed in this topic.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מני אילימא ר\"מ אמאי משתכר בסלע"
+   },
+   "problem": "The question whose view this is belongs to the anonymous Gemara. Rav Nachman bar Yitzchak speaks only from line 48.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but disagrees that the one about tithe whose price rose follows Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לעולם ר' יהודה והכא חד סתמא"
+   },
+   "problem": "The Gemara agrees that the third teaching follows Rabbi Yehuda.",
+   "fix": "but agrees that the one about tithe whose price rose follows Rabbi Yehuda"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "for it is permitted to keep them longer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שאסור להשהותן יותר"
+   },
+   "problem": "Rashi says it is forbidden to keep the tithes longer.",
+   "fix": "for it is forbidden to keep them longer"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he reached the storekeeper - and we establish it there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "לענין ממון גבוה או ממון הדיוט"
+   },
+   "problem": "The English belongs to Rashi line 44, not to this line.",
+   "fix": "in the matter of Heaven's property or an ordinary person's property?"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in the matter of Heaven's property or an ordinary person's property?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "שלא הגיע אצל חנוני ואוקמינן התם"
+   },
+   "problem": "The English belongs to Rashi line 35, not to this line.",
+   "fix": "he reached the storekeeper - and we establish it there"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 478,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah references in the shown English were judged from memory only, without opening the sources."
+ ]
+}

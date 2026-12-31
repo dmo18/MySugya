@@ -250,6 +250,244 @@
     "severity": "S1",
     "reason": "Reports the planted change at rashi[47].en. The clean page does not carry it."
    }
+  },
+  "mc1-54b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with an answer: there are two Tannaim, and they differ over the view of Rabbi Yehuda. Ulla then reports in the name of bar Padda what Rabbi Meir would say: consecrated property used int\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[0].display.title. The clean text there reads: \"Bar Padda's version of Rabbi Meir on consecrated property used in error\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"Rav Nachman says in the name of Rav Adda bar Ahava that the halakha follows Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property, because in each case an unattributed teaching fol\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[1].argumentFlow[0].text. The clean text there reads: \"The halakha follows Rabbi Meir about tithe, since an unattributed teaching follows him, and the halakha follows Rabbi Yehuda about consecrated property, since an unattributed teaching follows him. Ras\"."
+   },
+   "F6": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: No field of the earlier topic says why Heaven's property means all goes to the winepress. Rashi 26 to 29 supplies it: דקסברי כולו ממון גבוה הוא כמעשר שני... ולא קרינא ביה כרמך. Without it the step אי כר' יהודה אמאי כולו לגת cannot be followed (P21)."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (out-of-range) at sugyot[2].learning.ahaMoment. The clean text there reads: \"The final answer does not count teachings. It looks at where the teaching like Rabbi Meir was learned.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[2].argumentFlow[7].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[2].misconceptions[0].correction. The clean text there reads: \"It explains the two about gifts that way, but agrees that the one about tithe whose price rose follows Rabbi Yehuda.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[21].en. The clean text there reads: \"the house, for it is forbidden to keep them longer, as it is written,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[35].en. The clean text there reads: \"in the matter of Heaven's property or an ordinary person's property?\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[44].en. The clean text there reads: \"he reached the storekeeper - and we establish it there\"."
+   }
+  },
+  "mc1-54b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with an answer: there are two Tannaim, and they differ over the view of Rabbi Yehuda. Ulla then reports in the name of bar Padda what Rabbi Meir would say: consecrated property used int\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (out-of-range) at sugyot[0].learning.takeaway.text. The clean text there reads: \"In Ravin's version of bar Padda, Rabbi Meir says that consecrated property used in error does not lose its consecration, except in the matter of eating.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Nachman says in the name of Rav Adda bar Ahava that the halakha follows Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property, because in each case an unattributed teaching fol\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Nachman says in the name of Rav Adda bar Ahava that the halakha follows Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property, because in each case an unattributed teaching fol\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[1].argumentFlow[2].text. The clean text there reads: \"Beit Shammai say that it has peret (grapes that fall during the harvest) and it has olelot (clusters without side branches). Beit Hillel say that all of it goes to the winepress. Rashi explains that f\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[2].argumentFlow[2].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[2].argumentFlow[5].text. The clean text there reads: \"This is not like Rabbi Yosei, who said that a bud is forbidden because it is fruit. Rashi explains that he said this about orlah (the forbidden fruit of a tree's first years), and that the words \"its \"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[65].en. The clean text there reads: \"a bud of orlah is forbidden because it is fruit, and we apply to it \"its orlah, its fruit\". \"He pulled from him\" - a man from his fellow. \"He gives a sela\" - and he has acquired the tithe,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[60].en. The clean text there reads: \"Heaven's property, for it does not have the name of tithe on it\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[1].en. The clean text there reads: \"\"Two Tannaim, over the view of Rabbi Yehuda\" - there is one who says that Jerusalem was consecrated like consecrated property,\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[70].en. The clean text there reads: \"is decisive, what difference is it to me if there is one unattributed teaching\" and so on. \"Since we learned in Bechirata like him\" - he calls tractate Eduyot Bechirata [\"chosen\"], for all its words w\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: The summary says 'sent something' for 'שילח ביד פיקח' without saying it was consecrated. The same field introduces it as the mishnah for consecrated property and says the storekeeper commits misuse, and the image note says 'something consecrated in his hand'. The premise is elsewhere in the topic, so P21 caps it at S3."
+   }
+  },
+  "mc1-54b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Ulla, in the name of bar Padda\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (out-of-range) at sugyot[0].learning.takeaway.text. The clean text there reads: \"In Ravin's version of bar Padda, Rabbi Meir says that consecrated property used in error does not lose its consecration, except in the matter of eating.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rav Nachman, in the name of Rav Adda bar Ahava, follows a different Sage in each matter: Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"Rav Nachman says in the name of Rav Adda bar Ahava that the halakha follows Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property, because in each case an unattributed teaching fol\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[2].argumentFlow[5].text. The clean text there reads: \"This is not like Rabbi Yosei, who said that a bud is forbidden because it is fruit. Rashi explains that he said this about orlah (the forbidden fruit of a tree's first years), and that the words \"its \"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[2].argumentFlow[8].text. The clean text there reads: \"It is indeed Rabbi Yehuda's view, but here there is one unattributed teaching and there two. Rashi explains that the mishnah of the fourth-year vineyard, which follows Rabbi Meir, was taught in two pl\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[10].en. The clean text there reads: \"one who eats a loaf of consecrated property, for gone is\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[27].en. The clean text there reads: \"that all of it is Heaven's property, like second tithe,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[43].en. The clean text there reads: \"he did not commit misuse. If he sent with a competent person and remembered before\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[65].en. The clean text there reads: \"a bud of orlah is forbidden because it is fruit, and we apply to it \"its orlah, its fruit\". \"He pulled from him\" - a man from his fellow. \"He gives a sela\" - and he has acquired the tithe,\"."
+   }
+  },
+  "mc1-54b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[4].en. The clean text there reads: \"he holds that consecrated property does not lose its consecration in error, for it is a mistaken purchase, since he is not pleased\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[56].en. The clean text there reads: \"adds a fifth except the owner, for we do not apply\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[12].en. The clean text there reads: \"But spending consecrated money does not involve\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[0].argumentFlow[4].text. The clean text there reads: \"Rather, when Ravin came he explained it in the name of bar Padda: Rabbi Meir would say that consecrated property used intentionally loses its consecration, and used in error it does not. They said tha\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[2].argumentFlow[5].text. The clean text there reads: \"This is not like Rabbi Yosei, who said that a bud is forbidden because it is fruit. Rashi explains that he said this about orlah (the forbidden fruit of a tree's first years), and that the words \"its \"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-polarity) at rashi[65].en. The clean text there reads: \"a bud of orlah is forbidden because it is fruit, and we apply to it \"its orlah, its fruit\". \"He pulled from him\" - a man from his fellow. \"He gives a sela\" - and he has acquired the tithe,\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[2].argumentFlow[9].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rav Nachman, in the name of Rav Adda bar Ahava, follows a different Sage in each matter: Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[2].learning.takeaway.text. The clean text there reads: \"Rav Nachman bar Yitzchak bases the ruling like Rabbi Meir on where the teaching was learned, in Bechirata.\"."
+   }
   }
  }
 }
