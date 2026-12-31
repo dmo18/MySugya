@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-52b-c3",
+ "daf": "52b",
+ "pageReading": "1-3: objection from our Mishnah as Rav reads it (property stolen from her, not betrothed); answer: had arranged or had not. 3-8: snatched coins, Rava: no one is concerned for R. Shimon's view that the owner gave up. 8-12: sharecropper's handful of onions, Rava: who gave it up to you; a bundle is different. 12-27: brewer's dregs, Rava: 'go to the better ones' only for terumah; the baraita; here it was embarrassment. 28-34 Mishnah: portion of offerings; second tithe and consecrated property, R. Meir and R. Yehuda. 34-41: does it fit R. Yosei HaGelili; alive, not after slaughter; table of the Most High; support from 'his portion'. 41-50: R. Yehuda, Sumakhos, R. Yosei's three ways. 50-53: baraita, R. Yehuda betrothed, R. Yosei not; R. Yochanan: one verse. 53-54: R. Yochanan's next statement cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לקמיה דרבא אמר לית דחש להא דר' שמעון"
+   },
+   "problem": "The two names are exchanged through the whole topic. The man and the sharecropper came before Rava, and Rava said that no one is concerned for the view of Rabbi Shimon, that in an ordinary robbery the owner has given up. The page summary and the step's own source notes have it right.",
+   "fix": "Exchange the names: Rava is the judge in both cases, and Rabbi Shimon holds that the owner has given up."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "במעשר שני בין שוגג בין מזיד לא קידש דברי רבי מאיר"
+   },
+   "problem": "The Mishnah has two disputes of Rabbi Meir and Rabbi Yehuda: second tithe and consecrated property. The portion of offerings has no dispute in it.",
+   "fix": "two disputes"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda's three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר בשוגג קידש במזיד לא קידש"
+   },
+   "problem": "Rabbi Yehuda gives two rulings, on second tithe and on consecrated property, and the field lists only these two.",
+   "fix": "Rabbi Yehuda's two rulings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "For consecrated property, Rabbi Meir and Rabbi Yehuda hold opposite views of the man who knew and the man who did not know.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ובהקדש במזיד קידש ובשוגג לא קידש"
+   },
+   "problem": "This sentence belongs to the Mishnah topic (lines 32 to 34). Lines 34 to 41 do not discuss consecrated property or knowing and unknowing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it is about being exempt to bring an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "Rashi says that it is about being obligated to bring an offering for an oath.",
+   "fix": "it is about being obligated to bring an offering for an oath"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei HaGelili, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "נימא מתניתין דלא כרבי יוסי הגלילי"
+   },
+   "problem": "The suggestion that our Mishnah does not follow Rabbi Yosei HaGelili is made by the Gemara, not by him.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The second Mishnah gives two views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תניא ר' יהודה אומר מקודשת ר' יוסי אומר אינה מקודשת"
+   },
+   "problem": "The two views are taught in a baraita ('it is taught'), as the other fields of the topic say. There is no second Mishnah.",
+   "fix": "The second baraita gives two views"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ר' יהודה אומר מקודשת ר' יוסי אומר אינה מקודשת"
+   },
+   "problem": "No halacha is stated on these lines. The topic's own resolution says that the dispute is not decided and the next statement is cut off.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "etc. - for Rabbi Meir holds that tithe is the property of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ודאי הכי קאמר ליה אם מצאת עוד"
+   },
+   "problem": "This is the English of Rashi line 40. Line 35 says what the owner's words mean when no better produce is found.",
+   "fix": "surely this is what he is saying to him: If you had found more"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "surely this is what he is saying to him: If you had found more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דקסבר ר' מאיר מעשר ממון"
+   },
+   "problem": "This is the English of Rashi line 35. Line 40 gives Rabbi Meir's reason, that tithe is the property of Heaven.",
+   "fix": "etc. - for Rabbi Meir holds that tithe is the property of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "to be exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "Rashi says that one is obligated to bring an offering for an oath about them, not exempt.",
+   "fix": "to be obligated for them to an offering for an oath, even though"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "one does swear about consecrated things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דאין נשבעין על ההקדשות"
+   },
+   "problem": "Rashi says that one does not swear about consecrated things. The negative is lost.",
+   "fix": "one does not swear about consecrated things, and one who swears"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 624,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Cross references to other tractates (Kelim 26:8, Bava Kamma 114a, Bava Metzia 42b, Sotah 44a, Tosefta Terumot 1:5) against those pages"
+ ]
+}

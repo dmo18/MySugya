@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "52b",
- "candidateFingerprint": "df1abfe618c768636f4942422bc439316f1920d1e30049414716da901d6b398b",
+ "candidateFingerprint": "0a9b18fdec1e86e0a0d9a741d3e46a422afce0274bfdd58d245a79a071716908",
  "layerFingerprints": {
-  "writeup": "ef41233d2a96c452fa29cd9f76596ba220caf78abc72e937f14cd09920e504a7",
+  "writeup": "18d7a06e98273da2414b7ad49f1c1b7962fee47ee1475b284318624dcd7e7e8e",
   "rashiEn": "d117965ed9a5b332813e1b58ed07ecbe183afd65b3551f1975a4b4bf4031e7fd",
   "rashiLink": "67f340280da290779df1d3124f177d917e9903d43e755aa94b5024ec83a4493a",
   "segmentEn": "3d86e9a22e08f7bd1d221c78dc598044e7e5a100aef7519d01c39a94b343591c",
@@ -123,12 +123,80 @@
     "handback": "8e006e31d8cc7283e03e7c2106e0d2e5f18968cd585bc0eb116bf6648e64debc"
    },
    "ledgerEntries": 343,
-   "ledgerClaims": 578,
+   "ledgerClaims": 578
+  },
+  {
+   "reviewId": "mc1-52b-c3",
+   "contextId": "a1beb02f610c21210",
+   "role": "confirmation",
+   "candidateFingerprint": "0a9b18fdec1e86e0a0d9a741d3e46a422afce0274bfdd58d245a79a071716908",
+   "reviewerModel": "opus",
+   "agentId": "a1beb02f610c21210",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8354024a42ff26397cbab528482924706c567265fe9b4b939529c0f6ad767802",
+    "handback": "aba918ed2f0eebd9b260ec74cdfb1d26b77d686af317d44163ffc0d1673dc472",
+    "key": "3d4a3c8c956e42b899bc76853d615cccf377022099d80b1de871aeaa0dbdaaf5"
+   }
+  },
+  {
+   "reviewId": "mc1-52b-c4",
+   "contextId": "aa81c5deab34412d7",
+   "role": "confirmation",
+   "candidateFingerprint": "0a9b18fdec1e86e0a0d9a741d3e46a422afce0274bfdd58d245a79a071716908",
+   "reviewerModel": "sonnet",
+   "agentId": "aa81c5deab34412d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "a3c58cf8f2d3d025c45247625ac09ede56a68794a30b4c23f3e4ace45607f7aa",
+    "handback": "216d8b8b99be22eb20010eaceefa7e884dad3f3daa0c33cf57d776ad9ca03da1",
+    "key": "121a8d186a26c8de6ea4e0bfef5c489f9f01cc49b650f2ccca0feea8e8a4d82e"
+   }
+  },
+  {
+   "reviewId": "mc1-52b-l2",
+   "contextId": "afe1801d9a6761b83",
+   "role": "ledger",
+   "candidateFingerprint": "0a9b18fdec1e86e0a0d9a741d3e46a422afce0274bfdd58d245a79a071716908",
+   "reviewerModel": "sonnet",
+   "agentId": "afe1801d9a6761b83",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "8139e8d0805259a8ba5d4bd5c9ad7e3dfda3c133d04a660dc10fd9bfd93a0224",
+    "handback": "13c3bc753cf9343b8a44a4e9942173cda88d6254c95ee7b173bacd33c8ac2a77"
+   },
+   "ledgerEntries": 343,
+   "ledgerClaims": 537,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "af93e8f689f9589a66ffe43f395200ddb726122bbecd5b1acbd78f228f1562b3",
- "independentRulingsSha256": "9011dfaefbe96522ad0149eacb3cc5cf653f6de66788aefd44a9a1eb2924a45f",
+ "adjudicationSha256": "ceefcc5f582baa3cc393bfe32eeb04f1d4cd9a1b217b2d83fb03eec480334b54",
+ "independentRulingsSha256": "64a777ad73e97de9a27aeec91eea2427cc29222d3a197732307e46f1fa19e9df",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -141,5 +209,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the opening objection attacks, what follows from Rava's words in each story, the meaning of \"Go to the better ones\" and why it does not help the brewer, Rashi's reasons about the share of the priests, and the point of Rabbi Yosei's words."
+ ]
 }
