@@ -33268,14 +33268,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The bench that broke",
-          whats: "The Gemara finishes with the bundle. If the fire would not have gone without him, it is obvious. If it would have gone without him, what did he do? Rav Pappa then brings a baraita: five people sat on one bench and did not break it, and another came, sat on it and broke it. The last one must pay, and Rav Pappa said: such as Pappa bar Abba. The Gemara asks the same question here, and then how the baraita can be explained at all. First it suggests that without him it would have broken in two hours, and now it broke in one. But he can say to them that without them it would not have broken from him alone! So it is a case where it broke as he leaned on them. That is obvious? One might have thought that his force is not like his body. The baraita teaches that it is.",
+          whats: "The Gemara finishes with one who adds a bundle to another person's fire. If the fire would not have gone without him, it is obvious. If it would have gone without him, what did he do? Rav Pappa then brings a baraita: five people sat on one bench and did not break it, and another came, sat on it and broke it. The last one must pay, and Rav Pappa said: such as Pappa bar Abba. The Gemara asks the same question here, and then how the baraita can be explained at all. First it suggests that without him it would have broken in two hours, and now it broke in one. But he can say to them that without them it would not have broken from him alone! So it is a case where it broke as he leaned on them, and Rashi explains that they could not stand up. That is obvious? One might have thought that his force is not like his body. The baraita teaches that it is.",
           hint: "Five people are sitting on a bench, a sixth joins them, and it breaks. Who pays?"
         },
         learning: {
           learnerQuestion: "Why must the last person pay for the bench?",
           coreTension: "If the bench broke only because of him it is obvious that he pays, and if it would have broken anyway, he seems to have done nothing.",
           coreMove: "The Gemara moves from the time at which it broke to the way in which he broke it: with his force and not with his body.",
-          resolution: "He leaned on the others and the bench broke. He pays, because his force is like his body.",
+          resolution: "He leaned on the others and the bench broke. He pays, because his force is like his body. As for Rav Pappa's objection, Rashi explains that the bench cannot be taught together with the pit as a case of \"I prepared part of its damage\". The first five did not begin to break it, so what the last one did is not part of the damage but all of it.",
           takeaway: {
             type: "legal_principle",
             text: "A person's force is like his body. Wherever he must pay if his body broke something, he must also pay if his force broke it."
@@ -33319,7 +33319,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The bundle",
             speaker: "Gemara (continued from 10a)",
-            text: "If it would not have gone without him, it is obvious. And if it would go even without him, what did he do?",
+            text: "This is about one who added a bundle to another person's fire. If the fire would not have gone without him, it is obvious that he is liable. Rashi explains that the first one did not help at all, since a fire that is left alone goes on dimming. And if it would go even without him, what did he do?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33340,7 +33340,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Five on a bench",
             speaker: "Rav Pappa",
-            text: "It was taught: five sat on one bench and did not break it, and one came, sat on it and broke it. The last one must pay. And Rav Pappa said: such as Pappa bar Abba.",
+            text: "Rav Pappa objects that there is another case of a last one who must pay. It was taught: five sat on one bench and did not break it, and one came, sat on it and broke it. The last one must pay. And Rav Pappa said: such as Pappa bar Abba. Rashi explains that Pappa bar Abba was fat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33367,7 +33367,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is the case?",
             speaker: "Gemara",
-            text: "If it would not have broken without him, it is obvious. If it would have broken even without him, what did he do? In the end, how is the baraita explained?",
+            text: "If it would not have broken without him, it is obvious. Rashi explains that the first five did not break anything as long as he did not come. If it would have broken even without him, what did he do? In the end, how is the baraita explained?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33394,7 +33394,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "One hour, not two",
             speaker: "Gemara",
-            text: "Without him it would have broken in two hours, and now it broke in one hour. They say to him: \"If not for you, we would have sat a little more and stood up.\"",
+            text: "Without him it would have broken in two hours, and now it broke in one hour. The five say to him: \"If not for you, we would have sat a little more and stood up.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33421,7 +33421,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "If not for you",
             speaker: "Gemara",
-            text: "Let him say to them: \"If not for you, it would not have broken from me alone!\"",
+            text: "Let the last one say to the five: \"If not for you, it would not have broken from me alone!\" Rashi explains his argument: when I sat down you should have stood up, and since you did not, you broke it as I did.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33442,7 +33442,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He leaned on them",
             speaker: "Gemara",
-            text: "It is needed for a case where it broke as he leaned on them. It is obvious! You might have thought that his force is not like his body. It teaches us that his force is like his body: wherever his body broke it, his force broke it too.",
+            text: "It is needed for a case where it broke as he leaned on them. Rashi explains that without him it would not have broken at all, and that he did not sit but leaned on the five, and they could not stand up. So he can no longer say that they should have stood up. It is obvious! You might have thought that his force is not like his body. It teaches us that his force is like his body: wherever his body broke it, his force broke it too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33549,21 +33549,21 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Ten people with ten sticks",
-          whats: "The Gemara asks again whether there is nothing else. A baraita speaks of ten people who hit someone with ten sticks, whether all at once or one after the other, and he died. All of them are free. Rabbi Yehudah ben Beteira says that if it was one after the other, the last one is liable, because he brought his death closer. The Gemara answers that the rule about part of the damage does not speak of killing. Or it does not speak of a dispute. But the pit was explained as not like Rabbi! It may be explained as not like Rabbi but like the Rabbis. It is not explained as like Rabbi Yehudah ben Beteira and not like the Rabbis.",
+          whats: "The Gemara asks again whether there is nothing else. A baraita speaks of ten people who hit someone with ten sticks, whether all at once or one after the other, and he died. All of them are free. Rabbi Yehudah ben Beteira says that if it was one after the other, the last one is liable, because he brought his death closer. The Gemara answers that the rule about part of the damage does not speak of liability for killing a person. Or it does not speak of a dispute. But the case of the pit was explained as not like Rabbi! It may be explained as not like Rabbi but like the Rabbis. It is not explained as like Rabbi Yehudah ben Beteira and not like the Rabbis.",
           hint: "When many people together cause a death, is the last one more responsible than the others?"
         },
         learning: {
           learnerQuestion: "Why is the case of the ten sticks not brought as an example of the Mishnah's rule?",
           coreTension: "Here too many did part and only the last one is liable, at least for Rabbi Yehudah ben Beteira.",
-          coreMove: "The Gemara explains what kind of case the rule can be about: not killing, and not the view of one against the many.",
-          resolution: "The rule about part of the damage does not speak of killing. And one does not explain it by a single view against the Rabbis.",
+          coreMove: "The Gemara explains what kind of case the rule can be about: not liability for killing a person, and not the view of one against the many.",
+          resolution: "The rule about part of the damage does not speak of liability for killing a person. Or, in another answer, it is not explained by a single view against the Rabbis.",
           takeaway: {
             type: "logical_principle",
             text: "The case may follow the Rabbis against Rabbi. But it is not explained by the view of Rabbi Yehudah ben Beteira against the Rabbis."
           },
           ahaMoment: "The pit is also in dispute, but there the baraita follows the Rabbis. Rashi explains that the law is like the many.",
           learningBlocker: "The view that all ten are free is not the only one. Rabbi Yehudah ben Beteira makes the last one liable if they hit one after the other.",
-          memoryAnchor: "Follow the many, even in a dispute."
+          memoryAnchor: "Explain the rule by the view of the many, not by the one who disagrees with them."
         },
         lines: [
           { id: "bavakamma-010b-l17", kind: "gemara", he: "וְתוּ לֵיכָּא? וְהָא אִיכָּא הָא דְּתַנְיָא: הִכּוּהוּ\nעֲשָׂרָה בְּנֵי אָדָם בְּעֶשֶׂר מַקְלוֹת, בֵּין בְּבַת\nאַחַת בֵּין בָּזֶה אַחַר זֶה, וָמֵת – כּוּלָּן פְּטוּרִין. רַבִּי\nיְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: בְּזֶה אַחַר זֶה – הָאַחֲרוֹן\nחַיָּיב, מִפְּנֵי שֶׁקֵּירַב אֶת מִיתָתוֹ!",
@@ -33582,7 +33582,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Ten sticks",
             speaker: "Gemara, quoting a baraita",
-            text: "Is there nothing else? There is what was taught: if ten people hit him with ten sticks, whether at once or one after the other, and he died, all of them are free. Rabbi Yehudah ben Beteira says: one after the other, the last one is liable, because he brought his death closer.",
+            text: "Is there nothing else? There is what was taught: if ten people hit him with ten sticks, whether at once or one after the other, and he died, all of them are free. Rashi explains that it is not known by whom he was killed. Rabbi Yehudah ben Beteira says: one after the other, the last one is liable, because he brought his death closer. Rashi explains that this is like \"I prepared part of its damage\", as with the pit, where the first one damaged and the last one killed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33609,7 +33609,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Not about killing",
             speaker: "Gemara",
-            text: "It does not speak of killing.",
+            text: "It does not speak of killing. The Mishnah's rule is about \"payments of its damage\", and not about who is liable for killing a person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33630,7 +33630,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Not about a dispute",
             speaker: "Gemara",
-            text: "If you want, say that it does not speak of a dispute. But we explained it as not like Rabbi! Not like Rabbi and like the Rabbis, we explain it. Like Rabbi Yehudah ben Beteira and not like the Rabbis, we do not explain it.",
+            text: "If you want, say that the rule does not speak of a dispute. But we explained the case of the pit as not like Rabbi, so it does speak of a dispute! The answer: not like Rabbi and like the Rabbis, we explain it, and Rashi adds that the law is like the many. Like Rabbi Yehudah ben Beteira and not like the Rabbis, we do not explain it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33735,7 +33735,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The carcass stays with its owner",
-          whats: "The Mishnah does not say \"I must pay its damage\" but \"payments of its damage\". This teaches what the Rabbis taught: the owners deal with the carcass. From where do we know this? Rabbi Ami learns it from \"One who strikes the life of an animal shall pay for it\": read it as \"shall complete it\". Rav Kahana learns it from the verse about a torn animal: he pays up to the torn animal, but does not pay for the torn animal itself. Chizkiyah learns it from \"and the dead one shall be his\", which means the one who was harmed, and the school of Chizkiyah taught the same. Abaye explains why it cannot mean the one who did damage: then the verse could have said \"an ox for the ox\" and stopped. The Gemara shows that all three verses are needed, for each case has something that the others do not have.",
+          whats: "The Mishnah does not say \"I must pay its damage\" but \"payments of its damage\". This teaches what the Rabbis taught: the owners deal with the carcass. From where do we know this? Rabbi Ami learns it from \"One who strikes the life of an animal shall pay for it\": read it as \"shall complete it\". Rav Kahana learns it from the verse about an animal that was torn while a paid guard was careless: the guard pays up to the torn animal, but does not pay for the torn animal itself. Chizkiyah learns it from \"and the dead one shall be his\", which means the one who was harmed, and the school of Chizkiyah taught the same. Abaye explains why it cannot mean the one who did damage: then the verse could have said \"an ox for the ox\" and stopped. The Gemara shows that all three verses are needed, for each case has something that the others do not have.",
           hint: "If someone kills your animal, who must take care of selling the carcass?"
         },
         learning: {
@@ -33795,7 +33795,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "\"Payments of its damage\"",
             speaker: "Gemara",
-            text: "It does not say \"I must pay its damage\", but \"payments of its damage\". We learned here what the Rabbis taught: \"payments of damage\" teaches that the owners deal with the carcass.",
+            text: "It does not say \"I must pay its damage\", but \"payments of its damage\". We learned here what the Rabbis taught: \"payments of damage\" teaches that the owners deal with the carcass. Rashi explains that \"its damage\" would mean paying a complete live ox and taking the carcass. \"Payments\" means completing: the one who was harmed takes the carcass, and the one who did damage adds the value that was lost.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33816,7 +33816,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Complete it",
             speaker: "Rabbi Ami",
-            text: "\"One who strikes the life of an animal shall pay for it.\" Do not read \"shall pay for it\" but \"shall complete it\".",
+            text: "\"One who strikes the life of an animal shall pay for it.\" Do not read \"shall pay for it\" but \"shall complete it\". Rashi explains that he pays the rest, beyond the value of the carcass.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33837,7 +33837,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Up to the torn animal",
             speaker: "Rav Kahana",
-            text: "\"If it is torn, he shall bring it as witness. He shall not pay for the torn animal.\" Up to the torn animal he pays. For the torn animal itself he does not pay.",
+            text: "\"If it is torn, he shall bring it as witness. He shall not pay for the torn animal.\" Rashi explains that the verse is about a paid guard, and an ox was torn through his carelessness. Rav Kahana reads the word for \"witness\" (ed) as \"up to\" (ad): up to the torn animal he pays. For the torn animal itself he does not pay. Rashi explains that he pays all the damage up to the value of the carcass, and the one who was harmed deals with selling the carcass.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33885,7 +33885,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why the extra words?",
             speaker: "Abaye",
-            text: "If you think that the carcass goes to the one who did damage, let the verse write \"an ox for the ox\" and be silent. Why do I need \"and the dead one shall be his\"? Learn from it: of the one who was harmed.",
+            text: "If you think that the carcass goes to the one who did damage, let the verse write \"an ox for the ox\" and be silent. Rashi explains that since he paid an ox for the ox, it would be obvious that the carcass is his. Why do I need \"and the dead one shall be his\"? Learn from it: of the one who was harmed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -33906,7 +33906,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why three verses?",
             speaker: "Gemara",
-            text: "One who strikes an animal is not common, and the torn animal is common. The torn animal happens by itself, and striking is by hand. An ox that gores is both common and by hand. But there it is his property that does damage, and here he does damage with his body.",
+            text: "If only one verse was written, I would limit the law to its case. Rashi explains that in the other cases I would say that the one who did damage must deal with the carcass himself and pay the money. Striking an animal is not common, so I would not learn from it to a torn animal, which is common. A torn animal happens by itself, so I would not learn from it to striking, which is by hand. From these two I would not learn to an ox that gores, which is both common and by hand. And from the ox alone I would not learn to the other two: there it is his property that does damage, and here he does damage with his body. Rashi explains that a careless guard is considered like one who did damage with his body.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -34019,7 +34019,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "When the carcass loses value",
-          whats: "Rav Kahana asks Rav: is the reason only that the verse wrote \"and the dead one shall be his\"? Without it, would I have said that the carcass goes to the one who did damage? But if he had several torn animals of his own he could give them to him, for it was said: \"he shall give back\" comes to include what is worth money, even bran. So is there any question that he may give the carcass of this very animal? The answer is that the verse is needed for the lost value of the carcass. The Gemara then asks whether the lost value of the carcass is a dispute of Tannaim, and the baraita that it brings is cut off at the foot of the amud.",
+          whats: "Rav Kahana asks Rav: is the reason only that the verse wrote \"and the dead one shall be his\"? Without it, would I have said that the carcass goes to the one who did damage? But if the one who did damage had several torn animals of his own, he could give them to the one who was harmed as payment, for it was said: \"he shall give back\" comes to include what is worth money, even bran. So is there any question that he may give the carcass of this very animal? The answer is that the verse is needed for the lost value of the carcass. The Gemara then asks whether the lost value of the carcass is a dispute of Tannaim, and the baraita that it brings is cut off at the foot of the amud.",
           hint: "A dead animal loses value every day. Whose loss is that?"
         },
         learning: {
@@ -34058,7 +34058,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Is a verse needed?",
             speaker: "Rav Kahana to Rav",
-            text: "So the reason is that the verse wrote \"and the dead one shall be his\". If not for that, would I have said that the carcass goes to the one who did damage?",
+            text: "So the reason that the carcass belongs to the one who was harmed is only that the verse wrote \"and the dead one shall be his\". If not for that, would I have said that the carcass goes to the one who did damage?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -34079,7 +34079,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Even with others",
             speaker: "Rav Kahana",
-            text: "If he has several torn animals he may give them to him, for it was said: \"he shall give back\" comes to include what is worth money, even bran. So is there any question about the carcass of this very animal?",
+            text: "If the one who did damage has several torn animals of his own, he may give them as payment to the one who was harmed, for it was said: \"he shall give back\" comes to include what is worth money, even bran. So is there any question about the carcass of this very animal?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -34100,7 +34100,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The lost value",
             speaker: "Gemara",
-            text: "It is needed only for the lost value of the carcass.",
+            text: "It is needed only for the lost value of the carcass. Rashi explains that from the time of death the carcass stands in the property of the one who was harmed. If it spoiled and lost value before they stood in court, that is his loss.",
             sourceRefs: [
               {
                 sourceType: "gemara",
