@@ -191497,7 +191497,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Abaye and Rava each explain the Mishnah",
-          whats: "The amud opens by suggesting that the man in the Mishnah's story said \"one of you\", and that the sisters are still not betrothed. The Gemara says that the first clause is then difficult for Rava and the last clause is difficult for Abaye. Each of them explains the Mishnah according to his own reasoning. Abaye explains that when a man betroths a woman and her daughter as one, they are not betrothed, but if he betroths one of the two, she is betrothed; the man in the story said \"the one of you who is fit for me\". Rava explains that betrothing one of the two is like betrothing both as one, and they are not betrothed; the man in the story said \"all of you, and one of two sisters\".",
+          whats: "The amud opens by suggesting that the man in the Mishnah's story said \"one of you\", and that the sisters are still not betrothed. The Gemara says that the first clause is then difficult for Rava and the last clause is difficult for Abaye. Each of them explains the Mishnah according to his own reasoning. Abaye explains that when a man betroths a woman and her daughter as one, they are not betrothed, but if he betroths one of the two without saying which, there is a betrothal; the man in the story said \"the one of you who is fit for me\". Rava explains that betrothing one of the two is like betrothing both as one, and they are not betrothed; the man in the story said \"all of you, and one of two sisters\".",
           hint: "How can Abaye and Rava each explain both clauses of the same Mishnah by his own reasoning?"
         },
         learning: {
@@ -191507,7 +191507,7 @@ const DAF_CONTENT = {
           resolution: "Abaye explains the Mishnah according to his reasoning, and Rava explains it according to his. The Gemara does not decide between them here.",
           takeaway: {
             type: "conceptual",
-            text: "For Abaye, if a man betroths one of a woman and her daughter, she is betrothed. For Rava, betrothing one of them is like betrothing both as one, and they are not betrothed."
+            text: "For Abaye, if a man betroths one of a woman and her daughter without saying which, there is a betrothal. For Rava, betrothing one of them is like betrothing both as one, and they are not betrothed."
           },
           ahaMoment: "In both explanations the story has five women, two sisters among them, and a basket of figs. The difference is in what the man said.",
           learningBlocker: "Abaye also has a case in which she is not betrothed: when the man said, \"The one who is fit for relations shall be betrothed to me\".",
@@ -191554,7 +191554,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A difficulty for each side",
             speaker: "Gemara",
-            text: "For Rava the first clause is difficult. For Abaye the last clause is difficult.",
+            text: "For Rava the first clause is difficult. For Abaye the last clause is difficult. The first clause says that a woman and her daughter are not betrothed \"as one\", which implies that if he betrothed only one of them, without saying which, there is a betrothal. Rava holds that there is not, because it is not given over to relations. In the last clause he said \"one of you\" and the sisters are not betrothed, but Abaye holds that such a betrothal is valid.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -191590,7 +191590,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "Abaye on the first clause",
             speaker: "Abaye",
-            text: "If a man betroths a woman and her daughter, or a woman and her sister, as one, they are not betrothed. But if he betroths one of a woman and her daughter, or of a woman and her sister, she is betrothed.",
+            text: "If a man betroths a woman and her daughter, or a woman and her sister, as one, they are not betrothed. But if he betroths one of a woman and her daughter, or one of a woman and her sister, there is a betrothal, even though he did not say which of the two he meant.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -191686,7 +191686,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "Rava on the story",
             speaker: "Rava",
-            text: "The story too was about five women, two sisters among them. A man gathered a basket of figs and said, \"All of you, and one of two sisters, are betrothed to me with this basket\", and the Sages said that the sisters are not betrothed. Rashi explains that the sisters are not betrothed because of the doubt, and that the unrelated women are betrothed.",
+            text: "The story too was about five women, two sisters among them. A man gathered a basket of figs and said, \"All of you, and one of two sisters, are betrothed to me with this basket\", and the Sages said that the sisters are not betrothed. Rashi explains that this is not like saying \"you and a donkey\". The sisters are not betrothed only because of the doubt, since he does not know which one he betrothed; if he knew, she would be able to acquire. So the unrelated women are betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -191786,7 +191786,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A father who betroths his daughter without saying which one",
-          whats: "The Gemara brings a teaching: if a man betroths his daughter without saying which one, the grown daughters are not included. This implies that minor daughters are included, and the Gemara raises that against Rava, since it is a betrothal that is \"not given over to relations\". Rava can answer that there is only one grown daughter and one minor daughter. The Gemara asks why the teaching then says \"grown daughters\", and answers that it means grown daughters in general. It asks what the teaching adds, and answers that the grown daughter made her father her agent. Even so, a person does not set aside something from which he has benefit. And even if she told him that her betrothal is for him, a person does not set aside a mitzvah that rests on him to do one that does not rest on him.",
+          whats: "The Gemara brings a teaching: if a man betroths his daughter without saying which one, the grown daughters are not included. This implies that minor daughters are included, and the Gemara raises that against Rava, since it is a betrothal that is \"not given over to relations\". Rava can answer that there is only one grown daughter and one minor daughter. The Gemara asks why the teaching then says \"grown daughters\", and answers that it means grown daughters in general. It asks what the teaching adds, and answers that the grown daughter made her father her agent. Even so, a person does not set aside something from which he has benefit, here the minor daughter's betrothal. And even if she told him that her betrothal is for him, a person does not set aside a mitzvah that rests on him to do one that does not rest on him.",
           hint: "If a grown daughter has made her father her agent, which daughter does he have in mind when he accepts a betrothal?"
         },
         learning: {
@@ -191933,7 +191933,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "She made him her agent",
             speaker: "Gemara",
-            text: "Here we are dealing with a case where she made him her agent. You might have said that when he accepts the betrothal, he accepts it with her in mind. It teaches us that a person does not set aside something from which he has benefit. Rashi explains the benefit: the betrothal money is his.",
+            text: "Here we are dealing with a case where she made him her agent. You might have said that when he accepts the betrothal, he accepts it with her in mind. It teaches us that a person does not set aside something from which he has benefit. Rashi explains the benefit: the money of the minor daughter's betrothal is his. So he accepts the betrothal for the minor daughter, not for the grown one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -191975,7 +191975,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The mitzvah that rests on him",
             speaker: "Gemara",
-            text: "Even so, a person does not set aside a mitzvah that rests on him and do a mitzvah that does not rest on him. Rashi explains the mitzvah from the verse \"and give your daughters to men\".",
+            text: "Even so, a person does not set aside a mitzvah that rests on him and do a mitzvah that does not rest on him. Rashi explains the mitzvah from the verse \"and give your daughters to men\". Here the mitzvah that rests on him is marrying off his minor daughter, who is in his power, and not the grown one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -192063,7 +192063,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"I betrothed my older daughter\": which one?",
-          whats: "The Gemara brings a teaching about a man with two groups of daughters from two wives. He says, \"I betrothed my older daughter\", and does not know which one it was. Rabbi Meir says that all of them are forbidden except the youngest of the younger group. The Gemara explains that the daughters were known at first and were mixed up in the end, and supports this from the words \"I do not know\". It asks what the teaching then tells us. The answer is that it excludes the view of Rabbi Yosei, who says that a person does not put himself into a doubt.",
+          whats: "The Gemara brings, against Rava, a teaching about a man with two groups of daughters from two wives. He says, \"I betrothed my older daughter\", and does not know which one it was. Rabbi Meir says that all of them are forbidden except the youngest of the younger group. The Gemara explains that the daughters were known at first and were mixed up in the end, and supports this from the words \"I do not know\". It asks what the teaching then tells us. The answer is that it excludes the view of Rabbi Yosei, who says that a person does not put himself into a doubt.",
           hint: "When a father says \"my older daughter\" and has two groups of daughters, how many of them could he mean?"
         },
         learning: {
@@ -192123,7 +192123,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "All but one are forbidden",
             speaker: "Rabbi Meir",
-            text: "All of them are forbidden, except the youngest of the younger ones. Rashi explains that they are forbidden to others until he gives a get (bill of divorce), and that from here we would learn that if a man betroths one of two sisters without saying which, both need a get.",
+            text: "All of them are forbidden, except the youngest of the younger ones. Rashi explains that they are forbidden to others until he gives a get (bill of divorce), and that from here we would learn that if a man betroths one of two sisters without saying which, both need a get. This is brought against Rava, who holds that a betrothal that is not given over to relations is not a betrothal, so that no get would be needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -192144,7 +192144,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Known, and then mixed up",
             speaker: "Gemara",
-            text: "Here we are dealing with a case where they were known, and in the end were mixed up. Rashi explains that the father named her at the time of the betrothal, and then forgot which \"older\" one he had named.",
+            text: "Here we are dealing with a case where they were known, and in the end were mixed up. Rashi explains that the father named her at the time of the betrothal, and then forgot which \"older\" one he had named. This answers for Rava: one particular daughter was named when she was betrothed, so that betrothal was given over to relations, and the doubt came only afterward.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -192288,7 +192288,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "He does not know which sister he betrothed",
-          whats: "The Gemara brings a teaching about a man who betrothed one of two sisters and does not know which: he gives a get (bill of divorce) to each. The Gemara explains that the sisters were known at first and then mixed up, and that the latter clause was needed, about the brothers after the man has died. If there are two brothers, one performs chalitzah (the release of a widow from her late husband's brothers) and one performs yibum (marrying the brother's widow). The Gemara adds that the chalitzah must come first. It then brings a teaching about two men who betrothed two sisters, where neither knows which one he betrothed, and explains it in the same way. The latter clause of that teaching is cut off at the foot of the amud.",
+          whats: "The Gemara brings, against Rava, a teaching about a man who betrothed one of two sisters and does not know which: he gives a get (bill of divorce) to each. The Gemara explains that the sisters were known at first and then mixed up, and that the latter clause was needed, about the brothers after the man has died. If there are two brothers, one performs chalitzah (the release of a widow from her late husband's brothers) and one performs yibum (marrying the brother's widow). The Gemara adds that the chalitzah must come first. It then brings a teaching about two men who betrothed two sisters, where neither knows which one he betrothed, and explains it in the same way. The latter clause of that teaching is cut off at the foot of the amud.",
           hint: "If one brother performs chalitzah and the other performs yibum, does it matter who goes first?"
         },
         learning: {
@@ -192330,7 +192330,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "One of two sisters",
             speaker: "Gemara, citing a teaching",
-            text: "Come and hear: if a man betrothed one of two sisters and does not know which one he betrothed, he gives a get to this one and a get to that one.",
+            text: "Come and hear: if a man betrothed one of two sisters and does not know which one he betrothed, he gives a get to this one and a get to that one. This too is brought against Rava: neither sister is permitted to him, since each may be his wife's sister, and yet each needs a get.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -192351,7 +192351,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Known, and then mixed up",
             speaker: "Gemara",
-            text: "Here we are dealing with a case where they were known, and in the end were mixed up. The wording is also exact, for it teaches \"he does not know\", and it does not teach \"it is not known\".",
+            text: "Here we are dealing with a case where they were known, and in the end were mixed up. The wording is also exact, for it teaches \"he does not know\", and it does not teach \"it is not known\". This answers for Rava: he knew which sister he was betrothing, so the betrothal was given over to relations when it was made, and only later did he not know which one she was.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -192387,7 +192387,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The latter clause was needed",
             speaker: "Gemara, citing the latter clause",
-            text: "The latter clause was needed: if he died and has one brother, the brother performs chalitzah with both. If he had two brothers, one performs chalitzah and one performs yibum. If they went ahead and married, the women are not taken from them.",
+            text: "The latter clause was needed: if he died and has one brother, the brother performs chalitzah with both. If he had two brothers, one performs chalitzah and one performs yibum. If they went ahead and married, the women are not taken from them. Rashi explains why: even if the first brother married before any chalitzah, once the second brother married the other sister, that sister was no longer bound to the first brother. The sister of a bound woman is forbidden only by the Sages, and they did not penalize the first brother by making him send his wife out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -192598,7 +192598,7 @@ const DAF_CONTENT = {
       {
         he: "קידושין שאין מסורין לביאה",
         translit: "kiddushin she'ein mesurin levi'ah",
-        en: "A betrothal that is \"not given over to relations\": relations are not permitted after it."
+        en: "A betrothal that is \"not given over to relations\": relations are not permitted after it. For example, he betrothed one of two sisters without saying which, so each of them may be his wife's sister."
       },
       {
         he: "בוגרות",
