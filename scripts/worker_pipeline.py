@@ -915,6 +915,11 @@ def all_daf_ids(stored=False):
 def expand_range(spec, stored=False):
     if not spec:
         return []
+    if "," in spec:
+        # A list of pages or ranges names exactly the pages that change, so a
+        # few pages spread over a tractate need no range that covers it all.
+        named = {d for part in spec.split(",") for d in expand_range(part.strip() or "?", stored)}
+        return sorted(named, key=_daf_sort_key)
     m = re.match(r"^(\d+[ab])(?:-(\d+[ab]))?$", spec)
     if not m:
         sys.exit(f"ERROR: malformed range {spec!r}")
