@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "37b",
- "candidateFingerprint": "146439034af3c6a81db273849abe76e0acaacd1a6f8cb03d14dbe5dcd924de9d",
+ "candidateFingerprint": "1efca35b7d4d17b6945a3da4d0b3eb67f2a94ddeacdf8a8cc433c1d74b00cb03",
  "layerFingerprints": {
-  "writeup": "8d35ea7fd8265cd2efa445c6ea45bbde92e0cbf4065e6e4ea3f49d40148415eb",
+  "writeup": "cd4b176c7cd9378f58985fdb234935a2cef027931dbb76d3a158e3a42ca30ca1",
   "rashiEn": "a97cae1d4c8b337fd7dee12a764dad0f0ee335e26d253c7102b3690c32e37de8",
   "rashiLink": "382d5512beac328c41bf8b4898a9b54ac02c53aa337f0b38743cfb8933827c4e",
   "segmentEn": "8f808e85a2cd3d5c676bcac32f674df8b120a19a972e09112e332a8971184288",
@@ -122,16 +122,83 @@
     "handback": "d981b20347d0404592761ffe2a05a2470c4937e1ef207cfc27620232314ee589"
    },
    "ledgerEntries": 156,
-   "ledgerClaims": 324,
+   "ledgerClaims": 324
+  },
+  {
+   "reviewId": "mc1-37b-c3",
+   "contextId": "af9ab6a101ef60866",
+   "role": "confirmation",
+   "candidateFingerprint": "1efca35b7d4d17b6945a3da4d0b3eb67f2a94ddeacdf8a8cc433c1d74b00cb03",
+   "reviewerModel": "opus",
+   "agentId": "af9ab6a101ef60866",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "37b2f5399e229cdffc302747f074a88e97747c385b6d8bb1ef6935ebf7c6f333",
+    "handback": "401e7d7ccd9275a4cfe708dc2f89bdedaa18191391379c6631cf39f57928e9da",
+    "key": "f9b7bed80a7282aabfd0a552d3de72084c1c8ab8f4a6158df760e186a94c0182"
+   }
+  },
+  {
+   "reviewId": "mc1-37b-c4",
+   "contextId": "aed9ec943235a971f",
+   "role": "confirmation",
+   "candidateFingerprint": "1efca35b7d4d17b6945a3da4d0b3eb67f2a94ddeacdf8a8cc433c1d74b00cb03",
+   "reviewerModel": "sonnet",
+   "agentId": "aed9ec943235a971f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "08e8f307b803d98617025aa93e148c4e968f8a9d33a6a4f35b1818782bd8280f",
+    "handback": "c8f9ef1bccc36236ebc0771854ef98cc1db51d43d6505d416198679058a14bd5",
+    "key": "7379f6dc03fe8ea365409774b7c0e6c797f31d0058c2c0ee177b848796cb754b"
+   }
+  },
+  {
+   "reviewId": "mc1-37b-l2",
+   "contextId": "a52cade7d2d88c16b",
+   "role": "ledger",
+   "candidateFingerprint": "1efca35b7d4d17b6945a3da4d0b3eb67f2a94ddeacdf8a8cc433c1d74b00cb03",
+   "reviewerModel": "sonnet",
+   "agentId": "a52cade7d2d88c16b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4e2ddad543c03fb608f625c4b23ce0bfe1879fb7f4c831f1babe73b903f58036",
+    "handback": "b406dc641c959bb665cd5777d95362cdae4799d4004020fccc3ba61c9da0c4b4"
+   },
+   "ledgerEntries": 156,
+   "ledgerClaims": 259,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "064155734954ef75c252e04752d1e7fbba72f3eca21821c49be24047315c9630",
- "independentRulingsSha256": "b843466828e8e98479abb77e1a8d09ea5216f988d35d6fd20058108fe0e33f76",
+ "adjudicationSha256": "08ed5b57c3e34d94fc8714f19ad352c3c23caeb416b2556155fd01fa1a78cfbf",
+ "independentRulingsSha256": "034b5b87a46bc175fbb7d8089deeb70db2e67590e7289281976854c0956196db",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -144,6 +211,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 31a to 40b (docs/reports/rashi-step6-batch-measured-31a-40b-report.md); every review of a repaired version read that English and those links.",
   "The shown Sefaria English of 31a to 40b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md).",
-  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review."
+  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that Reish Lakish's answer removes the proof about a scroll for a child, that the tablet held the section of the sotah, what each objection attacks, and why \"handles of vessels\" are not the handles of knives."
  ]
 }

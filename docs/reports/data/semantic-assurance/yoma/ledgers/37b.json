@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "37b",
- "candidateFingerprint": "146439034af3c6a81db273849abe76e0acaacd1a6f8cb03d14dbe5dcd924de9d",
+ "candidateFingerprint": "1efca35b7d4d17b6945a3da4d0b3eb67f2a94ddeacdf8a8cc433c1d74b00cb03",
  "topics": [
   {
    "sugyaId": "yoma-037b-s01",
@@ -13,90 +13,90 @@
    "continuity": {
     "continuesFromPreviousAmud": true,
     "previousAmud": "37a",
-    "startVilnaLine": 23,
+    "startVilnaLine": 51,
     "endVilnaLine": 52,
-    "justification": "Abaye's words at line 1 answer the question at the foot of 37a about the Mishnah's golden handles, which the background prerequisite states."
+    "justification": "Abaye's words open 37b inside an exchange whose question stands at the foot of 37a."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared every authored field of this topic with the Hebrew of its lines; no leftover earlier wording seen."
+     "note": "lines 1-4 and Rashi 1-3 matched to both of Abaye's answers"
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Abaye is the only named speaker on lines 1 and 4; Munbaz is marked as 37a background."
+     "note": "Abaye is the only speaker and is named on lines 1 and 4"
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared step labels, step texts, display and quiz fields; the same speaker is given throughout."
+     "note": "both explanations stay attributed to Abaye"
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Read takeaway, memory anchor, aha moment and quiz answers against the resolution; they agree."
+     "note": "takeaway gives the second explanation after the objection"
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution says Abaye's axes reading answers the objection and line 4 then moves to Helene."
+     "note": "the objection is answered on line 4 and no further one is raised"
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Topic ends on line 4; nothing from 38a appears."
+     "note": "nothing from 38a"
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted to Gemara or Rashi lines, with 37a used only for the background prerequisite."
+     "note": "gold, bases, grips and knives claims match lines 2-3"
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the quoted lines."
+     "note": "both quizzes match lines 2-4"
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty and these lines state no halachic ruling that would require one."
+     "note": "finalRuling absent"
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the daf summary sentences for this topic against its lines."
+     "note": "page summary compared with all three topics"
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Checked learner question, tension, core move, resolution, takeaway, aha, blocker and anchor."
+     "note": "learning fields compared with lines 1-4"
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Checked both misconceptions and their corrections against the lines and Rashi."
+     "note": "both misconceptions agree with Rashi 1 and line 3"
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Related topic entries carry ids only, with no prose to go stale."
+     "note": "related 37a s06 is the Munbaz background"
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked both visualizable element descriptions against the lines and Rashi."
+     "note": "four-item list and two answers match"
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared step and quiz line links with where the quoted words stand."
+     "note": "refs on lines 1-4 carry the words"
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All references fall within lines 1 to 4 apart from the marked 37a background."
+     "note": "only the background item quotes 37a"
     }
    ],
    "entries": [
@@ -106,7 +106,18 @@
      "value": "Grips of vessels; Rashi: the place by which they are held. Listed among the things made of gold.",
      "claims": [
       {
-       "claim": "these are the grips of vessels",
+       "claim": "Rashi: the place by which vessels are held",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ואוגני כלים. בית אחיזתן"
+       }
+      },
+      {
+       "claim": "listed among the vessel parts made",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -117,18 +128,7 @@
        }
       },
       {
-       "claim": "Rashi: the place they are held by",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "בית אחיזתן"
-       }
-      },
-      {
-       "claim": "listed among gold items",
+       "claim": "of gold",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -148,7 +148,7 @@
      "value": "אוֹגְנֵי כֵלִים",
      "claims": [
       {
-       "claim": "term as on the page",
+       "claim": "the term ognei kelim on line 2",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -168,7 +168,7 @@
      "value": "ognei kelim",
      "claims": [
       {
-       "claim": "transliterates the printed term for grips",
+       "claim": "transliteration ognei kelim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -188,7 +188,7 @@
      "value": "The handles of axes and hatchets, Abaye's interpretation of the teaching about the golden handles.",
      "claims": [
       {
-       "claim": "axe and hatchet handles are Abaye's interpretation of the golden-handles teaching",
+       "claim": "handles of axes and hatchets as Abaye interprets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -208,7 +208,7 @@
      "value": "קַתָּתָא דְּנַרְגֵי וַחֲצִינֵי",
      "claims": [
       {
-       "claim": "Aramaic term for the handles of axes and hatchets",
+       "claim": "the phrase kattata on line 4",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -228,7 +228,7 @@
      "value": "kattata denargei vachatzinei",
      "claims": [
       {
-       "claim": "transliterates Abaye's term",
+       "claim": "transliteration of the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -252,21 +252,21 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       },
       {
-       "claim": "sparks came out at sunrise",
+       "claim": "sparks came from it",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       }
      ],
@@ -279,14 +279,14 @@
      "value": "נִבְרֶשֶׁת",
      "claims": [
       {
-       "claim": "term for the chandelier",
+       "claim": "nivreshet on line 5",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       }
      ],
@@ -299,14 +299,14 @@
      "value": "nivreshet",
      "claims": [
       {
-       "claim": "transliterates the chandelier term",
+       "claim": "transliteration nivreshet",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       }
      ],
@@ -319,36 +319,25 @@
      "value": "The men of the priestly watch. Rashi: the priests, on whom the service falls, recite Shema early, before day.",
      "claims": [
       {
-       "claim": "men of the priestly watch",
+       "claim": "Rashi: priests on whom service falls recite early",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "שהכהנים שהעבודה מוטלת עליהם מקדימין לקרותה קודם היום"
+       }
+      },
+      {
+       "claim": "the watch are early",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         10
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
-       }
-      },
-      {
-       "claim": "priests, on whom the service falls",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "שהכהנים שהעבודה מוטלת"
-       }
-      },
-      {
-       "claim": "recite early, before day",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "מקדימין לקרותה קודם היום"
+        "quote": "מפני שאנשי משמר משכימין"
        }
       }
      ],
@@ -361,14 +350,14 @@
      "value": "אַנְשֵׁי מִשְׁמָר",
      "claims": [
       {
-       "claim": "term for the men of the watch",
+       "claim": "anshei mishmar on line 10",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         10
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "מפני שאנשי משמר משכימין"
        }
       }
      ],
@@ -381,14 +370,14 @@
      "value": "anshei mishmar",
      "claims": [
       {
-       "claim": "transliterates men of the watch",
+       "claim": "transliteration anshei mishmar",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         10
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "מפני שאנשי משמר משכימין"
        }
       }
      ],
@@ -401,36 +390,14 @@
      "value": "The men of the ma'amad. Rashi: Israelites who stand over the offering as agents of the community.",
      "claims": [
       {
-       "claim": "men of the ma'amad",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
-       }
-      },
-      {
-       "claim": "Israelites who stand",
+       "claim": "Rashi: Israelites over the offering for the community",
        "hebrew": {
         "src": "r",
         "lines": [
          11,
-         11
-        ],
-        "quote": "ישראל העומדים"
-       }
-      },
-      {
-       "claim": "agents of the community over the offering",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         12,
          12
         ],
-        "quote": "בשליחות הצבור על הקרבן"
+        "quote": "ישראל העומדים בשליחות הצבור על הקרבן"
        }
       }
      ],
@@ -443,14 +410,14 @@
      "value": "אַנְשֵׁי מַעֲמָד",
      "claims": [
       {
-       "claim": "term for the men of the ma'amad",
+       "claim": "anshei maamad on line 10",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         11
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "ואנשי מעמד מאחרים"
        }
       }
      ],
@@ -463,14 +430,14 @@
      "value": "anshei ma'amad",
      "claims": [
       {
-       "claim": "transliterates men of the ma'amad",
+       "claim": "transliteration anshei ma'amad",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         11
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "ואנשי מעמד מאחרים"
        }
       }
      ],
@@ -483,25 +450,25 @@
      "value": "With alef-bet, how Reish Lakish in the name of R. Yannai describes the tablet. Rashi: the initial letters of the words.",
      "claims": [
       {
-       "claim": "Reish Lakish in the name of R. Yannai describes the tablet with alef-bet",
+       "claim": "Reish Lakish in R. Yannai's name",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Rashi: initial letters of the words",
+       "claim": "Rashi: initial letters of words",
        "hebrew": {
         "src": "r",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אותיות של ראשי התיבות"
        }
       }
      ],
@@ -514,14 +481,14 @@
      "value": "בְּאָלֶף בֵּית",
      "claims": [
       {
-       "claim": "term with alef-bet",
+       "claim": "be'alef bet on line 14",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -534,14 +501,14 @@
      "value": "be'alef bet",
      "claims": [
       {
-       "claim": "transliterates the alef-bet phrase",
+       "claim": "transliteration be'alef bet",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -551,10 +518,10 @@
     {
      "path": "dafLevel.summary",
      "class": "SEMANTIC",
-     "value": "Abaye explains golden handles as knife handles. A teaching is raised against him: 'he also made' the bases, grips and handles of vessels and the handles of the knives of Yom Kippur of gold (Rashi: it teaches knives and it teaches vessels). Abaye interprets: the handles of axes and hatchets. Next, Helene, his mother, made a golden chandelier: when the sun rose, sparks came out of it, and everyone knew that the time to recite Shema had arrived. Against this it is taught that one who recites the morning Shema with the men of the priestly watch and the men of the ma'amad has not fulfilled the obligation, because the watch are early and the ma'amad are late. Abaye: the sign was for the rest of the people in Jerusalem. She also made a tablet. The Gemara infers that one may write a scroll for a child to learn from. Reish Lakish in the name of R. Yannai: it was with alef-bet (Rashi: the initial letters of the words). An objection from 'he looks and writes what is written on the tablet' is answered by reading 'like what is written on the tablet'. A second objection quotes the words on the tablet; its answer begins with 'there' and continues on the next amud.",
+     "value": "Abaye explains golden handles as knife handles. A teaching is raised against him: 'he also made' the bases, grips and handles of vessels and the handles of the knives of Yom Kippur of gold (Rashi: it teaches knives and it teaches vessels). Abaye interprets: the handles of axes and hatchets. Next, Helene, his mother, made a golden chandelier: when the sun rose, sparks came out of it, and everyone knew that the time to recite Shema had arrived. Against this it is taught that one who recites the morning Shema with the men of the priestly watch and the men of the ma'amad has not fulfilled the obligation, because the watch are early and the ma'amad are late. Abaye: the sign was for the rest of the people in Jerusalem. She also made a tablet. The Gemara infers that one may write a scroll for a child to learn from. Reish Lakish in the name of R. Yannai: it was with alef-bet (Rashi: the initial letters of the words), so it is no proof about a written scroll. An objection from 'he looks and writes what is written on the tablet' is answered by reading 'like what is written on the tablet'. A second objection quotes the words on the tablet; its answer begins with 'there' and continues on the next amud.",
      "claims": [
       {
-       "claim": "Abaye: knife handles",
+       "claim": "knife handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -576,40 +543,18 @@
        }
       },
       {
-       "claim": "bases, grips and handles of vessels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
-       }
-      },
-      {
-       "claim": "handles of Yom Kippur knives, of gold",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "וידות סכינין של יום הכפורים של זהב"
-       }
-      },
-      {
-       "claim": "Rashi: teaches knives and vessels",
+       "claim": "Rashi: knives and vessels both taught",
        "hebrew": {
         "src": "r",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "קתני סכינין וקתני כלים"
+        "quote": "וידות סכינין וידות כלים. קתני סכינין וקתני כלים"
        }
       },
       {
-       "claim": "Abaye: axe and hatchet handles",
+       "claim": "axes and hatchets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -620,40 +565,29 @@
        }
       },
       {
-       "claim": "Helene his mother made a golden chandelier",
+       "claim": "Helene's golden chandelier",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       },
       {
-       "claim": "sparks at sunrise",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
-       }
-      },
-      {
-       "claim": "all knew the time for Shema had come",
+       "claim": "sparks told the time of Shema",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "והכל יודעין שהגיע זמן קריאת שמע"
        }
       },
       {
-       "claim": "one reciting with watch and ma'amad has not fulfilled",
+       "claim": "reciting with watch and ma'amad does not fulfill",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -664,29 +598,7 @@
        }
       },
       {
-       "claim": "watch early",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מפני שאנשי משמר משכימין"
-       }
-      },
-      {
-       "claim": "ma'amad late",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "ואנשי מעמד מאחרים"
-       }
-      },
-      {
-       "claim": "Abaye: sign for the rest of Jerusalem",
+       "claim": "Abaye: for the rest of Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -708,69 +620,47 @@
        }
       },
       {
-       "claim": "inference: scroll for a child",
+       "claim": "scroll for a child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
+       }
+      },
+      {
+       "claim": "Reish Lakish on alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
-       }
-      },
-      {
-       "claim": "Reish Lakish: alef-bet",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Rashi: initial letters",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "ראשי התיבות"
-       }
-      },
-      {
-       "claim": "objection from writing what is written",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
-       }
-      },
-      {
-       "claim": "answered: like what is written",
+       "claim": "answer to first objection",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
-       "claim": "second objection quotes the words",
+       "claim": "second objection quotes words",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "אם שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
        }
       },
       {
@@ -794,7 +684,7 @@
      "value": "Abaye: with the handles of knives",
      "claims": [
       {
-       "claim": "Abaye says knife handles",
+       "claim": "knife handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -811,10 +701,10 @@
     {
      "path": "argumentFlow[yoma-037b-l01].text",
      "class": "SEMANTIC",
-     "value": "Abaye said: with the handles of knives (בידות סכינין). Rashi: because it is impossible to make the knives themselves of gold.",
+     "value": "Abaye said, explaining which golden handles are meant: with the handles of knives (בידות סכינין). Rashi: because it is impossible to make the knives themselves of gold.",
      "claims": [
       {
-       "claim": "Abaye: with the handles of knives",
+       "claim": "Abaye says knife handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -825,7 +715,7 @@
        }
       },
       {
-       "claim": "Rashi: knives themselves cannot be of gold",
+       "claim": "Rashi: knives cannot be gold",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -845,7 +735,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 1 state Abaye's account of which handles are meant, so it explains."
+     "note": "Abaye explains which handles are meant."
     },
     {
      "path": "argumentFlow[yoma-037b-l01b].label",
@@ -853,25 +743,14 @@
      "value": "Objection: the teaching lists vessels and knives",
      "claims": [
       {
-       "claim": "objection listing vessels",
+       "claim": "objection from a teaching",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
-         2
+         1,
+         1
         ],
-        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
-       }
-      },
-      {
-       "claim": "and knives",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "וידות סכינין של יום הכפורים של זהב"
+        "quote": "מיתיבי אף הוא"
        }
       }
      ],
@@ -881,21 +760,10 @@
     {
      "path": "argumentFlow[yoma-037b-l01b].text",
      "class": "SEMANTIC",
-     "value": "An objection is raised: 'he also made the bases of vessels, the grips of vessels, the handles of vessels and the handles of the knives of Yom Kippur of gold'. Rashi: it teaches knives and it teaches vessels.",
+     "value": "An objection is raised: 'he also made the bases of vessels, the grips of vessels, the handles of vessels and the handles of the knives of Yom Kippur of gold'. Rashi: it teaches knives and it teaches vessels. Since the handles of knives are a separate item in the list, 'handles of vessels' cannot mean the handles of knives, as Abaye had said.",
      "claims": [
       {
-       "claim": "an objection is raised",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מיתיבי אף הוא"
-       }
-      },
-      {
-       "claim": "list of vessel items",
+       "claim": "bases, grips, handles of vessels",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -921,10 +789,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "קתני סכינין וקתני כלים"
+        "quote": "וידות סכינין וידות כלים. קתני סכינין וקתני כלים"
        }
       }
      ],
@@ -937,7 +805,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The word meitivi at line 1 introduces a teaching raised against Abaye, which is a challenge."
+     "note": "Meitivi raises a teaching against the explanation."
     },
     {
      "path": "argumentFlow[yoma-037b-l01c].label",
@@ -945,7 +813,7 @@
      "value": "Abaye: with the handles of axes and hatchets",
      "claims": [
       {
-       "claim": "Abaye: axes and hatchets",
+       "claim": "axes and hatchets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -962,10 +830,10 @@
     {
      "path": "argumentFlow[yoma-037b-l01c].text",
      "class": "SEMANTIC",
-     "value": "Abaye interpreted it: with the handles of axes and hatchets (בקתתא דנרגי וחציני). Rashi: the handles of axes and sickles.",
+     "value": "Abaye interpreted it: with the handles of axes and hatchets (בקתתא דנרגי וחציני). Rashi: the handles of axes and sickles. As with the knives, what was of gold was the handle, not the tool itself.",
      "claims": [
       {
-       "claim": "Abaye interpreted with axe and hatchet handles",
+       "claim": "Abaye interprets as axe and hatchet handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -976,25 +844,14 @@
        }
       },
       {
-       "claim": "Rashi: handles of axes",
+       "claim": "Rashi: axes and sickles",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
-         3
-        ],
-        "quote": "ידות הקרדומות"
-       }
-      },
-      {
-       "claim": "and sickles",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
          4
         ],
-        "quote": "ומגלות: ניצוצות"
+        "quote": "ידות הקרדומות ומגלות"
        }
       }
      ],
@@ -1007,7 +864,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Targema Abaye on line 4 resolves the objection, so the step is an answer."
+     "note": "Abaye's revised explanation answers the objection."
     },
     {
      "path": "difficulty",
@@ -1015,7 +872,7 @@
      "value": "intro",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A short two-step exchange about which handles are golden suits an introductory level."
+     "note": "One objection and one revised answer are introductory."
     },
     {
      "path": "display.hint",
@@ -1023,7 +880,7 @@
      "value": "If the teaching lists both handles of vessels and handles of knives, which handles does Abaye say are meant?",
      "claims": [
       {
-       "claim": "teaching lists handles of vessels",
+       "claim": "handles of vessels listed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1043,17 +900,6 @@
         ],
         "quote": "וידות סכינין של יום הכפורים של זהב"
        }
-      },
-      {
-       "claim": "Abaye's answer is axes and hatchets",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "תרגומא אביי בקתתא דנרגי וחציני"
-       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -1065,7 +911,7 @@
      "value": "Which golden handles? Abaye's two explanations",
      "claims": [
       {
-       "claim": "first explanation",
+       "claim": "which handles Abaye means",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1076,7 +922,7 @@
        }
       },
       {
-       "claim": "second explanation",
+       "claim": "two explanations",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1096,7 +942,7 @@
      "value": "Abaye explains: with the handles of knives. Rashi: the knives themselves cannot be made of gold. A teaching is raised in objection: 'he also made the bases of vessels, the grips of vessels, the handles of vessels and the handles of the knives of Yom Kippur of gold'. Rashi notes that it teaches knives and it teaches vessels. Abaye interprets: with the handles of axes and hatchets.",
      "claims": [
       {
-       "claim": "Abaye: handles of knives",
+       "claim": "Abaye first: knives",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1107,7 +953,7 @@
        }
       },
       {
-       "claim": "Rashi: knives cannot be gold",
+       "claim": "Rashi on knives",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1118,18 +964,7 @@
        }
       },
       {
-       "claim": "teaching raised in objection",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מיתיבי אף הוא"
-       }
-      },
-      {
-       "claim": "vessel items",
+       "claim": "the listed bases and grips",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1151,18 +986,18 @@
        }
       },
       {
-       "claim": "Rashi: teaches both",
+       "claim": "Rashi's note",
        "hebrew": {
         "src": "r",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "קתני סכינין וקתני כלים"
+        "quote": "וידות סכינין וידות כלים. קתני סכינין וקתני כלים"
        }
       },
       {
-       "claim": "Abaye: axes and hatchets",
+       "claim": "axes and hatchets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1182,25 +1017,14 @@
      "value": "Grips of vessels; Rashi: the place by which they are held.",
      "claims": [
       {
-       "claim": "grips of vessels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
-       }
-      },
-      {
-       "claim": "Rashi: place of holding",
+       "claim": "Rashi: where held",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "בית אחיזתן"
+        "quote": "ואוגני כלים. בית אחיזתן"
        }
       }
      ],
@@ -1213,7 +1037,7 @@
      "value": "אוֹגְנֵי כֵלִים",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "ognei kelim on line 2",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1233,7 +1057,7 @@
      "value": "ognei kelim",
      "claims": [
       {
-       "claim": "transliterates grips term",
+       "claim": "transliteration ognei kelim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1253,17 +1077,6 @@
      "value": "Bases of vessels; Rashi: the bases on which they sit.",
      "claims": [
       {
-       "claim": "bases of vessels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
-       }
-      },
-      {
        "claim": "Rashi: bases they sit on",
        "hebrew": {
         "src": "r",
@@ -1272,6 +1085,17 @@
          2
         ],
         "quote": "בסיסי מושבן"
+       }
+      },
+      {
+       "claim": "kannei kelim listed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
        }
       }
      ],
@@ -1284,7 +1108,7 @@
      "value": "כַּנֵּי כֵלִים",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "kannei kelim on line 2",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1304,7 +1128,7 @@
      "value": "kannei kelim",
      "claims": [
       {
-       "claim": "transliterates bases term",
+       "claim": "transliteration kannei kelim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1324,7 +1148,7 @@
      "value": "The handles of axes and hatchets. Rashi: the handles of axes and sickles.",
      "claims": [
       {
-       "claim": "handles of axes and hatchets",
+       "claim": "axe and hatchet handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1335,25 +1159,14 @@
        }
       },
       {
-       "claim": "Rashi: axes",
+       "claim": "Rashi: axes and sickles",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
-         3
-        ],
-        "quote": "ידות הקרדומות"
-       }
-      },
-      {
-       "claim": "and sickles",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
          4
         ],
-        "quote": "ומגלות: ניצוצות"
+        "quote": "ידות הקרדומות ומגלות"
        }
       }
      ],
@@ -1366,7 +1179,7 @@
      "value": "קַתָּתָא דְּנַרְגֵי וַחֲצִינֵי",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "kattata phrase on line 4",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1386,7 +1199,7 @@
      "value": "kattata denargei vachatzinei",
      "claims": [
       {
-       "claim": "transliterates axes term",
+       "claim": "transliteration of the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1406,25 +1219,14 @@
      "value": "The objection rests on a list: Rashi points out that it teaches knives and it also teaches vessels.",
      "claims": [
       {
-       "claim": "the objection rests on the list",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
-       }
-      },
-      {
-       "claim": "Rashi: knives and vessels both taught",
+       "claim": "Rashi: it teaches knives and vessels",
        "hebrew": {
         "src": "r",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "קתני סכינין וקתני כלים"
+        "quote": "וידות סכינין וידות כלים. קתני סכינין וקתני כלים"
        }
       }
      ],
@@ -1448,7 +1250,7 @@
        }
       },
       {
-       "claim": "after objection axes and hatchets",
+       "claim": "then axes and hatchets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1459,25 +1261,14 @@
        }
       },
       {
-       "claim": "Rashi: axes",
+       "claim": "Rashi's gloss",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
-         3
-        ],
-        "quote": "ידות הקרדומות"
-       }
-      },
-      {
-       "claim": "and sickles",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
          4
         ],
-        "quote": "ומגלות: ניצוצות"
+        "quote": "ידות הקרדומות ומגלות"
        }
       }
      ],
@@ -1490,7 +1281,7 @@
      "value": "Abaye says the golden handles are those of knives, but the teaching raised against him lists 'handles of vessels' and also 'handles of knives' (Rashi: it teaches knives and it teaches vessels).",
      "claims": [
       {
-       "claim": "Abaye: knives",
+       "claim": "Abaye's knife handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1501,18 +1292,7 @@
        }
       },
       {
-       "claim": "teaching lists handles of vessels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "עשה כני כלים ואוגני כלים וידות כלים"
-       }
-      },
-      {
-       "claim": "and of knives",
+       "claim": "yet knife handles listed separately",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1523,14 +1303,14 @@
        }
       },
       {
-       "claim": "Rashi: both taught",
+       "claim": "and vessels too",
        "hebrew": {
         "src": "r",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "קתני סכינין וקתני כלים"
+        "quote": "וידות סכינין וידות כלים. קתני סכינין וקתני כלים"
        }
       }
      ],
@@ -1543,7 +1323,7 @@
      "value": "Which golden handles does Abaye say are meant, and what makes him explain again?",
      "claims": [
       {
-       "claim": "Abaye names handles",
+       "claim": "which handles Abaye means",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1554,7 +1334,7 @@
        }
       },
       {
-       "claim": "objection makes him explain again",
+       "claim": "why he explains again",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1574,7 +1354,7 @@
      "value": "Learners may stop at Abaye's first words, 'with the handles of knives'. After the objection he gives another explanation: the handles of axes and hatchets.",
      "claims": [
       {
-       "claim": "first words: knives",
+       "claim": "first answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1585,18 +1365,7 @@
        }
       },
       {
-       "claim": "objection follows",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מיתיבי אף הוא"
-       }
-      },
-      {
-       "claim": "then axes and hatchets",
+       "claim": "later answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1647,7 +1416,7 @@
      "value": "The objection is answered on the page: Abaye interprets with the handles of axes and hatchets, and no further objection is raised to this.",
      "claims": [
       {
-       "claim": "answered by Abaye's axes reading",
+       "claim": "answered with axe and hatchet handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1655,17 +1424,6 @@
          4
         ],
         "quote": "תרגומא אביי בקתתא דנרגי וחציני"
-       }
-      },
-      {
-       "claim": "page moves on to Helene with no further objection",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "הילני"
        }
       }
      ],
@@ -1678,7 +1436,7 @@
      "value": "The teaching lists handles of vessels and handles of knives as two items, and Abaye answers it with the handles of axes and hatchets.",
      "claims": [
       {
-       "claim": "vessel handles listed",
+       "claim": "handles of vessels",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1689,7 +1447,7 @@
        }
       },
       {
-       "claim": "knife handles listed separately",
+       "claim": "and of knives listed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1700,7 +1458,7 @@
        }
       },
       {
-       "claim": "Abaye answers with axes",
+       "claim": "answered by axes and hatchets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1720,7 +1478,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point taken from lines 1 to 4 is a reading of which handles are meant, not a ruling."
+     "note": "It clarifies which items are meant."
     },
     {
      "path": "misconceptions[0].correction",
@@ -1728,7 +1486,7 @@
      "value": "Abaye speaks only of the handles of knives. Rashi: it is impossible to make the knives themselves of gold.",
      "claims": [
       {
-       "claim": "Abaye names knife handles",
+       "claim": "only handles spoken of",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1759,7 +1517,7 @@
      "value": "The knives themselves were made of gold.",
      "claims": [
       {
-       "claim": "misconception addressed by Rashi: knives cannot be gold",
+       "claim": "error of golden knives",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1779,7 +1537,7 @@
      "value": "The teaching itself lists 'the handles of the knives of Yom Kippur' among the things made of gold.",
      "claims": [
       {
-       "claim": "teaching lists Yom Kippur knife handles of gold",
+       "claim": "the teaching lists knife handles of gold",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1799,14 +1557,14 @@
      "value": "Once Abaye explains about axes and hatchets, the handles of the knives were not of gold.",
      "claims": [
       {
-       "claim": "misconception refuted by listed gold knife handles",
+       "claim": "error that knife handles were not gold",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
-         3
+         4,
+         4
         ],
-        "quote": "וידות סכינין של יום הכפורים של זהב"
+        "quote": "תרגומא אביי בקתתא דנרגי וחציני"
        }
       }
      ],
@@ -1819,31 +1577,19 @@
      "value": "Background from 37a: the Mishnah says that King Munbaz made all the handles of the vessels of Yom Kippur of gold. The Gemara there asks: let him make the vessels themselves of gold? Abaye's words at the top of 37b answer that question.",
      "claims": [
       {
-       "claim": "Mishnah: King Munbaz",
+       "claim": "on 37a Munbaz made handles of gold",
        "hebrew": {
         "src": "p",
         "lines": [
-         23,
-         23
+         51,
+         51
         ],
-        "quote": "מונבז המלך היה עושה כל"
+        "quote": "מונבז המלך עשה כל ידות הכלים"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "made vessel handles of Yom Kippur gold",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "ידות הכלים של יוה\"כ של זהב"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "Gemara there asks to make the vessels gold",
+       "claim": "Gemara asks why not the vessels themselves",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -1855,7 +1601,7 @@
        "previousAmudContext": true
       },
       {
-       "claim": "Abaye's words answer at the top of 37b",
+       "claim": "Abaye's answer at top of 37b",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1875,7 +1621,7 @@
      "value": "The bases of vessels, the grips of vessels, the handles of vessels and the handles of the knives of Yom Kippur.",
      "claims": [
       {
-       "claim": "vessel items",
+       "claim": "bases, grips, handles of vessels",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1886,7 +1632,7 @@
        }
       },
       {
-       "claim": "knife handles of Yom Kippur",
+       "claim": "handles of knives of Yom Kippur",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1906,7 +1652,7 @@
      "value": "What does the teaching raised against Abaye say he made of gold?",
      "claims": [
       {
-       "claim": "a teaching raised in objection",
+       "claim": "asks the teaching's list",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1914,17 +1660,6 @@
          1
         ],
         "quote": "מיתיבי אף הוא"
-       }
-      },
-      {
-       "claim": "about things made of gold",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "וידות סכינין של יום הכפורים של זהב"
        }
       }
      ],
@@ -1937,7 +1672,7 @@
      "value": "With the handles of axes and hatchets.",
      "claims": [
       {
-       "claim": "Abaye's later explanation",
+       "claim": "axes and hatchets",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1957,7 +1692,7 @@
      "value": "How does Abaye interpret after the objection?",
      "claims": [
       {
-       "claim": "Abaye interprets after the objection",
+       "claim": "asks the revised interpretation",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1988,7 +1723,7 @@
        }
       },
       {
-       "claim": "fourth: Yom Kippur knife handles, gold",
+       "claim": "knife handles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2008,7 +1743,7 @@
      "value": "list",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The element enumerates the four golden items named on lines 2 and 3, so a list fits."
+     "note": "The items form a list in the teaching."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2016,7 +1751,7 @@
      "value": "Abaye's two explanations side by side: handles of knives, then handles of axes and hatchets",
      "claims": [
       {
-       "claim": "first: knives",
+       "claim": "knife handles first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2027,7 +1762,7 @@
        }
       },
       {
-       "claim": "then: axes and hatchets",
+       "claim": "axe handles second",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2047,7 +1782,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The element sets Abaye's line 1 and line 4 explanations side by side, a contrast."
+     "note": "Two explanations are set side by side."
     }
    ]
   },
@@ -2063,82 +1798,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared every authored field of this topic with the Hebrew of its lines; no leftover earlier wording seen."
+     "note": "lines 4-11 and Rashi 4-19 matched to chandelier, objection and answer"
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Abaye on line 11 is the only named speaker; teachings are credited as teachings and Rashi as Rashi."
+     "note": "Abaye is named on line 11 only for the answer"
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared step labels, step texts, display and quiz fields; the same speaker is given throughout."
+     "note": "the teaching about sparks is anonymous and left so"
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Read takeaway, memory anchor, aha moment and quiz answers against the resolution; they agree."
+     "note": "takeaway matches line 11"
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution credits Abaye's line 11 answer, which closes before the tablet begins."
+     "note": "the objection is answered on line 11"
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Topic ends on line 11; nothing from 38a appears."
+     "note": "nothing from 38a"
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted to Gemara or Rashi lines, with 37a used only for the background prerequisite."
+     "note": "sunrise, watch and ma'amad claims match lines 6-10 and Rashi"
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the quoted lines."
+     "note": "three quizzes match lines 7-11"
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty and these lines state no halachic ruling that would require one."
+     "note": "finalRuling absent"
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the daf summary sentences for this topic against its lines."
+     "note": "summary sentence on Shema agrees"
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Checked learner question, tension, core move, resolution, takeaway, aha, blocker and anchor."
+     "note": "learning fields compared with lines 8-11"
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Checked both misconceptions and their corrections against the lines and Rashi."
+     "note": "misconceptions agree with lines 9-11"
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Related topic entries carry ids only, with no prose to go stale."
+     "note": "related 37a s03 and 37b s03 concern Helene"
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked both visualizable element descriptions against the lines and Rashi."
+     "note": "scene and timeline match Rashi 4-7 and 16"
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared step and quiz line links with where the quoted words stand."
+     "note": "refs on lines 4-11 carry the words"
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All references fall within lines 4 to 11."
+     "note": "quotes stay in lines 4-11 and Rashi 4-19"
     }
    ],
    "entries": [
@@ -2148,25 +1883,14 @@
      "value": "The sparks from Helene's golden chandelier",
      "claims": [
       {
-       "claim": "Helene's golden chandelier",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "אמו עשתה נברשת של זהב"
-       }
-      },
-      {
-       "claim": "sparks",
+       "claim": "sparks from Helene's chandelier",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       }
      ],
@@ -2179,77 +1903,66 @@
      "value": "'Helene, his mother, made a golden chandelier.' It was taught: when the sun rises, sparks come out of it, and everyone knows that the time to recite Shema has arrived. Rashi: the sun rises from the east and slants over the entrance of the Sanctuary; and the mitzvah of Shema is with sunrise.",
      "claims": [
       {
-       "claim": "Helene",
+       "claim": "Helene made a golden chandelier",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
-         4
+         5
         ],
-        "quote": "הילני"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       },
       {
-       "claim": "golden chandelier",
+       "claim": "taught: at sunrise",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         5
+         6
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "תנא בשעה שהחמה זורחת"
        }
       },
       {
-       "claim": "sparks at sunrise",
+       "claim": "sparks come out",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       },
       {
-       "claim": "all knew Shema time",
+       "claim": "all know time for Shema",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "והכל יודעין שהגיע זמן קריאת שמע"
        }
       },
       {
-       "claim": "Rashi: sun from east slants to entrance",
+       "claim": "Rashi: sun from east over the entrance",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
-         4
-        ],
-        "quote": "זהרורית שהחמה זורחת מן המזרח ונטה על פתח"
-       }
-      },
-      {
-       "claim": "of the Sanctuary",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         5,
          5
         ],
-        "quote": "ההיכל שהוא לצד מערבי"
+        "quote": "שהחמה זורחת מן המזרח ונטה על פתח ההיכל"
        }
       },
       {
-       "claim": "Rashi: mitzvah with sunrise",
+       "claim": "Shema's mitzvah with sunrise",
        "hebrew": {
         "src": "r",
         "lines": [
-         7,
+         6,
          7
         ],
         "quote": "מצותה עם הנץ החמה"
@@ -2265,7 +1978,7 @@
      "value": "elaboration",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 4 to 7 expand the Mishnah's chandelier with a taught detail, which is an elaboration."
+     "note": "It expands on the chandelier mentioned in the Mishnah."
     },
     {
      "path": "argumentFlow[yoma-037b-l08].label",
@@ -2273,18 +1986,7 @@
      "value": "Objection: reciting with the watch and the ma'amad",
      "claims": [
       {
-       "claim": "objection about reciting",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "מיתיבי הקורא את שמע שחרית"
-       }
-      },
-      {
-       "claim": "with watch and ma'amad",
+       "claim": "reciting with watch and ma'amad",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2301,21 +2003,10 @@
     {
      "path": "argumentFlow[yoma-037b-l08].text",
      "class": "SEMANTIC",
-     "value": "An objection is raised: one who recites the morning Shema with the men of the watch and the men of the ma'amad has not fulfilled the obligation, because the men of the watch are early and the men of the ma'amad are late. Rashi: the priests recite before day, lest the service draw on and keep them from reciting; the ma'amad delay until the service of the daily offering is finished.",
+     "value": "An objection is raised: one who recites the morning Shema with the men of the watch and the men of the ma'amad has not fulfilled the obligation, because the men of the watch are early and the men of the ma'amad are late. Rashi: the priests recite before day, lest the service draw on and keep them from reciting; the ma'amad delay until the service of the daily offering is finished. This is raised against 'everyone knows': these two groups did not recite at the time the sparks showed.",
      "claims": [
       {
-       "claim": "objection",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "מיתיבי הקורא את שמע שחרית"
-       }
-      },
-      {
-       "claim": "not fulfilled with them",
+       "claim": "has not fulfilled",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2352,10 +2043,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         9,
+         7,
          9
         ],
-        "quote": "מקדימין לקרותה קודם היום"
+        "quote": "שהכהנים שהעבודה מוטלת עליהם מקדימין לקרותה קודם היום"
        }
       },
       {
@@ -2364,31 +2055,20 @@
         "src": "r",
         "lines": [
          10,
-         10
+         11
         ],
-        "quote": "שמא תמשך עליהן העבודה וימנעו"
+        "quote": "שמא תמשך עליהן העבודה וימנעו לקרות"
        }
       },
       {
-       "claim": "ma'amad delay until finished",
+       "claim": "ma'amad wait till tamid ends",
        "hebrew": {
         "src": "r",
         "lines": [
          16,
-         16
-        ],
-        "quote": "לקרות עד כלות"
-       }
-      },
-      {
-       "claim": "the daily offering service",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         17,
          17
         ],
-        "quote": "עבודת התמיד"
+        "quote": "לקרות עד כלות עבודת התמיד"
        }
       }
      ],
@@ -2401,7 +2081,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Meitivi on line 8 raises a teaching against the chandelier signal, a challenge."
+     "note": "Meitivi sets a teaching against the claim that all knew."
     },
     {
      "path": "argumentFlow[yoma-037b-l11].label",
@@ -2409,7 +2089,7 @@
      "value": "Abaye: for the rest of the people in Jerusalem",
      "claims": [
       {
-       "claim": "Abaye's answer",
+       "claim": "Abaye: rest of Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2429,7 +2109,7 @@
      "value": "Abaye said: for the rest of the people in Jerusalem. Rashi: for those who come into the courtyard it is a sign announcing the time to recite Shema.",
      "claims": [
       {
-       "claim": "Abaye's answer",
+       "claim": "for the rest of the people",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2440,25 +2120,14 @@
        }
       },
       {
-       "claim": "Rashi: those who come",
+       "claim": "Rashi: sign for those coming to courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         17
+         19
         ],
-        "quote": "לשאר עמא. הבאים"
-       }
-      },
-      {
-       "claim": "into the courtyard it is a sign",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         18,
-         18
-        ],
-        "quote": "בעזרה הוא סימן להודיע זמן קריאת"
+        "quote": "הבאים בעזרה הוא סימן להודיע זמן קריאת שמע"
        }
       }
      ],
@@ -2471,7 +2140,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Abaye's words on line 11 resolve the objection, an answer."
+     "note": "Abaye answers the objection by limiting whom the sign served."
     },
     {
      "path": "difficulty",
@@ -2479,7 +2148,7 @@
      "value": "intro",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "One teaching, one objection and one short answer on lines 4 to 11 make an introductory topic."
+     "note": "One objection with a one-line answer is introductory."
     },
     {
      "path": "display.hint",
@@ -2509,14 +2178,14 @@
        }
       },
       {
-       "claim": "sparks a sign for the rest of the people",
+       "claim": "for whom the sparks signal",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
-         11
+         6,
+         7
         ],
-        "quote": "אמר אביי לשאר עמא דבירושלים"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       }
      ],
@@ -2529,14 +2198,14 @@
      "value": "Helene's golden chandelier and the time for Shema",
      "claims": [
       {
-       "claim": "chandelier",
+       "claim": "Helene's chandelier",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       },
       {
@@ -2545,9 +2214,9 @@
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "והכל יודעין שהגיע זמן קריאת שמע"
        }
       }
      ],
@@ -2560,25 +2229,14 @@
      "value": "Helene, his mother, made a golden chandelier. It was taught: when the sun rises, sparks come out of it, and everyone knows that the time to recite Shema has arrived. An objection is raised: one who recites the morning Shema with the men of the priestly watch and the men of the ma'amad has not fulfilled the obligation, because the men of the watch are early and the men of the ma'amad are late. Abaye answers: it was for the rest of the people in Jerusalem. Rashi: for those who come into the courtyard it is a sign announcing the time to recite Shema.",
      "claims": [
       {
-       "claim": "Helene",
+       "claim": "chandelier made",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
-         4
-        ],
-        "quote": "הילני"
-       }
-      },
-      {
-       "claim": "golden chandelier",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       },
       {
@@ -2587,24 +2245,13 @@
         "src": "g",
         "lines": [
          6,
-         6
-        ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
-       }
-      },
-      {
-       "claim": "all knew",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
          7
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       },
       {
-       "claim": "objection",
+       "claim": "objection about reciting",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2637,18 +2284,7 @@
        }
       },
       {
-       "claim": "ma'amad late",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "ואנשי מעמד מאחרים"
-       }
-      },
-      {
-       "claim": "Abaye: rest of people",
+       "claim": "Abaye's answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2659,25 +2295,14 @@
        }
       },
       {
-       "claim": "Rashi: comers",
+       "claim": "Rashi: those in courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         17
+         19
         ],
-        "quote": "לשאר עמא. הבאים"
-       }
-      },
-      {
-       "claim": "sign for Shema time",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         18,
-         18
-        ],
-        "quote": "בעזרה הוא סימן להודיע זמן קריאת"
+        "quote": "הבאים בעזרה הוא סימן להודיע זמן קריאת שמע"
        }
       }
      ],
@@ -2690,14 +2315,14 @@
      "value": "The golden chandelier that Helene made.",
      "claims": [
       {
-       "claim": "Helene made the chandelier",
+       "claim": "the chandelier Helene made",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       }
      ],
@@ -2710,14 +2335,14 @@
      "value": "נִבְרֶשֶׁת",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "nivreshet on line 5",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       }
      ],
@@ -2730,14 +2355,14 @@
      "value": "nivreshet",
      "claims": [
       {
-       "claim": "transliterates chandelier term",
+       "claim": "transliteration nivreshet",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "אמו עשתה נברשת של זהב"
+        "quote": "הילני אמו עשתה נברשת של זהב"
        }
       }
      ],
@@ -2750,25 +2375,14 @@
      "value": "The men of the priestly watch. Rashi: the priests, on whom the service falls.",
      "claims": [
       {
-       "claim": "men of the watch",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
-       }
-      },
-      {
-       "claim": "Rashi: priests bearing the service",
+       "claim": "Rashi: priests with service duty",
        "hebrew": {
         "src": "r",
         "lines": [
-         8,
-         8
+         7,
+         9
         ],
-        "quote": "שהכהנים שהעבודה מוטלת"
+        "quote": "שהכהנים שהעבודה מוטלת עליהם מקדימין לקרותה קודם היום"
        }
       }
      ],
@@ -2781,14 +2395,14 @@
      "value": "אַנְשֵׁי מִשְׁמָר",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "anshei mishmar",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         10
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "מפני שאנשי משמר משכימין"
        }
       }
      ],
@@ -2801,14 +2415,14 @@
      "value": "anshei mishmar",
      "claims": [
       {
-       "claim": "transliterates watch term",
+       "claim": "transliteration anshei mishmar",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         10
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "מפני שאנשי משמר משכימין"
        }
       }
      ],
@@ -2821,36 +2435,14 @@
      "value": "The men of the ma'amad. Rashi: Israelites who stand over the offering as agents of the community.",
      "claims": [
       {
-       "claim": "men of the ma'amad",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
-       }
-      },
-      {
-       "claim": "Israelites who stand",
+       "claim": "Rashi: Israelites as community's agents",
        "hebrew": {
         "src": "r",
         "lines": [
          11,
-         11
-        ],
-        "quote": "ישראל העומדים"
-       }
-      },
-      {
-       "claim": "agents of community over offering",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         12,
          12
         ],
-        "quote": "בשליחות הצבור על הקרבן"
+        "quote": "ישראל העומדים בשליחות הצבור על הקרבן"
        }
       }
      ],
@@ -2863,14 +2455,14 @@
      "value": "אַנְשֵׁי מַעֲמָד",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "anshei ma'amad",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         11
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "ואנשי מעמד מאחרים"
        }
       }
      ],
@@ -2883,14 +2475,14 @@
      "value": "anshei ma'amad",
      "claims": [
       {
-       "claim": "transliterates ma'amad term",
+       "claim": "transliteration anshei ma'amad",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         10,
+         11
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
+        "quote": "ואנשי מעמד מאחרים"
        }
       }
      ],
@@ -2903,69 +2495,36 @@
      "value": "Rashi ties both groups' timing to the offering: the priests recite before day lest the service draw on and they be kept from reciting, and the ma'amad wait until the service of the daily offering is finished.",
      "claims": [
       {
-       "claim": "priests bear the service",
+       "claim": "priests recite before day",
        "hebrew": {
         "src": "r",
         "lines": [
-         8,
-         8
-        ],
-        "quote": "שהכהנים שהעבודה מוטלת"
-       }
-      },
-      {
-       "claim": "recite before day",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         9,
+         7,
          9
         ],
-        "quote": "מקדימין לקרותה קודם היום"
+        "quote": "שהכהנים שהעבודה מוטלת עליהם מקדימין לקרותה קודם היום"
        }
       },
       {
-       "claim": "lest service draw on",
+       "claim": "lest they be prevented",
        "hebrew": {
         "src": "r",
         "lines": [
          10,
-         10
+         11
         ],
-        "quote": "שמא תמשך עליהן העבודה וימנעו"
+        "quote": "שמא תמשך עליהן העבודה וימנעו לקרות"
        }
       },
       {
-       "claim": "ma'amad over the offering",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "בשליחות הצבור על הקרבן"
-       }
-      },
-      {
-       "claim": "delay until completion",
+       "claim": "ma'amad after tamid",
        "hebrew": {
         "src": "r",
         "lines": [
          16,
-         16
-        ],
-        "quote": "לקרות עד כלות"
-       }
-      },
-      {
-       "claim": "of the daily offering service",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         17,
          17
         ],
-        "quote": "עבודת התמיד"
+        "quote": "לקרות עד כלות עבודת התמיד"
        }
       }
      ],
@@ -2978,7 +2537,7 @@
      "value": "Abaye answers that the sign was for the rest of the people in Jerusalem. Rashi: those who come into the courtyard, for whom it announces the time to recite Shema.",
      "claims": [
       {
-       "claim": "sign for the rest in Jerusalem",
+       "claim": "sign for the rest of the people",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2989,25 +2548,14 @@
        }
       },
       {
-       "claim": "Rashi: comers",
+       "claim": "Rashi: those coming into courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         17
+         19
         ],
-        "quote": "לשאר עמא. הבאים"
-       }
-      },
-      {
-       "claim": "announces time",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         18,
-         18
-        ],
-        "quote": "בעזרה הוא סימן להודיע זמן קריאת"
+        "quote": "הבאים בעזרה הוא סימן להודיע זמן קריאת שמע"
        }
       }
      ],
@@ -3025,13 +2573,13 @@
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "והכל יודעין שהגיע זמן קריאת שמע"
        }
       },
       {
-       "claim": "watch early",
+       "claim": "yet watch early",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3042,7 +2590,7 @@
        }
       },
       {
-       "claim": "ma'amad late",
+       "claim": "and ma'amad late",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3073,29 +2621,7 @@
      "value": "For whom did the sparks from Helene's chandelier signal the time to recite Shema?",
      "claims": [
       {
-       "claim": "sparks from the chandelier",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
-       }
-      },
-      {
-       "claim": "signal of Shema time",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
-       }
-      },
-      {
-       "claim": "for whom is answered by Abaye",
+       "claim": "for whom the sparks signalled",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3120,24 +2646,13 @@
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "והכל יודעין שהגיע זמן קריאת שמע"
        }
       },
       {
-       "claim": "watch and ma'amad do not recite on time",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מפני שאנשי משמר משכימין"
-       }
-      },
-      {
-       "claim": "Abaye: rest of the people",
+       "claim": "meant the rest of Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3179,7 +2694,7 @@
        }
       },
       {
-       "claim": "sparks for the rest",
+       "claim": "sparks for others",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3199,7 +2714,7 @@
      "value": "The objection is answered on the page by Abaye: the sign was for the rest of the people in Jerusalem.",
      "claims": [
       {
-       "claim": "Abaye answers for the rest",
+       "claim": "Abaye's answer resolves it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3219,7 +2734,7 @@
      "value": "Abaye explains the sparks as a sign for the rest of the people in Jerusalem, while the men of the watch were early and the men of the ma'amad were late.",
      "claims": [
       {
-       "claim": "sign for the rest",
+       "claim": "sign for the rest of the people",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3261,7 +2776,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point taken is whom the sparks served, an explanatory idea rather than a ruling."
+     "note": "It explains whom the sign served."
     },
     {
      "path": "misconceptions[0].correction",
@@ -3269,7 +2784,7 @@
      "value": "The men of the watch are early (Rashi: they recite before day). Abaye says the sign was for the rest of the people in Jerusalem.",
      "claims": [
       {
-       "claim": "watch early",
+       "claim": "watch are early",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3284,14 +2799,14 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         9,
+         7,
          9
         ],
-        "quote": "מקדימין לקרותה קודם היום"
+        "quote": "שהכהנים שהעבודה מוטלת עליהם מקדימין לקרותה קודם היום"
        }
       },
       {
-       "claim": "Abaye: rest of people",
+       "claim": "sign for others",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3311,25 +2826,14 @@
      "value": "The sparks told the men of the priestly watch when to recite Shema.",
      "claims": [
       {
-       "claim": "misconception against watch being early",
+       "claim": "error that sparks told the watch",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
-         10
+         6,
+         7
         ],
-        "quote": "מפני שאנשי משמר משכימין"
-       }
-      },
-      {
-       "claim": "sign was for others",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "אמר אביי לשאר עמא דבירושלים"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       }
      ],
@@ -3384,7 +2888,7 @@
      "value": "One who recites the morning Shema with the men of the watch or the ma'amad has recited it at the right time.",
      "claims": [
       {
-       "claim": "misconception against has not fulfilled",
+       "claim": "error that reciting with them is in time",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3404,14 +2908,14 @@
      "value": "That the time to recite Shema had arrived.",
      "claims": [
       {
-       "claim": "all knew the time had arrived",
+       "claim": "time to recite Shema had arrived",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "והכל יודעין שהגיע זמן קריאת שמע"
        }
       }
      ],
@@ -3424,25 +2928,14 @@
      "value": "What did everyone know when sparks came out of the chandelier?",
      "claims": [
       {
-       "claim": "sparks came out",
+       "claim": "sparks from chandelier",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
-        ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
-       }
-      },
-      {
-       "claim": "everyone knew",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
          7
         ],
-        "quote": "ממנה והכל יודעין שהגיע זמן קריאת"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       }
      ],
@@ -3486,25 +2979,14 @@
      "value": "Why has one who recites the morning Shema with the men of the watch and the men of the ma'amad not fulfilled the obligation?",
      "claims": [
       {
-       "claim": "reciting with them does not fulfil",
+       "claim": "why not fulfilled",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         8,
+         8
         ],
-        "quote": "עם אנשי משמר ואנשי מעמד לא יצא"
-       }
-      },
-      {
-       "claim": "reason given",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מפני שאנשי משמר משכימין"
+        "quote": "מיתיבי הקורא את שמע שחרית"
        }
       }
      ],
@@ -3517,7 +2999,7 @@
      "value": "For the rest of the people in Jerusalem.",
      "claims": [
       {
-       "claim": "answer",
+       "claim": "rest of people in Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3537,7 +3019,7 @@
      "value": "For whom, according to Abaye, was the sign?",
      "claims": [
       {
-       "claim": "Abaye states for whom",
+       "claim": "for whom the sign",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3562,31 +3044,20 @@
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
+        "quote": "ניצוצות יוצאין ממנה"
        }
       },
       {
-       "claim": "Rashi: from east slanting to entrance",
+       "claim": "Rashi: east over entrance",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
-         4
-        ],
-        "quote": "זהרורית שהחמה זורחת מן המזרח ונטה על פתח"
-       }
-      },
-      {
-       "claim": "of the Sanctuary",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         5,
          5
         ],
-        "quote": "ההיכל שהוא לצד מערבי"
+        "quote": "שהחמה זורחת מן המזרח ונטה על פתח ההיכל"
        }
       }
      ],
@@ -3599,7 +3070,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The element pictures the sparks leaving the chandelier at sunrise, a visual scene."
+     "note": "It pictures a physical scene."
     },
     {
      "path": "visualizableElements[1].item",
@@ -3607,58 +3078,36 @@
      "value": "Times of reciting Shema: the watch early (Rashi: before day), the sparks at sunrise, the ma'amad late (Rashi: when the service of the daily offering is finished)",
      "claims": [
       {
-       "claim": "watch early",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מפני שאנשי משמר משכימין"
-       }
-      },
-      {
-       "claim": "Rashi: before day",
+       "claim": "watch before day",
        "hebrew": {
         "src": "r",
         "lines": [
-         9,
+         7,
          9
         ],
-        "quote": "מקדימין לקרותה קודם היום"
+        "quote": "שהכהנים שהעבודה מוטלת עליהם מקדימין לקרותה קודם היום"
        }
       },
       {
        "claim": "sparks at sunrise",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "בשעה שהחמה זורחת ניצוצות יוצאין"
+        "quote": "מצותה עם הנץ החמה"
        }
       },
       {
-       "claim": "ma'amad late",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "ואנשי מעמד מאחרים"
-       }
-      },
-      {
-       "claim": "until daily offering service finished",
+       "claim": "ma'amad after tamid",
        "hebrew": {
         "src": "r",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "לקרות עד כלות"
+        "quote": "לקרות עד כלות עבודת התמיד"
        }
       }
      ],
@@ -3671,7 +3120,7 @@
      "value": "timeline",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The element orders early, sunrise and late recitation in time, a timeline."
+     "note": "Three reciting times are ordered in time."
     }
    ]
   },
@@ -3687,82 +3136,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared every authored field of this topic with the Hebrew of its lines; no leftover earlier wording seen."
+     "note": "lines 12-19, the catchword and Rashi 19-25 checked for both objections"
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Reish Lakish in the name of R. Yannai on line 14 is named the same way everywhere."
+     "note": "Reish Lakish citing R. Yannai and the unnamed objections matched"
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared step labels, step texts, display and quiz fields; the same speaker is given throughout."
+     "note": "the answer with 'there' is not attributed to a sage"
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Read takeaway, memory anchor, aha moment and quiz answers against the resolution; they agree."
+     "note": "takeaway keeps second objection still being answered"
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution, misconception and summary all say the second answer only begins with hatam."
+     "note": "the second answer only begins, stated so"
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The content of the hatam answer and the abbreviation scheme of 38a are not stated anywhere."
+     "note": "no 38a content beyond saying it continues"
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted to Gemara or Rashi lines, with 37a used only for the background prerequisite."
+     "note": "initials, priest and signs claims match Rashi 21-24"
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the quoted lines."
+     "note": "three quizzes match lines 13-17"
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty and these lines state no halachic ruling that would require one."
+     "note": "finalRuling absent for an open sugya"
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the daf summary sentences for this topic against its lines."
+     "note": "summary sentence on the tablet agrees"
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Checked learner question, tension, core move, resolution, takeaway, aha, blocker and anchor."
+     "note": "learning fields compared with lines 12-19"
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Checked both misconceptions and their corrections against the lines and Rashi."
+     "note": "misconceptions agree with Rashi 21-22 and line 19"
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Related topic entries carry ids only, with no prose to go stale."
+     "note": "related 37b s02 and 38a s01 concern Helene's gifts"
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked both visualizable element descriptions against the lines and Rashi."
+     "note": "priest scene and two readings match"
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared step and quiz line links with where the quoted words stand."
+     "note": "refs on lines 12-19 carry the words"
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All references fall within lines 12 to 19."
+     "note": "quotes stay in lines 12-19 and Rashi 19-25"
     }
    ],
    "entries": [
@@ -3772,14 +3221,14 @@
      "value": "Inference: a scroll may be written for a child",
      "claims": [
       {
-       "claim": "scroll for a child inferred",
+       "claim": "scroll for a child",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         12,
          13
         ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
        }
       }
      ],
@@ -3789,10 +3238,10 @@
     {
      "path": "argumentFlow[yoma-037b-l12].text",
      "class": "SEMANTIC",
-     "value": "'She also made a tablet.' Learn from this: one may write a scroll for a child to learn from. Rashi: this is a dispute in tractate Gittin, in the chapter HaNizakin.",
+     "value": "'She', Helene, 'also made a tablet.' Learn from this: one may write a scroll for a child to learn from. Rashi: this is a dispute in tractate Gittin, in the chapter HaNizakin.",
      "claims": [
       {
-       "claim": "she also made a tablet",
+       "claim": "she made a tablet",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3803,47 +3252,25 @@
        }
       },
       {
-       "claim": "learn from this",
+       "claim": "learn a child's scroll may be written",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         12
-        ],
-        "quote": "שמעת מינה"
-       }
-      },
-      {
-       "claim": "scroll for a child",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
          13
         ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
        }
       },
       {
-       "claim": "Rashi: it is a dispute",
+       "claim": "Rashi: dispute in Gittin",
        "hebrew": {
         "src": "r",
         "lines": [
          19,
-         19
+         21
         ],
-        "quote": "ופלוגתא"
-       }
-      },
-      {
-       "claim": "in Gittin, HaNizakin",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         20,
-         20
-        ],
-        "quote": "היא במסכת גיטין בפרק הניזקין"
+        "quote": "ופלוגתא היא במסכת גיטין בפרק הניזקין"
        }
       }
      ],
@@ -3856,7 +3283,7 @@
      "value": "derivation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Shamat mina on line 12 draws a rule from the tablet, a derivation."
+     "note": "An inference is drawn from the tablet."
     },
     {
      "path": "argumentFlow[yoma-037b-l13].label",
@@ -3864,14 +3291,14 @@
      "value": "Reish Lakish in the name of R. Yannai: with alef-bet",
      "claims": [
       {
-       "claim": "Reish Lakish citing R. Yannai",
+       "claim": "with alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -3881,17 +3308,17 @@
     {
      "path": "argumentFlow[yoma-037b-l13].text",
      "class": "SEMANTIC",
-     "value": "Reish Lakish said in the name of R. Yannai: with alef-bet (באלף בית). Rashi: the initial letters of the words.",
+     "value": "Reish Lakish said in the name of R. Yannai: with alef-bet (באלף בית). Rashi: the initial letters of the words. This removes the proof: a tablet with only initial letters is not a written-out scroll, so it does not show that one may write a scroll for a child.",
      "claims": [
       {
-       "claim": "Reish Lakish: alef-bet",
+       "claim": "Reish Lakish in R. Yannai's name",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
@@ -3899,10 +3326,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אותיות של ראשי התיבות"
        }
       }
      ],
@@ -3915,7 +3342,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Reish Lakish's words on lines 13 to 14 say how the tablet was written, an explanation."
+     "note": "It reinterprets the tablet to remove the proof."
     },
     {
      "path": "argumentFlow[yoma-037b-l14].label",
@@ -3923,25 +3350,14 @@
      "value": "First objection: he writes what is written on the tablet",
      "claims": [
       {
-       "claim": "first objection",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "באלף בית מיתיבי"
-       }
-      },
-      {
        "claim": "writes what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       }
      ],
@@ -3951,10 +3367,10 @@
     {
      "path": "argumentFlow[yoma-037b-l14].text",
      "class": "SEMANTIC",
-     "value": "An objection is raised: when he writes, he looks and writes what is written on the tablet. Rashi: this is the priest who writes the scroll to give her to drink.",
+     "value": "An objection is raised to Reish Lakish: when he writes, he looks and writes what is written on the tablet. Rashi: this is the priest who writes the scroll to give her to drink. She is the sotah, a wife suspected of being unfaithful. 'What is written on the tablet' sounds as if the words themselves were there, not only initials.",
      "claims": [
       {
-       "claim": "objection raised",
+       "claim": "objection to Reish Lakish",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3965,36 +3381,25 @@
        }
       },
       {
-       "claim": "writes what is written",
+       "claim": "looks and writes what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       },
       {
-       "claim": "Rashi: the priest",
+       "claim": "Rashi: priest writing for her drinking",
        "hebrew": {
         "src": "r",
         "lines": [
          22,
-         22
-        ],
-        "quote": "כשהוא כותב. כהן"
-       }
-      },
-      {
-       "claim": "to give her to drink",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         23,
          23
         ],
-        "quote": "הכותב את המגילה להשקותה"
+        "quote": "כהן הכותב את המגילה להשקותה"
        }
       }
      ],
@@ -4007,7 +3412,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Meitivi on line 14 objects to the alef-bet statement, a challenge."
+     "note": "A teaching is raised against the explanation."
     },
     {
      "path": "argumentFlow[yoma-037b-l16].label",
@@ -4015,14 +3420,14 @@
      "value": "Answer: read 'like what is written'",
      "claims": [
       {
-       "claim": "answer emends to like what is written",
+       "claim": "read like what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       }
      ],
@@ -4040,9 +3445,9 @@
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
@@ -4050,7 +3455,7 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         24,
+         23,
          24
         ],
         "quote": "לפי סימני האותיות"
@@ -4066,7 +3471,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Eima on line 16 rereads the teaching to meet the objection, an answer."
+     "note": "The wording is emended to answer the objection."
     },
     {
      "path": "argumentFlow[yoma-037b-l17].label",
@@ -4074,25 +3479,14 @@
      "value": "Second objection: the words on the tablet are quoted",
      "claims": [
       {
-       "claim": "second objection",
+       "claim": "words on the tablet quoted",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         18,
+         18
         ],
-        "quote": "מיתיבי כשהוא כותב רואה וכותב"
-       }
-      },
-      {
-       "claim": "quotes the words",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "ומה כתוב בטבלא"
        }
       }
      ],
@@ -4102,10 +3496,10 @@
     {
      "path": "argumentFlow[yoma-037b-l17].text",
      "class": "SEMANTIC",
-     "value": "An objection is raised: when he writes, he looks and writes what is written on the tablet. And what is written on the tablet? 'If a man lay with you', 'and if he did not lie', 'if you went astray', 'if you did not go astray'. The answer begins with 'there' (התם) and continues on the next amud.",
+     "value": "Another objection is raised to Reish Lakish: when the priest writes, he looks and writes what is written on the tablet. And what is written on the tablet? 'If a man lay with you', 'and if he did not lie', 'if you went astray', 'if you did not go astray'. Here whole phrases of the sotah section are quoted as being on the tablet, not initial letters. The answer begins with 'there' (התם) and continues on the next amud.",
      "claims": [
       {
-       "claim": "second objection",
+       "claim": "another objection",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4116,25 +3510,25 @@
        }
       },
       {
-       "claim": "what is written on the tablet",
+       "claim": "what is written on it",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
          18
         ],
-        "quote": "מה שכתוב בטבלא ומה כתוב בטבלא אם"
+        "quote": "ומה כתוב בטבלא"
        }
       },
       {
-       "claim": "the quoted conditions",
+       "claim": "phrases of the sotah section",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "אם שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
        }
       },
       {
@@ -4158,7 +3552,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A second meitivi on line 17 objects again, a challenge."
+     "note": "A second teaching presses the difficulty."
     },
     {
      "path": "difficulty",
@@ -4166,7 +3560,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two objections with an emended wording on lines 14 to 19 call for more than introductory effort."
+     "note": "Two objections and a rewording make it intermediate."
     },
     {
      "path": "display.hint",
@@ -4174,36 +3568,25 @@
      "value": "Did the tablet carry the words themselves, or only the initial letters of the words?",
      "claims": [
       {
-       "claim": "words written",
+       "claim": "initial letters",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
-         15
-        ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
-       }
-      },
-      {
-       "claim": "alef-bet",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Rashi: initial letters",
+       "claim": "or the words themselves",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
-         22,
-         22
+         18,
+         19
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אם שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
        }
       }
      ],
@@ -4216,25 +3599,14 @@
      "value": "Helene's tablet: a scroll for a child, and what was written on the tablet",
      "claims": [
       {
-       "claim": "tablet",
+       "claim": "a scroll for a child",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         12
-        ],
-        "quote": "ואף היא עשתה טבלא"
-       }
-      },
-      {
-       "claim": "scroll for a child",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
          13
         ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
        }
       },
       {
@@ -4245,7 +3617,7 @@
          18,
          18
         ],
-        "quote": "מה שכתוב בטבלא ומה כתוב בטבלא אם"
+        "quote": "ומה כתוב בטבלא"
        }
       }
      ],
@@ -4255,10 +3627,10 @@
     {
      "path": "display.whats",
      "class": "SEMANTIC",
-     "value": "'She also made a tablet.' The Gemara infers: one may write a scroll for a child to learn from. Reish Lakish in the name of R. Yannai says: with alef-bet (Rashi: the initial letters of the words). An objection: when he writes (Rashi: the priest writing the scroll to give her to drink), he looks and writes what is written on the tablet. The answer: say, he looks and writes like what is written on the tablet. A second objection adds what is written on the tablet: 'if a man lay with you', 'and if he did not lie', 'if you went astray', 'if you did not go astray'. The answer begins with 'there' and continues on the next amud.",
+     "value": "'She also made a tablet.' The Gemara infers: one may write a scroll for a child to learn from. Reish Lakish in the name of R. Yannai says: with alef-bet (Rashi: the initial letters of the words). So the tablet was not a written-out scroll, and it proves nothing about a child's scroll. The tablet held words from the section of the sotah, a wife suspected of being unfaithful. An objection to Reish Lakish: when he writes (Rashi: the priest writing the scroll to give the sotah to drink), he looks and writes what is written on the tablet. The answer: say, he looks and writes like what is written on the tablet. A second objection adds what is written on the tablet: 'if a man lay with you', 'and if he did not lie', 'if you went astray', 'if you did not go astray'. The answer begins with 'there' and continues on the next amud.",
      "claims": [
       {
-       "claim": "tablet",
+       "claim": "she made a tablet",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4269,80 +3641,58 @@
        }
       },
       {
-       "claim": "scroll for a child",
+       "claim": "child's scroll inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
+       }
+      },
+      {
+       "claim": "Reish Lakish's alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
+         14
         ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Reish Lakish alef-bet",
+       "claim": "Rashi: initials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אותיות של ראשי התיבות"
+       }
+      },
+      {
+       "claim": "words of the sotah section",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
-         14
+         18,
+         19
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אם שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
        }
       },
       {
-       "claim": "Rashi initials",
+       "claim": "Rashi: the priest",
        "hebrew": {
         "src": "r",
         "lines": [
          22,
-         22
-        ],
-        "quote": "ראשי התיבות"
-       }
-      },
-      {
-       "claim": "objection",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "באלף בית מיתיבי"
-       }
-      },
-      {
-       "claim": "Rashi: priest",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "כשהוא כותב. כהן"
-       }
-      },
-      {
-       "claim": "to give her to drink",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         23,
          23
         ],
-        "quote": "הכותב את המגילה להשקותה"
-       }
-      },
-      {
-       "claim": "writes what is written",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כהן הכותב את המגילה להשקותה"
        }
       },
       {
@@ -4351,9 +3701,9 @@
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
@@ -4361,25 +3711,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         18,
+         18
         ],
-        "quote": "מיתיבי כשהוא כותב רואה וכותב"
+        "quote": "ומה כתוב בטבלא"
        }
       },
       {
-       "claim": "quoted words",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
-       }
-      },
-      {
-       "claim": "answer begins with there",
+       "claim": "answer begins",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4399,7 +3738,7 @@
      "value": "The tablet that Helene made; the one who writes the scroll looks at the tablet and writes.",
      "claims": [
       {
-       "claim": "Helene made it",
+       "claim": "the tablet she made",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4415,9 +3754,9 @@
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       }
      ],
@@ -4430,7 +3769,7 @@
      "value": "טַבְלָא",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "tavla on line 12",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4450,7 +3789,7 @@
      "value": "tavla",
      "claims": [
       {
-       "claim": "transliterates tablet term",
+       "claim": "transliteration tavla",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4470,25 +3809,14 @@
      "value": "With alef-bet. Rashi: the initial letters of the words.",
      "claims": [
       {
-       "claim": "with alef-bet",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
-       }
-      },
-      {
        "claim": "Rashi: initial letters",
        "hebrew": {
         "src": "r",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אותיות של ראשי התיבות"
        }
       }
      ],
@@ -4501,14 +3829,14 @@
      "value": "בְּאָלֶף בֵּית",
      "claims": [
       {
-       "claim": "term on the page",
+       "claim": "be'alef bet",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -4521,14 +3849,14 @@
      "value": "be'alef bet",
      "claims": [
       {
-       "claim": "transliterates alef-bet term",
+       "claim": "transliteration be'alef bet",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -4541,25 +3869,14 @@
      "value": "The first answer turns on a small change in the wording: not 'what is written' (מה שכתוב) but 'like what is written' (כמה שכתוב) on the tablet.",
      "claims": [
       {
-       "claim": "what is written",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
-       }
-      },
-      {
-       "claim": "like what is written",
+       "claim": "change from mah to kemah",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       }
      ],
@@ -4569,50 +3886,61 @@
     {
      "path": "learning.coreMove",
      "class": "SEMANTIC",
-     "value": "The first objection is answered by reading 'like what is written on the tablet' in place of 'what is written on the tablet' (Rashi: according to the signs of the letters). The second objection quotes the words on the tablet, and its answer begins with 'there'.",
+     "value": "Reish Lakish's answer removes the proof about a child's scroll, because a tablet of initial letters is not a written-out scroll. Two objections are then raised to his answer. The first objection is answered by reading 'like what is written on the tablet' in place of 'what is written on the tablet' (Rashi: according to the signs of the letters). The second objection quotes the words on the tablet, and its answer begins with 'there'.",
      "claims": [
       {
-       "claim": "original wording",
+       "claim": "answer removes proof",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
-         15
+         13,
+         14
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "emended wording",
+       "claim": "initials not a scroll",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אותיות של ראשי התיבות"
+       }
+      },
+      {
+       "claim": "first objection reread",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
-       "claim": "Rashi: letter signs",
+       "claim": "Rashi: by letter signs",
        "hebrew": {
         "src": "r",
         "lines": [
-         24,
+         23,
          24
         ],
         "quote": "לפי סימני האותיות"
        }
       },
       {
-       "claim": "second quotes the words",
+       "claim": "second quotes words",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         19
+         18,
+         18
         ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "ומה כתוב בטבלא"
        }
       },
       {
@@ -4640,43 +3968,32 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Rashi initials",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "ראשי התיבות"
-       }
-      },
-      {
-       "claim": "first objection",
+       "claim": "against looking and writing",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       },
       {
-       "claim": "second quotes words",
+       "claim": "and quoted words",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         19
+         18,
+         18
         ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "ומה כתוב בטבלא"
        }
       }
      ],
@@ -4689,25 +4006,25 @@
      "value": "What may be learned from Helene's tablet, and how was it written?",
      "claims": [
       {
-       "claim": "something is learned from the tablet",
+       "claim": "what may be learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
+       }
+      },
+      {
+       "claim": "how it was written",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
-       }
-      },
-      {
-       "claim": "how written: alef-bet",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -4720,25 +4037,25 @@
      "value": "Learners may read 'with alef-bet' as meaning that the tablet taught the alphabet. Rashi explains it as the initial letters of the words.",
      "claims": [
       {
-       "claim": "alef-bet statement",
+       "claim": "with alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Rashi: initials",
+       "claim": "Rashi means initials",
        "hebrew": {
         "src": "r",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אותיות של ראשי התיבות"
        }
       }
      ],
@@ -4756,20 +4073,20 @@
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       },
       {
-       "claim": "answer: like what is written",
+       "claim": "like what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
@@ -4777,14 +4094,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "אם שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
        }
       },
       {
-       "claim": "answer only begun",
+       "claim": "only begun",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4809,9 +4126,9 @@
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
@@ -4832,43 +4149,43 @@
     {
      "path": "learning.takeaway.text",
      "class": "SEMANTIC",
-     "value": "The Gemara infers from the tablet that one may write a scroll for a child to learn from. Reish Lakish in the name of R. Yannai says the tablet was with alef-bet, and the second objection to this is still being answered at the foot of the amud.",
+     "value": "The Gemara tries to prove from the tablet that one may write a scroll for a child to learn from. Reish Lakish in the name of R. Yannai removes the proof: the tablet was with alef-bet, only initial letters as Rashi explains. The second objection to his answer is still being answered at the foot of the amud.",
      "claims": [
       {
-       "claim": "inference",
+       "claim": "attempted proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
+       }
+      },
+      {
+       "claim": "removed by alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
-       }
-      },
-      {
-       "claim": "Reish Lakish: alef-bet",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "second objection quotes words",
+       "claim": "initials",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         19,
-         19
+         21,
+         22
         ],
-        "quote": "שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
+        "quote": "אותיות של ראשי התיבות"
        }
       },
       {
-       "claim": "still being answered at the foot",
+       "claim": "second still answering",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4880,12 +4197,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "",
-     "defect": "S3: the takeaway gives the inference of a child's scroll and then Reish Lakish's alef-bet statement without saying that this statement deflects the inference, so the link between the two is left for the learner to supply.",
-     "leadRuling": {
-      "severity": "S3",
-      "ruling": "The steps state that Reish Lakish's words deflect the inference; the takeaway leaves it unsaid."
-     }
+     "note": ""
     },
     {
      "path": "learning.takeaway.type",
@@ -4893,7 +4205,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point taken concerns writing a partial scroll and how the tablet was written, and no final ruling is reached."
+     "note": "It records an inference and the challenges to rejecting it."
     },
     {
      "path": "misconceptions[0].correction",
@@ -4901,14 +4213,14 @@
      "value": "Rashi explains it as the initial letters of the words.",
      "claims": [
       {
-       "claim": "Rashi's explanation",
+       "claim": "Rashi: initial letters of words",
        "hebrew": {
         "src": "r",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אותיות של ראשי התיבות"
        }
       }
      ],
@@ -4921,25 +4233,14 @@
      "value": "'With alef-bet' means that the tablet was arranged in alphabetical order.",
      "claims": [
       {
-       "claim": "misconception about the alef-bet statement",
+       "claim": "error about alphabetical order",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
-       }
-      },
-      {
-       "claim": "Rashi reads it as initials",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "ראשי התיבות"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -4952,18 +4253,18 @@
      "value": "Only the first is answered here, by reading 'like what is written on the tablet'. The answer to the second begins with 'there' and continues on the next amud.",
      "claims": [
       {
-       "claim": "first answered by like what is written",
+       "claim": "only the first answered",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       },
       {
-       "claim": "second answer begins with there",
+       "claim": "second begins with there",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4983,14 +4284,14 @@
      "value": "The amud ends with both objections answered.",
      "claims": [
       {
-       "claim": "amud ends at the start of the second answer",
+       "claim": "error that both are answered",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "אם לא שטית התם"
+        "quote": "אם שכב איש אותך [ואם לא שכב] אם שטית אם לא שטית"
        }
       }
      ],
@@ -5000,17 +4301,28 @@
     {
      "path": "quizSeeds[0].answer",
      "class": "SEMANTIC",
-     "value": "That one may write a scroll for a child to learn from.",
+     "value": "That one may write a scroll for a child to learn from. Reish Lakish's answer, that the tablet was with alef-bet, removes this proof.",
      "claims": [
       {
-       "claim": "inference",
+       "claim": "scroll for a child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
+       }
+      },
+      {
+       "claim": "removed by alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
+         14
         ],
-        "quote": "כותבין מגילה לתינוק להתלמד בה"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       }
      ],
@@ -5023,7 +4335,7 @@
      "value": "What does the Gemara infer from Helene's tablet?",
      "claims": [
       {
-       "claim": "tablet",
+       "claim": "inference from the tablet",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5031,17 +4343,6 @@
          12
         ],
         "quote": "ואף היא עשתה טבלא"
-       }
-      },
-      {
-       "claim": "Gemara infers",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "שמעת מינה"
        }
       }
      ],
@@ -5054,25 +4355,25 @@
      "value": "'With alef-bet'. Rashi: the initial letters of the words.",
      "claims": [
       {
-       "claim": "statement",
+       "claim": "with alef-bet",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
+        "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
        }
       },
       {
-       "claim": "Rashi",
+       "claim": "initial letters",
        "hebrew": {
         "src": "r",
         "lines": [
-         22,
+         21,
          22
         ],
-        "quote": "ראשי התיבות"
+        "quote": "אותיות של ראשי התיבות"
        }
       }
      ],
@@ -5085,25 +4386,14 @@
      "value": "What does Reish Lakish say in the name of R. Yannai, and how does Rashi explain it?",
      "claims": [
       {
-       "claim": "Reish Lakish statement",
+       "claim": "what Reish Lakish says",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "ר\"ל משום רבי ינאי באלף בית"
-       }
-      },
-      {
-       "claim": "Rashi explanation",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "ראשי התיבות"
+        "quote": "באלף בית מיתיבי"
        }
       }
      ],
@@ -5116,14 +4406,14 @@
      "value": "By reading: he looks and writes like what is written on the tablet.",
      "claims": [
       {
-       "claim": "emended reading",
+       "claim": "like what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       }
      ],
@@ -5136,14 +4426,14 @@
      "value": "How is the first objection answered?",
      "claims": [
       {
-       "claim": "first objection answered with emendation",
+       "claim": "first objection",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         15,
          16
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       }
      ],
@@ -5156,36 +4446,25 @@
      "value": "The priest (Rashi) looking at the tablet and writing the scroll",
      "claims": [
       {
-       "claim": "Rashi: the priest",
+       "claim": "priest writing",
        "hebrew": {
         "src": "r",
         "lines": [
          22,
-         22
-        ],
-        "quote": "כשהוא כותב. כהן"
-       }
-      },
-      {
-       "claim": "writes the scroll to give her to drink",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         23,
          23
         ],
-        "quote": "הכותב את המגילה להשקותה"
+        "quote": "כהן הכותב את המגילה להשקותה"
        }
       },
       {
-       "claim": "looks and writes",
+       "claim": "looking at tablet",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       }
      ],
@@ -5198,7 +4477,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The element pictures the priest looking at the tablet while writing, a scene."
+     "note": "It pictures a scene of writing."
     },
     {
      "path": "visualizableElements[1].item",
@@ -5206,25 +4485,25 @@
      "value": "Two readings of the teaching: 'what is written on the tablet' and 'like what is written on the tablet'",
      "claims": [
       {
-       "claim": "first reading",
+       "claim": "what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "כשהוא כותב רואה וכותב מה שכתוב"
+        "quote": "כשהוא כותב רואה וכותב מה שכתוב בטבלא"
        }
       },
       {
-       "claim": "second reading",
+       "claim": "like what is written",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
-        "quote": "בטבלא אימא רואה וכותב כמה שכתוב"
+        "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
        }
       }
      ],
@@ -5237,7 +4516,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The element sets the two wordings of lines 15 and 16 against each other, a contrast."
+     "note": "Two readings are contrasted."
     }
    ]
   }

@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-37b-c4",
+ "daf": "37b",
+ "pageReading": "L1-4 Abaye: knife handles; objection from a teaching listing vessel handles and knife handles; Abaye: handles of axes and hatchets. L4-11 Helene's chandelier signals Shema; objection from watch and ma'amad; Abaye: for the rest of Jerusalem. L12-19 her tablet; may write a scroll for a child; Reish Lakish in R. Yannai's name: alef-bet; objection, answered 'like what is written'; second objection with the quoted words; answer only begun ('there'). L20 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yannai in the name of Reish Lakish",
+   "problem": "The attribution is reversed: Reish Lakish said it in the name of R. Yannai.",
+   "fix": "Reish Lakish in the name of R. Yannai (and 'Reish Lakish's answer', 'objection to Reish Lakish')",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "משום רבי ינאי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "The Gemara tries to prove from the tablet that one may write a scroll for a child to learn from",
+   "problem": "The tablet discussion stands on lines 12-19, outside this topic (lines 1-4).",
+   "fix": "Delete the last three sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כותבין מגילה לתינוק להתלמד בה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "The teaching lists handles of vessels and handles of knives as two items",
+   "problem": "A point about the golden handles (lines 1-4) sits in the topic about the chandelier (lines 4-11).",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וידות כלים וידות סכינין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states these as the handles of axes and sickles",
+   "problem": "The gloss 'axes and sickles' is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains these as the handles of axes and sickles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ידות הקרדומות ומגלות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states it as the initial letters of the words",
+   "problem": "'Initial letters' is Rashi's explanation; the Gemara says only באלף בית.",
+   "fix": "Rashi explains it as the initial letters of the words",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אותיות של ראשי התיבות"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three groups",
+   "problem": "Only two groups are named: the men of the watch and of the ma'amad.",
+   "fix": "these two groups",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "עם אנשי משמר ואנשי מעמד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with R. Yannai.",
+   "problem": "No ruling is stated, and the discussion is unfinished on this amud.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "משום רבי ינאי באלף בית"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "as agents of the community over the offering",
+   "problem": "This English belongs to Rashi 12.",
+   "fix": "of the Sanctuary, which is on the western side. That the time had arrived",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ההיכל שהוא לצד מערבי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "of the Sanctuary, which is on the western side",
+   "problem": "This English belongs to Rashi 5.",
+   "fix": "as agents of the community over the offering, since it is stated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בשליחות הצבור על הקרבן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that begin the words. When he writes - the priest",
+   "problem": "This English belongs to Rashi 22.",
+   "fix": "its mitzvah is with sunrise. That the men of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מצותה עם הנץ החמה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "its mitzvah is with sunrise",
+   "problem": "This English belongs to Rashi 7.",
+   "fix": "that begin the words. When he writes - the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ראשי התיבות"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword",
+   "quote": "it is a comment of its own",
+   "problem": "The catchword is not a comment of its own; a 'not' is missing.",
+   "fix": "it is not a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בסירוגין"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 280,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "37a topic ids in requiresUnderstanding and relatedSugyot",
+  "Gittin 60a"
+ ]
+}
