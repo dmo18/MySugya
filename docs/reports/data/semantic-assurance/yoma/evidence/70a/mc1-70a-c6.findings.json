@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-70a-c6",
+ "daf": "70a",
+ "pageReading": "L1 end of the previous rule: no skipping backward. L2-3 why the rolled-scroll statement: so as not to disparage the scroll. L3-16 why read by heart (Rav Sheshet: no rolling in public); why no second scroll (Rav Huna bar Yehuda: flaw of first; Reish Lakish: unnecessary blessing); Rabbi Yitzchak Nappacha's three scrolls; three readers vs one. L16-24 eight blessings baraita, the prayer's words, each brings his own scroll. L24-26 why the Mishnah says not forbidden: Reish Lakish. L27-37 Mishnah: garments, immersions, offerings (R. Eliezer v. R. Akiva). L37-48 Gemara asks three questions; Rava: only R. Eliezer per school of Shmuel or R. Akiva per Tosefta; quote cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[10].text",
+    "sugyot[5].argumentFlow[11].label",
+    "sugyot[5].argumentFlow[11].text",
+    "sugyot[5].display.whats",
+    "sugyot[5].glossary[3].en",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].misconceptions[2].correction",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "school of Rava",
+   "problem": "The names are swapped throughout the topic: the speaker is Rava, and the teaching is of the school of Shmuel (דתנא דבי שמואל). The write-up says Shmuel says it and the school of Rava taught.",
+   "fix": "Rava says ...; the school of Shmuel taught ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבא לא משכחת לה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "keeps us from applying Reish Lakish's rule here",
+   "problem": "The sentences about 'not because he is not permitted' and Reish Lakish belong to lines 24-26, outside this topic (lines 2-3).",
+   "fix": "Delete the sentences after the first one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכל כך למה כדי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "The passage is read by heart because each way of reading it from a scroll is set aside",
+   "problem": "A takeaway about reading by heart (lines 3-16) is attached to the topic of lines 24-26.",
+   "fix": "End the takeaway after 'since he is not engaged in it.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין מעבירין על המצות"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "problem": "Only three subjects are listed 'by itself/by themselves': the Temple, the priests and Israel.",
+   "fix": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ועל הכהנים בפני עצמן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "look permitted",
+   "problem": "Reish Lakish's rule would make leaving one mitzvah for another look forbidden, not permitted.",
+   "fix": "look forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין מעבירין על המצות"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "quotes the baraita in short",
+   "problem": "The words quoted are from the Mishnah, not a baraita.",
+   "fix": "quotes the Mishnah in short",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הרואה כהן גדול כו' לא מפני שאינו רשאי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Eliezer.",
+   "problem": "No line on the page rules like Rabbi Eliezer; Rava offers either Rabbi Eliezer (school of Shmuel) or Rabbi Akiva (Tosefta).",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אלא או לרבי אליעזר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "as it says regarding the mussafin of all the festivals",
+   "problem": "The English belongs to Rashi 45; this line says 'with beautiful ink, by a skilled scribe, and from the eve of'.",
+   "fix": "with beautiful ink, by a skilled scribe. And from the eve of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "בדיו נאה בלבלר אומן ומערב יום"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "with beautiful ink, by a skilled scribe",
+   "problem": "The English belongs to Rashi 19; this line says 'as is said of the mussafin of all the festivals, besides'.",
+   "fix": "as it says regarding the mussafin of all the festivals, 'besides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "שנאמר במוספי כל הרגלים מלבד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "One does pass over",
+   "problem": "The Hebrew says one does NOT pass over.",
+   "fix": "One does not pass over",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אין מעבירין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "we do read",
+   "problem": "Rashi says we do NOT read 'he went out and performed' in Rabbi Akiva's statement.",
+   "fix": "we do not read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לא גרסינן יצא ועשה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 504,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Sefaria English wording beyond meaning"
+ ]
+}

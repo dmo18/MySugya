@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-70a-c5",
+ "daf": "70a",
+ "pageReading": "L1: end of a rule on skipping, not backward. L2-3: why he announces more is written: honor of the scroll (Rashi: third portion read by heart). L3-16: why by heart: no rolling in public (Rav Sheshet via Rav Huna b. Rav Yehoshua); no second scroll: flaw (Rav Huna bar Yehuda) or needless blessing (Reish Lakish); R. Yitzchak Nappacha's three scrolls answered: three men in three, no flaw; one man in two, flaw. L16-24: baraitot on eight blessings and each man's own scroll. L24-26: \"not because he is not permitted\" rejects applying Reish Lakish's rule. L27-37 Mishnah: garments and offerings, R. Eliezer and R. Akiva. L37-47: questions on R. Akiva's bull, R. Eliezer's bull, eimurim; Rava: only R. Eliezer of the school of Shmuel or R. Akiva of the Tosefta; cut off with the catchword at L48.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The clause permits skipping from the end of the book to its beginning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ובלבד שלא ידלג מסוף הספר לתחילתו"
+   },
+   "problem": "The clause forbids this skip; the correction says it permits it.",
+   "fix": "The clause rules out skipping from the end of the book to its beginning; Rashi: backward."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one man with three scrolls",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "חד גברא בתרי ספרי איכא פגמא"
+   },
+   "problem": "The Gemara says one man with TWO scrolls raises the concern of a flaw, not three. The page summary has it right.",
+   "fix": "one man with two scrolls"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "משום פגמו של ראשון וריש לקיש אמר משום ברכה שאינה צריכה"
+   },
+   "problem": "Only two reasons are given against a second scroll (the flaw of the first, an unnecessary blessing), and only two ways of reading from a scroll are raised (rolling, bringing another). These fields say three each time and then list two.",
+   "fix": "two ways / two reasons / two views throughout"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which four subjects does the first baraita list",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ועל המקדש בפני עצמו ועל הכהנים בפני עצמן ועל ישראל בפני עצמן"
+   },
+   "problem": "Three subjects (Temple, priests, Israel) are listed by themselves, not four; the answer itself names three, and the blocker also says they count as four of the eight.",
+   "fix": "Which three subjects...; and so they count as three of the eight"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The passage is read by heart because each way of reading it from a scroll is set aside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין מעבירין על המצות"
+   },
+   "problem": "This sentence is about reading by heart (lines 3 to 10) and does not belong to this topic, whose lines 24 to 26 deal only with passing over a mitzvah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "if the baraita had not stated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הרואה כהן גדול כו לא מפני שאינו רשאי"
+   },
+   "problem": "The words are the Mishnah's, quoted by the Gemara, not a baraita; the rest of the topic says Mishnah.",
+   "fix": "if the Mishnah had not stated"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 invented ruling",
+   "quote": "The halacha is in accordance with Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מהו דתימא כדריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+   },
+   "problem": "No halachic ruling is stated. Reish Lakish's rule is only what one might have applied here, and the Mishnah teaches otherwise.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[10].label",
+    "sugyot[5].argumentFlow[10].text",
+    "sugyot[5].argumentFlow[11].label",
+    "sugyot[5].argumentFlow[11].text",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].misconceptions[2].correction",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel said: you find it set right only by Rabbi Eliezer as the school of Rava taught",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבא לא משכחת לה מתקנתא אלא או לרבי אליעזר דתנא בדבי שמואל"
+   },
+   "problem": "The names are swapped throughout the topic: Rava is the speaker, and the teaching is of the school of Shmuel. The page summary and glossary have it right.",
+   "fix": "Rava said: you find it set right only by Rabbi Eliezer as the school of Shmuel taught (and so in every listed field)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "when does he perform it? And the same applies also",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לפרשה שלישית משום פגמו וכו"
+   },
+   "problem": "The English of Rashi 6 and Rashi 33 is exchanged. Line 6 says \"to the third portion. Because of its flaw, etc.\"; line 33 says \"when does he perform it; and the same applies\".",
+   "fix": "Rashi 6: to the third portion. Because of its defect, etc. Rashi 33: when does he perform it? And the same applies also"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "king' - this teaches us. For it is not a passing over, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "במצוה שנאמר שמות טו זה אלי"
+   },
+   "problem": "The English of Rashi 16 and Rashi 25 is exchanged. Line 16 is \"with the commandment, as it says: This is my God\"; line 25 is \"king - this teaches us, for it is not passing over, since\".",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed negative",
+   "quote": "One does pass over",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אין מעבירין על המצות"
+   },
+   "problem": "The negative is dropped: the rule is that one does NOT pass over commandments.",
+   "fix": "One does not pass over"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-070a-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn gloss against Rashi",
+   "quote": "is there in hearing the reading of the High Priest?",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-070a-l26",
+    "quote": "ומאי מצוה"
+   },
+   "problem": "The added gloss places the mitzvah in hearing the reading; Rashi 23 to 24 places it in seeing them (יש בראייתן).",
+   "fix": "And what mitzva is there in seeing them?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 99,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed page"
+ ]
+}
