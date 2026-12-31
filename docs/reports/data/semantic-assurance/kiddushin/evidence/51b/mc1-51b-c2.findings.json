@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-51b-c2",
+ "daf": "51b",
+ "pageReading": "1-4 Rava's answer continued from 51a: he said 'one of you'; then the first clause is hard for Rava and the last for Abaye, and each explains by his reasoning. 4-11 Abaye: woman and daughter as one not betrothed, one of them betrothed; 'the one fit' not; the story: 'the one of you fit for me'. 12-16 Rava: one of them is like both as one; the story: 'all of you and one of two sisters'. 16-23 objection from betrothing a daughter without specifying; answer: one grown and one minor; grown in general; she made him agent; even if she gave him the money, he does not leave the mitzvah incumbent on him. 23-30 two groups of daughters, R. Meir; known and then mixed up; excludes R. Yosei. 30-35 one of two sisters; known then mixed; needed for the latter clause, chalitzah before yibum. 35-39 two men and two sisters; same; latter clause cut off. 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Abaye holds that such a betrothal is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לאביי קשיא סיפא"
+   },
+   "problem": "The last clause is difficult for Abaye because he holds such a betrothal valid, yet the sisters are not betrothed.",
+   "fix": "Abaye holds that such a betrothal is valid"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three groups of daughters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שתי כתי בנות"
+   },
+   "problem": "The teaching speaks of two groups of daughters from two wives, not three from three.",
+   "fix": "two groups of daughters from two wives"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "from three wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בנות משתי נשים"
+   },
+   "problem": "The two groups come from two wives.",
+   "fix": "from two wives"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of three sisters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אחת משתי אחיות"
+   },
+   "problem": "Rashi speaks of one who betroths one of two sisters, both of whom need a get.",
+   "fix": "one of two sisters"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לאפוקי מדר' יוסי"
+   },
+   "problem": "'To exclude Rabbi Yosei' is the Gemara's answer about what the Mishnah teaches, not words of Rabbi Meir.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's lines",
+   "quote": "For Abaye, if a man betroths one of a woman and her daughter without saying which, there is a betrothal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאשה ואחותה נעשה כמי שקידש"
+   },
+   "problem": "The last two sentences repeat the first topic's dispute, which is not on this topic's lines (16-23).",
+   "fix": "Delete the sentences about Abaye and Rava."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's lines",
+   "quote": "According to this teaching a person does put himself into a doubt. Rabbi Yosei says that he does not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לא מחית איניש נפשיה"
+   },
+   "problem": "This belongs to the next topic; the teaching in this topic says nothing about Rabbi Yosei or entering a doubt.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that once one brother has performed chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "אם זו ארוסת אחיו שפיר מייבם"
+   },
+   "problem": "The 'either way' reasoning is Rashi's, not stated by the Gemara.",
+   "fix": "Rashi explains that once one brother ..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שהוכרו ולבסוף נתערבו"
+   },
+   "problem": "The amud only answers objections to Rava and states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "it also teaches that she is included",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "דאינה בכלל"
+   },
+   "problem": "The Hebrew says she is NOT included.",
+   "fix": "it also teaches that she is not included"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "\"All of them are permitted\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "כולן אסורות"
+   },
+   "problem": "The lemma is 'all of them are forbidden'.",
+   "fix": "\"All of them are forbidden\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "he forgot which older one he had named to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "בנותיכם תנו לאנשים"
+   },
+   "problem": "This English belongs to Rashi line 55; line 52 has 'give your daughters to men', 'older ones', 'younger ones'.",
+   "fix": "give your daughters to men\": \"Older ones\" - the daughters of the first [wife] ... (the text now on line 55)"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"Or the youngest of the older ones\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שכח איזו גדולה פירש"
+   },
+   "problem": "This English belongs to Rashi line 52; line 55 says he forgot which older one he named and excludes Rabbi Yosei's view.",
+   "fix": "were mixed up\" - he forgot which older one he had named ... (the text now on line 52)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 601,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the teaching about betrothing a daughter without specifying is a mishna on 64b, as the shown English says: not on this page."
+ ]
+}
