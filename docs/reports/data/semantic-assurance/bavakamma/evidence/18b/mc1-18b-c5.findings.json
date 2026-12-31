@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-18b-c5",
+ "daf": "18b",
+ "pageReading": "Line 1 ends Rav Sama's challenge to Ravina. Lines 1-4: rather, Rabbi Elazar says full damage where there was warning, and the dispute is whether there is warning for pebbles. 4-7: then Rava's question is a dispute of tannaim. 7-13: Rava asks within the Rabbis who dispute Sumakhos; here both hold like Sumakhos, the act was unusual and without warning, and the dispute is that of Rabbi Tarfon and the Rabbis. 13-18: does Rabbi Tarfon say \"from its body\"? Yes, from keren in the public domain with dayyo, which he drops only where it would refute the kal vachomer. 18-25: Rava's question itself, keren or derivative of regel; hopping is rejected as proof (one time, Sumakhos and the Rabbis). 25-30: dung on dough, Rav Yehuda and Rabbi Elazar, rejected the same way; unusual? tight place; why not state the halacha? dung was needed. 30-34: rooster (full), horse and donkey (half); three times? cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "הא דבעי רבא"
+   },
+   "problem": "The page says Rava asked whether there is warning for pebbles, and Rava answers (אמר לך רבא). The whole topic credits Ravina, against the summary, topic 3 and the topic's own source notes.",
+   "fix": "Rava, in every field"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מי שמעת ליה"
+   },
+   "problem": "The challenge that continues here was addressed to Ravina (18a line 40: אשי לרבינא), not to Rava.",
+   "fix": "to Ravina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לישנא אחרינא"
+   },
+   "problem": "Rashi gives two explanations: the first version (unusual act, warned three times) and \"another version\" (usual way, three times). The sentence itself lists two and goes on with \"On both\".",
+   "fix": "Rashi gives two explanations"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah about a goring tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דהא בקרא דנגיחת תם לא כתיב רה\"ר"
+   },
+   "problem": "Rashi speaks of the verse about a goring tam, not of a Mishnah. His point is that half damage is already known from the verse itself.",
+   "fix": "the verse about a goring tam"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "On Rava's answer, the Rabbis and Rabbi Elazar here do not disagree about warning for pebbles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בין לרבנן בין לרבי אלעזר"
+   },
+   "problem": "These sentences are the conclusion of the previous topic (lines 7 to 13). Nothing in lines 13 to 18 speaks of it.",
+   "fix": "Delete the last two sentences of the takeaway."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It accepts this: it was one time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לא בחד זימנא"
+   },
+   "problem": "The Gemara rejects the suggestion that it happened three times. \"Accepts\" reverses it and contradicts step 3.",
+   "fix": "It rejects this: it was one time"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואמר רב יוסף אמרי בי רב"
+   },
+   "problem": "No line rules like Rav Yosef. He only reports a teaching, and the topic is cut off unresolved, so the field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and they disagree about this: Rabbi Elazar holds that there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ליה כאורחיה ואמרי רבנן חצי נזק"
+   },
+   "problem": "The English belongs to entry 22. This line says \"for it like its usual way. And the Rabbis said half the damage\".",
+   "fix": "for it like its usual way. And the Rabbis said half the damage,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for it like its usual way. And the Rabbis said half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ובהא פליגי רבי אלעזר סבר יש"
+   },
+   "problem": "The English belongs to entry 8. This line says that they disagree about this and Rabbi Elazar holds there is (warning).",
+   "fix": "and they disagree about this: Rabbi Elazar holds that there is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "is more severe than one that is mu'ad from its start",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ואייעד לא חמור ממועד מתחילתו"
+   },
+   "problem": "Rashi says it is not more severe; the English says the opposite.",
+   "fix": "and was warned, is not more severe than one that is mu'ad from its start,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it has left the law of pebbles of regel, and there has taken effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ומדקתני מגופו אלמא צרורות כי"
+   },
+   "problem": "The English belongs to entry 38.",
+   "fix": "And since it teaches \"from its body\", we see that pebbles in"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And since it teaches \"from its body\", we see that pebbles in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "הוא נפקא מדין צרורות דרגל וחל"
+   },
+   "problem": "The English belongs to entry 13.",
+   "fix": "it has left the law of pebbles of regel, and there has taken effect"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 clarity (P21: the name is in another field)",
+   "quote": "The speaker asks about the one whose view is told in the background of this topic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מי שמעת ליה"
+   },
+   "problem": "The person meant is Rabbi Yehuda, named only in the background item. The background also tells several views, so the learner must guess.",
+   "fix": "name Rabbi Yehuda"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 547,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": []
+}

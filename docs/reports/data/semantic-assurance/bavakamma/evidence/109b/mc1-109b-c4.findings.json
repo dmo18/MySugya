@@ -1,0 +1,353 @@
+{
+ "reviewId": "mc1-109b-c4",
+ "daf": "109b",
+ "pageReading": "Lines 1-3 the Gemara infers Rabbi Yosei HaGelili lets one forgive even to himself and asks how gezel hager to priests can occur; lines 3-6 Rava: swore, convert died, admitted after. Lines 6-14 Ravina asks on a female convert; Rav Aharon cites a baraita (two here; man vs minor). Lines 14-19 baraita: to the priest of that watch. Lines 20-44 baraita on a priest who robbed: may not keep it; Rabbi Natan's wording; rejected; verse objection, impure priest rejected, learned from ancestral field. Lines 44-49 baraita: priest offers his own offerings any time; service and hide his; blemished case; continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / name (P8)",
+   "quote": "Rava HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דרבי יוסי הגלילי"
+   },
+   "problem": "The Tanna is Rabbi Yosei HaGelili; there is no 'Rava HaGelili' (Rava is the amora who answers).",
+   "fix": "Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei answers that it is a case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The answer 'he swore, the convert died, he admitted after death' is Rava's, not Rabbi Yosei's (a tanna who is not speaking here).",
+   "fix": "Rava answers that it is a case"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "These fields present the answer and its case as Rabbi Yosei's own (as speaker); the Gemara gives it as Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei said that both statements under discussion are Rabbi Akiva's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מכלל דרבי יוסי"
+   },
+   "problem": "On 109a it is Rava who says both statements are Rabbi Akiva's; Rabbi Yosei HaGelili is the other tanna.",
+   "fix": "Rava said that both statements under discussion are Rabbi Akiva's"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person; Rashi contradicts",
+   "quote": "challenge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לרבא פרכינן"
+   },
+   "problem": "Rashi says the challenge is put to Rava; the write-up says it is a challenge to Rabbi Yosei.",
+   "fix": "a challenge to Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לרבא פרכינן"
+   },
+   "problem": "The inference 'by implication Rabbi Yosei holds...' is the Gemara's challenge to Rava, not Rava's words on this page.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "הרי כאן שנים"
+   },
+   "problem": "The baraita says there are two here, and Rashi says two words of returning (or two mentions of the guilt payment), not three.",
+   "fix": "two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ולא אשה או דלמא"
+   },
+   "problem": "Ravina's question has two sides (a man and not a woman, or the way of the verse).",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha is in accordance with Rav Aharon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה רב אהרן"
+   },
+   "problem": "No ruling is stated; Rav Aharon only cites a baraita to answer Ravina's question.",
+   "fix": "Leave empty, or: the baraita includes a female convert."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "The baraita includes a woman from the doubled wording",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אשה מנין כשהוא"
+   },
+   "problem": "This belongs to the previous topic (lines 9 to 14); the lines 14 to 19 topic says nothing about a woman or a minor.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "An pure priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "בכהן טמא"
+   },
+   "problem": "The answer is about a ritually impure priest.",
+   "fix": "An impure priest"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "an pure [priest] does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דאין טמא"
+   },
+   "problem": "Rashi says an impure priest does not share; the English says pure.",
+   "fix": "an impure [priest] does not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "to the one to whom this is given, that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ולשאול אם יש לו בנים"
+   },
+   "problem": "This line says 'and to ask whether he has children before you give it'; the English is line 55's.",
+   "fix": "and ask whether he has children, before you give it"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "and ask whether he has children, before you give it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "מלבד איל הכפורים למי"
+   },
+   "problem": "This line quotes 'besides the ram of atonement': to the one to whom this is given; the English is line 12's.",
+   "fix": "'besides the ram of atonement': to the one to whom this is given, that"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "who is a man, it is known that he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "קטן. שאין איש"
+   },
+   "problem": "Rashi says a minor is not a man ('she'eino ish').",
+   "fix": "who is not a man, it is known that he"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"its service\" is the pay for its service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "שכר עבודתה דהיינו"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that \"its service\" is the pay for its service"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-109b-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "instances of the phrase “that is made”",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-109b-l09",
+    "quote": "כְּשֶׁהוּא אוֹמֵר ״הַמּוּשָׁב״"
+   },
+   "problem": "The verse (Numbers 5:8) has 'that is made' (ha-mushav) only once; the two are two words of returning (lehashiv, ha-mushav) or two mentions of the guilt payment, as Rashi says.",
+   "fix": "there are two mentions of restitution here",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse numbers and Zevachim/Sanhedrin folio references were checked from memory only"
+ ]
+}

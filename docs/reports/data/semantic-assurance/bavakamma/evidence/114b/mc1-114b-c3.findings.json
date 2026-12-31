@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-114b-c3",
+ "daf": "114b",
+ "pageReading": "1-23: which robber did Rabbi mean by \"a thief is like a robber\"? Two proofs (customs collectors; consecrations) would fit Rabbi if he meant Rabbi Shimon's robber, but each is put off with an armed bandit, Rabbi Shimon, two kinds of robber. Rav Ashi to Rabbah: Rabbi taught his son that children return a cow or donkey for their father's honor; so otherwise not, so a robber acquires. 23-28: \"and so a swarm\": even a swarm, a Rabbinic acquisition, needs known despair. 28-41: woman and minor; Rav Yehuda in Shmuel's name: owners chasing, spoken in passing; Rav Ashi: only testimony for a woman; Ravina asks from bees; Rav Yehuda-Shmuel story of terumah (Rabbinic); Rav Dimi, captive (lenient). 41-45: Mishnah: may not cut; baraita, Rabbi Yishmael: three court conditions. 45-47 Mishnah: vessels and books recognized. 47-56: what does the report prove; Rav Yehuda (rejected), Rav Kahana, books, small, old; Rav on the tunnel; Rava's limit, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of robbers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תרי גווני גזלן"
+   },
+   "problem": "The Gemara says two kinds of robbers, as the topic's own source notes do.",
+   "fix": "two kinds of robbers"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first three proofs can be explained without Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בלסטים מזויין ור\"ש היא"
+   },
+   "problem": "Only two proofs (customs collectors; consecration) are rejected. The third is the one that stands, as the same sentence goes on to say.",
+   "fix": "The first two proofs"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Gemara explains each case in which words spoken in passing were accepted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "בתרומה דרבנן"
+   },
+   "problem": "This last sentence is the content of the next topic (lines 28 to 41): speaking in passing, terumah and the captive woman are not in lines 23 to 28.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     34
+    ],
+    "quote": "רב יהודה אמר שמואל"
+   },
+   "problem": "Both statements in Shmuel's name (the owners chasing the bees; the man who remembered) are Rav Yehuda's, not Ravina's.",
+   "fix": "Rav Yehuda, in the name of Shmuel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "א\"ל רבינא לרב אשי"
+   },
+   "problem": "The one who asks Rav Ashi from the swarm of bees is Ravina, not Rav Yehuda.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara quotes the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אבל לא יקוץ את סוכו"
+   },
+   "problem": "These are the Mishnah's words (114a, and so labelled in step 1); the baraita that follows says the opposite.",
+   "fix": "The Gemara quotes the Mishnah's words"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "תניא ר' ישמעאל בנו של רבי יוחנן בן ברוקה אומר"
+   },
+   "problem": "The speaker is Rabbi Yishmael in the baraita, not the Mishnah.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka (baraita)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "This agrees with the words just quoted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אבל לא יקוץ את סוכו"
+   },
+   "problem": "The words just quoted forbid cutting the branch; Rabbi Yishmael permits it. He disagrees, as coreTension and the step type say.",
+   "fix": "This disagrees with the words just quoted."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Kahana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "רב כהנא מסיים בה משמיה דרב"
+   },
+   "problem": "No line rules like Rav Kahana. He gives a fuller case in Rav's name, and the topic is cut off.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "doves of an attic are subject to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אין בהן משום גזל"
+   },
+   "problem": "Rashi says they are not subject to robbery except because of the ways of peace. The English drops the negative.",
+   "fix": "doves of an attic are not subject to"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"That he pours out his wine\" - this is in the Mishnah: this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אנו הולכין לספוד ולקבור איש פלוני"
+   },
+   "problem": "The English belongs to entry 22.",
+   "fix": "are going to eulogize and bury so-and-so\","
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "are going to eulogize and bury so-and-so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שיהא שופך יינו. במתני' הוא זה"
+   },
+   "problem": "The English belongs to entry 12.",
+   "fix": "\"That he pours out his wine\" - this is in the Mishnah: this one"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong addition",
+   "quote": "a woman who had permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "דאיסורא דאורייתא היא משום זונה"
+   },
+   "problem": "The gloss reverses the term: a zonah is forbidden to a priest because she had forbidden relations (so also topic 3, step 11).",
+   "fix": "a woman who had forbidden relations"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 690,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 38
+ },
+ "notChecked": []
+}

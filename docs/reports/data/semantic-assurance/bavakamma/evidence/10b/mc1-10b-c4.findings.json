@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-10b-c4",
+ "daf": "10b",
+ "pageReading": "Lines 1-2 end the bundle case (if the fire would not spread without him it is obvious; if it would, what did he do). Lines 2-16: Rav Pappa's baraita of five on a bench; two hours/one hour answer rejected; he leaned on them; force is like body. Lines 17-25: baraita of ten with ten sticks; answered it does not deal with killing, or with a dispute; pit follows the Rabbis. Lines 25-39: payments of its damage, owners deal with carcass; Rabbi Ami, Rav Kahana, Hizkiyya (Abaye explains), why all verses needed. Lines 39-44: Rav Kahana asks Rav; answer: for loss of carcass value; whether tannaim dispute it is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "And it is like completing a pit to ten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולא דמי להשלים"
+   },
+   "problem": "Rashi says it is NOT like completing a pit to ten.",
+   "fix": "And it is not like completing a pit to ten,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "he is not exempt at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואינו חייב כלום"
+   },
+   "problem": "Rashi says he is not liable at all, the opposite.",
+   "fix": "and he is not liable at all"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "sit on it, but stood on his feet and leaned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אבל מוסר שורו ומרבה"
+   },
+   "problem": "The English belongs to another line (43); this line speaks of objecting this way, and of one who hands over his ox and one who adds.",
+   "fix": "you objected in this way. But one who gives his ox and one who adds"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "you objected in this way. But one who gives his ox and one who adds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "עמד על רגליו ונסמך"
+   },
+   "problem": "The English belongs to line 22; this line says he did not sit on it but stood on his feet and leaned.",
+   "fix": "sit on it, but stood on his feet and leaned"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "it is obvious that he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לא אזלא פשיטא"
+   },
+   "problem": "If the fire would not have spread without him it is obvious that he is liable, not exempt.",
+   "fix": "it is obvious that he is liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha follows Rabbi Yehudah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דהלכה כרבים"
+   },
+   "problem": "No line of the Gemara rules for Rabbi Yehudah ben Beteira; he is the lone view against the first Tanna, and the Gemara refuses to explain the rule by him.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר ר' אמי"
+   },
+   "problem": "The reading of yeshallemenna as yashlimenna is Rabbi Ami's, not Abaye's.",
+   "fix": "Rabbi Ami"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר אביי"
+   },
+   "problem": "The argument from 'an ox for the ox' that the carcass is the injured party's is Abaye's, not Rabbi Ami's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "From these three I would not learn to an ox that gores",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הני תרתי"
+   },
+   "problem": "The Gemara speaks of these two cases (striking and torn animal), not three.",
+   "fix": "From these two I would not learn to an ox that gores"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "I would not learn to the other three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ואי אשמועינן המת"
+   },
+   "problem": "There are only three verses, so from the ox alone one could not learn to the other two.",
+   "fix": "to the other two"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah that it brings is cut off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "תנאי היא דתניא"
+   },
+   "problem": "The source brought is a baraita (דתניא), not a Mishnah.",
+   "fix": "the baraita that it brings is cut off"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "A person's force is like his body. Wherever he must pay if his body broke something",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דכחו כגופו"
+   },
+   "problem": "This belongs to the bench topic (lines 14 to 16); nothing in lines 39 to 44 speaks of force and body.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker not on the page",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב כהנא לרב"
+   },
+   "problem": "Rav Kahana is the one asking Rav; the reply 'it is needed only for the lost value' is the answer to Rav Kahana, not his own words.",
+   "fix": "Rav (answering), or Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory, not against a printed Tanakh"
+ ]
+}

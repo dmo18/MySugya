@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-103a-c3",
+ "daf": "103a",
+ "pageReading": "1-3: end of Abaye's reading: the seller is not compelled to write a second deed, unless \"on condition\". 3-10: first half obvious? The buyer might claim the seller knew he bought for himself; the seller answers: let the one you named write it. 10-17: second half obvious? Needed where he spoke to witnesses before the seller. 17-29: Rav Kahana paid for flax, it rose and was sold; Rav: take only if they said it is Kahana's. Like the people of the West? But the flax was his and they robbed him. It was amanah, not pulled; Rav: trust with produce, not with money. 30-42 Mishnah: robber who swore goes to Media; not son or agent, but court agent; heirs; three cases where he need not go, three where he must; principal given and oath on the fifth, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: to go back and write another deed of sale for the buyer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לחזור ולכתוב שטר מכירה אחר ללוקח"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's, as display.whats and learningBlocker say.",
+   "fix": "Rashi explains: to go back and write another deed of sale for the buyer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (continued from 102b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מהו דתימא מצי א\"ל אמינא שטרא"
+   },
+   "problem": "Abaye's statement ends at line 3. From אמר מר on, the Gemara examines it; \"you might have said\" is the Gemara giving the seller's possible claim.",
+   "fix": "Gemara, giving the seller's possible claim"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אין כופין את המוכר למכור"
+   },
+   "problem": "No line rules like Abaye. At most the rule stated in lines 1 to 3 could stand here, as his explanation of the baraita.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Mishnah makes the robber go after the owner for a perutah's worth of the principal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חוץ משוה פרוטה בקרן"
+   },
+   "problem": "This sentence is the takeaway of the next topic (lines 30 to 42); nothing in lines 17 to 29 speaks of it.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "According to Rav, one may make a purchase on trust with produce but not with money. Rashi explains that taking money at the later, higher price looks like interest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמנה בפירות ואין עושין אמנה בדמים"
+   },
+   "problem": "These sentences belong to the flax topic (lines 27 to 29), not to the Mishnah in lines 30 to 42.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting a mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "א\"ל אי כי קא זבני אמרי"
+   },
+   "problem": "Rav answers Rav Kahana here. No mishnah is quoted in this step.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four cases where he need not go after the owner opposite four cases where he must",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ועל זה חוץ מפחות שוה פרוטה בקרן"
+   },
+   "problem": "The Mishnah lists three cases on each side: given, forgiven, and both forgiven except for an amount of the principal.",
+   "fix": "three cases where he need not go after the owner opposite three cases where he must"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "even though this one does have it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אע\"פ שאין לזה יש לזה"
+   },
+   "problem": "The Hebrew says that this one does not have it. The English says the opposite.",
+   "fix": "even though this one does not have it, that one has it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a maneh on the cost of the road",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "נשבע לשקר כתיב: לא יתן לא לבנו"
+   },
+   "problem": "The English belongs to entry 54.",
+   "fix": "one who swears falsely that this is written. \"He may not give it to his son\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one who swears falsely that this is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "מנה בהוצאת הדרך: ואם מת"
+   },
+   "problem": "The English belongs to entry 48.",
+   "fix": "a maneh on the cost of the road. \"And if he died\" - the one who was robbed; the robber returns it to the heirs of the one who was robbed."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is exempt to return it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "חייב להחזיר דלא הוי השבה עד"
+   },
+   "problem": "Rashi says the robber is obligated to return it, since it is not a return until it reaches the owner. The English says the opposite.",
+   "fix": "[the robber] is obligated to return it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 400,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 11
+ },
+ "notChecked": []
+}

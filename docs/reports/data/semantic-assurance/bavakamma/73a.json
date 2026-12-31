@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "73a",
- "candidateFingerprint": "76b93c277bb24aaaf296e1bdc474e05d8e40bf2a5c5490b35a0646648c3d7211",
+ "candidateFingerprint": "5f03242b559790e420007bceaa98236be0484d6e38446068d976aa22f23580cd",
  "layerFingerprints": {
-  "writeup": "98ec029b284604aabd8fb3f03f76166f15765fa63d657047aa6c04a980622251",
+  "writeup": "4e690b0396d00e081895b64870ea4042a1fa41c3efe89326d4eff2b34b3ee247",
   "rashiEn": "86ce865197f707979a486e4f100f0b393db4dc440613c1b71b1909ea0319cc60",
   "rashiLink": "489e7a6a7aeafbccd2dd1b314a3bdadfcce893ba893107edcdead0ed37a1b0bc",
   "segmentEn": "5815b2c6d85bd1ebabcbd18015e90451f3c8ce3ddd5b1898f2eee51699023b5e",
@@ -78,16 +78,83 @@
     "handback": "96aa7814fcf3da6462cff4ff577e1d8faf970a3be7dc9d608604220caf258659"
    },
    "ledgerEntries": 267,
-   "ledgerClaims": 433,
+   "ledgerClaims": 433
+  },
+  {
+   "reviewId": "mc1-73a-c3",
+   "contextId": "a685bc8fd3126f7b9",
+   "role": "confirmation",
+   "candidateFingerprint": "5f03242b559790e420007bceaa98236be0484d6e38446068d976aa22f23580cd",
+   "reviewerModel": "opus",
+   "agentId": "a685bc8fd3126f7b9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2035a8980a2ebe1c375a43d3a5fbc64fb1e46a29af3643df2546f2bf1e96ed22",
+    "handback": "08c7954d10692ff0d809f8efc14b2aa408832ff01850b6772aa6893adf4735d2",
+    "key": "4c4999da35634d16a67272177ff4dabfc54c42282bd74a9fbd5715f831725ee6"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-c4",
+   "contextId": "a2d06e09a994aa34c",
+   "role": "confirmation",
+   "candidateFingerprint": "5f03242b559790e420007bceaa98236be0484d6e38446068d976aa22f23580cd",
+   "reviewerModel": "sonnet",
+   "agentId": "a2d06e09a994aa34c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f13c86de9f50db59004cec174adb1c2f3259ebcfa522d13febc0b4da9dd7afe7",
+    "handback": "8639a76573c839959de62fedbd3e9b58089976dd780c752b3bad9e8ee2fbe485",
+    "key": "b731c829fea5026c7920c00d9de963df1088c2eb619d82c0d3db1a2dbc0008ee"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-l2",
+   "contextId": "a8e5f17328a9281eb",
+   "role": "ledger",
+   "candidateFingerprint": "5f03242b559790e420007bceaa98236be0484d6e38446068d976aa22f23580cd",
+   "reviewerModel": "sonnet",
+   "agentId": "a8e5f17328a9281eb",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "de7425a1922962f38a79bc03af2d7e365c3f78f6c48c88a7e6af3a288f668693",
+    "handback": "68bfe7b4f87a2e2687d45eb6c125fd0508570e36712e688280fdb232d968528c"
+   },
+   "ledgerEntries": 267,
+   "ledgerClaims": 324,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "50950780473b52161ac1ebfeb9e130d4947cb2464be62a9aae2a2489fe29b4e6",
- "independentRulingsSha256": "ed46f7a67f4297a32b782d2ac75c2591a7b7c2fedfb9a303e45a4be382cb31c7",
+ "adjudicationSha256": "2fb3bc31216e8471cc8f4f73d38b38203cc6bac5c54a98dc1ed72ac62d298b1f",
+ "independentRulingsSha256": "124a488cfe7e22686f8118e14f85f15a035e0f2f98a702cd2ba70db6c82bc2b0",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: who \"he\" and \"they\" are in each ruling, why the purchasers would lose, why two against one is no novelty, Rashi's reasons for the order of exposure, and that the first payments are the view of the first opinion only."
  ]
 }

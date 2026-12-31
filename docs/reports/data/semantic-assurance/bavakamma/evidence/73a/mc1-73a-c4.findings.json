@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-73a-c4",
+ "daf": "73a",
+ "pageReading": "Lines 1-8 two versions of Rava's reason differ (two for one; robbery); Rav Pappa acted like Rava, Rav Ashi: halakha like Abaye; ya'al kegam. Lines 8-21 mishna pays everything; theft then slaughter is a difficulty for retroactive disqualification; slaughter exposed first rejected; testified at once. Lines 21-48 baraita of two witnesses; Rabbi Yosei: two testimonies versus one; explained as one group one after another; dispute proposed as retroactivity, rejected; rather whether within the time of speech is like one speech; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yirmeya of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רב אשי אמר"
+   },
+   "problem": "'The halakha is like Abaye' is Rav Ashi's statement, not Rabbi Yirmeya of Difti's.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "The Gemara moves the dispute between the Rabbis and Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "תוך כדי דיבור"
+   },
+   "problem": "This belongs to the third topic (lines 21 to 48); lines 1 to 8 say nothing about Rabbi Yosei or the time of speech.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "\"From now on\" - from the day they were exposed, and not from the day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אחד מהן עד זומם"
+   },
+   "problem": "This line says 'they are, and this is one of them: the conspiring witness. Unfit'; the English is line 43's.",
+   "fix": "they are, and this is one of them: the conspiring witness. \"Unfit"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "they are, and this is one of them: the conspiring witness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מיום שהוזמו ולא"
+   },
+   "problem": "This line says 'From now on: from the day they were exposed, and not from the day'; the English is line 6's.",
+   "fix": "\"From now on\" - from the day they were exposed, and not from the day"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "we do mind whether it was at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לא איכפת לן"
+   },
+   "problem": "Rashi says we do NOT mind whether the exposure was at once or one after the other.",
+   "fix": "we do not mind whether it was at once or one"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "because of valid testimony",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "משום פסול עדות"
+   },
+   "problem": "Rashi says because of disqualification of testimony, not 'valid testimony'.",
+   "fix": "about the theft because of disqualification as witnesses."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three testimonies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בשתי עדיות ממש"
+   },
+   "problem": "The baraita and the Gemara speak of TWO testimonies (two groups, one that is like two); the baraita's witnesses are two.",
+   "fix": "two testimonies; two groups; one testimony that is like two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses who testify",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "היו שנים"
+   },
+   "problem": "The baraita speaks of two witnesses.",
+   "fix": "two witnesses who testify"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara now brings a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "היו שנים מעידין"
+   },
+   "problem": "The source brought is a baraita, not a Mishnah.",
+   "fix": "The Gemara now brings a baraita."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, explaining the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "עדות שבטלה מקצתה"
+   },
+   "problem": "These words are the baraita's own first opinion, not the Gemara's explanation.",
+   "fix": "Baraita, first opinion"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that words within the time of speech",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "תוך כדי דיבור כדיבור"
+   },
+   "problem": "The assumption is that everyone AGREES that within the time of speech is like one speech.",
+   "fix": "everyone agrees that words within the time of speech are like one speech"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "הכא בתוך כדי"
+   },
+   "problem": "No ruling between the Rabbis and Rabbi Yosei is stated; the amud breaks off inside their views.",
+   "fix": "Leave empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}

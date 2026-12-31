@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-73a-c3",
+ "daf": "73a",
+ "pageReading": "Line 1 ends Rava's second reason from 72b, the purchasers' loss. 1-5 the practical difference: two against each one, or disqualified for robbery: no novelty, but a loss. 5-6 Rabbi Yirmeya of Difti: Rav Pappa acted like Rava. 6-8 Rav Ashi: the halakha is like Abaye; so in ya'al kegam. 8-10 Mishnah: they pay everything. 10-16 if exposed on theft and then slaughter, retroactively unfit, why pay. 16-17 exposed on slaughter first; 17-20 rejected; 20-21 conclusion: testified at once. 21-26 a dispute of tannaim? Baraita: two witnesses; exposed on theft, all void; on slaughter, he pays double, they pay three. 26-27 Rabbi Yosei: that is with two testimonies, not with one. 28-35 the Gemara: two groups? rejected. 35-38 one group one after the other, against at once. 38-39 assumption toch kedei dibbur. 39-43 Rabbis from now on; 43-45 Rabbi Yosei retroactively. 45-46 rejected, all agree retroactively; 46-47 they dispute toch kedei dibbur; the Rabbis' view is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "today about the theft and said, \"On Sunday",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כשחוזרין וניזומין על הגניבה"
+   },
+   "problem": "The Hebrew says \"when they go on to be exposed on the theft\"; the English belongs to line 28.",
+   "fix": "on the theft\" - when they go on to be exposed on the theft,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "when they go on to be exposed on the theft",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "היום על הגניבה ואמרו באחד בשבת"
+   },
+   "problem": "The Hebrew says that they testified today about the theft and said \"On Sunday\"; the English belongs to line 9.",
+   "fix": "today about the theft and said, \"On Sunday"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "they are liable [for the slaughter]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "והוזמו על הטביחה פטורין"
+   },
+   "problem": "Rashi says they are exempt, not liable.",
+   "fix": "exposed on the slaughter, they are exempt [for the slaughter]"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "their disqualification did begin from that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "הא לא אתחיל פסולייהו מההיא"
+   },
+   "problem": "Rashi says their disqualification did not begin from that time; the \"not\" is missing.",
+   "fix": "their disqualification did not begin from that"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person, P8",
+   "quote": "Rav Ashi acted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "עבד רב פפא עובדא כוותיה דרבא"
+   },
+   "problem": "It was Rav Pappa who acted according to Rava, not Rav Ashi. The summary and the source notes have it right.",
+   "fix": "Rav Pappa acted in a case according to Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רב אשי אמר הלכתא כוותיה דאביי"
+   },
+   "problem": "Rav Ashi, not Rav Pappa, said that the halakha is like Abaye.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "a difficulty from the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "תנן גנב על פי שנים"
+   },
+   "problem": "The difficulty is raised from the Mishnah (tenan), as the rest of the topic says.",
+   "fix": "a difficulty from the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "they are obligated for the slaughter even if they are then exposed on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואפילו חזרו והוזמו על הטביחה פטורין"
+   },
+   "problem": "Rashi says that after exposure on the theft first they are exempt for the slaughter.",
+   "fix": "they are exempt for the slaughter even if they are then exposed on it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "The two versions of Rava's reason differ in practice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     5
+    ],
+    "quote": "משום פסידא דלקוחות מאי בינייהו"
+   },
+   "problem": "This sentence is the takeaway of the previous topic (lines 1 to 5); nothing on lines 8 to 21 says it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses who testify that a man stole",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "היו שנים מעידין אותו שגנב"
+   },
+   "problem": "The baraita speaks of two witnesses.",
+   "fix": "two witnesses who testify that a man stole"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three testimonies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     30
+    ],
+    "quote": "בשתי עדיות ומאי בעדות אחת"
+   },
+   "problem": "Rabbi Yosei speaks of two testimonies, and the Gemara of two groups and of one testimony that is like two; \"three\" is wrong throughout.",
+   "fix": "two testimonies; two groups; one testimony that is like two"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "מאי בשתי עדיות ומאי בעדות אחת אילימא"
+   },
+   "problem": "The Gemara asks what Rabbi Yosei meant and tries a reading; Rabbi Yosei does not say this.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 P3 invented ruling",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "קא מיפלגי רבנן סברי תוך כדי דיבור"
+   },
+   "problem": "No ruling between the Rabbis and Rabbi Yosei is stated, and the discussion is cut off on this amud.",
+   "fix": "Leave empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 517,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}

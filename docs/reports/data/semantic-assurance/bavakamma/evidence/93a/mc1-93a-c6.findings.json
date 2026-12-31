@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-93a-c6",
+ "daf": "93a",
+ "pageReading": "Lines 1-5 end of the angel verse; Rava asks Rabbah bar Mari about the saying, answered by Lot. Lines 5-23 Rav Chanan (punished first, two verses), Rabbi Yitzhak (crying out; curse of an ordinary person), Rabbi Abbahu. Lines 24-38 blind my eye: Rava, pain objection, Rav Sheshet, Oshaya/Rava, Rabbi Yohanan, baraita. Lines 38-42 break my jug versus to guard: Rav Huna, Rabbah. Lines 43-45 charity purse: Rav Yosef holds liable, Abaye objects, Rav Yosef answers. Line 46 chapter end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "he is liable if he did not say to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לפי שאין אדם"
+   },
+   "problem": "This line says 'said, because a person does not forgive the loss of his limbs, and the baraita is no difficulty'; the English is line 40's.",
+   "fix": "said, because a person does not forgive the loss of his limbs, and the baraita is no difficulty,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "said, because a person does not forgive the loss of his limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "חייב אי לא"
+   },
+   "problem": "This line says 'he is liable if he did not say to him on condition to be exempt'; the English is line 4's.",
+   "fix": "he is liable if he did not say to him \"on condition to be exempt\"."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "our mishna is a case where the injured person said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ומתניתין לאו"
+   },
+   "problem": "Rashi says the mishna is NOT a case where the injured person said 'cut off my hand on condition to be exempt'.",
+   "fix": "our mishna is not a case where the injured person said"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לפטור דהא ודאי"
+   },
+   "problem": "The Hebrew is 'to be exempt'.",
+   "fix": "to be exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "on condition to be obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "על מנת לפטור"
+   },
+   "problem": "The words on the page are 'on condition to be exempt'.",
+   "fix": "on condition to be exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "חמסי עליך"
+   },
+   "problem": "Rav Chanan brings two verses (Sarai's complaint and Abraham's mourning), not three.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אחד הצועק ואחד הנצעק"
+   },
+   "problem": "There are two parties, the one who cries out and the one cried out against.",
+   "fix": "which of the two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha is in accordance with Rabbi Abbahu.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רבי אבהו"
+   },
+   "problem": "No ruling is stated; Rabbi Abbahu gives moral advice and no one disputes it.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "One who hands over the judgment of another to Heaven is punished first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "הוא נענש תחילה"
+   },
+   "problem": "This belongs to the next topic; the Lot topic says nothing about handing over judgment.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].finalRuling",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אפקדה רב יוסף"
+   },
+   "problem": "Rav Yosef deposited the purse, held the man liable and was the charity collector (Rashi); Abaye only objected.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].display.whats",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אביי והתניא"
+   },
+   "problem": "It is Abaye who objects from the baraita to Rav Yosef.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "רב יוסף א\"ל אביי"
+   },
+   "problem": "The answer 'the poor of Pumbedita have a fixed amount' is Rav Yosef's reply to Abaye, not Abaye's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "הדרן עלך"
+   },
+   "problem": "The closing formula of the chapter is nobody's statement, certainly not Rav Yosef's.",
+   "fix": "None (closing formula)"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it is then money that has claimants",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "ממון שיש לו תובעין"
+   },
+   "problem": "'Money that has claimants' is Rashi's explanation, not the Gemara's.",
+   "fix": "Rashi explains that it is then money that has claimants"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory only"
+ ]
+}
