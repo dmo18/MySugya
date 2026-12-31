@@ -52879,7 +52879,7 @@ const DAF_CONTENT = {
   "22a": {
     canonicalRef: "Yoma 22a",
     daf: "22a",
-    summary: "The amud opens with a Mishnah: at first any priest who wished removed the ashes from the altar. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won; if two were even, the appointee told them to extend fingers, one or two, and no thumb was extended in the Temple. Once, when two were even, one pushed the other on the ramp and he fell and broke his leg; when the court saw that they were coming to danger, it instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery for this service from the start. One version: as a night service it was thought unimportant, so priests would not come; the burning of the limbs and fats, also at night, had a lottery because it is the end of a daytime service. The objection that the ash removal is likewise the start of a daytime service, as R. Yochanan said about sanctifying the hands, is answered by rewording his statement. Another version: they thought priests would not come because of the pull of sleep; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, suggests the lottery had another basis; Rav Ashi answers that there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery. Rav Pappa then rules that the Mishnah's four cubits are not on the ground, not the first on the ramp and not in between, but those next to the altar, and asks whether they include the cubit of the base and the cubit of the surround. The amud ends in the middle of his question.",
+    summary: "The amud opens with a Mishnah: at first any priest who wished removed the ashes from the altar. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won; if two were even, the appointee told the priests to extend fingers, one or two, and no thumb was extended in the Temple. Once, when two were even, one pushed the other on the ramp and he fell and broke his leg; when the court saw that they were coming to danger, it instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery for this service from the start. One version: as a night service it was thought unimportant, so priests would not come; the burning of the limbs and fats, also at night, had a lottery because it is the end of a daytime service. The objection that the ash removal is likewise the start of a daytime service, as R. Yochanan said about sanctifying the hands, is answered by rewording his statement. Another version: they thought priests would not come because of the pull of sleep; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, suggests the lottery had another basis; Rav Ashi answers that there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery. Rav Pappa then rules that the Mishnah's four cubits are not on the ground, not the first on the ramp and not in between, but those next to the altar, and asks whether they include the cubit of the base and the cubit of the surround. The amud ends in the middle of his question.",
     sugyot: [
       {
         id: "yoma-022a-s01",
@@ -52894,19 +52894,19 @@ const DAF_CONTENT = {
         },
         display: {
           title: "From a race to a lottery: why the ash removal had no lottery at first, and Rav Ashi's two enactments",
-          whats: "The Mishnah: at first any priest who wished removed the ashes. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won (Rashi: the upper four cubits of the ramp, next to the top of the altar). If two were even, the appointee said 'extend fingers': one or two, and no thumb in the Temple. Once, two were even, one pushed the other, and he fell and broke his leg; the court, seeing they were coming to danger, instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery from the start. First version: as a night service it was not important to the priests, so they would not come; the limbs and fats, also burned at night, had a lottery because that is the end of a daytime service. Against the claim that the ash removal is then the start of a daytime service, as R. Yochanan's statement on sanctifying the hands implies, his words are reworded. Some say: they thought the pull of sleep would keep priests away; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, implies the lottery was needed for another reason. Rav Ashi: there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery.",
+          whats: "The Mishnah: at first any priest who wished removed the ashes. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won (Rashi: the upper four cubits of the ramp, next to the top of the altar). If two were even, the appointee said 'extend fingers' (Rashi: he said it to all the priests, and all took part in the lottery): one or two, and no thumb in the Temple. Once, two were even, one pushed the other, and he fell and broke his leg; the court, seeing they were coming to danger, instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery from the start. First version: as a night service it was not important to the priests, so they would not come; the limbs and fats, also burned at night, had a lottery because that is the end of a daytime service. Against the claim that the ash removal is then the start of a daytime service, as R. Yochanan's statement on sanctifying the hands implies, his words are reworded. Some say: they thought the pull of sleep would keep priests away; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, implies the lottery was needed for another reason. Rav Ashi: there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery.",
           hint: "If the lottery came only after a priest broke his leg on the ramp, why had the Rabbis not set a lottery for removing the ashes from the start, as they did for burning the limbs and fats?"
         },
         learning: {
           learnerQuestion: "Why did the ash removal begin as a free race and get a lottery only after someone was hurt, when the burning of the limbs and fats had a lottery from the start?",
           coreTension: "Rashi notes that the other services in the mishna were by lottery from the start. The limbs and fats are burned at night like the ash removal, yet they had a lottery; and a baraita gives the winner of the ash removal the woodpile and the two logs as well, services that Rashi says are important and needed a lottery from the start, not because of an accident.",
-          coreMove: "The Gemara gives two versions of what the Rabbis first expected. In the first, a night service was not important to the priests, so few would come; the limbs and fats are no objection, being the end of a daytime service. When the ash removal is said to be the start of a daytime service, from R. Yochanan's words 'he already sanctified at the start of the service', the Gemara rewords him: 'he already sanctified at the outset for the service' (Rashi: for the sake of the service). In the second version, the pull of sleep would keep them away; the limbs and fats are no objection, since lying down late differs from rising early (Rashi: it is easier to keep sleep from one's eyes than to get up early). Then the baraita on the woodpile and two logs is raised, and Rav Ashi answers that there were two enactments.",
+          coreMove: "The Gemara gives two versions of what the Rabbis first expected. In the first, a night service was not important to the priests, so they would not come; the limbs and fats are no objection, being the end of a daytime service. When the ash removal is said to be the start of a daytime service, from R. Yochanan's words 'he already sanctified at the start of the service', the Gemara rewords him: 'he already sanctified at the outset for the service' (Rashi: for the sake of the service). In the second version, the pull of sleep would keep them away; the limbs and fats are no objection, since lying down late differs from rising early (Rashi: it is easier to keep sleep from one's eyes than to get up early). Then the baraita on the woodpile and two logs is raised, and Rav Ashi answers that there were two enactments.",
           resolution: "Rav Ashi: at first the Rabbis thought priests would not come. When they saw that they did come and came to danger, they instituted a lottery. Once there was a lottery the priests did not come, saying, 'Who says it will fall to us?' So the Rabbis instituted that the winner of the ash removal also wins the arranging of the woodpile and the two logs, so that they would come and take part in the lottery.",
           takeaway: {
             type: "conceptual",
             text: "On this page the lottery for the ash removal came in two stages, according to Rav Ashi: first because the race led to danger, and then the woodpile and two logs were joined to it so that priests would still come to the lottery."
           },
-          ahaMoment: "The baraita that seemed to contradict the Mishnah becomes, for Rav Ashi, the second step of the same history: the lottery fixed the danger but kept priests away, and the added services brought them back.",
+          ahaMoment: "The baraita that seemed to contradict the Mishnah becomes, for Rav Ashi, the second step of the same history: the lottery fixed the danger but kept priests away, and the added services were meant to bring them back.",
           learningBlocker: "Learners take the night-service answer as the Gemara's only explanation. The Gemara also brings a second version ('some say') based on the pull of sleep, and the question is finally answered by Rav Ashi's two enactments.",
           memoryAnchor: "Race up the ramp, a broken leg, a lottery; then no one came ('who says it will fall to us?'), so the woodpile and two logs went to the winner."
         },
@@ -52947,7 +52947,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l01",
             type: "teaching",
             label: "Mishnah: at first, whoever wished; when many, a race",
-            text: "At first, whoever wished to remove the ashes from the altar removed them. When they were many, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won. Rashi: the upper four cubits of the ramp, next to the top of the altar. If two were even, the appointee said to them: extend [fingers].",
+            text: "At first, whoever wished to remove the ashes from the altar removed them. When they were many, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won. Rashi: the upper four cubits of the ramp, next to the top of the altar. If two were even, the appointee said to them: extend [fingers]. Rashi explains that then neither of the two wins; the appointee says this to all the priests, and all of them take part in the lottery.",
             sourceRefs: [
               {
                 sourceType: "mishnah",
@@ -52975,7 +52975,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l05",
             type: "teaching",
             label: "Mishnah: one or two fingers, no thumb",
-            text: "What do they extend? One or two fingers, and they do not extend a thumb in the Temple. Rashi: because of cheaters, since a thumb held far from a finger looks like the fingers of two people and would hurry the count to end on him.",
+            text: "What do they extend? One or two fingers, and they do not extend a thumb in the Temple. Rashi describes the count: the priests stand in a circle and each puts out a finger. The appointee takes the turban off one priest's head and names a number much larger than the number of priests, such as sixty or a hundred. He counts from that priest around and around the circle, and whoever the number ends on wins. Rashi says the thumb is forbidden because of cheaters: near the end of the count, a priest could put out a thumb held far from his finger, so that they look like the fingers of two people and the count ends sooner, on him.",
             sourceRefs: [
               {
                 sourceType: "mishnah",
@@ -52993,7 +52993,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l07",
             type: "narrative",
             label: "Mishnah: the broken leg and the court's enactment",
-            text: "Once two were even as they ran up the ramp, and one pushed the other, and he fell and his leg broke. When the court saw that they were coming to danger, they instituted that the altar ashes be removed only by lottery. There were four lotteries there, and this was the first.",
+            text: "Once two were even as they ran up the ramp, and one pushed the other, who fell and broke his leg. When the court saw that they were coming to danger, they instituted that the altar ashes be removed only by lottery. There were four lotteries there, and this was the first.",
             sourceRefs: [
               {
                 sourceType: "mishnah",
@@ -53026,7 +53026,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l12",
             type: "answer",
             label: "Why no lottery at first? A night service was not valued",
-            text: "Why did the Rabbis not institute a lottery for it at first? They thought that since it is a night service it would not be important to the priests and they would not come. When they saw that they came and came to danger, they instituted a lottery.",
+            text: "Why did the Rabbis not institute a lottery for the ash removal at first? Rashi: the other services in the mishna went by lottery from the start. They thought that since it is a night service it would not be important to the priests and they would not come. When they saw that they came and came to danger, they instituted a lottery.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -53077,7 +53077,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l18",
             type: "objection",
             label: "R. Yochanan: the ash removal is the start of the service",
-            text: "This too is the start of a daytime service, as R. Yochanan said: if a priest sanctified his hands for the ash removal, the next day he need not sanctify them, for he already sanctified at the start of the service. Rashi: if he did not leave the Temple.",
+            text: "The Gemara objects to the first version: the ash removal too belongs to a daytime service, since it is the start of one, as R. Yochanan said: if a priest sanctified his hands for the ash removal, the next day he need not sanctify them, for he already sanctified at the start of the service. Rashi: if he did not leave the Temple.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -53146,7 +53146,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l27",
             type: "objection",
             label: "The baraita: the winner also arranges the woodpile",
-            text: "Was the enactment for that reason? It was for this other reason, as a baraita teaches: whoever won the ash removal wins the arranging of the woodpile and the two logs. Rashi: since all these fall to one priest, they are important services and needed a lottery from the start.",
+            text: "Was the lottery instituted for that reason, the danger? It was for another reason, as a baraita teaches: whoever won the ash removal wins the arranging of the woodpile and the two logs. Rashi: since all these fall to one priest, they are important services and needed a lottery from the start.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -53339,9 +53339,9 @@ const DAF_CONTENT = {
           resolution: "Rav Pappa settles that the four cubits are those next to the altar. His further question, whether they include the base and surround cubits, is not answered on this amud; it continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "Rav Pappa reads the Mishnah's order of words ('they run and go up the ramp', then 'whoever gets ahead') to place the four cubits next to the altar, and leaves open on this amud whether the base and surround cubits are counted in them."
+            text: "Rav Pappa rules out the foot of the ramp by the Mishnah's order of words ('they run and go up the ramp', then 'whoever gets ahead') and the middle because it has no clear marker. So the four cubits are next to the altar, and he leaves open on this amud whether the base and surround cubits are counted in them."
           },
-          ahaMoment: "Rav Pappa finds the place of the four cubits in the order of the Mishnah's own words: the race up the ramp comes first, and only then the winning.",
+          ahaMoment: "Rav Pappa rules out the foot of the ramp by the order of the Mishnah's own words: the race up the ramp comes first, and only then the winning.",
           learningBlocker: "Learners assume the four cubits are simply the last stretch of the ramp, with nothing left to ask. Rashi shows why Rav Pappa asks: the ramp juts a cubit over the base and a cubit over the surround, so it matters where the four are counted from.",
           memoryAnchor: "Not the ground, not the first, not the middle: the four by the altar. With the base and surround cubits, or ...? (continues on the next amud)."
         },
@@ -53361,7 +53361,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l36",
             type: "explanation",
             label: "Rav Pappa: not the ground, not the first four",
-            text: "On 'when they were many': Rav Pappa says it is obvious to him that the four cubits of the ground are not meant, since we learned 'they run and go up the ramp'. The first ones are not meant either, since we learned 'they run and go up the ramp' and then 'whoever gets ahead of his fellow'. Rashi: the ground is the four cubits before going up the ramp; the first ones are the four at the foot of the ramp.",
+            text: "The Mishnah says that when the priests were many they ran up the ramp, and whoever got ahead of his fellow into the four cubits won. Rav Pappa says it is obvious to him that the four cubits of the ground are not meant, since we learned 'they run and go up the ramp'. The first ones are not meant either, since we learned 'they run and go up the ramp' and then 'whoever gets ahead of his fellow'. Rashi: the ground is the four cubits before going up the ramp; the first ones are the four at the foot of the ramp.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -53384,7 +53384,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l39",
             type: "explanation",
             label: "Not in between; the four next to the altar",
-            text: "Those in between are not meant either, since the matter is not defined (Rashi: to pick four cubits within thirty-two, there would be no marker). It is obvious to him that we learned next to the altar.",
+            text: "Those in between are not meant either, since the matter is not defined (Rashi: to pick four cubits within thirty-two, there would be no marker). It is obvious to Rav Pappa that the Mishnah means the four next to the altar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -53397,7 +53397,7 @@ const DAF_CONTENT = {
             id: "yoma-022a-l40",
             type: "question",
             label: "Rav Pappa asks: with the base and surround cubits?",
-            text: "Rav Pappa asked: the four cubits they spoke of, are they with the cubit of the base and the cubit of the surround, or ... The amud ends in the middle of the question, which continues on the next amud. Rashi: the ramp juts a cubit over the base and a cubit over the surround, and he asks whether the Mishnah's four cubits are reckoned to the top of the altar, together with those two cubits.",
+            text: "Rav Pappa asked: the four cubits they spoke of, are they with the cubit of the base and the cubit of the surround, or ... The amud ends in the middle of the question, which continues on the next amud. Rashi: the ramp juts a cubit over the base and a cubit over the surround. So the four cubits of the ramp that reach the beginning of the altar's base below are six when measured to the roof of the altar. Rav Pappa asks whether the Mishnah's four cubits are reckoned to the top of the altar, together with those two cubits.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -53504,7 +53504,7 @@ const DAF_CONTENT = {
       {
         he: "הַצְבִּיעוּ",
         translit: "hatzbi'u",
-        en: "'Extend [fingers]'; the appointee's call when two priests were even. They extended one or two fingers, never a thumb in the Temple; Rashi explains the counting of the fingers."
+        en: "'Extend [fingers]'; the appointee's call when two priests were even; Rashi says he calls it to all the priests. They extended one or two fingers, never a thumb in the Temple; Rashi explains the counting of the fingers."
       },
       {
         he: "סִידּוּר מַעֲרָכָה וּשְׁנֵי גְּזִירֵי עֵצִים",
