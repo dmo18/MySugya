@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "74a",
- "candidateFingerprint": "3845d0edcad00f2e5ae132410b66be757d0d75449f841050a1b894114b4e3c86",
+ "candidateFingerprint": "d2774816af09a6f856bcddf9bd8e74fc5661cc56b431f1ed29c441ddacd737fc",
  "layerFingerprints": {
-  "writeup": "e70c14a037fae716301dbe3329111964c15c4d7137334446a26c1f76361f98d6",
+  "writeup": "115f7c815c76187bad420f407aabc627bd8c1ebc2f732545d53193d414a918ee",
   "rashiEn": "7ed0bc9bcd205922364f3bf0fa79714a97763fa25a8538f795dab639e69981fc",
   "rashiLink": "2076123cefee1c2b531a9ea29deb45844a4ee8d0fafb17461866e5101d8583ea",
-  "segmentEn": "107aab9ba4e07840182c601a81d62d2bc5f1b8bb00eece053c1387f88a2d8c4f",
+  "segmentEn": "1ece6845dd9f4e2e20edcd2f612fc670531c16928589fe1f6eba8d82b70960ea",
   "layout": "3407d73eabcf3643da36853d2d5b2a13c0e419e5ed210ea780dd580d222561f0",
   "rashiHe": "c377c43c74d1fc24637126f187568b63bf4a64cdb2832739a5003150377eec9b"
  },
@@ -132,24 +132,141 @@
     "handback": "c96d86b925f3b0fc2cefeb538a15cb5283788c978ffd95fa53b6b18d13809a3c"
    },
    "ledgerEntries": 207,
-   "ledgerClaims": 380,
+   "ledgerClaims": 380
+  },
+  {
+   "reviewId": "mc1-74a-c3",
+   "contextId": "acdfd8891dfb034b0",
+   "role": "discovery",
+   "candidateFingerprint": "8e8c9a43b630e0e5933fdfde35b44441ca8c3e48f9d64bfcb026fc5528bd71be",
+   "reviewerModel": "opus",
+   "agentId": "acdfd8891dfb034b0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "bef1304c51256aba7a6aecdc99af909aeff194293d086c993a2edfb8026dda1e",
+    "handback": "97a165227f82b8eed6228989c5a08f6459be50bd06d09c089c1970d42ea60819",
+    "key": "fac37a37c825e0760c3ed8cb6d186f9b657f4c6f82dfc4bc55702a80c01f1c0d"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-c4",
+   "contextId": "ae9ec181d8cf9212f",
+   "role": "discovery",
+   "candidateFingerprint": "8e8c9a43b630e0e5933fdfde35b44441ca8c3e48f9d64bfcb026fc5528bd71be",
+   "reviewerModel": "sonnet",
+   "agentId": "ae9ec181d8cf9212f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "78807bc044d172bfd0b967f6840246fa03cedf711e48e3f85259cd1db059a202",
+    "handback": "8fcc0c49d3b774f6339609acecc44cd54bfdb29f349fb125bd56d8b522449e1f",
+    "key": "a23c0803420ce6a56111c392122174c76e8d3ac4d08f05215e47843831760411"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-c5",
+   "contextId": "ab942ccf01d59b8c7",
+   "role": "confirmation",
+   "candidateFingerprint": "d2774816af09a6f856bcddf9bd8e74fc5661cc56b431f1ed29c441ddacd737fc",
+   "reviewerModel": "opus",
+   "agentId": "ab942ccf01d59b8c7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "acd9d6d36351e3d055b5c9b4c122a0f85e04ec622b2224d07ecda285468a0709",
+    "handback": "eaa23c4ef1de1a40fb063cfe1752015cac84ce273bcb9dab9609dbd7b7b91f6b",
+    "key": "1789d0ead83bf17137ab7391e8f71f500dc603eec9155126018b1a281e5857d1"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-c6",
+   "contextId": "a3b0190f39b6b6992",
+   "role": "confirmation",
+   "candidateFingerprint": "d2774816af09a6f856bcddf9bd8e74fc5661cc56b431f1ed29c441ddacd737fc",
+   "reviewerModel": "sonnet",
+   "agentId": "a3b0190f39b6b6992",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "290d0ca97cd86c217035dcb1ac303c27d1a81506469e6b0d6504351ab9f6a764",
+    "handback": "0d34312ce4d5d65d25cf83fe7ca4b2482ee08b0e3c2fa8426c52402f39ad83f4",
+    "key": "90c7f1cfed01f93b8c05fbed58cd7740254db5b50494bc969cbb06e2d660e558"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-l3",
+   "contextId": "a403eb0bf65bd7a08",
+   "role": "ledger",
+   "candidateFingerprint": "d2774816af09a6f856bcddf9bd8e74fc5661cc56b431f1ed29c441ddacd737fc",
+   "reviewerModel": "opus",
+   "agentId": "a403eb0bf65bd7a08",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "cbaf0e5e70809bbaf3327f52bd0419fe47baed8a33c8ff09569f580445df091b",
+    "handback": "a3c8f9a7dbba1727252208a28a5ea92364181779656bbf598ad56bdc36cd84da"
+   },
+   "ledgerEntries": 207,
+   "ledgerClaims": 430,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "58e794f50bca628854a28da49e4d25ebd996b992ad22c2d65783d2600a471cbc",
- "independentRulingsSha256": "033cc8e493f2ffb8b632b9a2105979941268c2c6bfcc7f08f122d21880073f78",
+ "adjudicationSha256": "791dd7ad9dcbf9e9da35ec2aa4628f7cf32123ed71921a22abdb08215d2436c9",
+ "independentRulingsSha256": "7873da165ede03b9af8f47c00b2f58009f0996629bc4f8109f9336f798a59f5d",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-74a-d1 F43",
-  "mc1-74a-c2 F12"
+  "mc1-74a-c2 F12",
+  "mc1-74a-c4 F15"
  ],
  "ownerLayerFlags": [
   "mc1-74a-d1 F43 S2 segments[yoma-074a-l01].en: The unbolded gloss says a half-measure is no prohibition, while Reish Lakish agrees it is forbidden rabbinically. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
-  "mc1-74a-c2 F12 S2 segments[yoma-074a-l01].en: The added gloss says flatly that a half-measure is not prohibited for Reish Lakish; he permits it only by Torah law, and Rashi here treats him as holding it rabbinically forbidden. The words on this line do not state the gloss. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected."
+  "mc1-74a-c2 F12 S2 segments[yoma-074a-l01].en: The added gloss says flatly that a half-measure is not prohibited for Reish Lakish; he permits it only by Torah law, and Rashi here treats him as holding it rabbinically forbidden. The words on this line do not state the gloss. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
+  "mc1-74a-c4 F15 segments[yoma-074a-l01].en: The added gloss says Reish Lakish holds there is no prohibition at all; he holds it is not forbidden by Torah law, though it is rabbinically. Independent ruling S2: The added gloss says Reish Lakish maintains a half-measure 'does not constitute a prohibition'. The Hebrew says only מותר מן התורה, and Rashi (דחצי שיעור אסור מדרבנן) and the background treat it as rabbinically forbidden, so a learner would believe he permits it outright, on the very point this topic turns on."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -162,10 +279,8 @@
   "The write-up of the page as found was largely wrong or about other pages. It was rewritten from the Hebrew by one author and cross-checked by a second author against the Hebrew and the discovery findings before the first repaired version was measured.",
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "Adjudicator mc1-74a-i3 ruled only on reviewer S3 findings of an earlier version, in one session that did the same for four other pages."
+ ]
 }

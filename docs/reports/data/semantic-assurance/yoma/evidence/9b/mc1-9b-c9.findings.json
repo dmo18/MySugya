@@ -1,0 +1,411 @@
+{
+ "reviewId": "mc1-9b-c9",
+ "daf": "9b",
+ "pageReading": "Lines 1-2: the end of the 9a account of Eli's sons: because they delayed the women's bird-offerings, scripture counts it as if they lay with them. 2-10: bizayon kodashim, from I Samuel 2:15-17. 10-23: the First Temple fell for idolatry (bed too short, R. Yonatan; cover too narrow, R. Shmuel bar Nachmani reporting R. Yonatan), sexual immorality (daughters of Zion, anonymous exposition, R. Yitzchak only on the last phrase, line 20) and bloodshed (Manasseh). 24-27: the Second Temple fell for baseless hatred, equal to the three. 27-32: wicked but trusting in God, which is about the First Temple; three decrees for three sins. 32-35: was there no baseless hatred in the First Temple; answer: among the princes, with a baraita. 35-36: R. Yochanan and R. Elazar: revealed sin, revealed end. 36-39: R. Yochanan prefers the earlier, Reish Lakish the later, R. Yochanan answers from the Temple. 39-40: R. Elazar, asked, points to the Temple, two versions. 40-43: Reish Lakish in the Jordan, wall and door, silver and cedar. 43-45: Ulla: sasmagor; R. Abba: bat kol, with a baraita. 45-47: would Reish Lakish speak with Rabbah bar bar Chana. 47-48: Rav Papa replaces one man; Rashi: Reish Lakish bathing and Ze'iri giving the hand, or R. Elazar bathing and Rabbah bar bar Chana giving the hand. 48-49: R. Yochanan rejects the reason and cites Genesis 9:27. 50: catchword, exposition left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sins of Eli's sons are completed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בזיון קדשים"
+   },
+   "problem": "The account has two sins: the delayed bird-offerings (counted as sexual immorality) and degradation of offerings. The topic's other fields say 'Both sins' and 'Two sins'; 'three' belongs to the First Temple.",
+   "fix": "The two sins of Eli's sons are completed"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "after childbirth to become impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ליטהר לאכול בקדשים"
+   },
+   "problem": "Rashi says the women brought the offerings to become pure, not impure.",
+   "fix": "after childbirth to become pure"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "א\"ר יצחק שהיו מביאות"
+   },
+   "problem": "Step 3 covers the verse and the anonymous exposition of its first four phrases. R. Yitzchak speaks only from line 20, on the last phrase, which is step 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the earlier ones did not conceal their sins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לא היו מכסין"
+   },
+   "problem": "Not concealing, the seventy years of Babylon and 'wicked in secret' are Rashi's explanation (Rashi 9 to 14), not the Gemara's words. Other fields of the topic credit Rashi.",
+   "fix": "Rashi explains that the earlier ones did not conceal their sins"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.oneLine",
+    "sugyot[4].display.shortSummary",
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[0].label",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].visualizableElements[1].item",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "א\"ל ריש לקיש אדרבה אחרונים עדיפי"
+   },
+   "problem": "The two names are exchanged throughout the topic. The joint statement is by R. Yochanan and R. Elazar (line 35), Reish Lakish argues for the later ones (line 37), and R. Elazar is the one asked who points to the Temple (line 39). The page summary and the step source notes have it right.",
+   "fix": "Exchange the names: R. Yochanan and R. Elazar state the correlation; Reish Lakish argues for the later generations; R. Elazar, when asked, points to the Temple."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, invented ruling",
+   "quote": "R. Elazar's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "תנו עיניכם בבירה"
+   },
+   "problem": "An aggadic discussion; no line states a halacha. The view this topic gives R. Elazar (later ones greater) is not even his: he points to the Temple.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "The Second Temple generation, though engaged in Torah, mitzvot, and kindness, lost the Temple for sinat chinam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שהיתה בו שנאת חנם"
+   },
+   "problem": "These last two sentences describe lines 24 to 31, another topic. Nothing on lines 40 to 50 speaks of sinat chinam or three decrees.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "all the people of Babylon who did go up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שלא עלו"
+   },
+   "problem": "The Hebrew says they did not go up; the English says the opposite.",
+   "fix": "all the people of Babylon who did not go up"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "which does rot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שאינו נרקב"
+   },
+   "problem": "Rashi says silver does not rot; the English says it does.",
+   "fix": "which does not rot"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, translation of another line",
+   "quote": "'Rabbi Abba said: a bat kol' - there remained for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שני דלתות פותח אחד וחבירו"
+   },
+   "problem": "This is the English of Rashi 32. Line 22 speaks of the gate with two doors. The English of 22 and 32 is exchanged.",
+   "fix": "two doors in it: one opens and its fellow"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, translation of another line",
+   "quote": "two doors in it: one opens and its fellow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אבא בת קול"
+   },
+   "problem": "This is the English of Rashi 22. Line 32 says R. Abba answered bat kol, which remained to them.",
+   "fix": "'Rabbi Abba said: a bat kol' - there remained for them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 grammar",
+   "quote": "changes, or the one who extended the hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "או הרוחץ תחליף או הפושט היד"
+   },
+   "problem": "תחליף is addressed to the reader: replace either the bather or the one who gave the hand. 'The one bathing changes' makes the bather the actor.",
+   "fix": "[34] either the one bathing [35] you should replace, or the one who extended the hand",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, added gloss contradicts Rashi",
+   "quote": "who was in the river <b>and Rabbi Elazar</b> extended a hand to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l47",
+    "quote": "אוֹ רַבָּה בַּר בַּר חָנָה הֲוָה וְרַבִּי אֶלְעָזָר"
+   },
+   "problem": "Rashi 37 to 38 says the reverse: או רבה בר בר חנה פשט לו היד ור\"א היה הרוחץ. The write-up follows Rashi, so the screen disagrees with itself.",
+   "fix": "or it was Rabba bar bar Hana who extended a hand and Rabbi Elazar who was in the river"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, added gloss contradicts Rashi",
+   "quote": "the Sage who heard what Reish Lakish said <b>came before Rabbi Yoḥanan</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l47",
+    "quote": "כִּי אֲתָא לְקַמֵּיהּ דְּרַבִּי יוֹחָנָן"
+   },
+   "problem": "Rashi 38 to 40 says Reish Lakish himself came before R. Yochanan and told him 'thus did I say to so-and-so', not the Sage who heard him.",
+   "fix": "when Reish Lakish came before Rabbi Yohanan and related what he had said"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "bold word the Hebrew does not have",
+   "quote": "<b>What</b> is the meaning of: <b>And the cover",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l13",
+    "quote": "וְהַמַּסֵּכָה צָרָה כְּהִתְכַּנֵּס"
+   },
+   "problem": "This segment has no מאי; it opens with the verse. The bold 'What' marks a word that is not there.",
+   "fix": "Unbold the added question."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "name differs from the Hebrew",
+   "quote": "Just as Rabbi Elazar, who was the master of Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l45",
+    "quote": "אֱלִיעֶזֶר"
+   },
+   "problem": "The Hebrew here prints (Eliezer) in parentheses; the English names Elazar without saying so. Line 48 supports Elazar, so this is probably a silent correction.",
+   "fix": "Rabbi Elazar, with a note that the printed name is Eliezer in parentheses",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].display.shortSummary",
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "P20, name differs from the print without a note",
+   "quote": "R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "(אליעזר) דמרא דארעא דישראל"
+   },
+   "problem": "Both Hebrew texts show (Eliezer) in parentheses on this line. The write-up names R. Elazar without a note, though topic 4 does note the same kind of parentheses.",
+   "fix": "R. Elazar (the printed text has R. Eliezer in parentheses)",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P21",
+   "quote": "too short for two companions to rule over it together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דריש בנוטריקון מהשתרר ריע אחד"
+   },
+   "problem": "No field says how 'stretching' yields 'companions ruling': Rashi says the word is expounded as a contraction (mehistarer re'a). Likewise no field says that masseicha is read as idol and tzarah as rival. The reading seems arbitrary without it.",
+   "fix": "Add: Rashi explains that mehistare'a is read as a contraction of mehistarer re'a.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "בזיון קדשים דכתיב"
+   },
+   "problem": "The proof for bizayon kodashim completes the statement about Shiloh by R. Yochanan ben Torta, named on 9a line 17, with no new speaker in between.",
+   "fix": "R. Yochanan ben Torta (continued from 9a)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 507,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether R. Eliezer or R. Elazar is right on lines 33 and 46, where the print has parentheses: this needs outside witnesses.",
+  "Whether the passage from line 10 is from the Tosefta, as the shown English says: not on the page.",
+  "Verses were checked from memory, no outside text was opened."
+ ]
+}

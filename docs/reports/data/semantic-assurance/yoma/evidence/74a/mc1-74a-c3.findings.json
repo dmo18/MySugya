@@ -1,0 +1,427 @@
+{
+ "reviewId": "mc1-74a-c3",
+ "daf": "74a",
+ "pageReading": "Lines 1-2: end of Reish Lakish's statement from 73b: the liable case can be an unspecified oath according to Rabbi Akiva, who holds a person forbids himself any amount. 2-3: suggestion that since a half-measure is permitted by Torah law the oath offering takes effect. 4-9: objection from the oath of testimony, only for those fit to testify; Rav Pappa excludes a king, Rav Acha bar Yaakov a dice player; the anonymous Gemara objects that he is fit by Torah law and only the Rabbis disqualified him, yet no oath takes effect. 10-11: answer, 'if he does not tell', and he cannot tell at all. 11-14: does a text with karet never say forbidden? A baraita says forbidden of all, karet only for eating, drinking and labor. 15-18: first answer, forbidden is of a half-measure. 19-22: second answer, forbidden is of the rest, which Rabba and Rav Yosef teach from shabbaton. 22-27: half-measure dispute, Rabbi Yochanan forbidden by Torah law as fit to combine, Reish Lakish permitted as it is not eating. 27-31: Rabbi Yochanan objects from 'all fat' including koy and half-measure; reply, rabbinic and a mere support. 31-34: support from koy being a doubt, rejected; the sentence is cut off at 'they hold'. 35: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "according to Rav Pappa, who said that a person prohibits himself with any amount",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ואליבא דרבי עקיבא דאמר אדם אוסר"
+   },
+   "problem": "The view that a person prohibits himself with any amount is Rabbi Akiva's, not Rav Pappa's; the summary has it right.",
+   "fix": "according to Rabbi Akiva, who said that a person prohibits himself with any amount"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "According to Rav Pappa: any amount",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ואליבא דרבי עקיבא"
+   },
+   "problem": "Wrong sage named in the step label.",
+   "fix": "According to Rabbi Akiva: any amount"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa holds him liable and the Sages exempt him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ר' עקיבא מחייב וחכמים פוטרים"
+   },
+   "problem": "Rashi says Rabbi Akiva holds him liable.",
+   "fix": "Rabbi Akiva holds him liable and the Sages exempt him"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva: a king.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רב פפא אמר למעוטי מלך"
+   },
+   "problem": "Rav Pappa, not Rabbi Akiva, says the rule excludes a king.",
+   "fix": "Rav Pappa: a king."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva says a king.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רב פפא אמר למעוטי מלך"
+   },
+   "problem": "Rav Pappa says this, not Rabbi Akiva.",
+   "fix": "Rav Pappa says a king."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רב פפא אמר למעוטי מלך"
+   },
+   "problem": "The speaker of 'to exclude a king' is Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רב פפא אמר למעוטי מלך"
+   },
+   "problem": "These fields credit the exclusion of a king to Rabbi Akiva; the Hebrew names Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והא משחק בקוביא מדאורייתא מיחזי חזי"
+   },
+   "problem": "The objection from the dice player is the anonymous Gemara's. Rav Pappa said only that the rule excludes a king.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Gemara gives 'forbidden' two possible references here: a half-measure, or the rest of the acts, such as bathing and anointing, which Rashi says carry no karet. In the cited teaching, only one who eats, drinks or does labor is punishable by karet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כשאמרו אסור לא אמרו אלא בכחצי שיעור"
+   },
+   "problem": "This is the next topic's subject (lines 11 to 22), not the oath and dice player discussion of lines 1 to 11.",
+   "fix": "Delete these two sentences and keep only the first sentence about the dice player."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi: our baraita says 'forbidden' because of bathing and anointing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מתניתין אשארא משום רחיצה וסיכה דליכא כרת תנא אסור"
+   },
+   "problem": "Rashi says the Mishnah, not a baraita, teaches 'forbidden' because of these acts. The topic's own steps and quiz say Mishnah.",
+   "fix": "Rashi: our Mishnah says 'forbidden' because of bathing and anointing"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואב\"א כי קתני אסור אשארא"
+   },
+   "problem": "There are only two answers: 'this is what it says' (line 15) and 'if you wish, say' (line 19).",
+   "fix": "The Gemara gives two answers"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three possible references",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואב\"א כי קתני אסור אשארא"
+   },
+   "problem": "The Gemara gives two references, a half-measure or the rest, and the sentence itself lists only two.",
+   "fix": "two possible references"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "merge the three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואב\"א כי קתני אסור אשארא"
+   },
+   "problem": "There are two answers, not three.",
+   "fix": "merge the two answers"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "although they said 'permitted' of all of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אע\"פ שאמרו אסור בכולן"
+   },
+   "problem": "The baraita says 'forbidden' of all of them, the opposite word. The objection depends on it.",
+   "fix": "although they said 'forbidden' of all of them"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לא איריא קסברי"
+   },
+   "problem": "No ruling stands on this page. The dispute is undecided and the discussion is cut off mid sentence, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "is permitted only rabbinically",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אסור מדרבנן היכי מוקי לה"
+   },
+   "problem": "Rashi says a half-measure is forbidden rabbinically.",
+   "fix": "is forbidden only rabbinically, how does he establish this"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "comes to add beyond the affliction of eating and drinking. 'I would know only that whatever carries a punishment carries",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מועלת לבעל הדין והאי לא מהניא"
+   },
+   "problem": "The English belongs to Rashi line 47 and has nothing to do with this line about testimony.",
+   "fix": "is effective for the litigant, whereas this one's testimony"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "is effective for the litigant, whereas this one's testimony",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "להוסיף על עינוי אכילה ושתיה קאתי"
+   },
+   "problem": "The English belongs to Rashi line 34. This line says that shabbaton comes to add to the affliction of eating and drinking, then opens the next comment.",
+   "fix": "comes to add beyond the affliction of eating and drinking. 'I would know only that whatever carries a punishment carries"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "since regarding the punishment 'all' is written about the fat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דגבי עונש לא כתיב כל אחלב אלא"
+   },
+   "problem": "The 'not' is missing. Rashi says that in the punishment verse 'all' is not written about the fat but about the eater.",
+   "fix": "since regarding the punishment 'all' is not written about the fat, but rather"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, possible missing premise",
+   "quote": "Rashi asks how Reish Lakish, if he holds that a half-measure is forbidden by the Rabbis, explains the text that says 'liable' about one who eats a half-measure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "והרי אף עליו מושבע משום לאו דלא תסור"
+   },
+   "problem": "Why a rabbinic prohibition makes 'liable' difficult is never said: Rashi's premise is that he is already bound by oath through 'you shall not deviate'. No field of the topic states it.",
+   "fix": "Add: since he is already bound by oath there too, because of 'you shall not deviate'.",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-074a-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "verse citation",
+   "quote": "(Leviticus 16:31), meaning",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-074a-l19",
+    "quote": "תַּלְמוּד לוֹמַר: ״שַׁבָּתוֹן״ — שְׁבוּת"
+   },
+   "problem": "Rashi line 46 quotes the verse as שבתון הוא לכם ועניתם, the wording of Leviticus 23:32; Leviticus 16:31 has היא. Both verses hold shabbaton beside affliction, so the learner is little affected.",
+   "fix": "(Leviticus 23:32), by Rashi's wording",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 455,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page; citations to other tractates were not looked up"
+ ]
+}

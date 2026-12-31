@@ -1,0 +1,355 @@
+{
+ "reviewId": "mc1-9b-c10",
+ "daf": "9b",
+ "pageReading": "L1-9 Eli's sons delayed bird-offerings and demanded meat before the fat burned. L10-23 First Temple fell for idolatry (R. Yonatan), forbidden relations (R. Yitzchak on tinkling), bloodshed (Manasseh). L24-27 Second Temple fell for baseless hatred, equal to three sins. L27-32 First Temple wicked yet trusting; three decrees. L32-35 hatred among princes. L35-40 R. Yochanan and R. Elazar on revealed end; R. Yochanan against Reish Lakish; R. Elazar asked. L40-50 Reish Lakish in the Jordan, sasmagor, bat kol, Rav Papa, R. Yochanan rejects the reason; verse exposition continues on 10a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Elazar said: the fingernail of the earlier ones is better than the belly of the later ones.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רבי יוחנן טובה צפורנן"
+   },
+   "problem": "The fingernail statement, and the preference for the earlier generations, is R. Yochanan's, not R. Elazar's.",
+   "fix": "Attribute it to R. Yochanan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar replied: the Temple proves it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר ליה בירה תוכיח"
+   },
+   "problem": "Reish Lakish is answering R. Yochanan, so the reply that the Temple proves it is R. Yochanan's.",
+   "fix": "R. Yochanan replied: the Temple proves it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "They asked R. Yochanan: were the earlier ones greater, or the later ones?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "שאלו את רבי אלעזר"
+   },
+   "problem": "The question was put to R. Elazar, not R. Yochanan; the Temple answers are his.",
+   "fix": "They asked R. Elazar; adjust the misconception accordingly."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.oneLine",
+    "sugyot[4].display.shortSummary",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar then prefers the earlier generations, Reish Lakish argues for the later ones, R. Elazar answers from the Temple, and R. Yochanan, when asked, also points to the Temple.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "אמר רבי יוחנן טובה צפורנן"
+   },
+   "problem": "R. Elazar and R. Yochanan are swapped: R. Yochanan disputes with Reish Lakish, and R. Elazar is the one later asked.",
+   "fix": "R. Yochanan prefers the earlier generations and answers from the Temple; R. Elazar, when asked, also points to the Temple."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "declared equal to the four sins together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כנגד שלש עבירות"
+   },
+   "problem": "Sinat chinam is weighed against three transgressions (idolatry, forbidden relations, bloodshed), not four.",
+   "fix": "three sins"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].visualizableElements[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Therefore God brought upon them four decrees corresponding to the four sins in their hands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ג' גזרות כנגד ג' עבירות"
+   },
+   "problem": "The Gemara says three decrees corresponding to three sins, matching the three clauses of Micah 3:12.",
+   "fix": "three decrees corresponding to the three sins"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states 'two companions' by reference to the image that Manasseh set up in the Sanctuary.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "צלם שהעמיד מנשה בהיכל"
+   },
+   "problem": "The identification with Manasseh's image is Rashi's; the Gemara on this page does not mention it.",
+   "fix": "Rashi explains 'two companions' by reference to the image Manasseh set up."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Reish Lakish's exposition likens a complete return in Ezra's days to silver and a return like doors to cedar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "נמשלתם ככסף שאין רקב שולט בו"
+   },
+   "problem": "The First Temple three-sins topic (lines 10 to 23) carries the sasmagor, bat kol and R. Yochanan material of lines 40 to 50.",
+   "fix": "Keep only the sentence about R. Yonatan weeping."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "R. Yochanan accepts that reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "לאו היינו טעמא"
+   },
+   "problem": "R. Yochanan rejects Reish Lakish's reason; he does not accept it.",
+   "fix": "R. Yochanan rejects that reason."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative aggada has no ruling",
+   "quote": "The halacha follows Rav Papa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "אמר רב פפא שדי גברא בינייהו"
+   },
+   "problem": "Rav Papa only proposes who took part in an incident; there is no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negation",
+   "quote": "did return to us but did return to the former ones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "שלא חזר לנו"
+   },
+   "problem": "The Hebrew says it did not return to us.",
+   "fix": "in a matter that did not return to us but did return to the former ones."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line",
+   "quote": "Lakish who was bathing, Ze'iri extended him the hand;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "סוגר כך עליתם לחצאין"
+   },
+   "problem": "This line shows the English of another line (about who bathed); its own Hebrew says the second door closes, so you went up in halves.",
+   "fix": "closes; so too you went up only in halves. 'That the rot'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line",
+   "quote": "closes; so too you went up only in halves. 'That the rot'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לקיש הוה הרוחץ זעירי פשט לו היד"
+   },
+   "problem": "This line shows the English of the doors comment; its Hebrew is about Reish Lakish bathing and Ze'iri giving a hand.",
+   "fix": "Lakish who was bathing, Ze'iri extended him the hand;"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l47].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "who was in the river and Rabbi Elazar extended a hand to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l47",
+    "quote": "רַבָּה בַּר בַּר חָנָה הֲוָה וְרַבִּי אֶלְעָזָר"
+   },
+   "problem": "Rashi lines 37 to 38 say Rabba bar bar Chana extended the hand and R. Elazar was bathing; the gloss reverses them.",
+   "fix": "or it was Rabba bar bar Chana who gave a hand and Rabbi Elazar who was bathing."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l47].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "the Sage who heard what Reish Lakish said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l47",
+    "quote": "כִּי אֲתָא לְקַמֵּיהּ דְּרַבִּי יוֹחָנָן"
+   },
+   "problem": "Rashi lines 38 to 40 say Reish Lakish himself came before R. Yochanan and recounted it.",
+   "fix": "when Reish Lakish came before Rabbi Yochanan and recounted it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 519,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Readings from other editions, for example the parenthesised name Eliezer on lines 33 and 46."
+ ]
+}

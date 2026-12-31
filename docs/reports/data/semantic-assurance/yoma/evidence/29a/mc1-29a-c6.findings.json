@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-29a-c6",
+ "daf": "29a",
+ "pageReading": "Lines 1-6: four 'harder than' maxims with mnemonics, continuing Rav Nachman from 28b. Lines 6-8: R. Abbahu gives Rabbi's reason from ayelet hashachar. 9-13: R. Zeira, Esther as hind. 13-15: R. Asi, Esther as dawn. 15-18: Hanukkah objection, miracles given to be written, and the view that Esther was not. 18-24: that view follows R. Binyamin bar Yefet citing R. Elazar, prayer of the righteous. 24-28: when was the tamid slaughtered; answer that the Yom Kippur clause is separate. 28-31: father of R. Avin, night pinching and handful burned; bird granted, handful question cut off. 32: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English belongs to another line",
+   "quote": "the prayer of the righteous likened, etc. - since this 'dawn'",
+   "problem": "The line says 'is harder than new; one who learned and turned his attention away', but the English is that of entry 37.",
+   "fix": "is harder than new - one who learned and turned his attention away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מי שלמד והסיח דעתו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English belongs to another line",
+   "quote": "is harder than new - one who learned and turned his attention away",
+   "problem": "The line says 'the prayer of the righteous, etc., for this shachar', but the English is that of entry 17.",
+   "fix": "the prayer of the righteous, etc. - since this 'dawn'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "תפלתן של צדיקים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "says it renders the hands pure",
+   "problem": "The Hebrew says the scroll renders the hands impure, not pure.",
+   "fix": "says it renders the hands impure, and there is one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "מטמאה את הידים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning",
+   "quote": "one says Esther renders the hands pure",
+   "problem": "Rashi says one view holds that Esther renders the hands impure.",
+   "fix": "one says Esther renders the hands impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "מטמאה את הידים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning, dropped negative",
+   "quote": "since it is a book",
+   "problem": "Rashi says it is not a book; the English says the opposite.",
+   "fix": "since it is not a book",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דלאו ספר היא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "fired three or three times in a day",
+   "problem": "Rashi says twice and three times, not three or three.",
+   "fix": "fired two or three times in a day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "פעמים ושלש"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "the Mishnah is read like R. Binyamin bar Yefet",
+   "problem": "What is read like R. Binyamin bar Yefet is the verse 'ayelet hashachar'; no Mishnah is involved.",
+   "fix": "the verse is read like R. Binyamin bar Yefet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מוקים לה כר' בנימין בר יפת"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim resting on lines outside the topic's range",
+   "quote": "The Gemara answers 'when?' by reading 'they brought the High Priest down to the Hall of Immersion' as a separate Yom Kippur statement",
+   "problem": "This sentence is the second topic's answer (lines 27 to 28), outside this topic's lines 1 to 24.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וביום הכפורים כי אמר ברק"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim resting on lines outside the topic's range",
+   "quote": "The words 'ayelet hashachar' carry several readings on this amud",
+   "problem": "The takeaway of the tamid topic (lines 24 to 31) adds the first topic's material from lines 6 to 23.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "על אילת השחר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the topic's lines",
+   "quote": "The halacha is in accordance with R. Zeira.",
+   "problem": "These lines are aggadic teachings; no ruling and no decision for R. Zeira appears.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "א\"ר זירא למה נמשלה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (previous amud context)",
+   "quote": "with three maxims about the sun",
+   "problem": "The 28b context lines show two sun maxims (zuhama and shavrirei of the sun); the next one is thoughts of transgression, which is not about the sun.",
+   "fix": "with two maxims about the sun",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הרהורי עבירה קשו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reads the mishnah as three statements",
+   "problem": "There are two: the account of the mistake and the separate Yom Kippur statement; the text itself lists only two, and the memory anchor says two.",
+   "fix": "as two separate statements",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "והורידו כ\"ג מילתא באפיה נפשיה היא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read as three statements (Rashi)",
+   "problem": "Rashi divides the mishnah into two matters, not three.",
+   "fix": "read as two statements (Rashi)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "והורידו כ\"ג מילתא באפיה נפשיה היא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The mishnah read as three statements",
+   "problem": "Two statements are listed and Rashi makes only two.",
+   "fix": "The mishnah read as two statements",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "והורידו כ\"ג מילתא באפיה נפשיה היא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "number contradicting the page",
+   "quote": "The Gemara's three-sided question",
+   "problem": "The question has two sides: the other days of the year, or Yom Kippur.",
+   "fix": "The Gemara's two-sided question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בשאר ימות השנה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wrong person",
+   "quote": "it occurs to you that",
+   "problem": "The Hebrew is 'he (the questioner) assumes', third person, not 'you'.",
+   "fix": "it is assumed that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "קא סלקא דעתיה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 293,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "Megillah and Isaiah citations beyond what Rashi quotes"
+ ]
+}

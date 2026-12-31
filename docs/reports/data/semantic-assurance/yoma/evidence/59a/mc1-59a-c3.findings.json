@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-59a-c3",
+ "daf": "59a",
+ "pageReading": "Lines 1-6: two further accounts of the dispute on the inner altar's corners: (1) if circling is by foot all derive inside from outside, and they dispute hand or foot; (2) all say by hand, and they dispute deriving hand from foot. 6-11: can R. Yosei HaGelili hold by hand? R. Eliezer's clause implies the first Tanna does not, so back to the first answer. 11-15: another account: surround like the outer altar, or the whole inner altar as one corner of it. 15-21: R. Yishmael's two High Priests, hand and foot, with those two reasons. 22-30: the Mishnah's R. Eliezer is R. Yehuda's version (all upward, the one before him downward, to protect his garments); R. Meir's version is all downward, the diagonal upward, with reasons from Rashi. 31-37: Rabba bar Rav Sheila on tohoro: half, then after the objection about coals, the exposed part. 37-41: Chananya north, R. Yosei south, by where the entrance stands; Rashi traces the routes; all agree it is on top where the corners end. 41-42: remainder on the western base, met first on going out. 42-51: outer altar's remainder on the southern base, learned from descent and exit; R. Yishmael both west, R. Shimon ben Yochai both south, Rav Ashi: entrance in the south; the school version both south, with the mnemonic. 51-52: misuse of blood: R. Meir and R. Shimon yes, the Sages no; left open. 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three High Priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "שני כהנים גדולים"
+   },
+   "problem": "The baraita speaks of two High Priests, and each gives one reason, so there are two priests, two reasons and two views of the altar. The topic says three throughout, against the Hebrew, the summary and its own picture item.",
+   "fix": "Two High Priests; two reasons; two ways. Change three to two in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "It accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מכלל דתנא קמא לא סבירא ליה אלא"
+   },
+   "problem": "The Gemara rejects the view that R. Yosei HaGelili circles by hand and returns to the first answer. The correction says it accepts it.",
+   "fix": "It rejects it: ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states R. Meir's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     22
+    ],
+    "quote": "כדי שלא יזוב הדם לתוך בית ידו"
+   },
+   "problem": "The sleeve, the side corners following the first, and the bending at the far diagonal corner are Rashi's explanation of R. Meir's version. The Gemara gives no reason for it.",
+   "fix": "Rashi explains R. Meir's: ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "The first baraita learns from the exit from the Sanctuary that he pours at the base near him; coming down from the ramp, that is the southern base.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "ילמד ירידתו מן הכבש"
+   },
+   "problem": "This sentence is about where the outer altar's remaining blood is poured (lines 44 to 46). It does not belong to lines 22 to 30, on the direction of the blood at the corners.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Sheila bar Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רבה בר רב שילא"
+   },
+   "problem": "The Hebrew names Rabba son of Rav Sheila. The topic reverses father and son, against the summary, the page glossary and its own tag.",
+   "fix": "Rabba bar Rav Sheila"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "so he gives first at the southeast corner, then southwest, northwest and northeast",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     42
+    ],
+    "quote": "והתם לא יהיב ברישא חיטוי דקרנות כדאמרן עד דנפיק למזרחית דרומית"
+   },
+   "problem": "Rashi says that with a southern entrance he meets the southwest corner first, does not give there until he has gone out to the southeast, and then returns to the southwest because it was due first. No field of the topic says this. Without it an entrance in the south does not explain why he starts at the southeast or why he ends in the north, which is what the hint asks.",
+   "fix": "Add: Rashi: going out he meets the southwest corner first, but he does not give there until he has gone out to the southeast; he gives there, then returns to the southwest, which was due first, and goes on to the northwest and northeast.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "The baraita records a dispute on the blood: R. Meir and R. Shimon say misuse applies to it, and the Sages say misuse does not apply to it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מועלין בדמים דברי ר' מאיר"
+   },
+   "problem": "The dispute on misuse stands at the end of the page in the next topic. It is no part of the first baraita on the base, nor of this topic's lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[7].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "דברי ר' מאיר ור' שמעון וחכ\"א אין מועלין בהן"
+   },
+   "problem": "The page states the dispute and gives no ruling, and the topic's own resolution says it is unresolved on this amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "bull, 'and all the blood of the bull,' etc. (Leviticus 4),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שבע הזאות חנניה סבר פתח"
+   },
+   "problem": "The English belongs to Rashi line 51. This line says: seven sprinklings; Chananya holds the opening.",
+   "fix": "seven sprinklings; Chananya holds the opening"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "seven sprinklings; Chananya holds the opening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "משיח ואת כל דם הפר"
+   },
+   "problem": "The English belongs to Rashi line 36. This line is the anointed priest's bull and the verse from Leviticus 4.",
+   "fix": "bull, 'and all the blood of the bull,' etc. (Leviticus 4),"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "since that is where he was exempt to give it first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "משום דבהא איחייב ברישא"
+   },
+   "problem": "The word means he was obligated. Rashi explains that he returns to the southwest corner because he was obligated to give there first.",
+   "fix": "since that is where he was obligated to give it first, as we said"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis; considered under P21",
+   "quote": "but the source brought against him has the priest rake coals aside before he sprinkles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "באמצע גובה כתלו"
+   },
+   "problem": "The topic never says outright why raking coals refutes half: half means the middle of the height of the wall, while ash and coals lie on top. The parts can be pieced together from the steps.",
+   "fix": "Add that the coals lie on top of the altar, so the sprinkling is on top and not at the middle of its wall.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail; considered under P21",
+   "quote": "one master holds the circling is by hand and one holds it is by foot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "וסבר ר' יוסי הגלילי הקפה ביד"
+   },
+   "problem": "The two masters are never named as the disputants of these accounts. Only the background item names R. Akiva and R. Yosei HaGelili, without tying either to hand or foot.",
+   "fix": "Say that the two masters are R. Akiva and R. Yosei HaGelili of 58b, in the background item.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 650,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a scan of the page: no scan in the packet.",
+  "The Torat Kohanim passage Rashi cites: its source is not in the packet."
+ ]
+}

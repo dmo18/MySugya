@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-3a-c4",
+ "daf": "3a",
+ "pageReading": "Line 1 ends a statement begun on 2b (Rav Ashi): independent only for pz\"r ksh\"v, but for tashlumin it makes up the first, proven by a Mishnah (lines 1-4). Lines 4-7: say Atzeret; Rabbi Abba: one bull and one ram from one bull and one ram, Atzeret has two rams. Lines 7-13: this suits one ram on Yom Kippur; per the baraita Rabbi Eliezer son of Rabbi Shimon says two. Lines 13-16: the Gemara answers one is the day's obligation, one mussaf. Lines 16-19: say Rosh Hashana; Rabbi Abahu: his own bull and ram, Atzeret and Rosh Hashana are communal; suits the view kach lecha means from your own, cut off. Line 20 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "because their offerings are individual",
+   "problem": "The Gemara excludes Atzeret and Rosh Hashana because their offerings are communal, not individual.",
+   "fix": "because their offerings are communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "וראש השנה דציבור נינהו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separation of eight for one day",
+   "problem": "The Hebrew says Rosh Hashana is a case of separation of seven for one day, not eight.",
+   "fix": "separation of seven for one day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דפרישת שבעה ליום אחד הוא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita is cited",
+   "problem": "The source is introduced with תנן, a Mishnah, not a baraita; other fields of the topic call it the Mishnah.",
+   "fix": "the Mishnah is cited",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דהא תנן מי שלא חג ביום"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Ashi.",
+   "problem": "The topic's lines state no ruling that the halacha follows Rav Ashi.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לענין תשלומין תשלומין דראשון הוא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's line range",
+   "quote": "Rabbi Abahu excludes Atzeret and Rosh Hashana because their offerings are communal",
+   "problem": "Rabbi Abahu's answer and the kach lecha note stand on lines 17 to 19, in the third topic, outside these topics' ranges (1 to 4 and 4 to 16).",
+   "fix": "Delete the Rabbi Abahu sentence from both fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "דנין פר ואיל שלו מפר ואיל שלו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker",
+   "quote": "Rabbi Abba",
+   "problem": "The answer 'even if you say Rabbi Eliezer son of Rabbi Shimon' is the anonymous Gemara; Rabbi Abba is not named for it, and other fields and the shown English credit the Gemara.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אפילו תימא ר\"א בר' שמעון"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "its own particular song has been specified for us",
+   "problem": "Rashi says they did not specify to us which is its song; the English says the opposite.",
+   "fix": "and they have not specified to us what its song is. Its own blessing -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ולא פירשו לנו איזהו שירו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "which implies this one adds onto the day's own daily requirement",
+   "problem": "The helper English of Rashi lines 29 and 32 is swapped: each shows the translation of the other line.",
+   "fix": "Swap the two English values.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "עזים לחטאת ואיל אחד לעולה הוא האמור בפינחס למוספין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement",
+   "quote": "come from individual funds",
+   "problem": "Rashi says their offerings are communal.",
+   "fix": "whose bulls and rams are communal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "וראש השנה דציבור נינהו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker mark",
+   "quote": "Rav Ashi",
+   "problem": "The speaker named on 2b is not marked as continued in the speaker label.",
+   "fix": "Rav Ashi (continued from 2b)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "The daf closes open.",
+   "problem": "Only amud alef ends here; the daf continues on 3b.",
+   "fix": "The amud ends with the question open."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 195,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Verse citations and Sukkah and Tosefta references were not looked up outside the packet.",
+  "Rashi grammar was judged from the packet only."
+ ]
+}

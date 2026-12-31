@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-55a-c10",
+ "daf": "55a",
+ "pageReading": "The amud continues Rav Yehuda's 'like one who lashes'. Lines 1-4: baraita, he sprinkles against the thickness of the kapporet, hand down for above and up for below. 4-19: Rav Acha bar Yaakov citing R. Zeira juxtaposes on to before; counter-juxtaposition raised and rejected. 19-37: baraita settles goat below seven and bull above one through 'as he did'. 37-45: R. Meir one and two up to one and seven, R. Yehuda two and one up to seven and one; first sprinkling counted each time (R. Elazar, R. Yochanan). 45-48: golden stand; no boxes for obligatory bird offerings; Rav Yosef, Abaye; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דברי רבי מאיר ר' יהודה אומר"
+   },
+   "problem": "The two counts are swapped. The list ending 'one and seven' is Rabbi Meir's; Rabbi Yehuda says 'two and one' up to 'seven and one'. The page summary and the shown English have it correctly.",
+   "fix": "R. Meir: one; one and one; one and two, up to one and seven. R. Yehuda: one; one and one; two and one, up to seven and one."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in R. Yehuda's place they say the general number",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "באתריה דרבי מאיר מונין"
+   },
+   "problem": "Rashi says that in Rabbi Meir's place they say the general number first, and in Rabbi Yehuda's place the specific first. The write-up reverses the two.",
+   "fix": "in R. Meir's place they say the general number first ('twenty and one'); in R. Yehuda's place the specific first ('two and twenty')."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "touches the thickness of the kapporet. 'If you say,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לפני על הארץ משמע"
+   },
+   "problem": "This line says 'the kapporet, since before implies onto the ground'. The English shown belongs to Rashi line 39.",
+   "fix": "with the kapporet, since 'before' implies onto the ground,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "with the kapporet, since 'before' implies onto the ground,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "נוגעים בעביה של כפורת"
+   },
+   "problem": "This line says 'touch the thickness of the kapporet. If you say'. The English shown belongs to Rashi line 29.",
+   "fix": "touch the thickness of the kapporet. 'If you say,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "indicating that it is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "לעיכובא"
+   },
+   "problem": "לעיכובא means that it is indispensable; the English says the opposite.",
+   "fix": "indicating that it is indispensable."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "which makes it dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "וכתיבא חוקה לעיכובא"
+   },
+   "problem": "Rashi says 'statute' written of it makes it indispensable. The text says dispensable and contradicts the next step.",
+   "fix": "which makes it indispensable."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three hand positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מצדד ידו למטה"
+   },
+   "problem": "The baraita gives two hand positions (tilted down for above, up for below), and the item itself lists only two.",
+   "fix": "The two hand positions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three juxtapositions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "לאקושי לפני לעל"
+   },
+   "problem": "There are two juxtapositions: 'on' to 'before', and the rejected reverse.",
+   "fix": "The two juxtapositions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: wrong number",
+   "quote": "If the three phrases are juxtaposed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "על הכפורת ולפני הכפורת"
+   },
+   "problem": "The verse quoted has two phrases, 'on the kapporet' and 'before the kapporet'; there is no third.",
+   "fix": "If the two phrases are juxtaposed"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "If the Mishnah says 'on the kapporet'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "והזה אותו על הכפורת"
+   },
+   "problem": "The words 'on the kapporet' are the verse's (Leviticus 16:15). No Mishnah on this page says them.",
+   "fix": "If the verse says 'on the kapporet', how can the baraita say that he does not sprinkle on it?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "by the Mishnah 'as he did'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תלמוד לומר ועשה את דמו כאשר עשה"
+   },
+   "problem": "'As he did' is a verse (Leviticus 16:15), not a Mishnah.",
+   "fix": "by the verse 'as he did'"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The baraita does not settle the numbers by weighing the two comparisons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לא היו שופרות לקיני חובה"
+   },
+   "problem": "A sentence about the sprinkling numbers (the previous topic) stands in the topic on the golden stand and collection boxes, whose lines say nothing of it.",
+   "fix": "Delete the last two clauses, from 'The baraita does not settle the numbers'."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ונעביד תרי ונכתוב עלייהו"
+   },
+   "problem": "No ruling is stated on this amud; Abaye's question is left open where the amud ends.",
+   "fix": "Leave empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 291,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Shekalim reference in the Sefaria English for l45b: the mishna is not in the packet."
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-85a-c6",
+ "daf": "85a",
+ "pageReading": "Lines 1-4: Shmuel's words about clearing the pile are placed on the first clause; for saving a life a gentile majority does not decide. 3-12: purpose of each clause: non-kosher meat (Rav Pappa), lost object, damages at half and half (Reish Lakish), his ox gored ours. 12-18: the Mishnah's doubts as needless to say and but even. 18-19: found alive, even short life. 19-27: found dead, leave him, needed for R. Yehuda ben Lakish (fire). 27-31: check to nose or heart; upper dead, lower may live. 31-39: fetus formation comparison, Abba Shaul agrees life is in the nose. 40-43: Rav Pappa: dispute only from below. 43-50: question on the road; R. Yishmael from the thief, R. Akiva from the altar verse; Rabba bar bar Chana's words open and are left unfinished; 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The one who heard that a corpse is saved from a fire, and according to whom the Mishnah line is needed, is R. Yehuda ben Lakish, not Rav Pappa. The page summary says so correctly, so the screen contradicts itself.",
+   "fix": "Replace Rav Pappa with R. Yehuda ben Lakish in these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     24
+    ],
+    "quote": "אמר רבי יהודה בן לקיש"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[8].label",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].display.whats",
+    "sugyot[4].quizSeeds[3].question",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda ben Lakish",
+   "problem": "The statement that the dispute is only from below upward is Rav Pappa's, not R. Yehuda ben Lakish's.",
+   "fix": "Replace R. Yehuda ben Lakish with Rav Pappa in these statements.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "אמר רב פפא מחלוקת ממטה למעלה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "R. Yehuda ben Lakish's view is the halacha.",
+   "problem": "No line states that the halacha follows R. Yehuda ben Lakish; his view about saving a corpse from a fire is only explained, and the from-below statement is Rav Pappa's.",
+   "fix": "Leave the bottom line empty, or state only the Mishnah's rule that a dead person is left.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "ואפילו רבי יהודה בן לקיש לא קאמר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "an Israelite's ox that gored a gentile's is liable",
+   "problem": "Rashi says an Israelite's ox that gores a gentile's ox is exempt, the opposite of liable.",
+   "fix": "an Israelite's ox that gored a gentile's is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שור של ישראל שנגח של כותי פטור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Gemara explains that 'if they found him alive, they clear' is taught to say that they clear even for life of a short while.",
+   "problem": "This teaching stands on line 19 and belongs to the next topic; topic 3 runs from line 12 to line 18.",
+   "fix": "Remove this sentence from the takeaway.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "לחיי שעה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "R. Yishmael argues a fortiori from the thief found breaking in, and R. Akiva brings the verse of the altar",
+   "problem": "R. Yishmael's and R. Akiva's arguments stand on lines 46 to 50, far outside this topic (lines 18 to 19).",
+   "fix": "Delete the sentence about R. Yishmael and R. Akiva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     49
+    ],
+    "quote": "נענה ר' ישמעאל ואמר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "R. Akiva brings the Mishnah of the altar",
+   "problem": "R. Akiva cites a Torah verse (Exodus 21:14), not a Mishnah.",
+   "fix": "R. Akiva brings the verse of the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "וכי יזיד איש על רעהו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "Shmuel separates three matters",
+   "problem": "Shmuel separates two matters, the child's status and saving his life; clearing the rubble is the saving of life, not a third matter.",
+   "fix": "Shmuel separates two matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ולענין פקוח נפש אינו כן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and we say that we obligate him to pay. 'let him bring'",
+   "problem": "This English belongs to another line. The Hebrew says: but at half and half no, and all the more so with a gentile majority; 'it is not so', for he says.",
+   "fix": "[yes,] but at half and half, no, and all the more so where most are gentiles. 'It is not so' - for he says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אבל במחצה על מחצה לא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "but if it is half and half, no, and all the more so where the majority are gentiles",
+   "problem": "This English belongs to line 2. The Hebrew says: and we say that we obligate him to pay; 'let him bring'.",
+   "fix": "and we say that we obligate him to pay. 'let him bring'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "וקאמרינן דמחייבינן ליה לשלומי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning",
+   "quote": "the householder was forbidden to spill",
+   "problem": "The Hebrew says the householder was permitted, not forbidden.",
+   "fix": "that the householder was permitted to spill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "שהותר לבעל בית לשפוך"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning",
+   "quote": "he does interrupt [it] to come",
+   "problem": "The Hebrew says he does not interrupt the service.",
+   "fix": "he does not interrupt [it] to come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "אין מפסיק לבא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 335,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page were not checked."
+ ]
+}

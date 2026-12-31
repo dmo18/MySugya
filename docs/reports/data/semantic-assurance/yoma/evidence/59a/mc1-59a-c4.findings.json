@@ -1,0 +1,357 @@
+{
+ "reviewId": "mc1-59a-c4",
+ "daf": "59a",
+ "pageReading": "The amud gives two accounts of the dispute on circling the inner altar (hand against foot, or whether hand is derived from foot), lines 1-6; asks whether R. Yosei HaGelili holds by hand, returns to the first account, adds the surround or single corner account and R. Yishmael's two High Priests, lines 6-21; identifies the Mishnah's R. Eliezer as R. Yehuda's version, against R. Meir's, 22-30; tohoro as half then exposed, 31-37; Chananya and R. Yosei on north or south and the top of the altar, 37-41; remainder on western base, 41-42; base for outer blood, 42-51; misuse of blood, R. Meir and R. Shimon against the Sages, 51-52, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "'R. Yehuda says: he stood in his place and purged.'",
+   "problem": "The Mishnah line quoted is R. Eliezer's, not R. Yehuda's. The Gemara then says the Mishnah is R. Yehuda's version of him.",
+   "fix": "'R. Eliezer says: he stood in his place and purged.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "It is R. Eliezer's",
+   "problem": "The Gemara answers that the Mishnah is R. Yehuda's (his version of R. Eliezer). The topic says it is R. Eliezer's version of R. Yehuda (also 'assigns the Mishnah to R. Eliezer', 'The Mishnah follows R. Eliezer').",
+   "fix": "The Mishnah follows R. Yehuda's report of R. Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "מתניתין מני ר' יהודה היא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir and R. Eliezer both report R. Yehuda",
+   "problem": "The names are inverted: R. Meir and R. Yehuda both report R. Eliezer. The title, step labels and step texts ('R. Eliezer says: R. Yehuda says') all invert it, as do the quiz, memory anchor, hint and picture fields of this topic.",
+   "fix": "R. Meir and R. Yehuda both report R. Eliezer: 'R. Meir says R. Eliezer says...', 'R. Yehuda says R. Eliezer says...'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     27
+    ],
+    "quote": "ר' מאיר אומר רבי אליעזר אומר במקומו עומד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].glossary[1].en",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In R. Eliezer's version of R. Yehuda",
+   "problem": "The ruling on upward with the corner before him downward is R. Yehuda's report of R. Eliezer, not R. Eliezer's version of R. Yehuda. The same inversion runs through these fields.",
+   "fix": "In R. Yehuda's version of R. Eliezer (and in R. Meir's version of R. Eliezer).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רבי יהודה אומר ר' אליעזר אומר במקומו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for we hear him say this in the name of R. Yehuda",
+   "problem": "Rashi says we hear R. Yehuda say this in the name of R. Eliezer.",
+   "fix": "Rashi: for we hear him (R. Yehuda) say this in the name of R. Eliezer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דשמעינן ליה דאמר משום רבי אליעזר הכי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "which implies that the first Tanna agrees with them",
+   "problem": "The inference is that the first Tanna does not hold R. Eliezer's view.",
+   "fix": "which implies that the first Tanna does not agree with them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מכלל דתנא קמא לא סבירא ליה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The first baraita learns from the exit from the Sanctuary that he pours at the base near him",
+   "problem": "This belongs to the base discussion (lines 44-46), outside this topic's lines 6-21, and is unrelated to the two High Priests.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "אף ירידתו מן הכבש בסמוך לו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The inner altar can be seen in two ways",
+   "problem": "The surround versus single corner account is on lines 12-14, outside this topic's range of lines 1-6.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "סביב דמזבח פנימי כסביב דמזבח החיצון"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah lists the priests as hand then foot",
+   "problem": "The two High Priests are in a baraita of R. Yishmael, not in a Mishnah.",
+   "fix": "The baraita lists the priests as hand then foot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "תניא אמר ר' ישמעאל שני כהנים גדולים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the topic's lines",
+   "quote": "The halacha follows R. Yishmael.",
+   "problem": "The page states no ruling among the views, and the topic's own resolution says none is given. The school version even has R. Yishmael's opinion as southern.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ר' ישמעאל אומר זה וזה יסוד מערבי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[7].learning.coreMove",
+    "sugyot[7].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a baraita with three opposite views",
+   "problem": "The baraita has two views: R. Meir and R. Shimon against the Sages. 'The three sides' repeats the error.",
+   "fix": "a baraita with two opposite views; 'The two sides use the same verb'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מועלין בדמים דברי ר' מאיר ור' שמעון וחכ\"א אין מועלין בהן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reverses meaning",
+   "quote": "the entire altar is not only a cubit",
+   "problem": "אינו אלא means it is only a cubit. The English says the opposite.",
+   "fix": "since he does not need to circle on foot, for the entire altar is only a cubit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שהרי כולו אינו אלא אמה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line",
+   "quote": "of Meeting' (ibid.), which is the western base.",
+   "problem": "This line speaks of the diagonal corner, which is far; its English is that of the line about the Tent of Meeting (entry 64).",
+   "fix": "diagonal, which is farther away, and if he were",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שבאלכסון שהיא רחוקה ואם בא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line",
+   "quote": "diagonal, which is farther away, and if he were",
+   "problem": "This line ends the verse citation and names the western base; its English is that of entry 24.",
+   "fix": "of Meeting' (ibid.), which is the western base.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "מועד שם והוא יסוד מערבי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed obligation",
+   "quote": "he was exempt to give it first",
+   "problem": "איחייב means he was obligated, not exempt.",
+   "fix": "since with that one he became obligated first, as we said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "משום דבהא איחייב ברישא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21 premise of objection not spelled out",
+   "quote": "the source brought against him has the priest rake coals aside before he sprinkles",
+   "problem": "No field says why raking coals refutes 'half': ash and coals lie on top of the altar, so the sprinkling is on top and not at the middle of its wall.",
+   "fix": "Add that the coals are on top, so he sprinkles on top of the altar, not on half its height.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "אינו מזה לא ע\"ג האפר ולא ע\"ג הגחלים"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse numbers and readings beyond what the page and context show were checked from memory only."
+ ]
+}

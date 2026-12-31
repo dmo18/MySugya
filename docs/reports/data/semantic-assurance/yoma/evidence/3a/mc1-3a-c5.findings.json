@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-3a-c5",
+ "daf": "3a",
+ "pageReading": "Lines 1 to 4: end of a statement from 2b: Shemini Atzeret is its own festival for paze\"r kashe\"v, but for tashlumin it belongs to the first day, proven by the Mishnah that one who did not celebrate on the first day celebrates through the last day. Lines 4 to 7: perhaps Shavuot is meant, also seven for one; Rabbi Abba: one bull and one ram from one bull and one ram, and Shavuot has two rams. Lines 7 to 13: the Gemara asks about the view that Yom Kippur has two rams; baraita: Rabbi says one ram, the same in Leviticus and Numbers, R. Eliezer b. R. Shimon says two. Lines 13 to 16: even for him one is the day's obligation and one mussaf, while both of Shavuot's are the day's obligation (Rashi: the inauguration had one ram as the day's obligation). Lines 16 to 19: perhaps Rosh Hashana; Rabbi Abbahu: his own bull and ram from his own, excluding Shavuot and Rosh Hashana, which are communal. Line 19: this is well for the view that 'kach lecha' means from your own. Cut off mid-sentence; line 20 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is the same as the songs of all the other festival days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שאין שירו שוה לכל שאר שירות ימי החג"
+   },
+   "problem": "Rashi says its song is NOT the same as the songs of the other festival days (the negative stands at the end of entry 9). The English says it is the same.",
+   "fix": "its own Levitical song is not the same as the songs of all the other festival days."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "the individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שהיה קרבן ציבור"
+   },
+   "problem": "Rashi says the ram was a communal offering; the English says individual.",
+   "fix": "It is one ram - meaning, the communal offering"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "One derives his own bull - since the inauguration's bull came from his own property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ומאת עדת בני ישראל יקח שני שעירי"
+   },
+   "problem": "This English belongs to entry 35. Entry 28 quotes Leviticus 16:5 about the congregation's goats, a communal source, and says nothing about his own bull.",
+   "fix": "'and from the congregation of the children of Israel he shall take two he-goats"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "'and from the congregation of the children of Israel he shall take two he-goats",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דנין פר שלו. דמלואים משלו הוא דכתיב קח לך עגל"
+   },
+   "problem": "This English belongs to entry 28. Entry 35 says the inauguration's bull was his own, the opposite kind of ownership.",
+   "fix": "ram. One derives his own bull - since the inauguration's bull came from his own property, as it is written, 'take for yourself a calf,'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Ashi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לענין תשלומין תשלומין דראשון הוא"
+   },
+   "problem": "No line of the topic rules like Rav Ashi. The page only limits the independence of Shemini Atzeret and cites a Mishnah.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong count, contradicts itself",
+   "quote": "The three statements are kept apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לענין תשלומין תשלומין דראשון הוא"
+   },
+   "problem": "There are two statements, contrasted by 'but': independence for paze\"r kashe\"v, and tashlumin of the first. The sentence says three and then lists two.",
+   "fix": "The two statements are kept apart",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "הניחא למאן דאמר יום הכפורים איל אחד הוא אלא למ\"ד שני אילים נינהו מאי איכא למימר"
+   },
+   "problem": "This is the Gemara's challenge to Rabbi Abba's answer, not Rabbi Abba speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that at the inauguration, from which we derive, the day's own obligation was one ram",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ובחובת היום דמלואים איל אחד הוא דהוה"
+   },
+   "problem": "The statement about the inauguration's one ram is Rashi's. The Gemara on lines 13 to 16 speaks only of Yom Kippur and Atzeret.",
+   "fix": "Rashi: at the inauguration, from which we derive, the day's own obligation was one ram, so Yom Kippur matches it and Atzeret does not."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Rabbi Abahu excludes Atzeret and Rosh Hashana because their offerings are communal; the Gemara notes this works for the view that 'kach lecha' means from your own, and the amud ends before the other view is addressed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "א\"ר אבהו דנין פר ואיל שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור נינהו"
+   },
+   "problem": "This rests on lines 17 to 19, the next topic. This topic ends at line 16 with the answer about the two rams.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "their offerings are individual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+   },
+   "problem": "Shavuot and Rosh Hashana are excluded because their offerings are communal, not individual.",
+   "fix": "their offerings are communal"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "א\"ר אבהו דנין פר ואיל שלו"
+   },
+   "problem": "The answer is Rabbi Abbahu's, as the Hebrew and the step's own label say.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording across printed lines",
+   "quote": "has one bull and one ram,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "פר אחד ואיל אחד"
+   },
+   "problem": "'And one ram' stands on entry 23, whose English leaves it out. Read together the two lines are right.",
+   "fix": "Entry 22: 'has one bull'; entry 23: 'and one ram, and the service of the eighth day of the inauguration has'."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "begun on the previous amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פז\"ר קש\"ב"
+   },
+   "problem": "Mentions the previous amud outside the background item. It only places the text.",
+   "fix": "Line 1 opens mid-statement with paze\"r kashe\"v"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P18 unglossed term",
+   "quote": "Chumash HaPekudim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "האמור בחומש הפקודים"
+   },
+   "problem": "The topic never says that this is the book of Numbers.",
+   "fix": "Chumash HaPekudim (the book of Numbers)"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-003a-l01a].en"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "the addition to the third blessing of Grace after Meals",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-003a-l01a",
+    "quote": "פָּזֵ״ר קֶשֶׁ״ב"
+   },
+   "problem": "The gloss explains 'blessing' from Tosafot, while Rashi on this page (entries 15 to 19) explains it as the blessing for the king's life, as the write-up does. The gloss names its source, so it is a different reading and not a plain error.",
+   "fix": "Note Rashi's explanation: the blessing for the king.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 198,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The printed page itself and the wording of the Tosefta and Tosafot cited, which are not in the packet."
+ ]
+}

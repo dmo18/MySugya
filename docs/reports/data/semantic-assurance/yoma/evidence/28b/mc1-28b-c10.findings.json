@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-28b-c10",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita with five versions of the dawn call (R. Yishmael, R. Akiva, Nachuma, Matya, R. Yehuda b. Beteira). 7-8: objection and answer, to hire workers. 8-16: Rav Safra on Abraham's prayer, Rav Yosef's question, Rava's baraita on early circumcision. 16-23: Rava recasts it from the tamid at six and a half; three answers. 23-33: R. Chama b. R. Chanina and verses; R. Elazar twice on Eliezer. 34-37: Rav on the whole Torah, Rav Shimi; Rav or Rav Ashi on eruv tavshilin. 37-42: who said yes, two arrangements, unresolved. 42-44: moon and sun columns, cloudy day, Rav Pappa. 44-45: hides, or Rava on kneading. 45-46: Rav Nachman on haze and glare. 47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman's teaching that a woman may not knead",
+   "problem": "The kneading rule is Rava's exposition, not Rav Nachman's (summary and shown English say Rava).",
+   "fix": "Rava's teaching that a woman may not knead in the sun or with sun-heated water (all listed fields).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "לכדדרש רבא אשה לא תלוש"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[2].misconception",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava: the sun's haze",
+   "problem": "The sayings on the sun's haze and glare are Rav Nachman's, not Rava's (the glossary says Rav Nachman).",
+   "fix": "Attribute both sayings to Rav Nachman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אמר רב נחמן זוהמא דשימשא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha is in accordance with Rav Pappa.",
+   "problem": "No line of the topic states a ruling like Rav Pappa; the write-up supplies one.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אמר רב פפא שמע מינה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "Wrong layer (baraita called Mishnah)",
+   "quote": "Rebbi's Mishnah",
+   "problem": "Rebbi's statement is a baraita (והתניא), not a Mishnah.",
+   "fix": "Are they confused? Rebbi's baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "והתניא רבי אומר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "Wrong layer (baraita called Mishnah)",
+   "quote": "The Mishnah lists five versions in turn",
+   "problem": "The five versions are in a baraita (תניא), not the Mishnah.",
+   "fix": "The baraita lists five versions in turn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "תניא ר' ישמעאל אומר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other three with 'or else'",
+   "problem": "There are three answers in all: one with 'perhaps' and two with 'or else' (א\"נ).",
+   "fix": "the first introduced with 'perhaps' and the other two with 'or else'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     23
+    ],
+    "quote": "ודילמא כותלי דבית המקדש"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Elazar's three readings",
+   "problem": "R. Elazar gives only two readings here: he rules over, and draws and gives drink from, his master's Torah.",
+   "fix": "Eliezer, and R. Elazar's two readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אר\"א שמושל בתורת רבו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The Gemara gives two arrangements, not three; the same topic says 'Two answers' and 'Both arrangements'.",
+   "fix": "It offers two arrangements, each introduced by 'if you wish, say'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "איבעית אימא הך דקאי אאיגרא אמר איהו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "Misleading: a third person the page does not have",
+   "quote": "a three-person exchange",
+   "problem": "The exchange is between two people, the one on the roof and the one on the ground; coreMove says 'between the three'.",
+   "fix": "a two-person exchange; 'divides the words between the two'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "Claims resting on lines outside the topic's range",
+   "quote": "Rebbi tells the moon's column from the sun's by shape",
+   "problem": "The overview of the roof-and-ground topic (lines 37 to 42) ends with the whole moonlight, cloudy day, hides and kneading discussion, which belongs to the next topic.",
+   "fix": "Delete the sentence beginning 'Rebbi tells the moon's column'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי אומר אינו דומה תימור של לבנה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "Shabbat - one needed to hasten",
+   "problem": "The helper English belongs to a different Rashi line and says nothing this line says.",
+   "fix": "the walls, because the sun glints only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הכתלים לפי שאין חמה נוצצת אלא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "walls blacken, because the sun glints only",
+   "problem": "The helper English belongs to a different Rashi line and says nothing this line says.",
+   "fix": "Shabbat - one needed to hasten the afternoon daily-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "שבת. הוצרך למהר תמיד של בין"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "through an opening in the clouds. The dazzle",
+   "problem": "The helper English belongs to a different Rashi line and says nothing this line says.",
+   "fix": "as much as possible, since the korbanot pesach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "הערבים בכל יכולת לפי שפסחים"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "as much as possible, since the korbanot pesach",
+   "problem": "The helper English belongs to a different Rashi line and says nothing this line says.",
+   "fix": "through an opening in the clouds. The dazzle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71,
+     71
+    ],
+    "quote": "דרך נקב העבים: שברירי דשמשא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "its scent does escape and weaken",
+   "problem": "Rashi says the mouth is sealed well so that its scent does NOT go out and weaken.",
+   "fix": "its scent does not escape and weaken; and when you puncture",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "סתום יפה שלא יצא ריחו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Bava Batra 16b and the Jerusalem Talmud passage that Rashi cites are not in the packet",
+  "Images and layout against a printed page"
+ ]
+}

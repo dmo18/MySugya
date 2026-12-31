@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-3a-c3",
+ "daf": "3a",
+ "pageReading": "Lines 1-4: end of the statement begun on 2b: Shemini Atzeret is its own festival for paze\"r kashe\"v, but for tashlumin it makes up for the first day, proven from a Mishnah (one who did not celebrate on the first day celebrates all the festival and on its last day). Lines 4-7: Gemara: say Shavuot, also seven days for one day; Rabbi Abba: one bull and one ram are derived from one bull and one ram, and Shavuot has two rams. Lines 7-13: Gemara: good for the one ram view of Yom Kippur, but what of the two ram view? Baraita: Rebbi one ram, the same in Acharei Mot and Numbers; R. Eliezer b. R. Shimon two. Lines 13-16: even for him, one is the obligation of the day and one for the mussafin, while both of Shavuot are the obligation of the day. Lines 16-19: Gemara: say Rosh Hashana; Rabbi Abbahu: his own bull and ram from his own, excluding Shavuot and Rosh Hashana, which are communal. Line 19: good for the view that kach lecha means from your own; the sentence is cut off. Line 20: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three rams",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "שני אילים"
+   },
+   "problem": "The Hebrew says two rams, both for Shavuot and for R. Eliezer b. R. Shimon's view of Yom Kippur. The topic says three throughout, and contradicts the summary and its own \"both\".",
+   "fix": "two rams (and \"two\" for \"three\" in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואימא עצרת"
+   },
+   "problem": "The proposal of Shavuot is the Gemara's anonymous challenge. Rabbi Abba speaks only afterwards, to reject it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מאי איכא למימר"
+   },
+   "problem": "The objection \"this works well for the one who says...\" is the Gemara's challenge against Rabbi Abba's answer, not his own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (individual for communal)",
+   "quote": "excluding Atzeret and Rosh Hashana, which are individual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דציבור נינהו"
+   },
+   "problem": "The Hebrew says these offerings are communal; that is the whole reason they are excluded.",
+   "fix": "excluding Atzeret and Rosh Hashana, which are communal"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "yet the baraita counts it as the last Yom Tov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "דהא תנן מי שלא חג"
+   },
+   "problem": "The source is introduced with \"tenan\", a Mishnah, as every other field of the topic says.",
+   "fix": "yet the Mishnah counts it as the last Yom Tov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rabbi Abahu excludes Atzeret and Rosh Hashana because their offerings are communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+   },
+   "problem": "This sentence and the one about \"kach lecha\" belong to the third topic (lines 16 to 19), not to this topic on lines 1 to 4, and have nothing to do with paze\"r kashe\"v or tashlumin.",
+   "fix": "Delete everything after \"tashlumin of the first day of Sukkot.\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לענין תשלומין תשלומין דראשון הוא"
+   },
+   "problem": "No line of the page rules that the halacha follows Rav Ashi. The page only states and proves a point about tashlumin.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line, P7",
+   "quote": "and it is not written there 'besides the morning burnt-offering,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "זמן לעצמו. לברך שהחיינו: רגל לעצמו"
+   },
+   "problem": "The Hebrew explains \"its own time\" (shehecheyanu) and \"its own festival\". The English belongs to Rashi line 31.",
+   "fix": "for it. Its own time - to recite the blessing of Shehecheyanu. Its own festival - since the name"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line, P7",
+   "quote": "for it at the very outset. Its own time - to recite the blessing of Shehecheyanu.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ולא כתיב התם מלבד עולת הבקר"
+   },
+   "problem": "The Hebrew says that \"besides the morning burnt-offering\" is not written there, as it is for all the mussaf offerings. The English belongs to Rashi line 4.",
+   "fix": "and it is not written there 'besides the morning burnt-offering,' as is written for all the mussaf offerings, 'besides"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation, P7",
+   "quote": "its own particular song has been specified for us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ולא פירשו לנו איזהו שירו"
+   },
+   "problem": "Rashi says they did not specify which song it was. The English says the opposite, and contradicts the write-up.",
+   "fix": "and they did not specify for us which its song is. Its own blessing -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "whose bulls and rams come from individual funds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+   },
+   "problem": "The Hebrew says they are communal. \"Individual\" reverses the reason for the exclusion.",
+   "fix": "whose bulls and rams come from communal funds"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15, P16 (continued speaker not marked)",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אבל לענין תשלומין"
+   },
+   "problem": "Rav Ashi is named only on the previous amud, and the label lacks the \"continued from\" mark. S2 under the wording of P16; proposed as S3 because step 1 says the statement continues and the background item names him.",
+   "fix": "Rav Ashi (continued from 2b)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Line 1 completes a statement begun on the previous amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אבל לענין תשלומין"
+   },
+   "problem": "A field other than background mentions the previous amud. It only places the text.",
+   "fix": "The amud opens with paze\"r kashe\"v, an acronym Rashi expands as ..."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P10 same screen, loose speaker",
+   "quote": "Yet for tashlumin, the Gemara says it is tashlumin of the first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תשלומין דראשון הוא"
+   },
+   "problem": "The steps and the background give this statement to Rav Ashi, while this field gives it to the Gemara.",
+   "fix": "Yet for tashlumin, it is tashlumin of the first",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 imprecise wording",
+   "quote": "since all the watches take turns and rotate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שכל המשמרות שונות ומשלשות בהן"
+   },
+   "problem": "The Hebrew says the watches repeat and do a third time with these bulls; \"take turns and rotate\" loses the counts.",
+   "fix": "since all the watches offer them a second and a third time",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 205,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Sefaria's explanations of regel (no mitzvah of sukkah) and berakha (Grace after Meals) follow Tosafot, not Rashi; Tosafot is not in the packet.",
+  "Tractate and Tosefta citations in Rashi were not looked up."
+ ]
+}

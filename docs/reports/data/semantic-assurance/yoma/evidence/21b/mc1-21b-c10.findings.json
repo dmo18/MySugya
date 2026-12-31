@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-21b-c10",
+ "daf": "21b",
+ "pageReading": "Lines 1-5: the table is a wooden vessel made to rest, so not susceptible to impurity; rather it was lifted to show pilgrims the warm shewbread. 6-15: Rav Oshaya's golden trees; permanent miracles are not counted, nor the Ark and cherubs. 15-19: the smoke of the arrangement against a baraita that the altar fire raised none; it is the ordinary fire's smoke. 19-21: lion (First Temple) or dog (Second; R. Chanina, baraita). 21-25: Rav Shmuel bar Inya, five things missing in the Second Temple; the fire was there but did not assist. 25-31: baraita of six fires, identified. 31-37: R. Yitzchak bar Avdimi on the smoke's lean after Sukkot; it sways but does not disperse. 37-41: contradiction from a tannaitic source on winds; Rav Yosef or Mar Zutra's mnemonic; this for us, that for them. 42: end of chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yosef said that at the conclusion of the last festival day",
+   "problem": "The report about watching the smoke after the Chag is said by Rabbi Yitzchak bar Avdimi, not Rav Yosef.",
+   "fix": "Rabbi Yitzchak bar Avdimi said ... (also in coreTension, step label and step text).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי במוצאי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yitzchak bar Avdimi, and some say Mar Zutra",
+   "problem": "The mnemonic is given by Rav Yosef, or some say Mar Zutra, not by R. Yitzchak bar Avdimi.",
+   "fix": "Rav Yosef, and some say Mar Zutra.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains four of the leans",
+   "problem": "Rashi explains only three leans (north, east 'all rejoice', west 'all grieve'); there is no comment on the south lean, and the field itself lists three.",
+   "fix": "Rashi explains three of the leans",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     38
+    ],
+    "quote": "המים נוטה כלפי צפון שרוח"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's lines",
+   "quote": "On this amud the table is lifted to show the pilgrims",
+   "problem": "The smoke and winds topic (lines 31 to 42) states the table and golden trees material of lines 1 to 15, which is not part of it.",
+   "fix": "Delete the sentences about the table and the miracles.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שמגביהין אותו לעולי רגלים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's lines",
+   "quote": "On this amud the smoke of the arrangement sways like a palm tree",
+   "problem": "The table and miracles topic (lines 1 to 14) states the smoke and winds conclusions of lines 31 to 41.",
+   "fix": "Delete the sentence about the smoke and the winds.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "כלפי מזרח הכל שמחין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the table cannot become pure",
+   "problem": "Lines 1 and 2 are about not becoming impure; 'cannot become pure' reverses it and contradicts the misconception field.",
+   "fix": "the table cannot become impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "העשוי לנחת אינו מקבל טומאה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah: R. Chanina",
+   "problem": "R. Chanina's report is introduced by והתניא, a baraita, not a Mishnah.",
+   "fix": "A baraita: R. Chanina, deputy of the priests, said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "והתניא א\"ר חנינא סגן הכהנים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Shmuel bar Inya.",
+   "problem": "The page states no halachic ruling; the passage is aggadic and Rav Shmuel bar Inya's statement is only raised as a difficulty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב שמואל בר איניא מאי דכתיב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "like a crouching lion. And it has substance",
+   "problem": "The English belongs to another comment (entry 8); this line explains 'made to rest'.",
+   "fix": "Made to rest - that it is not moved about; and a wooden vessel, regarding impurity, is compared to a sack, as it is said (Leviticus 11) 'from any wooden vessel, or garment, or hide, or sack' etc.; just as a sack",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "עשוי לנחת שאינו מיטלטל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "Made to rest - that it is not moved about",
+   "problem": "The English belongs to entry 1; this line says it resembled a crouching lion and begins 'it has substance'.",
+   "fix": "resembled a crouching lion. And it has substance -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "דומה לארי רובץ"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "the furnace from within and heated it from without",
+   "problem": "The English belongs to entry 21; this line is about Lebanon, the Temple and the rustling.",
+   "fix": "in Lebanon, and Lebanon is the Temple; and what is the rustling? When the wind blows and they knock against one another, rustling, and their sound is heard. That they are fixed - fixed and standing always",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "בלבנון ולבנון הוא בית המקדש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "in Lebanon, and Lebanon is the Temple",
+   "problem": "The English belongs to entry 4; this line is about the furnace.",
+   "fix": "the furnace from within and heated it from without, to burn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "הכבשן מבפנים והקדיח מבחוץ"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "did rest in it, and the holy spirit was not",
+   "problem": "The negative is dropped: the Divine Presence did not rest in it, the opposite of the English.",
+   "fix": "did not rest in it, and the holy spirit was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "לא שרתה בו"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 chapter name",
+   "quote": "the chapter 'One Who Judges",
+   "problem": "The chapter title is its opening words 'Echad dinei mamonot' (monetary cases and capital cases alike), not 'One Who Judges Monetary Cases'.",
+   "fix": "the chapter 'Echad Dinei Mamonot'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אחד דיני ממונות"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 389,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse references and cross-references to other tractates were checked from memory only."
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-29a-c5",
+ "daf": "29a",
+ "pageReading": "Lines 1-6 continue Rav Nachman's list from 28b: thoughts of transgression (smell of meat), end of summer (heated oven), winter fever (cold oven), relearning (clay from clay). 6-8 R. Abbahu gives Rabbi's reason from ayelet hashachar: dawn spreads like a hind's horns. 9-13 R. Zeira: Esther like a hind, dear every hour. 13-15 R. Asi: Esther like dawn, the end of the miracles. 15-18 Hanukkah objection; answer, miracles given to be written; this fails for the view that Esther was not. 18-24 that view reads the verse as R. Binyamin bar Yefet citing R. Elazar, of the prayer of the righteous. 24-26 the mishnah's tamid slaughter: when? Other days do not need the High Priest, Yom Kippur has no moonlight near dawn. 27-28 answer: the High Priest clause is a separate Yom Kippur statement. 28-30 R. Avin's father: pinching and handful at night are also burned. 31 granted the bird, but the handful; cut off, line 32 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "stand in place of the slaughtering of offerings. What was, was - it cannot be undone.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "וסימניך תנורא קרירא. צריך עצים"
+   },
+   "problem": "This English belongs to Rashi entry 55. The Hebrew here is the mnemonic of the cold oven, which needs much wood.",
+   "fix": "And your mnemonic is a cold oven - it requires"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And your mnemonic is a cold oven - it requires",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "במקום שחיטת הזבחים הם: מאי דהוה הוה. אי אפשר להחזירה"
+   },
+   "problem": "This English belongs to Rashi entry 13. The Hebrew says pinching and the handful stand in place of slaughter, and that what was done cannot be undone.",
+   "fix": "stand in place of the slaughtering of offerings. What was, was - it cannot be undone."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "says it renders the hands pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "דאמר מטמאה את הידים"
+   },
+   "problem": "The Hebrew says it renders the hands impure; the English says the opposite.",
+   "fix": "says it renders the hands impure, and there is one"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation, P7",
+   "quote": "since it is a book",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דאינה מטמאה את הידים דלאו ספר היא"
+   },
+   "problem": "Rashi says it does not render the hands impure because it is NOT a book. The negative is dropped.",
+   "fix": "since it is not a book. He establishes it in accordance with Rabbi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "whether Esther renders the hands pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דאמר מטמאה את הידים"
+   },
+   "problem": "The dispute is whether Esther renders the hands impure, not pure. The glossary and the challenge step say impure.",
+   "fix": "whether Esther renders the hands impure"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah is read as R. Binyamin bar Yefet citing R. Elazar reads it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "מוקים לה כר' בנימין בר יפת אמר ר' אלעזר"
+   },
+   "problem": "What is read this way is the verse 'ayelet hashachar' (Psalms), not a Mishnah. No Mishnah is under discussion here.",
+   "fix": "the verse is read as R. Binyamin bar Yefet citing R. Elazar reads it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "דאמר רבי בנימין בר יפת אמר רבי אלעזר למה נמשלו תפלתן של צדיקים"
+   },
+   "problem": "No ruling is stated in this aggadic topic; R. Elazar's words are a homily on prayer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an oven fired three or three times in a day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תנורא שהוסק ביום פעמים ושלש"
+   },
+   "problem": "Rashi says two or three times.",
+   "fix": "an oven fired two or three times in a day"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three maxims about the sun",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אמר רב נחמן זוהמא דשימשא קשי משימשא וסימניך דנא דחלא שברירי דשימשא קשו משימשא וסימניך דילפא"
+   },
+   "problem": "Rav Nachman gives two maxims about the sun on 28b (its haze and its glare through openings), each with a mnemonic, not three.",
+   "fix": "two maxims about the sun"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Avin's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "תני אבוה דרבי אבין לא זו בלבד אמרו"
+   },
+   "problem": "No such ruling is on the page, the teaching is by R. Avin's father and not R. Avin, and the topic is cut off unresolved.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The words 'ayelet hashachar' carry several readings on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "שחטו את התמיד: אימת אילימא"
+   },
+   "problem": "This sentence belongs to the first topic (lines 6 to 24). Nothing in this topic's lines about the tamid deals with ayelet hashachar, Esther or prayer.",
+   "fix": "Delete the sentence and everything after it in this field."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The words 'ayelet hashachar' carry several readings on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הכי קאמר וביום הכפורים כי אמר ברק ברקאי"
+   },
+   "problem": "This sentence belongs to the first topic and rests on none of this topic's lines.",
+   "fix": "Delete the sentence and everything after it in this field."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise not stated",
+   "quote": "on Yom Kippur there is no moonlight close to dawn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "אלא ביום הכפורים מאור הלבנה מי איכא"
+   },
+   "problem": "The topic never says outright why moonlight matters, that is, that the mistaken slaughter came from taking moonlight for dawn. That premise is only implied by the Gemara's question and by Rashi's remark on the moon rising close to dawn.",
+   "fix": "Add that the question assumes the light mistaken for dawn was moonlight.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 245,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Rashi's cross references to Megillah and Isaiah, and whether tannaitic teachings cited exist elsewhere: outside the packet",
+  "Content of the related sugyot on 28b and 29b beyond the context lines"
+ ]
+}

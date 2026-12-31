@@ -1,0 +1,383 @@
+{
+ "reviewId": "mc1-2b-c6",
+ "daf": "2b",
+ "pageReading": "Lines 1-4: why not Yom Kippur's tzivah; before-act is derived from before-act. 4-6: offerings' tzavoto; tzivah from tzivah. 7-11: school of Rabbi Yishmael's shiva/bia; only where nothing more similar. 11-16: le-chaper as atonement of offerings; which kohen; whole beit av; fixed time excludes daily offerings. 16-19: Festivals, not once a year. 19-23: one Festival; seven-for-one only. 23-26: Shemini; no sanctity before. 26-27: kal va-chomer, Rav Mesharshiyya: hazeh, kazeh. 28-29: Rav Ashi: primary Festival needs none; breaks off. 30: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mesharshiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "שאין קדושה לפניו ואין דנין"
+   },
+   "problem": "The sanctity-before rejection on lines 24-26 is anonymous Gemara; Rav Mesharshiyya speaks only on line 27.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "אמר רב משרשיא לא הזה כתיב כזה"
+   },
+   "problem": "The 'this means like this' answer is Rav Mesharshiyya's, not Rav Ashi's.",
+   "fix": "Rav Mesharshiyya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mesharshiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "רב אשי אמר מי איכא מידי"
+   },
+   "problem": "The primary-Festival argument is Rav Ashi's, not Rav Mesharshiyya's.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.oneLine",
+    "sugyot[4].display.shortSummary",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "answered by Rav Ashi ('this' read as 'like this')",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב משרשיא לא הזה כתיב כזה"
+   },
+   "problem": "The two answers are swapped: Rav Mesharshiyya reads 'this' as 'like this'; Rav Ashi argues from the primary Festival.",
+   "fix": "Swap the two names."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi reads the verse's 'this' as 'like this'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "רב אשי אמר מי איכא מידי"
+   },
+   "problem": "Learning fields give the 'hazeh' answer to Rav Ashi and the primary-Festival argument to Rav Mesharshiyya, reversed from the page.",
+   "fix": "Swap the two names."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What is Rav Mesharshiyya's argument against requiring separation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "רב אשי אמר מי איכא מידי"
+   },
+   "problem": "The primary-Festival argument is Rav Ashi's.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: attributed to Rashi",
+   "quote": "Rashi explains that the derivation is of Yom Kippur from the inauguration; these have no sanctity before them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "הזה כתיב. כאשר עשה ביום הזה"
+   },
+   "problem": "No Rashi line on this amud speaks of preceding sanctity or explains this rejection; Rashi here only names Atzeret and then explains 'this is written'.",
+   "fix": "Delete the Rashi sentence or state it without crediting Rashi."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "הני מילי היכא דליכא דדמי ליה"
+   },
+   "problem": "The lines state no halachic ruling; they only limit where the school of Rabbi Yishmael's analogy applies.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "The Gemara also matches the shape of the separation: seven-for-one is derived from seven-for-one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואין דנין פרישת שבעה לשבעה"
+   },
+   "problem": "This step is on lines 22-23, outside this topic's range 11-19; it belongs to the next topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the screen contradict; number beyond the topic",
+   "quote": "three tests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דנין דבר שנוהג פעם אחת בשנה"
+   },
+   "problem": "The topic has two tests (fixed time, once a year) and the sentence itself lists only two.",
+   "fix": "two tests",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Yom Kippur is derived from the milu'im",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דבר הקבוע לו זמן. יוה\"כ מדבר"
+   },
+   "problem": "The Gemara here does not name the milu'im; that identification is Rashi's.",
+   "fix": "Rashi explains that Yom Kippur is derived from the milu'im, which ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 individual / communal reversed",
+   "quote": "such as communal offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כגון קרבנות יחיד"
+   },
+   "problem": "Rashi says individual offerings (korbanot yachid), not communal ones.",
+   "fix": "such as individual offerings"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 individual / communal reversed",
+   "quote": "such as communal offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כגון קרבנות יחיד"
+   },
+   "problem": "The Hebrew says individual offerings.",
+   "fix": "it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English on wrong lines",
+   "quote": "family of the watch divided among the days of the week",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "אב של משמרת החלוקין לימי שבת"
+   },
+   "problem": "The English of Rashi 9 and 12 is swapped: line 9 says separation for the whole watch's beit av, line 12 speaks of the family divided among the days of the week.",
+   "fix": "9: 'separation for the whole beit av of the watch.'; 12: 'av of the watch, which are divided among the days of the week'."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English on wrong lines",
+   "quote": "a matter fixed to it a time, the inauguration, as it is said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "כזה. לא הצריך פרישה אלא לדוגמתו"
+   },
+   "problem": "The English of Rashi 16 and 28 is swapped.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-002b-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicting Rashi",
+   "quote": "numerous</b> offerings, many more than the number brought on the other Festivals",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-002b-l19",
+    "quote": "הוֹאִיל וּמְרוּבָּה מִצְוָתוֹ"
+   },
+   "problem": "Rashi (lines 24-25) explains the many commandments as sukkah, lulav, willow and water libation, not numerous offerings.",
+   "fix": "since it has more mitzvot: sukkah, lulav, willow and water libation",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[1].lineId",
+    "sugyot[0].quizSeeds[0].sourceRefs[2].lineId",
+    "sugyot[2].argumentFlow[0].sourceRefs[1].lineId",
+    "sugyot[2].argumentFlow[3].sourceRefs[1].lineId",
+    "sugyot[2].argumentFlow[5].sourceRefs[1].lineId",
+    "sugyot[2].quizSeeds[0].sourceRefs[1].lineId",
+    "sugyot[2].quizSeeds[1].sourceRefs[2].lineId",
+    "sugyot[3].argumentFlow[0].sourceRefs[2].lineId",
+    "sugyot[3].argumentFlow[1].sourceRefs[1].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "",
+   "problem": "Each link has the right Vilna line but names the segment that begins later on that line; the quoted words belong to the previous segment.",
+   "fix": "Name the earlier segment where the checker allows."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[29].links"
+   ],
+   "severity": "S3",
+   "rule": "P14 Rashi catchword placement",
+   "quote": "",
+   "problem": "The Rashi catchword is shown under segment l28, not under the Gemara catchword row yoma-002b-l30.",
+   "fix": "Link to yoma-002b-l30.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Other editions; whether line 22-23 wording matches other witnesses"
+ ]
+}

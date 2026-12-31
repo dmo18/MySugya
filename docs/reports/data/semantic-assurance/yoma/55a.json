@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "55a",
- "candidateFingerprint": "068b3273acb40fe0b5b58de3d3297455fc132a1d4b18974bb0deaa3b985036e4",
+ "candidateFingerprint": "4d94a13e691357129e1177fd1a25246d94decb112c8a1a4c1ed932e9bfa4b09c",
  "layerFingerprints": {
-  "writeup": "651d348cf1d21126d29b0effa5a0025145ab92a737f9fd870fc2637948ba5280",
+  "writeup": "6a49bfac559cc557a832965b063f37f13d9c0d83b971b679327dad49a3b13c6f",
   "rashiEn": "e515e214bfcee2fa71cb37bd796838ad042f74d5937db8e43223ceb4e85fa61a",
   "rashiLink": "54e0324613e56fe15ad1ffcf689e3bedf56982c5492bdf1541ceb7317642c438",
-  "segmentEn": "aefe842aa041a43ca85095c7ea8357efae747e721677a421d8f8a837a8ba1352",
+  "segmentEn": "40fc0fcecace83154a7e198d8ac88551fa7a5b64c2ddebb4bb2522b336ee7d86",
   "layout": "25db6f80f2c7f0530eb405c78fc8a061bb5e44f13de2b0a138c30526c471e194",
   "rashiHe": "f532be543c8338ebb5a5b76f9a8131b08b7e047cde94a84e60afbd3af3aeeb15"
  },
@@ -286,16 +286,167 @@
     "handback": "5302775a1627a19a055c4bf88c2772ac044d2e1f8445520916156fc1bb59998b"
    },
    "ledgerEntries": 258,
-   "ledgerClaims": 461,
+   "ledgerClaims": 461
+  },
+  {
+   "reviewId": "mc1-55a-c7",
+   "contextId": "a42817ac403be3911",
+   "role": "discovery",
+   "candidateFingerprint": "6353a0923e900e42f7471204a24adf03e231dbf33af5c3ede9e8cb9789745024",
+   "reviewerModel": "opus",
+   "agentId": "a42817ac403be3911",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F13",
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "cf78ee0000163b6e255499838e6bae6904116215544d17bf66cf4d2e54cbd531",
+    "handback": "95a4d93d1efe1ccb363001b091eb08c11bc29e84fa1d9f23d51d61f47605873a",
+    "key": "a1174770727a13581b7c925de8537df813a92bb0a4177d4a478be6bfbcfe0f27"
+   }
+  },
+  {
+   "reviewId": "mc1-55a-c8",
+   "contextId": "a3243426eae211e17",
+   "role": "discovery",
+   "candidateFingerprint": "6353a0923e900e42f7471204a24adf03e231dbf33af5c3ede9e8cb9789745024",
+   "reviewerModel": "sonnet",
+   "agentId": "a3243426eae211e17",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "20deed3fd2915a531e058e091454c60d7fe0c1b797369aed72ae51be68df2fb2",
+    "handback": "6f44d3584e3806988fcba975e4fa6c96222b21ef04f86a621c1e1ae08dbc3881",
+    "key": "d1bfdcca9dfd5d596c2bee59bbcab27f4d3c4bf39964f6a2d29082980c8ac4cb"
+   }
+  },
+  {
+   "reviewId": "mc1-55a-l4",
+   "contextId": "a49fc94adc0f264f5",
+   "role": "ledger",
+   "candidateFingerprint": "6353a0923e900e42f7471204a24adf03e231dbf33af5c3ede9e8cb9789745024",
+   "reviewerModel": "opus",
+   "agentId": "a49fc94adc0f264f5",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "91f3114241880512a1b857378f17b94af29dff20b502d840d79d8826e9fb0f8a",
+    "handback": "b28a4a2f088bde0d32a9e38afc3f37a9baea934e12bce6bd7dbce6cf6b09ab4e"
+   },
+   "ledgerEntries": 258,
+   "ledgerClaims": 489
+  },
+  {
+   "reviewId": "mc1-55a-c9",
+   "contextId": "a24a925c6fb9ec94a",
+   "role": "confirmation",
+   "candidateFingerprint": "4d94a13e691357129e1177fd1a25246d94decb112c8a1a4c1ed932e9bfa4b09c",
+   "reviewerModel": "opus",
+   "agentId": "a24a925c6fb9ec94a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 3,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15",
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "ec78b9ed5c338e674686339bdb61b6ca1d9382d3e24e5e616b73f216ef803952",
+    "handback": "e33472ddbd8982fb16df0ba69f07881d742eabd4f2141d091bde5007a8be090c",
+    "key": "8e0a78754b1ff6da8bc82da0a1f637b392777175205bfaf8c4863f448633ff08"
+   }
+  },
+  {
+   "reviewId": "mc1-55a-c10",
+   "contextId": "a702071f74a8ca3ee",
+   "role": "confirmation",
+   "candidateFingerprint": "4d94a13e691357129e1177fd1a25246d94decb112c8a1a4c1ed932e9bfa4b09c",
+   "reviewerModel": "sonnet",
+   "agentId": "a702071f74a8ca3ee",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "4c4df2a7622d49f2ac5403d79fdd27d49cc7b1a0301a384f9813042df40b5118",
+    "handback": "4aba6629f9727ce14d2b8ec1a2fd7a74a0c72e6b5e7b8f5dfd8152bdefb76b9a",
+    "key": "3b80f4d3b24159eb4535f05d5245e365e31e076a9bd6f497814a85906bc73d2d"
+   }
+  },
+  {
+   "reviewId": "mc1-55a-l5",
+   "contextId": "a7b54d002347a677d",
+   "role": "ledger",
+   "candidateFingerprint": "4d94a13e691357129e1177fd1a25246d94decb112c8a1a4c1ed932e9bfa4b09c",
+   "reviewerModel": "opus",
+   "agentId": "a7b54d002347a677d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "fedfc3d53b12b729fecb42c85eeed1a01706181d7870610cbe61db56b177549c",
+    "handback": "125247f1006b6e2250f873727ceb960f8d07b40bc26037dfd21ed608f48ce3a0"
+   },
+   "ledgerEntries": 258,
+   "ledgerClaims": 541,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0f9a6f48d548f2b89743c48ce92012adbcd0bcfddbb72343920bc1f26144bdae",
- "independentRulingsSha256": "e755f4ed12673aad6774b5ca9a4a5ddcda4dc4c523d9814ad16d7f886bf90977",
+ "adjudicationSha256": "663075bc1f9943cc2eafb7c83fdd256919c8d2a3879acc448d7e3d213b9524ec",
+ "independentRulingsSha256": "a2a8ff58a617c8ba22b999b7b304f70c61574401373f6ee53bd2c7624bbcf658",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-55a-d1 F11",
@@ -309,7 +460,13 @@
   "mc1-55a-c5 F21",
   "mc1-55a-c5 F22",
   "mc1-55a-c5 F23",
-  "mc1-55a-c5 F24"
+  "mc1-55a-c5 F24",
+  "mc1-55a-c7 F13",
+  "mc1-55a-c7 F14",
+  "mc1-55a-c8 F13",
+  "mc1-55a-c9 F14",
+  "mc1-55a-c9 F15",
+  "mc1-55a-c9 F16"
  ],
  "ownerLayerFlags": [
   "mc1-55a-d1 F10 segments[yoma-055a-l09].en: The gloss explains 'upward' as 'before the Ark cover'. Upward is the phrase 'upon the Ark cover'; 'before' is downward, as the English itself says at segment l04.",
@@ -332,7 +489,13 @@
   "mc1-55a-c5 F21 segments[yoma-055a-l23].en: These words are still the baraita opened by 'the Sages taught' on line 19; the added label credits the Gemara. The write-up correctly credits the baraita.",
   "mc1-55a-c5 F22 segments[yoma-055a-l25].en: These words are still the baraita opened by 'the Sages taught' on line 19; the added label credits the Gemara. The write-up correctly credits the baraita.",
   "mc1-55a-c5 F23 segments[yoma-055a-l31].en: These words are still the baraita opened by 'the Sages taught' on line 19; the added label credits the Gemara. The write-up correctly credits the baraita.",
-  "mc1-55a-c5 F24 segments[yoma-055a-l33].en: These words are still the baraita opened by 'the Sages taught' on line 19; the added label credits the Gemara. The write-up correctly credits the baraita."
+  "mc1-55a-c5 F24 segments[yoma-055a-l33].en: These words are still the baraita opened by 'the Sages taught' on line 19; the added label credits the Gemara. The write-up correctly credits the baraita.",
+  "mc1-55a-c7 F13 segments[yoma-055a-l12].en: The added gloss says the bull's 'above' is juxtaposed to the goat's 'above'. The objection juxtaposes 'before' to 'on', and Rashi 35 says both are the bull's (לפני דפר לעל דפר). Independent ruling S2: The shown English says the bull's 'upward' juxtaposes to the goat's 'upward' in לְמַעְלָה דְפַר לְאַקּוֹשֵׁי. The objection juxtaposes the bull's own words (Rashi: לפני דפר לעל דפר), so the gloss is wrong and contradicts the write-up.",
+  "mc1-55a-c7 F14 segments[yoma-055a-l12].en: By Rashi 40 to 42 the clause ends at 'to juxtapose', and 'the bull's above' begins the next clause: it is needed for the baraita. By Rashi 26 and 27 the goat's 'below' is juxtaposed to the goat's own 'above', not the bull's. Independent ruling S2: For לְמַטָּה דְשָׂעִיר לְאַקּוֹשֵׁי לְמַעְלָה דְפַר the English joins the goat's below to the bull's above. Rashi ends the clause at לאקושי (כדאמרן), starts anew with למעלה דפר, and juxtaposes the goat's below to מעלה דשעיר.",
+  "mc1-55a-c8 F13 segments[yoma-055a-l12].en: The English says the goat's 'downward' is juxtaposed to the bull's 'upward'. The Hebrew says the bull's 'above' is then free for the school's teaching; by Rashi (26) the goat's 'below' is juxtaposed to the goat's own 'above'. Independent ruling S2: The English says the goat's downward juxtaposes to the bull's upward (לְמַטָּה דְשָׂעִיר לְאַקּוֹשֵׁי). Rashi juxtaposes it to the goat's own above (לאקושי ליה מעלה דשעיר) and reads למעלה דפר as the start of the next clause.",
+  "mc1-55a-c9 F14 segments[yoma-055a-l12].en: The words divide after לאקושי: the goat's 'below' comes to juxtapose, and the bull's 'above' is needed for another teaching (Rashi 40 to 42). Rashi 26 to 27 says the goat's 'below' is juxtaposed to the goat's own 'above', not to the bull's. Independent ruling S2: In למטה דשעיר לאקושי למעלה דפר מיבעי ליה the bull's 'above' begins the next clause (Rashi 40 to 42), and Rashi 26 says לאקושי ליה מעלה דשעיר, the goat's own above. Sefaria's 'juxtapose it to upward stated with regard to the bull' contradicts this.",
+  "mc1-55a-c9 F15 segments[yoma-055a-l12].en: The gloss says the bull's 'upward' is juxtaposed to the goat's 'upward'. In the objection it is the bull's 'before' that is juxtaposed to the bull's own 'upon' (Rashi 35: לפני דפר לעל דפר). Independent ruling S2: The objection's juxtaposition is לאקושי לפני לעל, and Rashi 35 reads it לפני דפר לעל דפר. Sefaria's gloss that the bull's upward is juxtaposed to the goat's upward is not on the page and contradicts this.",
+  "mc1-55a-c9 F16 segments[yoma-055a-l23].en: The words are still part of the baraita that opened with תנו רבנן, not a difficulty of the Gemara. The same label is used on later segments of the baraita. Independent ruling S2: או כלך לדרך זו stands inside the baraita opened by תנו רבנן, with no new formula. Sefaria's 'The Gemara raises a difficulty' credits the wrong layer, which the standard rates S2, and it disagrees with the write-up that correctly calls it the baraita."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page by these reviewers; a separate scan check of the printed pages covers them.",
@@ -343,10 +506,13 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it.",
-  "One Sefaria English line of this page carries a correction confirmed by two blind outside checkers (docs/reports/english-correction-55a.md); the reviewed final version shows it."
+  "One Sefaria English line of this page carries a correction confirmed by two blind outside checkers (docs/reports/english-correction-55a.md); the reviewed final version shows it.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "The last round of this page was run on the lead's side before the owner's answer on it arrived; the owner then approved it (2026-12-30, 23:00 UTC)."
  ],
- "withdrawn": {
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KKXE4DL1PoaBW29eBvg4HFV",
   "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
+  "reason": "The owner allowed one more full review round for this page on a decision card after its shown English was found wrong and a second card allowed the round after that. The page had reached the version limit in earlier work."
  }
 }

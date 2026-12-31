@@ -2,6 +2,20 @@
  "module": "yoma",
  "daf": "2b",
  "reviews": {
+  "mc1-2b-d1": {
+   "F4": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The catchword line's helper English said a comment breaks off here; the previous Rashi line closes with a colon. Confirmed against the page and repaired (precedent P1)."
+   }
+  },
+  "mc1-2b-d2": {
+   "F5": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The catchword line's helper English said a comment breaks off here; the previous Rashi line closes with a colon. Confirmed against the page and repaired (precedent P1)."
+   }
+  },
   "mc1-2b-e1": {
    "F11": {
     "verdict": "CONFIRMED",
@@ -15,6 +29,425 @@
     "severity": "S3",
     "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
    }
+  },
+  "mc1-2b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-polarity) at rashi[2].en. The clean text there reads: \"for the communal offerings. This is returning and this is coming - to derive a verbal analogy from one to the other:\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-polarity) at rashi[4].en. The clean text there reads: \"it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[12].en. The clean text there reads: \"family of the watch divided among the days of the week\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (out-of-range) at sugyot[2].learning.takeaway.text. The clean text there reads: \"Offerings are excluded because a matter with a fixed time is derived from a matter with a fixed time, and offerings occur every day; the Festivals, because what occurs once a year is derived from what\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[2].learning.reasoningPattern.notes. The clean text there reads: \"The Gemara excludes candidates one at a time with two tests - a fixed time, and once a year - each lacking in one candidate (Rashi: Yom Kippur is derived from the milu'im, which had a fixed time and o\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (polarity-flip) at sugyot[2].argumentFlow[0].text. The clean text there reads: \"'Le-chaper' (to atone): these are the acts of Yom Kippur. And say it means the atonement of offerings (Rashi: such as individual offerings, where 'and the kohen shall atone for him' is written).\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (layer-swap) at sugyot[3].argumentFlow[1].text. The clean text there reads: \"We derive separation of seven days for one day from separation of seven days for one day; we do not derive separation of seven for seven from separation of seven for one. (Explanation: Passover and Su\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[4].display.title. The clean text there reads: \"Shemini Atzeret excluded; kal va-chomer rejected by Rav Mesharshiyya and Rav Ashi\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[4].argumentFlow[1].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi's words 'יוה\"כ מדבר הקבוע לו זמן המלואים' stand on the fixed-time step, not on 'דנין דבר שאין קדושה לפניו'. The sentence carries that identification forward, and it is correct that the model is the inauguration, so the learner believes nothing false. Loose placement of a credit, S3."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Checked on the Vilna lines: the quoted words (for example 'צוה דלאחר עשיה' on line 4, 'כפרה דקרבנות' on line 12, 'איתנהו' on line 16) end the earlier segment, while the link names the segment that begins later on that right line, such as 'ואימא' at the end of line 4. P2 makes this S3."
+   }
+  },
+  "mc1-2b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[4].argumentFlow[1].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].argumentFlow[3].label. The clean text there reads: \"Rav Mesharshiyya: 'like this day'\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].argumentFlow[4].label. The clean text there reads: \"Rav Ashi: the primary Festival needs no separation\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].display.oneLine. The clean text there reads: \"Shemini Atzeret is excluded because sanctity precedes it, and we derive a matter with no sanctity before it from one with none. The resulting kal va-chomer is answered by Rav Mesharshiyya ('this' read\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].learning.coreMove. The clean text there reads: \"Rav Mesharshiyya reads the verse's 'this' as 'like this' (Rashi: separation only for something like it). Rav Ashi adds that the primary Festival needs no separation, so what is secondary to it cannot \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].misconceptions[0].misconception. The clean text there reads: \"Rav Ashi's argument assumes Shemini Atzeret is not an independent holiday.\"."
+   },
+   "F7": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P5: On the earlier text, 'Rashi explains' covers the derivation from the inauguration, which Rashi does give ('יוה\"כ מדבר הקבוע לו זמן המלואים'); the sanctity clause after the semicolon reads loosely as Rashi's though no line says it. Loose wording only."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[2].display.whats. The clean text there reads: \"The Gemara has identified 'le-chaper' (to atone) with the acts of Yom Kippur, and asks: why not say it means the atonement of offerings? It raises a difficulty - do we know which kohen will be chosen \"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[2].learning.reasoningPattern.notes. The clean text there reads: \"The Gemara excludes candidates one at a time with two tests - a fixed time, and once a year - each lacking in one candidate (Rashi: Yom Kippur is derived from the milu'im, which had a fixed time and o\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[2].learning.resolution. The clean text there reads: \"Offerings occur every day and have no fixed time; the Festivals do not occur once a year. Rashi explains that Yom Kippur is derived from the milu'im, which had a fixed time (its eighth day was the day\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[2].argumentFlow[0].text. The clean text there reads: \"'Le-chaper' (to atone): these are the acts of Yom Kippur. And say it means the atonement of offerings (Rashi: such as individual offerings, where 'and the kohen shall atone for him' is written).\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[4].en. The clean text there reads: \"it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[9].en. The clean text there reads: \"require separation for the entire patrilineal family of the watch?'\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[16].en. The clean text there reads: \"a matter fixed to it a time, the inauguration, as it is said (Exodus\"."
+   },
+   "F16": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: Difference of reading, not an error: the shown English for 'הוֹאִיל וּמְרוּבָּה מִצְוָתוֹ' (many offerings) is held by Steinsaltz's Hebrew commentary per both outside checks. Rashi's 'בסוכה ולולב וערבה וניסוך המים' is preferable, but the argument is the same either way."
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Same class on the listed paths, including 'ליום אחד' at the head of line 23, which ends segment l22 while the link names l23 that opens with 'ואימא' later on the line. Every link has the right Vilna line, so P2 rates it S3."
+   },
+   "F18": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi 29 'לענין' is the catchword (the next amud's Rashi opens 'לענין פז\"ר קש\"ב'), and P14 places it under the Gemara catchword row 'פָּזֵ\"ר' (l30), but it is linked to l28. The English itself calls it the printed catchword and l28 ends with 'לְעִנְיַן', so no learner takes it as an explanation: a placement slip, S3."
+   }
+  },
+  "mc1-2b-c7": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[2].en. The clean text there reads: \"for the communal offerings. This is returning and this is coming - to derive a verbal analogy from one to the other:\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[3].en. The clean text there reads: \"just as returning means he removes, scrapes, and plasters, so too coming means he removes, scrapes, and plasters. And say\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[4].en. The clean text there reads: \"it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[13].en. The clean text there reads: \"to serve each his own day, let the whole family\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[29].en. The clean text there reads: \"'Regarding' - the printed catchword: the first word of Rashi on the next amud.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].learning.reasoningPattern.notes. The clean text there reads: \"The Gemara raises two alternative pairings and answers each with a statement of the form 'we derive X from X, and do not derive Y from X'.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (out-of-range) at sugyot[1].display.whats. The clean text there reads: \"What difference does the choice of 'tzivah' over 'tzavoto' make? The school of Rabbi Yishmael linked 've-shav' (and he shall return) to 'u-va' (and he shall come) - two different verbs. If that works,\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[2].argumentFlow[0].text. The clean text there reads: \"'Le-chaper' (to atone): these are the acts of Yom Kippur. And say it means the atonement of offerings (Rashi: such as individual offerings, where 'and the kohen shall atone for him' is written).\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[2].learning.resolution. The clean text there reads: \"Offerings occur every day and have no fixed time; the Festivals do not occur once a year. Rashi explains that Yom Kippur is derived from the milu'im, which had a fixed time (its eighth day was the day\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[4].display.oneLine. The clean text there reads: \"Shemini Atzeret is excluded because sanctity precedes it, and we derive a matter with no sanctity before it from one with none. The resulting kal va-chomer is answered by Rav Mesharshiyya ('this' read\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[4].argumentFlow[2].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F13": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: Difference of reading, not an error: the shown English for 'הוֹאִיל וּמְרוּבָּה מִצְוָתוֹ' (many offerings) is held by Steinsaltz's Hebrew commentary per both outside checks. Rashi's 'בסוכה ולולב וערבה וניסוך המים' is preferable, but the argument is the same either way."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P5: The cases are named without a mark and 'inauguration days' is loose, the matched day being the eighth (Rashi 'בשביל יום שמיני לבדו'). But identifying the referents of 'דבר שאין קדושה לפניו' is entailed and explanatory, not a new claim."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P2: Each listed link gives the right Vilna line but names the segment beginning later on that line, e.g. 'צוה דלאחר עשיה' on line 4 ends l01 while the link names l04; same on lines 12, 16, 19, 22 and 23."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P14: Rashi catchword 'לענין' is linked to l28 (which ends with 'לענין') instead of the Gemara catchword row l30 'פז\"ר'. It explains nothing, so the harm is display placement only."
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P21: No field says what the analogy 'זו היא שיבה וזו היא ביאה' teaches (Rashi: 'חולץ וקוצה וטח'), but the challenge about pairing different verbs is followed without it: a secondary detail, not a premise."
+   }
+  },
+  "mc1-2b-c8": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[4].argumentFlow[0].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].argumentFlow[3].label. The clean text there reads: \"Rav Mesharshiyya: 'like this day'\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].argumentFlow[4].label. The clean text there reads: \"Rav Ashi: the primary Festival needs no separation\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].display.oneLine. The clean text there reads: \"Shemini Atzeret is excluded because sanctity precedes it, and we derive a matter with no sanctity before it from one with none. The resulting kal va-chomer is answered by Rav Mesharshiyya ('this' read\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].display.shortSummary. The clean text there reads: \"Shemini Atzeret seems to fit: its separation would be seven days for one day. But we derive a matter with no sanctity before it from a matter with no sanctity before it, and Shemini Atzeret has sancti\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].display.whats. The clean text there reads: \"Shemini Atzeret is proposed next: its separation too would be seven days for one day. The Gemara excludes it: we derive a matter with no sanctity before it from a matter with no sanctity before it, an\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].learning.coreMove. The clean text there reads: \"Rav Mesharshiyya reads the verse's 'this' as 'like this' (Rashi: separation only for something like it). Rav Ashi adds that the primary Festival needs no separation, so what is secondary to it cannot \"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].learning.takeaway.text. The clean text there reads: \"A kal va-chomer for separation before Shemini Atzeret is answered twice: by reading the verse's 'this' as 'like this', and by Rav Ashi's point that the primary Festival needs no separation, so its sec\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].learning.learningBlocker. The clean text there reads: \"Students may find the kal va-chomer compelling and wonder why it does not decide the matter. Rav Mesharshiyya answers from the wording of the verse, and Rav Ashi from the primary Festival.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[4].misconceptions[0].misconception. The clean text there reads: \"Rav Ashi's argument assumes Shemini Atzeret is not an independent holiday.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].display.title. The clean text there reads: \"Excluding a single Festival: seven-for-one cannot become seven-for-seven\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].display.oneLine. The clean text there reads: \"Even a single Festival is excluded: we derive separation of seven days for one day from separation of seven for one, and a Festival's would be seven for seven.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].display.shortSummary. The clean text there reads: \"What if the separation applies before one Festival? If one objects that we would not know which - Passover, with which Scripture opens, or Sukkot, whose commandments are many - the Gemara answers rath\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Next the Gemara proposes a single Festival. If one objects that we would not know which - Passover, since Scripture opens with it, or Sukkot, since its commandments are many - the Gemara does not rest\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The Gemara compares the shape of the separation: seven days for one day is derived from seven days for one day; a Festival's would be seven days for seven.\"."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.takeaway.text. The clean text there reads: \"The Gemara also matches the shape of the separation: seven-for-one is derived from seven-for-one, so a seven-day Festival (seven for seven) is excluded.\"."
+   },
+   "F17": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.ahaMoment. The clean text there reads: \"The question 'which Festival would it be?' is not what decides it. The Gemara says 'rather' and turns to the shape of the separation: seven for one, not seven for seven.\"."
+   },
+   "F18": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.learningBlocker. The clean text there reads: \"Students may think the difficulty is choosing between Passover and Sukkot. The Gemara sets that aside with 'rather' and excludes a single Festival because its separation would be seven for seven.\"."
+   },
+   "F19": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.reasoningPattern.notes. The clean text there reads: \"The Gemara excludes a single Festival by contrasting seven days of separation for one day with seven days for seven.\"."
+   },
+   "F20": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].argumentFlow[1].text. The clean text there reads: \"We derive separation of seven days for one day from separation of seven days for one day; we do not derive separation of seven for seven from separation of seven for one. (Explanation: Passover and Su\"."
+   },
+   "F21": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].misconceptions[0].correction. The clean text there reads: \"A single Festival is excluded here on a different ground: its separation would be seven days for seven, and we derive only seven for one from seven for one.\"."
+   },
+   "F22": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].quizSeeds[0].question. The clean text there reads: \"Why can't the seven-day separation be derived for a single Festival such as Passover?\"."
+   },
+   "F23": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].quizSeeds[1].answer. The clean text there reads: \"Separation of seven days for one day: seven days of separation before a single day (Rashi: for the eighth day alone). Passover and Sukkot each last seven days, so separation for either would be seven \"."
+   },
+   "F24": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].visualizableElements[0].item. The clean text there reads: \"Comparison: the case derived from (7 days of separation for 1 day; Rashi: for the eighth day alone) vs. a Festival (7 days of separation for a 7-day Festival) - seven-for-one versus seven-for-seven\"."
+   },
+   "F25": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (out-of-range) at sugyot[0].learning.takeaway.text. The clean text there reads: \"The Gemara does not use the Yom Kippur passage's 'tzivah', recorded after the act, because a 'tzivah' stated before the act is derived from a 'tzivah' stated before the act; nor the offerings verse's \"."
+   },
+   "F26": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F27": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[2].argumentFlow[0].text. The clean text there reads: \"'Le-chaper' (to atone): these are the acts of Yom Kippur. And say it means the atonement of offerings (Rashi: such as individual offerings, where 'and the kohen shall atone for him' is written).\"."
+   },
+   "F28": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[2].en. The clean text there reads: \"for the communal offerings. This is returning and this is coming - to derive a verbal analogy from one to the other:\"."
+   },
+   "F29": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[12].en. The clean text there reads: \"family of the watch divided among the days of the week\"."
+   },
+   "F30": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[21].en. The clean text there reads: \"Matzot - meaning, you could say it refers to the Festival of\"."
+   },
+   "F31": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[13].en. The clean text there reads: \"to serve each his own day, let the whole family\"."
+   },
+   "F32": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[16].en. The clean text there reads: \"a matter fixed to it a time, the inauguration, as it is said (Exodus\"."
+   },
+   "F33": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[2].learning.resolution. The clean text there reads: \"Offerings occur every day and have no fixed time; the Festivals do not occur once a year. Rashi explains that Yom Kippur is derived from the milu'im, which had a fixed time (its eighth day was the day\"."
+   },
+   "F34": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P2: Each listed link gives the right Vilna line but names the segment beginning later on that line, e.g. 'צוה דלאחר עשיה' on line 4 ends l01 while the link names l04; same on lines 12, 16, 19, 22 and 23."
+   },
+   "F35": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P14: Rashi catchword 'לענין' is linked to l28 (which ends with 'לענין') instead of the Gemara catchword row l30 'פז\"ר'. It explains nothing, so the harm is display placement only."
+   }
   }
- }
+ },
+ "leadModel": "opus"
 }

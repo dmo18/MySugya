@@ -1,0 +1,378 @@
+{
+ "reviewId": "mc1-2b-c7",
+ "daf": "2b",
+ "pageReading": "Lines 1-4: perhaps the command to pair is that of Yom Kippur; no, a command before the act is learned from one before the act, not one after it. 4-6: perhaps the offerings' tzavoto; no, tzivah from tzivah. 7-11: the school of Rabbi Yishmael paired returning with coming; that is only where nothing more similar exists. 11-16: 'to atone' is Yom Kippur; perhaps atonement of offerings? Who knows which priest will serve? The whole family of the watch could separate. Rather, a fixed time from a fixed time, not daily offerings. 16-19: perhaps the Festivals; no, once a year from once a year. 19-23: perhaps one Festival, and if you say we do not know which (Matzot, listed first, or Sukkot, many commandments); rather seven for one from seven for one, not seven for seven. 23-26: perhaps Shemini Atzeret; no, it has sanctity before it. 26-27: the Gemara objects with a kal va-chomer; Rav Mesharshiyya: 'this' means like this. 28-29: Rav Ashi: the primary Festival needs no separation, so what is secondary cannot; even for the one who holds the eighth is its own Festival, that is said regarding... cut off. 30: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English is not a translation of this line",
+   "quote": "to serve each his own day, let the whole family",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לקרבנות ציבור"
+   },
+   "problem": "The line ends the comment on the offerings ('for communal offerings') and opens the comment on returning and coming. The English shown belongs to Rashi 13.",
+   "fix": "for the communal offerings. This is returning and this is coming - to derive a verbal analogy from one to the other:"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1, S1 English is not a translation of this line",
+   "quote": "'Regarding' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מה שיבה חולץ וקוצה וטח"
+   },
+   "problem": "This is a full line about removing, scraping and plastering, not a catchword. The catchword is Rashi 29.",
+   "fix": "just as returning means he removes, scrapes, and plasters, so too coming means he removes, scrapes, and plasters. And say"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed word: individual given as communal",
+   "quote": "such as communal offerings, regarding which it is written in many places",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כגון קרבנות יחיד"
+   },
+   "problem": "Rashi says offerings of an individual, not communal offerings.",
+   "fix": "it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English is not a translation of this line",
+   "quote": "for the communal offerings. This is returning and this is coming",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "לשמש איש יומו שיפרשו כל בית אב"
+   },
+   "problem": "The line says each family serves on its day, so the whole family should separate. The English shown belongs to Rashi 2.",
+   "fix": "to serve each his own day, let the whole family"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1, S1 English is not a translation of this line",
+   "quote": "just as returning means he removes, scrapes, and plasters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "לענין"
+   },
+   "problem": "The line is only the catchword 'regarding'. The English shown belongs to Rashi 3.",
+   "fix": "'Regarding' - the printed catchword: the first word of Rashi on the next amud."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara raises three alternative pairings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ואימא צוה דקרבנות"
+   },
+   "problem": "Only two alternatives are raised on lines 1 to 6: the Yom Kippur command and the command of the offerings. The topic's own summary says two.",
+   "fix": "The Gemara raises two alternative pairings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The Gemara also matches the shape of the separation: seven-for-one is derived from seven-for-one, so a seven-day Festival (seven for seven) is excluded.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אלא דנין פרישת שבעה ליום אחד מפרישת שבעה ליום אחד"
+   },
+   "problem": "This argument stands on lines 22 to 23, in the topic about one Festival. It is not in this topic's lines 7 to 11 and has nothing to do with the school of Rabbi Yishmael.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the lines do not state",
+   "quote": "R. Yishmael's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "הני מילי היכא דליכא דדמי ליה"
+   },
+   "problem": "The lines give no halachic ruling. They limit the school's precedent to where nothing more similar exists. The field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word: individual given as communal",
+   "quote": "Rashi: such as communal offerings, where 'and the kohen shall atone for him' is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון קרבנות יחיד"
+   },
+   "problem": "Rashi says individual offerings here; the verse 'shall atone for him' is about one person.",
+   "fix": "Rashi: such as individual offerings, where 'and the kohen shall atone for him' is written"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that Yom Kippur is derived from the milu'im, which had a fixed time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "הקבוע לו זמן המלואים"
+   },
+   "problem": "The Gemara says only that a matter with a fixed time is derived from a matter with a fixed time. The milu'im, the eighth day, the verse and 'once in the year' are Rashi's. The topic's other fields credit Rashi.",
+   "fix": "Rashi explains that Yom Kippur is derived from the milu'im, which had a fixed time ..."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.oneLine",
+    "sugyot[4].display.shortSummary",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Ashi answers that the verse's 'this' means 'like this'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב משרשיא לא הזה כתיב כזה רב אשי אמר מי איכא מידי"
+   },
+   "problem": "The two speakers are swapped through the whole topic. Rav Mesharshiyya reads 'this' as 'like this'; Rav Ashi argues from the primary Festival and what is secondary to it. The page summary, the glossary and the source notes have it right, so the screen also contradicts itself.",
+   "fix": "Swap the names: Rav Mesharshiyya for 'like this', Rav Ashi for the primary Festival argument and the unfinished sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ולאו קל וחומר הוא"
+   },
+   "problem": "The kal va-chomer is the Gemara's own unnamed challenge. Rav Ashi speaks only from line 28 and is one of those who answer it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-002b-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi",
+   "quote": "is to bring <b>numerous</b> offerings, many more than the number brought on the other Festivals",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-002b-l19",
+    "quote": "הואיל ומרובה מצותו"
+   },
+   "problem": "The Hebrew says its commandments are many. Rashi 24 to 25 explains: sukkah, lulav, willow and the water libation, not the number of offerings.",
+   "fix": "since its mitzvot are numerous: sukkah, lulav, willow and the water libation",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference",
+   "quote": "Yom Kippur and the inauguration days have no sanctity before them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "דנין דבר שאין קדושה לפניו"
+   },
+   "problem": "The Gemara does not name the two cases. The sentence is an inference given without a mark, and the matching day is the eighth day of the inauguration (Rashi 18, 25 to 26), not its 'days'.",
+   "fix": "(Explanation: Yom Kippur and the eighth day of the inauguration have no sanctity before them; Shemini Atzeret does.)",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[1]",
+    "sugyot[2].argumentFlow[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[3].sourceRefs[1]",
+    "sugyot[2].argumentFlow[5].sourceRefs[1]",
+    "sugyot[3].argumentFlow[0].sourceRefs[2]",
+    "sugyot[3].argumentFlow[1].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 shared line",
+   "quote": "yoma-002b-l04",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "צוה דלאחר עשיה"
+   },
+   "problem": "The printed line is right, but each link names the segment that begins later on that line; the words stand at the end of the segment before it.",
+   "fix": "Link the earlier segment when the checker allows it."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[29].links"
+   ],
+   "severity": "S3",
+   "rule": "P14 Rashi catchword placement",
+   "quote": "yoma-002b-l28",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "לענין"
+   },
+   "problem": "P14 places the Rashi catchword under the Gemara catchword row (l30). It is linked to l28, whose last word is the same word, so the harm is small.",
+   "fix": "yoma-002b-l30",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, secondary detail left out",
+   "quote": "are linked: 'this is returning, this is coming' - two different verbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מה שיבה חולץ וקוצה וטח אף ביאה חולץ וקוצה וטח"
+   },
+   "problem": "No field of the topic says what is learned from the link. Rashi gives it: as at the returning he removes, scrapes and plasters, so too at the coming. The argument can still be followed.",
+   "fix": "Add: (Rashi: just as on returning he removes, scrapes and plasters, so too on coming.)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 463,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "That Rashi on 2a explains the verse as the milu'im (sugyot[0] background item): Rashi of 2a is not in the packet.",
+  "Rashi 7's page number 22a for the lottery: checked only against the printed reference."
+ ]
+}

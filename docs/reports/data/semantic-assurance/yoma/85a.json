@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "85a",
- "candidateFingerprint": "f97c2f829ec480b3f6280b9d12325912e3f25bc0fab822f223410c57160191f7",
+ "candidateFingerprint": "b816bb69e2114bc824f64f77140271fecd65862cf4dd7e3a1baa169f5da85afb",
  "layerFingerprints": {
-  "writeup": "4ff6947e9c353f4b93b01d4b574ed4b8d3642e563b21261bf65a6cd873a66545",
+  "writeup": "999559d2ff884806e34b2aa8ec089586860929602966e986588c4d8441607284",
   "rashiEn": "65061639dee92aebfaf6b00fd965df3be122059139dddab24fd34fd7b073f5b5",
   "rashiLink": "1a55ab17036ac8b0be0a75fbc5df63f268bcb63e3f8efe47bad09a018c03f738",
-  "segmentEn": "d2d300e1a3f6b7101ae7dc3d1ef38f28329218e9d6f3ee0eba4afc1b6948bc3d",
+  "segmentEn": "4818ec5cfb47fed248a964e27127785a7edaf46408864de4f63d711e7b99cd7d",
   "layout": "55450169192531b0d1763b7be4cc2155dbc632a02a05a484aece4298c6e92abc",
   "rashiHe": "1f02f020ea2acb0a4d4c53fc2e25a48a88876755d196fe3c0dad3d7a441620e4"
  },
@@ -130,12 +130,123 @@
     "handback": "eeb061fb73d93af5fbfeda6aebe2ee1af9be82048a0b93994f7ea4508b5cb4ec"
    },
    "ledgerEntries": 276,
-   "ledgerClaims": 472,
+   "ledgerClaims": 472
+  },
+  {
+   "reviewId": "mc1-85a-c3",
+   "contextId": "a1969baf44bdac0a8",
+   "role": "discovery",
+   "candidateFingerprint": "6293bc7fce83b285c0e039cc77cf8c8b35b8d83c940879f2bfe0a267ee741a17",
+   "reviewerModel": "opus",
+   "agentId": "a1969baf44bdac0a8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "178c9c58cd311369bfbd7e117e1ee620b3521667383e8e4dcd4ca7a3d250e74f",
+    "handback": "74a2a91e90a0d8a6051950553a126a9a223fb9148627f573c3b98d124886253e",
+    "key": "e0f9c2be5b047e54cc91eff12a65beca2f04e5512f7300b8d381a97066c6f67b"
+   }
+  },
+  {
+   "reviewId": "mc1-85a-c4",
+   "contextId": "aed1338bcbfd93ae3",
+   "role": "discovery",
+   "candidateFingerprint": "6293bc7fce83b285c0e039cc77cf8c8b35b8d83c940879f2bfe0a267ee741a17",
+   "reviewerModel": "sonnet",
+   "agentId": "aed1338bcbfd93ae3",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "5279ae612ec656bca4a09fae612f022e396e74666a277126ed1d9782fa1e100a",
+    "handback": "7950b20b9956d288164fa87578ee10c5acc126331637a6254145465046cdb7d4",
+    "key": "25fe08d175d522d2818595931328f5f0a3db17fb13907b0dbf3e31455cb61c01"
+   }
+  },
+  {
+   "reviewId": "mc1-85a-c5",
+   "contextId": "ac959e2e28bc00096",
+   "role": "confirmation",
+   "candidateFingerprint": "b816bb69e2114bc824f64f77140271fecd65862cf4dd7e3a1baa169f5da85afb",
+   "reviewerModel": "opus",
+   "agentId": "ac959e2e28bc00096",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6fcb7f377d8da517c463e39e088972d2b079738c4106e17373e9882a5fcfec15",
+    "handback": "a79e94d061605fd1fe5ab5546a04ca2bdeb73f3042ffc6f4044e970187a01cf6",
+    "key": "9deb21081b24c44d8c20b804e27d86fe487160bc99e61788ef56684fac310919"
+   }
+  },
+  {
+   "reviewId": "mc1-85a-c6",
+   "contextId": "a55a5d72a414ba7ac",
+   "role": "confirmation",
+   "candidateFingerprint": "b816bb69e2114bc824f64f77140271fecd65862cf4dd7e3a1baa169f5da85afb",
+   "reviewerModel": "sonnet",
+   "agentId": "a55a5d72a414ba7ac",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b037f336374fd6e3f49aa489f0897ce19d6e2264efbdda368b109630d4d21392",
+    "handback": "f30c5871c83573014f6350005246aab4795b23bd1a7822e8bb4bfa2ba0a1b176",
+    "key": "4cd69c19122f3fed8db48747c8c16e39ef2ff4ed01322e92eae506b788341787"
+   }
+  },
+  {
+   "reviewId": "mc1-85a-l4",
+   "contextId": "a73a2c86bb859c5e9",
+   "role": "ledger",
+   "candidateFingerprint": "b816bb69e2114bc824f64f77140271fecd65862cf4dd7e3a1baa169f5da85afb",
+   "reviewerModel": "opus",
+   "agentId": "a73a2c86bb859c5e9",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "0d83ed828c32baad55ec2f6242ed4a1d8eed2bfb679f2cbe0d0251ecb6cde4b5",
+    "handback": "ea720366bbfcbd5525ad0778f4ac4904029cf7c4f47446a9caf7c873d2543477"
+   },
+   "ledgerEntries": 276,
+   "ledgerClaims": 588,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "c8bdb0cc6854fbbb2d1ee87b613b84ecddd5a28357b48d973f3e0fb2d6e28b81",
- "independentRulingsSha256": "2ea97695d45fe43f207052d84e3e37d88b9365f38babee0f0f08fb1dcfa2df99",
+ "adjudicationSha256": "b37bfc870b30246ecb0a577c36b826c05776829aefc654a326ca1105dd753455",
+ "independentRulingsSha256": "a141288411a39841394af753ad9f417c4e6d227fa5fd2633d95198787e70da93",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -161,10 +272,8 @@
   "The shown Sefaria English of 81a to 88a was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-81a-88a-2026-12-22.md).",
   "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings.",
   "A claim ledger (mc1-85a-l1) audited a draft of the repair before any reviewer saw it and found one S2 (background drawn from the previous amud) and two S3; they were repaired. That draft was never reviewed, so its ledger is not part of this record.",
-  "Printed line labels on this page were corrected with the owner's approval of 2026-12-22 (decision card in the 81a to 88a thread)."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Printed line labels on this page were corrected with the owner's approval of 2026-12-22 (decision card in the 81a to 88a thread).",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "Adjudicator mc1-85a-i5 ruled only on reviewer S3 findings of an earlier version, in one session that did the same for four other pages."
+ ]
 }
