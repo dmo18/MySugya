@@ -69,10 +69,17 @@ test.describe('Checked status label', () => {
 test('a line with an open serious doubt about its English is labelled, and nothing is hidden', async ({ page }) => {
   const r = spawnSync('python3', ['scripts/english_doubts.py', 'list', '--module', 'yoma'], { encoding: 'utf8' });
   const doubts = JSON.parse(r.stdout);
-  expect(doubts).toContain('yoma-028b-l19');
-  await page.goto('/index.html?module=yoma&daf=28b');
-  const line = page.locator('[data-gemara-line-id="yoma-028b-l19"]');
+  // The line is taken from the live list: a fixed line would fail this test as soon as its English is settled.
+  expect(doubts.length).toBeGreaterThan(0);
+  await page.goto('/index.html?module=yoma&daf=2a&data=full');
+  await page.locator('article.sugya').first().waitFor();
+  const id = await page.evaluate(ids => Object.values(DAF_CONTENT)
+    .flatMap(d => d.sugyot).flatMap(s => s.lines).filter(l => ids.includes(l.id))
+    .sort((x, y) => y.en.length - x.en.length)[0].id, doubts);
+  const daf = String(parseInt(id.split('-')[1], 10)) + id.split('-')[1].slice(-1);
+  await page.goto(`/index.html?module=yoma&daf=${daf}`);
+  const line = page.locator(`[data-gemara-line-id="${id}"]`);
   await expect(line.locator('[data-english-doubt]')).toHaveText(/Translation in doubt/);
   expect((await line.locator('.line-en').innerText()).length).toBeGreaterThan(60);
-  await expect(page.locator('.line [data-english-doubt]')).toHaveCount(doubts.filter(id => id.startsWith('yoma-028b-')).length);
+  await expect(page.locator('.line [data-english-doubt]')).toHaveCount(doubts.filter(d => d.startsWith(id.slice(0, id.lastIndexOf('-') + 1))).length);
 });
