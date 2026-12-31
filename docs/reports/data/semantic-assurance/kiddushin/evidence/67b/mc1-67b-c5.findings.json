@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-67b-c5",
+ "daf": "67b",
+ "pageReading": "1-7: continues 67a: on R. Yehuda's view 'any case' of the latter clause adds a convert with a mamzeret; on R. Yosei's it adds nothing; answer: just as R. Yehuda must say 'which is this' in the latter clause only matches the first, so 'any case' does for R. Yosei. 7-9: Ravin in R. Yochanan's name: among nations follow the male, once converted follow the flawed of the two. 9-17: baraita: son of a man of the nations and a Canaanite woman may be bought as a slave; son of a (Canaanite) slave and a maidservant of the nations may not. 17-21: conversion case is not Egyptian man with Ammonite woman (no flaw in her) but Ammonite man with Egyptian woman, son after father, daughter after mother. 21-24: source that betrothal has no effect: 'another man', others and not relatives (R. Chiyya bar Abba / R. Yochanan / R. Yannai; Rav Acha son of Rava / R. Yosei HaGelili). 24-26: R. Abba: perhaps only the son; he has his own verse. 26-28: perhaps both about the son; the outset is learned a fortiori from a wife's sister. 28-29: perhaps both about a wife's sister; yes. 29-32: others learned from her by karet and sin offering. 32-36: refuted for a brother's wife (permitted for a mitzvah) and a married woman (permitted in the husband's lifetime). 36-39: R. Yona, or Rav Huna son of Rav Yehoshua: Leviticus 18:29 links all to a wife's sister. 39-40: 'If so, even' is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which of the two views the baraita follows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דתנא רישא"
+   },
+   "problem": "The text whose clauses are discussed, and whose author is sought, is the Mishnah, not a baraita (Rashi 7: במתני'). The rest of the topic says Mishnah.",
+   "fix": "These lines do not say which of the two views the Mishnah follows."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הלך אחר הפגום שבשניהם"
+   },
+   "problem": "שבשניהם means of the two (parents). The topic says three throughout, including 'three different nations', 'a child of three nations' and 'The three halves'.",
+   "fix": "the flawed one of the two; two different nations; a child of two nations; the two halves"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "Rava states no view here (only Rav Acha son of Rava is named) and the page gives no halachic ruling between views.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ילפינן מאחות אשה"
+   },
+   "problem": "The comparison by penalties is the anonymous Gemara's. Rabbi Yona speaks only from line 36, bringing the verse that replaces this comparison.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "one is exempt to karet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וחייבין על זדונה כרת"
+   },
+   "problem": "The Hebrew says one is liable to karet, not exempt.",
+   "fix": "one is liable to karet"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yona son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "א\"ר יונה ואיתימא רב הונא בריה דרב יהושע"
+   },
+   "problem": "The names are swapped: Rabbi Yona is the first named, and the alternative is Rav Huna son of Rav Yehoshua. The page summary has it right.",
+   "fix": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In Rabbi Yochanan's statement, a child of two nations follows the father before conversion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "באומות הלך אחר הזכר"
+   },
+   "problem": "This is the content of topic 2 (lines 7 to 21), not of this topic (lines 29 to 40).",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not match its Hebrew line",
+   "quote": "that is, their mothers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לאתויי ישראל שנשא חללה"
+   },
+   "problem": "The English belongs to Rashi line 32. This line says: a mamzer; as we said, to include an Israelite who married a chalala; and 'which is this' of the first clause, as we said.",
+   "fix": "a mamzer: \"As we said\" - to include an Israelite who married a chalala: And \"which is this\" of the first clause is \"as we said\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not match its Hebrew line",
+   "quote": "to include an Israelite who married a chalala",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דהיינו אימותיהם"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says: that is, their mothers; 'and not from those living'.",
+   "fix": "that is, their mothers: \"And not from those living"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 opposite of the Hebrew",
+   "quote": "for betrothal does take hold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "שאין קידושין תופסין"
+   },
+   "problem": "Rashi says betrothal does not take hold.",
+   "fix": "for betrothal does not take hold"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed word",
+   "quote": "Those exempt to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "חייבי מיתות"
+   },
+   "problem": "חייבי means liable, not exempt; Rashi goes on that a father's wife is punished by stoning.",
+   "fix": "Those liable to death"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 309,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi's cross-references to Yevamot and Torat Kohanim, and the exact wording of the glosses in the shown English that rest on other tractates: not on the page."
+ ]
+}

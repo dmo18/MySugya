@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "67b",
- "candidateFingerprint": "d1c681b5c4440a212cfb1c801730597db0f5734ff56f401070084636763ee97c",
+ "candidateFingerprint": "ff12af52e0e00a8e6b119e996ad21019c013ef95f1615da624b30ce44c4c83e9",
  "layerFingerprints": {
-  "writeup": "52f0fc8b4d1898ca154c23b59f3ca51cce9a57d631ad1176f98d1525c4e74f2e",
+  "writeup": "9a308531eb9d3b83f70d684526f69593219400aaf1a107a8e6fc47e5d002231b",
   "rashiEn": "6e949a795d0d15ad05545b1e193d5eadd28005cd34560c66a2eb2650fff6583b",
   "rashiLink": "9da2c6bcf25c7ec071f74b614649872bd347aa663a417097065c5987f16e1ecd",
   "segmentEn": "39f085e3b2ff7fdbae7891799b7bd787b2e196761f35d9ad8ac831d9bbf26895",
@@ -167,16 +167,83 @@
     "handback": "41187be32eb58edb34c41036a3aa530881370396b89dd1e99dc22c0d292222b3"
    },
    "ledgerEntries": 280,
-   "ledgerClaims": 411,
+   "ledgerClaims": 411
+  },
+  {
+   "reviewId": "mc1-67b-c5",
+   "contextId": "aab22ee966c530c74",
+   "role": "confirmation",
+   "candidateFingerprint": "ff12af52e0e00a8e6b119e996ad21019c013ef95f1615da624b30ce44c4c83e9",
+   "reviewerModel": "opus",
+   "agentId": "aab22ee966c530c74",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3c9b05ee95014112f0cf0bc7a7fea15508ff12caff5fe956bc1568c8ca7217ac",
+    "handback": "4f70fbc411ab03309e058b0229253eb4d339d9eca4fd4ac74e96075ae9d380d1",
+    "key": "e4fdd5ac0f8bd0ca4e85c351a0e08a15f794c5e8b9cc9a1821de302dca40d414"
+   }
+  },
+  {
+   "reviewId": "mc1-67b-c6",
+   "contextId": "a9f39db49e034cce0",
+   "role": "confirmation",
+   "candidateFingerprint": "ff12af52e0e00a8e6b119e996ad21019c013ef95f1615da624b30ce44c4c83e9",
+   "reviewerModel": "sonnet",
+   "agentId": "a9f39db49e034cce0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f91cf21d37a32ada3c36ce7bdc7da9b059eb7a1596220e6d5b633bc12116eaa5",
+    "handback": "706ac65e56d249b5deb3a7babadf14ff9a35069a72d0ca6806a147bfec1450fc",
+    "key": "e1f22e770cfba3c65740810e331161d50670f2b02933d9efb3ee2931aac1ebd7"
+   }
+  },
+  {
+   "reviewId": "mc1-67b-l3",
+   "contextId": "acdb4d8c7c8b3799b",
+   "role": "ledger",
+   "candidateFingerprint": "ff12af52e0e00a8e6b119e996ad21019c013ef95f1615da624b30ce44c4c83e9",
+   "reviewerModel": "sonnet",
+   "agentId": "acdb4d8c7c8b3799b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9186fa573c6a6c0f1897e14e8a719a779b2caac603ac23dd84052e7ffa4a4857",
+    "handback": "d002b37a74de7184853ad5ade2aff2fa34e433a03035967cd40eed1524387bbe"
+   },
+   "ledgerEntries": 280,
+   "ledgerClaims": 379,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6d5ccdc20fa5e5e24a95a66fa4e25903ecd9ee02682da2005f952be67725dcc9",
- "independentRulingsSha256": "277a2d262f2677f7b7b1b4d0d633b92edb47a02872a2290e8c64d113d9e8a076",
+ "adjudicationSha256": "a4346c34c9cd7a642f2b708e70cc10ff4be31635dfcb4bf2a7a296b38c36ba3d",
+ "independentRulingsSha256": "8d275f2cd4f061c69c496cce334630a7816257d79b00f9076886e30a0fdda11a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-67b-c1 F14 (S3), segments[kiddushin-067b-l24].en: The added gloss widens the objection to every capital prohibition. The Hebrew says only \"not to the son\", and Rashi (entry 59) explains: her husband's son, but other relatives not."
@@ -191,6 +258,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
-  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Repaired: the step about the rule from the outset said that betrothal does not take hold; it now says he may not betroth her, as Rashi explains. Added: why buying the son was in doubt, that the slave is a Canaanite, and why the son goes with the father and the daughter with the mother."
  ]
 }
