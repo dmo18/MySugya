@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "29b",
- "candidateFingerprint": "269a1fb6dd91522c5a04b952ed3d23f6d025b51a01b85325ae282a2923d2819c",
+ "candidateFingerprint": "f7122e6c1cdeeb2ce22f7f9a5d3b402292438a602deef23e5aaacbde9b2feb53",
  "layerFingerprints": {
-  "writeup": "32c9cb9282963414199530c08d5517f770ce014bd17886174f54dda44a9404c2",
+  "writeup": "308e88899514000266dd43114a28851bb9e9ec95276e82e65e70ebb7fed4724e",
   "rashiEn": "836d5cf320452c0a831a5bf2fcd31fc97f40718fb98ebf12836d5521cd3472f6",
   "rashiLink": "e7a8b0d5ead4de32a38d5cfbb622d7cc9670358a8ad58e643db53d8bc7cb06ed",
   "segmentEn": "18a3827119f3111fa82852072f20c5dbc997c091ab0af9561949a8751fdfcd44",
@@ -122,18 +122,100 @@
     "handback": "a8d543244c030f2c3e6c41e969403a0cdf78b6b0008a7f78eea540208af44ea8"
    },
    "ledgerEntries": 83,
-   "ledgerClaims": 209,
+   "ledgerClaims": 209
+  },
+  {
+   "reviewId": "mc1-29b-c3",
+   "contextId": "a8d85179243b29063",
+   "role": "confirmation",
+   "candidateFingerprint": "f7122e6c1cdeeb2ce22f7f9a5d3b402292438a602deef23e5aaacbde9b2feb53",
+   "reviewerModel": "opus",
+   "agentId": "a8d85179243b29063",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "2573464e4453b67e12594e6ed4751adec6a288f3750b809dbb215bc4a08fcaa6",
+    "handback": "7c7b2d6e6f447ae969a0de58e7d00b684a4bc1047ac965b7dad53a38414aeb23",
+    "key": "94b1ef17f692135a9c6f1de533d7e44b108a539c5cdd256af439c1f82f09e164"
+   }
+  },
+  {
+   "reviewId": "mc1-29b-c4",
+   "contextId": "a882d04d790544bde",
+   "role": "confirmation",
+   "candidateFingerprint": "f7122e6c1cdeeb2ce22f7f9a5d3b402292438a602deef23e5aaacbde9b2feb53",
+   "reviewerModel": "sonnet",
+   "agentId": "a882d04d790544bde",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F27"
+    ]
+   },
+   "evidence": {
+    "findings": "7f2239c1912e5c4cc712d1265e95eacbddc008aa3127082f21b519e7d31451b7",
+    "handback": "6c89a56de19e299b83dc826fd422e11f43307735b1a57ab44ddb366b5b695dbe",
+    "key": "552a7e1b8f2ca6dcf53910ed53b84e32ac35ae5de2f5a7d6a45d37b5b5f592be"
+   }
+  },
+  {
+   "reviewId": "mc1-29b-l2",
+   "contextId": "af50330687728a39a",
+   "role": "ledger",
+   "candidateFingerprint": "f7122e6c1cdeeb2ce22f7f9a5d3b402292438a602deef23e5aaacbde9b2feb53",
+   "reviewerModel": "sonnet",
+   "agentId": "af50330687728a39a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "84a7dc2ddc7d9919e62d3c03237d49144b639583ea4302721342487491dd1ff1",
+    "handback": "5d41e82e7ed53b902db07d80d33976ea12649868ee818b7ca8c887e37fc73b0c"
+   },
+   "ledgerEntries": 83,
+   "ledgerClaims": 208,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "038415762fd4f5cab194af307a8c51b6f70866d6fbf4be3bb9abf1dc7693073f",
- "independentRulingsSha256": "aea985d2c7071b95e05fec424cd3a6e8e76ebf1379d7bb193ceb2e8082adcbb6",
+ "adjudicationSha256": "48e12cfff7473a3397e1c44dfa9c91274ed12a4f296a10af6479b5c683d4a7ea",
+ "independentRulingsSha256": "43d8b34de04cacd2d2f16b330963a6c6c8cbea6507af78e52573e0b441f1aba3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerFlaggedFindings": [
+  "mc1-29b-c3 F14",
+  "mc1-29b-c4 F27"
+ ],
+ "ownerLayerFlags": [
+  "mc1-29b-c3 F14 (S2), segments[yoma-029b-l03].en: Hebrew: כל הקרב ביום קדוש ביום. The gloss says that the offering is consecrated by being sacrificed; Rashi explains that it is consecrated in a service vessel. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi.",
+  "mc1-29b-c4 F27 (S2), segments[yoma-029b-l03].en: Hebrew: כל הקרב ביום קדוש ביום. The gloss says that the offering is consecrated by being sacrificed; Rashi explains that it is consecrated in a service vessel. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -143,6 +225,7 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md)."
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the handful is and why it does not go back, what \"lacking time\" means, what each objection attacks, and that the consecration spoken of is by a service vessel."
  ]
 }

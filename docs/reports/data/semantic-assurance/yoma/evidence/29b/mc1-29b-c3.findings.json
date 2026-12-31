@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-29b-c3",
+ "daf": "29b",
+ "pageReading": "Lines 1-3: why not return the night handful and take it again by day? He who taught it explained: service vessels consecrate even not at their time. 3-8: objection from a baraita, by day yes and at night no; perhaps not consecrated to be offered but consecrated to be disqualified. 8-13: R. Zeira: bread and bowls arranged after Shabbat are left to the next Shabbat; why not consecrated and disqualified? 13-16 Rava: a good objection, but R. Avin's father also states a baraita, which holds night is not lacking time, a day is. 16-20: at Friday evening let it be consecrated; Ravina: he removed it first; Mar Zutra or Rav Ashi: as if a monkey arranged it. 20-22: feet because of drops, why hands? R. Abba begins; cut off (23 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara answers the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מיתיבי זה הכלל כל הקרב ביום קדוש ביום"
+   },
+   "problem": "What the Gemara answers here is the objection from a baraita (as the topic itself says elsewhere), not a Mishnah.",
+   "fix": "The Gemara answers the baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three levels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דילמא אינו קדוש ליקרב אבל קדוש ליפסל"
+   },
+   "problem": "The Gemara separates two levels: consecrated to be offered and consecrated to be disqualified.",
+   "fix": "The Gemara separates two levels"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Ashi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מר זוטרא ואיתימא רב אשי אמר"
+   },
+   "problem": "The page rules for no one: Ravina and Mar Zutra (some say Rav Ashi) give two answers, and no halacha is stated.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "by remaining overnight, since we hold in Zevachim (87a) that the rise of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מנחת נסכים דאמר מר"
+   },
+   "problem": "The English is that of line 18, not of this line.",
+   "fix": "the libation meal-offering, of which the master said (Menachot 44b):"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the libation meal-offering, of which the master said (Menachot 44b):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "בלינה דקי\"ל בזבחים"
+   },
+   "problem": "The English is that of line 8, not of this line.",
+   "fix": "by remaining overnight, since we hold in Zevachim (87a) that the rise of"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "not, it is consecrated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אבל בלילה לא. אינו קדוש"
+   },
+   "problem": "Rashi explains \"not\" as: it is not consecrated. The English says it is.",
+   "fix": "not, it is not consecrated"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "the text should read 'disqualified,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "[ול\"נ דל\"ג פסולה"
+   },
+   "problem": "דל\"ג means \"that we do not read\": Rashi's bracketed note rejects the word \"disqualified\". The English says the text should have it.",
+   "fix": "the text should not read 'disqualified,'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added word that reverses",
+   "quote": "to be a invalid arrangement at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא חשיב סידור יום ראשון סידור אלא כסידרו הקוף"
+   },
+   "problem": "Rashi says the first day's arrangement is not considered an arrangement at all; the English says it is not considered an invalid one.",
+   "fix": "to be an arrangement at all"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the day of Shabbat. When the eve arrives - since Friday night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "הלחם מאחד בשבת ליפסול בסידור שלא בזמנו"
+   },
+   "problem": "The English is that of line 45, not of this line.",
+   "fix": "the bread from the first day of the week, disqualifying it through an arrangement not at its proper time. Rava said, this"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the bread from the first day of the week, disqualifying it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "יום השבת: כי מטי בי שמשי"
+   },
+   "problem": "The English is that of line 37, not of this line.",
+   "fix": "the day of Shabbat. When the eve arrives - since Friday night, which is fit to become consecrated the next day,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "he did state a teaching of the Amoraim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לאו שמעתתא דאמוראי אמר"
+   },
+   "problem": "Rashi says he did not state an amoraic teaching; he taught a baraita.",
+   "fix": "he did not state a teaching of the Amoraim"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "the table does consecrate it until he removes it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "זמנו אין השלחן מקדשו עד שיסלקנו"
+   },
+   "problem": "Rashi: the table does not consecrate it until he removes and rearranges it.",
+   "fix": "the table does not consecrate it until he removes it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[20].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "untithed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אינו חוזר להיות טבל כמנחה שלא נקמצה"
+   },
+   "problem": "טבל is used here figuratively for a meal-offering whose handful was not yet taken; nothing here is about tithes, so \"untithed\" can mislead.",
+   "fix": "its unprepared state (tevel, as if no handful had been taken)",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-029b-l03].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against Rashi",
+   "quote": "by being sacrificed <b>during the day; and any</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-029b-l03",
+    "quote": "כׇּל הַקָּרֵב בַּיּוֹם — קָדוֹשׁ"
+   },
+   "problem": "The gloss says the offering is consecrated by being sacrificed. Rashi 6 explains: consecrated in a service vessel by day (קדוש. בכלי שרת ביום). The objection is about vessels consecrating, so the gloss hides its point.",
+   "fix": "is consecrated in a service vessel during the day",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 196,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 7
+ },
+ "notChecked": []
+}
