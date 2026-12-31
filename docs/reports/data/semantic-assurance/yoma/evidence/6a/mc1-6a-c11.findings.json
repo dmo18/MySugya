@@ -1,0 +1,362 @@
+{
+ "reviewId": "mc1-6a-c11",
+ "daf": "6a",
+ "pageReading": "Lines 1 to 8: the answer of the view that Aaron and his sons were girded together: that verse teaches that the High Priest's belt is not the ordinary priest's (1-2). The view that Aaron came first is asked about 'you shall gird them' and answers that it teaches the belts are the same (2-5); the two girding verses teach Aaron and then his sons (6-7). Can it be at once? Only where he girded first; Rashi: one sequence (7-8). Lines 8 to 15: why separate him? Already said for Rabbi Yochanan and Reish Lakish; so, why from his house? Rabbi Yehuda ben Beteira: lest his wife be found a doubtful niddah and he come upon her; wicked people? Rather, he comes upon her and she is then found so. Lines 15 to 21: the Sages say this is Rabbi Akiva; Rav Chisda: the Rabbis disagree only in achar achar and agree in one achar. Lines 21 to 26: Rabbi Zeira infers that a bo'el niddah immerses by day, else he would lack sunset. Lines 26 to 28: Rav Shimi: he is separated an hour before sunset. Lines 28 to 31: first objection, only niddah and yoledet immerse at night; answer, niddah and all included with her. Lines 31 to 35: second objection, like one impure from a corpse, for immersion? No, for impurity; but that is explicit for both. The page is cut at 'ela', left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnahs 'he girded him' and 'he girded them'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ויחגור אותו אבנט ויחגור אותם"
+   },
+   "problem": "These are Torah verses about the girding, not Mishnahs. The rest of the topic calls them verses.",
+   "fix": "the verses 'he girded him' and 'he girded them'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Rabbi Zeira infers from the separation that a bo'el niddah immerses by day, Rav Shimi of Nehardea answers that the separation works even if he is like a niddah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בועל נדה אינו כנדה"
+   },
+   "problem": "This sentence belongs to the third topic (lines 21 to 35). It has nothing to do with the belt verses on lines 1 to 8.",
+   "fix": "Delete the second sentence of the field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ר' יהודה בן בתירה אומר"
+   },
+   "problem": "The sage of the baraita is Rabbi Yehuda ben Beteira, not Rabbi Yochanan ben Beteira.",
+   "fix": "Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אי לר' יוחנן כדאית ליה"
+   },
+   "problem": "The view paired with Reish Lakish, which Rashi says learns from the inauguration, is Rabbi Yochanan's. The topic gives it to Rabbi Yehuda throughout.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אי לר' יוחנן כדאית ליה אי לריש לקיש כדאית"
+   },
+   "problem": "No line of the topic rules like Rabbi Yochanan. The Gemara only refers to his view and Reish Lakish's side by side and decides nothing.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer or speaker, screen contradicts itself",
+   "quote": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "עסקינן אלא שמא יבא על אשתו ותמצא"
+   },
+   "problem": "The rewording that opens with 'rather' is the Gemara's answer to its own objection, not the baraita as quoted. The coreMove and other fields of this topic say the Gemara rewords it.",
+   "fix": "Gemara (rewording Rabbi Yehuda ben Beteira's baraita)",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "לא נדה וכל דאתי מרבוייא מיתיבי"
+   },
+   "problem": "Only two baraitot are brought as objections, one at each 'meitivi' (lines 28 and 31). The page summary also says two.",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are the bo'el niddah and the one impure from a corpse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "האי טומאת שבעה כתיב ביה והאי טומאת שבעה כתיב ביה"
+   },
+   "problem": "The Gemara speaks of two, this one and that one, and the sentence itself names only two.",
+   "fix": "The two are the bo'el niddah and the one impure from a corpse"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "is an av ha-tumah like one pure from a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "ואב הטומאה כטמא מת"
+   },
+   "problem": "Rashi compares him to one who is impure from a corpse. 'Pure' reverses it.",
+   "fix": "is an av ha-tumah like one impure from a corpse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose count",
+   "quote": "The baraita's three groups",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "טבילתן ביום נדה ויולדת טבילתן בלילה"
+   },
+   "problem": "The baraita divides those who immerse into two groups, by day and by night, and the item itself lists only those two.",
+   "fix": "The baraita's two groups",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 ambiguous wording",
+   "quote": "he immerses on the night of the eve of Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "וטביל אור של ערב יוה\"כ"
+   },
+   "problem": "Rashi means the night that begins the day before Yom Kippur. The wording can be heard as the night of Yom Kippur itself.",
+   "fix": "he immerses on the night that begins the eve of Yom Kippur",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "first, before he began with his sons. 'If for Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דאמר אהרן ואח\"כ בניו ככתבו"
+   },
+   "problem": "This is the English of entry 27. The Hebrew here says 'says Aaron and afterward his sons, as it is written'.",
+   "fix": "says Aaron and afterward his sons, as it is literally written"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "says Aaron and afterward his sons, as it is literally written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "תחילה קודם שהתחיל לבניו"
+   },
+   "problem": "This is the English of entry 21. The Hebrew here says 'first, before he began with his sons' and opens the next comment.",
+   "fix": "first, before he began with his sons. 'If for Rabbi"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, dropped negative",
+   "quote": "since they did enact the twenty-four-hour retroactive impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שלא גזרו טומאת מעת לעת"
+   },
+   "problem": "The Hebrew says they did not enact it for the partner's impurity, which is why he is not made impure.",
+   "fix": "since they did not enact the twenty-four-hour retroactive impurity"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "like the days of her niddah impurity she shall be pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "כימי נדת דוותה תטמא"
+   },
+   "problem": "The verse (Leviticus 12) says she shall be impure.",
+   "fix": "like the days of her niddah impurity she shall be impure"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "He said to you: that one - the High Priest's belt - is not his belt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא אבנטו של כהן גדול לא זהו אבנטו"
+   },
+   "problem": "The phrase means 'he would say to you: that verse teaches that the High Priest's belt is not the belt of' the ordinary priest. 'His belt' leaves unclear whose, though entries 7 to 9 make it clear.",
+   "fix": "'He would say to you: that [verse teaches that] the High Priest's belt is not the belt of [the ordinary priest]' etc. Meaning:"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the verse of the command always means literally at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לעולם קרא דצוואה דווקא בבת אחת"
+   },
+   "problem": "Here the word means 'really, still', not 'always'.",
+   "fix": "really, the verse of the command means literally at once"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 382,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi 53: whether the print's words about her partner's impurity need the correction its marginal mark points to; the page alone does not show it.",
+  "Rashi's citations of Niddah, Megillah and Pesachim were not opened."
+ ]
+}

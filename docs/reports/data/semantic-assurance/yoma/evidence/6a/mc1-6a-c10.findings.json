@@ -1,0 +1,486 @@
+{
+ "reviewId": "mc1-6a-c10",
+ "daf": "6a",
+ "pageReading": "Lines 1-8: each side of the belt dispute answers the other's verse (High Priest's belt differs from or equals the ordinary priest's); separate girding verses teach Aaron then sons; 'at once' means he girded in advance. Lines 8-15: why separate him from home; R. Yehuda ben Beteira's doubtful niddah concern, reworded by the Gemara. Lines 15-21: Sages before Rav Chisda say it follows R. Akiva; Rav Chisda says even Rabbis agree in one 'after'. Lines 21-28: R. Zeira infers bo'el niddah immerses by day; Rav Shimi: separate an hour before sunset. Lines 28-34: two baraita objections; seven-day impurity is explicit; catchword line 35.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira on the Rabbis' view",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר להו רב חסדא"
+   },
+   "problem": "The distinction about the Rabbis' view is Rav Chisda's, not Rabbi Zeira's.",
+   "fix": "Rav Chisda on the Rabbis' view, and whether a bo'el niddah immerses by day"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira shows the concern fits the Rabbis too; Rav Chisda infers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "אמר להו רב חסדא"
+   },
+   "problem": "The two sages are swapped: Rav Chisda answers about the Rabbis and Rabbi Zeira draws the inference.",
+   "fix": "Rav Chisda shows the concern fits the Rabbis too; Rabbi Zeira infers ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "before Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": 15,
+    "quote": "אמרוה רבנן קמיה דרב חסדא"
+   },
+   "problem": "The Sages speak before Rav Chisda, who answers; the inference 'learn from it' is Rabbi Zeira's. Both fields swap the two names throughout.",
+   "fix": "Before Rav Chisda; Rav Chisda answers; Rabbi Zeira: learn from it"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Sages before Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": 15,
+    "quote": "אמרוה רבנן קמיה דרב חסדא"
+   },
+   "problem": "The Sages say this before Rav Chisda.",
+   "fix": "Sages before Rav Chisda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר להו רב חסדא"
+   },
+   "problem": "The distinction is said by Rav Chisda.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "אמר ר' זירא שמע מינה"
+   },
+   "problem": "The inference that a bo'el niddah is not like a niddah, and its proof, are Rabbi Zeira's.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda infers",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "אמר ר' זירא שמע מינה"
+   },
+   "problem": "Rabbi Zeira, not Rav Chisda, makes this inference.",
+   "fix": "Rabbi Zeira infers"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda's 'learn from it' is not the last word",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "אמר ר' זירא שמע מינה"
+   },
+   "problem": "The 'learn from it' that Rav Shimi answers, and the timing argument, are Rabbi Zeira's; these fields credit Rav Chisda.",
+   "fix": "Replace Rav Chisda with Rabbi Zeira"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rabbi Zeira, where do the Rabbis agree",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר להו רב חסדא"
+   },
+   "problem": "This is Rav Chisda's statement.",
+   "fix": "According to Rav Chisda, where do the Rabbis agree with Rabbi Akiva?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What is Rav Chisda's argument that a bo'el niddah immerses by day?",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "אמר ר' זירא שמע מינה"
+   },
+   "problem": "The argument, and the view Rav Shimi answers, are Rabbi Zeira's.",
+   "fix": "Rabbi Zeira's argument; How does Rav Shimi answer Rabbi Zeira?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira answers that even the Rabbis disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר להו רב חסדא"
+   },
+   "problem": "Rav Chisda gives this answer.",
+   "fix": "Rav Chisda answers that even the Rabbis disagree ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda's inference rests on the mishna's seven-day separation",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "אמר ר' זירא שמע מינה"
+   },
+   "problem": "The inference is Rabbi Zeira's.",
+   "fix": "Rabbi Zeira's inference; Rabbi Zeira's case per Rashi"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; wrong speaker",
+   "quote": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "אלא שמא יבא על אשתו"
+   },
+   "problem": "The reworded version is the Gemara's correction after its own 'are we dealing with wicked people?', not the baraita's words; the other fields call it the Gemara's wording.",
+   "fix": "Gemara (rewording the baraita)"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "אי לר' יוחנן כדאית ליה"
+   },
+   "problem": "No line of the topic rules for Rabbi Yochanan; both views are only cited.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "leaving him pure seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": 42,
+    "quote": "ובועל נדה טמא שבעת ימים"
+   },
+   "problem": "Rashi says he is impure seven days.",
+   "fix": "leaving him impure seven days"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The separation from his house is explained by Rabbi Yehuda ben Beteira's concern",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מביתו למה פירש תניא"
+   },
+   "problem": "This belongs to the second topic (lines 8-15), not to the belt topic (lines 1-8).",
+   "fix": "Delete the second sentence"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Rabbi Zeira infers from the separation that a bo'el niddah immerses by day, Rav Shimi of Nehardea answers",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "אמר ר' זירא שמע מינה"
+   },
+   "problem": "The second topic ends at line 15, but its takeaway reports the argument of lines 21-34.",
+   "fix": "End the takeaway after the rewording of the concern",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "forbidden to enter the Temple on Yom Kippur.",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "בני אהרן וילבישם כתנות"
+   },
+   "problem": "The English is that of another line (entry 43); this line quotes the dressing of Aaron's sons.",
+   "fix": "Aaron's sons and dressed them in tunics and girded"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Aaron's sons and dressed them in tunics and girded",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "אסור לבוא במקדש ביום הכפורים"
+   },
+   "problem": "The English is that of entry 25; this line says he is forbidden to enter the Temple on Yom Kippur.",
+   "fix": "forbidden to enter the Temple on Yom Kippur."
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "since they did enact the twenty-four-hour retroactive impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": 51,
+    "quote": "שלא גזרו טומאת מעת לעת"
+   },
+   "problem": "The Hebrew says they did NOT enact it for her partner's impurity.",
+   "fix": "since they did not enact"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 obligated/exempt reversed",
+   "quote": "All who are exempt in immersions",
+   "hebrew": {
+    "src": "r",
+    "lines": 58,
+    "quote": "כל חייבי טבילות"
+   },
+   "problem": "חייבי means those obligated.",
+   "fix": "All who are obligated in immersions"
+  },
+  {
+   "id": "F22",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicting Rashi",
+   "quote": "the belt of the High Priest is made of fine blue and purple linen",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-006a-l01",
+    "quote": "אַבְנֵטוֹ שֶׁל כֹּהֵן גָּדוֹל"
+   },
+   "problem": "Rashi on this line says the blue is wool and the belt is kilaim; the gloss makes it blue and purple linen.",
+   "fix": "made of linen with blue, purple and scarlet wool",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l02].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicting Rashi",
+   "quote": "Both of them were from fine blue and purple linen.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-006a-l02",
+    "quote": "אַבְנֵטוֹ\nשֶׁל כֹּהֵן גָּדוֹל"
+   },
+   "problem": "Rashi says both belts are kilaim (linen and wool), not blue and purple linen.",
+   "fix": "Both were of linen and wool.",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21 wording of Rashi's reckoning",
+   "quote": "that small part is not counted, so he immerses on the night of the eve of Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "לא חשיב ליה"
+   },
+   "problem": "Rashi's 'not counted' explains why the period is still called seven days; he immerses that night because the partial day does serve as a day of the seven. The 'so' makes the logic read backwards.",
+   "fix": "the period is still called seven days; the part of that day counts, so he immerses on the night of the eve",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "the verse of the command always means literally at once",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "לעולם קרא דצוואה"
+   },
+   "problem": "לעולם here means 'in fact', not 'always'.",
+   "fix": "in fact the verse of the command does mean at once"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "glossary[4].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "the Gemara answers the baraita's objection by saying 'niddah' includes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וכל דאתי מרבוייא"
+   },
+   "problem": "Placed after Rabbi Zeira's inference, it reads as if the objection were against him; it is against the view that a bo'el niddah immerses at night.",
+   "fix": "say which view the objection is against",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "requiresUnderstanding target on 5b",
+  "Exodus 39 and Mishnah Niddah wording beyond what Rashi quotes"
+ ]
+}
