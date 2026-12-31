@@ -362834,7 +362834,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Buying a field in another person's name: must the seller write a second deed?",
-          whats: "The seller of a field bought in another person's name is not compelled to sell it another time, but if the buyer told him \"on condition\", he is compelled. Rashi explains that selling another time means writing another deed of sale for the buyer. The Gemara asks why each half needs to be said. Without the first half, one might think the buyer can claim that the seller knew he was buying for himself and that he used the other name only for protection. The seller can answer that the buyer should get the other deed from the person in whose name he bought. The second half is needed where the buyer spoke to witnesses in front of the seller and said that he wants another deed. The seller cannot say that he thought the buyer meant a deed from that other person.",
+          whats: "The seller of a field bought in another person's name is not compelled to sell it another time, but if the buyer told him \"on condition\", he is compelled. Rashi explains that selling another time means writing another deed of sale for the buyer. The Gemara asks why each half needs to be said. Without the first half, one might think the buyer can claim that the seller knew he was buying for himself and that he used the other name only for protection. Rashi gives the case of the Exilarch (the head of the exile): with a deed in his name, the buyer can show anyone who challenges him that the field is the Exilarch's. He needs another deed in his own name so that the Exilarch's heirs do not claim the field from him. The seller can answer that the buyer should get the other deed from the person in whose name he bought. The second half is needed where the buyer spoke to witnesses in front of the seller and said that he wants another deed. The seller cannot say that he thought the buyer meant a deed from that other person.",
           hint: "If a buyer puts another person's name on the deed, when can he make the seller write him a second one?"
         },
         learning: {
@@ -362867,7 +362867,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "No condition, no compulsion",
             speaker: "Abaye (continued from 102b)",
-            text: "The seller is not compelled to sell another time. Rashi explains: to go back and write another deed of sale for the buyer.",
+            text: "If one buys a field in another person's name, the seller is not compelled to sell another time. Rashi explains: to go back and write another deed of sale for the buyer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -362918,7 +362918,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "What one might have said",
             speaker: "Gemara, giving the buyer's possible claim",
-            text: "You might have said that the buyer can tell the seller: You surely knew that I was taking the field for myself and wanted only protection. I do not throw money away for nothing, but paid on the understanding that another deed would be written.",
+            text: "You might have said that the buyer can tell the seller: You surely knew that I was taking the field for myself and wanted only protection, that is, to be safe from challengers by using the other person's name. I do not throw money away for nothing, but paid on the understanding that another deed would be written.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363134,7 +363134,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rav Kahana's flax: may he take the higher price?",
-          whats: "Rav Kahana gave money for flax. The flax went up in price, and its owners sold it. He asked Rav whether he should go and take his money. Rav told him to take it if they said at the sale, \"This flax is Kahana's\", and otherwise not to take it; Rashi explains that this is because of interest. The Gemara asks whether this follows the people of the West, who say, \"Who informed the owner of the wheat that he should transfer the wheat to the owner of the money?\" It then objects that the flax went up by itself, that those who sold it robbed him, and that robbers pay according to the time of the robbery. The answer is that this was a purchase on trust and Rav Kahana had not pulled the flax. Rav follows his own view that one may make a trust with produce but not with money. Rashi explains that a buyer may pay in advance and receive produce, but may not be given its present value in money.",
+          whats: "Rav Kahana gave money for flax. The flax went up in price, and its owners sold it. He asked Rav whether he should go and take his money. Rav told him to take it if they said at the sale, \"This flax is Kahana's\", and otherwise not to take it; Rashi explains that this is because of interest. The Gemara asks whether this follows the people of the West, who say, \"Who informed the owner of the wheat that he should transfer the wheat to the owner of the money?\" On that view Rav Kahana did not acquire the buyers' money, since they did not know of him. It then objects that the flax went up by itself, that those who sold it robbed him, and that robbers pay according to the time of the robbery. The answer is that this was a purchase on trust and Rav Kahana had not pulled the flax, so it was not yet his. Rav follows his own view that one may make a trust with produce but not with money. Rashi explains that a buyer may pay in advance and receive produce, but may not be given its present value in money.",
           hint: "If the flax you paid for rises in price and is sold by its owners, is the higher price yours to take?"
         },
         learning: {
@@ -363233,7 +363233,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Like the people of the West?",
             speaker: "Gemara",
-            text: "Like whom is this? Like the people of the West, who say: Who informed the owner of the wheat that he should transfer the wheat to the owner of the money? Rashi explains the comparison: who informed the buyers of the flax that they should transfer their money to Rav Kahana?",
+            text: "Like whom is this? Like the people of the West, who say: Who informed the owner of the wheat that he should transfer the wheat to the owner of the money? Rashi explains the comparison: who informed the buyers of the flax that they should transfer their money to Rav Kahana? Therefore he did not acquire the money, and that would be why he may not take it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363254,7 +363254,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "He did not give four to take eight",
             speaker: "Gemara",
-            text: "Did Rav Kahana give four and take eight? The flax went up by itself.",
+            text: "Did Rav Kahana give four and take eight? The flax went up by itself. This attacks the reason just suggested. Rashi explains: what does it matter whether the buyers transferred their money to him? He was not going to take interest. It was his own flax that he was taking.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363275,7 +363275,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "They robbed him",
             speaker: "Gemara, quoting a mishnah",
-            text: "They robbed him of it, and we learned in a mishnah: all robbers pay according to the time of the robbery. Rashi explains that at the time of the robbery the price had already gone up.",
+            text: "Those who sold the flax robbed Rav Kahana of it, and we learned in a mishnah: all robbers pay according to the time of the robbery. Rashi explains that at the time of the robbery the price had already gone up.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363296,7 +363296,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "It was a purchase on trust",
             speaker: "Gemara",
-            text: "They say: there it was a matter of trust, and Rav Kahana had not pulled the flax. Rashi explains that he gave them money on trust when they had no flax, and they agreed to supply it at the low price.",
+            text: "They say: there it was a matter of trust, and Rav Kahana had not pulled the flax, that is, drawn it to himself to acquire it. So the flax was not yet his, and selling it was not robbing him. Rashi explains that he gave them money on trust when they had no flax, and they agreed to supply it at the low price.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363375,7 +363375,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does the Gemara answer the claim that the sellers robbed Rav Kahana of his flax?",
-            answer: "It was a purchase on trust, and Rav Kahana had not pulled the flax. Rav holds that one may not make a trust with money.",
+            answer: "It was a purchase on trust, and Rav Kahana had not pulled the flax, so it was not yet his. Rav holds that one may not make a trust with money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363478,7 +363478,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "As far as Media",
             speaker: "Mishnah",
-            text: "He must take it after him as far as Media. Rashi explains that he has no atonement until he returns it to the person he robbed.",
+            text: "The robber must take it after the owner as far as Media. Rashi explains that he has no atonement until he returns it to the person he robbed. He learns this from the words \"to the one whose it is\" (Leviticus 5), which are written about one who swore falsely.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363493,7 +363493,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "To whom he may give it",
             speaker: "Mishnah",
-            text: "He may not give it to the owner's son or to his agent, but he may give it to an agent of the court.",
+            text: "He may not give it to the owner's son or to his agent, but he may give it to an agent of the court. Rashi explains why not to the son: if it is taken from the son by force, the robber must still pay, for it is not a return until it reaches the owner's hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363514,7 +363514,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "If the owner died",
             speaker: "Mishnah",
-            text: "If he died, the robber returns it to his heirs.",
+            text: "If the owner died, the robber returns it to his heirs.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363529,7 +363529,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "When he need not go",
             speaker: "Mishnah",
-            text: "He gave the principal and not the fifth, or the owner forgave him the principal and not the fifth, or forgave him both except for less than a perutah's worth of the principal: he does not have to go after him.",
+            text: "The robber gave the principal and not the fifth (the addition that Rashi says he owes once he swore and admitted), or the owner forgave him the principal and not the fifth, or forgave him both except for less than a perutah's worth of the principal: he does not have to go after him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363556,7 +363556,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "When he must go",
             speaker: "Mishnah",
-            text: "He gave the fifth and not the principal, or the owner forgave him the fifth and not the principal, or forgave him both except for a perutah's worth of the principal: he must go after him.",
+            text: "The robber gave the fifth and not the principal, or the owner forgave him the fifth and not the principal, or forgave him both except for a perutah's worth of the principal: he must go after him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -363583,7 +363583,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "An oath about the fifth",
             speaker: "Mishnah",
-            text: "He gave him the principal and swore to him about the fifth. Rashi explains that this is a second oath, that he had given the fifth, and that he then admitted. The ruling is cut off at the end of the amud.",
+            text: "The robber gave the owner the principal and swore to him about the fifth. Rashi explains that this is a second oath, that he had given the fifth, and that he then admitted. The ruling is cut off at the end of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
