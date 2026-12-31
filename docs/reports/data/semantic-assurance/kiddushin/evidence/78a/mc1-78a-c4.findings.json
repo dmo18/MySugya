@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-78a-c4",
+ "daf": "78a",
+ "pageReading": "Lines 1-2 end Rav Ashi (from 77b): first relations make her zonah, again makes her chalalah. 2-6 Rav Yehuda: High Priest with widow lashed twice (lo yikach, lo yechalel); not also for offspring since he did not complete. 6-14 Rava objects from a mishna (two names); answered, chalutzah rabbinic, verse a support. 14-25 Abaye and Rava on betrothal without relations, and concessions. 25-37 Rabbi Yehuda baraita on convert's daughter, derivation from chalal, High Priest, then first Egyptian. 37-44 Rabbi Eliezer ben Yaakov, baraita of Rabbi Shimon ben Yochai, the Rabbis, one verse read four ways. 44-45 Rav Nachman to Rava, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava says that a High Priest with a widow is lashed twice",
+   "problem": "Rav Yehuda and Rava are swapped: Rav Yehuda states the two sets of lashes (lines 2-4) and Rava raises the objection (line 6, מתיב רבא). The page summary and the English shown say the opposite of this topic.",
+   "fix": "Rav Yehuda states the ruling and Rava objects to it; swap the names throughout the topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content from outside the topic's lines",
+   "quote": "both concede that a man who has relations with his divorced wife without betrothing her is not lashed",
+   "problem": "The sentence on Abaye and Rava (lines 14-24) is in topic 2 (lines 2-14), which does not discuss it.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "במחזיר גרושתו שאם בעל ולא קידש שאינו לוקה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "Rav Ashi's view is the halacha.",
+   "problem": "Neither the lines of this topic nor Rashi state that the halacha follows this view.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חזר ובא עליה עשאה חללה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "with one of the women permitted to him in this passage",
+   "problem": "Rashi says one of the unfit (forbidden) women of the passage, not a permitted one.",
+   "fix": "with one of the women forbidden to him in this passage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מן הפסולות האמורות בענין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah then brings Rabbi Shimon ben Yochai",
+   "problem": "Rabbi Shimon ben Yochai's teaching is a baraita (תניא), not a Mishnah.",
+   "fix": "A baraita then brings Rabbi Shimon ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "תניא רבי שמעון בן יוחי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "problem": "The statement that all of them expounded one verse is the Gemara's own, not Rabbi Yosei's.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וכולן מקרא אחד דרשו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he permits even the daughter of three converts",
+   "problem": "Rashi speaks of the daughter of a male convert who married a female convert, two converts.",
+   "fix": "he permits even the daughter of two converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "גר שנשא גיורת בתו כשרה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "is permitted to him as a zonah",
+   "problem": "אסורה לו means she is forbidden to him.",
+   "fix": "is forbidden to him as a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אסורה לו משום זונה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English does not translate its line",
+   "quote": "until he has relations, because the Torah openly made",
+   "problem": "The English of entries 26 and 38 is swapped: 26 means one of the unfit women stated in this passage, and 38 means until he has relations, because the Torah openly made.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מן הפסולות האמורות בענין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negation",
+   "quote": "for betrothal alone he is lashed",
+   "problem": "Rashi says that for betrothal alone he is not lashed (לא לקי).",
+   "fix": "because for betrothal alone he is not lashed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דאקידושין לחודייהו לא לקי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-078a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss narrower than Rashi",
+   "quote": "disqualify</b> the daughter of a priest from marrying a priest",
+   "problem": "Rashi (entry 62) says they disqualify a woman from the priesthood by relations, any such woman, not only a priest's daughter.",
+   "fix": "disqualify a woman from the priesthood through their act of intercourse",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-078a-l36",
+    "quote": "פּוֹסְלִים בְּבִיאָתָם"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "Missing detail (premise not stated on the page)",
+   "quote": "And wasn't Pinchas with them?",
+   "problem": "The topic never says why Pinchas matters: he was a priest, so the girls could be permitted to him. The page's Hebrew and Rashi do not spell this out.",
+   "fix": "Add that Pinchas was a priest.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 792,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Outside sources and verse texts were not consulted beyond memory; Makkot 13a reference not verified."
+ ]
+}

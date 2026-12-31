@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-78a-c3",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of a statement: he makes her a zonah, not a chalalah; a further act makes her a chalalah. 2-14: Rav Yehuda, High Priest with a widow is lashed twice (take, profane); why not for offspring: act not completed. Rava objects from 'two names'; answer, two for each; the end of the source, one only for divorcee and chalutzah; chalutzah is rabbinic and the verse a support. 14-25: Abaye lashes for betrothal and for relations separately, Rava only with relations; Abaye concedes on remarrying a divorcee, Rava on High Priest and widow without betrothal, both on remarriage without betrothal. 25-37: Rabbi Yehuda, convert's daughter like a chalal's daughter; a fortiori, objections, shared side of chalal and High Priest, then chalal and first Egyptian; they disqualify by relations, and so does a convert for Rabbi Yehuda. 37-45: Rabbi Eliezer ben Yaakov; Rabbi Shimon ben Yochai on a convert under three, Pinchas; Rabbis: slaves and maidservants; four readings of Ezekiel 44:22; Rav Nachman begins to speak to Rava, cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חזר ובא עליה עשאה חללה"
+   },
+   "problem": "No line of the topic rules that the halacha follows Rav Ashi; the page only gives the end of the statement. An invented ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that a High Priest with a widow is lashed twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The ruling of two sets of lashes is Rav Yehuda's, not Rava's. The names are swapped through the topic, against the summary, topic 3's related link and the shown English.",
+   "fix": "Rav Yehuda says that a High Priest with a widow is lashed twice; name Rav Yehuda in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda objects from a source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מתיב רבא אלמנה וגרושה"
+   },
+   "problem": "The objector is Rava, who objects to Rav Yehuda. The write-up makes Rav Yehuda the objector.",
+   "fix": "Rava objects from a source; speaker Rava."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the case is relations after betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "ובביאה שלאחר קידושין הוא דקאמר לוקה שתים"
+   },
+   "problem": "Only Rashi says that the case is relations after betrothal and that the first set is for the betrothal. The Gemara does not say it.",
+   "fix": "Rashi explains that the case is relations after betrothal"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava reads the three phrases together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לא יקח ולא יחלל מה טעם לא יקח משום לא יחלל"
+   },
+   "problem": "Rava joins two phrases, not three: he shall not take and he shall not profane.",
+   "fix": "Rava reads the two phrases together"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "one of the women permitted to him in this passage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אחת מן הפסולות האמורות בענין"
+   },
+   "problem": "Rashi says one of the unfit women listed in the passage, those forbidden to him. The text says the opposite.",
+   "fix": "one of the women unfit for him in this passage"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Here two cases, the chalal and the first-generation Egyptian, are combined, and the convert is compared to what they share",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וכולן מקרא אחד דרשו"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 34 to 36). Nothing in lines 37 to 45 combines the chalal and the Egyptian; here the views are drawn from a verse.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, explaining the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "רבי יהודה סבר עד דאית כל זרע מישראל"
+   },
+   "problem": "The reading that all the seed must be from Israel is Rabbi Yehuda's, not the Rabbis'. The step's own text says only \"He holds\".",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation, P7",
+   "quote": "He does make her a chalalah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "חללה לא משוי לה"
+   },
+   "problem": "The Hebrew says he does not make her a chalalah. The negative was lost.",
+   "fix": "He does not make her a chalalah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "So too I will bring a convert, who is not in the majority of the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ודאי שני שמות דקתני גרושה"
+   },
+   "problem": "This English translates Rashi 60, on the convert and the Egyptian. Rashi 19 is about the two names, divorcee and widow.",
+   "fix": "this\" etc. - certainly the \"two names\" that it teaches means divorcee"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "certainly the \"two names\" that it teaches means divorcee",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אף אני אביא גר שאינו ברוב קהל"
+   },
+   "problem": "This English translates Rashi 19. Rashi 60 is about the convert from an unfit drop and the first-generation Egyptian.",
+   "fix": "\"So too I will bring a convert, who is not in the majority of the congregation\" - for he comes from an unfit drop: \"A first Egyptian\" - who married a first[-generation] Egyptian woman, so that neither his formation was through a sin nor are his relations"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "whose relations are forbidden?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בגר שנשא ישראלית שביאתו בהיתר"
+   },
+   "problem": "Rashi says the convert's relations are permitted; that is the whole contrast with the High Priest.",
+   "fix": "whose relations are permitted?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16 places the text only",
+   "quote": "The amud opens at the end of a statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "זונה משוי לה חללה לא משוי לה"
+   },
+   "problem": "A field other than background refers to a statement begun on the previous amud. It only places the text.",
+   "fix": "Open with the case itself.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].text",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, lower level chosen",
+   "quote": "A chalal will prove it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שזה יצירתו בעבירה וזה אינו ראוי לבא בקהל"
+   },
+   "problem": "The step does not say why the chalal answers the Egyptian's special feature: only the Egyptian is unfit to enter the congregation, while the chalal's feature is his formation through sin, and his daughter is still unfit.",
+   "fix": "A chalal will prove it: being unfit to enter the congregation is not his feature, and still his daughter is unfit.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 666,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Passages cited from other tractates and pages (Makkot 13a, Yevamot 53b, 74b, 77a) could not be opened; verse references were checked from memory only."
+ ]
+}
