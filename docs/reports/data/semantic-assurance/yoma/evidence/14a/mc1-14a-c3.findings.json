@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-14a-c3",
+ "daf": "14a",
+ "pageReading": "Lines 1-10: Rava's reading of R. Yehuda's 'all day': the onen High Priest does not serve all day, a decree lest he eat; Rav Adda bar Ahava objects from R. Yehuda's second-wife ruling (he serves, no decree); Rava: on Yom Kippur no one eats, here everyone eats. 10-12: does aninut apply, she is divorced? It does not, but he is troubled (Rashi: sacred food needs joy). 12-17 Mishnah: seven days he does blood, incense, lamps, head and leg; other days if he wishes, as he offers and takes first. 17-20: Rav Chisda: not R. Akiva, who holds sprinkling makes a pure person impure. 20-28: baraita, R. Akiva against the Sages (only things that receive impurity), shown by the mishnah of the animal and the person. 28-36: R. Akiva's reason from the extra 'on the impure', the Sages' kal vachomer, Solomon's verse read both ways. 36-41: 'he who sprinkles' is not one who touches but one who carries, and the measure for sprinkling is needed. 41-47: also for the view that sprinkling needs no measure, a vessel needs one; the mishnah on it is cut off at 'enough to dip', with the catchword at 47.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "To say that he does serve the whole day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שאינו עובד כל היום"
+   },
+   "problem": "The Hebrew says he does NOT serve the whole day.",
+   "fix": "'To say that he does not serve the whole day' - until night; but at night, if he comes to burn"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "regarding things that do not receive impurity, there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "טהור ועל הטהור טמא"
+   },
+   "problem": "This is the English of Rashi line 39, not of this line, which says 'pure, and upon the pure - impure. If he sprinkled'.",
+   "fix": "is pure, and upon the pure - impure. If he sprinkled"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "is pure, and upon the pure - impure. If he sprinkled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "בדברים שאין מקבלים טומאה אין"
+   },
+   "problem": "This is the English of Rashi line 32; the line here says that for things that do not receive impurity there is no sprinkling. The Sages' view is lost and R. Akiva's put in its place.",
+   "fix": "regarding things that do not receive impurity, there is"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "'to the sprinkler, impure'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "למזה טהור"
+   },
+   "problem": "The Hebrew says the sprinkler is pure.",
+   "fix": "in which labor was performed. 'to the sprinkler, pure' -"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Rav Chisda rules R. Akiva out as the mishna's author because R. Akiva holds that sprinkling makes a pure person impure; the Sages disagree, holding by kal vachomer that a pure person stays pure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רב חסדא דלא כרבי עקיבא"
+   },
+   "problem": "This belongs to the third topic (lines 17 onward); topic 1 covers lines 1-12, on the mourning High Priest.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "א\"ל רב אדא בר אהבה לרבא"
+   },
+   "problem": "The objection is spoken by Rav Adda bar Ahava, as the step's own label and text say, not by the anonymous Gemara.",
+   "fix": "Rav Adda bar Ahava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "makes her bill of divorce retroactively invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ומשוי ליה לגיטא"
+   },
+   "problem": "Rashi says he makes it a valid divorce retroactively; that is why she counts as divorced. 'Invalid' reverses it and contradicts the topic's display text.",
+   "fix": "makes her bill of divorce retroactively valid"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לומר שאינו עובד כל היום"
+   },
+   "problem": "No line of the topic rules like R. Yehuda; the Gemara only explains his words. The ruling is invented.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the blood of the daily offerings, so that he becomes accustomed and prepared for the Yom Kippur service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "של תמידין כדי שיהא רגיל"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's.",
+   "fix": "Rashi: the blood of the daily offerings, so that he becomes accustomed and prepared for the Yom Kippur service"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ושאר כל הימים אם רצה להקריב מקריב"
+   },
+   "problem": "The mishna gives two rules, one for the seven days and one for all other days, and the sentence itself lists only two.",
+   "fix": "two different rules"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "During the seven days the High Priest performs the blood, the incense, the lamps and the head and leg himself (Rashi, on the blood: to become accustomed to the Yom Kippur service); on other days he offers when he wishes, by his right to offer and take a portion first.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שבעת הימים הוא זורק את הדם"
+   },
+   "problem": "This is the second topic's takeaway (mishna, lines 12-17), attached to the topic of lines 17-47, which does not say it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-014a-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss beyond the Hebrew and Rashi",
+   "quote": "it is appropriate to prohibit his performance of the service on that day",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-014a-l10",
+    "quote": "אִטְּרוֹדֵי מִי לָא מִיטְּרִיד"
+   },
+   "problem": "The Hebrew only says he is troubled. Rashi (11-13) ties this to eating sacred food, which needs joy and greatness, not to a ban on service; and in the divorced-wife case, Yom Kippur, line 5 says he does perform the service.",
+   "fix": "Therefore he is not fit to eat sacred food, which must be eaten with joy, and the concern lest he eat is relevant.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 Rashi's detail not credited",
+   "quote": "taking a choice portion of the sacred food",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מנה יפה"
+   },
+   "problem": "The mishna says only that he takes a portion first; 'choice portion' is Rashi's explanation and is not marked as his here.",
+   "fix": "taking a portion of the sacred food first (Rashi: the choice portion he picks)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 264,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's references to Zevachim and Chullin, and the wording of the quoted mishnayot, against their sources (outside the packet)"
+ ]
+}
