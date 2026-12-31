@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "58a",
- "candidateFingerprint": "88c1aad989fe7ef98fa6b7b86ba4db25da5c06ffae74146cbd6d1301aa98c4cd",
+ "candidateFingerprint": "4aca559f96f141687105d98139648126541d3384104ac463693820833f866bf0",
  "topics": [
   {
    "sugyaId": "yoma-058a-s01",
@@ -14,89 +14,89 @@
     "continuesFromPreviousAmud": true,
     "previousAmud": "57b",
     "startVilnaLine": 27,
-    "endVilnaLine": 35,
-    "justification": "58a line 1 opens with Rabbi Yonatan's reply inside the baraita begun at the foot of 57b, so the background items quote 57b lines 27 to 35."
+    "endVilnaLine": 36,
+    "justification": "Line 1 opens with Rabbi Yonatan's half of a baraita begun on 57b lines 34-36; only background items rest on those lines."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every authored field against lines; no leftover earlier error seen."
+     "note": "Four steps and fields read against lines 1-10; no wrong leftover."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked speaker names (Rabbi Yonatan, Rabbi Yoshiya, Rami bar Chama, Rav Chisda, school of Rabbi Yishmael) against the Hebrew."
+     "note": "Yonatan, Yoshiya and the anonymous remark checked at lines 1-3 and 10."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared labels, texts, whats and quiz answers for who says what; they agree."
+     "note": "Speakers agree in every field."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared glossary, anchors, takeaways and visuals with the resolution fields."
+     "note": "Resolution and takeaway keep both readings of once."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway fields against open versus resolved versions on these lines."
+     "note": "No decision between the views is claimed."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared fields with the 58b opening lines; nothing from 58b appears."
+     "note": "Nothing from 58b appears."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each claim against the Vilna lines, Rashi or background quotes."
+     "note": "57b matter is confined to the two background items."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read each quiz question and answer against its cited lines."
+     "note": "Two quiz pairs checked at lines 4-10."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits an undecided or analytical discussion."
+     "note": "No bottom line field here."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Compared the page summary and topic whats with the current steps."
+     "note": "Page summary's first part matches lines 1-10."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields against the lines."
+     "note": "Aha, move, tension and blocker checked."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read both misconceptions and corrections against the lines."
+     "note": "Two corrections checked at lines 5-10."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Checked the related-topic reason (or its absence) against the neighbouring topic."
+     "note": "No related-topic entry."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read visual item prose against the Gemara and Rashi."
+     "note": "Two contrast items match the two readings."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked step and quiz line links against the words on those lines."
+     "note": "Step ids sit on lines 1, 2, 6 and 10."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Checked every source link line lies in the topic's line range."
+     "note": "Gemara quotes stay within lines 1-10."
     }
    ],
    "entries": [
@@ -106,18 +106,18 @@
      "value": "Once; Rabbi Yonatan reads it as once and not twice from each blood, and the other baraita learns from it that the two bloods are mixed.",
      "claims": [
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once not twice from each",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "לומר לך אחת ולא שתים מדם הפר אחת"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "goat too",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -128,25 +128,14 @@
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed from once",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         7
-        ],
-        "quote": "שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "לומר אחת"
        }
       }
      ],
@@ -159,14 +148,14 @@
      "value": "אַחַת",
      "claims": [
       {
-       "claim": "the word objected from is 'once'",
+       "claim": "once",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "והלא כבר נאמר אחת"
+        "quote": "אחת אמר לו"
        }
       }
      ],
@@ -179,14 +168,14 @@
      "value": "achat",
      "claims": [
       {
-       "claim": "the word objected from is 'once'",
+       "claim": "achat",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
-         3
+         4,
+         4
         ],
-        "quote": "והלא כבר נאמר אחת"
+        "quote": "למה נאמר אחת"
        }
       }
      ],
@@ -199,7 +188,7 @@
      "value": "Basin; the vessel in which the blood is received.",
      "claims": [
       {
-       "claim": "the basin receives the blood",
+       "claim": "blood received in it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -210,14 +199,14 @@
        }
       },
       {
-       "claim": "the object of receiving is the blood",
+       "claim": "the blood",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "את הדם מהו"
+        "quote": "את הדם"
        }
       }
      ],
@@ -230,14 +219,14 @@
      "value": "מִזְרָק",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "הניח מזרק בתוך מזרק"
        }
       }
      ],
@@ -250,14 +239,14 @@
      "value": "mizrak",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "mizrak",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         12
+         15,
+         15
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מזרק מלא"
        }
       }
      ],
@@ -270,7 +259,7 @@
      "value": "Interposes; asked about a basin inside a basin and about bast inside a basin.",
      "claims": [
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -281,7 +270,7 @@
        }
       },
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -289,17 +278,6 @@
          25
         ],
         "quote": "הניח סיב בתוך המזרק"
-       }
-      },
-      {
-       "claim": "whether a kind interposes before what is not its kind",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
        }
       }
      ],
@@ -312,14 +290,14 @@
      "value": "חוֹצֵץ",
      "claims": [
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "interposes",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "חוצץ או אינו חוצץ"
        }
       }
      ],
@@ -332,14 +310,14 @@
      "value": "chotzetz",
      "claims": [
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "chotzetz",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         13
+         26,
+         26
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "חוצץ או אינו"
        }
       }
      ],
@@ -352,18 +330,18 @@
      "value": "A kind with its own kind; Rashi: a basin in a basin.",
      "claims": [
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "question",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו חוצץ"
        }
       },
       {
-       "claim": "Rashi: the case is a basin in a basin",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -383,14 +361,14 @@
      "value": "מִין בְּמִינוֹ",
      "claims": [
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "kind with kind",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו"
        }
       }
      ],
@@ -403,14 +381,14 @@
      "value": "min bemino",
      "claims": [
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "min bemino",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו חוצץ"
        }
       }
      ],
@@ -423,18 +401,7 @@
      "value": "A kind with what is not its kind; here bast in a basin.",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
-       }
-      },
-      {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast in basin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -442,6 +409,17 @@
          25
         ],
         "quote": "הניח סיב בתוך המזרק"
+       }
+      },
+      {
+       "claim": "other kind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בשאינו מינו"
        }
       }
      ],
@@ -454,14 +432,14 @@
      "value": "מִין בְּשֶׁאֵינוֹ מִינוֹ",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "not its kind",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מין בשאינו מינו"
        }
       }
      ],
@@ -474,14 +452,14 @@
      "value": "min beshe'eino mino",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "min beshe'eino mino",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מהו מין בשאינו מינו"
        }
       }
      ],
@@ -494,18 +472,7 @@
      "value": "A manner of service; in the second version, the question about a basin inside a basin.",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         21
-        ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
-       }
-      },
-      {
-       "claim": "some report a different question",
+       "claim": "second version question",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -513,6 +480,17 @@
          20
         ],
         "quote": "איכא דאמרי הכי בעי"
+       }
+      },
+      {
+       "claim": "manner or not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דרך שירות בכך או אין דרך שירות"
        }
       }
      ],
@@ -525,14 +503,14 @@
      "value": "דֶּרֶךְ שֵׁירוּת",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner of service",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       }
      ],
@@ -545,14 +523,14 @@
      "value": "derech sherut",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
+       "claim": "derech sherut",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות"
        }
       }
      ],
@@ -565,18 +543,18 @@
      "value": "Bast; Rashi: the soft fiber that grows around the palm tree.",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "fiber around palm",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         25,
-         25
+         18,
+         18
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "סיב. הגדל סביב"
        }
       },
       {
-       "claim": "Rashi: bast grows around the palm and wraps it",
+       "claim": "palm",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -587,14 +565,14 @@
        }
       },
       {
-       "claim": "Rashi: it is soft and absorbs the blood",
+       "claim": "soft",
        "hebrew": {
         "src": "r",
         "lines": [
          20,
          20
         ],
-        "quote": "רך וסופג את הדם"
+        "quote": "והוא רך וסופג את הדם"
        }
       }
      ],
@@ -607,14 +585,14 @@
      "value": "סִיב",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "הניח סיב"
        }
       }
      ],
@@ -627,14 +605,14 @@
      "value": "siv",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "siv",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "סיב בתוך המזרק"
        }
       }
      ],
@@ -644,10 +622,10 @@
     {
      "path": "dafLevel.glossary[7].en",
      "class": "SEMANTIC",
-     "value": "A handful; some say that bast makes it invalid, though with blood it is valid.",
+     "value": "The handful taken from a meal-offering; some say that bast makes it invalid, though with blood it is valid.",
      "claims": [
       {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "blood valid, handful invalid",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -658,14 +636,14 @@
        }
       },
       {
-       "claim": "Rashi: the handful is invalid since bast interposes",
+       "claim": "sanctify handful",
        "hebrew": {
         "src": "r",
         "lines": [
-         43,
-         43
+         42,
+         42
         ],
-        "quote": "קבלה בדם פסול דחייץ"
+        "quote": "שהקומץ טעון להתקדש"
        }
       }
      ],
@@ -678,14 +656,14 @@
      "value": "קוֹמֶץ",
      "claims": [
       {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "handful",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "בקומץ פסול"
        }
       }
      ],
@@ -698,14 +676,14 @@
      "value": "kometz",
      "claims": [
       {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "kometz",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "בקומץ"
        }
       }
      ],
@@ -715,10 +693,10 @@
     {
      "path": "dafLevel.summary",
      "class": "SEMANTIC",
-     "value": "Rabbi Yonatan says: from this one by itself and from that one by itself, the bull's blood and the goat's blood each alone. Rabbi Yoshiya objects that 'once' is already stated. Rabbi Yonatan answers with 'of the blood of the bull and of the blood of the goat', and reads 'once' as once and not twice from the bull's blood, once and not twice from the goat's blood. Another baraita teaches that the two are mixed with one another, from the word 'once', and the Gemara notes that this unattributed teaching follows Rabbi Yoshiya. Then, on the words 'he put the full into the empty', Rami bar Chama asks Rav Chisda: if one set a basin inside a basin and received the blood in it, does a kind interpose before its own kind? A proof from those words and a proof from one who stands on his fellow's foot are both turned aside. Some say he asked something else, whether this is a manner of service, and the school of Rabbi Yishmael's teaching is brought: two vessels and one service. Last, Rami bar Chama asks about bast set inside the basin, a kind with what is not its kind. The proof from a sponge is turned aside because water is thin. Some say he was answered this way: with blood it is valid, with a handful it is invalid.",
+     "value": "Rabbi Yonatan says: from the bull's blood by itself and from the goat's blood by itself. Rabbi Yoshiya objects that 'once' is already stated. Rabbi Yonatan answers with 'of the blood of the bull and of the blood of the goat', and reads 'once' as once and not twice from the bull's blood, once and not twice from the goat's blood. Another baraita teaches that the two are mixed with one another, from the word 'once', and the Gemara notes that this unattributed teaching follows Rabbi Yoshiya. Then, on the words 'he put the full into the empty', Rami bar Chama asks Rav Chisda: if one set a basin inside a basin and received the blood in it, does a kind interpose before its own kind? A proof from those words and a proof from one who stands on his fellow's foot are both turned aside. Some say he asked something else, whether this is a manner of service, and the school of Rabbi Yishmael's teaching is brought: two vessels and one service. Last, Rami bar Chama asks about bast set inside the basin, a kind with what is not its kind. The proof from a sponge is turned aside because water is thin. Some say he was answered this way: with blood it is valid, with a handful it is invalid.",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "Yonatan each alone",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -729,18 +707,7 @@
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
-       }
-      },
-      {
-       "claim": "Rabbi Yoshiya objects that 'once' is already stated",
+       "claim": "Yoshiya once",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -751,18 +718,18 @@
        }
       },
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
+       "claim": "Yonatan from both",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "אמר לו רבי יונתן והלא כבר נאמר מדם"
+        "quote": "כבר נאמר מדם"
        }
       },
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once not twice",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -773,7 +740,7 @@
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -784,18 +751,7 @@
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "תלמוד לומר אחת"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "follows Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -806,62 +762,51 @@
        }
       },
       {
-       "claim": "Rami bar Chama asks Rav Chisda",
+       "claim": "full into empty",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          11
         ],
-        "quote": "בעא מיניה רמי בר חמא"
+        "quote": "המלא בריקן"
        }
       },
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "הניח מזרק בתוך מזרק"
        }
       },
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "kind before kind",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו חוצץ"
        }
       },
       {
-       "claim": "reading: a full basin set inside an empty one",
+       "claim": "proofs turned",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
-         15
+         17,
+         17
         ],
-        "quote": "הושיב מזרק מלא לתוך מזרק ריקן"
+        "quote": "רישא עירה דם הפר"
        }
       },
       {
-       "claim": "rejected: he poured the full basin into an empty one",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "עירה מזרק מלא לתוך מזרק ריקן"
-       }
-      },
-      {
-       "claim": "a foot is different",
+       "claim": "foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -872,84 +817,40 @@
        }
       },
       {
-       "claim": "some report a different question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         20
-        ],
-        "quote": "איכא דאמרי הכי בעי"
-       }
-      },
-      {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "two vessels",
        "hebrew": {
         "src": "g",
         "lines": [
-         24,
+         23,
          24
         ],
-        "quote": "כלים ושירות אחת"
+        "quote": "שני כלים"
        }
       },
       {
-       "claim": "Rami bar Chama asks Rav Chisda a further question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "בעא מיניה רמי בר חמא"
-       }
-      },
-      {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "הניח סיב"
        }
       },
       {
-       "claim": "whether a kind interposes before what is not its kind",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
-       }
-      },
-      {
-       "claim": "answer: we learned he pours off until the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "תנינא זולף והולך עד"
-       }
-      },
-      {
-       "claim": "water is different since it is thin",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -960,7 +861,7 @@
        }
       },
       {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "some say answered",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -980,36 +881,25 @@
      "value": "Rabbi Yonatan: each by itself; Rabbi Yoshiya objects from 'once'",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "each alone",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "מזה בפני עצמו ומזה בפני"
        }
       },
       {
-       "claim": "Rabbi Yoshiya objects that 'once' is already stated",
+       "claim": "once",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
-         2
-        ],
-        "quote": "אמר לו רבי יאשיה והלא כבר נאמר"
-       }
-      },
-      {
-       "claim": "the word objected from is 'once'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "והלא כבר נאמר אחת"
+        "quote": "אחת אמר לו"
        }
       }
      ],
@@ -1019,21 +909,21 @@
     {
      "path": "argumentFlow[yoma-058a-l01].text",
      "class": "SEMANTIC",
-     "value": "Rabbi Yonatan says: from this one by itself and from that one by itself (מזה בפני עצמו ומזה בפני עצמו). Rabbi Yoshiya said to him: but is not 'once' (אחת) already stated?",
+     "value": "Rabbi Yonatan says: from the bull's blood by itself and from the goat's blood by itself (מזה בפני עצמו ומזה בפני עצמו). Rabbi Yoshiya, who holds that the two are mixed, said to him: but is not 'once' (אחת) already stated? The other baraita on this page learns from this word that the bloods are mixed.",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "Yonatan",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "רבי יונתן אומר מזה בפני עצמו ומזה בפני"
        }
       },
       {
-       "claim": "Rabbi Yoshiya objects that 'once' is already stated",
+       "claim": "Yoshiya asks",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1044,14 +934,36 @@
        }
       },
       {
-       "claim": "the word objected from is 'once'",
+       "claim": "once",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "והלא כבר נאמר אחת"
+        "quote": "אחת אמר לו"
+       }
+      },
+      {
+       "claim": "other baraita mixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיהיו מעורבין זה בזה"
+       }
+      },
+      {
+       "claim": "from once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לומר אחת"
        }
       }
      ],
@@ -1064,7 +976,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The lines set out two named sages taking opposing positions, so dispute fits."
+     "note": "Two tannaim take opposite positions and one challenges the other, a dispute."
     },
     {
      "path": "argumentFlow[yoma-058a-l02].label",
@@ -1072,36 +984,14 @@
      "value": "Rabbi Yonatan: 'once' means once from each",
      "claims": [
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "אמר לו רבי יונתן והלא כבר נאמר מדם"
-       }
-      },
-      {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once from each",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
-       }
-      },
-      {
-       "claim": "once and not twice from the goat's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
+        "quote": "אחת ולא שתים"
        }
       }
      ],
@@ -1111,10 +1001,10 @@
     {
      "path": "argumentFlow[yoma-058a-l02].text",
      "class": "SEMANTIC",
-     "value": "Rabbi Yonatan said to him: but is not 'of the blood of the bull and of the blood of the goat' already stated? If so, why is 'once' said? To tell you: once and not twice from the bull's blood, once and not twice from the goat's blood.",
+     "value": "Rabbi Yonatan answered Rabbi Yoshiya: but is not 'of the blood of the bull and of the blood of the goat' already stated? If so, why is 'once' said? To tell you: once and not twice from the bull's blood, once and not twice from the goat's blood.",
      "claims": [
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
+       "claim": "Yonatan replies",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1125,29 +1015,29 @@
        }
       },
       {
-       "claim": "he asks why 'once' is said",
+       "claim": "both bloods",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "אם כן למה נאמר אחת"
+        "quote": "הפר ומדם השעיר אם כן למה נאמר אחת"
        }
       },
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "not twice bull",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "לומר לך אחת ולא שתים מדם הפר אחת"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "not twice goat",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1167,7 +1057,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Yonatan replies to the objection from 'once', so answer fits."
+     "note": "Rabbi Yonatan meets the objection about once, an answer."
     },
     {
      "path": "argumentFlow[yoma-058a-l06].label",
@@ -1175,36 +1065,36 @@
      "value": "Another baraita: they are mixed, from 'once'",
      "claims": [
       {
-       "claim": "another baraita cites 'take of the blood of the bull'",
+       "claim": "another baraita",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "תניא אידך ולקח מדם"
+        "quote": "תניא אידך"
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "שיהיו מעורבין"
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
+       "claim": "once",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "לומר אחת"
        }
       }
      ],
@@ -1214,71 +1104,55 @@
     {
      "path": "argumentFlow[yoma-058a-l06].text",
      "class": "SEMANTIC",
-     "value": "It is taught in another baraita: 'And he shall take of the blood of the bull and of the blood of the goat', that they should be mixed with one another. You say mixed with one another; or is it only from this one by itself and from that one by itself? The verse says 'once'.",
+     "value": "It is taught in another baraita: 'And he shall take of the blood of the bull and of the blood of the goat', that they should be mixed with one another. You say mixed with one another; or is it only from the bull's blood by itself and from the goat's blood by itself? The verse says 'once'.",
      "claims": [
       {
-       "claim": "another baraita cites 'take of the blood of the bull'",
+       "claim": "take from bloods",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "תניא אידך ולקח מדם"
+        "quote": "ולקח מדם"
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "הפר ומדם השעיר שיהיו מעורבין זה בזה"
        }
       },
       {
-       "claim": "the baraita asks whether that is right",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "אתה אומר שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "it considers each by itself as the alternative",
+       "claim": "or each alone",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "אלא מזה בפני עצמו ומזה בפני עצמו"
+        "quote": "מזה בפני עצמו ומזה בפני עצמו תלמוד"
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
+       "claim": "verse says once",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "לומר אחת"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "",
-     "defect": "S3: the step's source links list lines 6, 7, 9 and 10 and skip line 8, where the question 'you say they are mixed' stands.",
-     "leadRuling": {
-      "severity": "S3",
-      "ruling": "Read by the lead and kept at the auditor level: the step's source links list lines 6, 7, 9 and 10 and skip line 8, where the question 'you say they are mixed' stands."
-     }
+     "note": ""
     },
     {
      "path": "argumentFlow[yoma-058a-l06].type",
@@ -1286,7 +1160,7 @@
      "value": "derivation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The baraita derives mixing from the verse's word 'once', so derivation fits."
+     "note": "The baraita derives mixing from the verse with תלמוד לומר, a derivation."
     },
     {
      "path": "argumentFlow[yoma-058a-l10a].label",
@@ -1294,7 +1168,7 @@
      "value": "The unattributed baraita follows Rabbi Yoshiya",
      "claims": [
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "follows Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1311,10 +1185,10 @@
     {
      "path": "argumentFlow[yoma-058a-l10a].text",
      "class": "SEMANTIC",
-     "value": "The Gemara's note: this unattributed teaching is like Rabbi Yoshiya (וסתמא כרבי יאשיה).",
+     "value": "The Gemara's note: this unattributed teaching is like Rabbi Yoshiya (וסתמא כרבי יאשיה), that the two bloods are mixed.",
      "claims": [
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "unattributed like Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1322,6 +1196,17 @@
          10
         ],
         "quote": "וסתמא כרבי יאשיה"
+       }
+      },
+      {
+       "claim": "mixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שיהיו מעורבין זה בזה"
        }
       }
      ],
@@ -1334,7 +1219,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The Gemara adds an explanatory note on whose view the baraita follows."
+     "note": "The Gemara remarks whose view the anonymous baraita is, an explanation."
     },
     {
      "path": "difficulty",
@@ -1342,7 +1227,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A short two-way reading of one word with a second baraita is intermediate."
+     "note": "One short two-verse dispute and a second baraita need care but little background."
     },
     {
      "path": "display.hint",
@@ -1350,18 +1235,18 @@
      "value": "If the bull's blood and the goat's blood are each used by themselves, what is the word 'once' there to teach?",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "each alone",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "מזה בפני עצמו"
        }
       },
       {
-       "claim": "he asks why 'once' is said",
+       "claim": "why once",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1381,25 +1266,25 @@
      "value": "The bull's blood and the goat's blood: each by itself, or mixed?",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "alone",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "מזה בפני עצמו"
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         7
+         8,
+         8
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "מעורבין זה בזה"
        }
       }
      ],
@@ -1409,65 +1294,43 @@
     {
      "path": "display.whats",
      "class": "SEMANTIC",
-     "value": "Rabbi Yonatan says: from this one by itself and from that one by itself. Rabbi Yoshiya objects: is not 'once' already stated? Rabbi Yonatan replies: is not 'of the blood of the bull and of the blood of the goat' already stated? If so, why is 'once' said? To tell you: once and not twice from the bull's blood, once and not twice from the goat's blood. Another baraita teaches that the two are to be mixed with one another and learns it from 'once'. The Gemara notes that this unattributed teaching follows Rabbi Yoshiya.",
+     "value": "Rabbi Yonatan says: from the bull's blood by itself and from the goat's blood by itself. Rabbi Yoshiya objects: is not 'once' already stated? Rabbi Yonatan replies: is not 'of the blood of the bull and of the blood of the goat' already stated? If so, why is 'once' said? To tell you: once and not twice from the bull's blood, once and not twice from the goat's blood. Another baraita teaches that the two are to be mixed with one another and learns it from 'once'. The Gemara notes that this unattributed teaching follows Rabbi Yoshiya.",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "Yonatan",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "רבי יונתן אומר"
        }
       },
       {
-       "claim": "Rabbi Yoshiya objects that 'once' is already stated",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "אמר לו רבי יאשיה והלא כבר נאמר"
-       }
-      },
-      {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
+       "claim": "objection",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "אמר לו רבי יונתן והלא כבר נאמר מדם"
+        "quote": "אחת אמר לו רבי יונתן והלא כבר נאמר"
        }
       },
       {
-       "claim": "he asks why 'once' is said",
+       "claim": "why once",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "אם כן למה נאמר אחת"
+        "quote": "למה נאמר אחת"
        }
       },
       {
-       "claim": "once and not twice from the bull's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "אחת ולא שתים מדם הפר"
-       }
-      },
-      {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "once not twice",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1478,40 +1341,18 @@
        }
       },
       {
-       "claim": "another baraita cites 'take of the blood of the bull'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "תניא אידך ולקח מדם"
-       }
-      },
-      {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "שיהיו מעורבין"
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "תלמוד לומר אחת"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1531,14 +1372,25 @@
      "value": "By itself; Rabbi Yonatan's view of the bull's blood and of the goat's blood.",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "Yonatan each alone",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "מזה בפני עצמו ומזה בפני"
+       }
+      },
+      {
+       "claim": "cont",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עצמו"
        }
       }
      ],
@@ -1551,14 +1403,14 @@
      "value": "בִּפְנֵי עַצְמוֹ",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "by itself",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "בפני עצמו"
        }
       }
      ],
@@ -1571,14 +1423,14 @@
      "value": "bifnei atzmo",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "bifnei atzmo",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
-         1
+         9,
+         9
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "בפני עצמו"
        }
       }
      ],
@@ -1591,7 +1443,7 @@
      "value": "Mixed; the other baraita says the two bloods are mixed with one another.",
      "claims": [
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed together",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1611,14 +1463,14 @@
      "value": "מְעוֹרָבִין",
      "claims": [
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         7
+         8,
+         8
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "מעורבין"
        }
       }
      ],
@@ -1631,14 +1483,14 @@
      "value": "me'oravin",
      "claims": [
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "me'oravin",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "מעורבין זה בזה"
        }
       }
      ],
@@ -1651,7 +1503,7 @@
      "value": "Unattributed; the Gemara says the unattributed baraita follows Rabbi Yoshiya.",
      "claims": [
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "unattributed follows Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1671,14 +1523,14 @@
      "value": "סְתָמָא",
      "claims": [
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "setama",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "וסתמא כרבי יאשיה"
+        "quote": "וסתמא כרבי"
        }
       }
      ],
@@ -1691,14 +1543,14 @@
      "value": "setama",
      "claims": [
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "setama",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "וסתמא כרבי יאשיה"
+        "quote": "וסתמא"
        }
       }
      ],
@@ -1711,7 +1563,7 @@
      "value": "The other baraita opens with the very words Rabbi Yonatan relied on, 'of the blood of the bull and of the blood of the goat', and still teaches that the two are mixed, because of 'once'.",
      "claims": [
       {
-       "claim": "another baraita cites 'take of the blood of the bull'",
+       "claim": "same words",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1722,36 +1574,25 @@
        }
       },
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
+       "claim": "Yonatan's phrase",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "אמר לו רבי יונתן והלא כבר נאמר מדם"
+        "quote": "כבר נאמר מדם"
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed by once",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         7
-        ],
-        "quote": "שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "לומר אחת"
        }
       }
      ],
@@ -1764,18 +1605,18 @@
      "value": "Rabbi Yonatan keeps both phrases: the two bloods are each used by themselves, and 'once' means once and not twice from each. The other baraita takes the same word 'once' as the reason to mix the two bloods and not to use each by itself.",
      "claims": [
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
+       "claim": "each alone",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
-         3
+         1,
+         1
         ],
-        "quote": "אמר לו רבי יונתן והלא כבר נאמר מדם"
+        "quote": "מזה בפני עצמו"
        }
       },
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once each",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1786,47 +1627,25 @@
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
-       }
-      },
-      {
-       "claim": "the baraita teaches the two are mixed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "it considers each by itself as the alternative",
+       "claim": "baraita uses once",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "אלא מזה בפני עצמו ומזה בפני עצמו"
+        "quote": "תלמוד"
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
+       "claim": "not alone",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
-         10
+         9
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "מזה בפני עצמו ומזה בפני עצמו"
        }
       }
      ],
@@ -1839,18 +1658,18 @@
      "value": "Two phrases seem to pull apart: Rabbi Yoshiya objects from 'once', and Rabbi Yonatan answers from 'of the blood of the bull and of the blood of the goat'.",
      "claims": [
       {
-       "claim": "the word objected from is 'once'",
+       "claim": "once",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         3
+         2
         ],
-        "quote": "והלא כבר נאמר אחת"
+        "quote": "אמר לו רבי יאשיה והלא כבר נאמר"
        }
       },
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
+       "claim": "both bloods",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1870,36 +1689,25 @@
      "value": "Are the blood of the bull and the blood of the goat used each by itself or mixed together, and what does 'once' teach?",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "alone or mixed",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
-         1
+         8,
+         8
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "מעורבין זה בזה או אינו"
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "he asks why 'once' is said",
+       "claim": "once",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "אם כן למה נאמר אחת"
+        "quote": "למה נאמר אחת"
        }
       }
      ],
@@ -1912,29 +1720,18 @@
      "value": "Learners may think that 'once' leaves Rabbi Yonatan without an answer. He explains it directly: once and not twice from the bull, once and not twice from the goat.",
      "claims": [
       {
-       "claim": "he asks why 'once' is said",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "אם כן למה נאמר אחת"
-       }
-      },
-      {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "explains once",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "לומר לך אחת ולא שתים מדם הפר אחת"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "goat",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1954,47 +1751,36 @@
      "value": "'Once': once from each (Rabbi Yonatan), or mixed together (the baraita that follows Rabbi Yoshiya).",
      "claims": [
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once from each",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "אחת ולא שתים"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
-       }
-      },
-      {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "מעורבין"
        }
       },
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "וסתמא כרבי יאשיה"
+        "quote": "כרבי יאשיה"
        }
       }
      ],
@@ -2007,40 +1793,18 @@
      "value": "No decision between the two views is stated on these lines. Rabbi Yonatan answers the objection from 'once', and the Gemara notes that the other baraita, which is unattributed, follows Rabbi Yoshiya.",
      "claims": [
       {
-       "claim": "Rabbi Yoshiya objects that 'once' is already stated",
+       "claim": "answers once",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
-         2
+         4,
+         4
         ],
-        "quote": "אמר לו רבי יאשיה והלא כבר נאמר"
+        "quote": "אם כן למה נאמר אחת"
        }
       },
       {
-       "claim": "Rabbi Yonatan answers from the bull and goat blood phrase",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "אמר לו רבי יונתן והלא כבר נאמר מדם"
-       }
-      },
-      {
-       "claim": "once and not twice from the bull's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "אחת ולא שתים מדם הפר"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "unattributed Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2060,29 +1824,18 @@
      "value": "The same word 'once' is read two ways: for Rabbi Yonatan, once and not twice from each blood; for the unattributed baraita, which follows Rabbi Yoshiya, that the two bloods are mixed.",
      "claims": [
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once each",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "אחת ולא שתים"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
-       }
-      },
-      {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2093,18 +1846,7 @@
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "תלמוד לומר אחת"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2124,7 +1866,7 @@
      "value": "derivation_principle",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Both readings turn on what the word 'once' teaches, which is a derivation principle."
+     "note": "The lesson is how one word is read for law, a principle of derivation."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2132,18 +1874,18 @@
      "value": "He explains it: once and not twice from the bull's blood, once and not twice from the goat's blood.",
      "claims": [
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once each",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "לומר לך אחת ולא שתים מדם הפר אחת"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "goat",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2163,7 +1905,7 @@
      "value": "Rabbi Yonatan has no explanation for the word 'once'.",
      "claims": [
       {
-       "claim": "he asks why 'once' is said",
+       "claim": "Yonatan explains",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2183,7 +1925,7 @@
      "value": "It teaches that the two are mixed with one another and rejects 'each by itself' because the verse says 'once'. The Gemara says it follows Rabbi Yoshiya.",
      "claims": [
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2194,29 +1936,18 @@
        }
       },
       {
-       "claim": "it considers each by itself as the alternative",
+       "claim": "rejects alone",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "אלא מזה בפני עצמו ומזה בפני עצמו"
+        "quote": "מזה בפני עצמו ומזה בפני עצמו תלמוד"
        }
       },
       {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "תלמוד לומר אחת"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2236,25 +1967,25 @@
      "value": "The other baraita supports Rabbi Yonatan, since it quotes 'of the blood of the bull and of the blood of the goat'.",
      "claims": [
       {
-       "claim": "another baraita cites 'take of the blood of the bull'",
+       "claim": "quotes the words",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "תניא אידך ולקח מדם"
+        "quote": "ולקח מדם"
        }
       },
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "still mixed",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
+        "quote": "שיהיו מעורבין"
        }
       }
      ],
@@ -2264,84 +1995,55 @@
     {
      "path": "prerequisiteKnowledge[0]",
      "class": "SEMANTIC",
-     "value": "Background from 57b: the Gemara asks which view the words 'he poured the bull's blood into the goat's blood' follow, and brings a dispute of Rabbi Yoshiya and Rabbi Yonatan on whether the two bloods are mixed for the corners of the altar.",
+     "value": "Background from the previous amud (57b): the Gemara says that the words 'he poured the bull's blood into the goat's blood' follow the view that the two bloods are mixed for the corners of the altar, and brings a dispute of Rabbi Yoshiya and Rabbi Yonatan about this.",
      "claims": [
       {
-       "claim": "57b: the Gemara ties the pouring clause to the mixing view",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         27,
-         27
-        ],
-        "quote": "שירים שבצואר בהמה: עירה דם הפר לתוך"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "57b: that clause follows the view that mixes for the corners",
+       "claim": "pouring follows mixing view",
        "hebrew": {
         "src": "p",
         "lines": [
          28,
          28
         ],
-        "quote": "תנן כמאן דאמר מערבין לקרנות"
+        "quote": "דם השעיר: תנן כמאן דאמר מערבין לקרנות"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "57b: a dispute of Rabbi Yoshiya and Rabbi Yonatan",
+       "claim": "dispute named",
        "hebrew": {
         "src": "p",
         "lines": [
          29,
          29
         ],
-        "quote": "דאיתמר רבי יאשיה ורבי יונתן"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "57b: one says mix and one says do not",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "מערבין וחד אמר אין מערבין"
+        "quote": "דאיתמר רבי יאשיה ורבי יונתן חד אמר"
        },
        "previousAmudContext": true
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "",
-     "defect": "S3: the background says the Gemara 'asks which view' the pouring clause follows, but 57b states it flatly (תנן כמאן דאמר מערבין) without asking a question.",
-     "leadRuling": {
-      "severity": "S3",
-      "ruling": "Read by the lead and kept at the auditor level: the background says the Gemara 'asks which view' the pouring clause follows, but 57b states it flatly (תנן כמאן דאמר מערבין) without asking a question."
-     }
+     "note": ""
     },
     {
      "path": "prerequisiteKnowledge[1]",
      "class": "SEMANTIC",
-     "value": "Background from 57b: a baraita then begins with Rabbi Yoshiya, who reads 'and he shall take of the blood of the bull and of the blood of the goat' as teaching that they are mixed. Rabbi Yonatan's reply opens 58a.",
+     "value": "Background from the previous amud (57b): a baraita then begins with Rabbi Yoshiya, who reads 'and he shall take of the blood of the bull and of the blood of the goat' as teaching that they are mixed. Rabbi Yonatan's reply opens 58a.",
      "claims": [
       {
-       "claim": "57b: a baraita cites the verse as mixing",
+       "claim": "baraita",
        "hebrew": {
         "src": "p",
         "lines": [
          34,
          34
         ],
-        "quote": "ולקח מדם הפר ומדם"
+        "quote": "תניא דלא כשנויין ולקח מדם הפר ומדם"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "57b: that is Rabbi Yoshiya's view",
+       "claim": "Yoshiya mixed",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -2353,14 +2055,14 @@
        "previousAmudContext": true
       },
       {
-       "claim": "Rabbi Yonatan's reply opens 58a",
+       "claim": "Yonatan opens",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "רבי יונתן אומר"
        }
       }
      ],
@@ -2373,18 +2075,18 @@
      "value": "It tells you: once and not twice from the bull's blood, once and not twice from the goat's blood.",
      "claims": [
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once each",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "אחת ולא שתים מדם הפר אחת"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "goat",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2404,14 +2106,14 @@
      "value": "How does Rabbi Yonatan explain the word 'once'?",
      "claims": [
       {
-       "claim": "he asks why 'once' is said",
+       "claim": "why once",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "אם כן למה נאמר אחת"
+        "quote": "למה נאמר אחת"
        }
       }
      ],
@@ -2424,7 +2126,7 @@
      "value": "That the bull's blood and the goat's blood are mixed with one another and not used each by itself. It follows Rabbi Yoshiya.",
      "claims": [
       {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2435,18 +2137,7 @@
        }
       },
       {
-       "claim": "it considers each by itself as the alternative",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "אלא מזה בפני עצמו ומזה בפני עצמו"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2466,18 +2157,18 @@
      "value": "What does the other baraita learn from 'once', and whose view does the Gemara say it follows?",
      "claims": [
       {
-       "claim": "the verse 'once' decides for mixing",
+       "claim": "other baraita",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         10
+         6,
+         6
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "תניא אידך"
        }
       },
       {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
+       "claim": "Yoshiya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2497,58 +2188,25 @@
      "value": "Two bloods kept apart, one use from the bull's and one from the goat's (Rabbi Yonatan), beside the two bloods mixed together (the baraita that follows Rabbi Yoshiya)",
      "claims": [
       {
-       "claim": "Rabbi Yonatan says each blood is presented by itself",
+       "claim": "apart",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו"
+        "quote": "מזה בפני עצמו"
        }
       },
       {
-       "claim": "once and not twice from the bull's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "אחת ולא שתים מדם הפר"
-       }
-      },
-      {
-       "claim": "once and not twice from the goat's blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
-       }
-      },
-      {
-       "claim": "the baraita teaches the two are mixed",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "the unattributed baraita follows Rabbi Yoshiya",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "וסתמא כרבי יאשיה"
+        "quote": "מעורבין"
        }
       }
      ],
@@ -2561,7 +2219,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It sets separate bloods against mixed bloods, which is a contrast."
+     "note": "Separate versus mixed bloods are pictured side by side, a contrast."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2569,47 +2227,36 @@
      "value": "The word 'once' with two arrows: 'once and not twice from each' and 'mixed with one another'",
      "claims": [
       {
-       "claim": "once and not twice from the bull's blood",
+       "claim": "once not twice",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "אחת ולא שתים מדם הפר"
+        "quote": "אחת ולא שתים"
        }
       },
       {
-       "claim": "once and not twice from the goat's blood",
+       "claim": "mixed",
        "hebrew": {
         "src": "g",
         "lines": [
-         6,
-         6
-        ],
-        "quote": "ולא שתים מדם השעיר"
-       }
-      },
-      {
-       "claim": "the baraita teaches the two are mixed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "שיהיו מעורבין זה בזה"
-       }
-      },
-      {
-       "claim": "the verse 'once' decides for mixing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "תלמוד לומר אחת"
+        "quote": "לומר אחת"
+       }
+      },
+      {
+       "claim": "mixed with each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מעורבין זה בזה"
        }
       }
      ],
@@ -2622,7 +2269,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It shows two opposed readings of one word, which is a contrast."
+     "note": "One word with two readings set against each other, a contrast."
     }
    ]
   },
@@ -2638,82 +2285,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every authored field against lines; no leftover earlier error seen."
+     "note": "Nine steps checked against lines 10-24."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked speaker names (Rabbi Yonatan, Rabbi Yoshiya, Rami bar Chama, Rav Chisda, school of Rabbi Yishmael) against the Hebrew."
+     "note": "Rami bar Chama, Rav Chisda and school of Yishmael checked."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared labels, texts, whats and quiz answers for who says what; they agree."
+     "note": "Speaker order agrees across fields."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared glossary, anchors, takeaways and visuals with the resolution fields."
+     "note": "Resolution limits the answer to the second version."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway fields against open versus resolved versions on these lines."
+     "note": "First question is not claimed resolved."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared fields with the 58b opening lines; nothing from 58b appears."
+     "note": "No 58b content."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each claim against the Vilna lines, Rashi or background quotes."
+     "note": "Rashi material is marked; l14 now has the full basin inside the empty one when the priest takes hold."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read each quiz question and answer against its cited lines."
+     "note": "Three quiz pairs checked at lines 14-24."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits an undecided or analytical discussion."
+     "note": "No bottom line field here."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Compared the page summary and topic whats with the current steps."
+     "note": "Page summary middle part matches."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields against the lines."
+     "note": "Learning fields checked against lines 11-24."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read both misconceptions and corrections against the lines."
+     "note": "Two corrections checked at lines 16-21."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Checked the related-topic reason (or its absence) against the neighbouring topic."
+     "note": "Related reason describes the bast question correctly."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read visual item prose against the Gemara and Rashi."
+     "note": "Three visual items match the vessels, readings and versions."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked step and quiz line links against the words on those lines."
+     "note": "Step ids match their lines."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Checked every source link line lies in the topic's line range."
+     "note": "Quotes stay within lines 10-24."
     }
    ],
    "entries": [
@@ -2723,25 +2370,14 @@
      "value": "Rami bar Chama: does a kind interpose before its own kind?",
      "claims": [
       {
-       "claim": "Label: Rami bar Chama is the one asking",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "בעא מיניה רמי בר חמא"
-       }
-      },
-      {
-       "claim": "Label: the question is interposition of a kind before its own kind",
+       "claim": "kind with kind",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו חוצץ"
        }
       }
      ],
@@ -2754,29 +2390,18 @@
      "value": "On the words 'he put the full into the empty', Rami bar Chama asked Rav Chisda: if one set a basin inside a basin and received the blood in it, what is the law? Does a kind interpose before its own kind (מין במינו) or not? Rashi: he asks about all receivings of blood of the whole year. If it interposes, this receiving is not by the priest, since he is not holding the basin that has the blood in it.",
      "claims": [
       {
-       "claim": "the lemma is he put the full into the empty",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "נתן את המלא בריקן"
-       }
-      },
-      {
-       "claim": "Rami bar Chama asks Rav Chisda",
+       "claim": "on the words",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          11
         ],
-        "quote": "בעא מיניה רמי בר חמא"
+        "quote": "המלא בריקן וכו': בעא מיניה רמי בר חמא"
        }
       },
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2787,18 +2412,18 @@
        }
       },
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "question",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מהו מין במינו חוצץ או אינו חוצץ"
        }
       },
       {
-       "claim": "Rashi: the question covers receivings all year",
+       "claim": "all receivings",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2809,25 +2434,25 @@
        }
       },
       {
-       "claim": "Rashi: if it interposes the receiving is not by the priest",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "שאין קבלה זו בכהן"
-       }
-      },
-      {
-       "claim": "Rashi: he is not holding the basin with the blood",
+       "claim": "not holding",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "אוחז במזרק שהדם בו"
+        "quote": "אינו אוחז במזרק שהדם בו"
+       }
+      },
+      {
+       "claim": "not by priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ונמצא שאין קבלה זו בכהן"
        }
       }
      ],
@@ -2840,7 +2465,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rami bar Chama puts a question to Rav Chisda."
+     "note": "Rami bar Chama puts a query with מהו, a question."
     },
     {
      "path": "argumentFlow[yoma-058a-l14].label",
@@ -2848,14 +2473,14 @@
      "value": "Rav Chisda: you have learned it, 'he put the full into the empty'",
      "claims": [
       {
-       "claim": "he answers that it was already learned",
+       "claim": "you learned it",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "אמר ליה תניתוה נתן את המלא בריקן"
+        "quote": "תניתוה נתן את המלא בריקן"
        }
       }
      ],
@@ -2865,10 +2490,10 @@
     {
      "path": "argumentFlow[yoma-058a-l14].text",
      "class": "SEMANTIC",
-     "value": "He said to him: you have learned it: 'he put the full into the empty'. Is it not that he set a full basin inside an empty basin? Rashi: here too 'and he shall take' is written, and this taking is the holding of the basin.",
+     "value": "Rav Chisda said to Rami bar Chama: you have learned it: 'he put the full into the empty'. Is it not that he set a full basin inside an empty basin? Rashi: here too 'and he shall take' is written, and this taking is the holding of the basin. So the proof is this: if the priest may take hold while the full basin sits inside the empty one, one basin does not interpose before another basin.",
      "claims": [
       {
-       "claim": "he answers that it was already learned",
+       "claim": "learned",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2879,18 +2504,18 @@
        }
       },
       {
-       "claim": "reading: a full basin set inside an empty one",
+       "claim": "set inside",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "הושיב מזרק מלא לתוך מזרק ריקן"
+        "quote": "לאו הושיב מזרק מלא לתוך מזרק ריקן"
        }
       },
       {
-       "claim": "Rashi: here too 'and he shall take' is written",
+       "claim": "and he shall take",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2901,7 +2526,7 @@
        }
       },
       {
-       "claim": "Rashi: the taking is holding the basin",
+       "claim": "taking is holding",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2909,6 +2534,28 @@
          5
         ],
         "quote": "והך לקיחה אחיזת המזרק"
+       }
+      },
+      {
+       "claim": "full basin inside the empty",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מאי לאו הושיב מזרק המלא בתוך"
+       }
+      },
+      {
+       "claim": "kind interposing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מין במינו חוצץ או אינו חוצץ"
        }
       }
      ],
@@ -2921,7 +2568,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rav Chisda answers him by citing the Mishnah clause."
+     "note": "Rav Chisda offers a resolution from the Mishnah, an answer."
     },
     {
      "path": "argumentFlow[yoma-058a-l15].label",
@@ -2929,7 +2576,7 @@
      "value": "No: he poured the full basin into an empty one",
      "claims": [
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "poured",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2946,10 +2593,10 @@
     {
      "path": "argumentFlow[yoma-058a-l15].text",
      "class": "SEMANTIC",
-     "value": "No: he poured a full basin into an empty basin.",
+     "value": "The proof is turned aside: no, the words mean that he poured a full basin into an empty basin, not that he set one inside the other.",
      "claims": [
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "no, poured",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2957,6 +2604,17 @@
          16
         ],
         "quote": "עירה מזרק מלא לתוך מזרק ריקן"
+       }
+      },
+      {
+       "claim": "no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ריקן לא"
        }
       }
      ],
@@ -2969,7 +2627,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line rejects the proposed reading of the clause with 'no'."
+     "note": "It refuses the reading the proof needs, a rejection."
     },
     {
      "path": "argumentFlow[yoma-058a-l16].label",
@@ -2977,14 +2635,14 @@
      "value": "But pouring was already taught in the first clause",
      "claims": [
       {
-       "claim": "pouring was already taught in the first clause",
+       "claim": "taught in first clause",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         17,
          17
         ],
-        "quote": "הא תנא ליה רישא"
+        "quote": "ליה רישא עירה דם הפר לתוך דם השעיר"
        }
       }
      ],
@@ -2994,28 +2652,28 @@
     {
      "path": "argumentFlow[yoma-058a-l16].text",
      "class": "SEMANTIC",
-     "value": "But that was already taught in the first clause: 'he poured the bull's blood into the goat's blood'.",
+     "value": "But pouring was already taught in the first clause: 'he poured the bull's blood into the goat's blood'.",
      "claims": [
       {
-       "claim": "pouring was already taught in the first clause",
+       "claim": "already taught",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         17
+         16
         ],
-        "quote": "הא תנא ליה רישא"
+        "quote": "הא תנא"
        }
       },
       {
-       "claim": "the first clause pours the bull's blood into the goat's",
+       "claim": "first clause",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "עירה דם הפר לתוך דם השעיר"
+        "quote": "ליה רישא עירה דם הפר לתוך דם השעיר"
        }
       }
      ],
@@ -3028,7 +2686,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line objects that the first clause already taught pouring."
+     "note": "הא תנא ליה רישא presses against the reply, a challenge."
     },
     {
      "path": "argumentFlow[yoma-058a-l17].label",
@@ -3036,14 +2694,25 @@
      "value": "The second pouring is to mix them very well",
      "claims": [
       {
-       "claim": "the pouring is to mix them very well",
+       "claim": "mix well",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "כדי לערבן יפה יפה"
+        "quote": "כדי לערבן"
+       }
+      },
+      {
+       "claim": "very well",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לערבן יפה יפה"
        }
       }
      ],
@@ -3056,18 +2725,18 @@
      "value": "It is in order to mix them very well (כדי לערבן יפה יפה). Rashi: after he poured the bull's blood into the goat's blood, he goes back and pours a full basin into an empty basin.",
      "claims": [
       {
-       "claim": "the pouring is to mix them very well",
+       "claim": "to mix",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
+         18,
          18
         ],
-        "quote": "כדי לערבן יפה יפה"
+        "quote": "לערבן יפה יפה"
        }
       },
       {
-       "claim": "Rashi: after pouring bull into goat he goes back",
+       "claim": "pour again",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3078,7 +2747,7 @@
        }
       },
       {
-       "claim": "Rashi: he pours a full basin into an empty one",
+       "claim": "full into empty",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3098,7 +2767,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line answers that objection by giving the purpose of mixing well."
+     "note": "It saves the reply by giving the second pouring a purpose, an answer."
     },
     {
      "path": "argumentFlow[yoma-058a-l18].label",
@@ -3106,7 +2775,7 @@
      "value": "Come and hear: one who stands on his fellow's foot",
      "claims": [
       {
-       "claim": "standing on a vessel or a fellow's foot is invalid",
+       "claim": "fellow's foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3123,10 +2792,21 @@
     {
      "path": "argumentFlow[yoma-058a-l18].text",
      "class": "SEMANTIC",
-     "value": "Come and hear: if he was standing on a vessel or on his fellow's foot, it is invalid. Rashi: this shows that a kind does interpose before its own kind; and he cites the school of Rabbi Yishmael, that nothing may interpose between him and the floor, just as nothing may interpose between him and a vessel of service.",
+     "value": "Come and hear: if the priest was standing on a vessel or on his fellow's foot, it is invalid. Rashi: this shows that a kind does interpose before its own kind; and he cites the school of Rabbi Yishmael, that nothing may interpose between him and the floor, just as nothing may interpose between him and a vessel of service.",
      "claims": [
       {
-       "claim": "standing on a vessel or a fellow's foot is invalid",
+       "claim": "standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "תא שמע היה עומד על"
+       }
+      },
+      {
+       "claim": "vessel or foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3137,40 +2817,29 @@
        }
       },
       {
-       "claim": "Rashi: the foot shows that a kind interposes",
+       "claim": "kind interposes",
        "hebrew": {
         "src": "r",
         "lines": [
          15,
          15
         ],
-        "quote": "אלמא מין במינו חוצץ"
+        "quote": "גבי רגל חבירו. אלמא מין במינו חוצץ"
        }
       },
       {
-       "claim": "Rashi cites the school of Rabbi Yishmael",
+       "claim": "school of Yishmael",
        "hebrew": {
         "src": "r",
         "lines": [
          10,
          10
         ],
-        "quote": "רבי ישמעאל הואיל ורצפה מקדשת"
+        "quote": "רבי ישמעאל הואיל ורצפה מקדשת וכלי"
        }
       },
       {
-       "claim": "Rashi: nothing may interpose between him and a vessel",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "דבר חוצץ בינו ובין כלי שרת"
-       }
-      },
-      {
-       "claim": "Rashi: so too with the floor",
+       "claim": "floor like vessel",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3190,7 +2859,7 @@
      "value": "proposal",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A new source is put forward with 'come and hear' as a proof."
+     "note": "תא שמע brings a source as a proposed proof, a proposal."
     },
     {
      "path": "argumentFlow[yoma-058a-l19].label",
@@ -3198,18 +2867,7 @@
      "value": "A foot is different: he cannot nullify it",
      "claims": [
       {
-       "claim": "a foot is different",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שאני רגל"
-       }
-      },
-      {
-       "claim": "he cannot nullify it",
+       "claim": "cannot nullify",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3226,10 +2884,10 @@
     {
      "path": "argumentFlow[yoma-058a-l19].text",
      "class": "SEMANTIC",
-     "value": "A foot is different, since he cannot nullify it (דלא מצי מבטיל ליה). Rashi: his fellow does not nullify his foot until he finishes his service.",
+     "value": "A foot is different, since he cannot nullify it (דלא מצי מבטיל ליה). Rashi: the fellow does not nullify his foot for the whole time until the priest finishes his service. That is, he does not leave it there as if it were only part of the floor. So this case does not prove that one basin interposes before another.",
      "claims": [
       {
-       "claim": "a foot is different",
+       "claim": "foot different",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3240,7 +2898,7 @@
        }
       },
       {
-       "claim": "he cannot nullify it",
+       "claim": "cannot nullify",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3251,7 +2909,7 @@
        }
       },
       {
-       "claim": "Rashi: the fellow does not nullify his foot",
+       "claim": "whole time",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3262,7 +2920,7 @@
        }
       },
       {
-       "claim": "Rashi: until he finishes his service",
+       "claim": "until service done",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3282,7 +2940,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line turns the foot proof aside by distinguishing it."
+     "note": "שאני רגל dismisses the proof, a rejection."
     },
     {
      "path": "argumentFlow[yoma-058a-l20].label",
@@ -3290,25 +2948,14 @@
      "value": "Some say he asked: is this a manner of service?",
      "claims": [
       {
-       "claim": "some report a different question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         20
-        ],
-        "quote": "איכא דאמרי הכי בעי"
-       }
-      },
-      {
-       "claim": "is this a manner of service or not",
+       "claim": "manner of service",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       }
      ],
@@ -3318,10 +2965,10 @@
     {
      "path": "argumentFlow[yoma-058a-l20].text",
      "class": "SEMANTIC",
-     "value": "Some say he asked him this: is this a manner of service (דרך שירות), or is this not a manner of service?",
+     "value": "Some say Rami bar Chama asked Rav Chisda this: is receiving the blood in a basin inside a basin a manner of service (דרך שירות), or not?",
      "claims": [
       {
-       "claim": "some report a different question",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3332,14 +2979,25 @@
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "מיניה דרך שירות בכך או אין דרך שירות"
+       }
+      },
+      {
+       "claim": "basin in basin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מזרק בתוך מזרק"
        }
       }
      ],
@@ -3352,7 +3010,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The second version states a different question about manner of service."
+     "note": "A second wording of what was asked, a question."
     },
     {
      "path": "argumentFlow[yoma-058a-l22].label",
@@ -3360,18 +3018,18 @@
      "value": "School of Rabbi Yishmael: two vessels and one service",
      "claims": [
       {
-       "claim": "the school of Rabbi Yishmael taught",
+       "claim": "two vessels one service",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
-         22
+         23,
+         23
         ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
+        "quote": "בם בקודש שני"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "one service",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3388,32 +3046,32 @@
     {
      "path": "argumentFlow[yoma-058a-l22].text",
      "class": "SEMANTIC",
-     "value": "Come and hear what the school of Rabbi Yishmael taught: 'all the vessels of service with which they serve in the Sanctuary': two vessels and one service. Rashi: 'the vessels of service' implies two vessels, with one service.",
+     "value": "Come and hear what the school of Rabbi Yishmael taught: 'all the vessels of service with which they serve in the Sanctuary': two vessels and one service. Rashi: 'the vessels of service' implies two vessels, with one service. So a basin inside a basin is a manner of service.",
      "claims": [
       {
-       "claim": "the school of Rabbi Yishmael taught",
+       "claim": "come and hear",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          22
         ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
+        "quote": "תא שמע דתנא דבי רבי ישמעאל את"
        }
       },
       {
-       "claim": "verse on the vessels of service used in the Sanctuary",
+       "claim": "verse",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          23
         ],
-        "quote": "כלי השרת אשר ישרתו בם בקודש"
+        "quote": "כל כלי השרת אשר ישרתו בם בקודש שני"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "two one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3424,7 +3082,7 @@
        }
       },
       {
-       "claim": "Rashi: two vessels are implied",
+       "claim": "implies two",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3435,7 +3093,7 @@
        }
       },
       {
-       "claim": "Rashi: with one service",
+       "claim": "one act",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3455,7 +3113,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The school of Rabbi Yishmael teaching is brought to answer that question."
+     "note": "The teaching is brought to settle the second version's query, an answer."
     },
     {
      "path": "difficulty",
@@ -3463,7 +3121,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two versions and two rejected proofs make this intermediate."
+     "note": "Two versions with proofs and rebuttals about interposition are moderately demanding."
     },
     {
      "path": "display.hint",
@@ -3471,7 +3129,7 @@
      "value": "If the priest holds an outer basin and the blood is in the basin inside it, is he the one who received the blood?",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin in basin receive",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3482,14 +3140,14 @@
        }
       },
       {
-       "claim": "Rashi: he is not holding the basin with the blood",
+       "claim": "not holding",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "אוחז במזרק שהדם בו"
+        "quote": "אינו אוחז במזרק שהדם בו"
        }
       }
      ],
@@ -3502,25 +3160,25 @@
      "value": "A basin inside a basin: does it interpose when the blood is received?",
      "claims": [
       {
-       "claim": "Title: one basin is set inside another for receiving",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מזרק בתוך מזרק"
        }
       },
       {
-       "claim": "Title: asks whether the inner arrangement interposes",
+       "claim": "interpose",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "חוצץ או אינו חוצץ"
        }
       }
      ],
@@ -3530,65 +3188,43 @@
     {
      "path": "display.whats",
      "class": "SEMANTIC",
-     "value": "On the words 'he put the full into the empty', Rami bar Chama asks Rav Chisda: if one set a basin inside a basin and received the blood in it, what is the law? Does a kind interpose before its own kind or not? Rav Chisda answers from those very words, taking them to mean that he set a full basin inside an empty one. That is turned aside: he poured the full basin into an empty one, to mix the bloods very well. A second proof, from one who stands on his fellow's foot, is also turned aside: a foot is different, since he cannot nullify it. Some say the question was whether this is a manner of service. For that the school of Rabbi Yishmael's teaching is brought: two vessels and one service.",
+     "value": "On the words 'he put the full into the empty', Rami bar Chama asks Rav Chisda: if one set a basin inside a basin and received the blood in it, what is the law? Does a kind interpose before its own kind or not? Rav Chisda answers from those very words, taking them to mean that he set a full basin inside an empty one. That is turned aside: he poured the full basin into an empty one, to mix the bloods very well. A second proof, from one who stands on his fellow's foot, is also turned aside: a foot is different, since it cannot be nullified. Some say the question was whether this is a manner of service. For that the school of Rabbi Yishmael's teaching is brought: two vessels and one service.",
      "claims": [
       {
-       "claim": "the lemma is he put the full into the empty",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "נתן את המלא בריקן"
-       }
-      },
-      {
-       "claim": "Rami bar Chama asks Rav Chisda",
+       "claim": "words",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          11
         ],
-        "quote": "בעא מיניה רמי בר חמא"
+        "quote": "המלא בריקן"
        }
       },
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "ask",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מרב חסדא הניח מזרק בתוך מזרק"
        }
       },
       {
-       "claim": "whether a kind interposes before its own kind",
+       "claim": "kind",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו חוצץ"
        }
       },
       {
-       "claim": "he answers that it was already learned",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "אמר ליה תניתוה נתן את המלא בריקן"
-       }
-      },
-      {
-       "claim": "reading: a full basin set inside an empty one",
+       "claim": "proof",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3599,40 +3235,40 @@
        }
       },
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "poured",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "עירה מזרק מלא לתוך מזרק ריקן"
+        "quote": "עירה מזרק מלא"
        }
       },
       {
-       "claim": "the pouring is to mix them very well",
+       "claim": "mix",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
+         18,
          18
         ],
-        "quote": "כדי לערבן יפה יפה"
+        "quote": "לערבן יפה יפה"
        }
       },
       {
-       "claim": "a foot is different",
+       "claim": "foot",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          19
         ],
-        "quote": "שאני רגל"
+        "quote": "על גבי רגל חבירו"
        }
       },
       {
-       "claim": "he cannot nullify it",
+       "claim": "nullify",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3643,40 +3279,18 @@
        }
       },
       {
-       "claim": "some report a different question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         20
-        ],
-        "quote": "איכא דאמרי הכי בעי"
-       }
-      },
-      {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       },
       {
-       "claim": "the school of Rabbi Yishmael taught",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
-       }
-      },
-      {
-       "claim": "two vessels and one service",
+       "claim": "two one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3696,14 +3310,25 @@
      "value": "Basin; here a basin in which the blood is received, set inside another basin.",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "blood received",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מזרק בתוך מזרק וקבל בו"
+       }
+      },
+      {
+       "claim": "blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "את הדם"
        }
       }
      ],
@@ -3716,14 +3341,14 @@
      "value": "מִזְרָק",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         12
+         15,
+         15
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מזרק מלא"
        }
       }
      ],
@@ -3736,14 +3361,14 @@
      "value": "mizrak",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "mizrak",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         12
+         16,
+         16
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מזרק מלא"
        }
       }
      ],
@@ -3756,25 +3381,25 @@
      "value": "A kind with its own kind; Rashi: a basin in a basin.",
      "claims": [
       {
-       "claim": "Gloss: min bemino means a kind with its own kind",
+       "claim": "kind with kind",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו"
        }
       },
       {
-       "claim": "Gloss: Rashi's instance is basin in basin",
+       "claim": "basin",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "מין במינו. מזרק במזרק"
+        "quote": "מזרק במזרק"
        }
       }
      ],
@@ -3787,14 +3412,14 @@
      "value": "מִין בְּמִינוֹ",
      "claims": [
       {
-       "claim": "The Hebrew term min bemino stands on the page",
+       "claim": "min bemino",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו"
        }
       }
      ],
@@ -3807,14 +3432,14 @@
      "value": "min bemino",
      "claims": [
       {
-       "claim": "Transliteration renders the printed words min bemino",
+       "claim": "min bemino",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מהו מין במינו"
        }
       }
      ],
@@ -3827,36 +3452,36 @@
      "value": "Interposes; Rashi: then this receiving is not by the priest, since he is not holding the basin that has the blood in it.",
      "claims": [
       {
-       "claim": "Gloss: chotzetz is the verb for interposing",
+       "claim": "interposes",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "חוצץ או אינו חוצץ"
        }
       },
       {
-       "claim": "Rashi: if it interposes the receiving is not by the priest",
+       "claim": "not by priest",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "שאין קבלה זו בכהן"
+        "quote": "ונמצא שאין קבלה זו בכהן"
        }
       },
       {
-       "claim": "Rashi: he is not holding the basin with the blood",
+       "claim": "not holding",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "אוחז במזרק שהדם בו"
+        "quote": "אינו אוחז במזרק שהדם בו"
        }
       }
      ],
@@ -3869,14 +3494,14 @@
      "value": "חוֹצֵץ",
      "claims": [
       {
-       "claim": "The Hebrew word chotzetz stands on the page",
+       "claim": "chotzetz",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "חוצץ"
        }
       }
      ],
@@ -3889,14 +3514,14 @@
      "value": "chotzetz",
      "claims": [
       {
-       "claim": "Transliteration renders the printed word chotzetz",
+       "claim": "chotzetz",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "במינו חוצץ"
        }
       }
      ],
@@ -3909,7 +3534,7 @@
      "value": "A manner of service; the question in the second version.",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
+       "claim": "second version",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3917,17 +3542,6 @@
          21
         ],
         "quote": "דרך שירות בכך או אין דרך שירות"
-       }
-      },
-      {
-       "claim": "some report a different question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         20
-        ],
-        "quote": "איכא דאמרי הכי בעי"
        }
       }
      ],
@@ -3940,14 +3554,14 @@
      "value": "דֶּרֶךְ שֵׁירוּת",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
+       "claim": "derech sherut",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות"
        }
       }
      ],
@@ -3960,14 +3574,14 @@
      "value": "derech sherut",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
+       "claim": "derech sherut",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "מיניה דרך שירות"
        }
       }
      ],
@@ -3980,18 +3594,7 @@
      "value": "The words 'he put the full into the empty' can be read as setting one basin inside another or as pouring from one into the other, and the first proof depends on which it is.",
      "claims": [
       {
-       "claim": "he answers that it was already learned",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "אמר ליה תניתוה נתן את המלא בריקן"
-       }
-      },
-      {
-       "claim": "reading: a full basin set inside an empty one",
+       "claim": "set inside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4002,7 +3605,7 @@
        }
       },
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "or poured",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4022,40 +3625,18 @@
      "value": "In the first version each proof is turned aside. 'He put the full into the empty' may mean pouring again to mix the bloods very well, and a fellow's foot is different because it cannot be nullified. In the second version the question is whether this is a manner of service, and the Gemara brings the school of Rabbi Yishmael on 'all the vessels of service with which they serve in the Sanctuary': two vessels and one service.",
      "claims": [
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "poured to mix",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
-         16
-        ],
-        "quote": "עירה מזרק מלא לתוך מזרק ריקן"
-       }
-      },
-      {
-       "claim": "the pouring is to mix them very well",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
+         18,
          18
         ],
-        "quote": "כדי לערבן יפה יפה"
+        "quote": "לערבן יפה יפה"
        }
       },
       {
-       "claim": "a foot is different",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שאני רגל"
-       }
-      },
-      {
-       "claim": "he cannot nullify it",
+       "claim": "foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4066,29 +3647,18 @@
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       },
       {
-       "claim": "the school of Rabbi Yishmael taught",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
-       }
-      },
-      {
-       "claim": "verse on the vessels of service used in the Sanctuary",
+       "claim": "verse",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4099,7 +3669,7 @@
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "two one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4119,7 +3689,7 @@
      "value": "The two basins are the same kind, so perhaps the one does not interpose. If it does, Rashi explains, this receiving is not by the priest, since he is not holding the basin that has the blood in it.",
      "claims": [
       {
-       "claim": "Tension: both basins are one kind",
+       "claim": "same kind",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4130,25 +3700,25 @@
        }
       },
       {
-       "claim": "Rashi: if it interposes the receiving is not by the priest",
+       "claim": "not by priest",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "שאין קבלה זו בכהן"
+        "quote": "ונמצא שאין קבלה זו בכהן"
        }
       },
       {
-       "claim": "Rashi: he is not holding the basin with the blood",
+       "claim": "not holding",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "אוחז במזרק שהדם בו"
+        "quote": "אינו אוחז במזרק שהדם בו"
        }
       }
      ],
@@ -4161,36 +3731,36 @@
      "value": "If a basin is set inside another basin and the blood is received in it, does the one interpose, and is this a manner of service?",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "הניח מזרק בתוך מזרק"
        }
       },
       {
-       "claim": "Learner question: does the one basin interpose",
+       "claim": "interpose",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "חוצץ או אינו חוצץ"
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       }
      ],
@@ -4203,29 +3773,29 @@
      "value": "Learners may carry the answer of the second version back into the first. 'Two vessels and one service' is brought for the question whether this is a manner of service, not for the question whether a kind interposes before its own kind.",
      "claims": [
       {
-       "claim": "some report a different question",
+       "claim": "first question",
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
-         20
+         13,
+         13
         ],
-        "quote": "איכא דאמרי הכי בעי"
+        "quote": "מין במינו חוצץ"
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "second question",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "two vessels",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4233,17 +3803,6 @@
          24
         ],
         "quote": "כלים ושירות אחת"
-       }
-      },
-      {
-       "claim": "Blocker: the first question is about a kind before its own kind",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
-         13
-        ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
        }
       }
      ],
@@ -4256,29 +3815,29 @@
      "value": "Basin in basin. First version: does it interpose? Pouring again, and a foot is different. Second version: a manner of service? Two vessels and one service.",
      "claims": [
       {
-       "claim": "Anchor: first version asks about interposing",
+       "claim": "basin in basin",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         13
+         12,
+         12
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מזרק בתוך מזרק"
        }
       },
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "poured",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "עירה מזרק מלא לתוך מזרק ריקן"
+        "quote": "עירה מזרק מלא"
        }
       },
       {
-       "claim": "a foot is different",
+       "claim": "foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4289,18 +3848,18 @@
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "two one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4317,10 +3876,10 @@
     {
      "path": "learning.resolution",
      "class": "SEMANTIC",
-     "value": "In the first version both proofs are turned aside, and these lines give no other answer to whether a kind interposes before its own kind. In the second version the teaching of the school of Rabbi Yishmael, two vessels and one service, is brought to answer whether this is a manner of service.",
+     "value": "In the first version both proofs are turned aside, and these lines give no other answer to whether a kind interposes before its own kind. In the second version the teaching of the school of Rabbi Yishmael, two vessels and one service, answers the question: a basin inside a basin is a manner of service.",
      "claims": [
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "first proof turned",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4331,7 +3890,7 @@
        }
       },
       {
-       "claim": "a foot is different",
+       "claim": "second turned",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4342,29 +3901,7 @@
        }
       },
       {
-       "claim": "is this a manner of service or not",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         21
-        ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
-       }
-      },
-      {
-       "claim": "the school of Rabbi Yishmael taught",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
-       }
-      },
-      {
-       "claim": "two vessels and one service",
+       "claim": "second version answered",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4384,51 +3921,7 @@
      "value": "The page reports two versions of Rami bar Chama's question about a basin inside a basin: whether a kind interposes before its own kind, where both proofs are turned aside, and whether this is a manner of service, where 'two vessels and one service' is brought.",
      "claims": [
       {
-       "claim": "Rami bar Chama asks Rav Chisda",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "בעא מיניה רמי בר חמא"
-       }
-      },
-      {
-       "claim": "a basin set inside a basin and the blood received in it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
-       }
-      },
-      {
-       "claim": "whether a kind interposes before its own kind",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
-         13
-        ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
-       }
-      },
-      {
-       "claim": "a foot is different",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שאני רגל"
-       }
-      },
-      {
-       "claim": "some report a different question",
+       "claim": "two versions",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4439,18 +3932,29 @@
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "interposition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מין במינו חוצץ"
+       }
+      },
+      {
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "teaching",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4470,7 +3974,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point is the pair of concepts, interposition and manner of service, so conceptual fits."
+     "note": "It teaches how the question was framed twice, an idea not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -4478,7 +3982,7 @@
      "value": "It is turned aside: the words may mean that he poured a full basin into an empty one, and this second pouring is to mix the bloods very well.",
      "claims": [
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "poured",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4489,14 +3993,14 @@
        }
       },
       {
-       "claim": "the pouring is to mix them very well",
+       "claim": "to mix",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
+         18,
          18
         ],
-        "quote": "כדי לערבן יפה יפה"
+        "quote": "לערבן יפה יפה"
        }
       }
      ],
@@ -4509,14 +4013,14 @@
      "value": "Rav Chisda's proof from 'he put the full into the empty' stands.",
      "claims": [
       {
-       "claim": "he answers that it was already learned",
+       "claim": "proof offered",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "אמר ליה תניתוה נתן את המלא בריקן"
+        "quote": "תניתוה נתן את המלא בריקן"
        }
       }
      ],
@@ -4529,18 +4033,7 @@
      "value": "That is only the first version. In the second, 'some say', the question is whether this is a manner of service.",
      "claims": [
       {
-       "claim": "Correction: interposition is only the first version",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
-         13
-        ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
-       }
-      },
-      {
-       "claim": "some report a different question",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4551,7 +4044,7 @@
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4571,25 +4064,25 @@
      "value": "Both versions ask whether a kind interposes before its own kind.",
      "claims": [
       {
-       "claim": "Mistaken belief concerns the interposition question",
+       "claim": "first asks kind",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו"
        }
       },
       {
-       "claim": "some report a different question",
+       "claim": "second differs",
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
-         20
+         21,
+         21
         ],
-        "quote": "איכא דאמרי הכי בעי"
+        "quote": "דרך שירות בכך"
        }
       }
      ],
@@ -4602,25 +4095,25 @@
      "value": "Receiving the blood is a service done by a priest. Rashi here explains that if the basin interposes, the receiving is not by the priest.",
      "claims": [
       {
-       "claim": "the question is about receiving the blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "מזרק בתוך מזרק וקבל בו"
-       }
-      },
-      {
-       "claim": "Rashi: if it interposes the receiving is not by the priest",
+       "claim": "receiving not by priest",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "שאין קבלה זו בכהן"
+        "quote": "ונמצא שאין קבלה זו בכהן"
+       }
+      },
+      {
+       "claim": "receives blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וקבל בו"
        }
       }
      ],
@@ -4633,7 +4126,7 @@
      "value": "It means that he poured a full basin into an empty one, not that he set one inside the other. Although the first clause already taught pouring the bull's blood into the goat's, this is to mix them very well.",
      "claims": [
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "poured",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4644,25 +4137,25 @@
        }
       },
       {
-       "claim": "pouring was already taught in the first clause",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         17
-        ],
-        "quote": "הא תנא ליה רישא"
-       }
-      },
-      {
-       "claim": "the pouring is to mix them very well",
+       "claim": "first clause",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
+         17
+        ],
+        "quote": "רישא עירה דם הפר לתוך דם השעיר"
+       }
+      },
+      {
+       "claim": "mix",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
          18
         ],
-        "quote": "כדי לערבן יפה יפה"
+        "quote": "לערבן יפה יפה"
        }
       }
      ],
@@ -4675,25 +4168,25 @@
      "value": "How is Rav Chisda's proof from 'he put the full into the empty' turned aside, and why is the clause needed if pouring was already taught?",
      "claims": [
       {
-       "claim": "he answers that it was already learned",
+       "claim": "proof",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "אמר ליה תניתוה נתן את המלא בריקן"
+        "quote": "תניתוה נתן את המלא בריקן"
        }
       },
       {
-       "claim": "pouring was already taught in the first clause",
+       "claim": "already taught",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         17
+         16
         ],
-        "quote": "הא תנא ליה רישא"
+        "quote": "הא תנא"
        }
       }
      ],
@@ -4703,21 +4196,10 @@
     {
      "path": "quizSeeds[1].answer",
      "class": "SEMANTIC",
-     "value": "A foot is different, since he cannot nullify it.",
+     "value": "A foot is different, since it cannot be nullified. Rashi: his fellow does not nullify his foot for the whole time until the service is finished.",
      "claims": [
       {
-       "claim": "a foot is different",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שאני רגל"
-       }
-      },
-      {
-       "claim": "he cannot nullify it",
+       "claim": "cannot nullify",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4725,6 +4207,28 @@
          20
         ],
         "quote": "דלא מצי מבטיל ליה"
+       }
+      },
+      {
+       "claim": "nullify foot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "חבירו את רגלו עד"
+       }
+      },
+      {
+       "claim": "until done",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שיגמור עבודתו"
        }
       }
      ],
@@ -4737,25 +4241,14 @@
      "value": "Why does the case of standing on a fellow's foot not settle the first question?",
      "claims": [
       {
-       "claim": "standing on a vessel or a fellow's foot is invalid",
+       "claim": "foot",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          19
         ],
-        "quote": "גבי כלי או על גבי רגל חבירו פסול"
-       }
-      },
-      {
-       "claim": "a foot is different",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "שאני רגל"
+        "quote": "על גבי רגל חבירו"
        }
       }
      ],
@@ -4765,43 +4258,32 @@
     {
      "path": "quizSeeds[2].answer",
      "class": "SEMANTIC",
-     "value": "Whether this is a manner of service. The school of Rabbi Yishmael taught on 'all the vessels of service with which they serve in the Sanctuary': two vessels and one service.",
+     "value": "Whether this is a manner of service. The school of Rabbi Yishmael taught on 'all the vessels of service with which they serve in the Sanctuary': two vessels and one service. So it is a manner of service.",
      "claims": [
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       },
       {
-       "claim": "the school of Rabbi Yishmael taught",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
-       }
-      },
-      {
-       "claim": "verse on the vessels of service used in the Sanctuary",
+       "claim": "verse",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          23
         ],
-        "quote": "כלי השרת אשר ישרתו בם בקודש"
+        "quote": "כל כלי השרת אשר ישרתו בם"
        }
       },
       {
-       "claim": "two vessels and one service",
+       "claim": "two one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4821,25 +4303,14 @@
      "value": "In the 'some say' version, what is asked, and what teaching is brought?",
      "claims": [
       {
-       "claim": "some report a different question",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          20
         ],
-        "quote": "איכא דאמרי הכי בעי"
-       }
-      },
-      {
-       "claim": "the school of Rabbi Yishmael taught",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "תא שמע דתנא דבי רבי ישמעאל"
+        "quote": "איכא דאמרי"
        }
       }
      ],
@@ -4852,7 +4323,7 @@
      "value": "Rami bar Chama's question to Rav Chisda about bast, not a basin, set inside the basin that receives the blood.",
      "claims": [
       {
-       "claim": "the neighbouring question is put by Rami bar Chama to Rav Chisda",
+       "claim": "Rami bar Chama asks again",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4872,25 +4343,25 @@
      "value": "One basin set inside another, with the blood in the inner one; Rashi: the priest is not holding the basin that has the blood in it",
      "claims": [
       {
-       "claim": "a basin set inside a basin and the blood received in it",
+       "claim": "basin inside",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "הניח מזרק בתוך מזרק וקבל בו"
+        "quote": "מזרק בתוך מזרק"
        }
       },
       {
-       "claim": "Rashi: he is not holding the basin with the blood",
+       "claim": "not holding",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "אוחז במזרק שהדם בו"
+        "quote": "אינו אוחז במזרק שהדם בו"
        }
       }
      ],
@@ -4903,7 +4374,7 @@
      "value": "object",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It depicts physical vessels, so object fits."
+     "note": "It depicts the nested vessels themselves, an object."
     },
     {
      "path": "visualizableElements[1].item",
@@ -4911,7 +4382,7 @@
      "value": "Two readings of 'he put the full into the empty': a full basin set inside an empty one, or a full basin poured into an empty one",
      "claims": [
       {
-       "claim": "reading: a full basin set inside an empty one",
+       "claim": "set",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4922,7 +4393,7 @@
        }
       },
       {
-       "claim": "rejected: he poured the full basin into an empty one",
+       "claim": "pour",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4942,7 +4413,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It sets two readings of one clause against each other."
+     "note": "Two readings of one clause set against each other, a contrast."
     },
     {
      "path": "visualizableElements[2].item",
@@ -4950,25 +4421,25 @@
      "value": "The two versions of the question side by side: does a kind interpose before its own kind, and is this a manner of service",
      "claims": [
       {
-       "claim": "Visual, first panel: the interposition question",
+       "claim": "interposition",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "מין במינו חוצץ או אינו חוצץ"
+        "quote": "מין במינו חוצץ"
        }
       },
       {
-       "claim": "is this a manner of service or not",
+       "claim": "manner",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "דרך שירות בכך או אין דרך שירות"
+        "quote": "דרך שירות בכך"
        }
       }
      ],
@@ -4981,7 +4452,7 @@
      "value": "comparison",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It places the two versions of the question side by side."
+     "note": "The two forms of the question are laid beside each other, a comparison."
     }
    ]
   },
@@ -4997,82 +4468,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every authored field against lines; no leftover earlier error seen."
+     "note": "Four steps checked against lines 24-30."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked speaker names (Rabbi Yonatan, Rabbi Yoshiya, Rami bar Chama, Rav Chisda, school of Rabbi Yishmael) against the Hebrew."
+     "note": "Rami bar Chama and Rav Chisda checked at lines 24-30."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared labels, texts, whats and quiz answers for who says what; they agree."
+     "note": "Speakers agree across fields."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared glossary, anchors, takeaways and visuals with the resolution fields."
+     "note": "Resolution separates the two reports."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution and takeaway fields against open versus resolved versions on these lines."
+     "note": "The sponge proof is not presented as final."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared fields with the 58b opening lines; nothing from 58b appears."
+     "note": "No 58b Mishnah content."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked each claim against the Vilna lines, Rashi or background quotes."
+     "note": "Trough details are marked as Rashi."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read each quiz question and answer against its cited lines."
+     "note": "Three quiz pairs checked at lines 25-30."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits an undecided or analytical discussion."
+     "note": "No bottom line field here."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Compared the page summary and topic whats with the current steps."
+     "note": "Page summary's end matches lines 25-30."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields against the lines."
+     "note": "Aha, move and tension checked with Rashi 20-43."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read both misconceptions and corrections against the lines."
+     "note": "Two corrections checked at lines 29-30."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Checked the related-topic reason (or its absence) against the neighbouring topic."
+     "note": "Related reason describes the basin question correctly."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read visual item prose against the Gemara and Rashi."
+     "note": "Three visual items match Rashi and line 30."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked step and quiz line links against the words on those lines."
+     "note": "Step ids match their lines."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Checked every source link line lies in the topic's line range."
+     "note": "Quotes stay within lines 24-30; catchword unused."
     }
    ],
    "entries": [
@@ -5082,18 +4553,7 @@
      "value": "Rami bar Chama: does bast in the basin interpose?",
      "claims": [
       {
-       "claim": "Rami bar Chama asks Rav Chisda a further question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "בעא מיניה רמי בר חמא"
-       }
-      },
-      {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5110,94 +4570,83 @@
     {
      "path": "argumentFlow[yoma-058a-l24].text",
      "class": "SEMANTIC",
-     "value": "Rami bar Chama asked Rav Chisda: if one set bast (סיב) inside the basin and received the blood in it, what is the law? Does a kind interpose before what is not its kind (מין בשאינו מינו) or not? Since it lets the liquid through, it does not interpose; or perhaps there is no difference? Rashi: bast grows around the palm tree; it is soft and absorbs the blood, and the blood comes out on every side of it.",
+     "value": "Rami bar Chama asked Rav Chisda: if one set bast (סיב) inside the basin and received the blood in it, what is the law? Does a kind interpose (count as something that comes between) before what is not its kind (מין בשאינו מינו) or not? Since it lets the liquid through, it does not interpose; or perhaps there is no difference? Rashi: bast grows around the palm tree; it is soft and absorbs the blood, and the blood comes out on every side of it.",
      "claims": [
       {
-       "claim": "Rami bar Chama asks Rav Chisda a further question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "בעא מיניה רמי בר חמא"
-       }
-      },
-      {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "מרב חסדא הניח סיב בתוך המזרק וקבל בו"
        }
       },
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "not its kind",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "את הדם מהו מין בשאינו מינו חוצץ"
        }
       },
       {
-       "claim": "since it lets liquid through it may not interpose",
+       "claim": "lets through",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "כיון דמחלחל לא חייץ"
+        "quote": "כיון דמחלחל לא חייץ או דילמא"
        }
       },
       {
-       "claim": "the alternative is that there is no difference",
+       "claim": "no difference",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לא שנא אמר ליה"
+        "quote": "לא שנא"
        }
       },
       {
-       "claim": "Rashi: bast grows around the palm and wraps it",
+       "claim": "palm",
        "hebrew": {
         "src": "r",
         "lines": [
-         19,
-         19
+         18,
+         18
         ],
-        "quote": "הדקל ונכרך עליו סביב"
+        "quote": "סיב. הגדל סביב"
        }
       },
       {
-       "claim": "Rashi: it is soft and absorbs the blood",
+       "claim": "soft absorbs",
        "hebrew": {
         "src": "r",
         "lines": [
          20,
          20
         ],
-        "quote": "רך וסופג את הדם"
+        "quote": "והוא רך וסופג את הדם"
        }
       },
       {
-       "claim": "Rashi: blood comes out on all sides so it interposes little",
+       "claim": "out every side",
        "hebrew": {
         "src": "r",
         "lines": [
          21,
          21
         ],
-        "quote": "יוצא מכל עבריו ואינו חוצץ כל כך"
+        "quote": "יוצא מכל עבריו"
        }
       }
      ],
@@ -5210,7 +4659,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rami bar Chama puts a two-sided question about bast."
+     "note": "A query put by Rami bar Chama about bast, a question."
     },
     {
      "path": "argumentFlow[yoma-058a-l28].label",
@@ -5218,18 +4667,18 @@
      "value": "We learned: he pours off until he reaches the sponge",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "זולף והולך עד"
        }
       },
       {
-       "claim": "until he reaches the sponge",
+       "claim": "sponge end",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5246,21 +4695,21 @@
     {
      "path": "argumentFlow[yoma-058a-l28].text",
      "class": "SEMANTIC",
-     "value": "He said to him: we learned, 'he pours off gradually until he reaches the sponge' (זולף והולך עד שמגיע לספוג). Rashi: this is from Parah 6:3, on a sponge in a trough where the ash was put into the water. Only the water in the sponge is invalid, which shows that a sponge does not interpose, and the same applies to bast.",
+     "value": "Rav Chisda said to Rami bar Chama: we learned, 'he pours off gradually until he reaches the sponge' (זולף והולך עד שמגיע לספוג). Rashi: this is from Parah 6:3, on a sponge in a trough where the ash was put into the water. Only the water in the sponge is invalid, which shows that a sponge does not interpose, and the same applies to bast.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "learned",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "אמר ליה תנינא זולף והולך עד"
        }
       },
       {
-       "claim": "until he reaches the sponge",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5271,51 +4720,40 @@
        }
       },
       {
-       "claim": "Rashi: the Mishnah is Parah 6:3 on a trough",
+       "claim": "Parah 6:3",
        "hebrew": {
         "src": "r",
         "lines": [
          24,
          24
         ],
-        "quote": "המקדש בשוקת והיה"
+        "quote": "(פרה פ\"ו מ\"ג)"
        }
       },
       {
-       "claim": "Rashi: ash is put into living water there",
+       "claim": "ash into water",
        "hebrew": {
         "src": "r",
         "lines": [
          30,
          30
         ],
-        "quote": "אפר חטאת לתוך מים חיים"
+        "quote": "בה אפר חטאת לתוך מים חיים"
        }
       },
       {
-       "claim": "Rashi: water in the sponge is invalid",
+       "claim": "only absorbed",
        "hebrew": {
         "src": "r",
         "lines": [
-         25,
-         25
+         39,
+         39
         ],
-        "quote": "מים שבספוג פסולין"
+        "quote": "חייץ ולא פסיל אלא הנבלעים בתוכו"
        }
       },
       {
-       "claim": "Rashi: a sponge does not interpose or invalidate",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         38,
-         38
-        ],
-        "quote": "אלמא ספוג לא"
-       }
-      },
-      {
-       "claim": "Rashi: the same applies to bast",
+       "claim": "same for bast",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5335,7 +4773,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rav Chisda replies by citing what was learned about the sponge."
+     "note": "Rav Chisda replies from a taught case, an answer."
     },
     {
      "path": "argumentFlow[yoma-058a-l29a].label",
@@ -5343,7 +4781,7 @@
      "value": "Water is different, since it is thin",
      "claims": [
       {
-       "claim": "water is different since it is thin",
+       "claim": "water thin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5363,7 +4801,7 @@
      "value": "Water is different, since it is thin (דקלישי). Rashi: it comes out on every side of it and enters between it and the vessel, but blood is thick.",
      "claims": [
       {
-       "claim": "water is different since it is thin",
+       "claim": "water differs",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5374,18 +4812,18 @@
        }
       },
       {
-       "claim": "Rashi: water gets between bast and vessel",
+       "claim": "out and between",
        "hebrew": {
         "src": "r",
         "lines": [
          41,
          41
         ],
-        "quote": "ונכנסות בינו לבין הכלי"
+        "quote": "ויוצאות מכל עבריו ונכנסות בינו לבין הכלי"
        }
       },
       {
-       "claim": "Rashi: blood is thick",
+       "claim": "blood thick",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5405,7 +4843,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line turns the sponge proof aside by distinguishing water."
+     "note": "שאני מיא sets the proof aside, a rejection."
     },
     {
      "path": "argumentFlow[yoma-058a-l29].label",
@@ -5413,18 +4851,7 @@
      "value": "Some say: with blood valid, with a handful invalid",
      "claims": [
       {
-       "claim": "Label: reported by some as an answer",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "איכא דאמרי"
-       }
-      },
-      {
-       "claim": "Label: blood valid, handful invalid",
+       "claim": "blood valid handful invalid",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5441,10 +4868,10 @@
     {
      "path": "argumentFlow[yoma-058a-l29].text",
      "class": "SEMANTIC",
-     "value": "Some say this is how he resolved it for him: with blood it is valid, with a handful it is invalid. Rashi: blood is thin; the handful must be sanctified in a vessel after it is scooped, which corresponds to the receiving of blood, and it is invalid because the bast interposes.",
+     "value": "Some say this is how Rav Chisda resolved it for Rami bar Chama: with blood it is valid, with a handful (of a meal-offering) it is invalid. Rashi: blood is thin; the handful must be sanctified in a vessel after it is scooped, which corresponds to the receiving of blood, and it is invalid because the bast interposes.",
      "claims": [
       {
-       "claim": "some say he resolved it this way",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5455,29 +4882,18 @@
        }
       },
       {
-       "claim": "this version is a resolution to him",
+       "claim": "resolved",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "הכי פשט ליה"
+        "quote": "הכי פשט ליה בדם כשר בקומץ פסול"
        }
       },
       {
-       "claim": "with blood valid and with a handful invalid",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "בדם כשר בקומץ פסול"
-       }
-      },
-      {
-       "claim": "Rashi: valid with blood since it is thin",
+       "claim": "blood thin",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5488,7 +4904,7 @@
        }
       },
       {
-       "claim": "Rashi: the handful is sanctified in a vessel after scooping",
+       "claim": "handful sanctified",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5499,7 +4915,7 @@
        }
       },
       {
-       "claim": "Rashi: this corresponds to receiving of blood and it interposes",
+       "claim": "like receiving, interposes",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5519,7 +4935,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The second version reports the resolution given to him."
+     "note": "The second report gives Rav Chisda's direct resolution, an answer."
     },
     {
      "path": "difficulty",
@@ -5527,7 +4943,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "One question with a rejected proof and an alternative answer is intermediate."
+     "note": "A liquid-versus-solid distinction over two reports is moderately demanding."
     },
     {
      "path": "display.hint",
@@ -5535,7 +4951,7 @@
      "value": "If bast lies in the basin but the blood can pass through it, does the bast still come between the blood and the basin?",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast in basin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5546,7 +4962,7 @@
        }
       },
       {
-       "claim": "since it lets liquid through it may not interpose",
+       "claim": "passes through",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5566,25 +4982,25 @@
      "value": "Bast inside the basin: does a different kind interpose?",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "הניח סיב"
        }
       },
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "other kind",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מין בשאינו מינו חוצץ"
        }
       }
      ],
@@ -5594,21 +5010,10 @@
     {
      "path": "display.whats",
      "class": "SEMANTIC",
-     "value": "Rami bar Chama asks Rav Chisda: if one set bast (Rashi: the fiber that grows around the palm tree) inside the basin and received the blood in it, what is the law? Does a kind interpose before what is not its kind or not? Since it lets the liquid through, does it not interpose, or is there no difference? He answers: we learned, 'he pours off gradually until he reaches the sponge'. That is turned aside: water is different, since it is thin. Some say this is how he resolved it for him: with blood it is valid, with a handful it is invalid.",
+     "value": "Rami bar Chama asks Rav Chisda: if one set bast (Rashi: the fiber that grows around the palm tree) inside the basin and received the blood in it, what is the law? Does a kind interpose before what is not its kind or not? Since it lets the liquid through, does it not interpose, or is there no difference? Rav Chisda answers: we learned, 'he pours off gradually until he reaches the sponge'. That is turned aside: water is different, since it is thin. Some say this is how Rav Chisda resolved it: with blood it is valid, with a handful it is invalid.",
      "claims": [
       {
-       "claim": "Rami bar Chama asks Rav Chisda a further question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "בעא מיניה רמי בר חמא"
-       }
-      },
-      {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5619,73 +5024,51 @@
        }
       },
       {
-       "claim": "Rashi: bast grows around the palm and wraps it",
+       "claim": "palm",
        "hebrew": {
         "src": "r",
         "lines": [
          19,
          19
         ],
-        "quote": "הדקל ונכרך עליו סביב"
+        "quote": "הדקל"
        }
       },
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "kind",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "בשאינו מינו"
        }
       },
       {
-       "claim": "since it lets liquid through it may not interpose",
+       "claim": "two sides",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "כיון דמחלחל לא חייץ"
+        "quote": "כיון דמחלחל לא חייץ או דילמא"
        }
       },
       {
-       "claim": "the alternative is that there is no difference",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לא שנא אמר ליה"
+        "quote": "זולף והולך"
        }
       },
       {
-       "claim": "answer: we learned he pours off until the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "תנינא זולף והולך עד"
-       }
-      },
-      {
-       "claim": "until he reaches the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "שמגיע לספוג"
-       }
-      },
-      {
-       "claim": "water is different since it is thin",
+       "claim": "water thin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5696,18 +5079,7 @@
        }
       },
       {
-       "claim": "some say he resolved it this way",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "איכא דאמרי"
-       }
-      },
-      {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5727,7 +5099,18 @@
      "value": "Bast; Rashi: it grows around the palm tree and wraps around it, and it is soft and absorbs the blood.",
      "claims": [
       {
-       "claim": "Rashi: bast grows around the palm and wraps it",
+       "claim": "palm",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סיב. הגדל סביב"
+       }
+      },
+      {
+       "claim": "wraps",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5738,14 +5121,14 @@
        }
       },
       {
-       "claim": "Rashi: it is soft and absorbs the blood",
+       "claim": "soft",
        "hebrew": {
         "src": "r",
         "lines": [
          20,
          20
         ],
-        "quote": "רך וסופג את הדם"
+        "quote": "והוא רך וסופג את הדם"
        }
       }
      ],
@@ -5758,14 +5141,14 @@
      "value": "סִיב",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "siv",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "הניח סיב"
        }
       }
      ],
@@ -5778,14 +5161,14 @@
      "value": "siv",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "siv",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "הניח סיב"
        }
       }
      ],
@@ -5798,25 +5181,25 @@
      "value": "A kind with what is not its kind; here bast in a basin.",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "other kind",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מין בשאינו מינו"
        }
       },
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast in basin",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "סיב בתוך המזרק"
        }
       }
      ],
@@ -5829,14 +5212,14 @@
      "value": "מִין בְּשֶׁאֵינוֹ מִינוֹ",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מין בשאינו מינו"
        }
       }
      ],
@@ -5849,14 +5232,14 @@
      "value": "min beshe'eino mino",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מהו מין בשאינו"
        }
       }
      ],
@@ -5869,36 +5252,36 @@
      "value": "Pours off gradually; Rashi: he empties the water in the trough until he reaches the sponge.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "תנינא זולף והולך עד"
-       }
-      },
-      {
-       "claim": "Rashi: he pours out all the water in the trough",
+       "claim": "empties trough",
        "hebrew": {
         "src": "r",
         "lines": [
          35,
          35
         ],
-        "quote": "את כל המים אשר בשוקת"
+        "quote": "את כל המים אשר בשוקת עד שמגיע"
        }
       },
       {
-       "claim": "until he reaches the sponge",
+       "claim": "sponge",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לספוג"
+       }
+      },
+      {
+       "claim": "phrase",
        "hebrew": {
         "src": "g",
         "lines": [
-         29,
-         29
+         28,
+         28
         ],
-        "quote": "שמגיע לספוג"
+        "quote": "זולף והולך עד"
        }
       }
      ],
@@ -5911,14 +5294,14 @@
      "value": "זוֹלֵף וְהוֹלֵךְ",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "zolef",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "זולף והולך"
        }
       }
      ],
@@ -5931,14 +5314,14 @@
      "value": "zolef veholech",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "zolef veholech",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "תנינא זולף והולך"
        }
       }
      ],
@@ -5948,21 +5331,21 @@
     {
      "path": "glossary[3].en",
      "class": "SEMANTIC",
-     "value": "A handful; Rashi: it must be sanctified in a vessel after it is scooped.",
+     "value": "The handful taken from a meal-offering; Rashi: it must be sanctified in a vessel after it is scooped.",
      "claims": [
       {
-       "claim": "Gloss: the handful is invalid while blood is valid",
+       "claim": "handful",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "בקומץ פסול"
        }
       },
       {
-       "claim": "Rashi: the handful is sanctified in a vessel after scooping",
+       "claim": "sanctified after scooping",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5970,6 +5353,17 @@
          42
         ],
         "quote": "שהקומץ טעון להתקדש"
+       }
+      },
+      {
+       "claim": "after scooping",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בכלי לאחר הקמיצה"
        }
       }
      ],
@@ -5982,14 +5376,14 @@
      "value": "קוֹמֶץ",
      "claims": [
       {
-       "claim": "The word kometz stands in the ruling on the page",
+       "claim": "kometz",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "בקומץ"
        }
       }
      ],
@@ -6002,14 +5396,14 @@
      "value": "kometz",
      "claims": [
       {
-       "claim": "Transliteration renders the printed word kometz",
+       "claim": "kometz",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "בקומץ פסול"
        }
       }
      ],
@@ -6022,7 +5416,7 @@
      "value": "Rashi describes blood differently in the two versions: in the first, water is thin but blood is thick; in the second, it is valid with blood because it is thin.",
      "claims": [
       {
-       "claim": "water is different since it is thin",
+       "claim": "water thin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6033,7 +5427,7 @@
        }
       },
       {
-       "claim": "Rashi: blood is thick",
+       "claim": "blood thick",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6044,7 +5438,7 @@
        }
       },
       {
-       "claim": "Rashi: valid with blood since it is thin",
+       "claim": "blood thin",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6064,18 +5458,7 @@
      "value": "The first version brings the case of the sponge, which Rashi explains does not interpose or invalidate anything but the water absorbed in it. The proof is turned aside because water is thin. The second version gives a direct answer that separates two cases: with blood it is valid, with a handful it is invalid.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "תנינא זולף והולך עד"
-       }
-      },
-      {
-       "claim": "until he reaches the sponge",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6086,18 +5469,7 @@
        }
       },
       {
-       "claim": "Rashi: a sponge does not interpose or invalidate",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         38,
-         38
-        ],
-        "quote": "אלמא ספוג לא"
-       }
-      },
-      {
-       "claim": "Rashi: only the absorbed water is affected",
+       "claim": "absorbed only",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6108,18 +5480,18 @@
        }
       },
       {
-       "claim": "water is different since it is thin",
+       "claim": "water thin",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "שאני מיא דקלישי"
+        "quote": "מיא דקלישי"
        }
       },
       {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "two cases",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6139,47 +5511,47 @@
      "value": "Bast is not the same kind as the basin, yet it lets the liquid through. Rashi: it is soft and absorbs the blood, and the blood comes out on every side of it, so it does not interpose so much.",
      "claims": [
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "not its kind",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "מין בשאינו מינו"
        }
       },
       {
-       "claim": "since it lets liquid through it may not interpose",
+       "claim": "passes",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "כיון דמחלחל לא חייץ"
+        "quote": "כיון דמחלחל"
        }
       },
       {
-       "claim": "Rashi: it is soft and absorbs the blood",
+       "claim": "soft",
        "hebrew": {
         "src": "r",
         "lines": [
          20,
          20
         ],
-        "quote": "רך וסופג את הדם"
+        "quote": "והוא רך וסופג את הדם"
        }
       },
       {
-       "claim": "Rashi: blood comes out on all sides so it interposes little",
+       "claim": "not very much",
        "hebrew": {
         "src": "r",
         "lines": [
          21,
          21
         ],
-        "quote": "יוצא מכל עבריו ואינו חוצץ כל כך"
+        "quote": "ואינו חוצץ כל כך"
        }
       }
      ],
@@ -6192,7 +5564,7 @@
      "value": "Does bast set inside the basin interpose when the blood is received in it?",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6203,14 +5575,14 @@
        }
       },
       {
-       "claim": "whether a kind interposes before what is not its kind",
+       "claim": "interpose",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "חוצץ או אינו"
        }
       }
      ],
@@ -6223,18 +5595,18 @@
      "value": "Learners may take the sponge case as the final answer. In the first version it is turned aside with 'water is different, since it is thin'.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
-         28
+         29,
+         29
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "שמגיע לספוג"
        }
       },
       {
-       "claim": "water is different since it is thin",
+       "claim": "turned aside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6254,29 +5626,18 @@
      "value": "Bast in the basin: the sponge proof fails because water is thin; some say, blood valid, handful invalid.",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "הניח סיב בתוך המזרק"
+        "quote": "סיב בתוך המזרק"
        }
       },
       {
-       "claim": "answer: we learned he pours off until the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "תנינא זולף והולך עד"
-       }
-      },
-      {
-       "claim": "water is different since it is thin",
+       "claim": "water",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6287,18 +5648,7 @@
        }
       },
       {
-       "claim": "Anchor: some report an answer",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "איכא דאמרי"
-       }
-      },
-      {
-       "claim": "Anchor: blood valid and handful invalid",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6318,18 +5668,7 @@
      "value": "In the first version the proof from the sponge is turned aside, and no other answer is given there. In the version of 'some say' the question is resolved for him: with blood it is valid, with a handful it is invalid.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "תנינא זולף והולך עד"
-       }
-      },
-      {
-       "claim": "water is different since it is thin",
+       "claim": "first turned",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6340,36 +5679,14 @@
        }
       },
       {
-       "claim": "some say he resolved it this way",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "איכא דאמרי"
-       }
-      },
-      {
-       "claim": "this version is a resolution to him",
+       "claim": "some say resolved",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "הכי פשט ליה"
-       }
-      },
-      {
-       "claim": "Resolution: the reported outcome for blood and handful",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "הכי פשט ליה בדם כשר בקומץ פסול"
        }
       }
      ],
@@ -6382,18 +5699,18 @@
      "value": "There are two reports of the answer about bast in the basin: a proof from a sponge in water, turned aside because water is thin, and a direct answer, valid with blood and invalid with a handful.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "sponge proof",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "זולף והולך עד"
        }
       },
       {
-       "claim": "water is different since it is thin",
+       "claim": "thin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6404,18 +5721,7 @@
        }
       },
       {
-       "claim": "this version is a resolution to him",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "הכי פשט ליה"
-       }
-      },
-      {
-       "claim": "with blood valid and with a handful invalid",
+       "claim": "direct",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6435,7 +5741,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point concerns the concept of interposition, so conceptual fits."
+     "note": "It summarises two reports of the reasoning, an idea."
     },
     {
      "path": "misconceptions[0].correction",
@@ -6443,7 +5749,7 @@
      "value": "It is turned aside: water is different, since it is thin. Rashi: blood is thick.",
      "claims": [
       {
-       "claim": "water is different since it is thin",
+       "claim": "thin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6454,7 +5760,7 @@
        }
       },
       {
-       "claim": "Rashi: blood is thick",
+       "claim": "thick",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6474,14 +5780,14 @@
      "value": "The case of the sponge settles the question in the first version.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "sponge turned aside",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
-         28
+         29,
+         29
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "שאני מיא"
        }
       }
      ],
@@ -6494,7 +5800,7 @@
      "value": "The answer separates them: with blood it is valid, with a handful it is invalid.",
      "claims": [
       {
-       "claim": "Correction: the answer separates blood from handful",
+       "claim": "separates",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6514,14 +5820,14 @@
      "value": "In the 'some say' version, bast is treated the same way for blood and for a handful.",
      "claims": [
       {
-       "claim": "Mistaken belief: blood and handful are treated alike",
+       "claim": "differs",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בדם כשר בקומץ פסול"
+        "quote": "בקומץ פסול"
        }
       }
      ],
@@ -6534,18 +5840,7 @@
      "value": "Rashi's setting for the sponge: the ash of the red heifer is put into living water in a stone trough, and the trough is the vessel. The water must touch the vessel, so the water absorbed in a sponge is invalid.",
      "claims": [
       {
-       "claim": "Rashi: ash is put into living water there",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "אפר חטאת לתוך מים חיים"
-       }
-      },
-      {
-       "claim": "Rashi: the trough is a hollow stone",
+       "claim": "trough",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6556,7 +5851,18 @@
        }
       },
       {
-       "claim": "Rashi: the trough is the vessel",
+       "claim": "ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "בה אפר חטאת לתוך מים חיים"
+       }
+      },
+      {
+       "claim": "vessel",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6567,7 +5873,7 @@
        }
       },
       {
-       "claim": "Rashi: the water must touch the vessel",
+       "claim": "touch vessel",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6575,17 +5881,6 @@
          32
         ],
         "quote": "שיהו המים נוגעין בכלי"
-       }
-      },
-      {
-       "claim": "Rashi: water in the sponge is invalid",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "מים שבספוג פסולין"
        }
       }
      ],
@@ -6598,7 +5893,7 @@
      "value": "Since it lets the liquid through, perhaps it does not interpose; or perhaps there is no difference, and it does interpose.",
      "claims": [
       {
-       "claim": "since it lets liquid through it may not interpose",
+       "claim": "passes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6609,14 +5904,14 @@
        }
       },
       {
-       "claim": "the alternative is that there is no difference",
+       "claim": "no difference",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לא שנא אמר ליה"
+        "quote": "לא שנא"
        }
       }
      ],
@@ -6629,25 +5924,14 @@
      "value": "What are the two sides of Rami bar Chama's question about bast in the basin?",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "two sides",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
-         25
+         27,
+         27
         ],
-        "quote": "הניח סיב בתוך המזרק"
-       }
-      },
-      {
-       "claim": "whether a kind interposes before what is not its kind",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "מין בשאינו מינו חוצץ או אינו"
+        "quote": "כיון דמחלחל לא חייץ או דילמא"
        }
       }
      ],
@@ -6660,29 +5944,18 @@
      "value": "We learned, 'he pours off gradually until he reaches the sponge'; Rashi: this shows that a sponge does not interpose. It is turned aside: water is different, since it is thin.",
      "claims": [
       {
-       "claim": "answer: we learned he pours off until the sponge",
+       "claim": "phrase",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "תנינא זולף והולך עד"
+        "quote": "זולף והולך עד"
        }
       },
       {
-       "claim": "until he reaches the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "שמגיע לספוג"
-       }
-      },
-      {
-       "claim": "Rashi: a sponge does not interpose or invalidate",
+       "claim": "shows",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6693,7 +5966,7 @@
        }
       },
       {
-       "claim": "water is different since it is thin",
+       "claim": "water",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6713,7 +5986,7 @@
      "value": "What proof is brought from the sponge, and how is it turned aside?",
      "claims": [
       {
-       "claim": "until he reaches the sponge",
+       "claim": "sponge",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6721,17 +5994,6 @@
          29
         ],
         "quote": "שמגיע לספוג"
-       }
-      },
-      {
-       "claim": "water is different since it is thin",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "שאני מיא דקלישי"
        }
       }
      ],
@@ -6744,7 +6006,7 @@
      "value": "With blood it is valid; with a handful it is invalid.",
      "claims": [
       {
-       "claim": "Quiz answer: blood valid, handful invalid",
+       "claim": "answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6764,7 +6026,7 @@
      "value": "According to 'some say', how was the question resolved?",
      "claims": [
       {
-       "claim": "some say he resolved it this way",
+       "claim": "some say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6772,17 +6034,6 @@
          29
         ],
         "quote": "איכא דאמרי"
-       }
-      },
-      {
-       "claim": "this version is a resolution to him",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "הכי פשט ליה"
        }
       }
      ],
@@ -6795,7 +6046,7 @@
      "value": "Rami bar Chama's question to Rav Chisda about a basin, not bast, set inside the basin.",
      "claims": [
       {
-       "claim": "the neighbouring question is about a basin inside a basin",
+       "claim": "another question of Rami bar Chama",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6803,6 +6054,17 @@
          24
         ],
         "quote": "בעא מיניה רמי בר חמא"
+       }
+      },
+      {
+       "claim": "this one is bast",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מרב חסדא הניח סיב בתוך המזרק"
        }
       }
      ],
@@ -6815,7 +6077,7 @@
      "value": "Bast lying in a basin, with the blood coming out on every side of it (Rashi)",
      "claims": [
       {
-       "claim": "bast set inside the basin and the blood received in it",
+       "claim": "bast in basin",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6826,14 +6088,14 @@
        }
       },
       {
-       "claim": "Rashi: blood comes out on all sides so it interposes little",
+       "claim": "out every side",
        "hebrew": {
         "src": "r",
         "lines": [
          21,
          21
         ],
-        "quote": "יוצא מכל עבריו ואינו חוצץ כל כך"
+        "quote": "יוצא מכל עבריו"
        }
       }
      ],
@@ -6846,7 +6108,7 @@
      "value": "object",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It depicts bast in a vessel, a physical object."
+     "note": "A thing lying in a vessel, an object."
     },
     {
      "path": "visualizableElements[1].item",
@@ -6854,7 +6116,7 @@
      "value": "A sponge in a stone trough at the edge of a spring; the water is poured off until the sponge is reached (Rashi)",
      "claims": [
       {
-       "claim": "Rashi: the trough is a hollow stone",
+       "claim": "stone trough",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6865,36 +6127,25 @@
        }
       },
       {
-       "claim": "Rashi: by the spring, water enters",
+       "claim": "spring",
        "hebrew": {
         "src": "r",
         "lines": [
          28,
          28
         ],
-        "quote": "המעיין והמים נכנסין לה"
+        "quote": "המעיין"
        }
       },
       {
-       "claim": "Rashi: he pours out all the water in the trough",
+       "claim": "pour to sponge",
        "hebrew": {
         "src": "r",
         "lines": [
          35,
          35
         ],
-        "quote": "את כל המים אשר בשוקת"
-       }
-      },
-      {
-       "claim": "until he reaches the sponge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "שמגיע לספוג"
+        "quote": "את כל המים אשר בשוקת עד שמגיע"
        }
       }
      ],
@@ -6907,7 +6158,7 @@
      "value": "object",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It depicts a sponge in a stone trough, a physical scene of objects."
+     "note": "It pictures the trough and sponge, an object."
     },
     {
      "path": "visualizableElements[2].item",
@@ -6915,18 +6166,7 @@
      "value": "The 'some say' answer: with blood valid, with a handful invalid",
      "claims": [
       {
-       "claim": "Visual heading: the version of some",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "איכא דאמרי"
-       }
-      },
-      {
-       "claim": "Visual: two outcomes, valid and invalid",
+       "claim": "two outcomes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6946,7 +6186,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It sets blood against the handful with opposite results."
+     "note": "Valid for blood against invalid for a handful, a contrast."
     }
    ]
   }
