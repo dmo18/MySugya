@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "40a",
- "candidateFingerprint": "a953bb8df55b0150ed54df86bc9151663ce08df027e7c7140894d6cfaa2d9f8a",
+ "candidateFingerprint": "6f3adebbeb337de043c0ea375f81119c988dc904b9c1fc9b719f00d637fd1d27",
  "layerFingerprints": {
-  "writeup": "6f6ad6ee57376994aba63dc168651eb6371c160c4aae45879ca95bb88f338f4d",
+  "writeup": "2cd21c1bb6e2a4c0f82cb09d1aef70196ccd66d254a459f26f85f1730f2a6739",
   "rashiEn": "e23300ace52d22a9d07f1fc72b4e2b96cf454c1c577a152df0f251b5998db9c5",
   "rashiLink": "ca8112689587af1ebb49a8b5b168abc91ee25b15a0bb5b953dfb7fa6f7823ab7",
   "segmentEn": "3a25013119f70c9d2bd727b899892ef63abeb2e37cc6f1d85574331cfd182d79",
@@ -126,16 +126,83 @@
     "handback": "7645c0cd7c4eb52a7d12dfc090d0c431581a1b173485066e667dbc99852a95fd"
    },
    "ledgerEntries": 376,
-   "ledgerClaims": 516,
+   "ledgerClaims": 516
+  },
+  {
+   "reviewId": "mc1-40a-c3",
+   "contextId": "acf7a4f52a6d2b04e",
+   "role": "confirmation",
+   "candidateFingerprint": "6f3adebbeb337de043c0ea375f81119c988dc904b9c1fc9b719f00d637fd1d27",
+   "reviewerModel": "opus",
+   "agentId": "acf7a4f52a6d2b04e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d9e4ec386d55f2d87b5adf0dac2b14b8025e2368cccf9f74b23389b378bcf6e1",
+    "handback": "23682ae9672d2dadc83a58fde13c3f0e8893f4d95e9daea276a078075279e9c0",
+    "key": "589a9d22e4415377549cdc89e087e004355152da1c56b0fd5e3f911f9e433257"
+   }
+  },
+  {
+   "reviewId": "mc1-40a-c4",
+   "contextId": "af6e6729554d6bab7",
+   "role": "confirmation",
+   "candidateFingerprint": "6f3adebbeb337de043c0ea375f81119c988dc904b9c1fc9b719f00d637fd1d27",
+   "reviewerModel": "sonnet",
+   "agentId": "af6e6729554d6bab7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "df72589f41397528a4a4abee48da47c5e7a5d058b532a0fbc6ff74d76e96e69d",
+    "handback": "bd4208bca64762c2b4139cbce08ab62bcc177b056b6e6bd38766fa53e68c1453",
+    "key": "91f09184faa5eb4fd27fd79995358ef071830b34b04348e7bfbd5cd7afca527a"
+   }
+  },
+  {
+   "reviewId": "mc1-40a-l2",
+   "contextId": "adeb9745e9aab844a",
+   "role": "ledger",
+   "candidateFingerprint": "6f3adebbeb337de043c0ea375f81119c988dc904b9c1fc9b719f00d637fd1d27",
+   "reviewerModel": "sonnet",
+   "agentId": "adeb9745e9aab844a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0c331df97170e4439bbd5daee6a79cbbb4fd50d85c47d7afef361bb06da6b00d",
+    "handback": "7394f6a25a46b4faa53f9d67332c1b16eb1fb292513bcf5ecd9f69225f6cc25b"
+   },
+   "ledgerEntries": 376,
+   "ledgerClaims": 422,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "662d4bfb307f93291d3640a8012fe1c320eec20dde11e448733227c4e74ad132",
- "independentRulingsSha256": "009b6165a12f3ecd3c8370cec0320684fc0bc2fc25a289b8c0a4971a392b44a9",
+ "adjudicationSha256": "ac853d08eb77fdabf2283e04eb9485ab59d650fef3bb1894dd47b594748f6108",
+ "independentRulingsSha256": "df786d95b5ea15860b699d3349e0fdb566e7481e5c41b44105fc9aa46ad26a76",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-40a-d1 F15"
@@ -153,6 +220,7 @@
   "New page: written from the Hebrew, then read in full a second time before the first blind reviews.",
   "The first round of two blind reviews was used to repair the page; every later version was reviewed by fresh readers.",
   "Every line of the Rashi English was swept by two readers on two models before the final version, and every Rashi comment with a negative was read whole by two more.",
-  "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it."
+  "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: why Rav Kahana let himself fall, what is learned from the two verses with one word, how Rav Idi's answer solves the question, and what the repeated sin has to do with a thought that is joined to an action."
  ]
 }

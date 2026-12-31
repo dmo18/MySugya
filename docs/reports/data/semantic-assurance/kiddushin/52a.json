@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "52a",
- "candidateFingerprint": "6a1c999fbbfdd87ae128053bc774f2781c247406ce557f23b1ce5fb557064e8c",
+ "candidateFingerprint": "012f6e86dfa049c28344662a9d2a41f8e0eb8299bca1b84adf1a18d067bd3078",
  "layerFingerprints": {
-  "writeup": "487e1d89a5fbe442a67720aabf9632b8040a05507e895f9f386db2e5cfeec7d0",
+  "writeup": "7feb62cbd0e7b0e8eb40192a6b8151469d31f568cac4afaba155f281e4523652",
   "rashiEn": "8ac00d74e4a2216df9c57518952ce8c1c90ad6b95bbb91376a44aeef5f29ec54",
   "rashiLink": "b6625834a651fe1427125f30adf76504424099b59abecb53aaa95ba2f1c90d43",
   "segmentEn": "38a847757d7fdf68bd4a4d519f1e8e1bbab825ed59edfc803418a05db7bd3ba3",
@@ -130,16 +130,83 @@
     "handback": "d70343ecb6ef10dc4216e2186fd68d3d2f570281b9b9262da5ca01c3a55e8d0f"
    },
    "ledgerEntries": 269,
-   "ledgerClaims": 350,
+   "ledgerClaims": 350
+  },
+  {
+   "reviewId": "mc1-52a-c3",
+   "contextId": "ad35f3e10a9ec152b",
+   "role": "confirmation",
+   "candidateFingerprint": "012f6e86dfa049c28344662a9d2a41f8e0eb8299bca1b84adf1a18d067bd3078",
+   "reviewerModel": "opus",
+   "agentId": "ad35f3e10a9ec152b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "b9c5a073c3dfe96fa39719eb85bb050f4941b1030f4d45c29b0651626f4cfc2f",
+    "handback": "351da1b4d347a35256a48ed5f549535952d304df347489f3dc42c5b34bf4f6e0",
+    "key": "48d4df94ab6f22d5d1c83fda8e47bba68592acda07a6432a30c68764fcaa4423"
+   }
+  },
+  {
+   "reviewId": "mc1-52a-c4",
+   "contextId": "a20794379499e6932",
+   "role": "confirmation",
+   "candidateFingerprint": "012f6e86dfa049c28344662a9d2a41f8e0eb8299bca1b84adf1a18d067bd3078",
+   "reviewerModel": "sonnet",
+   "agentId": "a20794379499e6932",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "bfa0a39570ec39c3543958c945da05a864708ebce3401494bb8c5935a9b3d667",
+    "handback": "a507d12ecc8c0cbf475a01ac9f21471993607c15171fd69d205e9d351777384c",
+    "key": "a0b3ac9a907bbefb31366641b51496ee1619bc119655631f76eed3ae1d76bebf"
+   }
+  },
+  {
+   "reviewId": "mc1-52a-l2",
+   "contextId": "af6297fff389e7a4a",
+   "role": "ledger",
+   "candidateFingerprint": "012f6e86dfa049c28344662a9d2a41f8e0eb8299bca1b84adf1a18d067bd3078",
+   "reviewerModel": "sonnet",
+   "agentId": "af6297fff389e7a4a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "48ac367accaa6c801d3b3f9285a7a06ecd62f84ab9f410a23ddb48a3ffbd0bab",
+    "handback": "2207963ab7ea333c5f399f5c8758fa04c7251db88b9b3ded86b9cf62fc27daf2"
+   },
+   "ledgerEntries": 269,
+   "ledgerClaims": 309,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "d4d1c1024a05871420e9d55ded1bcb7b2d5d8931af6cdf5febe5f1a9e8d000cc",
- "independentRulingsSha256": "0f8cc603da2b1b0a36b72ddf0dcc22e00c1bee7f5c14e4f198019d780e44a0d3",
+ "adjudicationSha256": "6e3a21c3b19d042225c943a38421872935db61255e77a3f6d02cccb20a37effa",
+ "independentRulingsSha256": "ab756cad944152b4a77ec0c187c5290ec319378c8285641a52fcc2d68e509823",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-52a-d1 F15",
@@ -148,7 +215,8 @@
  "ownerLayerFlags": [
   "mc1-52a-d1 F15: segments[kiddushin-052a-l09].en: The gloss says the mumar case is one who sins rebelliously. Rashi entries 28 to 29 on this page describe him as one who eats unkosher carcasses out of appetite (לתיאבון), the opposite type. Not corrected: see docs/reports/sefaria-english-check-kiddushin-52a.md.",
   "mc1-52a-d1 F16: segments[kiddushin-052a-l23].en: Rashi entries 54 to 55 say the surprise is at the one law that betrothal with stolen goods does not work, not at learning several laws from the Mishnah. (corrected in a later version of the page)",
-  "mc1-52a-c1 F10: segments[kiddushin-052a-l09].en: The gloss explains the last letter as an apostate who sins rebelliously. Printed Rashi on this mnemonic (lines 28 to 29) says a mumar who eats carcasses out of appetite (leteiavon), so the shown English and the Rashi beneath it disagree. The gloss may follow the discussion in Sanhedrin, which is not in the packet. Not corrected: see docs/reports/sefaria-english-check-kiddushin-52a.md."
+  "mc1-52a-c1 F10: segments[kiddushin-052a-l09].en: The gloss explains the last letter as an apostate who sins rebelliously. Printed Rashi on this mnemonic (lines 28 to 29) says a mumar who eats carcasses out of appetite (leteiavon), so the shown English and the Rashi beneath it disagree. The gloss may follow the discussion in Sanhedrin, which is not in the packet. Not corrected: see docs/reports/sefaria-english-check-kiddushin-52a.md.",
+  "mc1-52a-c3 F12 (S3), segments[kiddushin-052a-l09].en: Hebrew: ביע\"ל קג\"ם, with Rashi: מומר אוכל נבילות לתיאבון. The added gloss speaks of one who sins rebelliously. The page alone cannot settle it; owner layer, flagged for an outside check."
  ],
  "limitations": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
@@ -156,5 +224,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added from this page's own words: what Rava holds and why the baraita refutes him, why the brother may not marry either sister, and that the fruit was the women's own, so that in another year it would be stolen from them."
+ ]
 }

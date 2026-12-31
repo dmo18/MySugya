@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-76b-c3",
+ "daf": "76b",
+ "pageReading": "L1-3 Rav Adda bar Ahava's teaching fits a Levite or Israelite woman; the baraita does not disagree, 'one more' is a pair. L3-7 Rav Yehuda from Rav: the Mishnah is Rabbi Meir, the Sages presume fitness; Rav Chama bar Gurya from Rav: when an objection is raised; different teachers. L7-12 second version, both stand. L12-20 altar, platform, Sanhedrin; Mareimar's verse, actual blemish?, 'with you' by Rav Acha bar Yaakov, Divine Presence?, Rav Nachman's verse. L20-24 public officers against 'all may judge monetary cases' including a mamzer; Abaye: Jerusalem; so Rav Shimon bar Zeira. L24-26 charity collectors quarrel, so word would come out. L26-36 Rav Adda's host, a convert, and Rav Beivai; Rav Yosef; mother from Israel; division; Abaye's advice; practices. L36-37 Rabbi Yosei: check and sign. L37-40 Rabbi Chanina ben Antigonus: Rav Yehuda from Shmuel, troops of David; verse; merit. L40-46 Zelek, Uriah, Ittai, four hundred youths, who went to frighten. L47 Mishnah heading.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "The Gemara then asks whether the baraita agrees with the Mishnah, and answers that it does not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "נימא פליגא לא מאי עוד אחת זוג אחת"
+   },
+   "problem": "Reversed. The Gemara asks whether the baraita disagrees and answers no: it agrees, since \"one more\" is one more pair. The resolution and step 3 say so.",
+   "fix": "The Gemara then asks whether the baraita disagrees with the Mishnah, and answers that it does not"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ולא מסנהדרין ולמעלה"
+   },
+   "problem": "Three stopping points are explained: the altar, the platform and the Sanhedrin. The rest of the text, the title and the picture item list three.",
+   "fix": "three"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara's objection is that the Mishnah might mean an actual blemish instead.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומום אין בך אימא מומא ממש"
+   },
+   "problem": "The objection is about the verse Mareimar brought (\"there is no blemish in you\"), not about the Mishnah, which never mentions a blemish.",
+   "fix": "The Gemara's objection is that the verse might mean an actual blemish instead."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rav Acha bar Yaakov and Rav Nachman each read a verse with the words \"with you\" as meaning people like you. Rashi explains: of traced lineage like you.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רב אחא בר יעקב אמר קרא והתיצבו שם עמך"
+   },
+   "problem": "These readings are on lines 18 to 20, in the topic about the Sanhedrin. They are no part of the discussion of public officers and charity collectors.",
+   "fix": "Delete the two sentences."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס"
+   },
+   "problem": "The Mishnah's sage is Rabbi Chanina ben Antigonus, not \"Rav Yehuda ben Antigonus\".",
+   "fix": "Rabbi Chanina ben Antigonus"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב יהודה אמר"
+   },
+   "problem": "The amora who reports from Shmuel (lines 37 to 38) and from Rav (lines 39 and 43) is Rav Yehuda, not Rabbi Chanina.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה"
+   },
+   "problem": "No line rules like Rabbi Yosei. The Gemara only gives the reason for his words.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of two lines exchanged)",
+   "quote": "and they appoint an officer over it, so that no one waters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מאי מוסיפין עוד אחת"
+   },
+   "problem": "The English of Rashi lines 2 and 48 is exchanged. Line 2 explains \"shall we say it disagrees\" and \"one more\", and line 48 is about the officer over watering.",
+   "fix": "Line 2: \"\"Shall we say it disagrees\" - with our Mishnah. \"What is 'one more is added'\" - that our Mishnah teaches: \"One\". Line 48: \"and they appoint an officer over it, so that no one waters\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (negation lost)",
+   "quote": "and we do read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ונשאו אתך. גרסינן ולא גרס"
+   },
+   "problem": "Rashi says the reading is NOT \"the burden of the people\". The next line continues \"rather it refers to the Sanhedrin of Yitro\".",
+   "fix": "and we do not read"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (negation lost)",
+   "quote": "we do read this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ותו ליכא ל\"ג"
+   },
+   "problem": "The abbreviation stands for \"we do not read this\": Rashi removes the words \"and are there no more\" from the text, and they are indeed not in the Gemara here.",
+   "fix": "we do not read this"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 679,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": []
+}

@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-67b-c6",
+ "daf": "67b",
+ "pageReading": "Lines 1-7: close of the inquiry into the Mishnah's wording: 'any case' of the latter clause adds a convert who married a mamzeret (R. Yehuda); for R. Yosei it adds nothing; answered that it only matches the first clause, as R. Yehuda must say for 'which is this'. Lines 7-21: Ravin in R. Yochanan's name: among the nations follow the male (baraita on buying slaves, lines 10-17); if converted follow the flawed one (Ammonite man with Egyptian woman, lines 18-21). Lines 21-29: source that betrothal fails with forbidden relatives ('another man', R. Chiyya bar Abba in R. Yochanan's name, and Rav Acha son of Rava); R. Abba objects; verses could both be about a wife's sister, conceded. Lines 29-39: other relations learned from a wife's sister; refuted for brother's wife and married woman; R. Yona or Rav Huna b. R. Yehoshua: verse linking all of them. 'If so' cut off; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three views the Mishnah follows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רבי יוסי היא"
+   },
+   "problem": "Only two views are in play, Rabbi Yehuda's and Rabbi Yosei's.",
+   "fix": "which of the two views the Mishnah follows"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "איזו זו כדאמרן"
+   },
+   "problem": "There are two phrases, \"any case\" and \"which is this\", not three.",
+   "fix": "two phrases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from another topic's lines",
+   "quote": "Here the Gemara explains a phrase in the latter clause of the Mishnah as matching the wording of the first clause, not as adding a case.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ואימא אידי ואידי באחות"
+   },
+   "problem": "This is the point of the first topic (lines 4 to 7); nothing on lines 21 to 29 explains a Mishnah phrase as matching wording.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר ר' יוחנן ומטו בה"
+   },
+   "problem": "The Hebrew has Rabbi Chiyya bar Abba in the name of Rabbi Yochanan and Rav Acha son of Rava; the step says in the name of Rava and Rav Acha son of Rabbi Yochanan, and calls it Rava's teaching.",
+   "fix": "Rabbi Chiyya bar Abba in the name of Rabbi Yochanan; and Rav Acha son of Rava; \"Some report Rabbi Yochanan's teaching in the name of Rabbi Yannai...\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiyya bar Abba in the name of Rabbi Yochanan; and Rav Acha son of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The concession \"yes, it is so\" is the anonymous Gemara, not these amoraim.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The page states no ruling in favour of Rava, and Rava gives no opinion here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "therefore cites the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר קרא כל אשר יעשה"
+   },
+   "problem": "The words cited are a verse (Leviticus 18:29), not a Mishnah.",
+   "fix": "therefore cites the verse"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "All the permitted relations were linked to a wife's sister",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "הוקשו כל העריות כולם"
+   },
+   "problem": "The forbidden relations are linked, not permitted ones.",
+   "fix": "All the forbidden relations were linked to a wife's sister."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Canaanite, as it is written (Genesis 17)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "להלך אחר הזכר"
+   },
+   "problem": "The English of lines 9 and 17 is swapped: line 9 is about following the male, line 17 about the name Canaanite.",
+   "fix": "rashi[9]: \"law should one follow the male as long as\"; rashi[17]: \"Canaanite, as it is written (Genesis 17), 'the land of Canaan':\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "an Ammonite woman is forbidden at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "עמונית שריא לאלתר"
+   },
+   "problem": "שריא means permitted.",
+   "fix": "an Ammonite woman is permitted at once"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and we do say that he is placed after the Egyptian woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ולא אמרי' שדיא"
+   },
+   "problem": "The Hebrew says we do not say this.",
+   "fix": "and we do not say that he is placed after the Egyptian woman"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse and tractate references outside the page were checked from memory only."
+ ]
+}

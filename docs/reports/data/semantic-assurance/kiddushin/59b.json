@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "59b",
- "candidateFingerprint": "8a12c25755b63c7bc85725c720613e7a5aa010b3e11658691e03a62654c58ff6",
+ "candidateFingerprint": "abfcc14c28f51620799ad73385519e772a1d8899c67bfd57fe037d455d87e525",
  "layerFingerprints": {
-  "writeup": "2623f41488e920ed678ae4b6c4a59c8a09d800c483fb8e52e27e67efa779c2cc",
+  "writeup": "8a7557e86641807006dca37c01203788f3220a792df425d0d6c28df1d55249df",
   "rashiEn": "1b45f298fcc8f02425916e37c906884207ca310f97ae48c81088ace2d03bd2e3",
   "rashiLink": "e7769b3b5ca96cfa2a314efb9a84dbcbba964dbc77b06f6dc5060c67f1a24b70",
   "segmentEn": "b3ca7d1e54c4a7500c89d9b62da2cb592be9546fe1824c8368b66c208895f908",
@@ -123,12 +123,123 @@
     "handback": "b343d0d7e14ead2dbfab4bdb7c9caa16c9158bb613e094a3aa528108bc195056"
    },
    "ledgerEntries": 441,
-   "ledgerClaims": 656,
+   "ledgerClaims": 656
+  },
+  {
+   "reviewId": "mc1-59b-c3",
+   "contextId": "acf7a4f52a6d2b04e",
+   "role": "discovery",
+   "candidateFingerprint": "fbc9bc3e2d4e5b01057770beef2d7a2204b338e64dcb19426f0081029a3a0aa1",
+   "reviewerModel": "opus",
+   "agentId": "acf7a4f52a6d2b04e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "183362d436b23dfc011b872f0a1a643bd50ff5096880f83a204622d0bdfdb2d9",
+    "handback": "23682ae9672d2dadc83a58fde13c3f0e8893f4d95e9daea276a078075279e9c0",
+    "key": "133f8512d3637d2b84b00ba94bd1bb3990a2339e1d4150317905117102aad53d"
+   }
+  },
+  {
+   "reviewId": "mc1-59b-c4",
+   "contextId": "af6e6729554d6bab7",
+   "role": "discovery",
+   "candidateFingerprint": "fbc9bc3e2d4e5b01057770beef2d7a2204b338e64dcb19426f0081029a3a0aa1",
+   "reviewerModel": "sonnet",
+   "agentId": "af6e6729554d6bab7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ceb48ea072ce1fcb5c8fc03bbce6656193388a0d24bab2cbe894ac93d278d3c4",
+    "handback": "bd4208bca64762c2b4139cbce08ab62bcc177b056b6e6bd38766fa53e68c1453",
+    "key": "e534271b95510c4a39b669747be2131c99271e732b4a346fb7beebdfb538f278"
+   }
+  },
+  {
+   "reviewId": "mc1-59b-c5",
+   "contextId": "a7846c87a12331f6a",
+   "role": "confirmation",
+   "candidateFingerprint": "abfcc14c28f51620799ad73385519e772a1d8899c67bfd57fe037d455d87e525",
+   "reviewerModel": "opus",
+   "agentId": "a7846c87a12331f6a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "bf1b213ac89ba2a54f8c4242478b126370b6c7cb9a5fededf905f0c16a1d1361",
+    "handback": "c2afb264117cb6632311c93bfbfdfbb20e0b2e0b1c0d6a8c0c473f4ca93f670b",
+    "key": "89a6e1c2cdcb3e0ab483abe32898b8a80cdfe8120af7100e52a378aeee7e9720"
+   }
+  },
+  {
+   "reviewId": "mc1-59b-c6",
+   "contextId": "a157f77b78cd1f733",
+   "role": "confirmation",
+   "candidateFingerprint": "abfcc14c28f51620799ad73385519e772a1d8899c67bfd57fe037d455d87e525",
+   "reviewerModel": "sonnet",
+   "agentId": "a157f77b78cd1f733",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "79c8f52f502774735b2a89ca509b715c29ae881efc2d1cca879ae5c57bfd4a17",
+    "handback": "99f263043e57a3f09fbe8d5af73eca2e073f84541b633df72f913a73b43f5092",
+    "key": "5ea10759ba30dd8b2d2a74b02669d8bca636ca06a37f75063116a3ecf1a21982"
+   }
+  },
+  {
+   "reviewId": "mc1-59b-l3",
+   "contextId": "adeb9745e9aab844a",
+   "role": "ledger",
+   "candidateFingerprint": "abfcc14c28f51620799ad73385519e772a1d8899c67bfd57fe037d455d87e525",
+   "reviewerModel": "sonnet",
+   "agentId": "adeb9745e9aab844a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ed195df198e120dbc9358a7c1c6dcda87af04f3950a569814a9abf74a7e20c89",
+    "handback": "522bd856037df8d6967e30c4317800cd141b82ac1312f15623f7e4bb93fbad41"
+   },
+   "ledgerEntries": 441,
+   "ledgerClaims": 468,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "c0ed74d4f043fe7645a1df2f2d03957b9de0144e830a67acd082c78d982c324a",
- "independentRulingsSha256": "5237d995acff108fad773f0cf7d82826998698fc72c154f1ef1cdebd2345f83e",
+ "adjudicationSha256": "53c9d2d58e5a392445cbb5acb1575b650144bd0f427e2b5afd9697b137ab0c28",
+ "independentRulingsSha256": "451b8403b22df7a0e2051be02895c867fa1f5ec833b56b066aee91731da11867",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -141,5 +252,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the two cases of the halakha are, what the first and last clause say about \"from now\", and what each statement of Rav and Shmuel teaches that the other does not. The ledger auditor found on the first version that the objection from vessels did not say whom it attacks; that and an unclear \"he\" were repaired in the final version, to which the auditor carried the ledger."
+ ]
 }

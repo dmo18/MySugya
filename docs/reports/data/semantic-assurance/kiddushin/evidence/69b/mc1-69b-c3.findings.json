@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-69b-c3",
+ "daf": "69b",
+ "pageReading": "1-7: end of the Deuteronomy verse for the Temple; source from Jeremiah that Eretz Yisrael is higher than all lands. 7-10: why the Mishnah says 'from Babylonia': supports R. Elazar on Ezra. 11-15: Abaye 'they went up', Rava 'they brought them up'; two explanations of the dispute. 15-18: Shmuel's 'dough' fits 'went up'; difficulty for 'brought up' and answer (that generation knew, later ones not). 18-21: Ezra at the river, difficulty and answer (careful about the unfit, not the fit). 21-23: verse for priests, Levites, Israelites. 23-29: chalalim from R. Yosei's baraita 'great is chazakah', families without a record, holy things of the border. 29-35: from terumah to lineage; status weakened; two meanings of 'great'. 35-40: objection from 'most holy things', answer: neither 'holy' nor 'holy things'; cut off in the Master's words. 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the baraita's wording supports Rabbi Elazar's statement about Ezra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דתני עלו מבבל נתני עלו לארץ ישראל מסייע ליה"
+   },
+   "problem": "The words 'went up from Babylonia' are the Mishnah's, as every other field of the topic says, not a baraita's.",
+   "fix": "the Mishnah's wording supports"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "The Gemara gives two meanings for \"great is chazakah\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואלא מאי גדולה חזקה"
+   },
+   "problem": "This sentence belongs to topic 4 (lines 30 to 35). Topic 2 (lines 11 to 21) does not speak of chazakah or terumah.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "איבעית אימא דכולי עלמא אית להו דרבי אלעזר"
+   },
+   "problem": "The Gemara gives two explanations of the dispute; the field itself goes on to describe only two.",
+   "fix": "two different explanations"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One word, three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אביי אמר עלו מאיליהם תנן ורבא אמר העלום תנן"
+   },
+   "problem": "There are two readings, Abaye's and Rava's, and the field lists just those two.",
+   "fix": "One word, two readings"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "נהי דידעי לההוא דרא לדרא אחריני לא ידעי"
+   },
+   "problem": "This is the Gemara's own answer, given in defence of the one who says 'they brought them up', which is Rava's view and not Abaye's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דתניא ר' יוסי אומר גדולה חזקה"
+   },
+   "problem": "The page states no halacha here. Rabbi Yosei's baraita is brought only as a source that chalalim went up.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara objects that the Mishnah forbids only \"the most holy things,\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והכתיב ויאמר התרשתא להם אשר לא יאכלו"
+   },
+   "problem": "The objection is from a verse in Ezra ('but it is written'), not from the Mishnah.",
+   "fix": "The Gemara objects that the verse forbids only"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "only the most holy things were permitted to them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "בקדש הקדשים הוא דלא יאכל הא כל מידי ניכול"
+   },
+   "problem": "The claim is that only the most holy things were forbidden to them and all else was allowed.",
+   "fix": "only the most holy things were forbidden to them"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "so that people would recognize them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לארץ ישראל שלא יכירו בהם"
+   },
+   "problem": "Rashi says they went so that people would not recognize them.",
+   "fix": "so that people would not recognize them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "of the Temple and these are removed from them, their presumed status was weakened",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "היינו דארץ ישראל עיסה לבבל ספק"
+   },
+   "problem": "This is the English of Rashi line 62. Line 24 says that this is why Eretz Yisrael is dough compared with Babylonia: a doubt.",
+   "fix": "this is why Eretz Yisrael is dough compared with Babylonia: it is a doubt"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "this is why Eretz Yisrael is dough compared with Babylonia: it is a doubt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "המקדש והם נגואלו מהם הורע חזקתם"
+   },
+   "problem": "This is the English of Rashi line 24. Line 62 explains that these families were removed from the holy things of the Temple, so their status was weakened and they are recognizable.",
+   "fix": "of the Temple and these are removed from them, their presumed status was weakened, and they are recognizable, and people will not come to raise them: \"But then\" - ..."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "we understand that they were not permitted terumah, but only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "שמעינן דלא אסירי בתרומה אלא מקדשי המקדש"
+   },
+   "problem": "Rashi says that they were not forbidden terumah, but only the holy things of the Temple. The English forbids the terumah.",
+   "fix": "we understand that they were not forbidden terumah, but only"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, identified only by the related topic",
+   "quote": "these people who ate terumah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלה בקשו כתבם המתייחשים ולא נמצאו ויגואלו מן הכהונה"
+   },
+   "problem": "The topic says 'these people' from its first line without saying that they are the priestly families whose record of lineage was not found. Only an illustration note and the related-topic note hint at it.",
+   "fix": "these priestly families, whose record of lineage was not found and who ate terumah,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's cross references (76b, Ketubot 24b, Jerusalem Talmud) against those pages"
+ ]
+}

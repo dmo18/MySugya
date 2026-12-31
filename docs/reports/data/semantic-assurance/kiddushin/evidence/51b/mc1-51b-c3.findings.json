@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-51b-c3",
+ "daf": "51b",
+ "pageReading": "Lines 1-4: the end of the reply for Rava begun on 51a: the man said 'one of you' and sisters are not betrothed; the first clause is hard for Rava, the last for Abaye, and each explains by his own view. 4-12 Abaye: a woman and her daughter as one are not betrothed, but one of them is; if he said 'the one fit for relations' she is not; so too the story of five women. 12-16 Rava: betrothing one of the two is like both as one, not betrothed; in the story he said 'all of you and one of two sisters'. 16-18 objection to Rava: one who betroths his daughter unspecified, grown ones are excluded, so minors are included. 18-23: only one grown and one minor; 'grown ones' in general; the novelty is where she made him her agent; benefit; even if the money is his, the mitzvah that rests on him comes first. 23-30: two groups of daughters, Rabbi Meir forbids all but the youngest of the younger; known and later mixed up, proved from 'I do not know'; it excludes Rabbi Yosei. 30-35: one of two sisters, a get to each; same answer; the latter clause teaches chalitzah before yibum. 35-40: two men and two sisters, two gets each; same answer; latter clause cut off at the foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "each explain both clauses of the same baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מתני' לטעמיה הא דקתני כאחת"
+   },
+   "problem": "The text being explained is the Mishnah (Rashi: 'our Mishnah'; the rest of the topic says Mishnah), not a baraita.",
+   "fix": "How can Abaye and Rava each explain both clauses of the same Mishnah by his own reasoning?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "For Abaye, if a man betroths one of a woman and her daughter without saying which, there is a betrothal. For Rava, betrothing one of them is like betrothing both as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "המקדש אחת מאשה ובתה או אחת מאשה ואחותה נעשה כמי שקידש אשה ובתה"
+   },
+   "problem": "This is the takeaway of the previous topic (lines 4 to 14). Lines 16 to 23 do not say it.",
+   "fix": "Keep only: A person does not set aside a mitzvah that rests on him and do a mitzvah that does not rest on him."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Only three daughters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כשאין שם אלא גדולה וקטנה"
+   },
+   "problem": "The case is one grown and one minor daughter: two, not three.",
+   "fix": "Only two daughters"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so the minor daughters too would be at least three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הא קטנות בכלל ודאיכא תרתי"
+   },
+   "problem": "Rashi says two minor daughters, not three.",
+   "fix": "and so the minor daughters too would be at least two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the betrothal of the one minor daughter is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "וקידושין מסורין לביאה הן ופשיטא דהוו קידושין"
+   },
+   "problem": "Rashi says it is obvious that the betrothal of the minor IS a betrothal.",
+   "fix": "the betrothal of the one minor daughter is valid"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei says that all of them are forbidden except the youngest of the younger group",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כולן אסורות חוץ מקטנה שבקטנות דברי ר\"מ"
+   },
+   "problem": "Rabbi Meir and Rabbi Yosei are exchanged through the whole topic. Rabbi Meir says all are forbidden except the youngest of the younger; the view excluded, that a person does not put himself into a doubt, is Rabbi Yosei's (lines 28 to 29). It also contradicts the page summary, the source link notes and the English shown.",
+   "fix": "Exchange the two names back in every listed field"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לאפוקי מדר' יוסי דאמר לא מחית איניש נפשיה לספיקא"
+   },
+   "problem": "The answer on these lines is given by the Gemara, and the view it excludes is Rabbi Yosei's. Rabbi Meir does not speak here and does not hold that view.",
+   "fix": "speaker: Gemara; text: It excludes the view of Rabbi Yosei"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כשהוכרו ולבסוף נתערבו"
+   },
+   "problem": "No line of this topic (or page) rules the halacha like Rava; the lines only explain the teaching so that it does not contradict him.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "the reason that the sisters are betrothed is a doubt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דאין אחיות מקודשות משום ספיקא"
+   },
+   "problem": "The negative is dropped: the sisters are NOT betrothed because of the doubt.",
+   "fix": "the reason that the sisters are not betrothed is a doubt,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "\"But minor daughters are included\" - and they need a get, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "רבא מתרץ. מתני' לטעמיה הא דקתני כאחת"
+   },
+   "problem": "The English of Rashi 2 and Rashi 22 is exchanged: 2 is the comment on \"Rava explains\", 22 is the comment on \"minor daughters are included\".",
+   "fix": "Exchange the two English lines"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "her sister is permitted to all of them by the words of the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אסורה אחותה על כולן מדבריהם"
+   },
+   "problem": "Rashi says forbidden, not permitted.",
+   "fix": "her sister is forbidden to all of them by the words of the Sages"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 616,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the teachings quoted with \"come and hear\" stand in the Mishnah (64b, Yevamot 23b), as the shown English says: not visible on the page."
+ ]
+}

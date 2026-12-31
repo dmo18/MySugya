@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-59b-c4",
+ "daf": "59b",
+ "pageReading": "1-5: end of Reish Lakish's objection from vessels (begun on 59a): an action undoes action and thought, a thought undoes neither; why not at least a thought? 5-9: thought about impurity is like action, Rav Pappa. 9-17: Rav Zevid's version: she and her agent; retraction, R. Yochanan yes, Reish Lakish no. 17-30: objections from terumah (Rava: householder separated first) and vessels (answered). 30-32: get objection, Reish Lakish refuted. 32-37: halakha like R. Yochanan even in the first version; Rav Nachman on reusing a get; agency voided, not the get. 37-45: Rav and Shmuel, after thirty days; Rav Chisda, Rav Yosef; from now and after thirty days, condition or retraction. 45-50: tannaim on from today and after death; why both needed. 50-53: Abaye's case according to Rav, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added negative reverses the sense",
+   "quote": "it is not only a thought, in that even if they fell",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואע\"ג דמחשבה בעלמא"
+   },
+   "problem": "Rashi says 'even though it is a mere thought'; with line 7 the English reads 'even though it is not only a thought'.",
+   "fix": "it is only a thought, in that even if they fell"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "it makes [the produce] fit to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "וניחא ליה הוי הכשר"
+   },
+   "problem": "The wetting that the owner is pleased with makes the produce fit to become impure, not pure.",
+   "fix": "fit to become impure"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts its Hebrew",
+   "quote": "he has died, how can he divorce: \"Like this is a bill of divorce\" - Because a condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "שנתתי לך בטל הוא"
+   },
+   "problem": "The helper English of Rashi 20 and Rashi 54 is swapped: line 20 ('that I gave you is void: forever') reads about a husband who has died, and line 54 (about death) reads 'that I gave you is void'.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "The Gemara says that both statements were needed, because a ruling about divorce alone would have left room to think that betrothal is different.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "צריכא דאילו אמר רב"
+   },
+   "problem": "This topic (lines 1 to 9) is about vessels and thought; the sentence belongs to the last topic (lines 45 to 50) and has no 'both statements' here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha is in accordance with Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "והילכתא כוותיה דר\"י"
+   },
+   "problem": "The page rules like Rabbi Yochanan against Reish Lakish, and this topic's own lines state no ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is a Mishnah found later, in the last chapter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אהא וכן היא שנתנה"
+   },
+   "problem": "The Gemara does not say where the quoted rule comes from; Rashi says it is a Mishnah in the last chapter.",
+   "fix": "Rashi explains that this is a Mishnah found later, in the last chapter."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "She is permitted to each of them without a bill of divorce from the other.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואסורה לשניהם בלא גט האחד"
+   },
+   "problem": "Rashi says she is forbidden to each of them without a bill of divorce from the other.",
+   "fix": "She is forbidden to each of them without a bill of divorce from the other."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ושמואל אמר מקודשת ואינה מקודשת"
+   },
+   "problem": "The view that the doubt lasts only thirty days is Shmuel's, not Rav Chisda's.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Rabbi Yehuda disagree in the dispute of these tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לשמואל פשיטא ליה דתנאה"
+   },
+   "problem": "The amoraim whose dispute is compared are Rav and Shmuel; the topic puts 'Rabbi Yehuda' in Shmuel's place throughout.",
+   "fix": "Shmuel in place of 'Rabbi Yehuda' wherever Rav's opponent is meant"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Shmuel HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "רבי אומר כזה גט"
+   },
+   "problem": "The tanna who says 'one like this is a bill of divorce' is Rabbi (Rabbi Yehuda HaNasi); there is no 'Shmuel HaNasi'.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear 'he'",
+   "quote": "before he separated the terumah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "עד שלא תרם ביטל"
+   },
+   "problem": "'He' reads as the man who canceled, but the one who had not yet separated is his agent.",
+   "fix": "before the agent separated the terumah",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse and Mishnah citations (Leviticus 11:38, Terumot 3:4) were not looked up.",
+  "Hebrew letters were not compared with a printed Vilna."
+ ]
+}

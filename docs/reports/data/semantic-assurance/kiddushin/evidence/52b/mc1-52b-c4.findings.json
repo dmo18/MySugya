@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-52b-c4",
+ "daf": "52b",
+ "pageReading": "L1-3: objection from Mishnah and Rav, answered by arranged/not arranged. L3-8: snatched coins; Rava: none heeds R. Shimon that ordinary robbery implies despair. L8-12: sharecropper's onions before Rava; handful v bundle. L12-27: brewer; Rava: 'go to the better ones' only for terumah; baraita; here embarrassment. L28-34: Mishnah, portion, second tithe, consecrated property. L34-40: R. Yosei HaGelili, alive v after slaughter; table of the Most High; support. L41-54: Sumakhos, R. Yehuda's objection, R. Yosei's answer, baraita, R. Yochanan's one verse; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ההוא גברא לקמיה דרבא"
+   },
+   "problem": "Rava is the judge of the coin case and the speaker: no one is concerned for Rabbi Shimon's view. The write-up swaps the two names, making Rabbi Shimon reject a view of Rava.",
+   "fix": "Rava says no one is concerned for this view of Rabbi Shimon"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אתא לקמיה דרבא אמר"
+   },
+   "problem": "The sharecropper came before Rava, and Rava asked who gave the onions up to him.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "דחש להא דר' שמעון"
+   },
+   "problem": "The page says the opposite: no one is concerned for Rabbi Shimon's view; no such ruling is stated.",
+   "fix": "Leave empty, or state Rava's ruling."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Rabbi Yosei HaGelili spoke of offerings of lesser sanctity while they are alive",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ר' יוסי הגלילי כי קאמר"
+   },
+   "problem": "The brewer topic (lines 12 to 27) ends with the Gemara's answer about Rabbi Yosei HaGelili from lines 37 to 39.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the Mishnah, an owner's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "בלבד דתניא כיצד"
+   },
+   "problem": "The 'Go to the better ones' teaching is a baraita, not a Mishnah.",
+   "fix": "In the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ומנין היה יודע אם חושש"
+   },
+   "problem": "The question 'from where would he know' is part of the baraita, not the Gemara's own.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "שני בין שוגג בין מזיד"
+   },
+   "problem": "The Mishnah has two disputes (second tithe and consecrated property); the portion of offerings is undisputed. Rabbi Yehuda has no three rulings.",
+   "fix": "two disputes / two rulings"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "When he did it knowingly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ובהקדש במזיד קידש ובשוגג"
+   },
+   "problem": "For Rabbi Meir, knowingly with consecrated property the betrothal is valid; it is invalid when unknowing.",
+   "fix": "When he did it unknowingly."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "\"Unknowingly, he has betrothed\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בשוגג לא קידש"
+   },
+   "problem": "The Hebrew says unknowingly he has not betrothed.",
+   "fix": "Unknowingly, he has not betrothed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "to be exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן"
+   },
+   "problem": "The Hebrew says to become liable, not exempt.",
+   "fix": "to become liable for them to an oath offering"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "about them and then admits does not bring the guilt offering of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "למחצית שכר וחבירו"
+   },
+   "problem": "The English of Rashi lines 18 and 48 is interchanged.",
+   "fix": "Swap the two translations."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 240,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Tosefta and tractate citations in the English not checked against their sources"
+ ]
+}

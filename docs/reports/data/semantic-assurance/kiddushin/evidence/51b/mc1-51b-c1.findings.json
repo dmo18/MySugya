@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-51b-c1",
+ "daf": "51b",
+ "pageReading": "Lines 1-4: the story's man said \"one of you\"; first clause hard for Rava, last for Abaye; each explains. 4-12 Abaye: both as one, no; one of them, yes; \"the one fit for relations\", no; so too the story. 12-16 Rava: one of them is like both as one; the story was \"all of you and one of two sisters\". 16-18: a father betrothing his daughter without saying which excludes grown ones, so minors are included, against Rava. 18-20: one grown and one minor; \"grown daughters\" in general; what is new? 20-23: she made him her agent; he does not leave his benefit, nor the mitzvah resting on him. 23-27: two groups of daughters, Rabbi Meir. 27-30: known and then mixed up; the wording; against Rabbi Yosei. 30-35: one of two sisters; same answer; the latter clause on one or two brothers, chalitzah and then yibum. 35-40: two men and two sisters; same answer; latter clause cut off at one brother and two brothers.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The first clause is difficult for Abaye, and the last clause is difficult for Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לרבא קשיא רישא לאביי קשיא סיפא"
+   },
+   "problem": "Abaye and Rava are swapped through the whole topic. The first clause is difficult for Rava and the last for Abaye. Lines 4 to 12 (\"the one fit for me\") are Abaye's explanation, and lines 12 to 16 (one of the two is like both as one; \"all of you, and one of two sisters\") are Rava's. The background item is swapped too: on 51a lines 17 and 18 Abaye says that it is a betrothal and Rava says that it is not.",
+   "fix": "Swap the two names back in every listed field: the first clause is difficult for Rava, and the last clause is difficult for Abaye; Abaye reads \"the one of you who is fit for me\", Rava reads \"all of you, and one of two sisters\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is a betrothal that is \"not given over to relations\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ואינן מקודשות דקידושין שאין מסורין לביאה הן"
+   },
+   "problem": "On these lines the Gemara gives no reason; this reason is Rashi's.",
+   "fix": "Rashi explains that this is a betrothal that is \"not given over to relations\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Only three daughters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כשאין שם אלא גדולה וקטנה"
+   },
+   "problem": "There are two daughters, one grown and one minor.",
+   "fix": "Only two daughters"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the minor daughters too would be at least three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הא קטנות בכלל ודאיכא תרתי"
+   },
+   "problem": "Rashi says two, not three.",
+   "fix": "the minor daughters too would be at least two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אי הכי מאי למימרא"
+   },
+   "problem": "This is the Gemara's question about the teaching, not a statement of Rabbi Meir.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "A person does not set aside a mitzvah that rests on him and do a mitzvah that does not rest on him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לא שביק איניש מצוה דרמיא עליה"
+   },
+   "problem": "This principle belongs to the topic about the father and his daughters (lines 22 and 23). Nothing in lines 30 to 40 says it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The sister of a bound woman is permitted only by the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאחות זקוקה דרבנן היא ולא קנסי ליה להוציא"
+   },
+   "problem": "Rashi means that the prohibition is only rabbinic. \"Permitted\" reverses it and contradicts the next step, where the Sages forbid her.",
+   "fix": "The sister of a bound woman is forbidden only by the Sages"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דיקא נמי דקתני אינו יודע ולא קתני אין ידוע"
+   },
+   "problem": "No line decides the halacha between Abaye and Rava, and the topic is cut off at the foot of the amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: loose example",
+   "quote": "For example, he betrothed one of two sisters and does not know which",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הכא במאי עסקינן כשהוכרו ולבסוף נתערבו"
+   },
+   "problem": "The example uses the very words (\"does not know which\") that the Gemara explains as a betrothal that was given over to relations and forgotten later. The proper example is a man who did not say which.",
+   "fix": "For example, he betrothed one of two sisters without saying which, so each of them may be his wife's sister.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the brothers has performed chalitzah, her sister is forbidden to all of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "לקדשה לכל הבא דאית ליה הנאה"
+   },
+   "problem": "The English belongs to Rashi line 62, not to this line.",
+   "fix": "to betroth her to anyone who comes: \"From which he has benefit\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to betroth her to anyone who comes: \"From which he has benefit\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "האחין אסורה אחותה על כולן מדבריהם"
+   },
+   "problem": "The English belongs to Rashi line 46, not to this line.",
+   "fix": "the brothers has performed chalitzah, her sister is forbidden to all of them by the words of the Sages, because she is like his wife's sister: This is what we read: \"The wording is also exact, for it teaches 'and he does not know', and it does not teach 'and it is not known'\":"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "it also teaches that she is included",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "קידושיי לדידך קתני נמי דאינה בכלל"
+   },
+   "problem": "Rashi says that she is not included.",
+   "fix": "it also teaches that she is not included:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "said that all of them are forbidden to marry others",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "ואמר כולן מותרות להנשא לאחרים בלא גט"
+   },
+   "problem": "Rabbi Yosei says that they are all permitted to marry others without a get.",
+   "fix": "said that all of them are permitted to marry others"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 304,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Outside sources cited by the page (Kiddushin 64b, Yevamot 23b) were not opened."
+ ]
+}

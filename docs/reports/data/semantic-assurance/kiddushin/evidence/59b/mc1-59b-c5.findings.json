@@ -1,0 +1,210 @@
+{
+ "reviewId": "mc1-59b-c5",
+ "daf": "59b",
+ "pageReading": "L1-5 end of Reish Lakish's objection (from 59a): action undoes action and thought, thought undoes neither; it should undo a thought. L5-9 answer: thought in impurity is like action, by Rav Pappa's yitten/yuttan. L9-17 Rav Zevid sets the dispute on a woman who appointed an agent and retracted: Rabbi Yochanan she can, Reish Lakish she cannot. L17-20 terumah objection, Rava: householder separated first. L21-30 vessels objection of Reish Lakish and answer. L30-32 cancelled get; Reish Lakish refuted. L32-37 halakha like Rabbi Yochanan even in the first version; against halakha like Rav Nachman; agency cancelled, not the get. L37-45 Rav and Shmuel on 'betrothed to the second'; Rav Chisda's difficulty; Rav Yosef: Rav Yehuda teaches it on the last clause; condition or retraction. L45-50 parallel tannaitic dispute on 'from today and after death' and why both are needed. L50-53 Abaye by Rav's reasoning: thirty days, then twenty; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rabbi Yochanan (continued from 59a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "איתיביה ריש לקיש כל הכלים"
+   },
+   "problem": "The objection from vessels is Reish Lakish's, against Rabbi Yochanan. The context lines of 59a (line 51) say so and line 21 repeats it in the second version.",
+   "fix": "Reish Lakish (continued from 59a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9",
+   "quote": "Rabbi Yochanan, who says that it cannot, was in the middle of an objection to Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ר' יוחנן אמר חוזרת אתי דיבור ומבטל דיבור"
+   },
+   "problem": "Reversed. Rabbi Yochanan holds that a statement cancels a statement. Reish Lakish holds that it cannot, and he was objecting to Rabbi Yochanan (59a line 51).",
+   "fix": "Reish Lakish, who says that it cannot, was in the middle of an objection to Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of two lines exchanged)",
+   "quote": "and when he dies it is found to be a bill of divorce retroactively from that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לקמן פריך עלה רב חסדא"
+   },
+   "problem": "The English of Rashi lines 24 and 50 is exchanged. Line 24 says Rav Chisda raises a difficulty later, and line 50 says that when he dies the bill of divorce is found valid retroactively.",
+   "fix": "Line 24: \"Later on, Rav Chisda raises a difficulty about this: \"The Master, about\". Line 50: \"and when he dies it is found to be a bill of divorce retroactively from that\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "she is permitted to both of them without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "קידושי שניהם ואסורה לשניהם בלא"
+   },
+   "problem": "Rashi says she is forbidden to both without a bill of divorce from the other.",
+   "fix": "she is forbidden to both of them without"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (negation lost)",
+   "quote": "that they do lack",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וגילה דעתו שאין מחוסרין"
+   },
+   "problem": "Rashi says he showed that the vessels do NOT lack further finishing; that is what made them finished.",
+   "fix": "that they do not lack"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that in the first clause the first man did not say \"from now\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "דמתני' דלא אמר מעכשיו"
+   },
+   "problem": "It is Rashi who explains that in the first clause he did not say \"from now\". The Gemara only says \"first clause\". The topic's learningBlocker credits Rashi.",
+   "fix": "Rashi explains that in the first clause the first man did not say \"from now\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Abaye builds a case on Rav's reasoning, and on this amud the case is not yet finished.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אביי ולטעמיה דרב"
+   },
+   "problem": "Abaye's case stands on lines 50 to 53, in the last topic, not in lines 37 to 45.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3",
+   "quote": "The halacha follows Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "יתיב רב חסדא וקא קשיא ליה"
+   },
+   "problem": "No ruling stands on these lines. Rav Chisda only asks a question, and the topic's resolution says the dispute of Rav and Shmuel is not decided here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda HaNasi, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "צריכא דאילו אמר רב הלכה כרבנן"
+   },
+   "problem": "The answer \"it is necessary\" is the Gemara's, about the amoraim Rav and Shmuel. Rabbi Yehuda HaNasi does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learnerQuestion",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "בא אחד ואמר לה הרי את מקודשת לי מעכשיו ולאחר ל' יום ובא אחר"
+   },
+   "problem": "On this amud two men speak: one says thirty days, another twenty. The quiz answer and all other fields give two.",
+   "fix": "two men"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 736,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}

@@ -1,0 +1,219 @@
+{
+ "reviewId": "mc1-59b-c3",
+ "daf": "59b",
+ "pageReading": "Lines 1-5: Reish Lakish's objection from 59a goes on: a thought undoes neither action nor thought; why not a thought? 5-9: thought in impurity is like an action, by Rav Pappa's reading of written 'if he puts' and read 'if it is put'. 9-17: Rav Zevid attaches the dispute to a woman who appointed an agent and retracted: Rabbi Yochanan, she can; Reish Lakish, she cannot. 17-20 objection from terumah, Rava: the householder separated first, an action. 21-30 the vessels objection and the same answer. 30-32 the canceled bill of divorce; Reish Lakish refuted. 32-34 halakha like Rabbi Yochanan even in the first version. 34-37 against the halakha like Rav Nachman; canceled as agency, not as a bill of divorce. 37-41 Rav: betrothed to the second forever; Shmuel: until thirty days; Rav Chisda's difficulty, Rav Yosef: Rav Yehuda teaches it on the last clause. 41-45 'from now and after thirty': Rav lasting doubt, Shmuel until thirty; condition or retraction. 45-50 the tannaim on 'from today and after death', the Sages and Rabbi; why both statements were needed. 50-53 Abaye's case by Rav's reasoning, thirty then twenty days, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].prerequisiteKnowledge[1]",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8, P15",
+   "quote": "This follows Reish Lakish, who noted that a verse is written \"if he puts\" and read \"if it is put\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וכדרב פפא דרב פפא רמי כתיב כי יתן"
+   },
+   "problem": "Reish Lakish and Rav Pappa are exchanged through the topic. Rav Pappa reads the verse (line 6). The objection continued from 59a, and the dispute with Rabbi Yochanan, are Reish Lakish's (context 59a: איתיביה ר\"ל לר' יוחנן). It also contradicts the source notes and topic 2.",
+   "fix": "Exchange the two names back in every listed field"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the stage at which they can become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "כל הכלים יורדים לידי טומאתן במחשבה"
+   },
+   "problem": "The thought brings vessels to the stage at which they can become IMPURE.",
+   "fix": "(the stage at which they can become impure)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are similar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "כתיב כי יתן וקרינן כי יותן הא כיצד כי יותן דומיא דיתן"
+   },
+   "problem": "Two forms are compared, the written one and the read one.",
+   "fix": "The two are similar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר רב מקודשת לשני לעולם"
+   },
+   "problem": "The opinion on this step is Rav's, as the step's own text says.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the second's betrothal had time to take effect within the thirty days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שהרי ניתן לה זמן לחול בתוך ל'"
+   },
+   "problem": "This reason is Rashi's explanation of Rav; the Gemara gives no reason here.",
+   "fix": "Rashi explains that the second's betrothal had time to take effect within the thirty days"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "In matters of impurity, the Gemara says, thought is like an action.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שאני מחשבה דטומאה דכי מעשה דמי"
+   },
+   "problem": "This belongs to topics 1 and 2 (lines 5 and 27); lines 37 to 45 say nothing about impurity.",
+   "fix": "Delete the last sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אביי ולטעמיה דרב בא אחד ואמר לה"
+   },
+   "problem": "No ruling is stated; Abaye only sets out a case by Rav's reasoning and the sentence is cut off on this amud.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "where he did say \"from now\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "דמתני' דלא אמר מעכשיו"
+   },
+   "problem": "The negative is dropped: in the first clause he did NOT say \"from now\".",
+   "fix": "where he did not say \"from now\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "and when he dies it is found to be a bill of divorce retroactively from that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מקודשת ואינה מקודשת לעולם"
+   },
+   "problem": "The English of Rashi 28 and Rashi 50 is exchanged: 28 is the heading \"betrothed and not betrothed forever\"; 50 is about the bill of divorce found valid retroactively when he dies.",
+   "fix": "Exchange the two English lines"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "she is permitted to both of them without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "קידושי שניהם ואסורה לשניהם בלא"
+   },
+   "problem": "Rashi says she is forbidden to both of them without a bill of divorce from the other.",
+   "fix": "she is forbidden to both of them without"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 881,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}

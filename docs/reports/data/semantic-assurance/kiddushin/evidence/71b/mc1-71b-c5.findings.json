@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-71b-c5",
+ "daf": "71b",
+ "pageReading": "1: end of Rav Huna bar Tachlifa's answer from 71a (to marry him / to take a wife from him). 2-3 Rav Yosef: Babylonian speech suffices; now there are deceivers. 3-13 Ze'eiri avoids R. Yochanan's daughter; R. Yochanan argues from the ten lineages that the unfit also stayed; R. Elazar's saying on Ezra escaped him. 13-31 Ulla and Rav Yehuda on the unmarried son: do we know our own origin (Zion verse, ivory beds verse, R. Yosei b. R. Chanina, R. Abbahu); go after silence as in the West. 31-37 Rav: silence is lineage, Bar Shapi Chala check; Rav Yehuda in Rav's name on two people, R. Yehoshua b. Levi on two families. 37-39 Rav Pappa the Elder in Rav's name on four lands. 39-50 borders: width, Tigris above and below (two Appamyas), Euphrates above; the curse over Rav's border and two answers about Shmuel's. 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "Rav treats silence as the sign of lineage in Babylonia, and says that when two people provoke each other there is a trace of unfitness in one of them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רב שתיקותיה דבבל היינו יחוסא"
+   },
+   "problem": "This sentence belongs to topic 4 (lines 31 to 35). Topic 1 covers lines 1 to 3, which say nothing of silence or quarrels.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב יהודה אמר רב אם ראית שני בני אדם"
+   },
+   "problem": "The saying about two people is Rav Yehuda's in the name of Rav, not Rabbi Yehoshua's.",
+   "fix": "Rav Yehuda in the name of Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר ר' יהושע בן לוי אם ראית שתי משפחות"
+   },
+   "problem": "The saying about two families is Rabbi Yehoshua ben Levi's. No Rav Yehuda ben Levi is on the page; the summary has the right name.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: look for a quiet family.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שאל לך משפחה שתקנית"
+   },
+   "problem": "'Seek a quiet family' is Rashi's explanation; the Gemara says only 'go after the silence'.",
+   "fix": "Rashi explains: look for a quiet family."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3",
+   "quote": "Rabbi Chanina's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "זיל בתר שתיקותא"
+   },
+   "problem": "No Rabbi Chanina speaks here (only Rabbi Yosei son of Rabbi Chanina, whose verse reading is ridiculed), and no halacha is stated. The topic is narrative.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "תרתי אפמייא הויין"
+   },
+   "problem": "The Gemara says there are two towns called Appamya; the step's own label also says two.",
+   "fix": "There are two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ואב\"א לעולם"
+   },
+   "problem": "Only two answers are given: he cursed over Shmuel's all the more, or he did not because the bridge stood lower down.",
+   "fix": "two answers"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "people born of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ממזרים גמורים כולם"
+   },
+   "problem": "A mamzer is born of certain forbidden unions, which is why Rashi uses the word for the unfit. 'Permitted' reverses it.",
+   "fix": "people born of certain forbidden unions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa the Elder in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אלא עד מושכני ומושכני בכלל"
+   },
+   "problem": "The conclusion about Mushekanei is the Gemara's own, explaining Shmuel. Rav Pappa the Elder spoke only the line on the four lands (line 37).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "he [Ze'eiri] did want her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ולא היה חפץ בה"
+   },
+   "problem": "Rashi says he did not want her; the negative is lost.",
+   "fix": "and he [Ze'eiri] did not want her, because"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "included. \"One is fit\" - the upper one. \"And one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "איזו אשה מיוחסת"
+   },
+   "problem": "This is the English of Rashi line 63. Line 13 says 'which woman is of good lineage' and opens 'Go after'.",
+   "fix": "which woman is of good lineage. \"Go after"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "which woman is of good lineage. \"Go after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "בכלל חדא כשירה העליונה"
+   },
+   "problem": "This is the English of Rashi line 13. Line 63 completes 'it is not included' and says that the fit one is the upper one.",
+   "fix": "included. \"One is fit\" - the upper one. \"And one"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "toward the north; and on the bank of the Tigris, on the east of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לבבל כדאמר בעלמא"
+   },
+   "problem": "This is the English of Rashi line 58. Line 41 says that the Euphrates goes down to Babylonia, as is said in Shabbat 65b.",
+   "fix": "to Babylonia, as is said elsewhere (Shabbat, page 65b):"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to Babylonia, as is said elsewhere (Shabbat, page 65b):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לצפון ועל שפת חדקל במזרחה"
+   },
+   "problem": "This is the English of Rashi line 41. Line 58 says toward the north, on the bank of the Tigris, on the east of Babylonia.",
+   "fix": "toward the north; and on the bank of the Tigris, on the east of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 634,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's cross references (Shabbat 65b, Rosh Hashanah 23b, Bava Metzia 60a) against those pages"
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-76b-c4",
+ "daf": "76b",
+ "pageReading": "L1-3 Rav Adda bar Ahava's teaching = Levite/Israelite woman; baraita reconciled (one pair). L3-12 Rav Yehuda/Rav: R. Meir vs Sages presume fit; Rav Chama's report; two versions. L12-20 altar, platform, Sanhedrin reasons and verses. L20-24 public officers, mamzer contradiction, Abaye: Jerusalem. L24-26 charity collectors. L26-36 convert host, Rav Beivai, Rav Yosef, Abaye, practice. L36-37 R. Yosei; L37-46 troops of David, Zelek, Uriah, Ittai, 400 youths; L47 Mishnah heading.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chama bar Gurya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "רב חמא בר גוריא"
+   },
+   "problem": "The teaching explained as being about a Levite or Israelite woman ('four mothers that are twelve') is Rav Adda bar Ahava's (previous amud: רב אדא בר אהבה תני), not Rav Chama bar Gurya's, who appears only in the later report about an objection.",
+   "fix": "Rav Adda bar Ahava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "והאמר רב חמא"
+   },
+   "problem": "The report from Rav that our Mishnah speaks of an objection (and 'if an objection is raised, one must check') is Rav Chama bar Gurya's, not Rav Adda bar Ahava's.",
+   "fix": "Rav Chama bar Gurya"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Shall we say it agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מי לימא פליגא"
+   },
+   "problem": "פליגא means it disagrees.",
+   "fix": "\"Shall we say it disagrees\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "but they would go down into the battle with Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אבל לא היו יורדין"
+   },
+   "problem": "Rashi says they would NOT go down into the battle.",
+   "fix": "but they would not go down into the battle with Israel"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "he was not particular about converts. \"But did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מיוחסין משום שכינה"
+   },
+   "problem": "This is the English of rashi 58.",
+   "fix": "of traced lineage because of the Divine Presence. For the sake of prophecy"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "of traced lineage because of the Divine Presence. For the sake of prophecy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לא הקפיד על הגרים"
+   },
+   "problem": "This is the English of rashi 21.",
+   "fix": "he was not particular about converts. \"But did not"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "איכא דאמרי אמר רב יהודה"
+   },
+   "problem": "The page gives two versions and states no ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ולא מסנהדרין ולמעלה"
+   },
+   "problem": "The topic's lines have three stopping points (altar, platform, Sanhedrin), not four.",
+   "fix": "three"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rav Yosef teaches that every appointment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כל משימות שאתה משים"
+   },
+   "problem": "The convert ruling (lines 26 to 34) is appended to the public-officers topic (lines 20 to 26).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "למימרא דלא מוקמינן מפסולים"
+   },
+   "problem": "The contradiction is raised anonymously by the Gemara; Abaye only answers it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rav Yosef disagrees that the verse's words fit him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמו מישראל מקרב אחיך"
+   },
+   "problem": "Rav Yosef says the words DO apply to one whose mother is from Israel.",
+   "fix": "Rav Yosef agrees that the verse's words fit him"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says: Rabbi Yosei says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רבי יוסי אומר אף"
+   },
+   "problem": "Rabbi Yosei's words are from the Mishnah, not a baraita.",
+   "fix": "The Mishnah says: Rabbi Yosei says"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 793,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Tosefta Hagiga 2:4 citation in the English of the line 12 segment cannot be checked from the page."
+ ]
+}

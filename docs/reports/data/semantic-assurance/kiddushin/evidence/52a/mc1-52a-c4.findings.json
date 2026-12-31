@@ -1,0 +1,381 @@
+{
+ "reviewId": "mc1-52a-c4",
+ "daf": "52a",
+ "pageReading": "1-4 latter clause continued from 51b: one brother chalitza with both, of two one chalitza one yibum; only chalitza first. 4-9 Tavyumei's baraita: five sons, five daughters, five gittin; one died, four and chalitza. 9-12 not explicable as known then mixed; refutation of Rava; halacha like Abaye in ya'al kagam. 12-23 Rav: four laws from the mishna of five women, three held: sheviit produce, stolen goods even hers, woman as agent even to become co-wife; fourth is kiddushin not given to relations, omitted because he doubts Abaye or Rava. 23-28 R. Zeira before R. Yochanan; did Rav say like me. 29-34 objection from a baraita, answered as her stolen goods, last clause explains the first. 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "Abaye is refuted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תיובתא דרבא תיובתא"
+   },
+   "problem": "The baraita refutes Rava, not Abaye.",
+   "fix": "Rava is refuted"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "is not a betrothal, is refuted, and the halacha follows Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "The sides are swapped: Rava holds it is not a betrothal and is refuted; the halacha follows Abaye.",
+   "fix": "Rava, who holds ... is not a betrothal, is refuted, and the halacha follows Abaye"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "Abaye holds that a betrothal that is not given to marital relations is not a betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תיובתא דרבא תיובתא"
+   },
+   "problem": "It is Rava who holds this; Abaye holds it is a betrothal, so the baraita threatens Rava.",
+   "fix": "Rava holds that ... is not a betrothal ... To keep it from refuting Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "Abaye is refuted, and the halacha follows Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "Rava is refuted and the halacha follows Abaye.",
+   "fix": "Rava is refuted, and the halacha follows Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "the halacha follows Rava in the cases of ya'al kagam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "The halacha follows Abaye in these six cases and Rava elsewhere.",
+   "fix": "the halacha follows Abaye in the cases of ya'al kagam ... elsewhere Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "This is a refutation of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תיובתא דרבא תיובתא"
+   },
+   "problem": "The Gemara says it is a refutation of Rava.",
+   "fix": "This is a refutation of Rava. ... Rava holds"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "The halacha follows Rava in ya'al kagam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "The Gemara rules like Abaye in ya'al kagam; everywhere else like Rava.",
+   "fix": "The halacha follows Abaye in ya'al kagam ... everywhere else like Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "Rava holds that it is a valid betrothal, and Abaye holds that it is not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "The ruling follows Abaye, and it is Abaye who holds the betrothal valid and Rava who holds it is not.",
+   "fix": "The halacha follows Abaye ... Abaye holds it valid, Rava does not"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "for the halachot that follow Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "כוותיה דאביי ביע\"ל"
+   },
+   "problem": "The mnemonic marks the cases where Abaye is followed.",
+   "fix": "for the halachot that follow Abaye"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong side of the dispute",
+   "quote": "is brought as a refutation of Abaye",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-052a-l09",
+    "quote": "תְּיוּבְתָּא דְרָבָא"
+   },
+   "problem": "A source that accepts such a betrothal refutes Rava, who denies it, not Abaye.",
+   "fix": "is brought as a refutation of Rava"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that it surely does",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "דודאי קידושין שלא"
+   },
+   "problem": "That the Mishnah surely teaches something about it is Rashi's explanation; the Gemara says only that Rav was in doubt.",
+   "fix": "Rashi explains that it surely does"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "what she did is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "כיון דעבדא עבדא"
+   },
+   "problem": "Rashi says that once she has acted, it is done, that is, her agency is valid.",
+   "fix": "what she did is valid"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's lines",
+   "quote": "From the Mishnah's mention of the Sabbatical year, the Gemara learns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ושל שביעית היתה"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 14-19) and is not on this topic's lines 23-35.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מיתיבי קידשה בגזל"
+   },
+   "problem": "The objection from the baraita is raised anonymously by the Gemara against Rav's law, not by Rabbi Yochanan.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מי אמר רב כוותי"
+   },
+   "problem": "The page states no ruling in favour of Rabbi Yochanan.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "should not be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לא לישתרי"
+   },
+   "problem": "The Hebrew means it should not be PERMITTED.",
+   "fix": "should not be permitted"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "and we do say that since she accepted it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ולא אמרינן מדקבילתיה"
+   },
+   "problem": "The negation is missing: we do NOT say this.",
+   "fix": "and we do not say that since she accepted it"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "he is wondering in surprise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "גט מכולן"
+   },
+   "problem": "This English belongs to Rashi line 55; line 17 says a get from all of them, and chalitza from one of them.",
+   "fix": "a get from all of them. \"And chalitza from one of them\" - perhaps"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a get from all of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "אתמוהי אתמה משום"
+   },
+   "problem": "This English belongs to Rashi line 17; line 55 says it enters your mind that he is asking in surprise because he does not agree.",
+   "fix": "it enters your mind that he is wondering in surprise, because he does not agree with it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 525,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 12
+ },
+ "notChecked": []
+}
