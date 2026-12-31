@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "103a",
- "candidateFingerprint": "bbbb89668524c4b3f8f4f095335af1ea7cf005512e8bbc16e226899f009e919f",
+ "candidateFingerprint": "8f03193457874237c621499edef75b6e25ad9e083b5295758c4a6f12c3583d14",
  "layerFingerprints": {
-  "writeup": "be2961a05ae813c4a299377b6080ececd84ae07c322af07071f59daa802ee224",
+  "writeup": "3e3e29582177d812de44041ad94f46a657f2f86b6d06f4036cff415b2cf070a9",
   "rashiEn": "11b6469b7baea48c4babd17242422fce7479a47418b7bb2fb41afbd37024499f",
   "rashiLink": "1d0e4564780a04dd786ab08d8e62b9c6e1f26b98bccaaf7498004999b26faad7",
   "segmentEn": "5c3620a6e5c99997833182202aae5aa5411692401fd1f2ffc2ba570d9cba08e1",
@@ -78,16 +78,83 @@
     "handback": "f4053a2afc54a55de371448a3d0ee743cf1b48f3450f4b2b710ce24385931330"
    },
    "ledgerEntries": 243,
-   "ledgerClaims": 378,
+   "ledgerClaims": 378
+  },
+  {
+   "reviewId": "mc1-103a-c3",
+   "contextId": "a5bf7a737e82e5b85",
+   "role": "confirmation",
+   "candidateFingerprint": "8f03193457874237c621499edef75b6e25ad9e083b5295758c4a6f12c3583d14",
+   "reviewerModel": "opus",
+   "agentId": "a5bf7a737e82e5b85",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5333e2d6c7d85784a6756dbca81bc800f85d648c468d912b0e106936433486f3",
+    "handback": "1d1f7daa52cd3e6b5e21bc61cbd65635a4f41d9c9a217863342f603a9ed732de",
+    "key": "f5da664ad82c0c06f8011b36d9931be85f5b73c24e0858e1aaca210935731bc7"
+   }
+  },
+  {
+   "reviewId": "mc1-103a-c4",
+   "contextId": "a56396c722f663eca",
+   "role": "confirmation",
+   "candidateFingerprint": "8f03193457874237c621499edef75b6e25ad9e083b5295758c4a6f12c3583d14",
+   "reviewerModel": "sonnet",
+   "agentId": "a56396c722f663eca",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "bf8f10cff8d4d7da1b48722c846adbfe993b271987427e3e0407541a0efca3ec",
+    "handback": "2dd9303b81bba7904ce4f9ece33ac95cc5c5c497922f7977c309bf718aef8bd1",
+    "key": "e2bc3a5ab191ee2e86d668a8bece03a6a94d5cfb010dc338ef3fab0a6fee9515"
+   }
+  },
+  {
+   "reviewId": "mc1-103a-l3",
+   "contextId": "aee615cb5f7f8fb20",
+   "role": "ledger",
+   "candidateFingerprint": "8f03193457874237c621499edef75b6e25ad9e083b5295758c4a6f12c3583d14",
+   "reviewerModel": "sonnet",
+   "agentId": "aee615cb5f7f8fb20",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "217aa7aa2f8db6103fb41f8d424526545709b72b71c357d5f19f5d7f6caf3c03",
+    "handback": "c5e787f861ac0fd3f0bb8bc443f9cfa4a73e0e145ff642b7e23fc101d90ce6b1"
+   },
+   "ledgerEntries": 243,
+   "ledgerClaims": 289,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "3d252e20b4778d4966e875ed655b2c313c943d447a78db73e3d2209ee8cc2980",
- "independentRulingsSha256": "f9359a2b51c1a88b060888169d7f40f666d5f852a3e0fc4e24d23325ca2a94b9",
+ "adjudicationSha256": "a09ee0e748290f8566a9154da9a53906905c1c7450b53ec423f18d382e3c248a",
+ "independentRulingsSha256": "bdeb9501d446daa33f76798d2cb60d7a5c04044801dbff90856a538f6b676732",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-103a-c2 F12 line l03: Sefaria's added words mix 'him, i.e., the purchaser' with 'I purchased' (S3)"
@@ -104,6 +171,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found on this range.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
-  "The claim ledger is the second full audit of this page (l2). The first (l1, another opus session) also recorded no defect, but its hand-back message was too short for the record."
+  "The claim ledger is the second full audit of this page (l2). The first (l1, another opus session) also recorded no defect, but its hand-back message was too short for the record.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: Rashi's case of the Exilarch's name on the deed, why Rav Kahana may or may not take the money, what \"pulled\" means, why the robber may not give it to the son, what the fifth is, and who \"he\" is in each ruling."
  ]
 }
