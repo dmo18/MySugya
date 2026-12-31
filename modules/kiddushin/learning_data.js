@@ -195383,10 +195383,10 @@ const DAF_CONTENT = {
           resolution: "The Gemara separates a case where the marriage had been arranged from one where it had not. Rava does not rely on Rabbi Shimon's view about the coins, and he asks the sharecropper who gave up the onions to him. With a bundle, the sharecropper can tell the owner to take a bundle too.",
           takeaway: {
             type: "conceptual",
-            text: "In the case of property stolen from the woman, the Gemara distinguishes between a man who had arranged the marriage with her and one who had not."
+            text: "In the case of property stolen from the woman, she is betrothed if the man had arranged the marriage with her beforehand, and she is not betrothed if he had not."
           },
           ahaMoment: "Rashi explains why the arrangement matters: when she accepted her own stolen property in the name of kiddushin, she gave it up to him.",
-          learningBlocker: "Rava's answer about the coins is short. He says that no one is concerned for Rabbi Shimon's view, and Rabbi Shimon's view is that in an ordinary robbery the owner has given up on his property.",
+          learningBlocker: "Rava's answer about the coins is short. He says that no one is concerned for Rabbi Shimon's view, and Rabbi Shimon's view is that in an ordinary robbery the owner has given up on his property. What follows is left unsaid: without that view the coins still belong to their owner, so she is not betrothed.",
           memoryAnchor: "\"I took a bundle, you take a bundle.\""
         },
         lines: [
@@ -195406,7 +195406,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Our Mishnah and Rav",
             speaker: "Gemara (continued from 52a)",
-            text: "But our Mishnah is about property stolen from her, and Rav says she is not betrothed! Rashi explains that the Mishnah teaches that it was theirs, and Rav inferred from it that she would not be betrothed if it were not seventh-year produce.",
+            text: "This is raised against the teaching that a woman is betrothed with property stolen from her. But our Mishnah is about property stolen from her, and Rav says she is not betrothed! Rashi explains that the Mishnah teaches that the produce was the women's own, and Rav inferred from it that she would not be betrothed if it were not seventh-year produce.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195421,7 +195421,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Had he arranged the marriage?",
             speaker: "Gemara",
-            text: "This is not difficult. This one is where he had arranged the marriage with her, and that one is where he had not. Rashi explains that the case where she is betrothed is the one where he had arranged it: when she accepted her own stolen property in the name of kiddushin, she gave it up to him.",
+            text: "This is not difficult. One teaching is where he had arranged the marriage with her, and our Mishnah, as Rav reads it, is where he had not. Rashi explains that the case where she is betrothed is the one where he had arranged it: when she accepted her own stolen property in the name of kiddushin, she gave it up to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195457,7 +195457,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "No one is concerned for Rabbi Shimon's view",
             speaker: "Rava",
-            text: "That man came before Rava. Rava said: There is no one who is concerned for this view of Rabbi Shimon, who said that an ordinary robbery is a case where the owner has given up. Rashi explains Rabbi Shimon's reason: since the owner knows who robbed him and cannot recover it from him, he gives up.",
+            text: "That man came before Rava. Rava said: There is no one who is concerned for this view of Rabbi Shimon, who said that an ordinary robbery is a case where the owner has given up. Rashi explains Rabbi Shimon's reason: since the owner knows who robbed him and cannot recover it from him, he gives up. Since Rava does not rely on this view, the owner has not given up, the coins are not the man's, and she is not betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195499,7 +195499,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "\"Who gave this up to you?\"",
             speaker: "Rava",
-            text: "He said to him: Who gave this up to you? Rashi explains: who gave up to you the householder's share?",
+            text: "He said to him: Who gave this up to you? Rashi explains: who gave up to you the householder's share? Rava means that no one gave it up, so the sharecropper could not betroth with it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195514,7 +195514,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "A bundle is different",
             speaker: "Gemara",
-            text: "This applies to a handful. But with a bundle he can say to him: I took a bundle, you take a bundle, one bundle is like another. Rashi explains that vegetables are usually divided in bundles, and all the bundles are equal.",
+            text: "This applies to a handful. But with a bundle he can say to him: I took a bundle, you take a bundle, one bundle is like another. Rashi explains that vegetables are usually divided in bundles, and all the bundles are equal. So the bundle he took counts as his own share.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195562,7 +195562,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "How does the Gemara answer the objection from our Mishnah and Rav?",
-            answer: "It separates two cases: in one he had arranged the marriage with her, and in the other he had not.",
+            answer: "It separates two cases: if he had arranged the marriage with her, she is betrothed, and if he had not, she is not betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195627,7 +195627,7 @@ const DAF_CONTENT = {
             text: "Rava says that \"Go to the better ones\" was said about terumah alone, and it does not make the brewer's betrothal valid."
           },
           ahaMoment: "Rashi explains the difference: the produce stands to have terumah separated from it. But when a person took for himself, the owner speaks out of embarrassment and is not pleased with what was already taken.",
-          learningBlocker: "In the baraita, the words \"Go to the better ones\" are not enough. The terumah is valid if better ones are found, and if they are not found it is not valid.",
+          learningBlocker: "In the baraita, the words \"Go to the better ones\" are not enough. The terumah is valid if better ones are found, and if they are not found it is not valid. In that case, Rashi explains, the owner's words are a rebuke and not an agreement.",
           memoryAnchor: "\"Go to the better ones\": for terumah alone."
         },
         lines: [
@@ -195692,7 +195692,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "For terumah alone",
             speaker: "Rava",
-            text: "He came before Rava. Rava said: They said \"Go to the better ones\" for the matter of terumah alone.",
+            text: "The brewer came before Rava. The question is whether the owner's words show that he agrees, as the words \"Go to the better ones\" can show when terumah was separated. Rava said: They said \"Go to the better ones\" for the matter of terumah alone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195713,7 +195713,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "Terumah without the owner's knowledge",
             speaker: "Baraita",
-            text: "How did they say that if one separates terumah without the owner's knowledge, his terumah is terumah? He went into another's field, gathered and separated terumah without permission. If the owner is concerned about robbery, his terumah is not terumah. If not, his terumah is terumah. Rashi explains \"concerned\": the householder minds what he did.",
+            text: "This baraita is the source of the words \"Go to the better ones\". How did they say that if one separates terumah without the owner's knowledge, his terumah is terumah? He went into another's field, gathered and separated terumah without permission. If the owner is concerned about robbery, his terumah is not terumah. If not, his terumah is terumah. Rashi explains \"concerned\": the householder minds what he did.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195755,7 +195755,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Are there better ones?",
             speaker: "Baraita",
-            text: "If the householder came and found him and said to him, \"Go to the better ones\": if better ones than these are found, his terumah is terumah, and if not, his terumah is not terumah.",
+            text: "If the householder came and found him and said to him, \"Go to the better ones\": if better ones than these are found, his terumah is terumah, and if not, his terumah is not terumah. Rashi explains the second case: the owner is then rebuking him, as if to say, \"If you had found better ones, you would have robbed me of those too.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195776,7 +195776,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The owners add to it",
             speaker: "Baraita",
-            text: "If the owners were gathering and adding, either way his terumah is terumah. Rashi explains \"either way\": whether or not there are better ones.",
+            text: "If the owners were gathering and adding, either way his terumah is terumah. Rashi explains \"either way\": whether or not there are better ones. By adding produce themselves, the owners show that they agree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195797,7 +195797,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Here it was embarrassment",
             speaker: "Rava",
-            text: "But here he acted out of embarrassment, and she is not betrothed. Rashi explains that the owner says this out of embarrassment, but he is not pleased with what was already done.",
+            text: "But here the owner of the beer acted out of embarrassment, and she is not betrothed. Rashi explains that the owner says this so that the brewer should not be embarrassed, but he is not pleased with what was already done.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196003,7 +196003,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Consecrated property: Rabbi Yehuda",
             speaker: "Rabbi Yehuda",
-            text: "Unknowingly he has betrothed, and knowingly he has not betrothed.",
+            text: "Unknowingly he has betrothed, and knowingly he has not betrothed. Rashi says that the reasons for both views are explained in the Gemara.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196144,7 +196144,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "\"Against the Lord\"",
             speaker: "Rabbi Yosei HaGelili, in a baraita",
-            text: "\"And commits a trespass against the Lord\": this includes offerings of lesser sanctity, which are his property. Rashi explains that it makes one liable for them to an offering for an oath.",
+            text: "\"And commits a trespass against the Lord\": this includes offerings of lesser sanctity, which are his property. Rashi explains that this is about the offering brought by one who swore falsely about another person's deposit and then admitted it. The Torah says of him \"and he lies to his fellow\", so consecrated things are usually not included, but these are, because they are their owner's property. If so, he should be able to betroth with them, against our Mishnah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196186,7 +196186,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "The table of the Most High",
             speaker: "Gemara",
-            text: "What is the reason? When they receive it, they receive it from the table of the Most High. Rashi explains that \"they\" are the priests, for the breast and thigh, and the owners, for the meat.",
+            text: "What is the reason? When they receive it, they receive it from the table of the Most High. Rashi explains that \"they\" are the priests, for the breast and thigh, and the owners, for the meat. He adds that the meat becomes permitted only through the altar service, when parts are offered up and the blood is thrown. So the share is given to them by Heaven, and on this answer it is not their own property to betroth with.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196201,7 +196201,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"With his portion\"",
             speaker: "Gemara",
-            text: "The wording also fits, for it teaches: One who betroths with his portion, whether from offerings of the most sacred order or from offerings of lesser sanctity, has not betrothed. Learn from this. Rashi explains \"with his portion\": after they divided it.",
+            text: "The wording also fits, for it teaches: One who betroths with his portion, whether from offerings of the most sacred order or from offerings of lesser sanctity, has not betrothed. Learn from this. Rashi explains \"with his portion\": after they divided it. The meat is divided only after slaughter, so the Mishnah is speaking of that time.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196378,7 +196378,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A woman in the courtyard?",
             speaker: "Rabbi Yehuda",
-            text: "Rabbi Yehuda grew angry and said to them: Did I not tell you not to let Rabbi Meir's students in here? And how would a woman be in the Temple courtyard? Rashi explains that offerings of the most sacred order become disqualified if they are taken out of the courtyard, and women do not enter it.",
+            text: "Rabbi Yehuda grew angry and said to them: Did I not tell you not to let Rabbi Meir's students in here? And how would a woman be in the Temple courtyard? Rashi explains that offerings of the most sacred order become disqualified if they are taken out of the courtyard, and women do not enter it. So, he objects, the case in this teaching could not happen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196399,7 +196399,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "\"What will become of the Torah?\"",
             speaker: "Rabbi Yosei",
-            text: "They will say: Meir died, Yehuda grew angry, Yosei was silent. What will become of the words of Torah?",
+            text: "They will say: Meir died, Yehuda grew angry, Yosei was silent. What will become of the words of Torah? Rabbi Yosei means that Rabbi Yehuda's objection should not be left without an answer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196414,7 +196414,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A father or an agent",
             speaker: "Rabbi Yosei",
-            text: "Is it not usual for a man to accept kiddushin for his daughter in the courtyard? And is it not usual for a woman to appoint an agent to accept her kiddushin in the courtyard? Rashi explains that the daughter is a minor or a na'arah (a girl who has just come of age).",
+            text: "Is it not usual for a man to accept kiddushin for his daughter in the courtyard? And is it not usual for a woman to appoint an agent to accept her kiddushin in the courtyard? Rashi explains that the daughter is a minor or a na'arah (a girl who has just come of age). It is her father who accepts her kiddushin. In both cases the woman herself does not need to be in the courtyard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196450,7 +196450,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Betrothed or not?",
             speaker: "Rabbi Yehuda; Rabbi Yosei",
-            text: "It is taught in a baraita: Rabbi Yehuda says she is betrothed. Rabbi Yosei says she is not betrothed.",
+            text: "It is taught in a baraita about a man who betroths a woman with his portion of the offerings: Rabbi Yehuda says she is betrothed. Rabbi Yosei says she is not betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196607,7 +196607,7 @@ const DAF_CONTENT = {
       {
         he: "מִשֻּׁלְחַן גָּבוֹהַּ",
         translit: "mishulchan gavoah",
-        en: "From the table of the Most High: how the Gemara says the share is received after slaughter."
+        en: "From the table of the Most High: after slaughter, the share comes to the priests and the owners from Heaven. Rashi explains that the altar service is what permits the meat."
       }
     ],
     rashiLines: [
