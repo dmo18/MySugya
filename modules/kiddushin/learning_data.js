@@ -274099,7 +274099,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Two different situations",
             speaker: "Rav Huna bar Tachlifa in the name of Rav (continued from 71a)",
-            text: "One statement is about marrying a woman to him, and the other is about removing a woman from him. Rashi explains that before a marriage an unknown case needs checking, but if he has already married her, we do not remove her when nothing is known.",
+            text: "One statement is about marrying a woman to him, and the other is about removing a woman from him. Rashi explains that before a marriage an unknown case needs checking, but if he has already married her, we do not remove her when nothing is known. So an unknown lineage is not enough for a new marriage, but it does not end an existing one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274135,7 +274135,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Now there are deceivers",
             speaker: "Gemara",
-            text: "But nowadays, when there are deceivers, we are concerned. Rashi explains that they teach the Babylonian way of speaking in order to have a man presumed to be of good lineage.",
+            text: "But nowadays, when there are deceivers, we are concerned. Rashi explains that they teach the Babylonian way of speaking in order to have a man presumed to be of good lineage. So a man's speech alone is no longer relied on.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274242,7 +274242,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Ze'eiri avoids marrying Rabbi Yochanan's daughter",
-          whats: "Ze'eiri kept avoiding Rabbi Yochanan, who used to tell him to marry his daughter. Rashi explains that Ze'eiri did not want her because she was from Eretz Yisrael and he was from Babylonia. One day they were walking on the road and came to a pool of water, and Ze'eiri carried Rabbi Yochanan across on his shoulders. Rabbi Yochanan said to him: our Torah is fit, but our daughters are not fit? He asked whether the reason was the Mishnah that ten lineages went up from Babylonia. He answered that not all the priests, Levites and Israelites went up; just as some of these were left behind, some of those were left behind too. The Gemara says that a statement of Rabbi Elazar escaped him: Ezra did not go up from Babylonia until he had made it like clean fine flour, and then he went up.",
+          whats: "Ze'eiri kept avoiding Rabbi Yochanan, who used to tell him to marry his daughter. Rashi explains that Ze'eiri did not want her because she was from Eretz Yisrael and he was from Babylonia. One day they were walking on the road and came to a pool of water, and Ze'eiri carried Rabbi Yochanan across on his shoulders. Rabbi Yochanan said to him: our Torah is fit, but our daughters are not fit? He asked whether the reason was the Mishnah that ten lineages went up from Babylonia. He answered that not all the priests, Levites and Israelites went up; just as some of these were left behind, some of the unfit were left behind too. The Gemara says that a statement of Rabbi Elazar escaped him: Ezra did not go up from Babylonia until he had made it like clean fine flour, and then he went up.",
           hint: "Who stayed behind in Babylonia when the ten lineages went up?"
         },
         learning: {
@@ -274254,7 +274254,7 @@ const DAF_CONTENT = {
             type: "conceptual",
             text: "Rabbi Yochanan argues that some of the unfit stayed in Babylonia just as some of the priests, Levites and Israelites did, while Rabbi Elazar says that Ezra made Babylonia like clean fine flour before he went up."
           },
-          ahaMoment: "Rabbi Yochanan makes his point while he is being carried: his Torah is fit in Ze'eiri's eyes, so why not his daughter?",
+          ahaMoment: "Rabbi Yochanan makes his point while he is being carried: Rashi explains that Ze'eiri is his student and finds his Torah fit, so why not his daughter?",
           learningBlocker: "In the words \"some of these were left, and some of those were left,\" the first group is the priests, Levites and Israelites. The second group is the unfit, who, as Rashi explains, Ze'eiri thought had all gone up.",
           memoryAnchor: "Ezra made Babylonia like clean fine flour, and then he went up."
         },
@@ -274314,7 +274314,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Our Torah but not our daughters?",
             speaker: "Rabbi Yochanan",
-            text: "Our Torah is fit, but our daughters are not fit? What is your reasoning?",
+            text: "Our Torah is fit, but our daughters are not fit? What is your reasoning? Rashi explains: you are my student and my Torah is fit for you, but my daughter you do not want.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274335,7 +274335,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Perhaps the Mishnah is the reason",
             speaker: "Rabbi Yochanan, citing the Mishnah",
-            text: "Perhaps you rely on what we learned: ten lineages went up from Babylonia, priests, Levites and others. Rashi explains that Ze'eiri thought that all the unfit had gone up.",
+            text: "Perhaps you rely on what we learned: ten lineages went up from Babylonia, priests, Levites and others. Rashi explains that Ze'eiri presumed the people of Babylonia to be of good lineage, because he thought that all the unfit had gone up from there to Eretz Yisrael. That would be his reason to refuse a wife from Eretz Yisrael.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274350,7 +274350,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Not everyone went up",
             speaker: "Rabbi Yochanan",
-            text: "Did all the priests, Levites and Israelites go up? Just as some of these were left behind, some of those were left behind too.",
+            text: "Did all the priests, Levites and Israelites go up? Just as some of these were left behind, some of the unfit were left behind too. So Babylonia also has people of unfit lineage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274365,7 +274365,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "What Rabbi Yochanan overlooked",
             speaker: "Gemara, citing Rabbi Elazar",
-            text: "This statement of Rabbi Elazar escaped him: Ezra did not go up from Babylonia until he had made it like clean fine flour, and then he went up.",
+            text: "This statement of Rabbi Elazar escaped him: Ezra did not go up from Babylonia until he had made it like clean fine flour, and then he went up. The picture of clean flour means that no people of unfit lineage were left mixed in there. So Rabbi Yochanan's argument, that some of the unfit stayed behind, falls.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274415,7 +274415,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What does Rabbi Yochanan answer to the reasoning from the ten lineages?",
-            answer: "Not all the priests, Levites and Israelites went up from Babylonia. Just as some of them were left behind, some of the others were left behind too.",
+            answer: "Not all the priests, Levites and Israelites went up from Babylonia. Just as some of them were left behind, some of the unfit were left behind too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274558,7 +274558,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "If that child is fit, another doubt",
             speaker: "Ulla",
-            text: "And if you say that when a gentile or a slave has relations with a Jewish woman the child is fit, perhaps we come from those of whom it is written that they lie on beds of ivory and sprawl on their couches [Amos 6:4].",
+            text: "And if you say that this is no flaw, because when a gentile or a slave has relations with a Jewish woman the child is fit, perhaps we come from those of whom it is written that they lie on beds of ivory and sprawl on their couches [Amos 6:4].",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274594,7 +274594,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Is that why they went into exile?",
             speaker: "Rabbi Abbahu",
-            text: "Rabbi Abbahu ridiculed this. If so, is this what is written, that they will now go into exile at the head of the exiles [Amos 6:7]? Because they urinate naked in front of their beds they will go into exile at the head of the exiles?",
+            text: "Rabbi Abbahu ridiculed this. If so, is this what is written, that they will now go into exile at the head of the exiles [Amos 6:7]? Because they urinate naked in front of their beds they will go into exile at the head of the exiles? He means that this act does not explain such a punishment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274615,7 +274615,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "Rabbi Abbahu's own reading",
             speaker: "Rabbi Abbahu",
-            text: "Rather, these are people who eat and drink with each other, join their beds to each other, exchange their wives with each other, and foul their couches with semen that is not theirs.",
+            text: "Rather, these are people who eat and drink with each other, join their beds to each other, exchange their wives with each other, and foul their couches with semen that is not theirs. So a person today might come from a child whose mother was another man's wife. The answer about a gentile or a slave does not remove this second doubt about lineage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274645,7 +274645,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Follow the silence",
             speaker: "Ulla",
-            text: "Go after the silence, the way the people of the West check. When two people quarrel with each other, they see which of them falls silent first, and they say: this one is of better lineage. Rashi explains that quarrelsome people as a rule are unfit: because of their unfitness others kept apart from them, and so they bore a grudge and held on to quarreling.",
+            text: "Go after the silence. Rashi explains: look for a quiet family. This is the way the people of the West check. When two people quarrel with each other, they see which of them falls silent first, and they say that the one who fell silent first is of better lineage. Rashi explains that quarrelsome people as a rule are unfit: because of their unfitness others kept apart from them, and so they bore a grudge and held on to quarreling.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274775,7 +274775,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Silence is lineage",
             speaker: "Rav",
-            text: "The silence of Babylonia is its lineage.",
+            text: "The silence of Babylonia is its lineage. Rashi explains that because they are quiet people, they were presumed to be of good lineage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274790,7 +274790,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But Rav himself checked",
             speaker: "Gemara",
-            text: "Is that so? Rav came to the house of Bar Shapi Chala and checked them. Was it not a check of lineage?",
+            text: "Is that so? Rav came to the house of Bar Shapi Chala and checked them. Was it not a check of lineage? This is a difficulty for Rav's own statement: if silence is the lineage, then, as Rashi explains, one who checks in Babylonia should check only for silence.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274820,7 +274820,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Two people who provoke each other",
             speaker: "Rav Yehuda in the name of Rav",
-            text: "If you see two people provoking each other, there is a trace of unfitness in one of them, and he is not allowed to join with the other. Rashi explains that this is from Heaven, and that for this reason Heaven put a quarrel between them.",
+            text: "If you see two people provoking each other, there is a trace of unfitness in one of them, and he is not allowed to join with the other. The Gemara is speaking about lineage, so this can be understood as joining by marriage. Rashi explains that this is from Heaven, and that for this reason Heaven put a quarrel between them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -275148,7 +275148,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "A curse over Rav's border",
             speaker: "Abaye, or some say Rav Yosef",
-            text: "He would curse over Rav's border. Rashi explains that he cursed anyone who relies on it, because the good lineage of Babylonia does not extend that far.",
+            text: "Abaye, or some say Rav Yosef, would curse over Rav's border on the Euphrates. Rashi explains that he cursed anyone who relies on it, because the good lineage of Babylonia does not extend that far.",
             sourceRefs: [
               {
                 sourceType: "gemara",
