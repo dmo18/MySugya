@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-52a-c3",
+ "daf": "52a",
+ "pageReading": "Lines 1-3: end of the source from 51b, one brother releases both sisters; of two, one chalitzah and one yibum. 3-4: only chalitzah and then yibum, because of a yevamah to an outsider. 4-9: Tavyumei's baraita, five sons and five daughters, five gittin each, or four and chalitzah if one died. 9-11: it cannot be known and then mixed up; Rava is refuted. 11-12: the halacha follows Abaye in ya'al kagam. 12-14: Rav learns four laws and holds three. 14-19: Sabbatical produce works; stolen goods do not, even her own; from \"theirs and of the Sabbatical year\". 19-21: a woman as agent, even for a fellow wife. 21-23: the fourth, betrothal not given over to relations; Rav doubts whether like Abaye or Rava. 23-28: Rabbi Zeira before Rabbi Yochanan; \"did Rav say like me?\". 29-31: baraita objection; goods stolen from her. 31-34: the last clause explains the first. 35: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Of the three, one performs chalitza and one performs yibum.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והשנים אחד חולץ ואחד מיבם"
+   },
+   "problem": "The Hebrew speaks of two brothers, and of two sisters (the one releases both of them). The topic says three brothers and three widows, and the background item says three men, three sisters and three brothers, where 51b lines 35 to 39 has two of each.",
+   "fix": "Write two in every listed field: two widows, \"of the two, one performs chalitza and one performs yibum\", \"one of the other two may perform yibum\", and two men, two sisters and two brothers in the background item."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "Here the Gemara separates goods stolen from the woman herself from goods stolen from other people.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "התם בגזל דידה"
+   },
+   "problem": "This belongs to the third topic. Nothing on lines 1 to 12 speaks of stolen goods.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "once she has acted as her agent, what she did is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "שליחותה מיהא כיון דעבדא עבדא"
+   },
+   "problem": "Rashi says that once she has done it, it is done, so the agency is valid. \"Invalid\" also contradicts the law the step states.",
+   "fix": "once she has acted as her agent, what she did is valid"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava sets the Mishnah where the man betrothed both women at once, and Abaye sets it where he betrothed just one of them. So for Rava, if he betrothed one of them without specifying which, it is a betrothal, and for Abaye it is not.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "מספקא ליה אי כאביי דמוקי לה בבת אחת שקידש שתיהן"
+   },
+   "problem": "Abaye and Rava are swapped. Rashi: Abaye sets it where he betrothed both at once, so one alone is a betrothal; Rava sets it where he betrothed only one.",
+   "fix": "Abaye sets the Mishnah where the man betrothed both women at once, and Rava sets it where he betrothed just one of them. So for Abaye, if he betrothed one of them without specifying which, it is a betrothal, and for Rava it is not."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is the teaching that if he betrothed her with stolen goods, she is not betrothed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "אמרה לשמעתא הא דקא אמרינן לעיל קדשה בגזל אינה מקודשת"
+   },
+   "problem": "The Gemara says only \"this teaching\"; it is Rashi who identifies which teaching it was. The topic's core tension credits Rashi correctly.",
+   "fix": "Rashi explains that this is the teaching that if he betrothed her with stolen goods, she is not betrothed."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מיתיבי קידשה בגזל בחמס ובגניבה"
+   },
+   "problem": "\"They raise an objection\" is the Gemara citing a baraita. Rabbi Yochanan does not speak here; he agrees with Rav.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "הכי קא\"ל מי אמר רב כוותי"
+   },
+   "problem": "No line in this topic states a halachic ruling, and the discussion continues on the next amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "should not be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שאין כאן אחות זקוקה לא לישתרי"
+   },
+   "problem": "Rashi says that yibum first should not be permitted.",
+   "fix": "should not be permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "for it is known which one was betrothed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שאין ידוע איזו נתקדשה"
+   },
+   "problem": "The Hebrew says it is not known, which is why each needs five gittin.",
+   "fix": "for it is not known which one was betrothed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "time, he betrothed both of them; but if he betrothed one of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לא היתה מוחזקת בידו לסדרה"
+   },
+   "problem": "The English belongs to Rashi line 49, not to this line.",
+   "fix": "was not firmly held in his hand, to set it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "was not firmly held in his hand, to set it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "אחת שקידש שתיהן הא קידש אחת מהן מקודשת"
+   },
+   "problem": "The English belongs to Rashi line 33, not to this line.",
+   "fix": "time, he betrothed both of them; but if he betrothed one of them, she is betrothed even though he did not specify,"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-052a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss that differs from Rashi on the page",
+   "quote": "who sins rebelliously",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-052a-l09",
+    "quote": "כְּוָותֵיהּ דְּאַבָּיֵי בְּיַעַ״ל קַגַ״ם"
+   },
+   "problem": "The added gloss says that the apostate sins rebelliously, but Rashi here (lines 28 and 29) has מומר אוכל נבילות לתיאבון, one who eats out of appetite. The page alone cannot show which describes the dispute; it needs an outside check of Sanhedrin 27a.",
+   "fix": "Check Sanhedrin 27a before any change.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 257,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the ya'al kagam apostate dispute is about appetite or rebellion (Sanhedrin 27a) cannot be settled from the page.",
+  "Outside sources cited by the page were not opened."
+ ]
+}
