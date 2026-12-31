@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "109b",
- "candidateFingerprint": "ebe9d59fb68d45da75073cc709e3a29f254dcab3c1e6a586bc54e40a042dde50",
+ "candidateFingerprint": "2158159e04281d10c76dd8a9d7c0bd00bb8da5c3d13ed95b9dc1ecb07da78fa0",
  "layerFingerprints": {
-  "writeup": "fa1bb375dc4664977a213da7da9fa8664fa1dbf8bcc05afadfd95b2aa6f585d9",
+  "writeup": "6ba7a12c66c7c648d760f971db241fe82a9647cfe9de4fddd574ad6ec0900ae7",
   "rashiEn": "90ff89b43cca19a22284fc24ce7d6aa420a76df8ccbea9ef4fc410dd841841f6",
   "rashiLink": "f6aef60931447537c58a31b1e9a5499bcbbdd3e47ba83fc1350b50e8d8b8ee46",
   "segmentEn": "5d5b136b5241e1a18e63ccfe6082bd1eabc89326fab91a080ce932531d087f77",
@@ -78,18 +78,88 @@
     "handback": "5fb4c02c9710fe64465a87fbba8393876bd1735a8b0973c2b13781a496ba9af6"
    },
    "ledgerEntries": 323,
-   "ledgerClaims": 459,
+   "ledgerClaims": 459
+  },
+  {
+   "reviewId": "mc1-109b-c3",
+   "contextId": "a685bc8fd3126f7b9",
+   "role": "confirmation",
+   "candidateFingerprint": "2158159e04281d10c76dd8a9d7c0bd00bb8da5c3d13ed95b9dc1ecb07da78fa0",
+   "reviewerModel": "opus",
+   "agentId": "a685bc8fd3126f7b9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7fd1028782d9a03863eebad63b4a7e12c22a502471b69194ae9d28558a186a45",
+    "handback": "08c7954d10692ff0d809f8efc14b2aa408832ff01850b6772aa6893adf4735d2",
+    "key": "4dc9a92614458f1a8d7af6d4eae9d69cd720fadc81d89598491116ef18c2fc08"
+   }
+  },
+  {
+   "reviewId": "mc1-109b-c4",
+   "contextId": "a2d06e09a994aa34c",
+   "role": "confirmation",
+   "candidateFingerprint": "2158159e04281d10c76dd8a9d7c0bd00bb8da5c3d13ed95b9dc1ecb07da78fa0",
+   "reviewerModel": "sonnet",
+   "agentId": "a2d06e09a994aa34c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "69f10f67f7e01d167085c17bc809ef01d4721d3746567c325e36a9e7d5b514ac",
+    "handback": "8639a76573c839959de62fedbd3e9b58089976dd780c752b3bad9e8ee2fbe485",
+    "key": "8aba79eb6f88c3e474f25a625c21729b4c575f078b023a5d54afcb3ac2fe6bec"
+   }
+  },
+  {
+   "reviewId": "mc1-109b-l2",
+   "contextId": "a8e5f17328a9281eb",
+   "role": "ledger",
+   "candidateFingerprint": "2158159e04281d10c76dd8a9d7c0bd00bb8da5c3d13ed95b9dc1ecb07da78fa0",
+   "reviewerModel": "sonnet",
+   "agentId": "a8e5f17328a9281eb",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "efa2756deb5e6debde20da9fdd7fdb4bb190b16da8c801987442a6c9efc63f7f",
+    "handback": "28d7a5099ac59a4030df3f2987e5365f692492114287a68d226bc64c92ed4b9a"
+   },
+   "ledgerEntries": 323,
+   "ledgerClaims": 390,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "c1d4750c87edf05af1f1eb3101c9eedb0673c8536c7dc39d7186d8267260c958",
- "independentRulingsSha256": "0256d06c148d93207e6e28ee4e2d5b5faa81df2bbd71a65fd287acea06ab63a5",
+ "adjudicationSha256": "c415cc3559f41c53f57be821572f4fd0bb8c461f585287f9a862b4b97c120fc5",
+ "independentRulingsSha256": "1320e5de0c777359f1dbcdda9d9c1a7ab59120e1bf4961a3eabb79a3200fe7c3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-109b-c4 F17 (S3), segments[bavakamma-109b-l09].en: Hebrew: כשהוא אומר המושב הרי כאן שנים. Sefaria's gloss speaks of two instances of the phrase \"that is made\"; the word stands once and the verse mentions restitution twice, as the same sentence goes on to say. Wording only; logged."
+ ],
  "limitations": [
   "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -101,6 +171,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found on this range.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: who can forgive what, why a minor needs no search for children, what the offering is that another priest volunteered, what each objection attacks, and Rashi's case of the field the Temple treasurer sold."
  ]
 }
