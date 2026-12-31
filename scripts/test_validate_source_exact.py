@@ -176,6 +176,24 @@ def html_correction(data):
     data["corrections"][lid]["en"] = data["corrections"][lid]["en"] + ' <img src=x onerror="alert(1)">'
 
 
+def added_break(data):
+    c = next(c for c in data["corrections"].values() if "<br" not in c["sefariaEn"])
+    c["en"] = c["en"] + "<br>"
+
+
+def break_with_handler(data):
+    lid = "yoma-007a-l12"
+    en = next(l["en"] for d in data["days"] for l in d["lines"] if l["id"] == lid)
+    data["corrections"][lid] = {"sefariaEn": en, "en": en.replace("<br>", "<br onclick=x>", 1)}
+
+
+def sefaria_break_kept(data):
+    lid = "yoma-007a-l12"
+    en = next(l["en"] for d in data["days"] for l in d["lines"] if l["id"] == lid)
+    assert "<br>" in en
+    data["corrections"][lid] = {"sefariaEn": en, "en": en + " x"}
+
+
 def add_heading(data):
     l = next(l for l in day(data, "39a")["lines"] if l["ref"] == "Yoma.39a.8")
     l["he"] = "מַתְנִי׳ " + l["he"]
@@ -188,6 +206,9 @@ def drop_daf(data):
 case("a Mishnah heading added to a Gemara line", add_heading, ["he-mismatch"])
 case("a plain word wrapped in <strong> (shown as literal translation)", strong_words, ["markup-mismatch"])
 case("HTML in a corrected English", html_correction, ["correction-markup"])
+case("a line break Sefaria does not have in a corrected English", added_break, ["correction-markup"])
+case("a line break with an attribute in a corrected English", break_with_handler, ["correction-markup"])
+case("Sefaria's own line break kept in a corrected English", sefaria_break_kept, [])
 case("a whole daf dropped", drop_daf, ["page-set"])
 
 # Exceptions: bound to the exact value, and only some kinds may be listed.

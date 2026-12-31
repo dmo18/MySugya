@@ -292,7 +292,12 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
             findings.append(("segment-order", daf, f"{daf}: segments out of Sefaria order: {ks}"))
 
     for lid, c in (data.get("corrections") or {}).items():
-        bad_tags = [t for t in re.findall(r"<\s*/?\s*([A-Za-z!][^\s>/]*)", c.get("en") or "")
+        # A plain line break that Sefaria's own English of the line has may stay:
+        # the app shows every <br> as a space, in Sefaria's text and in ours.
+        shown, plain_br = c.get("en") or "", r"<br\s*/?>"
+        if len(re.findall(plain_br, shown)) <= len(re.findall(plain_br, c.get("sefariaEn") or "")):
+            shown = re.sub(plain_br, " ", shown)
+        bad_tags = [t for t in re.findall(r"<\s*/?\s*([A-Za-z!][^\s>/]*)", shown)
                     if t.lower() not in ("b", "i", "strong", "em")]
         if bad_tags:
             findings.append(("correction-markup", lid, f"{lid}: corrected English carries markup the app does not "
