@@ -555,7 +555,9 @@ or by `measured_cert.py history-check` on every pull request.
   reviewers, independent adjudicators and the escalation adjudicator, every
   hand-back names its own id and no two are the same text, a severity other
   than exactly S1, S2 or S3 is refused, a finding id is used once, and one
-  finding gets at most one independent ruling. Under 1.2 the escalation
+  finding gets at most one independent ruling. A defect that the claim ledger
+  of the escalated version found, and that an independent adjudicator confirmed
+  as S1 or S2, is open like a reviewer's finding. Under 1.2 the escalation
   adjudicator also has an agent id and hand-back, and its model is checked
   against the models the reviews actually record. Every committed evidence
   file except `adjudication.json` and `independent-rulings.json` (both
