@@ -1,0 +1,448 @@
+{
+ "reviewId": "mc1-16a-c6",
+ "daf": "16a",
+ "pageReading": "Lines 1-4 finish the baraita from 15b: the verse speaks of a gentile under your authority. Lines 5-29: source for a document; Ulla (if another) suits Rav Huna (master writes), Rav Acha bar Yaakov (not go out as slaves) for Rav Chisda (father writes); chazakah excluded by 'them'; document versus chazakah answered by marriage or 'if another'; Rav Huna uses the verse for limbs, Rav Chisda learns two things. Lines 29-42: sources for years, Jubilee, deduction (Chizkiya), baraita on money, worth, document; Rava: body owned, waiver ineffective. Lines 42-55: Reish Lakish on father's death; Rav Hoshaya objects from the Mishnah; answers about omission and set limits; Rav Safra on signs, unfinished; line 56 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah speaks only of a non-Jew who is not under your hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הא אין הכתוב מדבר"
+   },
+   "problem": "The alternative concerns what Scripture (the verse) speaks of, not the Mishnah.",
+   "fix": "the verse speaks only of a non-Jew who is not under your hand"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah sets aside the reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הא אין הכתוב מדבר"
+   },
+   "problem": "The reasoning is the baraita continued from 15b, not the Mishnah.",
+   "fix": "The baraita sets aside the reading"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The baraita sets aside the reading in which nothing could be done to the non-Jew",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הא אין הכתוב מדבר"
+   },
+   "problem": "This sentence is about lines 1 to 4, another topic, and has nothing to do with the document of a maidservant.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אי בעית אימא להכי אהני"
+   },
+   "problem": "The sentence says three answers but names two: not found in marriage, or 'if another'. The Gemara offers these two against the reverse proposal.",
+   "fix": "It gives two answers: chazakah is not found in marriage, or 'if another' serves to show this."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Gemara says Rav Chisda learns two things, not three.",
+   "fix": "two things"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[17].label",
+    "sugyot[1].argumentFlow[17].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Hebrew says two (tartei).",
+   "fix": "Learn two things from it."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Chisda learns three things from the wording",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Hebrew says two.",
+   "fix": "Rav Chisda learns two things from the wording"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three is right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב הונא אמר אדון כותבו"
+   },
+   "problem": "Only two views are given on who writes the document: Rav Huna and Rav Chisda.",
+   "fix": "which of the two is right"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha is in accordance with Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב חסדא אמר אב כותבו"
+   },
+   "problem": "The page states no ruling; it records an open dispute, and the resolution field says so.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אלא האי שטר"
+   },
+   "problem": "The question about what this document is belongs to the Gemara, not the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra objects that the Mishnah mentions only signs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מיתיבי רב הושעיא"
+   },
+   "problem": "The objector is Rav Hoshaya.",
+   "fix": "Rav Hoshaya objects that the Mishnah mentions only signs"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hoshaya says that they have no set limit above",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב ספרא"
+   },
+   "problem": "The answer is Rav Safra's.",
+   "fix": "Rav Safra says that they have no set limit above"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מיתיבי רב הושעיא"
+   },
+   "problem": "The objector is Rav Hoshaya.",
+   "fix": "Rav Hoshaya"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב ספרא"
+   },
+   "problem": "The speaker is Rav Safra.",
+   "fix": "Rav Safra"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The difficulty from signs is being answered by Rav Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב ספרא"
+   },
+   "problem": "The two names are swapped: the objector answered is Rav Hoshaya, and Rav Safra answers the difficulty from signs.",
+   "fix": "The Gemara answers Rav Hoshaya ... The difficulty from signs is being answered by Rav Safra"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra's objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מיתיבי רב הושעיא"
+   },
+   "problem": "The objection is Rav Hoshaya's.",
+   "fix": "Rav Hoshaya's objection"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and not to infer from it \"but she is acquired as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אבל עיקר שטר לאו מקידושין יליף"
+   },
+   "problem": "The English belongs to line 28; this line says the main source for the document is not learned from betrothal.",
+   "fix": "but the main [source for] a document is not learned from betrothal,"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "but the main [source for] a document is not learned from betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ולא למידק מיניה"
+   },
+   "problem": "The English belongs to line 21; this line says not to infer from it 'but she is acquired as'.",
+   "fix": "and not to infer from it \"but she is acquired as"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "his deduction, it is waived",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "גרעונו אינו מחול"
+   },
+   "problem": "Rashi says the deduction is not waived.",
+   "fix": "his deduction, it is not waived, and he needs release; and if"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and the money of his purchase, and six years, and the Jubilee, all of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "שייר מיתת אדון"
+   },
+   "problem": "The English belongs to line 60.",
+   "fix": "\"He left out the master's death\" - for we hold further on (17b)"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for we hold further on (17b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "וכסף מקנתו ושש שנים ויובל"
+   },
+   "problem": "The English belongs to line 54.",
+   "fix": "and the money of his purchase, and six years, and the Jubilee, all of them"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[9].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 application left unstated",
+   "quote": "does not teach a thing that has none",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "דבר שאין לו קצבה"
+   },
+   "problem": "No field says that the father's death is a thing with no set limit, which is what makes this an answer; the Hebrew implies it rather than states it.",
+   "fix": "Add that the father's death has no set time, so it is not taught.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether Sefaria's age of twelve in line 54 agrees with Rashi's printed thirteen could not be settled from the page.",
+  "Verse numbers were checked from memory, not against a text of the Torah."
+ ]
+}

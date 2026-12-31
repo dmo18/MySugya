@@ -1,0 +1,357 @@
+{
+ "reviewId": "mc1-16a-c5",
+ "daf": "16a",
+ "pageReading": "Lines 1-4: continuing a baraita from 15b, the verse speaks of a non-Jew under your hand; the alternative is rejected by 'what can one do to him?'. Lines 5-7: source for acquiring a Hebrew maidservant by document; Ulla compares her to another wife. Lines 8-13: good for Rav Huna (master writes), not for Rav Chisda (father writes). Lines 13-15: Rav Acha bar Yaakov: she does not go out as slaves do but is acquired as they are, by document. Lines 16-24: why not chazakah? 'Them' by chazakah and not another; why not the reverse? A document releases a Jewish woman; chazakah acquires a convert's property; but it is not found in marriage, or 'if another' reveals it (two answers). Lines 24-29: Rav Huna uses the verse for the tips of the limbs; Rav Chisda learns two things from the longer wording. Lines 29-33: the Gemara's verses for years and Jubilee, Chizkiya for deduction. Lines 33-42: a baraita adds worth of money and document; the Gemara brings verses and asks what the document is; a note is money, a release could be oral; Rava: his body is owned and a waived deduction is not waived. Lines 42-47: Reish Lakish: the father's death frees her from the master, by kal vachomer from signs. Lines 47-50: Rav Hoshaya objects from the Mishnah; it taught and left out. Lines 50-53: what else was left out? The master's death does not count, as it applies to a man too. Lines 53-54: the tanna lists only what has a set limit. Lines 54-56: signs have none; Rav Safra: none above, but there is one [cut off; catchword].",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: Mishnah for verse",
+   "quote": "reads the Mishnah as speaking of one who is under your hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אין הכתוב מדבר אלא בעובד כוכבים"
+   },
+   "problem": "The baraita interprets the verse (הכתוב), not the Mishnah. The rest of the topic says verse.",
+   "fix": "reads the verse as speaking of one who is under your hand"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "באישות מיהת לא אשכחן אי בעית אימא"
+   },
+   "problem": "The Gemara gives two answers here: not found in marriage, or \"if another\". The sentence itself lists only two.",
+   "fix": "It gives two answers"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[17].label",
+    "sugyot[1].argumentFlow[17].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Gemara says תרתי, two things: no release through the tips of the limbs, and acquisition by a document. Three is false.",
+   "fix": "two things (in every place)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three is right about who writes the document",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב הונא אמר אדון כותבו רב חסדא אמר אב כותבו"
+   },
+   "problem": "Only two views on who writes the document exist: Rav Huna and Rav Chisda.",
+   "fix": "which of the two is right about who writes the document"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ביובל דכתיב עד שנת היובל"
+   },
+   "problem": "The verse for the Jubilee is cited by the unnamed Gemara. Rava speaks only on line 40.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בשלמא כסף דכתיב מכסף מקנתו"
+   },
+   "problem": "The Gemara, analysing the baraita, says \"money is understood\" and brings the verses. The baraita ended with \"and by a document\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מיתיבי רב הושעיא"
+   },
+   "problem": "The objection from the Mishnah is by Rav Hoshaya, not Rav Safra. The summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Hoshaya"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב ספרא אין להם קצבה למעלה"
+   },
+   "problem": "The answer about signs having no set limit above is by Rav Safra, not Rav Hoshaya.",
+   "fix": "Rav Safra"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "For Rav Chisda, the words \"as the slaves go out\" teach two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ורב חסדא א\"כ לכתוב קרא"
+   },
+   "problem": "This sentence belongs to the topic on acquiring by a document (lines 27 to 29) and has nothing to do with lines 42 to 56 or with what the tanna left out.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3",
+   "quote": "The halacha follows Rav Safra.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב ספרא אין להם קצבה למעלה"
+   },
+   "problem": "The page states no halachic ruling here. Rav Safra only explains the Mishnah wording, and his sentence is cut off on this amud. The field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the document of the purchase\" [Jeremiah 32:11]. \"That she does not go out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בתך קנויה לי ונותנו לאב"
+   },
+   "problem": "The English is that of Rashi line 26. This line says: \"your daughter is acquired by me\", and he gives it to the father, as in other betrothals.",
+   "fix": "\"your daughter is acquired by me\", and he gives it to the father, in the way of other betrothals, where the husband writes \"your daughter"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"your daughter is acquired by me\", and he gives it to the father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "את ספר המקנה שאינה יוצאה"
+   },
+   "problem": "The English is that of Rashi line 2. This line ends the verse about the document of purchase and opens the comment \"that she does not go out\".",
+   "fix": "the document of the purchase\" [Jeremiah 32:11]. \"That she does not go out"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the master] may go back and make him serve if he wishes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "כתיב אותם כאחוזה הנקנין בחזקה"
+   },
+   "problem": "The English is that of Rashi line 39. This line says that \"them\" is written, like a holding of land, acquired by chazakah.",
+   "fix": "\"them\" is written, like a holding of land, which is acquired by chazakah,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "like a holding of land, which is acquired by chazakah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לאו חוזר ומשתעבד בו אם ירצה"
+   },
+   "problem": "The English is that of Rashi line 15. This line says that otherwise the master may make him serve again.",
+   "fix": "not, [the master] may go back and make him serve if he wishes, for there does not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed negative",
+   "quote": "for he does serve the son",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאינו עובד את הבן"
+   },
+   "problem": "The Hebrew has a negative: the pierced slave does not serve the son, which is why he goes free at the master's death.",
+   "fix": "for he does not serve the son, as we learned in our Mishnah"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, wording",
+   "quote": "her redemption price is reduced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והפדה מלמד שמגרע פדיונה ויוצאה"
+   },
+   "problem": "In a topic about a male slave, \"her\" is never said to be the Hebrew maidservant of whom this verse speaks. The page does not spell it out either.",
+   "fix": "Say that the verse speaks of a Hebrew maidservant.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016a-l54].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "once she reaches the age of twelve she is emancipated",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016a-l54",
+    "quote": "אֵין לָהֶם קִצְבָה לְמַעְלָה"
+   },
+   "problem": "The added gloss gives age twelve, while the printed Rashi 64 on this word says after 13 years. The printed number in Rashi may itself be a misprint.",
+   "fix": "Flag for the owner; no change unless an outside check supports it.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 617,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Cross references outside the packet (Kiddushin 9a, 17b, 22b, Ketubot 43a) and the Mishnah on 14b were not opened.",
+  "Whether the number 13 in Rashi 64 is a misprint."
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-63a-c1",
+ "daf": "63a",
+ "pageReading": "1-20: The amud opens inside Abaye's list (62b) with Rabbi's baraita: 'do not hand over a slave' is about one who buys him to free him; Rav Nachman bar Yitzchak: he wrote 'when I buy you, you are yours from now'. 5-13: Rabbi Meir's baraita on betrothal for after a later event: first view no, Rabbi Meir yes, Rabbi Yochanan HaSandlar no, Rabbi Yehuda HaNasi yes, with 'no' said because of enmity. 13-14: count Rabbi Yehuda HaNasi? He is Rabbi. 14-20: count Rabbi Akiva, who says to annul the konam in case she does extra? Rav Huna son of Rav Yehoshua: she consecrated her hands, which exist. 20-24: Mishnah, on condition that I speak to the authorities and work. 24-37: Reish Lakish: only if he gave her a perutah. Challenged from the baraita on past and future rides and the baraita of appraisal; refutation; answer: the tannaim differ on whether wages are owed only at the end or throughout. Rava explains that 'on condition' and not 'in payment' led Reish Lakish to this. 37-39: Mishnah, on condition that Father wants; father died, betrothed; son died, father is instructed to refuse. 39-41: Gemara: does it mean until he says yes? The middle clause refutes that; 'Rather' is cut off, with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר ריש לקיש והוא שנתן לה שוה פרוטה"
+   },
+   "problem": "The requirement that he gave her a perutah, the refutation and the answer belong to Reish Lakish. This topic gives them to Rava throughout, and so also contradicts the page summary.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבא מתניתין קשיתיה"
+   },
+   "problem": "The explanation that the Mishnah's wording was difficult for him is said by Rava about Reish Lakish. The two names are swapped.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish answers: the words \"on condition\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבא מתניתין קשיתיה"
+   },
+   "problem": "Rava gives this answer, explaining Reish Lakish.",
+   "fix": "Rava answers: the words \"on condition\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבא מתניתין קשיתיה"
+   },
+   "problem": "Rava is the one who explains Reish Lakish's reading, not the reverse.",
+   "fix": "Rava explains"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "According to Reish Lakish, which words in the Mishnah led Rava to his reading?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבא מתניתין קשיתיה"
+   },
+   "problem": "Names reversed: Rava says which words led Reish Lakish to his reading.",
+   "fix": "According to Rava, which words in the Mishnah led Reish Lakish to his reading?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "תיובתא דריש לקיש"
+   },
+   "problem": "No line of the topic rules the halacha. The page only challenges and explains Reish Lakish's reading, so this ruling is invented.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source credited",
+   "quote": "the tanna of the baraita and the tanna of the baraita disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ותנא דידן סבר ישנה לשכירות מתחילה ועד סוף"
+   },
+   "problem": "The dispute is between the tanna of the baraita and the tanna of our Mishnah. The text names the baraita twice.",
+   "fix": "the tanna of the baraita and the tanna of our Mishnah disagree"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "because she is exempt to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שהרי משועבדת לו"
+   },
+   "problem": "Rashi says the vow does not take effect because she is obligated to him. The text says the opposite.",
+   "fix": "because she is obligated to him"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רבי עקיבא אומר יפר שמא תעדיף"
+   },
+   "problem": "The statement that he should annul because she may do extra is Rabbi Akiva's, not the Gemara's.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah adds three cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מת האב הרי זו מקודשת מת הבן מלמדין האב"
+   },
+   "problem": "The Mishnah adds two cases, the father's death and the son's death, and the text itself lists only two.",
+   "fix": "The Mishnah adds two cases."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In the Mishnah's cases, whether she is betrothed depends on whether he did for her what he said.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מאי על מנת שירצה אבא"
+   },
+   "problem": "This describes the first Mishnah (speaking to the authorities, working). This topic is about the father's wish, where nothing depends on what the groom did for her.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to end, and it is a loan. And further on it explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לכשאקחך. דבר שלא בא לעולם הוא"
+   },
+   "problem": "The English belongs to Rashi line 24, about wages. It does not translate this line.",
+   "fix": "\"When I buy you\" - this is something that has not come into the world: \"About one who buys a slave in order to"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"When I buy you\" - this is something that has not come into the world",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ועד סוף ומלוה הוא ולקמן מפרש"
+   },
+   "problem": "The English belongs to Rashi line 2, about the slave. It does not translate this line.",
+   "fix": "to end, and it is a loan. And further on it explains"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "her hands are exempt to the husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "במידי דמשתעבדי ידיה לבעל"
+   },
+   "problem": "The Hebrew says her hands are obligated to the husband, which is why she cannot consecrate them.",
+   "fix": "her hands are obligated to the husband"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "so that I will sit alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "בצוותא. שלא אשב יחידי"
+   },
+   "problem": "The negative is missing: Rashi says so that I will not sit alone.",
+   "fix": "so that I will not sit alone"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 123,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the konam passage (line 15, printed with a baraita formula, called a mishna in the shown English) stands in the Mishnah: needs an outside source.",
+  "Hebrew letters against a printed Vilna."
+ ]
+}

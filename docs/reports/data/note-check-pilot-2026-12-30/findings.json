@@ -1,0 +1,802 @@
+{
+ "pages": {
+  "yoma": [
+   "33b",
+   "77b",
+   "76b",
+   "3b",
+   "30a",
+   "64b"
+  ],
+  "kiddushin": [
+   "8a",
+   "33b",
+   "82b",
+   "23b",
+   "37b",
+   "58b"
+  ],
+  "bavakamma": [
+   "84b",
+   "58a",
+   "8a",
+   "83a",
+   "62b",
+   "46b"
+  ]
+ },
+ "randomSeed": 20261230,
+ "readers": {
+  "opus-bavakamma1": {
+   "glosses": 244,
+   "findings": [
+    {
+     "seg": "bavakamma-084b-l18",
+     "gloss": "G5",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "when he judged these cases.",
+     "why": "The added words point back to humiliation of a woman 'after being raped or seduced'. Rashi ties Rav Pappa's sum to blows and insults instead: ד' מאה זוזי. כדתנן צרם באזנו תלש בשערו.",
+     "fix": "when he judged a case of humiliation. The Gemara questions this explanation: But the other Sages do"
+    },
+    {
+     "seg": "bavakamma-084b-l18",
+     "gloss": "G6",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "asking if he should collect compensation for humiliation and degradation,",
+     "why": "Rashi refers to the exchange בהמניח את הכד (לעיל דף כז:), where Rav Hisda asks how much is paid for striking someone with a hoe, not whether to collect for humiliation and degradation. ST says only שאלה בענין זה, a question on this matter, so 'asking if he should collect' is also not in ST.",
+     "fix": "asking how much one must pay for striking another in a certain way (see 27b),"
+    },
+    {
+     "seg": "bavakamma-084b-l35",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "Ben Azzai certainly agrees that the first term in the verse, “<i>keviyya</i>,” means a burn.",
+     "why": "ST says והרי בוודאי אין בן עזאי הופך את הפסוק: ben Azzai surely does not reverse the order of the verse. The point is which word comes first, not that keviyya means a burn.",
+     "fix": "The Gemara explains the <i>baraita</i>: Ben Azzai certainly does not reverse the verse, in which “<i>keviyya</i>” is written first."
+    }
+   ]
+  },
+  "opus-bavakamma2": {
+   "glosses": 189,
+   "findings": [
+    {
+     "seg": "bavakamma-046b-l25",
+     "gloss": "G5",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "since the ox is innocuous.",
+     "why": "The case is פָּרָה שֶׁנָּגְחָה אֶת הַשּׁוֹר, a cow that gored an ox, so the payer is the owner of the cow and the ox is the injured animal. The half payment is because the goring cow is innocuous; ST's שור תם is the general legal term, not the ox of this case.",
+     "fix": "since the cow is innocuous. If the mishna states that he pays"
+    },
+    {
+     "seg": "bavakamma-046b-l27",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "one-quarter of",
+     "why": "Abaye says the mishna's וּרְבִיעַ נֶזֶק itself means אֶחָד מִשְּׁמֹנָה בַּנֶּזֶק, parallel to his reading of half as one-fourth. EN instead makes the mishna's quarter the offspring's share before it is halved for doubt, which hides the reinterpretation, though the amounts are right.",
+     "fix": "And the phrase: One-quarter of the cost of the damage, actually means one-eighth of the cost of the damage."
+    },
+    {
+     "seg": "bavakamma-083a-l21",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "to determining when one is liable",
+     "why": "לְמֵיקַם עֲלֵיהּ בְּאָרוּר means that he stands under the curse. Nothing is said about determining when he is liable.",
+     "fix": "to his being liable to be cursed for it"
+    }
+   ]
+  },
+  "opus-kiddushin1": {
+   "glosses": 193,
+   "findings": [
+    {
+     "seg": "kiddushin-008a-l21",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "Why would it even be considered that perhaps the son is redeemed?",
+     "why": "The question is about the latter clause, where the baraita rules בנו פדוי: Rashi on כל כמיניה says \"כי אמר בחמש סלעים, בתמיה\", and ST asks \"ומדוע בסיפא כשקצב את הסכום בנו פדוי\". The English turns this into wonder that anyone would consider the son redeemed, hiding that the baraita does rule so when he says \"for five sela\".",
+     "fix": "power to give a priest less than the established amount? Why, then, does the latter clause rule that his son is redeemed when he states that the item is for five sela?"
+    },
+    {
+     "seg": "kiddushin-033b-l01",
+     "gloss": "G1",
+     "verdict": "unsupported",
+     "severity": "S3",
+     "quote": "as one recites the <i>Shema</i>, which is tantamount to greeting God, once in the morning and once in the evening.",
+     "why": "Rashi says only \"פני יוצרו אינו מקבל אלא שחרית וערבית\", and ST says \"אינו עומד לפני הקדוש ברוך הוא בתפילה אלא פעמיים ביום\". Neither names the Shema; ST speaks of standing before God in prayer.",
+     "fix": "as one stands before God in prayer only twice a day, in the morning and in the evening."
+    },
+    {
+     "seg": "kiddushin-033b-l15",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "(Deuteronomy 25:13–16), as the fear of God is mentioned with regard to these prohibitions as well.",
+     "why": "The Gemara does speak of מוראת משקלות, and Rashi and ST point to this passage, but the cited verses (אבן שלמה וצדק) contain no phrase about fearing God. A learner who looks up the range will not find it; the nearest wording, ולא ירא אלהים, is in 25:18 about Amalek.",
+     "fix": "(see Deuteronomy 25:13–16), as the Gemara understands that fear of God is associated with these prohibitions as well."
+    }
+   ]
+  },
+  "opus-kiddushin2": {
+   "glosses": 176,
+   "findings": [
+    {
+     "seg": "kiddushin-023b-l11",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "according to Rava’s conclusion there is the case of",
+     "why": "Line l03 on this page names the one who raised and resolved this dilemma (בתר דבעיא הדר פשטה) as Rabba, not Rava. ST here prints רבא, so the page gives two names for one speaker.",
+     "fix": "according to Rabba’s conclusion there is the case of"
+    },
+    {
+     "seg": "kiddushin-037b-l09",
+     "gloss": "G3",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "as the obligation to sacrifice libations came into effect only once they were living in Eretz Yisrael.",
+     "why": "Rashi limits this to individuals: \"בעולת התמיד בקרבן ציבור הוא דהוו אבל היחידים לא נתחייבו בנסכים אלא מביאת הארץ ואילך\". The communal daily offering did have libations in the wilderness, so the unqualified claim is too broad.",
+     "fix": "as individuals became obligated to bring libations with their offerings only after the inheritance and settlement of Eretz Yisrael, although the communal daily offering had libations in the wilderness."
+    },
+    {
+     "seg": "kiddushin-058b-l03",
+     "gloss": "G1",
+     "verdict": "unsupported",
+     "severity": "S3",
+     "quote": "The <i>baraita</i> (<i>Tosefta</i>, <i>Ma’aser Sheni</i> 3:9) taught:",
+     "why": "HE (הגונב טבלו של חבירו), Rashi and ST give no source for this teaching. I could not confirm the exact Tosefta number; that it is a tannaitic teaching is not in doubt.",
+     "fix": "A <i>baraita</i> taught: (or keep the reference once it is checked)"
+    },
+    {
+     "seg": "kiddushin-058b-l16",
+     "gloss": "G2",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "the thief must pay the value of the untithed produce as well, since the owner can say that he would separate a single grain as <i>teruma</i> for the entire heap and the rest would remain non-sacred produce.",
+     "why": "Rashi (l12) says Rabbi disagrees only about teruma: \"בתרומה לחודה פליג אבל במעשר מודה דלאו בעל דברים דידיה הוא\". By Rashi the one grain does not entitle the owner to the value of the tithes, so the rest is not all his non-sacred produce.",
+     "fix": "so the thief must pay for the <i>teruma</i> portion as well, since the owner can say that he would have exempted the heap with a single grain of <i>teruma</i>; with regard to the tithes, however, even Rabbi Yehuda HaNasi concedes that the owner has no claim."
+    },
+    {
+     "seg": "kiddushin-058b-l20",
+     "gloss": "G5",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "to this from the following <i>baraita</i> (<i>Tosefta</i>, <i>Bekhorot</i> 3:5): With regard to",
+     "why": "Rashi identifies the source: \"משנה היא בבכורות הנוטל שכרו לדון דיניו בטלים\". It is a mishna (Bekhorot 4:6), so the contradiction is between two mishnayot, not between a mishna and a baraita.",
+     "fix": "to this from a mishna (<i>Bekhorot</i> 29a): With regard to"
+    },
+    {
+     "seg": "kiddushin-058b-l23",
+     "gloss": "G3",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "the vessel with the purification waters, for which one is permitted to accept payment.",
+     "why": "Rashi explains bringing as bringing the ashes, separate from filling the water: \"האפר ממקום למקום ושכר מילוי המים\". The gloss mentions only water, leaving the mishna's case of ashes unexplained.",
+     "fix": "that is, bringing the ashes from place to place and drawing the water, for which one is permitted to accept payment, as they involve exertion."
+    },
+    {
+     "seg": "kiddushin-058b-l23",
+     "gloss": "G4",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "the <i>baraita</i> dealing with one who accepts payment for sprinkling or sanctifying the water is referring",
+     "why": "Rashi on this line calls the source \"מתניתין דבכורות\", the mishna in Bekhorot. The case itself is explained correctly; only the label is wrong.",
+     "fix": "the mishna in <i>Bekhorot</i> dealing with one who accepts payment for sprinkling or sanctifying the water is referring"
+    },
+    {
+     "seg": "kiddushin-058b-l24",
+     "gloss": "G1",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "the language of the mishna and the <i>baraita</i>",
+     "why": "The second source is a mishna: Rashi says \"משנה היא בבכורות\". Only the label is wrong.",
+     "fix": "The Gemara comments: According to this answer, the language of the mishna here and the mishna in <i>Bekhorot</i>"
+    },
+    {
+     "seg": "kiddushin-058b-l24",
+     "gloss": "G5",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "that this is the correct explanation of the mishna and the <i>baraita</i>.",
+     "why": "The second source is a mishna: Rashi says \"משנה היא בבכורות\". Only the label is wrong; the same applies to the short phrase \"in the baraita\" in this line.",
+     "fix": "that this is the correct explanation of the two mishnayot."
+    },
+    {
+     "seg": "kiddushin-058b-l24",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "with the ashes of purification,",
+     "why": "HE reads \"ובאפר פרה\", the ashes of the heifer, exactly as in the mishna quoted in l20. \"Ashes of purification\" translates a different wording, אפר חטאת.",
+     "fix": "with the ashes of the red heifer,"
+    },
+    {
+     "seg": "kiddushin-058b-l26",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "May return to you “a man betroths”",
+     "why": "HE \"הדרן עלך\" means we shall return to you, addressed to the chapter \"האיש מקדש\". The English has lost its subject \"we\".",
+     "fix": "We shall return to you, chapter “A man betroths”"
+    }
+   ]
+  },
+  "opus-yoma1": {
+   "glosses": 185,
+   "findings": [
+    {
+     "seg": "yoma-033b-l09",
+     "gloss": "G1",
+     "verdict": "unsupported",
+     "severity": "S3",
+     "quote": "the slaughter and the receiving and sprinkling of the",
+     "why": "HE says only \"קוֹדֵם לְדַם הַתָּמִיד\", the blood, and ST adds no slaughter. The page's reason is atonement (\"מְכַפֵּר עָדִיף\"), which Rashi ties to the blood alone (\"אין כפרה אלא בדם\"), so nothing here places the slaughter after the five lamps.",
+     "fix": "the sprinkling of the"
+    },
+    {
+     "seg": "yoma-077b-l06",
+     "gloss": "G3",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "meaning he slept with her in an unnatural way. That type of relations is clearly an affliction.",
+     "why": "Rashi explains \"שהיתה מתאוה לו ולא בא עליה בעונתה\": he withheld relations she desired. Rashi then cites the unnatural-relations explanation (\"שלא כדרכה\") and rejects it: \"וקשיא לי\".",
+     "fix": "meaning that he withheld from her other relations, which she desired. Others explain that he slept with her in an unnatural way, but Rashi questions this."
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "mean? Water that can be traversed only with",
+     "why": "HE defines \"מֵי שָׂחוּ\" as \"שִׁיּוּטָא\", which ST glosses \"שייט, שחיה\" and Rashi \"ראויות לשוט\"; no one says it can be crossed only by boat. The baraita goes on to exclude both small and large boats.",
+     "fix": "mean? It means water for"
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "a boat",
+     "why": "\"שִׁיּוּטָא\" is the act of swimming or floating, not a vessel: ST has \"שייט, שחיה\", and HE continues \"שֶׁכֵּן קוֹרִין לְשַׁיָּיטָא סַיָּיחָא\". The boat here is called \"בּוּרְנִי\", and appears only in the next step.",
+     "fix": "swimming"
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "that the words <i>tzi adir</i> mean fishing boat? The Gemara explains: This is how",
+     "why": "The verse \"וְצִי אַדִּיר\" was brought to exclude \"בּוּרְנִי גְּדוֹלָה\", a large boat. In Rav Yosef's translation \"סְפִינַת צַיָּידִין\" renders the first clause (oni shayit) and \"בּוּרְנִי רַבְּתִי\" renders tzi adir.",
+     "fix": "that the words <i>tzi adir</i> mean a large boat? The Gemara explains: This is how"
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "Neither shall a fishing boat [<i>tzi adir</i>] be able to cross it",
+     "why": "This verse answers \"יָכוֹל יַעֲבִירֶנּוּ בְּבוּרְנִי גְּדוֹלָה\", so \"צִי אַדִּיר\" must be a large ship. Rav Yosef renders it \"וּבוּרְנִי רַבְּתִי לֹא תְּגוּזִינֵּהּ\"; as printed the proof does not answer the large boat.",
+     "fix": "Neither shall a large ship [<i>tzi adir</i>] be able to cross it"
+    },
+    {
+     "seg": "yoma-077b-l41",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "Rav Eliezer ben Ya’akov",
+     "why": "HE reads \"רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב\", a tanna. The title is Rabbi, not Rav.",
+     "fix": "Rabbi Eliezer ben Ya’akov"
+    },
+    {
+     "seg": "yoma-076b-l02",
+     "gloss": "G3",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "<i>tirosh</i> is a food that tempts the heart and mouth of the drinker, even of virgins, who are modest and reticent.",
+     "why": "Rashi takes the virgins as an image: wine makes a person \"לגלות סתרי לבו האטומים כבתולה\", reveal secrets of the heart closed like a virgin. ST reads actual modest virgins; the proof that tirosh is wine is the same either way.",
+     "fix": "<i>tirosh</i> is a drink that brings a person to reveal the secrets of the heart, which are closed up like a virgin."
+    },
+    {
+     "seg": "yoma-076b-l02",
+     "gloss": "G4",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "Perhaps wine is called <i>tirosh</i> only by extension because it is made from <i>tirosh</i>.",
+     "why": "Rashi says that in this answer the verse speaks of the grapes: \"הענבים יוציאו לכם דבר אשר ינובב בתולות\". On the parallel answer Rashi says \"לעולם אין היין נקרא תירוש אלא הענבים\", so wine is not called tirosh even by extension.",
+     "fix": "The verse means that the grapes will produce for you something that causes virgins to come forth."
+    },
+    {
+     "seg": "yoma-076b-l10",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "which Rashi (on Job 2:5) explains as lament.",
+     "why": "Rashi here links wine to \"תאניה ויללה\". The phrase ta'aniya va'aniya is in Lamentations 2:5 (Eikha), not Job (Iyov) 2:5, which is Satan's challenge about Job's flesh and has no such words.",
+     "fix": "which Rashi (on Lamentations 2:5) explains as lament."
+    },
+    {
+     "seg": "yoma-076b-l27",
+     "gloss": "G7",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "rather than smearing oil.",
+     "why": "The question under proof is \"רְחִיצָה מְנָא לַן\", and the objection \"וְאֵימָא כִּשְׁתִיָּה\" is about the water, so the alternative to drinking is bathing. Rashi: \"מים בקרבו ... על ידי רחיצה\"; ST's own \"ולא כסיכה\" is loose here.",
+     "fix": "rather than bathing."
+    }
+   ]
+  },
+  "opus-yoma2": {
+   "glosses": 157,
+   "findings": [
+    {
+     "seg": "yoma-003b-l20",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "need the emphasis that the goats come from the property of the children of Israel?",
+     "why": "The question \"למה לי\" is asked on the words \"והקריב את פר החטאת אשר לו\", the bull that is Aaron's, and the answer is \"האי לו משלו הוא\". The goats coming from Israel are the background that makes \"אשר לו\" superfluous, not the phrase being questioned (ST has the same slip).",
+     "fix": "need the emphasis that the bull is his, when the contrast with the goats taken from the children of Israel already shows this?"
+    },
+    {
+     "seg": "yoma-003b-l20",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "written with regard to the calf, means it",
+     "why": "The word \"לו\" is written of \"פר החטאת\", the Yom Kippur bull. The calf (\"עגל\") is the inauguration offering in the previous passage.",
+     "fix": "written with regard to the bull, means it"
+    },
+    {
+     "seg": "yoma-030a-l18",
+     "gloss": "G6",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "and that I certainly washed my hands before I entered to eat.",
+     "why": "Rav Nahman bar Yitzhak speaks of entering to drink: \"ואנא אפילו לשתות נמי\". Ending with \"to eat\" blurs his point, though ST has the same word.",
+     "fix": "and that I certainly washed my hands before I entered."
+    },
+    {
+     "seg": "yoma-030a-l33",
+     "gloss": "G2",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "he will remember if he was exposed to a source of seven-day impurity",
+     "why": "HE says only \"טומאה ישנה\"; the limit to seven-day impurity is from ST. Rashi speaks of any forgotten impurity, and says he withdraws from entering the courtyard that day \"עד שיעריב שמשו אחר הטבילה\".",
+     "fix": "In the course of immersion, he will remember if he has an old, forgotten impurity and will refrain from entering the Temple courtyard to serve that day."
+    },
+    {
+     "seg": "yoma-064b-l18",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "the sin-offering of an individual in a comparable case is killed,",
+     "why": "HE says \"מתה\" and Rashi \"תמות\": the animal is left to die, as the bold text on this line says. It is not actively killed.",
+     "fix": "the sin-offering of an individual in a comparable case is left to die,"
+    }
+   ]
+  },
+  "sonnet-bavakamma1": {
+   "glosses": 244,
+   "findings": [
+    {
+     "seg": "bavakamma-084b-l18",
+     "gloss": "G6",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "asking if he should collect compensation for humiliation and degradation,",
+     "why": "Rashi sends the reader to 27b (דשלח ליה רב חסדא. בהמניח את הכד), where Rav Ḥisda's question was about the set sums for blows such as a knee strike or a kick. It was not about humiliation and degradation as this line says; the HE here gives only קְנָסָא קָא מַגְבֵּית בְּבָבֶל.",
+     "fix": "asking about the fixed sums to be paid for various blows,"
+    },
+    {
+     "seg": "bavakamma-084b-l28",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "Rava states his ruling",
+     "why": "Rava's ruling is that these payments are not collected (אֵין גּוֹבִין אוֹתוֹ בְּבָבֶל), so it cannot be about a forewarned ox. הָכָא בְּמוּעָד refers to the case under discussion, that ox-by-ox damage is collected in Babylonia.",
+     "fix": "the ruling that Babylonian courts collect for an ox damaging an ox is stated"
+    },
+    {
+     "seg": "bavakamma-084b-l28",
+     "gloss": "G5",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "as an ox can be forewarned only by ordained judges?",
+     "why": "ST gives the lack of an ordained court to hear the testimony, but Rashi explains דכיון דמנגיחות דתמות לא מייתינן ליה לבי דינא היכי מייעד ליה. That is, the earlier gorings of an innocuous ox are not brought to court here, so it can never be forewarned.",
+     "fix": "as its earlier gorings are not brought to court in Babylonia, so it cannot become forewarned?"
+    },
+    {
+     "seg": "bavakamma-008a-l10",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "no lien took effect with regard to it.",
+     "why": "All the debtor's land is liened to the creditor; the point of כָּאן – שֶׁלֹּא הָיְתָה לוֹ עִידִּית וּמְכָרָהּ is only that this intermediate land ranks as his superior land, so the creditor collects from the inferior. Saying no lien took effect on it teaches that the creditor has no claim on it at all.",
+     "fix": "accordingly, the creditor's lien does not entitle him to collect from it first; he collects from the inferior-quality land."
+    },
+    {
+     "seg": "bavakamma-008a-l31",
+     "gloss": "G6",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "one might have proceeded the other",
+     "why": "The intended word is 'preceded' (HE: חַד מִינַּיְיהוּ קָדֵים). 'Proceeded' says something else.",
+     "fix": "one might have preceded the other"
+    }
+   ]
+  },
+  "sonnet-bavakamma2": {
+   "glosses": 189,
+   "findings": [
+    {
+     "seg": "bavakamma-083a-l38",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "Since the mishna teaches that it is prohibited to trap pigeons within four <i>mil</i> of privately owned dovecotes",
+     "why": "The mishna measures the distance from a settled area, not from dovecotes (the question is only ״וְתִיפּוֹק לֵיהּ מִשּׁוּם שׁוֹבָכִין גּוּפַיְיהוּ״). The gloss attributes to the mishna a rule about dovecotes that it does not state.",
+     "fix": "Since it is prohibited to trap the privately owned pigeons of these dovecotes themselves"
+    },
+    {
+     "seg": "bavakamma-062b-l02",
+     "gloss": "G3",
+     "verdict": "unsupported",
+     "severity": "S3",
+     "quote": "together with all its contents,",
+     "why": "The mishna says only ״וְהִדְלִיק אֶת הַבִּירָה״, and damage by fire to concealed contents is generally exempt according to the Rabbis. The addition, though found in ST, suggests liability for everything inside.",
+     "fix": "(delete the added phrase)"
+    },
+    {
+     "seg": "bavakamma-046b-l01",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "the purchasing money by returning it, e.g., if the seller spent it already,",
+     "why": "״לְאִשְׁתַּלּוֹמֵי מִינֵּיהּ״ means to be repaid from him, the seller, not from the particular purchase money. The case requires that the seller has nothing to repay with, not merely that this money was spent.",
+     "fix": "the seller, e.g., if he has already spent the money and has no other funds,"
+    },
+    {
+     "seg": "bavakamma-046b-l25",
+     "gloss": "G5",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "since the ox is innocuous.",
+     "why": "In this case the goring animal is the cow (״פָּרָה שֶׁנָּגְחָה אֶת הַשּׁוֹר״) and the ox is the victim. Half damages apply because the cow is innocuous, as Rashi says ״הא תם הוא״ of the goring animal.",
+     "fix": "since the cow that gored is innocuous."
+    },
+    {
+     "seg": "bavakamma-046b-l28",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "Why is it necessary to give half of the payment specifically from the cow and half from the newborn?",
+     "why": "The mishna does not split the payment into halves; it assigns ״חֲצִי נֶזֶק״ and ״רְבִיעַ נֶזֶק״ (on Abaye's reading a quarter and an eighth). The difficulty is that a single owner should owe the full half damages (״חֲצִי נֶזֶק הַב לִי״), not a reduced total.",
+     "fix": "Why then should the injured party receive less than the full half of the damage?"
+    }
+   ]
+  },
+  "sonnet-kiddushin1": {
+   "glosses": 193,
+   "findings": [
+    {
+     "seg": "kiddushin-008a-l11",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "according to those who say that grain can be acquired through the mode of exchange",
+     "why": "The issue is whether produce can effect the exchange, not be acquired by it: \"פֵּירוֹת לָא עָבְדִי חֲלִיפִין\". Rashi: \"אם נתן תבואה בתורת חליפין כמו סודר לקנות בהן שדה\".",
+     "fix": "This explanation is valid only according to those who say that grain can be used to effect acquisition through exchange;"
+    },
+    {
+     "seg": "kiddushin-008a-l21",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "Why would it even be considered that perhaps the son is redeemed?",
+     "why": "The baraita definitely rules in the latter clause \"בְּנוֹ פָּדוּי\", so the difficulty is how the son is redeemed there if the item is not worth five sela: \"כֹּל כְּמִינֵּיהּ\". Rashi: \"כי אמר בחמש סלעים בתמיה\".",
+     "fix": "power to declare them worth five sela? How then could the latter clause rule that his son is redeemed?"
+    },
+    {
+     "seg": "kiddushin-008a-l44",
+     "gloss": "G5",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "the Gemara remains with its explanation that the first clause is referring to a case where he said to her: With this one hundred dinars",
+     "why": "The rejection concludes \"מִכְּלָל דְּרֵישָׁא בְּמָנֶה סְתָם, וַאֲפִילּוּ הָכִי לָא הָווּ קִידּוּשִׁין\", so the first clause may well be unspecified. Rav Ashi then answers on exactly that basis: \"מוֹנֶה וְהוֹלֵךְ שָׁאנֵי\".",
+     "fix": "With this proof rejected, the first clause may be referring to an unspecified one hundred dinars, which raises the difficulty again."
+    },
+    {
+     "seg": "kiddushin-033b-l15",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "as the fear of God is mentioned with regard to these prohibitions as well",
+     "why": "Fear of God is written by interest (\"וְיָרֵאתָ מֵּאֱלֹהֶיךָ\") but not in Deuteronomy 25:13-16 on weights. Rashi cites there only \"אבן שלמה וצדק\", the verse that goes on to speak of length of days.",
+     "fix": "(Deuteronomy 25:13-16), where the verse speaks of length of days for one who keeps honest weights."
+    },
+    {
+     "seg": "kiddushin-033b-l15",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "God stated with regard to",
+     "why": "No fear of God is stated in the passage about weights that is cited here (Deuteronomy 25:13-16). Rashi quotes \"אבן שלמה וצדק\" for \"מוֹרָאַת מִשְׁקָלוֹת\".",
+     "fix": "the matter stated with regard to"
+    },
+    {
+     "seg": "kiddushin-033b-l16",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "The Gemara answers:",
+     "why": "\"שָׁאנֵי רַב יְחֶזְקֵאל דְּבַעַל מַעֲשִׂים הֲוָה\" does not answer the dilemma; it rejects the proof just brought. The next line then asks what Shmuel meant.",
+     "fix": "The Gemara rejects this proof:"
+    }
+   ]
+  },
+  "sonnet-kiddushin2": {
+   "glosses": 176,
+   "findings": [
+    {
+     "seg": "kiddushin-023b-l11",
+     "gloss": "G3",
+     "verdict": "unsupported",
+     "severity": "S3",
+     "quote": "according to Rava’s conclusion",
+     "why": "Line 03 says that Rabba subsequently resolved the dilemma, while this explanation gives the conclusion to Rava. The page shows nothing that settles the name, and HE (בָּתַר דְּבַעְיָא הֲדַר פַּשְׁטַהּ) names no one here, so the two cannot both be right.",
+     "fix": "according to the conclusion above (use the same name as in line 03)"
+    },
+    {
+     "seg": "kiddushin-037b-l09",
+     "gloss": "G4",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "Rabbi Akiva derives a different <i>halakha</i> from the term dwelling.",
+     "why": "Rashi explains that for Rabbi Akiva the verse adds libations on a private altar, and hangs this on the word coming: \"וביאה האמורה כאן לא הוזכרה אלא מפני במת יחיד\". The explanation instead ties the new law to the term dwelling.",
+     "fix": "Rabbi Akiva uses the verse to teach a different <i>halakha</i>: that libations are required on a private altar."
+    },
+    {
+     "seg": "kiddushin-037b-l13",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "precisely when the Jewish people are considered to have arrived there,",
+     "why": "What is left unstated is when the mitzva takes effect, not when the people count as having arrived. The verse cited answers \"לְאַחַר יְרוּשָּׁה וִישִׁיבָה\", which is the starting time of the obligation.",
+     "fix": "when the obligation takes effect,"
+    },
+    {
+     "seg": "kiddushin-037b-l34",
+     "gloss": "G7",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "that these mitzvot apply every Passover, whether or not the Temple is standing.",
+     "why": "Without the Paschal offering, bitter herbs are only a rabbinic obligation (Pesachim 120a); the Torah obligation that remains is matza. Rashi cites only \"בכל מושבותיכם תאכלו מצות\", and ST speaks in the singular (שהיא חובה).",
+     "fix": "that the mitzva of eating <i>matza</i> applies every Passover, whether or not the Temple is standing."
+    },
+    {
+     "seg": "kiddushin-058b-l16",
+     "gloss": "G2",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "so the thief must pay the value of the untithed produce as well",
+     "why": "Rashi says Rabbi disagrees only about the teruma and agrees that the thief does not pay for the tithe: \"בתרומה לחודה פליג אבל במעשר מודה דלאו בעל דברים דידיה הוא\". The explanation has the thief pay the whole untithed value.",
+     "fix": "so the thief must pay for the <i>teruma</i> in the produce as well (according to Rashi, not for the tithes)"
+    },
+    {
+     "seg": "kiddushin-058b-l20",
+     "gloss": "G5",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "from the following <i>baraita</i> (<i>Tosefta</i>, <i>Bekhorot</i> 3:5)",
+     "why": "The quoted text is a mishna in Bekhorot (4:6), not a baraita from the Tosefta. Rashi says so: \"משנה היא בבכורות\".",
+     "fix": "to this from a mishna (<i>Bekhorot</i> 4:6):"
+    },
+    {
+     "seg": "kiddushin-058b-l23",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "the <i>baraita</i> dealing with one who accepts payment",
+     "why": "The source about taking payment is a mishna, as Rashi writes: \"ומתניתין דבכורות בשכר הזאה וקידוש\". It is not a baraita.",
+     "fix": "the mishna in <i>Bekhorot</i> dealing with one who accepts payment for sprinkling or sanctifying the water is referring"
+    },
+    {
+     "seg": "kiddushin-058b-l24",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "the language of the mishna and the <i>baraita</i>",
+     "why": "The second source is the mishna in Bekhorot, not a baraita. Rashi: \"משנה היא בבכורות\".",
+     "fix": "According to this answer, the language of the two <i>mishnayot</i>"
+    },
+    {
+     "seg": "kiddushin-058b-l24",
+     "gloss": "G5",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "the mishna and the <i>baraita</i>.",
+     "why": "The second source is the mishna in Bekhorot, not a baraita. Rashi: \"משנה היא בבכורות\".",
+     "fix": "that this is the correct explanation of the two <i>mishnayot</i>."
+    },
+    {
+     "seg": "kiddushin-058b-l26",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "May return to you “a man betroths”",
+     "why": "HE הֲדַרַן עֲלָךְ הָאִישׁ מְקַדֵּשׁ means that we will return to the chapter. The English drops the subject \"we\" and is garbled.",
+     "fix": "We will return to you, chapter “A man betroths”"
+    },
+    {
+     "seg": "kiddushin-058b-l30",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "shall the betrothal take effect,",
+     "why": "The words \"only after thirty days shall the betrothal take effect\" decide the very doubt that makes her \"מְקוּדֶּשֶׁת וְאֵינָהּ מְקוּדֶּשֶׁת\": whether מֵעַכְשָׁיו makes it effective now or the thirty days delay it. If it took effect only later, the second man's betrothal would simply succeed.",
+     "fix": "[and after thirty days,]"
+    }
+   ]
+  },
+  "sonnet-yoma1": {
+   "glosses": 185,
+   "findings": [
+    {
+     "seg": "yoma-033b-l09",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "the slaughter and the receiving and sprinkling of the",
+     "why": "HE says only קודם לדם התמיד, the blood; the daily lamb is already slaughtered before the lamps are cleared (Tamid 3). The next EN sentence itself speaks only of sprinkling.",
+     "fix": "the sprinkling of the"
+    },
+    {
+     "seg": "yoma-077b-l06",
+     "gloss": "G3",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "meaning he slept with her in an unnatural way. That type of relations is clearly an affliction.",
+     "why": "Rashi on מביאות אחרות explains she longed for him and he withheld her conjugal times. He cites the unnatural-relations reading only to object: וקשיא לי.",
+     "fix": "meaning he deprived her of further relations, which she desired"
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "mean? Water that can be traversed only with",
+     "why": "HE מאי מי שחו — שיוטא defines it as water of swimming/floating, not water crossable only by boat. The same passage then says neither a small nor a large boat can cross it.",
+     "fix": "mean? It means"
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "that the words <i>tzi adir</i> mean fishing boat? The Gemara explains: This is how",
+     "why": "Rav Yosef renders וצי אדיר as ובורני רבתי, a large ship; ספינת ציידין renders אני שיט. The question מאי משמע asks how צי אדיר means a large boat.",
+     "fix": "that <i>tzi adir</i> means a large ship? As"
+    },
+    {
+     "seg": "yoma-076b-l02",
+     "gloss": "G3",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "tempts the heart and mouth of the drinker, even of virgins, who are modest and reticent",
+     "why": "Rashi says wine leads a man to reveal the secrets of his heart, sealed כבתולה. Virgins are a simile there, not the drinkers.",
+     "fix": "makes the drinker speak, revealing secrets sealed like a virgin"
+    },
+    {
+     "seg": "yoma-076b-l02",
+     "gloss": "G4",
+     "verdict": "clash",
+     "severity": "S3",
+     "quote": "Perhaps wine is called <i>tirosh</i> only by extension because it is made from <i>tirosh</i>.",
+     "why": "Rashi on this passage: ולעולם אין היין נקרא תירוש אלא הענבים. The verse means what comes from the grapes, not that wine is called tirosh.",
+     "fix": "The verse means that wine, which comes from <i>tirosh</i>, has this effect."
+    },
+    {
+     "seg": "yoma-076b-l10",
+     "gloss": "G1",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "Rashi (on Job 2:5)",
+     "why": "תאניה ואניה (Rashi: יין לשון תאניה ויללה) is from Lamentations 2:5 and Isaiah 29:2. Job 2:5 has no such phrase.",
+     "fix": "Rashi (on Lamentations 2:5)"
+    },
+    {
+     "seg": "yoma-076b-l27",
+     "gloss": "G7",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "rather than smearing oil. The Gemara rejects this:",
+     "why": "HE ואימא כשתיה challenges reading the water as bathing, not as smearing oil. The verse is being used to prove רחיצה.",
+     "fix": "rather than bathing. The Gemara rejects this:"
+    },
+    {
+     "seg": "yoma-077b-l35b",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "Neither shall a fishing boat [<i>tzi adir</i>] be able to cross it",
+     "why": "Rav Yosef: ובורני רבתי לא תגוזינה, so צי אדיר is a large ship. It is also the proof against the large boat, בבורני גדולה.",
+     "fix": "Neither shall a great ship [<i>tzi adir</i>] cross it"
+    },
+    {
+     "seg": "yoma-077b-l41",
+     "gloss": "bold",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "Rav Eliezer ben Ya’akov",
+     "why": "HE has רבי אליעזר בן יעקב, a tanna. The title should be Rabbi.",
+     "fix": "Rabbi Eliezer ben Ya’akov"
+    }
+   ]
+  },
+  "sonnet-yoma2": {
+   "glosses": 157,
+   "findings": [
+    {
+     "seg": "yoma-003b-l20",
+     "gloss": "G3",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "need the emphasis that the goats come from the property of the children of Israel?",
+     "why": "The question is why the verse needs אשר לו about Aaron's bull: ״וְהִקְרִיב אֶת פַּר הַחַטָּאת אֲשֶׁר לוֹ״ לְמָה לִי. The goats' communal source is the premise (וּמֵאֵת עֲדַת בְּנֵי יִשְׂרָאֵל), not what is questioned.",
+     "fix": "need the verse to specify that the bull Aaron offers is \"his\"?"
+    },
+    {
+     "seg": "yoma-003b-l20",
+     "gloss": "G4",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "written with regard to the calf",
+     "why": "The Yom Kippur animal is a bull, פַּר בֶּן בָּקָר and פַּר הַחַטָּאת אֲשֶׁר לוֹ. The calf (עֵגֶל) belongs to the inauguration.",
+     "fix": "written with regard to the bull, means it"
+    },
+    {
+     "seg": "yoma-030a-l18",
+     "gloss": "G6",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "before I entered to eat",
+     "why": "Rav Naḥman's case is one who comes in only to drink: אֲפִילּוּ לִשְׁתּוֹת נָמֵי. Nothing in HE or Rashi speaks of his entering to eat.",
+     "fix": "and that I certainly washed my hands before I entered."
+    },
+    {
+     "seg": "yoma-030a-l22",
+     "gloss": "G6",
+     "verdict": "wrong",
+     "severity": "S2",
+     "quote": "and then the High Priest immersed and",
+     "why": "The sanctification follows the sheet and comes before this immersion: פֵּרְסוּ סָדִין... (קִידֵּשׁ יָדָיו וְרַגְלָיו), after which he undresses and immerses. EN puts the immersion first, reversing the order.",
+     "fix": "in the interest of modesty, and then the High Priest"
+    },
+    {
+     "seg": "yoma-030a-l28",
+     "gloss": "G2",
+     "verdict": "wrong",
+     "severity": "S3",
+     "quote": "and likewise one who moves",
+     "why": "HE וּמָה הַמְשַׁנֶּה מִקּוֹדֶשׁ לְקוֹדֶשׁ, וּמִמָּקוֹם שֶׁעָנוּשׁ כָּרֵת is one case, the High Priest, described two ways (Rashi: ששני המקומות קדש ועל שניהן ענוש כרת). EN turns it into two separate cases.",
+     "fix": "and who thereby moves"
+    },
+    {
+     "seg": "yoma-030a-l33",
+     "gloss": "G2",
+     "verdict": "clash",
+     "severity": "S2",
+     "quote": "exposed to a source of seven-day impurity",
+     "why": "Rashi says he withdraws only for that day, ויפרוש מלבא לעזרה היום עד שיעריב שמשו אחר הטבילה, so the old impurity is one removed by this immersion and sunset. ST reads it as seven-day impurity, which Rashi does not.",
+     "fix": "In the course of immersion, he will remember if he has an earlier impurity and will refrain from entering the Temple until after nightfall."
+    }
+   ]
+  }
+ }
+}

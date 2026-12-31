@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-41a-c3",
+ "daf": "41a",
+ "pageReading": "Lines 1-5: end of Bar Kappara's teaching begun on 40b: the angry person gains only anger; a good person tastes the fruit of his deeds; vow not to benefit from one without Mikra, Mishnah or derech eretz, whose seat is a seat of mockers. Line 6: chapter ends. 7-9: Mishnah: man and woman, each in person or by agent; a father betroths his daughter as a naarah. 10-12: Gemara: why say 'by himself'? Rav Yosef: a greater mitzvah, like Rav Safra and Rava. 13-18: some say for the man there is also a prohibition, per Rav Yehuda in the name of Rav: forbidden to betroth before seeing her. 18-24: so Rav Yosef spoke on the woman's clause; for her no prohibition, per Reish Lakish. 24-30: naarah yes, minor no; supports Rav (Rav Yehuda in the name of Rav, some say Rabbi Elazar): forbidden until she grows up and says whom she wants. 30-33: source of agency: baraita on divorce: husband's agent, wife's agent, agent's agent. 33-37: betrothal cannot be learned from divorce, which can be against her will; the verse compares becoming to leaving. 37-38: But the mishnah of terumah: agent follows the owner's mind, or one in fifty if unknown. 39: catchword; the matter is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "on her side there is not. But the first clause, which deals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כדמפרש בגמ': גמ' מצוה בו יותר"
+   },
+   "problem": "The English of Rashi 10 and Rashi 30 is exchanged. Line 10 says 'as is explained in the Gemara. Gemara: It is a mitzvah to do it himself more'; line 30 (לגבי דידה ליכא אבל רישא דאיירי) says that on her side there is no prohibition. Read across the lines, both comments now say something else.",
+   "fix": "rashi[10]: as is explained in the Gemara. Gemara: \"It is a mitzvah to do it himself more. rashi[30]: on her side there is not. But the first clause, which deals"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "there is also a prohibition\" - if he can betroth [her]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מבשלוחו. דכי עסיק גופו במצות"
+   },
+   "problem": "The English of Rashi 11 and Rashi 14 is exchanged. Line 11 gives the reason for the mitzvah (his own body is engaged in mitzvot); line 14 (איסורא נמי איכא. אם יכול לקדש) is about the prohibition. A prohibition is thereby placed in the comment on Rav Yosef's mitzvah.",
+   "fix": "rashi[11]: than through his agent\" - for when his own body is engaged in mitzvot, rashi[14]: there is also a prohibition\" - if he can betroth [her]"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew, P7",
+   "quote": "the betrothal to her agent and he has seen her!",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ולא חזי לה"
+   },
+   "problem": "The negative is dropped. Rashi asks about a man who gives betrothal to her agent and has NOT seen her; that is why there is a prohibition for him.",
+   "fix": "the betrothal to her agent and he has not seen her! Yes, that is"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "nor in baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "במקרא ולא במשנה ולא בדרך ארץ"
+   },
+   "problem": "The Hebrew lists Mikra, Mishnah and derech eretz. It says Mishnah, not baraita, and the rest of the topic says Mishnah.",
+   "fix": "nor in Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A person who has one of the four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "במקרא ולא במשנה ולא בדרך ארץ"
+   },
+   "problem": "The teaching lists three things, not four: Mikra, Mishnah and derech eretz.",
+   "fix": "A person who has one of the three"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "since Rav permits betrothing a woman before seeing her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אסור לאדם שיקדש את האשה עד שיראנה"
+   },
+   "problem": "Rav forbids it. The sentence says he permits it, which reverses the ruling and makes the prohibition it is meant to explain impossible to follow.",
+   "fix": "since Rav forbids betrothing a woman before seeing her"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar said it in the name of Rav, and some say it was Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לרב דאמר רב יהודה אמר רב ואיתימא רבי אלעזר"
+   },
+   "problem": "The two names are exchanged. The first attribution is Rav Yehuda in the name of Rav; the alternative ('some say') is Rabbi Elazar. The bottom line also names Rav Yehuda as the alternative author, and all this contradicts the speaker label of argumentFlow[2] and the English shown.",
+   "fix": "whats and step text: Rav Yehuda said it in the name of Rav, and some say it was Rabbi Elazar. Speaker: Rav Yehuda, in the name of Rav; some say Rabbi Elazar. finalRuling: Rav, or as some say Rabbi Elazar, says that"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In both versions Rav Yosef teaches a mitzvah to act in person more than through an agent. The versions differ over which clause of the Mishnah he explained.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "וכי איתמר דרב יוסף אסיפא איתמר"
+   },
+   "problem": "These two sentences belong to the previous topic (lines 10 to 24). Rav Yosef and his two versions do not appear in lines 30 to 39, so a learner would tie them to the reading of 'and she sends'.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts that step, because divorce can be against her will",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מה לגירושין שכן ישנן בעל כרחה"
+   },
+   "problem": "The Gemara rejects the step from divorce to betrothal for exactly this reason, and therefore needs the verse. The field contradicts the rejection step and the quiz answer.",
+   "fix": "The Gemara rejects that step, because divorce can be against her will."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose label",
+   "quote": "Rav Yehuda, in the name of Rav; some say Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מסייע ליה לרב"
+   },
+   "problem": "The words of this step, 'this supports Rav', are the Gemara's own remark. The named sages are the reporters of the statement that is supported, which is the next step.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 611,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse and mishnah references in the shown English were checked from memory only, no outside source was opened"
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "reviewId": "mc1-70b-c6",
+ "daf": "70b",
+ "pageReading": "Lines 1-4 finish R. Akiva's order from 70a: outer goat, his ram and the people's ram, sin-offering portions, afternoon tamid. Lines 4-6: R. Eliezer's reason is the written order, Leviticus then Numbers. Lines 7-9: R. Akiva relies on 'besides the morning burnt-offering'. Lines 9-12: R. Eliezer uses 'besides the sin-offering of atonement' for atonement. Lines 12-16: R. Yehuda (1 and 6) and R. Elazar b. R. Shimon (6 and 1) in R. Akiva's name. Lines 16-24: two verses; weakness versus negligence. Lines 24-32: one ram per Rabbi, two per R. Elazar; 'one', 'choice of your vows'. Lines 32-34: baraita, why Aaron enters the Tent of Meeting; cut off; line 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva's reason: as it is written",
+   "problem": "The reason 'as it is written, Leviticus then Numbers' is given for R. Eliezer, not R. Akiva.",
+   "fix": "R. Eliezer's reason: as it is written.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דרבי אליעזר עביד כדכתיב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer's reason: 'besides the morning burnt-offering'",
+   "problem": "'Besides the morning burnt-offering' is R. Akiva's reason ('And R. Akiva?'), not R. Eliezer's.",
+   "fix": "R. Akiva's reason: 'besides the morning burnt-offering'. 'And R. Akiva?'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ורבי עקיבא כדקתני טעמא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What does R. Akiva do with 'besides the sin-offering of atonement'?",
+   "problem": "The Gemara asks what R. Eliezer does with this phrase, and answers for him.",
+   "fix": "Make R. Eliezer the one asked and answered about.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורבי אליעזר האי מלבד חטאת הכפורים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva (continued from 70a)",
+   "problem": "Line 11 is the Gemara's answer on behalf of R. Eliezer, not R. Akiva speaking from 70a.",
+   "fix": "Gemara, answering for R. Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "ורבי אליעזר האי מלבד חטאת הכפורים מאי עביד ליה ההוא מיבעי ליה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "R. Eliezer (continued from 70a)",
+   "problem": "The opening order continues R. Akiva's baraita from 70a, not R. Eliezer's. whats also says the Gemara discusses it as R. Eliezer's and swaps both reasons.",
+   "fix": "R. Akiva (continued from 70a); in whats, exchange the two names in the reasons and the question.",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "רבי עקיבא אומר פר העולה ושבעת כבשים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "On 70a a baraita gives R. Eliezer's order",
+   "problem": "On 70a the order with bull and seven lambs at the morning tamid, continued here, is R. Akiva's.",
+   "fix": "On 70a a baraita gives R. Akiva's order.",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "רבי עקיבא אומר פר העולה ושבעת כבשים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "On 70a R. Akiva's view is given as taught in the school of Shmuel",
+   "problem": "The school of Shmuel teaching on 70a is R. Eliezer's view.",
+   "fix": "On 70a R. Eliezer's view is given as taught in the school of Shmuel.",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לרבי אליעזר דתנא בדבי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva follows the order in which they are written",
+   "problem": "The two sages are exchanged: R. Eliezer follows the written order, R. Akiva relies on 'besides the morning burnt-offering', and R. Eliezer is asked about 'besides the sin-offering of atonement'.",
+   "fix": "Exchange the names throughout these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דרבי אליעזר עביד כדכתיב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for R. Akiva it teaches about atonement, not about order",
+   "problem": "It is R. Eliezer for whom the phrase teaches atonement; the blocker likewise exchanges the two sages, including who does not learn from the Festivals.",
+   "fix": "for R. Eliezer it teaches about atonement; R. Akiva's verse is 'besides the morning burnt-offering'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורבי אליעזר האי מלבד חטאת הכפורים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "That is the reason given for R. Eliezer (lines 7 to 9)",
+   "problem": "The 'misconception' is in fact correct: R. Akiva has the additional offerings done with the morning tamid. The correction is false.",
+   "fix": "Rewrite: R. Akiva places them with the morning tamid; R. Eliezer follows the written order.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ורבי עקיבא כדקתני טעמא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva follows the writing, Leviticus and then Numbers; R. Eliezer places the additional offerings with the morning tamid",
+   "problem": "The two bases are assigned to the wrong sages, in the diagram item and the second quiz answer.",
+   "fix": "R. Eliezer follows the writing; R. Akiva places the additional offerings with the morning tamid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דרבי אליעזר עביד כדכתיב"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one ram or three",
+   "problem": "R. Elazar son of R. Shimon says there are two rams, not three.",
+   "fix": "one ram or two; they are two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שני אילים הן אחד"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "they are three rams",
+   "problem": "The Hebrew says two rams.",
+   "fix": "they are two rams",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שני אילים הן אחד"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "counts three rams",
+   "problem": "Two rams, not three.",
+   "fix": "counts two rams; One ram or two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שני אילים הן אחד"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The shared reason: three verses",
+   "problem": "Two verses are written, and only two are quoted.",
+   "fix": "two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "תרי קראי כתיבי"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "share the reading of three verses",
+   "problem": "Two verses, not three.",
+   "fix": "two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "תרי קראי כתיבי"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions fear opposite things",
+   "problem": "Only two versions are under discussion (R. Yehuda's and R. Elazar's).",
+   "fix": "The two versions; divided two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מאי טעמייהו דרבנן תרי קראי"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / beyond Rashi",
+   "quote": "the expositions of the Mishnahs",
+   "problem": "Rashi says the expositions of the verses (midrashei hamikraot), not of Mishnahs.",
+   "fix": "the expositions of the verses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "הכתוב ומדרשי המקראות"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Eliezer's view is the halacha.",
+   "problem": "No line of the topic states any ruling, and the resolution says the disputes are undecided.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דכולי עלמא מיהת חד איל הוא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "R. Eliezer takes the order from the order of writing",
+   "problem": "Sentences about R. Eliezer, R. Akiva and the order of offerings belong to lines 1 to 12, not to this baraita.",
+   "fix": "Delete everything after 'the ladle and the fire-pan.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ובא אהרן אל אהל מועד"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a view inclined to say a voluntary offering should be the choicest",
+   "problem": "The English belongs to line 47; this line says it is (not) written of Yom Kippur and he does not learn from the Festivals.",
+   "fix": "of Atonement, and he does not learn from the Festivals,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "הכיפורים כתיב ומרגלים לא יליף"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of Atonement, and he does not learn from the Festivals,",
+   "problem": "The English belongs to line 14.",
+   "fix": "a view inclined to say a voluntary offering should be choice, so that it is accepted with favor; and there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "דעת נוטה לומר נדבה מובחרת"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "awareness, as is explained there, so too the outer one",
+   "problem": "The English belongs to line 26.",
+   "fix": "precedes his ram and the people's ram: what does he do with it?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "קודם לאילו ואיל העם מאי עביד ליה"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "precedes his ram and the people's ram",
+   "problem": "The English belongs to line 12.",
+   "fix": "awareness, as is explained there, so too the outer one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ידיעה כדמפרש התם אף חיצון"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "and they do discuss",
+   "problem": "ולא איירי means they do not discuss the ram of Numbers at all.",
+   "fix": "and they do not discuss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ולא איירי"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Exact verse wording of 'mivchar nedarekha' (Deuteronomy 12:11) was not looked up outside the packet."
+ ]
+}

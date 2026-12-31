@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-7a-c4",
+ "daf": "7a",
+ "pageReading": "Lines 1-4: end of Rava's case begun on 6b, betrothed from a guarantor. 4-9: here is a maneh, be betrothed to so-and-so, from a Canaanite slave. 9-13: give a maneh to so-and-so, from both. 13-21: objections and answers, each source covering the other. 21-31: Rava asks about the woman giving the maneh; Mar Zutra in Rav Pappa's name says betrothed; Rav Ashi objects from property with and without a guarantee; answer: important man. 31-37: in Rava's name the same for money; why both are needed (Reish Lakish, waiver). 37-42: Rava on half of me and half of you; Abaye objects; Rava answers. 42-46: Mar Zutra son of Rav Mari to Ravina, let it spread as with an animal's leg; answer, another mind. 46-49: Rabbi Yochanan's animal of two partners, not offered, makes temurah; three things to be learned, list on 7b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רבא התקדשי לי לחציי מקודשת"
+   },
+   "problem": "The ruling that 'Half of you is betrothed to me' fails is part of Rava's statement, not Rabbi Yochanan's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר ליה אביי לרבא"
+   },
+   "problem": "The objection 'a man, and not half a man' is Abaye's to Rava. Rabbi Yochanan does not raise it.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "להא דאמר רבי יוחנן"
+   },
+   "problem": "The animal of two partners, with its temurah and the three things learned, is Rabbi Yochanan's statement, not Abaye's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rashi cites the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "כי יקח איש"
+   },
+   "problem": "Rashi quotes the Torah verse 'When a man takes a woman' (Deuteronomy 24:1), not a Mishnah.",
+   "fix": "Rashi cites the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The third case is learned from two sources together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקודשת מדין שניהם"
+   },
+   "problem": "The last sentence belongs to the guarantor and slave topic (lines 1 to 21) and has nothing to do with the half betrothal.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the lines",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "משעבד נפשיה בעי רבא"
+   },
+   "problem": "No line of this topic states that the halacha follows Rava; the finalRuling adds a ruling.",
+   "fix": "She is betrothed in all three cases (Rava), or leave it to the stated rulings."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "rejects her gift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דקא מקבל מתנה מינה"
+   },
+   "problem": "The benefit is that the important man accepts her gift, not that he rejects it.",
+   "fix": "the benefit that an important man accepts her gift"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "בגופים שנים"
+   },
+   "problem": "Reish Lakish's saying is to sit as two bodies (husband and wife), not three.",
+   "fix": "two bodies"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "Each of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דאי אשמועינן קידושין"
+   },
+   "problem": "Only two things are compared here, betrothal and money matters, as the same sentence's 'than the other' shows.",
+   "fix": "Each of the two",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "the guarantor becomes exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהערב משתעבד"
+   },
+   "problem": "The Hebrew says the guarantor becomes obligated, not exempt.",
+   "fix": "that the guarantor becomes obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "a gift: \"And so for money matters\" - these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "הללו של ערב ושל"
+   },
+   "problem": "This line's English belongs to Rashi line 35. The Hebrew speaks of the two laws of a guarantor and a Canaanite slave.",
+   "fix": "of a guarantor and of a Canaanite slave, we"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "of a guarantor and of a Canaanite slave, we",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "מתנה: וכן לענין ממונא"
+   },
+   "problem": "This line's English belongs to Rashi line 13. The Hebrew closes 'a gift' and opens the lemma 'And so for money matters'.",
+   "fix": "a gift: \"And so for money matters\" - these"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "his speech does take hold in her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אין דיבורו תפיס בה"
+   },
+   "problem": "The Hebrew says his words do not take hold in her.",
+   "fix": "his speech does not take hold in her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 619,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Tosefta citation in the shown English of 7a.13 (not on the page)"
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-67b-c3",
+ "daf": "67b",
+ "pageReading": "Lines 1-7: end of the inquiry from 67a. For Rabbi Yehuda the latter clause's 'any case' adds a convert with a mamzeret; for Rabbi Yosei it seems to add nothing (2-4). Counter: for Rabbi Yehuda the latter 'which is this' is also idle; it matches the first clause, and so does 'any case' for Rabbi Yosei (4-7). Lines 7-21: Ravin in the name of Rabbi Yochanan: among the nations follow the male, after conversion the flawed one of the two. Baraita: son of a man of the nations and a Canaanite woman may be bought; son of a slave and a maidservant of the nations may not (10-17). After conversion: not an Egyptian man with an Ammonite woman, but an Ammonite man with an Egyptian woman, son after him, daughter after her (17-21). Lines 21-29: source that betrothal fails: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan (some: Rabbi Yannai), and Rav Acha son of Rava (Rabbi Yosei HaGelili): 'another man', others and not relatives. Rabbi Abba: only the son? He has his own verse. Both for the son? The outset is known a fortiori from a wife's sister. Both for a wife's sister? Yes. Lines 29-39: the other relations by comparison to a wife's sister; refuted for a brother's wife and a married woman by the anonymous Gemara; Rabbi Yona or Rav Huna son of Rav Yehoshua gives the verse linking all of them. Lines 39-40: 'If so', cut off, with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "In Rabbi Yochanan's statement, a child of two nations follows the father before conversion, and follows the flawed parent after conversion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "נתגיירו הלך אחר הפגום שבשניהם"
+   },
+   "problem": "This belongs to topic 2 (lines 7 to 9). Topic 1 is only about the repeated phrases of the Mishnah, and nothing on its lines says this.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states, a flaw is found on both sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "דמשכחת ביה פגם לגבי תרוייהו קאמר"
+   },
+   "problem": "The Gemara only asks what flaw there is. That the wording needs a flaw on both sides is Rashi's explanation, not a statement of the Gemara.",
+   "fix": "as Rashi explains, a flaw is found on both sides"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chiyya bar Abba in the name of Rav Acha; and Rabbi Yochanan son of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "דאמר רבי חייא בר אבא אמר ר' יוחנן"
+   },
+   "problem": "The names are swapped. Rabbi Chiyya bar Abba speaks in the name of Rabbi Yochanan, and the son of Rava is Rav Acha.",
+   "fix": "Rabbi Chiyya bar Abba in the name of Rabbi Yochanan; and Rav Acha son of Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Some report Rav Acha's teaching in the name of Rabbi Yannai. With Rabbi Yochanan son of Rava, it is reported in the name of Rabbi Yosei HaGelili.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר ר' יוחנן ומטו בה משום דרבי ינאי"
+   },
+   "problem": "Same swap in the text: Rabbi Yochanan's teaching is the one attributed to Rabbi Yannai, and Rav Acha son of Rava's version is attributed to Rabbi Yosei HaGelili.",
+   "fix": "Some report Rabbi Yochanan's teaching in the name of Rabbi Yannai. With Rav Acha son of Rava, it is reported in the name of Rabbi Yosei HaGelili."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "all permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אף כל עריות כולם לא תפסי בה קידושין"
+   },
+   "problem": "The topic extends the rule to all the forbidden relations, not permitted ones.",
+   "fix": "From a wife's sister to all forbidden relations"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara challenges this for three women.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אלא אשת איש ואשת אח איכא למיפרך"
+   },
+   "problem": "The Gemara challenges the comparison for two women only: a married woman and a brother's wife.",
+   "fix": "The Gemara challenges this for two women."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "refuted for three women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אלא אשת איש ואשת אח איכא למיפרך"
+   },
+   "problem": "Only two women are named in the refutations.",
+   "fix": "refuted for two women"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אלא א\"ר יונה ואיתימא רב הונא בריה דרב יהושע"
+   },
+   "problem": "The challenge on lines 32 to 35 is the anonymous Gemara's. Rabbi Yona, or Rav Huna, speaks only from line 36, giving the verse in response.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling and speaker, P3",
+   "quote": "Rav Yehoshua's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "ואיתימא רב הונא בריה דרב יהושע"
+   },
+   "problem": "No ruling is stated here. Rav Yehoshua is only the father of Rav Huna and holds no view on the page, and the discussion is still open at the end of the amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line, P7",
+   "quote": "\"they converted,\" it refers to both of them, in the plural,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "הילכתא יש להלך אחר הזכר כל זמן"
+   },
+   "problem": "The English belongs to Rashi line 50. This line asks for what law one follows the male as long as they have not converted.",
+   "fix": "law should one follow the male as long as"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line, P7",
+   "quote": "law should one follow the male as long as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "נתגיירו אתרוייהו קאי לשון רבים"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says that \"they converted\" refers to both parents, in the plural.",
+   "fix": "\"they converted,\" it refers to both of them, in the plural,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "those exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "קידושין תופסין בחייבי כריתות"
+   },
+   "problem": "Rashi speaks of those liable to karet; the English says exempt.",
+   "fix": "those liable to karet"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "that it was in the name of Rabbi Yannai that they attributed it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לאו משום רבי ינאי מטו בה אלא משום רבי יוסי הגלילי"
+   },
+   "problem": "Rashi says it was not in the name of Rabbi Yannai but in the name of Rabbi Yosei HaGelili. The \"not\" is missing, which reverses the first half.",
+   "fix": "that it was not in the name of Rabbi Yannai that they attributed it, but in the name of Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, rated lower because the move can still be followed",
+   "quote": "explained as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לאתויי ישראל שנשא חללה"
+   },
+   "problem": "The topic never says what \"as we said\" refers to. Rashi supplies it: \"any case\" adds an Israelite who married a chalala, and \"which is this\" excludes Ravin's or Rav Dimi's case and a convert who married a mamzeret.",
+   "fix": "Add: Rashi explains that \"any case\" there adds an Israelite who married a chalala, and \"which is this\" excludes the case of Ravin or Rav Dimi and a convert who married a mamzeret.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, rated lower because step 5 mentions the Egyptian's restriction in general",
+   "quote": "Rather, it is an Ammonite man who married an Egyptian woman.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "עשה בהם נקבות כזכרים"
+   },
+   "problem": "The case works because an Egyptian woman, unlike an Ammonite woman, is restricted like the man. No field says so outright, though Rashi does.",
+   "fix": "Add: Rashi explains that with an Egyptian the females are restricted like the males, so here both parents carry a flaw.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 320,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's outside references (Yevamot, Torat Kohanim) were not looked up; verse numbers were checked from memory only"
+ ]
+}

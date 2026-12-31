@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-75b-c4",
+ "daf": "75b",
+ "pageReading": "Lines 1-8 finish Rav Ashi's inference from the Mishnah (75a): own word is like one witness only where he does not obligate himself for the principal. Lines 9-16 bring the baraita 'I stole but did not slaughter' and infer that admitting slaughter alone is no admission; lines 16-19 reject this: the baraita teaches its own case (five, not four or three). Lines 19-23 propose a Tannaitic dispute and quote the baraita with Sumakhos. Lines 23-26 reject both clauses; lines 26-33 explain another case where the dispute is whether admission of slaughter counts. Lines 33-40 Rav Acha son of Rav Ika: all agree it does not, dispute is testimony that cannot be refuted by hazamah (two named witnesses). Lines 40-42 the Gemara objects and answers. Lines 42-44 question on double payment; Rabbi Elazar in Rav's name is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Ashi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "גופה קמ\"ל דכיון דאמר גנבתי"
+   },
+   "problem": "Nothing on the page states a ruling for Rav Ashi; the topic only argues about an inference and rejects the second proof.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's range",
+   "quote": "In this case both sides treat the theft as admitted because of the witnesses. They differ over whether the admission of the slaughter still counts.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "סברי אע\"ג דהודאה דגניבה"
+   },
+   "problem": "These sentences describe the Sumakhos and Rabbis dispute on lines 29 to 32, outside topic 1. In this topic 'this case' and 'both sides' refer to nobody.",
+   "fix": "Delete the two sentences from topic 1."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "obligated / exempt reversed",
+   "quote": "he is still obligated when witnesses say that he slaughtered and sold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ובאו עדים שטבח ומכר פטור"
+   },
+   "problem": "The Gemara says he is exempt, not obligated.",
+   "fix": "he is exempt even when witnesses say that he slaughtered and sold, since he had said \"I stole\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the matter in dispute: whether an admission of slaughter is an admission without an admission of the theft",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הודאה דטביחה אי הודאה הויא בלא הודאה"
+   },
+   "problem": "The Gemara says only 'let us say it is like a dispute of Tannaim'. The formulation of the question is Rashi's.",
+   "fix": "Rashi states the matter in dispute: ...",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "obligated / exempt reversed",
+   "quote": "The Rabbis say that it is an admission and he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "הודאה היא ופטור"
+   },
+   "problem": "For the Rabbis he is exempt from the fourfold and fivefold payment.",
+   "fix": "The Rabbis say that it is an admission and he is exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "those three then come and testify",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "בפני פלוני ופלוני"
+   },
+   "problem": "The thief names two people, so-and-so and so-and-so. The write-up repeatedly says three, and also speaks of three first witnesses, a number the page does not give.",
+   "fix": "those two; the two witnesses whom the thief named; the first witnesses."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "three kinds of testimony that you cannot show to be conspiring",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הני מילי היכא דלא ידעי"
+   },
+   "problem": "The Gemara distinguishes only two cases, and the sentence itself lists only two.",
+   "fix": "The Gemara separates two kinds: ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Acha son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "והא קיימא לן"
+   },
+   "problem": "The objection 'but we hold' is the Gemara's own question against the explanation, not Rav Acha's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "say to him [\"You slaughtered\"] but \"You stole\". \"And [he] brought,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אתנא קמא שפיר אלא הכי כגון"
+   },
+   "problem": "This English belongs to another Rashi line (26). The Hebrew says 'properly against the first Tanna except like this: such as'.",
+   "fix": "properly against the first Tanna except like this: such as"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "properly against the first Tanna except like this: such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אמרי ליה [טבחת] אלא גנבת"
+   },
+   "problem": "This English belongs to Rashi line 20. Line 26 says they told him not 'you slaughtered' but 'you stole', and he brought.",
+   "fix": "say to him [\"You slaughtered\"] but \"You stole\". \"And [he] brought,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "dropped negation",
+   "quote": "the Rabbis would have exempted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לא הוי פטרי"
+   },
+   "problem": "Rashi says the Rabbis would NOT have exempted him if these witnesses were proper testimony.",
+   "fix": "the Rabbis would not have exempted"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "obligated / exempt reversed",
+   "quote": "The Rabbis obligated the thief from the fourfold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "רבנן פטרי ליה לגנב מארבעה"
+   },
+   "problem": "Rashi says the Rabbis exempt the thief.",
+   "fix": "The Rabbis exempt the thief from the fourfold"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 510,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed Vilna"
+ ]
+}

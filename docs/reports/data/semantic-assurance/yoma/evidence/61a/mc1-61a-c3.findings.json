@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-61a-c3",
+ "daf": "61a",
+ "pageReading": "Line 1: the text just discussed does not deal with incense; Rashi: other incense must still be burned after this bull is slaughtered. Lines 1 to 6: Ulla rules that a goat slaughtered before the bull's blood was applied counts for nothing. The mishna, which says only to sprinkle again and not to slaughter again, is raised against him; Ulla explains it of the applications in the Sanctuary, and R. Afes says the same. Lines 7 to 13: baraita on Leviticus 16:33 naming places and people; R. Yehuda: all are equal in atonement through the sent goat for other transgressions. Lines 13 to 19: R. Shimon: the bull's blood and confession do for the priests what the inner goat's blood and the sent goat's confession do for Israel. Lines 19 to 32: second baraita, each place is a separate atonement; spill cases for inside, Sanctuary and altar; first view restarts the unfinished set, R. Elazar and R. Shimon resume; after the altar is finished all agree it is not indispensable. Lines 32 to 35: R. Yochanan: both from one verse, one sin offering (R. Meir) or one purgation (R. Elazar and R. Shimon). Lines 35 to 43: Rabbi: R. Yaakov distinguished the log; a baraita shows the same dispute for the log; corrected to 'taught'. Lines 43 to 45: why the head is not indispensable: not from 'and what remains' alone, because of the meal offering, but from 'and of the rest' with 'and what remains'. Line 45: R. Yochanan begins; line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].finalRuling",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Afes said: a goat that he slaughtered before the application of the bull's blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר עולא שעיר"
+   },
+   "problem": "Ulla and R. Afes are swapped throughout the topic. The ruling and the explanation of the mishna (תרגמא עולא, line 5) are Ulla's; R. Afes only says the same (וכן אמר ר' אפס, line 6). The topic also contradicts the page summary and the shown English.",
+   "fix": "Swap the names back in every listed field: Ulla rules and explains the mishna, and R. Afes says the same ('and so said R. Afes')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line, S2 undecided dispute presented as decided",
+   "quote": "The halacha follows R. Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ר' יוחנן ושניהם מקרא אחד דרשו"
+   },
+   "problem": "The page states no such ruling. R. Yochanan only gives the verse behind both views and rules for neither; the topic's own resolution says the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The Gemara says that the text under discussion is not dealing with the incense; Rashi adds that he certainly must burn other incense after the slaughter of this bull.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "This sentence belongs to the first topic (line 1), not to lines 7 to 35, where nothing is said about incense.",
+   "fix": "Delete the sentence; end the takeaway at 'resume where he stopped.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "In the corrected version R. Yaakov taught Rabbi the dispute for the log as well. All agree that the head applications are not indispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "שנה ר' יעקב בלוגין"
+   },
+   "problem": "The end of this field describes the log of oil and the head applications, lines 35 to 45, which belong to the next topic. In this topic neither the log nor the head is introduced.",
+   "fix": "Delete everything after 'R. Yochanan derives both views from one verse.'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "A Mishnah brings the dispute for the log",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ולא והתניא נתן מקצת מתנות שבפנים"
+   },
+   "problem": "The source is introduced with והתניא, a baraita, as the topic's other fields say.",
+   "fix": "A baraita brings the dispute for the log"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three expressions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "דכתיב ומיתר והנותר"
+   },
+   "problem": "The Gemara cites two expressions, 'and of the rest' and 'and what remains', and the sentence itself lists only two.",
+   "fix": "the two expressions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one log, and not three logs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ולא שני לוגין"
+   },
+   "problem": "Rashi says one log and not two logs.",
+   "fix": "one log, and not two logs"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts that reason, because",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אלא מעתה והנותרת מן המנחה הכי נמי דלא מעכבי"
+   },
+   "problem": "The Gemara rejects that reason with the meal offering, as coreMove and learningBlocker say.",
+   "fix": "It rejects that reason, because"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is sent away, for the other transgressions; these are the words of Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "טומאה שאירעה לאדם במזבח ושהה"
+   },
+   "problem": "This is the English of Rashi line 24. The Hebrew speaks of impurity that befell a person at the altar.",
+   "fix": "impurity that befell a person at the altar, where he stayed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "impurity that befell a person at the altar, where he stayed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "המשתלח בשאר עבירות דברי רבי"
+   },
+   "problem": "This is the English of Rashi line 15. The Hebrew speaks of the goat that is sent away, for other transgressions, in the words of Rabbi Yehuda.",
+   "fix": "that is sent away, for the other transgressions; these are the words of Rabbi"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English says the opposite",
+   "quote": "Then likewise they should not be dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "ה\"נ דלא מעכבי"
+   },
+   "problem": "לא מעכבי means not indispensable. 'Not be dispensable' says the opposite and makes the objection meaningless.",
+   "fix": "Then likewise they should not be indispensable"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S3",
+   "rule": "P1, P12, P14: the Rashi catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "אשם"
+   },
+   "problem": "The row is only the catchword, the first Rashi word of the next amud, not a comment in itself. The entry is linked to no line, so it appears not to be shown.",
+   "fix": "End after 'to show how the next amud begins.'",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 248,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Passages Rashi cites from Shevuot and Menachot were not looked up; only the packet was used.",
+  "Verses were checked from memory, not against a text."
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "reviewId": "mc1-58b-c6",
+ "daf": "58b",
+ "pageReading": "Lines 1-8 Mishnah: the altar before the Lord is the golden altar; corners NE, NW, SW, SE; R. Eliezer stands in place; upward except the corner before him; seven sprinklings; remainders to western and southern base, channel, Kidron, gardeners, misuse. 9-15 two baraitot of R. Nehemya: after the bull for all mitzvot comparison he was inside; after the Yom Kippur comparison the other stands outside. 15-22 R. Akiva SE, SW, NW, NE; R. Yosei HaGelili NE, NW, SW, SE; not at the first corner met (Shmuel). 22-29 Rami bar Yehezkel suggestion, rejected: inside from outside. 29-33 R. Akiva: by rights the first corner (Reish Lakish), but the verse; then return. 34 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Reish Lakish",
+   "problem": "The question and answer are about and by Rabbi Akiva, who does not learn inside from outside. Reish Lakish is only cited for the rule about mitzvot.",
+   "fix": "Replace Reish Lakish with R. Akiva in these places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ורבי עקיבא נהי דלא יליף פנים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva",
+   "problem": "The rule that one does not pass over mitzvot is Reish Lakish's, not R. Akiva's.",
+   "fix": "as Reish Lakish said: one does not pass over mitzvot.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דאמר ריש לקיש אין מעבירין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "where he was exempt to apply it first",
+   "problem": "The Hebrew says the corner where he was obligated to apply first; 'exempt' reverses it.",
+   "fix": "the corner where he was obligated to apply it first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "לההוא קרן דאיחייב למיתב ברישא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah 'and he shall go out to the altar'",
+   "problem": "The Gemara cites these words as a verse (dichtiv), used to derive the rule; calling them the Mishnah credits the wrong layer.",
+   "fix": "the verse 'and he shall go out to the altar'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "משום דכתיב ויצא אל המזבח"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Reish Lakish's view is the halacha.",
+   "problem": "No line states a ruling in favour of any view; the topic is analytical.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דאמר ריש לקיש אין מעבירין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there were three curtains",
+   "problem": "Rashi says R. Akiva holds there were two curtains.",
+   "fix": "R. Akiva holds there were two curtains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "קסבר שתי פרוכת היו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three orders",
+   "problem": "The baraita gives only two orders, R. Akiva's and R. Yosei HaGelili's.",
+   "fix": "The two orders",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "עקיבא רבי יוסי הגלילי אומר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sages disagree about this",
+   "problem": "Only two masters disagree here.",
+   "fix": "the two sages disagree about this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: wrong number",
+   "quote": "One of the three sages",
+   "problem": "Only two sages give an order of corners.",
+   "fix": "One of the two sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "עקיבא רבי יוסי הגלילי אומר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "For R. Akiva, as the Gemara answers here, the corner he meets first keeps its claim",
+   "problem": "This rests on lines 29 to 33, outside this topic (lines 1 to 15), and does not belong to the discussion of where the priest stood.",
+   "fix": "Delete the sentence from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר לך רבי עקיבא מדינא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'These and those' - the",
+   "problem": "The line reads 'in the Gemara. R. Eliezer says: he did not', not 'These and those'.",
+   "fix": "in the Gemara. 'R. Eliezer says' - he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "ר' אליעזר אומר. לא היה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'R. Eliezer says' - he did not",
+   "problem": "The line reads 'and the reason is explained in the Gemara. These and those: the bloods'.",
+   "fix": "and the reason is explained in the Gemara. 'These and those' - the bloods",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "אלו ואלו. דמים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one may be exempt for misuse regarding them",
+   "problem": "The Mishnah and Rashi say misuse applies to them, the opposite of exempt.",
+   "fix": "'And misuse applies to them' - there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ומועלין בהן. יש"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "but it is written 'that is before the Lord'",
+   "problem": "Rashi says it is NOT written 'that is before the Lord', only 'before the Lord'.",
+   "fix": "but it is not written 'that is before the Lord', only 'before the Lord'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "והלא לא כתיב אשר לפני ה'"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear referent",
+   "quote": "once he has applied blood at that corner",
+   "problem": "In this step 'that corner' is not identified as the corner where he does begin.",
+   "fix": "once he has applied blood at the corner where he begins",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Mishnah records the first view and R. Eliezer side by side.",
+   "problem": "'The first view' is unclear after two baraitot; it does not say which view about what.",
+   "fix": "The Mishnah records the first tanna's view and R. Eliezer's side by side.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The content of Menachot 66b and Zevachim 53a, cited by Rashi"
+ ]
+}

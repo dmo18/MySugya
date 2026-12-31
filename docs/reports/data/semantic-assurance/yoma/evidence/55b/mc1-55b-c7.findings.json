@@ -1,0 +1,352 @@
+{
+ "reviewId": "mc1-55b-c7",
+ "daf": "55b",
+ "pageReading": "Lines 1-5: R. Yehuda (sentence begun at the foot of 55a) does not accept writing; proof from the mishnah where he says there was only one stand: why not two, because they get exchanged; let two be made and labelled for bull and goat; so he does not accept writing. 5-9: objection from the thirteen inscribed horns. 9-13: the inscriptions explained, all burnt-offerings, words of R. Yehuda (Rashi: so he does accept writing). 13-15: Rav Dimi reports from the West: a decree because of a sin-offering whose owners died (Rashi: its money would be mixed with valid money). 15-17: are we concerned for that? A sin-offering sent from overseas is offered on the presumption that the owner is alive. 17-18: rather, owners who certainly died. 18-19: pick out four zuz, throw them into the water, and the rest is permitted? R. Yehuda does not accept bereira. 19-22: from where do we know this? A mishnah of one who buys wine from Samaritans on Shabbat eve at nightfall and says two log that I will separate are teruma; cut off. 23: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].display.whats",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why not three stands?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "תרי מאי טעמא לא משום דמחלפי ונעביד תרי"
+   },
+   "problem": "The Gemara asks why there were not two stands and suggests making two labelled ones. These fields say three, and the quiz answer contradicts itself (two, then three).",
+   "fix": "two stands / let two be made / two could have been made / two stands labelled, in every listed field"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three log that I am going to separate are teruma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שני לוגין שאני עתיד להפריש"
+   },
+   "problem": "The mishnah says two log, not three.",
+   "fix": "two log that I am going to separate are teruma"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; background must match the context lines",
+   "quote": "let three be made, with writing on them saying which is obligatory",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ונעביד תרי וליכתוב עלייהו"
+   },
+   "problem": "Abaye's words at the foot of 55a (line 48) are ונעביד תרי ונכתוב עלייהו, let two be made: one obligatory, one voluntary. The parallel phrase on this amud also has two.",
+   "fix": "let two be made, with writing on them saying which is obligatory and which is voluntary"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states it, the money of an owner who died lies among valid money and invalidates it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מעות חטאת שמתו בעליה והן הולכות לים המלח ונמצאו מעורבות עם הכשרות ופוסלות אותן"
+   },
+   "problem": "The Gemara says only 'a decree because of a sin-offering whose owners died'. The money being mixed and invalidating the rest is Rashi's explanation, as the other fields say.",
+   "fix": "as Rashi explains it, the money of an owner who died lies among valid money and invalidates it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts that from the mishnah of the sin-offering sent from overseas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ומי חיישינן והתנן השולח חטאתו ממדינת הים מקריבין אותה בחזקת שהוא קיים"
+   },
+   "problem": "The mishnah is brought to reject the worry that an owner might have died, not to accept it. Misconception 2 on the same screen says it rejects it.",
+   "fix": "The Gemara rejects that from the mishnah of the sin-offering sent from overseas"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "so that the rest will be forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ונשדי במיא והנך נישתרו"
+   },
+   "problem": "The purpose of the suggestion is that the rest become permitted.",
+   "fix": "so that the rest will be permitted"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we do not rely on bereira to permit something permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "לא סמכינן אברירה למשרי איסורא"
+   },
+   "problem": "Rashi says we do not rely on it to permit something forbidden.",
+   "fix": "we do not rely on bereira to permit something forbidden"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Dimi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כי אתא רב דימי אמר אמרי במערבא"
+   },
+   "problem": "Rav Dimi only reports an explanation said in the West. No line states a halacha, and the topic's own resolution says the discussion is left open on this amud.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 negation",
+   "quote": "when there is not only a single stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "הלכך כי ליכא אלא חד"
+   },
+   "problem": "ליכא אלא חד means there is only one. The English says the opposite, and Rashi's point is that with one stand the services stay in order.",
+   "fix": "Therefore, when there is only a single stand, he does not set this one down until he picks up"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "one who is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מי שעליו להביא שקלי שנה זו"
+   },
+   "problem": "מי שעליו להביא is one who is obligated to bring this year's shekels.",
+   "fix": "one who is obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of another line",
+   "quote": "bird-offerings [a pair] stood on that day at two quarters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לשופר של תקלין עתיקין והגזברין"
+   },
+   "problem": "This is the English of Rashi 50. The line says: in the shofar-box for old shekels, and the treasurers.",
+   "fix": "in the shofar-box for old shekels, and the treasurers"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of another line",
+   "quote": "in the shofar-box for old shekels, and the treasurers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "דתנן עמדו קינין בו ביום ברבעתים"
+   },
+   "problem": "This is the English of Rashi 22. The line quotes the mishnah in Keritot on the price of birds, the proof that four zuz is one bird's price.",
+   "fix": "as we learned: bird-offerings [a pair] stood on that day at two quarters (Keritot 8a), and the quarter is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of another line",
+   "quote": "does accept writing, since it is taught, 'and it was written on them.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שמהן בונים חומת העיר ומגדלותיה"
+   },
+   "problem": "This is the English of Rashi 43. The line says that the city wall and its towers are built from these funds.",
+   "fix": "from which they build the city wall and its towers,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of another line",
+   "quote": "from which they build the city wall and its towers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אית ליה כתיבה דקתני והיה כתוב עליהן"
+   },
+   "problem": "This is the English of Rashi 24. The line is Rashi's conclusion that R. Yehuda does accept writing, and the opening of the comment on the decree.",
+   "fix": "does accept writing, since it is taught, 'and it was written on them.' 'A decree on account of a sin-offering"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "they placed shekels that were donated at the correct time that year",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055b-l05",
+    "quote": "תִּקְלִין חַדְתִּין"
+   },
+   "problem": "Rashi 14 to 17 says this horn took this year's shekels from one who did not bring them in Adar and brings them whenever he wishes, so 'at the correct time' does not fit Rashi. The next segment's 'arrive on time' has the same problem.",
+   "fix": "In this horn they placed shekels for the current year",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss differs from Rashi",
+   "quote": "has no time to separate the tithe before Shabbat",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055b-l19",
+    "quote": "עֶרֶב שַׁבָּת עִם חֲשֵׁכָה"
+   },
+   "problem": "The gloss gives lack of time as the reason. Rashi 53 gives another: he has no vessels into which to separate the terumah and tithes.",
+   "fix": "and has no vessels into which to separate the teruma and tithes",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise present in another field",
+   "quote": "they say in the West, it is a decree because of a sin-offering whose owners died",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לא היו שופרות לקיני חובה"
+   },
+   "problem": "The step does not say what the decree is: that there were no horns for obligatory bird-offerings. The learner must join it from the background item and the step before.",
+   "fix": "it (having no horn for obligatory bird-offerings) is a decree because of a sin-offering whose owners died",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 204,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Mishnah, Keritot and Menachot passages cited by Rashi, which are not in the packet"
+ ]
+}

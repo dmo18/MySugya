@@ -1,0 +1,323 @@
+{
+ "reviewId": "mc1-52a-c5",
+ "daf": "52a",
+ "pageReading": "Lines 1-2: the end of the objection 'to enter directly', then R. Yosei's reply: Israel are beloved, no agent was required. 2-3: for R. Yehuda too, let him go between menorah and wall; his clothes would be blackened. 4-5: R. Natan: the Sages did not decide whether the amah traksin is as inside or outside. 5-13: Ravina objects: is it because of the verses of sixty, forty and twenty? 13-15: perhaps it is from neither, since space is counted and walls are not; where walls are counted it is counted for itself. 16-20: a mishnah proves it (5, 11, 6, 40, 1, 20, 6, 6, 5). 20-21: rather, the doubt is its sanctity. 21-24: this is what R. Yochanan said, Yosef of Hutzal asked about I Kings 6:19. 24-26: two readings; Rashi: the devir (partition) lacks or has the sanctity of the inside. 26-28: was he in doubt? Isi ben Yehuda taught that five verses in the Torah have no resolution. Left open; 29 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ר נתן אמה טרקסין לא הכריעו בו חכמים"
+   },
+   "problem": "The statement that the Sages did not decide about the amah traksin is R. Natan's; the topic gives it to Ravina, and so contradicts the page summary and the English shown.",
+   "fix": "Name R. Natan as the one who says the Sages did not decide, in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מתקיף לה רבינא"
+   },
+   "problem": "The objection, and the suggestion that only the open space is counted, are Ravina's; the topic gives them to R. Natan.",
+   "fix": "Name Ravina as the one who objects and suggests that the cubit is part of neither, in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the partition. 'he counts it for itself' - referring to the place of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פירותיהן דרך טרקסמון כדי לחייבם"
+   },
+   "problem": "This English translates Rashi line 17, not this line, which says the pious brought in their produce by way of the traksmon to obligate it.",
+   "fix": "their produce by way of the traksmon [the front entrance], in order to obligate them"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the house? 'on the inside, he prepared' - and on the inside of that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "במעשר (ברכות דף לה:) למדנו"
+   },
+   "problem": "This English translates Rashi line 28, not this line, which says 'in tithes (Berachot 35b); we learn'.",
+   "fix": "in tithes (Berachot 35b) - we learn from this"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "their produce by way of the traksmon [the front entrance], in order to obligate them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "המחיצה: קחשיב לדידיה. למקום"
+   },
+   "problem": "This English translates Rashi line 12, not this line, which ends the comment on the devir and opens 'he counts it for itself'.",
+   "fix": "the partition. 'he counts it for itself' - referring to the place of"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in tithes (Berachot 35b) - we learn from this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הבית: מפנימה הכין. ולפנים מאותה"
+   },
+   "problem": "This English translates Rashi line 13, not this line, which opens the comment on 'within he prepared'.",
+   "fix": "the house? 'on the inside, he prepared' - and on the inside of that"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three curtains with a cubit between them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אי כלפנים אי כלחוץ"
+   },
+   "problem": "The previous amud's Mishnah has two curtains (51b lines 14 and 15, שתי הפרוכת), and the Rabbis made two curtains because of the doubt (51b line 23, ועבוד שתי פרוכת). The item says three both times. The quoted Hebrew here is this amud's wording of the same doubt between two sides.",
+   "fix": "speaks of two curtains with a cubit between them ... and so made two curtains"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "או דילמא הכי קאמר"
+   },
+   "problem": "The Gemara offers two readings of the verse, one and 'or perhaps' another. These fields say three, against the quiz answers and the other fields of the topic.",
+   "fix": "two ways / one of two readings / the two readings"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, wrong source",
+   "quote": "The question is how the Mishnah is read",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "היכי קאמר קרא ודביר"
+   },
+   "problem": "The question is about how a verse (I Kings 6:19) is read, not a Mishnah.",
+   "fix": "The question is how the verse is read."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with R. Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והיינו דאמר רבי יוחנן"
+   },
+   "problem": "No ruling is stated on these lines. R. Yochanan only reports Yosef of Hutzal's question, which stays open, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The Sages' doubt about the one-cubit partition is explained here as a doubt about its sanctity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אלא קדושתיה אי כלפנים אי כלחוץ"
+   },
+   "problem": "This sentence is the conclusion of the first topic (lines 20 to 21). Nothing in this topic's lines explains the Sages' doubt or rejects the measurement explanation, and here it follows 'The amud ends there' as if it were the outcome.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "and not as a doubt about which measurement it belongs to",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אלא קדושתיה אי כלפנים אי כלחוץ"
+   },
+   "problem": "The second sentence of the takeaway repeats the first topic's conclusion. This topic's lines say nothing about measurements.",
+   "fix": "Keep only the first sentence of the takeaway."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise; same-screen tension",
+   "quote": "The one-cubit partition is not mentioned in them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דביר היא המחיצה"
+   },
+   "problem": "The cited verse 6:20 says 'before the devir', and Rashi (quoted in this topic's own step) says the devir is the partition. What the verses lack is a cubit measured for it, not a mention of it.",
+   "fix": "The verses give no separate measure for the one-cubit partition",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear pronoun",
+   "quote": "he should not enter between the menorah and the wall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל"
+   },
+   "problem": "The summary never says who 'he' is, so it reads as if R. Yehuda enters. The High Priest is named only in the first topic's background item.",
+   "fix": "why, for R. Yehuda too, the High Priest should not enter between the menorah and the wall",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-052a-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "<b>as anywhere that</b> the verse <b>counts</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-052a-l13",
+    "quote": "דְּכֹל הֵיכָא דְּקָא חָשֵׁיב כְּותָלִים"
+   },
+   "problem": "The added words 'the verse' do not fit the proof, which is a mishnah (line 16, דתנן) and not a verse. The Hebrew says only 'wherever it counts walls'.",
+   "fix": "as anywhere that the walls are counted",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 114,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Talmud Yerushalmi and Berachot 35b passages Rashi cites, and the mishnah's wording outside this page, because only the packet was read."
+ ]
+}

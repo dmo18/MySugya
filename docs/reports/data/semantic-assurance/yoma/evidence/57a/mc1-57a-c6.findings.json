@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-57a-c6",
+ "daf": "57a",
+ "pageReading": "Lines 1-4: the Sadducee's claim (begun 56b) 'now you are certainly impure' with Lamentations 1:9; reply from Leviticus 16:16 that the Shechinah dwells with them even when impure. 4-5: does a matter learned by hekkesh teach by hekkesh? 5-6: from it and something else. 6-8: what of the view that this is a hekkesh? 8-9: places learned from places. 9-10: or outside learned from inside at once. 10-13: tanna: he sprinkles opposite the curtain; R. Elazar b. R. Yosei saw drops of YK bull and goat in Rome. 14-18: maybe communal error bull and idolatry goats; seen in order; the like taught for the communal bull. 18-22: second version with communal bull and idolatry goats; maybe YK; seen not in order. 22-24: mixed blood, Rava one above seven below for both. 24-30: R. Yirmeya mocks and objects. 30-32: full set each. 33-36: final sprinklings, Rav Pappa's proposal. 36-40: Rava objects. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yirmeya son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "בר' יוסי אני ראיתיה ברומי"
+   },
+   "problem": "The sage who saw the curtain in Rome is Rabbi Elazar son of Rabbi Yosei, not Rabbi Yirmeya.",
+   "fix": "Rabbi Elazar son of Rabbi Yosei"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רבי ירמיה נותן אחת"
+   },
+   "problem": "The sage before whom Rava's answer was repeated, who objects and gives a full set for each, is Rabbi Yirmeya, not Rabbi Elazar.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "Even when they are pure, the Divine Presence rests among them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אפילו בזמן שהן טמאין"
+   },
+   "problem": "The Hebrew says even when they are impure.",
+   "fix": "Even when they are impure, the Divine Presence rests among them"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "a individual error",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "פר העלם דבר של צבור"
+   },
+   "problem": "The bull is for a communal error, not an individual one.",
+   "fix": "We learned the like of the bull for a communal error"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Both objections about mixed blood turn on order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והתורה אמרה וכלה מכפר את הקדש"
+   },
+   "problem": "The first topic covers lines 1 to 10 only, but these fields state the mixed-blood objections from lines 22 to 40, which belong to the second topic.",
+   "fix": "Delete the sentence from the first topic."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases of mixed blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "נתערבו לו דמים בדמים במתנות האחרונות"
+   },
+   "problem": "The amud has only two cases of mixed blood (lines 22 to 23 and line 33), and the field itself then describes only two.",
+   "fix": "Learners may merge the two cases of mixed blood."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the page",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אלא אמר רבי ירמיה נותן אחת"
+   },
+   "problem": "No line states that the halacha follows Rava; Rava's single set is rejected by Rabbi Yirmeya's objection and the page says 'rather' with a different order.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "you are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ודאי טמאים אתון"
+   },
+   "problem": "Rashi says you are certainly impure.",
+   "fix": "'Now, indeed' - you are certainly impure, and the Divine Presence does not dwell among you in impurity."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "one does learn an analogy from an analogy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דאין למדים בקדשים היקש"
+   },
+   "problem": "Rashi says one does not learn an analogy from an analogy in sacred matters.",
+   "fix": "that in sacred matters one does not learn an analogy from an analogy."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "in Babylonia, which is submerged/low-lying",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "את דמו כאשר עשה לדם הפר"
+   },
+   "problem": "This English belongs to a different Rashi line (54); line 23 quotes 'his blood as he did with the blood of the bull'.",
+   "fix": "his blood as he did with the blood of the bull,'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "with its blood as he did with the blood of the bull,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בבבל שהיא מצולה"
+   },
+   "problem": "This English does not translate line 54, which speaks of Babylonia being low-lying and begins the lemma about the goat's above-sprinkling.",
+   "fix": "in Babylonia, which is low-lying. 'But he is giving the goat's above-sprinkling' - since he gives one"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss at odds with Rashi",
+   "quote": "before he finished all the sprinklings",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l22",
+    "quote": "נִתְעָרְבוּ\nלוֹ דָּמִים בְּדָמִים"
+   },
+   "problem": "Rashi 53 says the mixing happened before he had placed any of it inside; the gloss suggests partway through.",
+   "fix": "before he had presented any of it inside",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 341,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the line quoted with ותנן at lines 15-18 is in a Mishnah or a baraita",
+  "Verse wording beyond what the page quotes, checked from memory only"
+ ]
+}

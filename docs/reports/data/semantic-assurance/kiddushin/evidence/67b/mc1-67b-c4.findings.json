@@ -1,0 +1,432 @@
+{
+ "reviewId": "mc1-67b-c4",
+ "daf": "67b",
+ "pageReading": "Lines 1-7: if the Mishnah is Rabbi Yosei, what does 'any case' of the latter clause add (under Rabbi Yehuda it adds a convert who married a mamzeret); counter-question on Rabbi Yehuda about 'which is this'; answer: wording matches the first clause. Lines 7-21: Ravin in Rabbi Yochanan's name, follow the male among nations, the flawed of the two after conversion; baraita on buying slaves; Ammonite man with Egyptian woman. Lines 21-29: source that betrothal does not take hold, from 'another man'; Rabbi Abba's objection; son's own verse; a wife's sister; accepted. Lines 29-40: other relations by comparison, refuted for brother's wife and married woman; Rabbi Yona or Rav Huna from the verse; 'If so' left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "this is on Rabbi Yosei's view, by which there is a transgression",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לרבי יהודה דיש עבירה"
+   },
+   "problem": "Rashi says adding the convert who married a mamzeret is Rabbi Yehuda's view, where there is a transgression, not Rabbi Yosei's.",
+   "fix": "This is on Rabbi Yehuda's view, by which there is a transgression."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "If you say the Mishnah is Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמרת רבי יוסי היא"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are swapped: the objection is raised against Rabbi Yosei, and the counter-question is about Rabbi Yehuda.",
+   "fix": "If you say the Mishnah is Rabbi Yosei; label 'What does it add for Rabbi Yosei?'; title about Rabbi Yosei."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "on Rabbi Yosei's view, why do I need",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ולטעמיך לר' יהודה"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are swapped: the objection is raised against Rabbi Yosei, and the counter-question is about Rabbi Yehuda.",
+   "fix": "On Rabbi Yehuda's view; the final answer is for Rabbi Yosei."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "On Rabbi Yosei's view, \"any case\" in the latter clause adds a convert",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמרת רבי יוסי היא"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are swapped: the objection is raised against Rabbi Yosei, and the counter-question is about Rabbi Yehuda.",
+   "fix": "Exchange the two names throughout the paragraph."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "If the Mishnah follows Rabbi Yehuda, what is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמרת רבי יוסי היא"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are swapped: the objection is raised against Rabbi Yosei, and the counter-question is about Rabbi Yehuda.",
+   "fix": "Exchange the two names in each field."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "On Rabbi Yosei's view, which phrase in the latter clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ולטעמיך לר' יהודה"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are swapped: the objection is raised against Rabbi Yosei, and the counter-question is about Rabbi Yehuda.",
+   "fix": "Exchange the two names in the quiz items and the misconception."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "follow the flawed one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הפגום שבשניהם"
+   },
+   "problem": "The Hebrew says the flawed one of the two; there are two parents and two halves, not three.",
+   "fix": "follow the flawed one of the two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "follow the flawed one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הפגום שבשניהם"
+   },
+   "problem": "The Hebrew says the flawed one of the two; there are two parents and two halves, not three.",
+   "fix": "follow the flawed one of the two"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different nations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הפגום שבשניהם"
+   },
+   "problem": "The Hebrew says the flawed one of the two; there are two parents and two halves, not three.",
+   "fix": "two different nations"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a child of three nations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הפגום שבשניהם"
+   },
+   "problem": "The Hebrew says the flawed one of the two; there are two parents and two halves, not three.",
+   "fix": "a child of parents of two nations"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three halves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הפגום שבשניהם"
+   },
+   "problem": "The Hebrew says the flawed one of the two; there are two parents and two halves, not three.",
+   "fix": "The two halves"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one follows the flawed one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הפגום שבשניהם"
+   },
+   "problem": "The Hebrew says the flawed one of the two; there are two parents and two halves, not three.",
+   "fix": "one follows the flawed one of the two"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the flawed one of the two\" - what is it? Regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הבאים לגור עמכם"
+   },
+   "problem": "This English belongs to line 39; line 28 says 'who come to live with you and father children from'.",
+   "fix": "those who come to live with you and father children from"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "those who come to live with you and father children from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הפגום שבשניהם מאי"
+   },
+   "problem": "This English belongs to line 28; line 39 says 'the flawed one of the two, what is it? Regarding'.",
+   "fix": "the flawed one of the two\" - what is it? Regarding"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "so that the third generation would be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ויהא דור שלישי מותר"
+   },
+   "problem": "Rashi says the third generation would be permitted, not forbidden.",
+   "fix": "so that the third generation would be permitted"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "betrothal does take hold with those liable to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "קידושין תופסין בחייבי כריתות"
+   },
+   "problem": "The sentence begins on line 54 with דאין: betrothal does not take hold with those liable to karet.",
+   "fix": "betrothal does not take hold with those liable to karet"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The page states no ruling for Rav Acha, who only reports the attribution of the derivation.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ילפינן מאחות אשה"
+   },
+   "problem": "The comparison by penalties is the anonymous Gemara's; Rabbi Yona is cited only later for the verse.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"these\" means a wife's sister",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "לאחות אשה קאמר"
+   },
+   "problem": "That gloss, including the case of divorce, is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that \"these\" means a wife's sister"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's lines",
+   "quote": "Here the Gemara explains a phrase in the latter clause of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "תנא נמי סיפא כל מקום"
+   },
+   "problem": "This sentence describes the first topic (lines 4-7) and nothing in this topic's lines 29-40.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "lines running to all the permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "הוקשו כל העריות"
+   },
+   "problem": "The verse links all the forbidden relations, not permitted ones.",
+   "fix": "all the forbidden relations"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Printed line 27-28 reads 'לא תקדש' where the pointed segment reads 'לא תפסי בה קידושין'; which is right was not decided."
+ ]
+}

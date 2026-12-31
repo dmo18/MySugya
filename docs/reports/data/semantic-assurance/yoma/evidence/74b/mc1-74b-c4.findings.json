@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-74b-c4",
+ "daf": "74b",
+ "pageReading": "Lines 1-5: koy is its own species, else Rav Idi bar Avin's inclusion from 'all' would be a verse including a doubt; here too it is different. Lines 5-13: baraita, affliction like labor is sit and do not act; objection about sun and shade, answered by no distinction. Lines 14-34: second baraita, liable elsewhere (piggul, notar), then tevel, neveilah, chullin, teruma, kodashim from taanu and ve'initem; further proof from 'I will destroy'. Lines 34-36: explained against arayot. Lines 36-40: school of R. Yishmael, hunger; objections from Laban's daughters and Egypt answered. Lines 41-47: R. Ami and R. Asi on manna; Rav Yosef; Abaye (eat by day); R. Zeira (verse); Reish Lakish (woman). Line 47: verse of the cup, first opinion cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].glossary[1].en",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Reish Lakish said: therefore, one who has a meal should eat it only by day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אמר אביי הלכך מאן דאית ליה סעודתא"
+   },
+   "problem": "Abaye, not Reish Lakish, says to eat a meal only by day.",
+   "fix": "Attribute the rule to eat only by day to Abaye everywhere."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye said: with a woman, the seeing of the eyes is better than the act itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אמר ר\"ל טוב מראה עינים באשה"
+   },
+   "problem": "Reish Lakish, not Abaye, applies the verse to a woman.",
+   "fix": "Attribute the statement about a woman to Reish Lakish."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אמר ר\"ל טוב מראה עינים באשה"
+   },
+   "problem": "No ruling is stated on the page; Reish Lakish disputes nobody here and no line says the halacha follows anyone.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "from affliction of an communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מענוי דיחיד"
+   },
+   "problem": "The Gemara says affliction of the many is not derived from that of an individual, not a communal one.",
+   "fix": "we do not derive affliction of the many from affliction of an individual"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תניא אידך תענו את"
+   },
+   "problem": "Only two baraitot stand here (תנו רבנן and תניא אידך), besides the school of Rabbi Yishmael.",
+   "fix": "two baraitot and the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "from the three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "תענו ועניתם את נפשותיכם"
+   },
+   "problem": "The baraita includes each food from two expressions, תענו and ועניתם את נפשותיכם, and the text itself names two.",
+   "fix": "from the two expressions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "against three other afflictions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "ונילף מענוי דמצרים"
+   },
+   "problem": "The Gemara raises two alternative comparisons (my daughters and Egypt), not three.",
+   "fix": "against two other afflictions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The second Mishnah starts with foods punished by karet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תניא אידך"
+   },
+   "problem": "This is the second baraita, not a Mishnah.",
+   "fix": "The second baraita starts with foods punished by karet"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic line range",
+   "quote": "On this page the affliction in the manna is either lacking bread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מכאן רמז לסומין"
+   },
+   "problem": "The takeaway of the topic on lines 5 to 40 states the manna discussion and Rav Yosef, which are on lines 41 to 44 and belong to the next topic.",
+   "fix": "Delete the sentence about the manna and Rav Yosef."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped not)",
+   "quote": "you did distinguish in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לא חלקת בה"
+   },
+   "problem": "The Hebrew says you did not distinguish.",
+   "fix": "you did not distinguish in it' - it is forbidden in all its aspects,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "of the many' - Yom Kippur applies to all Israel, and the eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "קאמר יצאו חמה וצנה"
+   },
+   "problem": "This English belongs to another line; the line says the sun and cold are excluded, for if he sits.",
+   "fix": "is what is meant; the sun and the cold are excluded, for if he sits"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "is what is meant; the sun and the cold are excluded, for if he sits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דרבים. יוה\"כ לכל ישראל"
+   },
+   "problem": "This English belongs to another line; the line says of the many: Yom Kippur is for all Israel, and the eating.",
+   "fix": "of the many' - Yom Kippur applies to all Israel, and the eating"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "we find one is exempt for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שמצינו שחייב עליו"
+   },
+   "problem": "The Hebrew says liable, not exempt.",
+   "fix": "we find one is liable for it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 267,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse citations in the shown English were checked from memory of the text, not from an external source."
+ ]
+}

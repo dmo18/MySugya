@@ -1,0 +1,360 @@
+{
+ "reviewId": "mc1-63a-c2",
+ "daf": "63a",
+ "pageReading": "Lines 1-5, continued from Abaye on 62b: Rabbi reads 'lo tasgir' as one buying a slave to free him; Rav Nachman bar Yitzchak gives the case. Lines 5-13 baraita for Rabbi Meir: betrothal after later events, first view no, Rabbi Meir yes, Rabbi Yochanan HaSandlar no, Rabbi Yehuda HaNasi yes but enmity. 13-14 why not count R. Yehuda HaNasi: he is Rabbi. 14-20 why not R. Akiva: Rav Huna b. R. Yehoshua, hands exist. 20-24 Mishnah speak to authorities and work. 24-37 Reish Lakish needs a perutah; two baraitot refute; answer by when wages accrue; Rava: 'on condition'. 37-39 Mishnah father wants. 39-41 Gemara: until he says yes? refuted by father's death; 'rather' cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "cited by Rabbi Yochanan (continued from 62b)",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר אביי רבי אליעזר בן יעקב"
+   },
+   "problem": "The statement continued from 62b, which lists Rabbi Eliezer ben Yaakov, Rabbi and Rabbi Meir and brings these sources, is Abaye's, not Rabbi Yochanan's.",
+   "fix": "cited by Abaye (continued from 62b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan said that Rabbi Eliezer ben Yaakov",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר אביי רבי אליעזר בן יעקב"
+   },
+   "problem": "The previous amud gives this statement to Abaye, not Rabbi Yochanan.",
+   "fix": "On the previous amud, Abaye said that ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Abaye HaSandlar says she is not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "רבי יוחנן הסנדלר אומר"
+   },
+   "problem": "The Tanna is Rabbi Yochanan HaSandlar.",
+   "fix": "Rabbi Yochanan HaSandlar says she is not"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Abaye HaSandlar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "רבי יוחנן הסנדלר אומר"
+   },
+   "problem": "The Tanna is Rabbi Yochanan HaSandlar.",
+   "fix": "Rabbi Yochanan HaSandlar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan HaSandlar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבי יהודה הנשיא אומר מקודשת"
+   },
+   "problem": "The view that she is betrothed, with the reason of enmity, is Rabbi Yehuda HaNasi's. Rabbi Yochanan HaSandlar says the opposite.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the woman in the Mishnah is to be betrothed only after a later event",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דתניא האומר לאשה"
+   },
+   "problem": "These betrothals for after a later event are in a baraita, not a Mishnah.",
+   "fix": "the woman in the baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "In this Mishnah, the father's death leaves her betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מת האב הרי זו מקודשת"
+   },
+   "problem": "This sentence belongs to the later Mishnah (lines 38-39); topic 1 (lines 1-20) has no such Mishnah or father.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (exempt/obligated)",
+   "quote": "the vow does not take effect because she is exempt to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שאין נדרה חל שהרי משועבדת לו"
+   },
+   "problem": "Rashi says she is bound (obligated) to him, the opposite of exempt.",
+   "fix": "because she is bound to him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning; P7",
+   "quote": "since she is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שהרי משועבדת לו"
+   },
+   "problem": "משועבדת means she is bound or obligated to him, not exempt.",
+   "fix": "since she is bound"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara objects from three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ועוד תניא"
+   },
+   "problem": "Only two baraitot are brought (והתניא and ועוד תניא); the text itself then speaks of a first, a second and \"the other\".",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the three sources disagree about when wages become owed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "האי תנא ברא סבר אינה לשכירות אלא לבסוף ותנא דידן"
+   },
+   "problem": "The Gemara contrasts two positions, the tanna of the baraita and the tanna of the Mishnah, not three sources disagreeing.",
+   "fix": "the baraita and the Mishnah disagree about when wages become owed"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Reish Lakish separates three wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ניתני בשכר אלא ש\"מ כל על מנת"
+   },
+   "problem": "Only two wordings are contrasted, \"in payment\" and \"on condition\", and the sentence itself lists only two.",
+   "fix": "two wordings"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "אמר רבא מתניתין קשיתיה"
+   },
+   "problem": "No line of the page states any ruling; Rava only explains what pushed Reish Lakish.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "a building: \"On condition\" - it implies a condition and not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "דבשכר דיבור או בשכר פעולה לא"
+   },
+   "problem": "This is the English of another Rashi line (29); it does not translate this line.",
+   "fix": "that with payment for speaking or with payment for work she is not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "that with payment for speaking or with payment for work she is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "תנאה משמע ולא"
+   },
+   "problem": "This is the English of line 22; this line says \"a building: On condition - implies a condition and not\".",
+   "fix": "a building: \"On condition\" - it implies a condition and not"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation; P7",
+   "quote": "so that I will sit alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "שלא אשב יחידי"
+   },
+   "problem": "Rashi says \"so that I will not sit alone\"; the negation is missing.",
+   "fix": "so that I will not sit alone"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "wording; P10",
+   "quote": "spoke for her to the authorities and worked for her like a laborer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "על מנת שאדבר עליך לשלטון ואעשה עמך כפועל"
+   },
+   "problem": "The two conditions are read as alternatives by the shown English and Rashi on line 24 (speaking or work); \"and\" can suggest that both are required.",
+   "fix": "spoke for her to the authorities, or worked for her like a laborer",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 589,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The shown English calls the konam source a mishna (Nedarim 85a) where the Hebrew has דתניא; not verifiable from the page.",
+  "Cross references to Ketubot 64b and the Deuteronomy verse number were checked from memory only."
+ ]
+}

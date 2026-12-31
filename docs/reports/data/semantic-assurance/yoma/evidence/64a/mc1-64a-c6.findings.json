@@ -1,0 +1,206 @@
+{
+ "reviewId": "mc1-64a-c6",
+ "daf": "64a",
+ "pageReading": "Lines 1-2 Rava: the case is a sick person in the house and the mother slaughtered on Yom Kippur. Lines 2-5 Gemara objects this is not slaughter; in the West pushing to the cliff is its slaughter. Lines 5-9 lemma from the Mishnah; Rav offers second of first pair, Rabbi Yochanan second of second. Lines 9-11 whether living animals are rejected. Lines 12-18 Rav's source: lacking time rejected, passing blemish instead. Lines 19-30 verse, bahem, mixed limbs (Rabbi Eliezer and Sages), bam and bahem. Lines 30-32 why not either; Rava: Rabbi Yosei, mitzvah with first. Lines 32-37 baskets, set aside as different. Lines 37-39 Pesach: Sages either, Rabbi Yosei the first. Line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "for whom it is forbidden to desecrate Yom",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמותר לחלל עליו יום"
+   },
+   "problem": "Rashi says it is permitted to desecrate Yom Kippur for the sick person; the English says forbidden.",
+   "fix": "for whom it is permitted to desecrate Yom"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, wrong line",
+   "quote": "midday, and before that the first one was lost and a second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "המשתלח ישפך הדם"
+   },
+   "problem": "The English does not translate this line; it belongs to the line about midday (rashi 34).",
+   "fix": "the one to be sent away dies, the blood must be poured out. 'But through"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, wrong line",
+   "quote": "the one to be sent away dies, the blood must be poured out.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וקודם לכן אבד ראשון"
+   },
+   "problem": "The English does not translate this line; it belongs to rashi 9.",
+   "fix": "midday, and before that the first one was lost and a second"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "but here, the first one did become fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אבל האי לא איתחזי"
+   },
+   "problem": "Rashi says the first did not become fit until the last did; the English says it did.",
+   "fix": "but here, the first one did not become fit"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "הא אמרי במערבא"
+   },
+   "problem": "The answer from the West is the Gemara's reply to its own objection, not Rava's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מאי טעמא דרב"
+   },
+   "problem": "The search for Rav's reason is the anonymous Gemara; Rava speaks only at lines 31 to 32.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is permitted to desecrate Yom Kippur for that person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמותר לחלל עליו"
+   },
+   "problem": "The Gemara on this page says nothing about permission to desecrate Yom Kippur; Rashi says it.",
+   "fix": "Rashi states that it is permitted to desecrate Yom Kippur for that person"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows Rabbi Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אפילו קרבו כולן"
+   },
+   "problem": "The page quotes Rabbi Eliezer against the Sages and states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In Rava's case the scapegoat's mother was slaughtered on Yom Kippur for a sick person.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ושחט אמו ביום הכפורים"
+   },
+   "problem": "The sentences about Rava's case belong to the first topic (lines 1 to 5) and are appended to the two pairs topic.",
+   "fix": "Delete the two sentences about Rava's case."
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-064a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "P19 layer of a Mishnah formula",
+   "quote": "in a <i>baraita</i>: With regard to",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-064a-l37",
+    "quote": "(דִּתְנַן:) הַמַּפְרִישׁ"
+   },
+   "problem": "The text has the Mishnah formula, in parentheses, while the English calls the source a baraita. The page alone cannot decide.",
+   "fix": "Send to outside check.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the Pesach source on line 37 is a Mishnah or a baraita (needs outside check).",
+  "Source wording against a printed Vilna."
+ ]
+}

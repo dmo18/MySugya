@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-7a-c4",
+ "daf": "7a",
+ "pageReading": "Line 1 ends Rav Nachman's statement from 6b: the Torah permitted all corpse impurity in the community. Lines 2-6: Rav Sheshet's source, a baraita on the omer that became impure, another is brought. Lines 7-8: Rav Nachman concedes where remnants are eaten. Lines 8-12: objection from the meal-offerings of bulls, rams and lambs, taken as those of the festival. Lines 12-17: answer for Rav Nachman, bull for idolatry (no fixed time), Aaron's ram (individual), lamb with the omer (remnants). Lines 17-19: objection from impure blood sprinkled deliberately; it is about an individual. Lines 19-23: the tzitz baraita includes the community, so why is acceptance needed. Lines 23-26: answer for Rav Nachman, said of the individual, or of communal offerings without a fixed time. Lines 26-29: objection from Aaron bearing the iniquity: not piggul, not notar. Line 30: catchword, the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that corpse impurity in the community is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "טומאת מת בציבור רחמנא שרייה"
+   },
+   "problem": "The view completed on line 1 and called heter on line 23 is that the Torah permitted corpse impurity in the community, the opposite of forbidden.",
+   "fix": "that corpse impurity in the community is permitted"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a communal offering brought in impurity is still not eaten in impurity.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "צבור קרב בטומאה אינו נאכל בטומאה"
+   },
+   "problem": "This is Rashi's explanation of the concession, not a statement of the Gemara. The Gemara on line 7 says only that he concedes where there are remnants for eating.",
+   "fix": "Rashi: a communal offering brought in impurity is still not eaten in impurity."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב נחמן מודינא"
+   },
+   "problem": "The concession is Rav Nachman's, as the line, the label and the step text all say.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction about the speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמ' לך רב נחמן"
+   },
+   "problem": "The formula means Rav Nachman would tell you: the Gemara answers on his behalf. Step 4, with the same formula, is labelled so, and the first misconception says these answers are not his own statement, so this label contradicts the same screen.",
+   "fix": "Gemara (on Rav Nachman's behalf)",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the community clause teaches only that the communal offering is invalid, not through the tzitz but because impurity is heter for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "של צבור כשר ולא על ידי ציץ"
+   },
+   "problem": "Rashi says the communal offering is fit (kasher), not invalid.",
+   "fix": "the community clause teaches only that the communal offering is valid, not through the tzitz but because impurity is heter for it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Sheshet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     30
+    ],
+    "quote": "מיתיבי ונשא אהרן את עון"
+   },
+   "problem": "No line of the page rules for Rav Sheshet. The amud ends inside an unfinished objection and the topic's own resolution says it is not resolved here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with the three exclusions on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עון נותר הרי כבר נאמר"
+   },
+   "problem": "Only two iniquities are excluded, piggul and notar, as the same sentence lists.",
+   "fix": "with the two exclusions on this amud"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three does it exclude on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עון פיגול הרי כבר נאמר לא ירצה ואם עון נותר"
+   },
+   "problem": "The objection excludes two iniquities, piggul and notar, and the answer gives only two.",
+   "fix": "Which two does it exclude on this amud"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed individual and community",
+   "quote": "an communal is deferred to the second Pesach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "איש נדחה לפסח שני ואין צבור נדחין"
+   },
+   "problem": "Rashi says an individual is deferred to the second Pesach while a community is not. The English makes the communal one deferred and contradicts itself.",
+   "fix": "an individual is deferred to the second Pesach"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "overridden for it, saying that the tzitz effects acceptance for them. 'The reading is: if the sin of piggul, it has'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "שלא מצא מזומן לכך"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 45.",
+   "fix": "that he did not find another one prepared for this. 'What, is it not bulls'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that he did not find another one prepared for this. 'What, is it not bulls'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "טומאה אצלו קאמר דציץ מרצה עליהן"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 10.",
+   "fix": "overridden for it, saying that the tzitz effects acceptance for them. 'The reading is: if the sin of piggul, it has'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "from it that it is a permission.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שמעינן מיניה דלאו היתר היא"
+   },
+   "problem": "Rashi says we learn that it is NOT a permission. The English says the opposite.",
+   "fix": "from it that it is not a permission."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-007a-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi, P10",
+   "quote": "an offering disqualified by the intention to sacrifice or eat it after the permitted time",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-007a-l26",
+    "quote": "עֲוֹן פִּיגּוּל"
+   },
+   "problem": "Rashi 48 to 50 explains piggul in this passage as intent of outside its place (עון מחשבת חוץ למקומו הקרויה פיגול), and the write-up follows him. The gloss gives the outside its time intent, which Rashi assigns to the notar clause.",
+   "fix": "an offering disqualified by the intention to eat it outside its permitted place",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-007a-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi, P10",
+   "quote": "meat of an offering left after the permitted time for eating it passed",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-007a-l26",
+    "quote": "עֲוֹן נוֹתָר"
+   },
+   "problem": "Rashi 51 to 52 explains notar here as intent at slaughter to eat the offering outside its time (עון מחשבת נותר שחישב בשחיטה), not meat actually left over. The write-up follows Rashi, so the screen disagrees.",
+   "fix": "an offering slaughtered with the intention to eat it after the permitted time",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 163,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The cited Zevachim and Pesachim passages and the full verses were not in the packet; verse references were compared from memory only.",
+  "Hebrew letters were not compared with a printed page."
+ ]
+}

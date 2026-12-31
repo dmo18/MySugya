@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "63a",
- "candidateFingerprint": "d7b049110d20640dff012952004ceaa55b3b1942b79bccafb296a23e469ffa56",
+ "candidateFingerprint": "e7a7660ccb33605488230c8541fd60e81b31d8913bb266d4890bc2c9cac706a6",
  "layerFingerprints": {
   "writeup": "c7da146bee7d4e97ce27050d29a7a63ebd5550c8142c01fda8cf0c4363277d89",
   "rashiEn": "4885aeeb9d7e37be42fb6507429fe81aaa2a39563c6f848f0731ebdf66775baf",
   "rashiLink": "b353e6c8ef2d8d735a1ab5b774ffed122f2312fbc42e12b160370a49543fd0a7",
-  "segmentEn": "c49636e2d7da9906ce28938976459f62421d80b7a70170bf075735da655bb1ff",
+  "segmentEn": "c0097bd2d0b15d779dade191a391c7ed9dcc1f804dd25685e909d03a8f4352b7",
   "layout": "30660d7732e815f86d592e84bb4f84cdd018f178a6daa2effbdc0640302329d8",
   "rashiHe": "ff8b9bbd6ca9e09cc1eaf76951a20a2be4ef5c83131680ad0076a52616a6b4f6"
  },
@@ -78,16 +78,83 @@
     "handback": "1088ff6bafdaafd9f266d46c0c85ea568443965d5997e8855bb46647bdea9c28"
    },
    "ledgerEntries": 332,
-   "ledgerClaims": 485,
+   "ledgerClaims": 485
+  },
+  {
+   "reviewId": "mc1-63a-c1",
+   "contextId": "a708d5433fae8d117",
+   "role": "confirmation",
+   "candidateFingerprint": "e7a7660ccb33605488230c8541fd60e81b31d8913bb266d4890bc2c9cac706a6",
+   "reviewerModel": "opus",
+   "agentId": "a708d5433fae8d117",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d0c1d842a696ae745f8a6d6c931516df650f23194ccd4068d36d0c50fdcd6f79",
+    "handback": "d55528499496ab6783d277ef9e92dbeed3f31b841659e2f685830dee494fb623",
+    "key": "2572171f3b3f50f963ab6b9ecf0c841b197c9cff2e12c829edf6a75dccf91b48"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-c2",
+   "contextId": "aa872b11055dd3044",
+   "role": "confirmation",
+   "candidateFingerprint": "e7a7660ccb33605488230c8541fd60e81b31d8913bb266d4890bc2c9cac706a6",
+   "reviewerModel": "sonnet",
+   "agentId": "aa872b11055dd3044",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b1d4d7bd3c229f44c0045f1f72d1d02676d7992e1a4f0ca9ebfc0b86714a1e3a",
+    "handback": "be29426b94340c541dc6c1ab14c3cb8a89ee4d4541fde19ab74443ff68f3b547",
+    "key": "a0f4d0bf1016045d26621ab726466d25153d0925cf4f1ff9a2aac873ac76a355"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-l2",
+   "contextId": "a3e786ce2f125b77b",
+   "role": "ledger",
+   "candidateFingerprint": "e7a7660ccb33605488230c8541fd60e81b31d8913bb266d4890bc2c9cac706a6",
+   "reviewerModel": "opus",
+   "agentId": "a3e786ce2f125b77b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "25ee06ba7f0e27353d36d45ce126ceae1085133750c5f84a19356a7f0acaf448",
+    "handback": "2d3aa42156bbd7bbc8de40049ef040f7cf4f872a05482d79dde62ae495945a81"
+   },
+   "ledgerEntries": 332,
+   "ledgerClaims": 571,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "4aafb55cf7082317ce67af5cf0ce6c007f4213f7b2dd992f76394c208bc8a148",
- "independentRulingsSha256": "94aae588c5c4eb88b1e9fefd5b0b9c2c75589116272c967c0c145f3089791c8e",
+ "adjudicationSha256": "bdbb9dcb7f41dd6f5263e825a25d72fb0c28a4ce84ffc7c9ce73373fcb327b30",
+ "independentRulingsSha256": "4b7b62b26ba663a1255ab05d4073c5281f5f017ec1e40d1ec8bd71c296c30800",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-63a-d1 F11: segments[kiddushin-063a-l20].en: The Hebrew has \"and acted\" (ועשה). The shown English has \"or acted\" in bold, while the write-up has \"and worked\". The English may be reading two separate conditions, which is a possible sense, so this is minor."
@@ -100,10 +167,7 @@
  ],
  "notes": [
   "Sefaria English at Kiddushin 63a:3: a correction was proposed and not made, because the blind outside checkers did not both accept it.",
-  "Sefaria English at Kiddushin 63a:5: a correction was proposed and not made, because the blind outside checkers did not both accept it."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Sefaria English at Kiddushin 63a:5: a correction was proposed and not made, because the blind outside checkers did not both accept it.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

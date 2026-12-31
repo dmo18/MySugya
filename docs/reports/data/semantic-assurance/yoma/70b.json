@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "70b",
- "candidateFingerprint": "22dc693df3d3fc08470defa3938eda16452234571947d166e0100b1f5dfe331c",
+ "candidateFingerprint": "9c0ba50112a994a3af4d40a2a22a6eb82e2dee2209afe0f1d0fc0ccd7a524ad1",
  "layerFingerprints": {
   "writeup": "ae7786b6a8e6f50cc04b68445f3b88e05db8bc7ada780dc7384df9d64121d1e5",
   "rashiEn": "5a609c9f5c0c8bbb9e5342df7b31f0e06bfaa6392ed10ffce5a206f9fde4fab6",
   "rashiLink": "c51e8cdbbfb0b6f55928ee438e882fd58f87b10b8b96b9142fd9cf53130a7082",
-  "segmentEn": "dcdaf59344b2ceddd6f9fd34621a27215ea99df9e6fec233f700db3d0f1ace23",
+  "segmentEn": "2df04e569875a2ccbfd54fd3d4d59aec122740ef5d02e3b6b3c7a39a110740cb",
   "layout": "72c9123e21fff54df36c072fc2055e0eb5fdd6a697b5912c27a74dafea1ee084",
   "rashiHe": "406658301b90914846a50b638146a17388baca9d6ff13d651510a33c731e2409"
  },
@@ -189,16 +189,83 @@
     "handback": "e56638f838a763946f4fc7325dd50cf26ff964c54ba7a572ae24ecdf2c848d05"
    },
    "ledgerEntries": 175,
-   "ledgerClaims": 375,
+   "ledgerClaims": 375
+  },
+  {
+   "reviewId": "mc1-70b-c5",
+   "contextId": "a9fea6a90dca9833d",
+   "role": "confirmation",
+   "candidateFingerprint": "9c0ba50112a994a3af4d40a2a22a6eb82e2dee2209afe0f1d0fc0ccd7a524ad1",
+   "reviewerModel": "opus",
+   "agentId": "a9fea6a90dca9833d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a73da8f9151505dc38e6a01e1b7b7fbf6301bb2a3fe08a3b1b9567c73b92ad64",
+    "handback": "daf47444fb00dfad707e51ac05f89f1b51d4b5510b6c428926972778d9776d0f",
+    "key": "b1b2fbb0adda4b32b4a54605e4d4d0e3d3c60925a0aa61024186f4fe4bfd976b"
+   }
+  },
+  {
+   "reviewId": "mc1-70b-c6",
+   "contextId": "a9a42e252f1d7a917",
+   "role": "confirmation",
+   "candidateFingerprint": "9c0ba50112a994a3af4d40a2a22a6eb82e2dee2209afe0f1d0fc0ccd7a524ad1",
+   "reviewerModel": "sonnet",
+   "agentId": "a9a42e252f1d7a917",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "146ed1327eecd4c404fd5fcd55a6d8007dfc204b31770ff4de7d63651111d0c6",
+    "handback": "3d470086ed1f1ba23142b4ffa810d7a47c8978e75f9c1e2162869968690018f4",
+    "key": "522f768702beee5d1a06e52be63625a330b524246a1dc23b8f991de3e42514dd"
+   }
+  },
+  {
+   "reviewId": "mc1-70b-l3",
+   "contextId": "adbcd1bbe3dd0bae2",
+   "role": "ledger",
+   "candidateFingerprint": "9c0ba50112a994a3af4d40a2a22a6eb82e2dee2209afe0f1d0fc0ccd7a524ad1",
+   "reviewerModel": "opus",
+   "agentId": "adbcd1bbe3dd0bae2",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0b356ffce983e3658c75730fb8d0d10379ed565cd650740b1213136ae940b0df",
+    "handback": "ea8f9921495c1f6bc98dd9e0ecf7f8e9a59280d8f9617adfce7cab09a03ddb92"
+   },
+   "ledgerEntries": 175,
+   "ledgerClaims": 364,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "cba1e3369a2fe88fcd02e79a6b363c738cbd6da4f7e47dedd81e1bee979288b1",
- "independentRulingsSha256": "5a67f4c0b01d0fe73cbb6321c3ad3239ab44f13fff5814ca415f1bda5b4758dd",
+ "adjudicationSha256": "8418cca6d5336ccac8fbd444cd4edd014a48236ce582cd4814bd32998071c23a",
+ "independentRulingsSha256": "d1e1c743969f67bae831557727ab813de1bca5d1bdb3f48eacf4e701e9fc16c0",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
  "ownerLayerFlags": [
   "mc1-70b-d1 F90 (S1): segments[yoma-070b-l01].en: Corrected as an overlay after two blind outside checkers confirmed it (docs/reports/english-correction-70b.md).",
@@ -219,10 +286,7 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Version 2 had two clean reviews, but its summary and overview named the previous amud where the claim check does not allow it (P16, minor). Version 3 removes that and fixes the other logged minor points, one of them in the Rashi English (lines 6 and 7); it was measured in full again.",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

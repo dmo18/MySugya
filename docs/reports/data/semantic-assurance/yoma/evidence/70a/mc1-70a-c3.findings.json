@@ -1,0 +1,378 @@
+{
+ "reviewId": "mc1-70a-c3",
+ "daf": "70a",
+ "pageReading": "Line 1: end of the teaching begun on 69b: one may skip provided he does not skip from the end of the book to its start (Rashi: backward). 2-3: Mishnah phrase on rolling up the scroll; why say all this: not to cast aspersions on the scroll. 3-16: Mishnah phrase, 'And on the tenth' by heart; why not roll: Rav Huna son of Rav Yehoshua for Rav Sheshet, honor of the congregation; bring another: Rav Huna bar Yehuda, flaw of the first, Reish Lakish, unnecessary blessing; objection from Rabbi Yitzchak Nappacha's three scrolls; answer: three men with three scrolls no flaw, one man with two scrolls a flaw. 16-24: eight blessings, baraita listing them, second baraita on the rest of the prayer and each person's scroll. 24-26: 'not because he is not permitted' is obvious; one might apply Reish Lakish's rule; the mitzvah is the multitude of people; the Mishnah teaches otherwise. 27-37: Mishnah, changes of garments; Rabbi Eliezer: two rams and seven lambs; Rabbi Akiva: with the morning tamid, bull and outer goat with the afternoon tamid; then home. 37-42: Gemara: how to read Rabbi Akiva on the bull; Rabbi Eliezer's bull; the sin-offering portions for both. 43-47: Rava: only Rabbi Eliezer of the school of Shmuel or Rabbi Akiva of the Tosefta; both quoted; the second is cut off after 'and after that the service of the day'. 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[1].label",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].argumentFlow[6].label",
+    "sugyot[5].argumentFlow[6].text",
+    "sugyot[5].argumentFlow[9].text",
+    "sugyot[5].argumentFlow[10].text",
+    "sugyot[5].argumentFlow[12].label",
+    "sugyot[5].argumentFlow[12].text",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].misconceptions[2].misconception",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר עם תמיד של שחר היו קרבין"
+   },
+   "problem": "The second view in the Mishnah and in the Tosefta is Rabbi Akiva's. Throughout this topic it is given to Shmuel, who appears on the page only as the name of the school that taught Rabbi Eliezer's version.",
+   "fix": "Replace Shmuel with Rabbi Akiva as the speaker in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[10].text",
+    "sugyot[5].argumentFlow[11].label",
+    "sugyot[5].argumentFlow[11].text",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].misconceptions[2].correction",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source, P8",
+   "quote": "chool of Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא דבי שמואל רבי אליעזר אומר"
+   },
+   "problem": "The version of Rabbi Eliezer was taught by the school of Shmuel, not by the school of Rabbi Akiva, who is his opponent.",
+   "fix": "The school of Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבא לא משכחת לה מתקנתא אלא או לרבי אליעזר"
+   },
+   "problem": "No line rules like anyone. Rava only offers two alternative teachings in which the order works, and the topic's own resolution says the matter is not settled on this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "חד גברא בתרי ספרי איכא פגמא"
+   },
+   "problem": "The concern for a flaw is stated of one man with two scrolls, not three. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "one man with two scrolls"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "משום פגמו של ראשון וריש לקיש אמר משום ברכה שאינה צריכה"
+   },
+   "problem": "Only two reasons are given against a second scroll (Rav Huna bar Yehuda, Reish Lakish), and only two ways to read from a scroll are raised (roll this one, bring another). The fields say three and then list two.",
+   "fix": "two reasons, two views, two ways"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ובעשור של חומש הפקודים קורא על פה"
+   },
+   "problem": "These words are the Mishnah's description of the reading, quoted by the Gemara like the other Mishnah phrases on this page (lines 2, 16, 24). No baraita formula introduces them.",
+   "fix": "The Mishnah's words"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The passage is read by heart because each way of reading it from a scroll is set aside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לפי שאין גוללין ספר תורה בציבור מפני כבוד ציבור"
+   },
+   "problem": "This belongs to the third topic (lines 3 to 16). Line 1 only says not to skip backward and says nothing of reading by heart or its reasons.",
+   "fix": "Keep only the first sentence, on the condition of line 1."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states showing the scroll as showing both its beauty and the splendor of its owner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "להראות נויו של ספר תורה ותפארת בעליה"
+   },
+   "problem": "The beauty of the scroll, the splendor of the owner and the verse are Rashi's explanation. The baraita says only to show its appearance to the public, as this topic's own misconception says.",
+   "fix": "Rashi explains showing the scroll as showing both its beauty and the splendor of its owner"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "could make leaving one sight for another look permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מהו דתימא כדריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+   },
+   "problem": "Reish Lakish's rule that one does not pass over the mitzvot would make leaving one sight for another look forbidden, not permitted.",
+   "fix": "look forbidden"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the morning tamid - at the first donning of garments,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "השנויה במשנה כך היא רנה תחינה"
+   },
+   "problem": "The English does not translate this Rashi line. It is the English of another Rashi line of this page.",
+   "fix": "taught in the Mishnah, it is thus: song, supplication,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the morning burnt-offering' - so the mussafin are with the burnt-offering of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בראייתן יש כאן מצוה משום ברוב עם הדרת"
+   },
+   "problem": "The English does not translate this Rashi line. It is the English of another Rashi line of this page.",
+   "fix": "in seeing them? There is a commandment here because of 'in the multitude of people is the glory of the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "as taught in the Mishnah, it is thus: a cry, a supplication,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "תמיד של שחר. בלבישה ראשונה"
+   },
+   "problem": "The English does not translate this Rashi line. It is the English of another Rashi line of this page.",
+   "fix": "the morning tamid - at the first donning of garments,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in seeing them? There is a commandment here because of 'in the multitude of people is the glory of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "עולת הבקר אלמא מוספין עם עולת"
+   },
+   "problem": "The English does not translate this Rashi line. It is the English of another Rashi line of this page.",
+   "fix": "the morning burnt-offering' - so the mussafin are with the burnt-offering of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "we do read 'he went out and performed.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "בדרבי עקיבא לא גרסינן יצא ועשה"
+   },
+   "problem": "Rashi says that these words are not part of the text in Rabbi Akiva's statement.",
+   "fix": "we do not read 'he went out and performed.'"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, unidentified they",
+   "quote": "they were offered with the morning tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ושבעת כבשים עם תמיד של שחר היו קרבין"
+   },
+   "problem": "Straight after a list of two rams and seven lambs, 'they' reads as all of these. The page's fuller teaching of Rabbi Akiva and the shown English place only the seven lambs (and the bull) there, not the rams. The Mishnah's own Hebrew is equally short, so rated S3.",
+   "fix": "they (the seven lambs) were offered with the morning tamid",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-070a-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, typing slip",
+   "quote": "the fact that doing do will cause",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-070a-l07",
+    "quote": "מִשּׁוּם בְּרָכָה שֶׁאֵינָהּ צְרִיכָה"
+   },
+   "problem": "Typing slip in the added words: 'doing do' for 'doing so'.",
+   "fix": "the fact that doing so will cause"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 504,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The shown English of l34 renders the afternoon tending of the lamps as removing ashes; nothing on this page decides it.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

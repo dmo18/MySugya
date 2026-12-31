@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-89a-c4",
+ "daf": "89a",
+ "pageReading": "Lines 1-5: the teaching begun on 88b (woman still under her husband, witnesses found conspiring pay only tovat hanaah of the ketubah, and how it is assessed). Lines 6-7: proof for takkanat Usha. Lines 8-9: Abaye rejects it (melog versus tzon barzel). Lines 9-15: Abaye says tovat hanaah is the wife's and argues it; Rav Shalman answers revach beita. Lines 15-18: Rava rules it is hers, husband gets no profits of profits. Lines 18-26: Rav Pappa and Rav Huna bring the mishna of slave and wife; rejected. Lines 26-37: why not sell the ketubah: Rabbi Meir, mere words, Shmuel on forgiving a sold debt; let her sell anyway; she would certainly forgive her husband. Line 37: sell to the injured party, cut off. Line 38: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shalman says that since the financial advantage has come up",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "אמר רב שלמן"
+   },
+   "problem": "Speakers are swapped. Abaye raises the topic, says it belongs to the wife and argues from what the witnesses could say; Rav Shalman answers with the gain for the household. The summary and shown English have it the right way.",
+   "fix": "Abaye states the position and the argument (steps 1 and 2); Rav Shalman answers (step 3); swap the names in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והרי היא תחתיו"
+   },
+   "problem": "The opening case is the teaching Rav Idi bar Avin began quoting on 88b, not words of Abaye, who first speaks on line 8.",
+   "fix": "Rav Idi bar Avin (continued from 88b), quoting a teaching"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye separates three kinds of property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אם אמרו בנכסי מלוג"
+   },
+   "problem": "Abaye distinguishes only two kinds: usufruct property and guaranteed property.",
+   "fix": "Abaye separates two kinds of property."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with Rav Idi bar Avin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר אביי אם אמרו"
+   },
+   "problem": "No line states a halacha for Rav Idi bar Avin, and Abaye rejects the proof at once.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that even if the husband takes the money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אפילו אם הבעל"
+   },
+   "problem": "The explanation that the sale is good for her even if the husband takes the money is Rashi, not the Gemara.",
+   "fix": "Rashi explains that even if the husband takes the money"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of the argument",
+   "quote": "The Gemara accepts this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דלית לה"
+   },
+   "problem": "The Gemara rejects the proof from the mishna; the correction says it accepts it.",
+   "fix": "The Gemara rejects this."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped (P7)",
+   "quote": "perhaps she is going to collect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שמא אינה עתידה ליטול"
+   },
+   "problem": "The Hebrew says perhaps she is not going to collect; the English drops the not.",
+   "fix": "perhaps she is not going to collect"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reverses meaning (P7)",
+   "quote": "the groom rejects responsibility for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ומקבל עליו חתן אחריות"
+   },
+   "problem": "The groom accepts responsibility for the dowry.",
+   "fix": "and the groom accepts responsibility for it,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English of two lines exchanged",
+   "quote": "we say to her that she should sell, we cause the buyer a loss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מזבנה: טובת הנאה"
+   },
+   "problem": "The English of Rashi 28 and Rashi 38 is exchanged: each shows the translation of the other line.",
+   "fix": "Rashi 28: sell it. \"Financial advantage\" - when a woman sells. Rashi 38: we say to her that she should sell, we cause the buyer a loss."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "wording: repeated text from the previous topic",
+   "quote": "The conspiring witnesses in this teaching do not pay the whole marriage contract payment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "טובת הנאה לאשה"
+   },
+   "problem": "The second half of the takeaway repeats the first topic's takeaway and is not the point of this topic.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out (Rashi premise)",
+   "quote": "Where her husband is concerned, she will certainly forgive it to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ועל כרחה היא מוכרתה"
+   },
+   "problem": "Rashi gives why she would certainly forgive: she sells against her will. No field says so.",
+   "fix": "Add: Rashi explains that this is because she sells it against her will.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 447,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Text of the next amud beyond the context lines"
+ ]
+}

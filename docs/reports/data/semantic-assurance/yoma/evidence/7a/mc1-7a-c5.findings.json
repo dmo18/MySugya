@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-7a-c5",
+ "daf": "7a",
+ "pageReading": "Line 1 ends Rav Nachman's statement that the Torah permitted all corpse impurity in the community. 2-6 Rav Sheshet cites the omer baraita (another is brought). 7-8 Rav Nachman concedes where there are remnants to eat. 8-12 the Gemara objects from the bulls, rams, lambs baraita (those of the festival?). 12-17 answered for Rav Nachman: idolatry bull, Aaron's ram, omer lamb. 17-19 objection from impure blood; answered: an individual. 19-23 ta shma from the tzitz baraita; 23-26 answered: individual, or communal without fixed time. 26-29 objection from 'and Aaron shall bear', excluding piggul and notar; unfinished. 30 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but a community is deferred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואין צבור נדחין"
+   },
+   "problem": "Rashi says a community is not deferred; the English says the opposite.",
+   "fix": "but a community is not deferred"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "bodily impurity is not overridden, since the tzitz does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "הוא בכלל מזיד"
+   },
+   "problem": "The English is that of another line (Rashi 35); this line says 'willingly' is included in 'intentionally' but fits alongside 'under compulsion'.",
+   "fix": "it is included within 'intentionally', but alongside 'under compulsion' it is fitting"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "it is included within 'intentionally', but alongside 'under compulsion' it is fitting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "טומאת הגוף נדחה אצלו"
+   },
+   "problem": "The English is that of another line (Rashi 31); this line says bodily impurity is not overridden for him, since the tzitz does not (effect acceptance for it).",
+   "fix": "bodily impurity is [not] overridden for him, since the tzitz does not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong word",
+   "quote": "between an communal and a community",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בין יחיד לצבור"
+   },
+   "problem": "Rashi contrasts an individual with a community; the English says communal and community.",
+   "fix": "between an individual and a community"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the Torah forbidden corpse impurity in the community",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בציבור רחמנא שרייה"
+   },
+   "problem": "Line 1 says the Merciful One permitted it.",
+   "fix": "the Torah permitted corpse impurity in the community"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר לך רב נחמן"
+   },
+   "problem": "This answer is given by the Gemara on Rav Nachman's behalf, not by Rav Sheshet.",
+   "fix": "Gemara (on Rav Nachman's behalf)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "מיתיבי דם שנטמא"
+   },
+   "problem": "The objection is the Gemara's unattributed מיתיבי; Rav Sheshet is not named as raising it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "blood that became pure and he sprinkled it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דם שנטמא"
+   },
+   "problem": "The blood became impure, not pure.",
+   "fix": "blood that became impure and he sprinkled it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Nachman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "נחמן כי קתני"
+   },
+   "problem": "No line of the amud states a ruling; the dispute is left open and the write-up itself says it is not resolved.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Mishnah for baraita)",
+   "quote": "each Mishnah cited against Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מנא אמינא לה דתניא"
+   },
+   "problem": "The sources cited are baraitot (דתניא, תניא), not Mishnayot.",
+   "fix": "each baraita cited against Rav Nachman"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three exclusions on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הרי כבר נאמר לא ירצה"
+   },
+   "problem": "The amud excludes only two, piggul and notar, and the item itself lists only two.",
+   "fix": "the two exclusions on this amud"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three does it exclude on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואם עון נותר"
+   },
+   "problem": "Only piggul and notar are excluded on this amud; the answer lists two.",
+   "fix": "Which two does it exclude on this amud"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-007a-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicting Rashi",
+   "quote": "disqualified by the intention to sacrifice or eat it after the permitted time",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-007a-l26",
+    "quote": "עֲוֹן פִּיגּוּל"
+   },
+   "problem": "Rashi 48 says piggul here is the intention of 'outside its place'; intention about time is what Rashi 51 to 52 calls notar. The gloss also gives notar as leftover meat, against Rashi.",
+   "fix": "piggul: disqualified by the intention to eat or offer it outside its proper place; notar: the intention to eat it after its time"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "offerings that go up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "בשר ועולין"
+   },
+   "problem": "עולין here means what is offered up on the altar, not offerings (burnt offerings) as such.",
+   "fix": "and the parts that go up on the altar",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan"
+ ]
+}

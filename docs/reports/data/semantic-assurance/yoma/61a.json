@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "61a",
- "candidateFingerprint": "a04f2bdb2b471314ecf713031fd62e7c20b78306bbff2625c61b3bb2210b7297",
+ "candidateFingerprint": "6655bdb4feaa9a7b3e8cd22dd697d8b70a30e6035522425d15b2d0a6df5d044d",
  "layerFingerprints": {
   "writeup": "c12c184e368ab2cc7ceace70f215fd6e598862f4d409d020035f7e7dfaf25b25",
   "rashiEn": "13b59d0c5f9d0f3d016e93d6a98ecc10e4055200bb861d6f93a4f7c345173b22",
   "rashiLink": "1b2e75e0e10f7621a42d00b74b03e5d418b0c33572f653558938abf57545295f",
-  "segmentEn": "e0a2bc45f4d6ff80d37a1aca24cfc83ed2c433e7e52b70cb961039d338451f1d",
+  "segmentEn": "e5b5f61272481dd1babe5f4a2f1187f0d326139dda96e5f4782c743883d16f83",
   "layout": "4305772ffbef757d19f152486137dae74d83afc7d1680bed9c39b3722d842ae7",
   "rashiHe": "654f966a2f40db77ced47a605399d68bbc79df0098de554b2a9dc647a5ddc46b"
  },
@@ -122,16 +122,83 @@
     "handback": "68cf00b92ee65e89d625cea15addf46d10a2a2daca41c0bee052a3a6c595dcee"
    },
    "ledgerEntries": 217,
-   "ledgerClaims": 424,
+   "ledgerClaims": 424
+  },
+  {
+   "reviewId": "mc1-61a-c3",
+   "contextId": "a0f4cb58a994296f2",
+   "role": "confirmation",
+   "candidateFingerprint": "6655bdb4feaa9a7b3e8cd22dd697d8b70a30e6035522425d15b2d0a6df5d044d",
+   "reviewerModel": "opus",
+   "agentId": "a0f4cb58a994296f2",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "270f92141bfbdf60cc1f318e2a818ede85a263015162bc4e3da5c3a4e9650791",
+    "handback": "387cb04ca2abe8abf085ac180c198c1beda9b5e2e97876e0fc99dd9e2dd9f0b0",
+    "key": "7154f72378d1bf5670acb0524969dc7636351a67bb07e62ca5828f53f7c501e1"
+   }
+  },
+  {
+   "reviewId": "mc1-61a-c4",
+   "contextId": "a37f9e9ac2f43d79b",
+   "role": "confirmation",
+   "candidateFingerprint": "6655bdb4feaa9a7b3e8cd22dd697d8b70a30e6035522425d15b2d0a6df5d044d",
+   "reviewerModel": "sonnet",
+   "agentId": "a37f9e9ac2f43d79b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3297f05da86b2d0e3575335a6dcf2c218798213ab9aeaeb6b5f45466e58a61f3",
+    "handback": "944aae8e8b39212b04592904557863719bdb3f6576ce21d3cd80a61244c67da9",
+    "key": "f661b2382462781a420e730eb947b4e941b56cb1f84c20226f9c77aebe75a0ce"
+   }
+  },
+  {
+   "reviewId": "mc1-61a-l2",
+   "contextId": "a4cbbcb83cd66c3cd",
+   "role": "ledger",
+   "candidateFingerprint": "6655bdb4feaa9a7b3e8cd22dd697d8b70a30e6035522425d15b2d0a6df5d044d",
+   "reviewerModel": "opus",
+   "agentId": "a4cbbcb83cd66c3cd",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "fd65e040186d749461b5493508a7ea4f3a8768fb3f09f87a5840f4d82356379b",
+    "handback": "4da46899ab1b85d52db3a7ce8ebfdb935ec2f275bb90ecde089be907171ede8b"
+   },
+   "ledgerEntries": 217,
+   "ledgerClaims": 389,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0d7c0683ff887c81df70c715c8166469e28c9f46e5b14d1bc4ae3a83c4bb63ee",
- "independentRulingsSha256": "1dfdc2089a620352bc94d3c2b9b50f3b625abd9f426fb1fdd85c6f5c19cd35aa",
+ "adjudicationSha256": "614cf9e30d756e2b6381ede700e4f7dd768a8468a3c44520ecd493ce20d4cc07",
+ "independentRulingsSha256": "0d1ae82db39db90db79d6ef8b470d6997de7a40d6e996f49437f8b961a0b5f87",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 6
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-61a-d1 F97 (S1): segments[yoma-061a-l01b].en: Corrected as an overlay after two blind outside checkers confirmed it (docs/reports/english-correction-61a.md).",
@@ -151,10 +218,7 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Rashi lines 46 to 63 were on the list of lines shown nowhere, on the reason that their Gemara stands on the next amud. Their opening words are quoted from lines 34 to 45 of 61a itself, so they are now shown there (docs/reports/rashi-step6-batch-measured-61a-70b-report.md). Decided without the owner; line 64, the catchword, stays on the list.",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

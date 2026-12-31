@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-41a-c4",
+ "daf": "41a",
+ "pageReading": "Lines 1-5: end of the teaching (Bar Kappara from 40b): the angry man gains only anger, the good man tastes his deeds' fruit, vow no benefit from one without Mikra, Mishnah, derech eretz (seat of mockers). Line 6: chapter ends. 7-9: Mishnah: man betroths himself or by agent; woman likewise; daughter as na'arah. 10-24: Gemara asks why 'himself'; Rav Yosef: greater mitzvah (Rav Safra singed a head, Rava salted a shibuta); some say a prohibition too (Rav Yehuda in Rav's name: see her first), so Rav Yosef's words are on the woman's clause, where there is no prohibition (Reish Lakish: tan du). 24-30: na'arah yes, minor no, supports Rav (Rav Yehuda in Rav's name, or R. Elazar). 30-33: baraita derives agency from divorce verses, agent appoints agent. 33-37: betrothal not learned from divorce (against her will) but from hekesh of havayah to yetziah. 37-39: objection from mishnah on agent separating terumah, one in fifty; cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ולא במשנה ולא בדרך ארץ"
+   },
+   "problem": "The text names three things (Mikra, Mishnah, derech eretz), not four.",
+   "fix": "one of the three"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / speaker",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "האשה מתקדשת בה ובשלוחה"
+   },
+   "problem": "The line about the woman is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "השתא בשלוחו מקדש"
+   },
+   "problem": "The question whether \"by himself\" is needed is asked by the Gemara, not the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Yehuda salted a shibuta",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "רבא מלח שיבוטא"
+   },
+   "problem": "It was Rava who salted the shibuta, not Rav Yehuda (the label and the image repeat the error).",
+   "fix": "Rava salted a shibuta"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "כדרב יהודה אמר רב"
+   },
+   "problem": "The statement is Rav Yehuda in the name of Rav, not Rava (step text and step speaker).",
+   "fix": "Rav Yehuda, in the name of Rav"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, in the name of Rav; some say Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב יהודה אמר רב ואיתימא"
+   },
+   "problem": "The Gemara gives Rav Yehuda in the name of Rav, and some say Rabbi Elazar. The write-up reverses the primary and alternative transmitters.",
+   "fix": "Rav Yehuda, in the name of Rav; some say Rabbi Elazar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav, or as some say Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב ואיתימא רבי אלעזר"
+   },
+   "problem": "The alternative named on the page is Rabbi Elazar; Rav Yehuda is the one who transmits Rav's words.",
+   "fix": "Rav (reported by Rav Yehuda), or as some say Rabbi Elazar, says"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "A person without Mikra, Mishnah or derech eretz is described here as sitting in a seat of mockers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ובמושב לצים לא"
+   },
+   "problem": "The sentence about the seat of mockers belongs to the first topic (lines 1 to 5) and has nothing to do with this topic on agency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of argument reversed",
+   "quote": "The Gemara accepts that step",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מה לגירושין שכן ישנן בעל כרחה"
+   },
+   "problem": "The Gemara rejects the simple step from divorce, because divorce can be against her will.",
+   "fix": "The Gemara rejects that step"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "that with a minor he should do so in the first place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דקטנה לכתחלה לא"
+   },
+   "problem": "The Hebrew says that with a minor he should NOT do so in the first place; the \"not\" is missing.",
+   "fix": "conduct is what it teaches us, that with a minor he should not do so in the first place,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "it teaches us about a mitzvah, but a prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שמא תראה בו דבר מגונה"
+   },
+   "problem": "This English translates line 29, not line 20 (the two are swapped).",
+   "fix": "to say that she may see something repulsive in him:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "on the grounds that she may see something repulsive in him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בה למצוה אשמועינן אבל איסורא"
+   },
+   "problem": "This English translates line 20, not line 29 (the two are swapped).",
+   "fix": "\"by herself\", it teaches us about a mitzvah, but a prohibition"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "That it can be against her will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דו. שנים ואי קשיא"
+   },
+   "problem": "This English belongs to line 38; line 24 reads \"as a widow. Tan: body. Du: two. And if you object\" (swapped).",
+   "fix": "as a widow. \"Tan\" - body. \"Du\" - two. And if you object:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "as a widow. \"Tan\" - body. \"Du\" - two.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "שכן ישנן בעל כרחה"
+   },
+   "problem": "This English belongs to line 24; line 38 reads \"That it can be against her will: therefore it can be\" (swapped).",
+   "fix": "\"That it can be against her will\" - therefore it can be"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 621,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Outside verses and Mishnah Terumot not looked up beyond what the packet shows; Sefaria chapter and verse citations checked from memory only."
+ ]
+}

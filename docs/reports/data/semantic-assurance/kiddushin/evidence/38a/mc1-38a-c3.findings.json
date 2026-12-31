@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-38a-c3",
+ "daf": "38a",
+ "pageReading": "Lines 1-2: end of the inference from 37b, they offered the omer and then ate; for the view that the new crop is forbidden only after inheritance and settlement, why not eat at once? They did not need to. Lines 3-11: the verse gives two end points for the manna; Moses died on 7 Adar and it stopped falling, and what was in the vessels lasted until 16 Nisan. Lines 11-15: another baraita, forty years were really thirty days less; the cakes from Egypt tasted of manna. Lines 15-27: a baraita counts back 33 days from 10 Nisan (30 of weeping, 3 of preparation) to 7 Adar as the day Moses died. Lines 27-33: born the same date, from \"today\". Lines 33-40: Rabbi Shimon ben Yochai, three mitzvot apply inside and outside the Land; argument from chadash to kilayim in three points and to orlah in two. Line 40: Rabbi Elazar son of Rabbi Shimon begins and is cut off; Rashi says he disagrees with his father. Line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "Rabbi Shimon ben Yochai argues from chadash, which is lighter in three ways, to kilayim, and from chadash to orlah in two of those ways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תניא ר\"ש בן יוחי אומר שלש מצות"
+   },
+   "problem": "The manna topic owns lines 1 to 15. Rabbi Shimon ben Yochai's argument stands on lines 33 to 40 and belongs to the third topic; nothing in this topic says it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that \"a settled land\" is from across the Jordan onward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אל ארץ נושבת. מעבר הירדן ואילך"
+   },
+   "problem": "The identification of the two places is Rashi's, not the Gemara's. The Gemara only quotes the two phrases.",
+   "fix": "Rashi explains that \"a settled land\" is from across the Jordan onward, ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "And the same is so for orlah, in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "והוא הדין לערלה בשתים"
+   },
+   "problem": "The Hebrew says orlah matches in two points, not three. Rashi says the third, a prohibition forever, is missing. The topic also contradicts itself, since it says orlah does not match in all three.",
+   "fix": "Say \"in two\" (two of the points, two of those ways) in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The other three hold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בק\"ו זה בשני הוכחות"
+   },
+   "problem": "Three points in all, one of which fails for orlah, leaves two that hold, as Rashi says and as the answer itself then lists.",
+   "fix": "The other two hold"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "has no way to become forbidden during the days of its prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ואין לו היתר בתוך ימי איסורו"
+   },
+   "problem": "Rashi says orlah has no way to become permitted during the days of its prohibition. The write-up says forbidden, the reverse.",
+   "fix": "has no way to become permitted during the days of its prohibition"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "kilayim (permitted mixtures of species)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כלאים שאיסורן איסור עולם ואיסורן איסור הנאה"
+   },
+   "problem": "Kilayim are forbidden mixtures; the page calls their prohibition permanent.",
+   "fix": "kilayim (forbidden mixtures of species)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar son of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "ר\"ש בן יוחי אומר שלש"
+   },
+   "problem": "The argument from chadash continues the statement of Rabbi Shimon ben Yochai. Rabbi Elazar son of Rabbi Shimon first speaks on line 40, and Rashi says he disagrees that chadash applies outside the Land.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 invented ruling",
+   "quote": "Rabbi Elazar's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רבי אלעזר ברבי שמעון אומר"
+   },
+   "problem": "No line of the page rules for anyone, and Rabbi Elazar's statement has not even been given: the amud ends at \"says\".",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "they did sow and did not reap and did not plant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "לא זרעו ולא קצרו ולא נטעו"
+   },
+   "problem": "Rashi says they did not sow in the wilderness. The first negative is lost, which reverses it.",
+   "fix": "they did not sow and did not reap and did not plant"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is so for orlah, in two\" - orlah too comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "זרע חטה וחרצן אסורים הגפנים"
+   },
+   "problem": "The English of Rashi 36 and Rashi 39 is exchanged. Line 36 is about wheat and grape seed sown together, whose vines are forbidden; line 39 is about orlah in two points. Read whole, both comments become false.",
+   "fix": "Rashi 36: if one sowed wheat and grape seed, the vines are forbidden. Rashi 39: is so for orlah, in two\" - orlah too comes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite",
+   "quote": "he agrees with his father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "פליג אדאבוה וסבר דחדש אינו"
+   },
+   "problem": "The Hebrew says he disagrees with his father.",
+   "fix": "he disagrees with his father, and holds that chadash does not"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-038a-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss, count of years",
+   "quote": "they stopped eating it on the sixteenth of Nisan in the fortieth year",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-038a-l11",
+    "quote": "אַרְבָּעִים שָׁנָה חָסֵר שְׁלֹשִׁים"
+   },
+   "problem": "The gloss counts from Iyyar of the first year. Nisan of the fortieth year on that count is only thirty-nine years less thirty days; forty years less thirty days ends in Nisan after the fortieth year.",
+   "fix": "on the sixteenth of Nisan after the end of the fortieth year",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 458,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations were checked from memory, since only the packet may be opened"
+ ]
+}

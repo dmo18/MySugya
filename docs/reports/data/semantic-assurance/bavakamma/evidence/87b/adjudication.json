@@ -126,6 +126,170 @@
     "severity": "S3",
     "reason": "The memory line makes one sage's own statement sound like an answer to a question. The steps give each statement to its speaker."
    }
+  },
+  "mc1-87b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"Rav says that the Torah gave a father only the gain of his daughter's youth. Rabbi Elazar objects from the rule about a Hebrew slave: whoever injures him is liable for all the payments, except for los\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"Rav says that the Torah gave a father only the gain of his daughter's youth. Rabbi Elazar objects from the rule about a Hebrew slave: whoever injures him is liable for all the payments, except for los\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"Rav says that the Torah gave a father only the gain of his daughter's youth. Rabbi Elazar objects from the rule about a Hebrew slave: whoever injures him is liable for all the payments, except for los\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].argumentFlow[1].speaker. The clean text there reads: \"Rabbi Elazar\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Abaye\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].argumentFlow[3].speaker. The clean text there reads: \"Rabbi Elazar, citing a baraita\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].learning.ahaMoment. The clean text there reads: \"The word \"only\" in Rav's statement does not shut out loss of work: Abaye says that Rav concedes it.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[0].prerequisiteKnowledge[0]. The clean text there reads: \"Background from the previous amud (87a): Rabbi Elazar asked Rav who receives the payment when someone injures another man's minor daughter: does it go to her father, to whom the Torah gave the gain of\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The two baraitot speak of different homes: a father is exempt when the children depend on his table, and pays his grown son when they do not.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara tests its answer against the second baraita, which it explained as speaking of children who depend on their father's table. Why does one who injures a man's children pay the children and no\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[3].argumentFlow[1].speaker. The clean text there reads: \"Rav Chisda\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[3].misconceptions[0].correction. The clean text there reads: \"It brings two opinions, a Torah scroll and a date palm, and does not decide between them.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (out-of-range) at sugyot[4].learning.takeaway.text. The clean text there reads: \"Reish Lakish and Rabbi Yochanan disagree about what the Torah gave a father, and at the foot of the amud the Gemara is still asking how \"even a wound\" can be meant.\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[4].finalRuling. The clean text there reads: \"\"."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P21. 'Asked about the one and not about the other' follows 'wound' and 'injury', so it can read backwards, although לא קמיבעיא ליה אלא חבלה means only the injury. coreMove and the misconception of the same topic say so plainly, so it is S3."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[1].en. The clean text there reads: \"for a person is not permitted to injure his daughter, since she is a Jew, and he transgresses \"he shall not\"."
+   },
+   "F17": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[4].en. The clean text there reads: \"he is exempt, since the work of his hands is his. And here too, since the work of his daughter's hands is his,\"."
+   },
+   "F18": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[12].en. The clean text there reads: \"in tractate Gittin, in the second chapter. \"Go around\" -\"."
+   },
+   "F19": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-polarity) at rashi[18].en. The clean text there reads: \"When he injures them, he is exempt from loss of work\"."
+   },
+   "F20": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: דאין אדם רשאי לחבול בבתו is the tail of a comment begun on 87a; no line of this amud is explained by it, cross-amud links are barred, and it shows with the comment opening on line 2 under l01. No better placement exists."
+   }
+  },
+  "mc1-87b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[4].en. The clean text there reads: \"he is exempt, since the work of his hands is his. And here too, since the work of his daughter's hands is his,\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[8].en. The clean text there reads: \"it gave him. \"Rav concedes about loss of work\" - that we give\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[24].en. The clean text there reads: \"(Bava Metzia page 12b): \"The found object of his minor son and daughter,\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-negation) at rashi[9].en. The clean text there reads: \"it to the father. \"His son\" - the Merciful One did not grant him\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[0].argumentFlow[3].text. The clean text there reads: \"One who injures his grown son must give him the money at once. For his minor son, he makes him a segulla (a safe investment). One who injures his minor daughter is exempt, and more than that: others w\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"The baraitot said that when a minor is injured, a segulla is made for the child. The Gemara asks what a segulla is. Rav Chisda says that it is a Torah scroll. Rabbah bar Rav Huna says that it is a dat\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[4].argumentFlow[1].speaker. The clean text there reads: \"Rabbi Yochanan\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (ruling-fill) at sugyot[4].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The two baraitot speak of different homes: a father is exempt when the children depend on his table, and pays his grown son when they do not.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[2].argumentFlow[2].text. The clean text there reads: \"But a found object comes to them from elsewhere, and he insists on it! Rashi cites the Mishnah: what a man's minor son and daughter find belongs to him, and even a grown child who depends on his table\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[4].learning.learningBlocker. The clean text there reads: \"In everyday speech a wound and an injury are the same thing. Here the Gemara uses two words, petziah for a wound and chavalah for an injury, and its question depends on the difference.\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P4. The step from ואפילו למאן דאמר to לא כל שכן בתו presses the objection that the daughter needs food further, so the type 'support' fits only loosely; it claims no resolution."
+   }
   }
  }
 }

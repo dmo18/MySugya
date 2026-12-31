@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-80a-c6",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: end of Reish Lakish's limitation (holy food only, not lineage); Rabbi Yochanan: even lineage. Lines 2-5: Gemara ties this to R. Chiyya bar Abba in R. Yochanan's name: flogging, stoning, burning on presumptions, but terumah is not burned. 6-8: Rav Yehuda, niddah. 8-11: Rabba bar Rav Huna, household. 11-16: R. Shimon b. Pazi / R. Yehoshua b. Levi / Bar Kappara incident. 16-19: Reish Lakish burns terumah on presumptions, R. Yochanan does not. 19-26: Mishnah of child by dough, R. Meir pure, Sages impure; explanation. 26-29: dispute whether this presumption burns. 29-33: creeping creatures and frogs case. 33-39: baraita, two things without understanding (child, and dough with chickens and impure liquids), cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yehoshua bar Rav Huna",
+   "problem": "The source of stoning and burning is Rabba bar Rav Huna, not Rabbi Yehoshua bar Rav Huna.",
+   "fix": "Rabba bar Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "כדרבה בר רב הונא דאמר רבה בר רב הונא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8, P9",
+   "quote": "Rabbi Yehoshua bar Rav Huna said there that this is about children who cling to her",
+   "problem": "The previous amud's context names Rabba bar Rav Huna for this statement; the background item names another person. The page itself knows Rabba bar Rav Huna (line 9).",
+   "fix": "Rabba bar Rav Huna said there that this is about children who cling to her.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "כדרבה בר רב הונא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rabba ben Levi",
+   "problem": "The chain is Rabbi Shimon ben Pazi in the name of Rabbi Yehoshua ben Levi, not Rabba ben Levi.",
+   "fix": "Rabbi Shimon ben Pazi, in the name of Rabbi Yehoshua ben Levi, in the name of Bar Kappara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר רבי יהושע בן לוי משום"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "Rav Huna's view is the halacha.",
+   "problem": "The page states no such ruling and records no halachic decision in Rav Huna's favour; the dispute about lineage is left open.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוחנן אמר אפילו ביוחסין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Lakish (Reish Lakish)",
+   "problem": "The words 'they follow their reasoning, as we learned' and the quoted Mishnah are the anonymous Gemara's, not Reish Lakish's; the step text itself says 'The Gemara says'.",
+   "fix": "Gemara, quoting a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואזדו לטעמייהו דתנן תינוק"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Sages, in the baraita",
+   "problem": "The Sages' view here is in a Mishnah (introduced by דתנן), not a baraita; the other fields call it a Mishnah.",
+   "fix": "The Sages, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואזדו לטעמייהו דתנן תינוק"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara gives one that he rejects",
+   "problem": "The dough among creeping creatures and frogs is the presumption on which Rabbi Yochanan does burn terumah, not one he rejects.",
+   "fix": "The Gemara gives one on which he does burn it: the dough in a house of creeping creatures and frogs, when most are creeping creatures.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ששורפין עליה את התרומה כדתנן עיסה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In Rabbi Yochanan's view, lashes, stoning and burning are given on the basis of a presumption, and lineage too may rest on one.",
+   "problem": "This sentence belongs to the first topic (lines 1 to 5); nothing in lines 33 to 39 says it.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מלקין על החזקות סוקלין ושורפין על"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and carcasses that are in the garbage",
+   "problem": "The English of Rashi lines 17 and 37 is swapped: line 17 speaks of proof and touching terumah, line 37 of carcasses in the garbage and joining the minority.",
+   "fix": "17: 'because there is proof, and it touched terumah. For example,'; 37: 'and carcasses that are in the garbage. \"Join the minority\" -'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מתוך שהוא ראיה ונגע בתרומה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversal",
+   "quote": "who do handle [such things], to the presumption of the dough",
+   "problem": "Rashi says those who do NOT handle are joined to the dough's presumption.",
+   "fix": "who do not handle [such things], to the presumption of the dough, and weakened is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דאין מטפחים לחזקה דעיסה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added words that are wrong",
+   "quote": "handle [pure things]",
+   "problem": "The child of the minority did not handle the impure things (carcasses and creeping creatures in the garbage), not pure things.",
+   "fix": "handle [the impure things].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שמחפש באשפה שיש שם נבילות ושרצים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail / background accuracy",
+   "quote": "does not need to bring proof about the children, or about the young ones among them",
+   "problem": "The background on 79b says he does bring proof about the grown ones; leaving that out makes the sentence muddled.",
+   "fix": "brings proof about the woman and about the grown children, but not about the young ones.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "What did the Sages do with a doubt that no one can be asked about?",
+   "problem": "The general rule is that such a doubt is pure; the baraita's treatment covers only two named things, so the question sounds general.",
+   "fix": "What did the Sages do with the two things that cannot be asked about?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cited Niddah folios and Mishnah Teharot numbering are not on the page and were not verified."
+ ]
+}

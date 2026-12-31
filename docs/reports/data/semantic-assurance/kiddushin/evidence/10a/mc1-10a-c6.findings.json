@@ -1,0 +1,420 @@
+{
+ "reviewId": "mc1-10a-c6",
+ "daf": "10a",
+ "pageReading": "Lines 1-4: Rabbi Zeira says Rabbi concedes all pay the fine; asked how it differs from the death penalty, the Gemara cites the verse 'he alone'; the Rabbis use 'alone' for a baraita: lines 4-7, Rabbi Oshaya requires both to be equal, Rabbi Yonatan cites 'he alone'. Lines 7-9: Rabbi Yochanan's source, from 'beulat baal' rather than 'beulat ish', two things. Lines 9-14: does the beginning or end of intercourse acquire; two cases (betrothal from another; High Priest); Ameimar in Rava's name: mind is on completion. Lines 14-20: marriage or betrothal; inheritance, impurity, vows. Lines 20-26: Abaye's proof from the father's rights teaching, answered: 'married' refers to the others. Lines 26-29: Rava's teaching of the girl of three years and a day, cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yonatan says that Rabbi (Rabbi Yehuda HaNasi) concedes about the fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבי זירא מודה רבי לענין קנס"
+   },
+   "problem": "The statement that Rabbi concedes about the fine is Rabbi Zeira's, not Rabbi Yonatan's.",
+   "fix": "Rabbi Zeira says that Rabbi concedes about the fine"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "For the fine, Rabbi Yonatan says, Rabbi concedes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבי זירא מודה רבי לענין קנס"
+   },
+   "problem": "The statement that Rabbi concedes about the fine is Rabbi Zeira's, not Rabbi Yonatan's.",
+   "fix": "For the fine, Rabbi Zeira says, Rabbi concedes"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבי זירא מודה רבי לענין קנס"
+   },
+   "problem": "The statement that Rabbi concedes about the fine is Rabbi Zeira's, not Rabbi Yonatan's.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "According to Rabbi Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבי זירא מודה רבי לענין קנס"
+   },
+   "problem": "The statement that Rabbi concedes about the fine is Rabbi Zeira's, not Rabbi Yonatan's.",
+   "fix": "According to Rabbi Zeira"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yonatan says that for the fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבי זירא מודה רבי לענין קנס"
+   },
+   "problem": "The statement that Rabbi concedes about the fine is Rabbi Zeira's, not Rabbi Yonatan's.",
+   "fix": "Rabbi Zeira says that for the fine"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רבי יונתן אומר ומת האיש"
+   },
+   "problem": "In the baraita the verse 'he alone' is cited by Rabbi Yonatan, not Rabbi Zeira.",
+   "fix": "Rabbi Yonatan cites"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רבי יונתן אומר ומת האיש"
+   },
+   "problem": "In the baraita the verse 'he alone' is cited by Rabbi Yonatan, not Rabbi Zeira.",
+   "fix": "Rabbi Yonatan, in the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רבי יונתן אומר ומת האיש"
+   },
+   "problem": "In the baraita the verse 'he alone' is cited by Rabbi Yonatan, not Rabbi Zeira.",
+   "fix": "Rabbi Yonatan says"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "which does Rabbi Zeira cite",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רבי יונתן אומר ומת האיש"
+   },
+   "problem": "In the baraita the verse 'he alone' is cited by Rabbi Yonatan, not Rabbi Zeira.",
+   "fix": "which does Rabbi Yonatan cite"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רבי יונתן אומר ומת האיש"
+   },
+   "problem": "In the baraita the verse 'he alone' is cited by Rabbi Yonatan, not Rabbi Zeira.",
+   "fix": "Rabbi Yonatan cites"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "In betrothal through intercourse, Ameimar says in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אמימר משמיה דרבא"
+   },
+   "problem": "This topic ends at line 9; Ameimar's statement on lines 13 and 14 belongs to the next topic and has nothing to do with the fine or the death penalty.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "where the Mishnah says \"he alone\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דאמר קרא ומת האיש"
+   },
+   "problem": "\"He alone\" is a verse of the Torah (Deuteronomy 22:25), not a Mishnah.",
+   "fix": "where the verse says \"he alone\""
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three cases in which this matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אי נמי לכהן"
+   },
+   "problem": "The Gemara gives two cases: betrothal accepted from another man, and a High Priest. The field itself lists only two.",
+   "fix": "It gives two cases in which this matters."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "between the three points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תחילת ביאה קונה או סוף ביאה קונה"
+   },
+   "problem": "There are only two points, the beginning and the end of the act.",
+   "fix": "between the two points",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כל הבועל דעתו על גמר ביאה"
+   },
+   "problem": "The page states no halachic ruling in these words; the write-up derives it itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, citing a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רבא תא שמע"
+   },
+   "problem": "This teaching is brought by Rava, not Abaye.",
+   "fix": "Rava, citing a teaching"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "One is exempt over her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "וחייבין עליה משום אשת איש"
+   },
+   "problem": "The Hebrew says one is liable, not exempt.",
+   "fix": "One is liable over her under the law of a married woman."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped, P7",
+   "quote": "he does consider her to be like a virgin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלענין קטלא לא חשיב לה כבתולה"
+   },
+   "problem": "Rashi says he does not consider her like a virgin for the death penalty; the English drops the not.",
+   "fix": "even though with regard to the death penalty he does not consider her to be like a virgin"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "like other betrothals? \"And he does not inherit from her\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בעולה משעת העראה שלא לשם"
+   },
+   "problem": "The English shown is that of a different line (it belongs to line 15); it does not translate this Hebrew.",
+   "fix": "a non-virgin from the time of the initial stage, which was not for the sake of"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "a non-virgin from the time of the initial stage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "כשאר אירוסין: ואינו יורשה"
+   },
+   "problem": "The English shown is that of line 10; this line says 'like other betrothals. And he does not inherit from her'.",
+   "fix": "like other betrothals? \"And he does not inherit from her\", etc. -"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "does not become pure for her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ולא מיטמא לה"
+   },
+   "problem": "The Hebrew says he does not become impure for her.",
+   "fix": "does not become impure for her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 441,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse and tractate citations were checked from memory only, not against outside texts."
+ ]
+}

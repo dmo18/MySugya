@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "85b",
- "candidateFingerprint": "66a3bd5ad8aea44f62b91de242ced267406c8b3b09197814aeb9e737834f9c6b",
+ "candidateFingerprint": "a537f850060a8080cefc1aff502051b3fbe50ce42d2e6b07a7b5adbae921c279",
  "layerFingerprints": {
   "writeup": "6b8b5a2c5d1f2db2e3e0b825ec10a0a059f4cb791243eb9e6bfc7343086ec0d5",
   "rashiEn": "f3ee15a41310a26af7607bc51d44540c0382a97a8ad33e691aed8e0dbee76dd1",
   "rashiLink": "eb62717f53d0203f8e300e11993bee6685a97ebd6f8ce389d90e432b48a390d5",
-  "segmentEn": "bdb056651232bfa868a70c2e32c94ea9ada8852fe53def521a8e3460425b1ec3",
+  "segmentEn": "4860b113cfd4a39dc8825ca0ccb6f41f62d8e54732411417126177260f26869a",
   "layout": "e0813df1d204de26f016c672c874ed2cd6236621d4ab0cc7f4608423ebeafe98",
   "rashiHe": "e36ac50f755d48d1da8836203e3eb32b5f27d5cf3836697ced6945fd120a4903"
  },
@@ -130,24 +130,103 @@
     "handback": "c37cb8a171e2a53f17aa6a239dfa98dcc470a0b5a9bd8187f4fc15328e074a77"
    },
    "ledgerEntries": 254,
-   "ledgerClaims": 472,
+   "ledgerClaims": 472
+  },
+  {
+   "reviewId": "mc1-85b-c3",
+   "contextId": "a350286adb3a69769",
+   "role": "confirmation",
+   "candidateFingerprint": "a537f850060a8080cefc1aff502051b3fbe50ce42d2e6b07a7b5adbae921c279",
+   "reviewerModel": "opus",
+   "agentId": "a350286adb3a69769",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "326907769ce1c5d5a5b585c9c6357f6f78ceab3174a7895bafe077814cd49d3b",
+    "handback": "8f3a1dc8984c5147ecbe497d47a198272b45547ec3670d6d9f059d71b2d34886",
+    "key": "5eca5542b3c81754ff5c145ffecaab2d172a8a33753e1799d9bd134199fd0e1a"
+   }
+  },
+  {
+   "reviewId": "mc1-85b-c4",
+   "contextId": "a8f78b38e8fe00f42",
+   "role": "confirmation",
+   "candidateFingerprint": "a537f850060a8080cefc1aff502051b3fbe50ce42d2e6b07a7b5adbae921c279",
+   "reviewerModel": "sonnet",
+   "agentId": "a8f78b38e8fe00f42",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F10"
+    ]
+   },
+   "evidence": {
+    "findings": "934eb446ef01b7128597f413e94666cae8c1d917420e4499887c0b62267b5a71",
+    "handback": "3170556d4776fd79b06093e7ff7c5fe62f281531ab91dfd97997d3a5e18b78ee",
+    "key": "cfb5c8b6513deaa4dc4e82b7416ae4839567105f2bbcdf30e156eb168da3fedb"
+   }
+  },
+  {
+   "reviewId": "mc1-85b-l2",
+   "contextId": "ab22819c27ff9b0f2",
+   "role": "ledger",
+   "candidateFingerprint": "a537f850060a8080cefc1aff502051b3fbe50ce42d2e6b07a7b5adbae921c279",
+   "reviewerModel": "opus",
+   "agentId": "ab22819c27ff9b0f2",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "fda3e4a9f61680a7e9bc90322bbb7429971c6a3eb1be04d3e1500f8bb4b69ac2",
+    "handback": "37e73fa734deabb6dc2df2b5f9ae5c000d7e5028a6c0fff716c6d9fc2c13888b"
+   },
+   "ledgerEntries": 254,
+   "ledgerClaims": 435,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "efa7dbae91e7930c0a788390e3bc59908e6c35c1fc64fb8921883a0729835dcc",
- "independentRulingsSha256": "a0c3db8bb414f9541f6db83fce9173afee558cb70fb8d477b0ab5e235aa225ce",
+ "adjudicationSha256": "22f870329d2968e5cebeaca3b5bbf0b7484ab991fe1e947c8674721e049cbd0a",
+ "independentRulingsSha256": "24af9c9a2c566b9d57105baccff52a6715eff84ecc45f4b532ee4986ebe1a4e1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 5
  },
  "ownerFlaggedFindings": [
   "mc1-85b-c1 F15",
-  "mc1-85b-c2 F17"
+  "mc1-85b-c2 F17",
+  "mc1-85b-c3 F14",
+  "mc1-85b-c4 F10"
  ],
  "ownerLayerFlags": [
   "mc1-85b-c1 F15: segments[yoma-085b-l36].en: The unbolded gloss adds denying God as a separate, fourth exception. The baraita lists three, and Rashi (54 to 55) explains throwing off the yoke itself as denying the Holy One. The topic's own misconception 2 calls this reading a mistake, so the screen contradicts itself. Outside-source research ruled this line minor; left as is.",
-  "mc1-85b-c2 F17: segments[yoma-085b-l36].en: The shown English lists denying God as a separate exception; the Hebrew lists three, and Rashi explains denying the Holy One as the meaning of throwing off the yoke. Outside-source research ruled this line minor; left as is."
+  "mc1-85b-c2 F17: segments[yoma-085b-l36].en: The shown English lists denying God as a separate exception; the Hebrew lists three, and Rashi explains denying the Holy One as the meaning of throwing off the yoke. Outside-source research ruled this line minor; left as is.",
+  "mc1-85b-c3 F14 segments[yoma-085b-l36].en: The gloss lists denying God as a further exception beside throwing off the yoke. The Hebrew has no such item, and Rashi 54 to 55 (חוץ מפורק עול. כופר בהקב\"ה) gives it as the meaning of throwing off the yoke. Our own write-up lists the same reading as a misconception. Independent ruling S2: Hebrew lists 'חוץ (מפורק עול), ומגלה פנים בתורה, ומיפר ברית בשר' with no separate denial item; Sefaria's English adds '; and denying the Holy One' as a further exception, while Rashi 54 gives 'כופר בהקב\"ה' as the meaning of throwing off the yoke.",
+  "mc1-85b-c4 F10 segments[yoma-085b-l36].en: The English adds denial of God as a separate fourth exception; the Hebrew has three, and Rashi explains throwing off the yoke as denying the Holy One. Independent ruling S2: Hebrew has three items, 'חוּץ (מִפּוֹרֵק עוֹל), וּמְגַלֶּה פָּנִים בַּתּוֹרָה, וּמֵיפֵר בְּרִית בָּשָׂר'; the Sefaria English adds denial of God as a separate one, though Rashi 'כופר בהקב\"ה' explains throwing off the yoke."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -159,10 +238,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 81a to 88a (222 lines, 36 placements; docs/reports/rashi-step6-batch-measured-81a-88a-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 81a to 88a was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-81a-88a-2026-12-22.md).",
-  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

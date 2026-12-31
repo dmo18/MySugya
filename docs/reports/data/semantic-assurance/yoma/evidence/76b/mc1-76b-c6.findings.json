@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-76b-c6",
+ "daf": "76b",
+ "pageReading": "Line 1: (liable) ends the baraita of 76a; rather, shekhar is derived from nazir, so wine. Lines 2-10: is tirosh wine? A baraita on vows (forbidden sweets, permitted wine); verses 'tirosh makes maidens speak' and 'vats overflow' answered as what comes from tirosh; after 'harlotry, wine and tirosh', according to all tirosh is wine and vows follow common speech. Lines 10-17: why yayin and tirosh; Rav Kahana (tirash/tirosh) and Rava (yesamach/yishamach). Lines 17-27: bathing and anointing as affliction from Daniel 10:3 and 10:12; Rav Yehuda b. Rav Shmuel on pleasant bread. Lines 27-36: Rav Zutra b. Rabbi Toviya brings Psalms 109:18 for bathing; objection from the Mishnah using it for anointing as drinking; Rav Ashi derives from the Daniel verse. Lines 36-41: 'I have come because of your words', verses of Ezekiel 8, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi son of Rabbi Toviya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "זוטרא ברבי טוביה"
+   },
+   "problem": "The one who cites 'like water within him and like oil' for bathing is Rav Zutra son of Rabbi Toviya, not Rav Ashi.",
+   "fix": "Rav Zutra son of Rabbi Toviya"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רב אשי רחיצה מגופיה"
+   },
+   "problem": "The one who derives bathing from the Daniel verse itself is Rav Ashi, not Rav Zutra. The page summary and glossary say Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רחיצה מגופיה דקרא"
+   },
+   "problem": "The topic is an analytical search for a source and states no halachic ruling; the field adds a claim about the halacha that the page does not make.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ובנדרים הלך אחר לשון"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why the three names?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואמאי קרי ליה תירוש"
+   },
+   "problem": "The Gemara asks about two names only, yayin and tirosh.",
+   "fix": "Why the two names?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "irst three are answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והא כתיב זנות ויין ותירוש"
+   },
+   "problem": "Only the first two verses are answered with 'what comes from tirosh'; the third leads to 'rather'.",
+   "fix": "the first two are answered"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three outcomes does Rav Kahana find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זכה נעשה ראש לא זכה נעשה רש"
+   },
+   "problem": "Rav Kahana states two outcomes, head or poor.",
+   "fix": "What two outcomes does Rav Kahana find"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah means something that comes from tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דבר הבא מן התירוש"
+   },
+   "problem": "The two quotations explained are verses (Zechariah, Proverbs), not a Mishnah.",
+   "fix": "the verse speaks of something that comes from tirosh"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "good wine, which intoxicates a person to reveal the secrets of his heart",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וביין אין שכרות"
+   },
+   "problem": "The English belongs to another line (Rashi 4); this line explains 'liable' and 'here too wine'.",
+   "fix": "'Liable' - because of 'strong drink you shall not drink' (Leviticus 10). 'Here too, wine' - and with wine there is no intoxication"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "'Liable' - because of 'strong drink you shall not drink'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "טוב שהוא משכר את האדם"
+   },
+   "problem": "The English belongs to Rashi 1; this line describes good wine that makes a person reveal his secrets.",
+   "fix": "good wine, which intoxicates a person to reveal the secrets of his heart, sealed like a maiden."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "'But forbidden with wine'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ומותר ביין"
+   },
+   "problem": "The Hebrew says permitted with wine, not forbidden.",
+   "fix": "'But permitted with wine'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and there grapes are placed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ושם אין הענבים"
+   },
+   "problem": "The Hebrew says grapes are not placed there.",
+   "fix": "and there grapes are not placed,"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "(חייב) אלא"
+   },
+   "problem": "'Liable' ends the baraita quoted on 76a, and the topic's background item says so, but the step is labelled Gemara.",
+   "fix": "Baraita (continued from 76a)",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "Perhaps wine is called <i>tirosh</i> only by extension",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-076b-l02",
+    "quote": "דָּבָר הַבָּא מִן הַתִּירוֹשׁ"
+   },
+   "problem": "The added gloss says wine may be called tirosh by extension; Rashi 12-13 says wine is never called tirosh, only the grapes.",
+   "fix": "Drop the sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 426,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan; verse citations checked from memory, not looked up outside the packet."
+ ]
+}

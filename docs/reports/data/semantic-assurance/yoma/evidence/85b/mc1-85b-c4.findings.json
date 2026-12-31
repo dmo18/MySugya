@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-85b-c4",
+ "daf": "85b",
+ "pageReading": "Lines 1-7: close of the statement begun on 85a (to save a life, even from on the altar), R. Akiva's a fortiori from the Temple service, R. Elazar from circumcision. 7-14: R. Yosei son of R. Yehuda ('but'), R. Yonatan ben Yosef ('it is sacred to you'), R. Shimon ben Menasya (one Shabbat for many). 14-15: Rav Yehuda in Shmuel's name, 'and live by them'. 15-23: Rava, all but Shmuel's are refutable, since they show only certain danger; Ravina or R. Nachman bar Yitzchak, the sharp peppercorn. 23-33: Mishnah, what atones; R. Elazar ben Azarya's exposition and R. Akiva's mikveh. 33-36: Gemara, why not the suspended guilt-offering, two answers. 36-41: with repentance, is it not Rabbi; even Rabbi. 41-44: positive and negative commandment, Rav Yehuda: negative linked to positive; contradiction raised, cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rava",
+   "problem": "The reading of 'it is sacred to you' is R. Yonatan ben Yosef's baraita statement, not the Gemara citing Rava.",
+   "fix": "R. Yonatan ben Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבי יונתן בן יוסף אומר כי קודש היא לכם"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva expounds this from a verse. R. Elazar ben Azarya: happy are you, Israel",
+   "problem": "The two speakers are swapped: R. Elazar ben Azarya expounds 'from all your sins before the Lord', and R. Akiva says 'happy are you, Israel' with the mikveh comparison.",
+   "fix": "R. Elazar ben Azarya expounds the verse; R. Akiva says 'Happy are you, Israel' and gives the mikveh comparison (swap the speaker in every listed field).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "דרש ר' אלעזר בן עזריה מכל חטאתיכם לפני"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "the baraita can be said even according to Rabbi",
+   "problem": "What is reconciled with Rabbi is the Mishnah, not the baraita, which is Rabbi's own statement.",
+   "fix": "The suggestion is turned aside: the Mishnah can be said even according to Rabbi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "אפילו תימא רבי תשובה בעיא יוה\"כ"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered in doubt",
+   "quote": "by separating three dependencies",
+   "problem": "The answer states two dependencies only (repentance needs Yom Kippur; Yom Kippur does not need repentance), not three.",
+   "fix": "by separating two dependencies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "תשובה בעיא יוה\"כ יוה\"כ לא בעיא תשובה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In the Mishnah a sin-offering and a definite guilt-offering atone, death and Yom Kippur atone with repentance",
+   "problem": "A closing sentence about offerings, death and Yom Kippur rests on Mishnah lines 23 to 25, outside this topic (41 to 44), and follows the cut-off note as if it belonged to the discussion.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "חטאת ואשם ודאי מכפרין מיתה ויוה\"כ מכפרין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Yehuda.",
+   "problem": "No line of the page states a ruling; Rav Yehuda's reading is at once challenged and the topic is unresolved on this amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ועל לא תעשה גמור לא ורמינהו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "I will kill him; and this is not a mere doubt of danger to life, but",
+   "problem": "The English of entries 8 and 13 is swapped: entry 8 reads 'many: a person does not hold himself back', entry 13 reads 'I will kill him, and this is not a doubt of life but'.",
+   "fix": "rashi[8]: 'many. 'a person does not hold himself back' -'; rashi[13]: 'I will kill him; and this is not a mere doubt of danger to life, but'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אין אדם מעמיד את עצמו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (dropped negation)",
+   "quote": "he would have brought the offering",
+   "problem": "The Hebrew says he would not have brought an offering; the English says the opposite.",
+   "fix": "he would not have brought the offering. 'Gemara: but'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "לא היה מביא קרבן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'they are obligated' - since Yom Kippur",
+   "problem": "The lemma is פטורין, 'they are exempt', the opposite of 'obligated'.",
+   "fix": "(26b). 'they are exempt' - since Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "פטורין. דיום הכפורים מכפר עליהן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-085b-l36].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "and denying the Holy One, Blessed be He",
+   "problem": "The English adds denial of God as a separate fourth exception; the Hebrew has three, and Rashi explains throwing off the yoke as denying the Holy One.",
+   "fix": "Present it as a gloss: rejecting the yoke, i.e., denying the Holy One.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-085b-l36",
+    "quote": "חוּץ (מִפּוֹרֵק עוֹל), וּמְגַלֶּה פָּנִים בַּתּוֹרָה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise in another field",
+   "quote": "It is doubtful whether there is substance in this one's words or not",
+   "problem": "'This one' is not identified in the step; he is the priest at the altar who would testify, named only in a later step.",
+   "fix": "Name him: the priest at the altar who says he can argue in a condemned person's favor.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-085b-l28].layout"
+   ],
+   "severity": "S3",
+   "rule": "P17",
+   "quote": "דָּרַשׁ רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה",
+   "problem": "The stored kind of this segment is gemara, but it stands before the Gemara heading and is Mishnah.",
+   "fix": "kind: mishnah"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 621,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Cross references to Sanhedrin 43a and Kritot 25b, 26b were not looked up; no outside sources were used."
+ ]
+}

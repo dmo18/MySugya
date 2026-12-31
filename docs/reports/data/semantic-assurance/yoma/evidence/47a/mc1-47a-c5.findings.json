@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-47a-c5",
+ "daf": "47a",
+ "pageReading": "Lines 1-4 Mishnah: spoon and pan brought, he scoops into the spoon, pan in right hand, spoon in left. Lines 5-12 Gemara: a pan was already taught; there coals, here incense (baraita). Lines 12-22: why a spoon; two bringings and the teeth option are rejected, so as with the princes. Lines 22-26: native and stranger objection; large and small, and when the two are equal, hot and cold. Lines 27-42: Yishmael ben Kimchit, four kav, mother's zered (Rabba bar Yonatan: arsan; R. Abbahu: semen), Yeshevav and Yosef serve in his place, Kimchit's seven sons and the Sages' reply. Lines 43-48: may a measure be made for the incense scoop; proofs from the Mishnah deflected, unresolved. Lines 48-50: baraita on how the kometz is taken; line 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "into five each. And this is what he means: all the women",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "והדר נעייל קטורת בחפניו"
+   },
+   "problem": "The English belongs to another line (entry 22); this line says he then brings in the incense in his hands, and one bringing, said the Merciful One, about the coals.",
+   "fix": "and then bring in the incense in his handfuls. 'One bringing' said the Merciful One - regarding the coals"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and then bring in the incense in his handfuls.",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "לחמש חמש והכי קאמר כל הנשים"
+   },
+   "problem": "The English belongs to entry 3; this line is about grain broken into five and begins the explanation of 'all the women'.",
+   "fix": "into five each. And this is what he means: all the women"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this nor that can be resolved from it, since we push [you] off",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "המחתה גחלי אש מעל המזבח ומלא"
+   },
+   "problem": "The English belongs to entry 57; this line quotes the verse about the pan of coals from the altar.",
+   "fix": "the coal pan of coals of fire from the altar, and a fill"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of the coal pan of coals of fire from the altar, and a fill",
+   "hebrew": {
+    "src": "r",
+    "lines": 57,
+    "quote": "הא ולא הא תפשוט מינה דדחינן"
+   },
+   "problem": "The English belongs to entry 5; this line says neither this nor that can be resolved from it.",
+   "fix": "this nor that can be resolved from it, since we push [you] off"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "'But here it is written with his handfuls'",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "אבל הכא לא כתיב בחפניו"
+   },
+   "problem": "The Hebrew says it is NOT written 'with his handfuls'.",
+   "fix": "'But here it is not written with his handfuls'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "R. Abbahu bar Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וכדרבה בר יונתן דאמר"
+   },
+   "problem": "The statement that arsan is good for the sick is brought through Rabba bar Yonatan, not 'R. Abbahu bar Yonatan'.",
+   "fix": "Rabba bar Yonatan, who said in the name of R. Yechiel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "in line with Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "וכדרבי אבהו דרבי אבהו רמי"
+   },
+   "problem": "The semen explanation and the contradiction between the two verses are R. Abbahu's, not Rabba's (also in the step label 'Rabba: two verses about David').",
+   "fix": "in line with R. Abbahu, who set the two verses against each other"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with R. Yechiel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רבי יחיאל ערסן יפה"
+   },
+   "problem": "No line of the topic rules like R. Yechiel; his remark that arsan is good for the sick is only cited, and the topic is narrative.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ולא שתי הבאות"
+   },
+   "problem": "The Gemara rejects bringing in twice; the correction says it accepts the misconception.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are equal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ואפילו בזמן ששניהן שוין"
+   },
+   "problem": "The Gemara speaks of the two (pan and spoon) being equal; there are no three things. Also 'the three loads were equal' and 'the three are equal' in the quiz question.",
+   "fix": "even when the two are equal"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "from the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "וכך היתה מדתה"
+   },
+   "problem": "The words whose readings block both points are the Mishnah's 'and such was its measure' (Rashi's 'from it'), not the baraita's.",
+   "fix": "from the Mishnah's words"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The word machta covers two pans on this page",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מחתה דגחלים והכא מחתה דקטורת"
+   },
+   "problem": "A sentence about the two pans (lines 5 to 10) sits in the topic about measuring the incense scoop and has nothing to do with its lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "source link omits the line with the quoted words",
+   "quote": "we do as we find with the princes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כדאשכחן בנשיאים"
+   },
+   "problem": "The step cites lines 20 and 21, but 'as we find with the princes' stands on line 22.",
+   "fix": "Add vilnaLine 22."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse references and the Berachot 37a citation were checked from memory only, not against the text."
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-89a-c3",
+ "daf": "89a",
+ "pageReading": "Lines 1-6: end of the teaching Rav Idi bar Avin began on 88b. She is still under her husband, the witnesses are conspiring, and they pay only the financial advantage of the ketubah, the price a buyer gives when she may be widowed or divorced but if she dies the husband inherits. 6-8: Rav Idi's inference: without the ordinance of Usha she could sell it entirely. 8-9: Abaye rejects: usufruct property is not guaranteed property. 9-14: Abaye: the financial advantage is the wife's, or the witnesses could say they cost her nothing. 14-15: Rav Shalman: there is gain for the household. 15-18: Rava: halacha, it is the wife's and the husband does not use the profits, since profit of profit was not instituted. 18-23: Rav Pappa and Rav Huna son of Rav Yehoshua bring the mishna of slave and wife as evidence for Usha. 23-26: rejected, she has no such property. 26-27: let her sell the ketubah for its financial advantage. 27-29: it is Rabbi Meir, who forbids being without a ketubah. 29-32: his reason does not apply, the buyers would collect. 32-33: it is words, not pledged; but words sold for dinars. 34-35: Shmuel: a sold debt can be forgiven, even by an heir. 35-36: let her sell and forgive. 36-37: she will certainly forgive, and we do not directly cause the buyer a loss. 37-38: suggestion to sell to the injured person, cut off; line 38 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והרי היא תחתיו ומשמשתו"
+   },
+   "problem": "Line 1 continues the teaching that Rav Idi bar Avin began quoting on 88b. Abaye speaks only from line 8, where he rejects this evidence.",
+   "fix": "Rav Idi bar Avin (continued from 88b), quoting a teaching"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye separates three kinds of property.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אם אמרו בנכסי מלוג יאמרו בנכסי צאן ברזל"
+   },
+   "problem": "Abaye contrasts two kinds of property only: usufruct and guaranteed.",
+   "fix": "Abaye separates two kinds of property."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "Rav Idi bar Avin's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר אביי אם אמרו בנכסי מלוג"
+   },
+   "problem": "No line of this topic rules like Rav Idi bar Avin. The topic ends with Abaye rejecting his evidence, as the resolution field says.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "A wife who sold her marriage contract would certainly forgive it to her husband, so telling her to sell it would mean directly causing the buyer a loss.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "כל לגבי בעל ודאי מחלה ליה"
+   },
+   "problem": "This is the Gemara's argument on lines 36 to 37 in the next topic. Nothing on lines 9 to 18 speaks of forgiving the debt or of the buyer's loss.",
+   "fix": "Delete the sentence and end after \"but not the profit of the profit.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Yehoshua son of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ורב הונא בריה דרב יהושע"
+   },
+   "problem": "The name is reversed: the Hebrew has Rav Huna son of Rav Yehoshua, as the page summary also says.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a man is permitted to keep his wife even one hour without a marriage contract",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אסור לו לאדם שישהא את אשתו"
+   },
+   "problem": "Rabbi Meir says it is forbidden, not permitted. The step's own source note says forbidden.",
+   "fix": "a man is forbidden to keep his wife even one hour without a marriage contract"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: to the injured person.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ומילי לא משתעבדי. לניזק"
+   },
+   "problem": "The words \"to the injured person\" are Rashi's explanation. The Gemara says only that words are not pledged.",
+   "fix": "Rashi explains: to the injured person."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "they said about usufruct property\" - that she can sell it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כתובתה לעולם שמא תמות ויירשנה בעלה"
+   },
+   "problem": "The English translates a different Rashi line (entry 15). This line says she may never collect, may die and be inherited by her husband, so the witnesses were not making her lose.",
+   "fix": "her marriage contract payment ever: perhaps she will die and her husband will inherit her, and it turns out that they were not making"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "her marriage contract payment ever: perhaps she will die and her husband will inherit her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אמרו בנכסי מלוג. שתוכל למוכרן"
+   },
+   "problem": "The English translates a different Rashi line (entry 4). This line opens the comment on usufruct property and says that she can sell it.",
+   "fix": "they said about usufruct property\" - that she can sell it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English says the opposite, P7",
+   "quote": "the husband does take it back from the buyers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואין הבעל מוציא מיד הלקוחות"
+   },
+   "problem": "The Hebrew is negative: the husband does not take it back from the buyers.",
+   "fix": "and the husband does not take it back from the buyers, since"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English says the opposite, P7",
+   "quote": "the groom rejects responsibility for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ומקבל עליו חתן אחריות"
+   },
+   "problem": "The groom accepts responsibility. That is why a fall in value is his loss in the next line.",
+   "fix": "and the groom accepts responsibility for it,"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-089a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 muddled gloss",
+   "quote": "This offsets the wife’s potential loss.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-089a-l09",
+    "quote": "מִשּׁוּם דְּאִיכָּא רְוַוח"
+   },
+   "problem": "The gain to the household is what the wife loses when she cannot sell, by Rashi 31 to 33. The gloss says the gain offsets her loss, which blurs Rav Shalman's answer, though the start of the same passage states it correctly.",
+   "fix": "Delete the sentence, or: The witnesses would have deprived her of this benefit.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 426,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match the printed Vilna page.",
+  "The mishna, Yevamot 66a and other sources cited, beyond what the packet shows."
+ ]
+}

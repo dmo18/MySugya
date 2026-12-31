@@ -1,0 +1,541 @@
+{
+ "reviewId": "mc1-67a-c3",
+ "daf": "67a",
+ "pageReading": "Lines 1-2: end of the objection from 66b (were it not for the enactment, the beam would be returned as is); Rav Yosef answers that a beam keeps its name. Lines 2-3: baraita on Ezekiel's 'ubbim' supports him. Lines 3-4: Rabbi Zeira gives another answer, a change of name that can revert is no change. Lines 5-11: Gemara objects from the duct: hollowed then attached invalidates a mikveh, attached then hollowed does not. Lines 11-13: drawn water is rabbinic; the first duct was a vessel while detached, the second was not. Lines 14-15: objection from a baraita on the consecration, terumah and tithes of a thief, robber and one who forces (Rashi: he acquires through ye'ush). Lines 15-18: answer, there is a change of name. Lines 18-20: Rav Chisda in the name of Rabbi Yonatan: a change acquires, from 'that he robbed'. Lines 20-22: Gemara: needed to exclude the fifth on the father's robbery; answer, learn two things. Lines 22-25: other version, a change does not acquire; Gemara objects from 'that he robbed' and answers it is for the fifth. Lines 25-27: Ulla: ye'ush does not acquire, from the robbed beside the lame; the comparison is cut off, with only the catchword at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מריש שמו עליו"
+   },
+   "problem": "The answer that a beam keeps its name is Rav Yosef's. The page summary and this step's own source note say Rav Yosef.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי החוזר לברייתו"
+   },
+   "problem": "The rule about a change that can go back is Rabbi Zeira's.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker supported",
+   "quote": "Baraita, cited to support Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רב יוסף מריש שמו עליו דתניא"
+   },
+   "problem": "The baraita is brought by Rav Yosef's statement and supports him.",
+   "fix": "Baraita, cited to support Rav Yosef"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira answers that a beam still carries its name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מריש שמו עליו"
+   },
+   "problem": "The two amoraim are exchanged: Rav Yosef says the beam keeps its name, and Rabbi Zeira gives the different answer about a change that can go back.",
+   "fix": "Rav Yosef answers that a beam still carries its name ... Rabbi Zeira answers differently"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira says that the beam still has its name. Rav Yosef says that a change of name that can go back is not a change.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי החוזר לברייתו"
+   },
+   "problem": "The two names are exchanged.",
+   "fix": "Rav Yosef says that the beam still has its name. Rabbi Zeira says that a change of name that can go back is not a change."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef says that a change that can go back to its original state",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי החוזר לברייתו"
+   },
+   "problem": "This is Rabbi Zeira's statement.",
+   "fix": "Rabbi Zeira says that a change that can go back to its original state, where the change is one of name, is not a change."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "For Rabbi Zeira the beam still has its name. Rashi explains Rav Yosef's reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ר' זירא אמר. מריש היינו טעמא"
+   },
+   "problem": "The names are exchanged. Rashi's explanation that the beam goes back when the building is taken down is on Rabbi Zeira's words.",
+   "fix": "For Rav Yosef the beam still has its name. Rashi explains Rabbi Zeira's reason"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira says that the beam still has its name. Rav Yosef says that a change of name is not a change",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מריש שמו עליו"
+   },
+   "problem": "The quiz answer gives each amora the other's opinion.",
+   "fix": "Rav Yosef says that the beam still has its name. Rabbi Zeira says that a change of name is not a change when it can go back to its original state."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; contradicts the 66b context lines",
+   "quote": "Rabbi Zeira answered a difficulty by saying that a change of name is like a change made by an action",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רב יוסף"
+   },
+   "problem": "On 66b lines 28 to 30 it is Rav Yosef who answers: עד דיתיב רב יוסף ברישא ופרקה שינוי השם כשינוי מעשה דמי. Rabbi Zeira is not named in those lines.",
+   "fix": "Rav Yosef answered a difficulty by saying that a change of name is like a change made by an action"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it is valid because of drawn water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פסלו משום מים שאובין"
+   },
+   "problem": "Rashi says the duct makes the mikveh invalid because of drawn water; the sentence also contradicts the baraita in the same step.",
+   "fix": "and it invalidates it because of drawn water"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "in the cases of the Mishnah there is a change of name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מיתיבי הגנב והגזלן והאנס"
+   },
+   "problem": "No Mishnah is cited here. The source is a baraita brought with מיתיבי, as the rest of this topic says.",
+   "fix": "in the cases of the baraita there is a change of name"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "In the first version, \"that he robbed\" teaches two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אשר גזל למה לי למכתב ש\"מ תרתי"
+   },
+   "problem": "This sentence belongs to the next topic (lines 18 to 25). This topic, lines 14 to 18, has no versions and no verse.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so the verse teaches three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למכתב ש\"מ תרתי"
+   },
+   "problem": "The Gemara says two things (תרתי): a change acquires, and no fifth is added for what the father robbed.",
+   "fix": "so the verse teaches two things"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "teaches three things: that a change acquires",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למכתב ש\"מ תרתי"
+   },
+   "problem": "The Gemara says two things (תרתי): a change acquires, and no fifth is added for what the father robbed.",
+   "fix": "teaches two things: that a change acquires"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The verse teaches three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למכתב ש\"מ תרתי"
+   },
+   "problem": "The Gemara says two things (תרתי): a change acquires, and no fifth is added for what the father robbed.",
+   "fix": "The verse teaches two things"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learn three things from it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למכתב ש\"מ תרתי"
+   },
+   "problem": "The Gemara says two things (תרתי): a change acquires, and no fifth is added for what the father robbed.",
+   "fix": "Learn two things from it"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions use the same verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא"
+   },
+   "problem": "There are only two versions: the first statement and one איכא דאמרי.",
+   "fix": "The two versions use the same verse"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara brings three opposite versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא"
+   },
+   "problem": "There are only two versions: the first statement and one איכא דאמרי.",
+   "fix": "The Gemara brings two opposite versions"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are used for three different subjects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למכתב ש\"מ תרתי"
+   },
+   "problem": "Two subjects, as the sentence itself then lists: a change in the item and the added fifth.",
+   "fix": "are used for two different subjects"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda, in the name of Rabbi Yonatan, in another version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "והא כתיב אשר גזל"
+   },
+   "problem": "This is the Gemara's objection against the derivation of Rav Chisda in the name of Rabbi Yonatan, not his own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא א\"ר יונתן מניין לשנויי שאינו קונה"
+   },
+   "problem": "The page states no ruling. Rav Chisda's statement is brought in two opposite versions, and the resolution says it is not decided here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Their consecration is consecration\" - and it is forbidden to benefit from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "יסתר הוי כשורא כדמעיקרא אבל"
+   },
+   "problem": "The English belongs to Rashi line 17. This line says that if it is taken down it is a beam as at first.",
+   "fix": "one takes [the building] down, it is a beam as it was at first. But"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one takes [the building] down, it is a beam as it was at first. But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הקדישן הקדש. ואסור ליהנות"
+   },
+   "problem": "The English belongs to Rashi line 7. This line ends the comment on one who forces and explains their consecration.",
+   "fix": "money. \"Their consecration is consecration\" - and it is forbidden to benefit from it."
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negative dropped",
+   "quote": "it is a vessel; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לאו כלי הוא אלא"
+   },
+   "problem": "Rashi says it is not a vessel but solid ground. The English drops the negative.",
+   "fix": "it is not a vessel; rather,"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "is permitted to non-priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אסור לזרים"
+   },
+   "problem": "Rashi says that the terumah is forbidden to non-priests, which is why it shows the thief acquired the item.",
+   "fix": "is forbidden to non-priests"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "Order of names after the exchange of speakers",
+   "quote": "two answers, Rabbi Zeira's and Rav Yosef's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אמר רב יוסף"
+   },
+   "problem": "Not false, but the page's order is Rav Yosef first and then Rabbi Zeira; correct it with the exchanged names in the rest of the topic.",
+   "fix": "two answers, Rav Yosef's and Rabbi Zeira's"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "P1",
+   "quote": "The robbed beside the lame: no remedy at all.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מה פסח דלית ליה תקנתא כלל"
+   },
+   "problem": "On this amud only the lame animal is said to have no remedy. The anchor can be read as saying it of the robbed animal too, which is only on the next amud.",
+   "fix": "The robbed beside the lame, and the lame has no remedy at all.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 228,
+  "rashiLinesChecked": 24,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether passages called baraita stand in a Mishnah, and Rashi's references to Bava Batra 6a and 104b: not shown in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

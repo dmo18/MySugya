@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "16a",
- "candidateFingerprint": "dbce03e122c0b8e2c8135135aff05a2fe6801d202633ffb997423ba772c72743",
+ "candidateFingerprint": "ce8bf8fc28689b0253fced144bf9289dce60d47d51112c19a4b9247b4c1553a6",
  "layerFingerprints": {
   "writeup": "bf7ff1fbce072471b4546f931df22c061abdc381dac9618a721c13e3331d394c",
   "rashiEn": "a5feb2f11779763aef86a650ea4dd9716c3c32a2619c2b26e28087e75af00fff",
   "rashiLink": "6ac91611b5365e722c6dc2769afb33897363e02463eca8bf4363c4e0a13f4121",
-  "segmentEn": "cb5b78733c969e28c2c26f084e4a5aeb851fc1e7a4dafc07c781574232e0f8b9",
+  "segmentEn": "1dc9a58eb37aca938aa4c74cb3ad49ad045e0d53cc58755f9235c634c3f89be0",
   "layout": "7aaf8442190d11e2375c0c7d3f7cc49b3ae6f6db8766b5d1981fdde936691b6a",
   "rashiHe": "eec37fec29074eff7c5c5d4f1000bff5892ead386c03ffdfb780a8ba3a02f95e"
  },
@@ -197,16 +197,83 @@
     "handback": "b74fe949fad33dc5ace9fa68b440685eba0ffa8cac81171f10c1484beb88a24c"
    },
    "ledgerEntries": 372,
-   "ledgerClaims": 470,
+   "ledgerClaims": 470
+  },
+  {
+   "reviewId": "mc1-16a-c5",
+   "contextId": "ab8ebf974798c2624",
+   "role": "confirmation",
+   "candidateFingerprint": "ce8bf8fc28689b0253fced144bf9289dce60d47d51112c19a4b9247b4c1553a6",
+   "reviewerModel": "opus",
+   "agentId": "ab8ebf974798c2624",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "b49bbe54653862fb2cb86e213f8b7cf0bfea5733547f5c4196e4fdbe69b435f0",
+    "handback": "15e8dc2e01db8d1be13df26dad5bca2efd35be434ca9d5c2f94c4ebf791cf386",
+    "key": "b64d797d730c9c8fd473117174635a873a33dccd64579ff1ebdb6791d41e290f"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c6",
+   "contextId": "ae4c8e6608da756cd",
+   "role": "confirmation",
+   "candidateFingerprint": "ce8bf8fc28689b0253fced144bf9289dce60d47d51112c19a4b9247b4c1553a6",
+   "reviewerModel": "sonnet",
+   "agentId": "ae4c8e6608da756cd",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "ad70b50f91e01b07f0a136acdec78062d4d74481160e54f26de49ff703fb2b0c",
+    "handback": "c753f6bfaf438a6180ab50d9239266614732bd2dc526372c6ecb30313e2a3082",
+    "key": "9ce3ff6dc27a1d43b8acad8cfb4e1d629fc7d0988cfe8870a276869b7c8d5466"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-l3",
+   "contextId": "a7e0006eb68cdcc16",
+   "role": "ledger",
+   "candidateFingerprint": "ce8bf8fc28689b0253fced144bf9289dce60d47d51112c19a4b9247b4c1553a6",
+   "reviewerModel": "opus",
+   "agentId": "a7e0006eb68cdcc16",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "17388c98df5f83307c54766c3cf343578b910618559c87b6aa7982df74ed9ba2",
+    "handback": "93dd6c4362d32133493a3a7760292af76f277ffcf3b343407253a6371493669a"
+   },
+   "ledgerEntries": 372,
+   "ledgerClaims": 467,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "4fce355f91fa7641470674a542ac0c1963f7b3a9c162c81f4757a75f5d9d74bb",
- "independentRulingsSha256": "b6d36fca9615845816ef0ea96b8e71efbc0f93d8f48ec37db8e523335013f3cc",
+ "adjudicationSha256": "3212b57010894e2e49b92bac41b55c52c83ed9cc522dc951bf850a48d895e7e9",
+ "independentRulingsSha256": "3ca5f247e5e84e7f5b1079eb10865b68acbf01768a33ec8c5f40791bf87d0e5e",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 3
  },
  "ownerFlaggedFindings": [
   "mc1-16a-d1 F15",
@@ -223,10 +290,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

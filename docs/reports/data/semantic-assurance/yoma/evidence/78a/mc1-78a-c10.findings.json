@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-78a-c10",
+ "daf": "78a",
+ "pageReading": "Lines 1-7: end of the description of the waters from under the threshold, growing to a flowing river at David's house where zavim and others bathe, with Zechariah 13:1. Lines 7-9: Rav Yosef's hint that a niddah sits in water to her neck; halakha not like him. Lines 9-13: on Shabbat may one cross water in a shoe (R. Ami and R. Asi did) or a sandal (Ravina did; Rav Ashi: not at the outset). Lines 14-19: the Exilarch in Hagronya, Rafram asks Ravina why he missed the lecture. Lines 19-25: clay forbidden on Yom Kippur if wet; cooling with fruit, child, silver cup; Rav Pappa and Rav on cups. Lines 25-34: two reports of the soaked cloth and R. Ya'akov's objection from wringing. Lines 35-44: R. Elazar asked whether an elder of the yeshiva needs permission to permit firstborns; Gemara explains; R. Tzadok's report; R. Abba's correction: a priest, halakha like Rashbag. Line 44: further question about a sandal of, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8, P15)",
+   "quote": "R. Pinchas in the name of R. Eliezer ben Yaakov of Tzippori",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "אמר ר' פנחס משום רב הונא צפוראה"
+   },
+   "problem": "The names are swapped. The previous amud has R. Pinchas in the name of Rav Huna of Tzippori, and then cites the Mishnah of R. Eliezer ben Yaakov (מים מפכין), whose words open this amud. There is no R. Eliezer ben Yaakov of Tzippori, and the opening words are not Rav Huna's.",
+   "fix": "Step 1: R. Eliezer ben Yaakov (Mishnah, continued from 77b). Steps 2 and 3: R. Pinchas in the name of Rav Huna of Tzippori (continued from 77b). Background: R. Pinchas, in the name of Rav Huna of Tzippori, describes the spring, and the Gemara compares R. Eliezer ben Yaakov's words."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "is it forbidden to cross in water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מי שרי לעבור במים"
+   },
+   "problem": "Rashi asks whether it is permitted to cross, or whether there is a concern. The text says forbidden, which reverses the two sides.",
+   "fix": "is it permitted to cross in water, or are we concerned ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Rav Yosef's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ולית הילכתא כוותיה"
+   },
+   "problem": "The page says the halakha is not like Rav Yosef, and his statement belongs to the first topic, not this one.",
+   "fix": "Empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The Gemara asks about a sandal apart from a shoe; Rav Ashi says that with a sandal one should not cross at the outset",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רב אשי אמר סנדל לכתחלה לא"
+   },
+   "problem": "The last sentence of this takeaway repeats the previous topic (lines 12 to 19), which is outside this topic's lines 19 to 34.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's reasons credited to the Gemara",
+   "quote": "The Gemara states the clay by its moisture, a pleasure close to washing, and the full cup by water that may spill on one's flesh.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "טינא. שלחלוח הטיט הוי עונג קרוב לרחיצה"
+   },
+   "problem": "The Gemara gives neither reason. Both the pleasure close to washing and the spilling on one's flesh are Rashi's (entries 9 to 12).",
+   "fix": "Rashi explains the clay by its moisture, a pleasure close to washing, and the full cup by water that may spill on one's flesh."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לשון ששמעתי הכי קאמר"
+   },
+   "problem": "Rashi gives two explanations of R. Ya'akov's words (his own, then a version he heard), and the text itself lists only two.",
+   "fix": "Rashi gives two explanations."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "מאי קא מיבעי להו הכי קא מיבעי להו"
+   },
+   "problem": "The explanation of the two sides is the anonymous Gemara. R. Abba speaks only from line 41.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "'above the grandfather of this one' - before the grandfather of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "התינח יום הכפורים לא גרסינן"
+   },
+   "problem": "This English belongs to another line. This line says not to read the Yom Kippur words and asks about crossing water on Shabbat in a shoe.",
+   "fix": "is appropriate. We do not read 'this works out for Yom Kippur'; rather the correct reading is: 'Shabbat, where there is a shoe, what is the law?' - is it permitted to cross in water, or perhaps we are concerned lest they come off his foot"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "We do not read 'this works out for Yom Kippur'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "למעלה מזקנו של זה"
+   },
+   "problem": "This English belongs to another line. This line explains 'above the grandfather of this one'.",
+   "fix": "'above the grandfather of this one' - before the grandfather of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "and on the eve of Yom Kippur you did say he makes them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ובערב יוה\"כ לא אמרת עושה אותן"
+   },
+   "problem": "The Hebrew says 'you did not say'. The English says the opposite.",
+   "fix": "and on the eve of Yom Kippur you did not say he makes them"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Ashi <b>said: A silver cup that is not full is also prohibited",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-078a-l22",
+    "quote": "רַב אָמַר: כָּסָא דְכַסְפָּא"
+   },
+   "problem": "The Hebrew names Rav, not Rav Ashi. The print has Rav (Pappa); neither reading has Ashi.",
+   "fix": "Rav said",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 613,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Source of the Zechariah chapter and verse beyond memory",
+  "Sanhedrin 5a and Bekhorot 35a citations"
+ ]
+}

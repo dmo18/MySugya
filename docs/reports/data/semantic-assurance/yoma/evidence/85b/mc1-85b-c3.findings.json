@@ -1,0 +1,347 @@
+{
+ "reviewId": "mc1-85b-c3",
+ "daf": "85b",
+ "pageReading": "1-4: end of R. Yochanan's statement from 85a (to save a life, even from on top of the altar), then R. Akiva's a fortiori: a doubtful testimony interrupts the service, which overrides Shabbat, so saving a life does. 4-7: R. Elazar, circumcision. 7-9: R. Yosei son of R. Yehuda, \"ach\". 9-11: R. Yonatan ben Yosef, Shabbat is given to you. 11-14: R. Shimon ben Menasya, one Shabbat for many. 14-15: Rav Yehuda in Shmuel's name, live by them. 15-16: Rava: all have a refutation but Shmuel's. 16-19: R. Yishmael's burglar, by Rava's explanation, is certain danger. 19-21: R. Akiva's case, by Abaye's pair of rabbis, may be certain. 21-22: all the others lack a source for doubt, Shmuel's does not. 22-23: Ravina or Rav Nachman bar Yitzchak: one sharp peppercorn. 23-33: Mishnah: offerings, death and Yom Kippur with repentance, repentance for light and severe, one who plans to sin, sins against another; R. Elazar ben Azarya; R. Akiva. 33-36: why not the suspended guilt-offering: two answers. 36-41: is the Mishnah against Rabbi's baraita; it can be Rabbi. 41-44: why mention a positive commandment; Rav Yehuda: a negative one linked to a positive; a full one, no? a contradicting source, cut off. 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "אמר רבא לכולהו אית להו"
+   },
+   "problem": "The one who says every proof but Shmuel's has a refutation, and who explains the law of the burglar, is Rava, not R. Yochanan. The summary and glossary correctly say Rava, so the screen also contradicts itself.",
+   "fix": "Rava, in every one of these fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8, P15",
+   "quote": "Rava, reported by Rabba bar bar Chana (continued from 85a) ... Rabba bar bar Chana said in Rava's name",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ואמר רבה בר בר חנה אמר רבי יוחנן"
+   },
+   "problem": "The statement completed on line 1 is by R. Yochanan, reported by Rabba bar bar Chana (85a line 50), not by Rava.",
+   "fix": "R. Yochanan, reported by Rabba bar bar Chana (continued from 85a); and 'in R. Yochanan's name'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Shimon ben Menasya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "נענה רבי אלעזר ואמר ומה מילה"
+   },
+   "problem": "The argument from circumcision is R. Elazar's, as the step's own text says. R. Shimon ben Menasya speaks only from line 11.",
+   "fix": "R. Elazar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with R. Shimon ben Menasya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לכולהו אית להו פירכא בר מדשמואל"
+   },
+   "problem": "The page states no such ruling. It says his proof, like the others, has a refutation, and it prefers Shmuel's.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three answers ... The Gemara gives three answers ... answered in three ways ... the Gemara's three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אינו מכפר כפרה גמורה אי נמי הנך"
+   },
+   "problem": "There are two answers: not complete atonement, or (אי נמי) something else atones for it. The fields themselves list only two, and the summary says two.",
+   "fix": "two answers / answered in two ways"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "nothing else makes the atonement of the first three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "הנך אין אחר מכפר כפרתן"
+   },
+   "problem": "\"Those\" are the two offerings, sin-offering and definite guilt-offering, not three things.",
+   "fix": "nothing else makes the atonement of the first two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "as a mikveh purifies the pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מה מקוה מטהר את הטמאים"
+   },
+   "problem": "A mikveh purifies the impure, not the pure.",
+   "fix": "as a mikveh purifies the impure"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rav Yehuda reads the Mishnah's negative commandment as one linked to a positive commandment, and the Gemara challenges the limit this puts on the Mishnah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רב יהודה הכי קאמר על עשה ועל לא תעשה שניתק לעשה"
+   },
+   "problem": "This belongs to the next topic (lines 41 to 44) and has nothing to do with the Rabbi discussion of lines 36 to 41.",
+   "fix": "Delete this sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi's Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "דתניא רבי אומר"
+   },
+   "problem": "Rabbi's statement is a baraita (דתניא), set against the Mishnah.",
+   "fix": "Rabbi's baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'atonement is written regarding it' - 'and the priest shall atone for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אבל להחיות כגון שיודע ללמד זכות על אדם"
+   },
+   "problem": "The English belongs to Rashi 46. This line explains \"but to save a life\": he knows how to argue in defense of one sentenced to death.",
+   "fix": "'but to save a life' - for example, if he knows how to argue in defense of a person who was sentenced by the court to be executed."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'but to save a life' - for example, if he knows how to argue in defense of a person who was sentenced by the court to be executed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "כפרה כתיב ביה וכפר עליו הכהן"
+   },
+   "problem": "The English belongs to Rashi 1. This line quotes \"atonement is written regarding it\" and the verse \"and the priest shall atone for him\".",
+   "fix": "'atonement is written regarding it' - 'and the priest shall atone for him"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "he would have brought the offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "שאם לא היה מתחרט לא היה מביא קרבן"
+   },
+   "problem": "The \"not\" is missing: without remorse he would NOT have brought an offering. As written it reverses Rashi's proof that repentance is present.",
+   "fix": "he would not have brought the offering"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'they are liable'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "פטורין דיום הכפורים מכפר עליהן"
+   },
+   "problem": "פטורין means exempt. Yom Kippur atoning for them is the reason they are exempt, not liable.",
+   "fix": "'they are exempt' - since Yom Kippur"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-085b-l36].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "quote": "and denying the Holy One, Blessed be He;",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-085b-l36",
+    "quote": "חוץ (מפורק עול) ומגלה פנים בתורה"
+   },
+   "problem": "The gloss lists denying God as a further exception beside throwing off the yoke. The Hebrew has no such item, and Rashi 54 to 55 (חוץ מפורק עול. כופר בהקב\"ה) gives it as the meaning of throwing off the yoke. Our own write-up lists the same reading as a misconception.",
+   "fix": "rejecting the yoke of Torah and mitzvot, i.e., denying the Holy One, Blessed be He;",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise partly given elsewhere in the topic",
+   "quote": "It is doubtful whether there is substance in this one's words or not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומה זה שספק יש ממש בדבריו"
+   },
+   "problem": "\"This one\" is not identified here. The topic only later mentions the priest performing the service (step on R. Akiva's proof, from Rashi 25), so the argument that he is taken from the altar is hard to follow.",
+   "fix": "It is doubtful whether there is substance in the words of this priest, who is taken from the service because he may be able to argue for the condemned man",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-085b-l28].layout"
+   ],
+   "severity": "S3",
+   "rule": "P17",
+   "quote": "kind: gemara",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-085b-l28",
+    "quote": "דרש רבי אלעזר בן עזריה"
+   },
+   "problem": "Stored kind is gemara, but the segment stands between the printed headings of the Mishnah (line 23) and the Gemara (line 33), so it is Mishnah. The write-up labels it correctly.",
+   "fix": "kind: mishna"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 495,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The passages of Keritot, Shevuot, Sanhedrin and the Tosefta that Rashi and the Gemara cite"
+ ]
+}

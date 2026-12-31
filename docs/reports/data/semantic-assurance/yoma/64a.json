@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "64a",
- "candidateFingerprint": "b6aadf97cf334163af37446cb3bb5c34cd87086580098c801fb0889af254bb74",
+ "candidateFingerprint": "59f67810a27fa11a6d41ad63c5f8c197fe6574859eb8176a78f6757e8dd068f2",
  "layerFingerprints": {
   "writeup": "132e0a510967ead0449806131ec1f8911b03d3e390bb850706796952a1a5fb1c",
   "rashiEn": "6e2c42ac2243aaadf16e5484e2c4ff7c1f72d7b31fd7f6d0674449b9ec97b24b",
   "rashiLink": "36130b6959235e483423c3af3247e55019d19b9b07d9568caf773d990bc8365e",
-  "segmentEn": "f2eb9b99bd00afe545d7dc0a27213501fe322a6ec8e5fdcaf0f6e7121c7832b8",
+  "segmentEn": "45dfde11dca48bef022515bfbd7bd8af8cae9faf43edaff478d26bcb51e303a6",
   "layout": "d1733dc9e2c8eaa282fabd42f8e78e0f420c46c2f82d672448722b56a953aad7",
   "rashiHe": "abdce2d15b5d4b63e2926d4fc6c0a1f3ce0a6b19cef696c1326e04a3b015ea0b"
  },
@@ -198,27 +198,106 @@
     "handback": "4664ae0a51de620778963fdd59b9d0c71e5b656347dfaa90972a56b9a7ad10e2"
    },
    "ledgerEntries": 181,
-   "ledgerClaims": 397,
+   "ledgerClaims": 397
+  },
+  {
+   "reviewId": "mc1-64a-c5",
+   "contextId": "a08be158a5eebeeda",
+   "role": "confirmation",
+   "candidateFingerprint": "59f67810a27fa11a6d41ad63c5f8c197fe6574859eb8176a78f6757e8dd068f2",
+   "reviewerModel": "opus",
+   "agentId": "a08be158a5eebeeda",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F11"
+    ]
+   },
+   "evidence": {
+    "findings": "648e4f06df4bc9f0f2fbfa1a94ee57491ecaa44f0bf38c5a3bf6703cc3f9ae18",
+    "handback": "e4331257fa154e3c48b7ea624067f7067b8782fb86e73a7b6f95312033457f9b",
+    "key": "98995e6b80753d8f48ed0521a13f10e584821178d0a4c03b3954036da35792ac"
+   }
+  },
+  {
+   "reviewId": "mc1-64a-c6",
+   "contextId": "a9a274350ed369a82",
+   "role": "confirmation",
+   "candidateFingerprint": "59f67810a27fa11a6d41ad63c5f8c197fe6574859eb8176a78f6757e8dd068f2",
+   "reviewerModel": "sonnet",
+   "agentId": "a9a274350ed369a82",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F10"
+    ]
+   },
+   "evidence": {
+    "findings": "502f6904c4fbf8c3eadd3e390b6500133ee2fd7af95a27b541a7d51883cd00c2",
+    "handback": "933b4207268ad7ab93f9bdbddf332531fdee7439ad1897cfa10a0ea1a666a661",
+    "key": "00b8dcd9e2d477b005a26dff25052450499fa4cf2f8754e2e33cbb7b1cd64c1a"
+   }
+  },
+  {
+   "reviewId": "mc1-64a-l3",
+   "contextId": "a10ad297549a5fe82",
+   "role": "ledger",
+   "candidateFingerprint": "59f67810a27fa11a6d41ad63c5f8c197fe6574859eb8176a78f6757e8dd068f2",
+   "reviewerModel": "opus",
+   "agentId": "a10ad297549a5fe82",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4c4de59d6d931dfe59ba272f9750fc221c57447709fd9e2a00ff7a81518ed669",
+    "handback": "2ffea394d570e79a3da5922f717d8a85165b9f8452a985becec549cb21db3d18"
+   },
+   "ledgerEntries": 181,
+   "ledgerClaims": 360,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "63d203aeb24f60b819d34685cb064d38c3f760f40e9ca1dcc9001063595eae5c",
- "independentRulingsSha256": "fa6e66100032e82bc38876ed915875e119735b781b4d0f6695784754b60f55d4",
+ "adjudicationSha256": "36f731e9d879a0edf357222a422af928cf9642215c8651e563260d9bf868e973",
+ "independentRulingsSha256": "6db73e56f6de3606bfa5ec24d26be76f97a6d72b4a4cb1a0d33592279d4c7f21",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 3
  },
  "ownerFlaggedFindings": [
   "mc1-64a-c3 F15",
-  "mc1-64a-c4 F16"
+  "mc1-64a-c4 F16",
+  "mc1-64a-c5 F11",
+  "mc1-64a-c6 F10"
  ],
  "ownerLayerFlags": [
   "mc1-64a-d2 F30 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
   "mc1-64a-c1 F16 (S3): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
   "mc1-64a-c2 F16 (S3): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
   "mc1-64a-c3 F15 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
-  "mc1-64a-c4 F16 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong."
+  "mc1-64a-c4 F16 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
+  "mc1-64a-c5 F11 segments[yoma-064a-l37].en: The Hebrew introduces the quotation with the Mishnah formula דתנן (in parentheses), and the gloss calls it a baraita. The gloss may well be right, but this line is not on P19's settled list, so it is filed for the outside check. Independent ruling S2: P19: line 37 reads (דתנן) המפריש פסחו ואבד while Sefaria's gloss says baraita. The formula is only in parentheses and this line is not on P19's settled list, so the page cannot decide; kept at S2 as a wrong layer and sent to the outside check.",
+  "mc1-64a-c6 F10 segments[yoma-064a-l37].en: The text has the Mishnah formula, in parentheses, while the English calls the source a baraita. The page alone cannot decide. Independent ruling S2: P19: line 37 reads (דתנן) המפריש פסחו ואבד while Sefaria's gloss says baraita. The formula is only in parentheses and this line is not on P19's settled list, so the page cannot decide; kept at S2 as a wrong layer and sent to the outside check."
  ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
@@ -233,10 +312,7 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
   "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
-  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Pesach-offering' became 'korban pesach' in Rashi helper English lines 31 and 33; the write-up had no stiff word. Six minor points logged on the second version were fixed in the same pass: Rashi helper English lines 22 (names 'bam' and 'bahem') and 8 (brackets), the summary's last sentence (now gives Rabbi Yosei's own view), the source links of one step and one quiz answer (line 5 added), and one image label. The Rashi lines land first in their own pull request, and every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). The claim audit found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Pesach-offering' became 'korban pesach' in Rashi helper English lines 31 and 33; the write-up had no stiff word. Six minor points logged on the second version were fixed in the same pass: Rashi helper English lines 22 (names 'bam' and 'bahem') and 8 (brackets), the summary's last sentence (now gives Rabbi Yosei's own view), the source links of one step and one quiz answer (line 5 added), and one image label. The Rashi lines land first in their own pull request, and every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). The claim audit found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "58b",
- "candidateFingerprint": "630ffb71cfce449b03e4bfb97b2d113145c518891b93e10993959f151ed1c0f2",
+ "candidateFingerprint": "1e64f983302389415114e291d915d916c916df88681d6f30cce6fb00350c7af6",
  "layerFingerprints": {
   "writeup": "57c7d06f23c161c71c6b1ca31f3c545b46f2a8862229462d9006b04ffe5153f5",
   "rashiEn": "ee18fc6def2559dac0e36dd46d4d8ad2d5d9bec1ed4e6bf78b7b355ae9c1e89b",
   "rashiLink": "bacd9e013bbd872226996d5d7428fa09d6b9fa1990d54ec0a051a49499d384db",
-  "segmentEn": "9c05652b364573b31cfc8afd8f73b387f81c843b98e28c20aea0e6a85a81da0f",
+  "segmentEn": "e84fcc1566380676553e1a400d7819037f291060947d4acf11b9257d139bf232",
   "layout": "e6064a29baf9deb0c2ec5e75eba9cae129158dd45e4271858ac651f5445f86ae",
   "rashiHe": "805054543dfc963f901f057fb7f4041a91cf1e2cdbaede48c459facec77c8d13"
  },
@@ -206,16 +206,83 @@
     "handback": "547f2a5cb5ff8e69e350b878e46058d52cc8ecb9841394efe947a2071fea4767"
    },
    "ledgerEntries": 177,
-   "ledgerClaims": 360,
+   "ledgerClaims": 360
+  },
+  {
+   "reviewId": "mc1-58b-c5",
+   "contextId": "abf9e8c4801e3adb8",
+   "role": "confirmation",
+   "candidateFingerprint": "1e64f983302389415114e291d915d916c916df88681d6f30cce6fb00350c7af6",
+   "reviewerModel": "opus",
+   "agentId": "abf9e8c4801e3adb8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "1b45fe2ab7f5e209da31da20c7ad90de5ea261f3649c1d0481f22fb38951fcd8",
+    "handback": "090641e74b15812c2232afe320163de6e79c0226a4f46cb95151d6708d52f5b4",
+    "key": "b116d3f3ac52e78bc6ec0f8f8920c92809efabb01b52a2088274f2c55a1ba9f7"
+   }
+  },
+  {
+   "reviewId": "mc1-58b-c6",
+   "contextId": "aca19c66bebf2751d",
+   "role": "confirmation",
+   "candidateFingerprint": "1e64f983302389415114e291d915d916c916df88681d6f30cce6fb00350c7af6",
+   "reviewerModel": "sonnet",
+   "agentId": "aca19c66bebf2751d",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "e3f15b6168b6c136bc4f2f6a076f7bb023ebe56add4def8f890d2334f58d1670",
+    "handback": "579f295270f3bdd41762ba188f25ee9d768a29068b18b6a36a44f01686b57cef",
+    "key": "7e14f5cd5de55d0db7a14873f56d8a6a5ef315ce71e5bac54d161286da3f3997"
+   }
+  },
+  {
+   "reviewId": "mc1-58b-l3",
+   "contextId": "ace7972bf17f5a15b",
+   "role": "ledger",
+   "candidateFingerprint": "1e64f983302389415114e291d915d916c916df88681d6f30cce6fb00350c7af6",
+   "reviewerModel": "opus",
+   "agentId": "ace7972bf17f5a15b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ee02712c9d4ad492e08c461ca773f956d345f8a8f1c5de61468220245eedcaba",
+    "handback": "564a76e8894f193be9bc601e32c9ed33f6b656af1cbda074664d338637b4d719"
+   },
+   "ledgerEntries": 177,
+   "ledgerClaims": 402,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "ef15dc618547c1875b47622913675fe9340cc56fbc1bfa75d5f5810e725f24c2",
- "independentRulingsSha256": "2881963a692bbc8f4987b5465b36dead4f6c740a6d0f6331225d2a29de8182d3",
+ "adjudicationSha256": "059f7503d258be3fa64eef8a6f17fde2d2344e6bbe351d3febbc1d4418ca1db8",
+ "independentRulingsSha256": "d7adb993fa0f36f0a628ad0ff250742a7b2c76869e72e629c18cc85f3723789b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 4
  },
  "ownerFlaggedFindings": [
   "mc1-58b-d1 F111",
@@ -241,10 +308,7 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it.",
-  "Mishnah segments after the heading's own segment are stored with kind \"gemara\". The app labels lines from the printed headings (precedent P17), so a reader sees Mishnah; the stored tag is unchanged."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Mishnah segments after the heading's own segment are stored with kind \"gemara\". The app labels lines from the printed headings (precedent P17), so a reader sees Mishnah; the stored tag is unchanged.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

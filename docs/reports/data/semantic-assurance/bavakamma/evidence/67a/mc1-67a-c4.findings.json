@@ -1,0 +1,362 @@
+{
+ "reviewId": "mc1-67a-c4",
+ "daf": "67a",
+ "pageReading": "Lines 1-4: the end of the beam objection; Rav Yosef says the beam keeps its name (baraita on Ezekiel); Rabbi Zeira says a reversible change of name is no change. Lines 5-13: the Gemara objects from a duct, answers that drawn water is rabbinic, and distinguishes vessel status while detached. Lines 14-18: objection from a baraita on a thief's consecration, terumah and tithes; answered by change of name. Lines 18-25: Rav Chisda in Rabbi Yonatan's name, two opposite versions on whether change acquires, with the fifth for a father's robbery. Lines 25-27: Ulla derives that despair does not acquire, cut off after the lame.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so the verse teaches three things",
+   "problem": "The Gemara says to learn two things (tarti) from the verse.",
+   "fix": "so the verse teaches two things.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learn three things from it",
+   "problem": "Tarti is two. The step's own source note also says two.",
+   "fix": "Learn two things from it. Label: The verse teaches two things.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"that he robbed\" teaches three things",
+   "problem": "The Gemara says two things, and the sentence itself lists only two.",
+   "fix": "teaches two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opposite versions",
+   "problem": "There are only two versions: the first and the one introduced by ika de'amri.",
+   "fix": "two opposite versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions use the same verse",
+   "problem": "Only two versions are on the page.",
+   "fix": "The two versions use the same verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "used for three different subjects",
+   "problem": "Only two subjects are involved (a change and the added fifth), as the sentence itself lists.",
+   "fix": "used for two different subjects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is so even if the father swore falsely",
+   "problem": "The point about a father who swore falsely and liability for the principal is Rashi's, not stated by the Gemara on this page.",
+   "fix": "Rashi explains that this is so even if the father swore falsely, but that the verse does make him liable for the principal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מפרש לה אפילו נשבע אביו לשקר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "problem": "The duct objection is raised by the anonymous Gemara against Rabbi Zeira's implication; Rabbi Zeira does not raise it.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מי הוי שינוי והרי צינור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "it is valid because of drawn water",
+   "problem": "Rashi and the baraita say the duct invalidates the mikveh because of drawn water, the opposite of valid.",
+   "fix": "it invalidates the mikveh because of drawn water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פסלו משום מים שאובין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The Gemara explains that when stolen produce becomes terumah, or a stolen item becomes consecrated, there is a change of name.",
+   "problem": "This is the content of the next topic (lines 14 to 18), outside this topic's lines 1 to 13.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "התם איכא שינוי השם דמעיקרא טיבלא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Zeira.",
+   "problem": "No line on the page states that the halacha follows Rabbi Zeira.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי החוזר לברייתו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "In the first version, \"that he robbed\" teaches two things",
+   "problem": "Ulla's topic (lines 25 to 27) carries a sentence about Rav Chisda's derivation from the previous topic.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אשר גזל למה לי למכתב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negation",
+   "quote": "it is a vessel; rather",
+   "problem": "Rashi says it is not a vessel; the English drops the not.",
+   "fix": "and then hollowed it out\" - it is not a vessel; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לאו כלי הוא אלא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "by itself this excludes what his father robbed",
+   "problem": "This line says a mikveh is invalidated by three log of drawn water; the English belongs to line 23.",
+   "fix": "that a mikveh is invalidated by three log of drawn water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שמקוה נפסל בג' לוגין"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that a mikveh is invalidated by three log of drawn water",
+   "problem": "This line says 'his robbed item' by itself excludes what his father robbed; the English belongs to line 15.",
+   "fix": "his robbed item\" - and by itself this excludes what his father robbed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וממילא אימעוט גזל אביו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "it is permitted to benefit from it",
+   "problem": "Rashi says it is forbidden to benefit.",
+   "fix": "and it is forbidden to benefit from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ואסור ליהנות"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "P1 continuation beyond the page",
+   "quote": "The robbed beside the lame: no remedy at all.",
+   "problem": "The page only says the lame has no remedy; applying it to the robbed animal is completed on the next amud.",
+   "fix": "The robbed beside the lame: the lame has no remedy at all.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מה פסח דלית ליה תקנתא כלל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-067a-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "by robbery</b> it <b>he must return it",
+   "problem": "Garbled wording in the shown English.",
+   "fix": "by robbery <b>must he return it",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067a-l18",
+    "quote": "אִם כְּעֵין שֶׁגָּזַל"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 24,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's cross-reference to Bava Batra 6a and 104b was not looked up."
+ ]
+}

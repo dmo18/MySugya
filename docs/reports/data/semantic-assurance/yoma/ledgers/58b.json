@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "58b",
- "candidateFingerprint": "630ffb71cfce449b03e4bfb97b2d113145c518891b93e10993959f151ed1c0f2",
+ "candidateFingerprint": "1e64f983302389415114e291d915d916c916df88681d6f30cce6fb00350c7af6",
  "topics": [
   {
    "sugyaId": "yoma-058b-s01",
@@ -14,89 +14,89 @@
     "continuesFromPreviousAmud": true,
     "previousAmud": "58a",
     "startVilnaLine": 1,
-    "endVilnaLine": 2,
-    "justification": "Background item only: the dispute of R. Yonatan and R. Yoshiya on 58a lines 1 and 2."
+    "endVilnaLine": 31,
+    "justification": "The heading of this Mishnah is printed alone at the foot of 58a (line 31) and its text opens 58b. Lines 1 to 10 of 58a are cited only for the background item on R. Yoshiya and R. Yonatan; no other field rests on 58a."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Checked every authored field on golden altar, corner order, remainders, two baraitot against the Hebrew; no leftover error seen."
+     "note": "Compared each s01 field with lines 1 to 15; no earlier misreading of the text found."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked speakers and Rashi labels in the fields on golden altar, corner order, remainders, two baraitot."
+     "note": "Speakers are the Mishnah, R. Eliezer and R. Nechemya, as printed on lines 4, 9 and 12."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared steps, learning and quiz attributions for golden altar, corner order, remainders, two baraitot; they agree."
+     "note": "R. Nechemya is named for both baraitot in every field; Rashi's additions are marked as his."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor and quiz with the steps; same conclusion."
+     "note": "ruling, quiz and misconceptions agree with the steps on bases and standing places."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Looked at resolution and takeaway; nothing beyond what these lines settle is claimed (catchword shows more follows)."
+     "note": "The resolution leaves the first tanna and R. Eliezer undecided."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Looked for the alternative explanations of the next amud; none is stated."
+     "note": "No field gives reasons for western or southern base, which only later text gives."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Each claim quoted to a Gemara or Rashi line of this amud (previous amud only for background)."
+     "note": "Each statement was matched to lines 1 to 15 or to Rashi 1 to 52."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the lines."
+     "note": "Three quiz items checked against lines 6 to 7, 9 to 11 and 12 to 15."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "Final ruling repeats the Mishnah's stated rule on lines 6 to 8."
+     "note": "The ruling repeats lines 6 to 8 of the Mishnah and names it as the source."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the page summary and topic overview against lines 1 to 33."
+     "note": "Page summary read against lines 1 to 33 in order; it matches."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields for this topic."
+     "note": "coreMove, coreTension and resolution checked against lines 9 to 15."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read both misconceptions and corrections against the lines."
+     "note": "Both corrections match lines 6 to 7 and 10 to 13."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "No related sugya description is authored for this topic."
+     "note": "There is no related sugya on this topic."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked corner orders and positions in the visual items."
+     "note": "Three visual items checked: corner order, standing places and bases."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared step and quiz source links with the lines that carry the words."
+     "note": "Step and quiz links on lines 1 to 15 carry the words cited."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Claims rest on lines inside this topic's range."
+     "note": "All links lie on lines 1 to 15."
     }
    ],
    "entries": [
@@ -106,7 +106,7 @@
      "value": "The golden altar; the Mishnah identifies it as the altar 'before the Lord' and also calls it the inner altar.",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "the term the Mishnah uses is golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -117,14 +117,25 @@
        }
       },
       {
-       "claim": "the Mishnah also calls it the inner altar",
+       "claim": "it is the altar before the Lord",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אל המזבח אשר לפני ה'"
+       }
+      },
+      {
+       "claim": "the Mishnah also says inner altar",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "היה גומר על מזבח הפנימי"
+        "quote": "מזבח הפנימי"
        }
       }
      ],
@@ -137,14 +148,14 @@
      "value": "מִזְבַּח הַזָּהָב",
      "claims": [
       {
-       "claim": "term golden altar is on the page",
+       "claim": "Hebrew term on the page",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "מזבח הזהב"
+        "quote": "זה מזבח הזהב"
        }
       }
      ],
@@ -157,14 +168,14 @@
      "value": "mizbach hazahav",
      "claims": [
       {
-       "claim": "transliterates mizbach hazahav",
+       "claim": "mizbach hazahav transliterates the term",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "מזבח הזהב"
+        "quote": "זה מזבח הזהב"
        }
       }
      ],
@@ -177,18 +188,7 @@
      "value": "The remainder of the blood; the Mishnah has it poured on the western base of the outer altar.",
      "claims": [
       {
-       "claim": "meaning: remainder of the blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ושירי הדם"
-       }
-      },
-      {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "remainder poured on western base of outer altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -208,14 +208,14 @@
      "value": "שְׁיָרֵי הַדָּם",
      "claims": [
       {
-       "claim": "term remainder of the blood is on the page",
+       "claim": "shyarei hadam stands on line 6 with a prefix",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "ושירי הדם"
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
        }
       }
      ],
@@ -228,14 +228,14 @@
      "value": "shyarei hadam",
      "claims": [
       {
-       "claim": "transliterates shyarei hadam",
+       "claim": "transliterates the words for remainder of the blood",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "ושירי הדם"
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
        }
       }
      ],
@@ -248,7 +248,7 @@
      "value": "Misuse of consecrated property applies. Rashi: it is forbidden to benefit from the blood without payment.",
      "claims": [
       {
-       "claim": "misuse applies to the blood",
+       "claim": "misuse applies to them",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -259,14 +259,14 @@
        }
       },
       {
-       "claim": "Rashi: benefit without payment is forbidden",
+       "claim": "Rashi: no benefit without payment",
        "hebrew": {
         "src": "r",
         "lines": [
-         33,
+         32,
          33
         ],
-        "quote": "איסור ליהנות בלא דמים"
+        "quote": "יש בהן איסור ליהנות בלא דמים"
        }
       }
      ],
@@ -279,7 +279,7 @@
      "value": "מוֹעֲלִין",
      "claims": [
       {
-       "claim": "term mo'alin is on the page",
+       "claim": "the word mo'alin, with prefix",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -319,7 +319,7 @@
      "value": "The curtain on which the priest sprinkles the blood.",
      "claims": [
       {
-       "claim": "the curtain receives the sprinkling",
+       "claim": "priest sprinkles on the curtain",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -339,14 +339,14 @@
      "value": "פָּרוֹכֶת",
      "claims": [
       {
-       "claim": "term parochet is on the page",
+       "claim": "the word parochet, with prefix",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "על הפרוכת"
+        "quote": "ומזה על הפרוכת"
        }
       }
      ],
@@ -366,7 +366,7 @@
          10,
          10
         ],
-        "quote": "על הפרוכת"
+        "quote": "ומזה על הפרוכת"
        }
       }
      ],
@@ -379,25 +379,25 @@
      "value": "By way of the right; Rami bar Yechezkel teaches that all turns are to be only this way.",
      "claims": [
       {
-       "claim": "by way of the right",
+       "claim": "by way of the right only",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "אלא דרך ימין"
+        "quote": "לא יהו אלא דרך ימין"
        }
       },
       {
-       "claim": "Rami bar Yechezkel: all turns are by way of the right",
+       "claim": "the teaching is Rami bar Yechezkel's on Solomon's sea",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         26
+         23,
+         24
         ],
-        "quote": "כל פינות שאתה פונה לא יהו אלא דרך ימין"
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
        }
       }
      ],
@@ -410,14 +410,14 @@
      "value": "דֶּרֶךְ יָמִין",
      "claims": [
       {
-       "claim": "term derech yamin is on the page",
+       "claim": "derech yamin appears in the question",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         26
+         22,
+         22
         ],
-        "quote": "דרך ימין"
+        "quote": "ולרבי עקיבא נקיף דרך ימין"
        }
       }
      ],
@@ -437,7 +437,7 @@
          22,
          22
         ],
-        "quote": "דרך ימין"
+        "quote": "ולרבי עקיבא נקיף דרך ימין"
        }
       }
      ],
@@ -450,14 +450,25 @@
      "value": "We learn the inside from the outside; the Gemara says here that the two sages disagree about this.",
      "claims": [
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "one master learns inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
+       }
+      },
+      {
+       "claim": "they disagree about this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "והכא בהא קא מיפלגי"
        }
       }
      ],
@@ -470,14 +481,14 @@
      "value": "יָלְפִינַן פְּנִים מִחוּץ",
      "claims": [
       {
-       "claim": "term learning inside from outside",
+       "claim": "the phrase itself",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
        }
       }
      ],
@@ -497,7 +508,7 @@
          28,
          29
         ],
-        "quote": "ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
        }
       }
      ],
@@ -510,7 +521,7 @@
      "value": "The sea that Solomon made, standing on twelve oxen; Rashi: the bronze sea.",
      "claims": [
       {
-       "claim": "sea of Solomon on twelve oxen",
+       "claim": "Solomon's sea on twelve oxen",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -541,14 +552,14 @@
      "value": "יָם שֶׁעָשָׂה שְׁלֹמֹה",
      "claims": [
       {
-       "claim": "term the sea Solomon made",
+       "claim": "the phrase itself",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "ים שעשה שלמה"
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
        }
       }
      ],
@@ -568,7 +579,7 @@
          23,
          24
         ],
-        "quote": "ים שעשה שלמה"
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
        }
       }
      ],
@@ -581,7 +592,7 @@
      "value": "One does not pass over mitzvot; said by Reish Lakish. The Gemara uses it to say that by rights he should begin at the corner he meets first.",
      "claims": [
       {
-       "claim": "the term is Reish Lakish's rule",
+       "claim": "said by Reish Lakish: one does not pass over mitzvot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -592,7 +603,7 @@
        }
       },
       {
-       "claim": "the Gemara applies it to the corner met first",
+       "claim": "used for beginning at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -612,7 +623,7 @@
      "value": "אֵין מַעֲבִירִין עַל הַמִּצְוֹת",
      "claims": [
       {
-       "claim": "term one does not pass over mitzvot",
+       "claim": "the phrase itself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -632,7 +643,7 @@
      "value": "ein ma'avirin al hamitzvot",
      "claims": [
       {
-       "claim": "transliterates ein ma'avirin al hamitzvot",
+       "claim": "transliterates the rule",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -652,7 +663,7 @@
      "value": "The Mishnah reads 'and he shall go out to the altar that is before the Lord' as the golden altar. He applies the blood from the northeast corner to the northwest, southwest and southeast; R. Eliezer says he stood in his place and applied it. He then sprinkles seven times on the altar's tohoro (its pure part). The remainder of the blood is poured on the western base of the outer altar, and that of the outer altar on its southern base; both mix in the channel, go out to the Kidron valley and are sold to gardeners for fertilizer, and misuse applies to them. Two baraitot of R. Nechemya follow: 'and he shall go out' teaches that on Yom Kippur the priest had been standing on the inner side of the altar, and 'before the Lord' teaches that for the other bull (Rashi: the anointed priest's bull) he stands on the outer side. A baraita then brings R. Akiva, who begins at the southeast corner, and R. Yosei HaGelili, who begins at the northeast; each ends where the other begins. All agree that he does not apply blood first at the corner he meets first, and Shmuel gives the verse. The Gemara suggests that they disagree about Rami bar Yechezkel's teaching that all turns are by way of the right, and rejects it: all accept that teaching, and they disagree whether the inside is learned from the outside. The Gemara then asks why, for R. Akiva, he may not do as he wishes. The answer: by rights the corner he met first comes first, since one does not pass over mitzvot (Reish Lakish), but the verse requires him first to go out past the whole altar; once he has applied blood at that corner, he returns to the one that should have been first. The text continues on the next amud.",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "Mishnah: it is the golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -663,40 +674,29 @@
        }
       },
       {
-       "claim": "he starts at the northeast and goes to the northwest",
+       "claim": "northeast, northwest, southwest, southeast",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         2
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית"
-       }
-      },
-      {
-       "claim": "then southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
          3
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "R. Eliezer: he stood in his place and applied it",
+       "claim": "R. Eliezer: stood in his place",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "במקומו היה עומד ומחטא"
+        "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
        }
       },
       {
-       "claim": "seven sprinklings on the tohoro of the altar",
+       "claim": "seven sprinklings on its tohoro",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -707,7 +707,7 @@
        }
       },
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "remainder on western base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -718,7 +718,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "outer altar's remainder on southern base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -729,29 +729,51 @@
        }
       },
       {
-       "claim": "they mix in the channel and go out to Kidron",
+       "claim": "both mix in the channel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אלו ואלו מתערבין באמה"
+       }
+      },
+      {
+       "claim": "go out to the Kidron valley",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ואלו מתערבין באמה ויוצאין לנחל קדרון"
+        "quote": "ויוצאין לנחל קדרון"
        }
       },
       {
-       "claim": "sold to gardeners and subject to misuse",
+       "claim": "sold to gardeners for fertilizer",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ונמכרין לגננין לזבל ומועלין בהן"
+        "quote": "ונמכרין לגננין לזבל"
        }
       },
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "misuse applies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומועלין בהן"
+       }
+      },
+      {
+       "claim": "and he shall go out: he had been on the inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -762,84 +784,84 @@
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "other bull: outer side",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       },
       {
-       "claim": "Rashi: the second baraita concerns the anointed priest's bull",
+       "claim": "Rashi: the anointed priest's bull",
        "hebrew": {
         "src": "r",
         "lines": [
-         45,
-         45
+         48,
+         48
         ],
-        "quote": "גבי פר כהן משיח"
+        "quote": "תניא אידך גבי פר כהן משיח"
        }
       },
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva begins southeast",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili begins northeast",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         19
         ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "where R. Yosei HaGelili begins R. Akiva ends",
+       "claim": "one ends where the other begins",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         19
+         20
         ],
-        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא"
+        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא פוסק"
        }
       },
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "all agree not at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       },
       {
-       "claim": "Shmuel: the verse, until he has gone out past the whole altar",
+       "claim": "Shmuel gives the verse",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "אמר שמואל דאמר קרא ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
        }
       },
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "suggestion: they disagree about Rami bar Yechezkel",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -850,62 +872,62 @@
        }
       },
       {
-       "claim": "Rami bar Yechezkel: all turns are by way of the right",
+       "claim": "all turns by the right",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         26
+         27
         ],
-        "quote": "כל פינות שאתה פונה לא יהו אלא דרך ימין"
+        "quote": "שכל פינות שאתה פונה לא יהו אלא דרך ימין למזרח"
        }
       },
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "rejected: all accept it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "they disagree about something else",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "והכא בהא קא מיפלגי"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         29
-        ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
-       }
-      },
-      {
-       "claim": "the Gemara asks that R. Akiva go round to the right",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         22
-        ],
-        "quote": "ולרבי עקיבא נקיף דרך ימין"
-       }
-      },
-      {
-       "claim": "granted he does not learn inside from outside, let him choose either way",
+       "claim": "whether inside is learned from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         30
+         29
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ אי בעי הכי נעביד אי בעי הכי נעביד"
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       },
       {
-       "claim": "by rights the corner met first is done first",
+       "claim": "why not as he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
+       }
+      },
+      {
+       "claim": "by rights the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -916,7 +938,7 @@
        }
       },
       {
-       "claim": "Reish Lakish: one does not pass over mitzvot",
+       "claim": "Reish Lakish's rule",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -927,18 +949,18 @@
        }
       },
       {
-       "claim": "why not: the verse requires going out past the whole altar",
+       "claim": "the verse requires going out",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
        }
       },
       {
-       "claim": "after applying there he returns to the corner that should have been first",
+       "claim": "then he returns to the corner that should have been first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -946,6 +968,17 @@
          33
         ],
         "quote": "וכיון דיהיב בההוא קרן הדר אתי לההוא קרן דאיחייב למיתב ברישא"
+       }
+      },
+      {
+       "claim": "the text goes on after a catchword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דאיחייב למיתב ברישא ואי"
        }
       }
      ],
@@ -958,7 +991,7 @@
      "value": "Mishnah: the golden altar and the order of its corners",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "Mishnah names the golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -969,14 +1002,14 @@
        }
       },
       {
-       "claim": "he starts at the northeast and goes to the northwest",
+       "claim": "order of corners",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         2
+         3
         ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית"
+        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       }
      ],
@@ -989,7 +1022,7 @@
      "value": "'And he shall go out to the altar that is before the Lord': this is the golden altar (Rashi: the outer altar is not 'before the Lord'). He began applying the blood and going down, from the northeast corner to the northwest, the southwest and the southeast. The place where he begins with a sin offering on the outer altar is where he finishes on the inner altar. Rashi: this tanna holds that he goes round on foot, so each application is at the corner right before him and is given from above downward.",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "verse read as the golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1007,7 +1040,7 @@
          1,
          1
         ],
-        "quote": "מזבח החיצון לאו לפני ה' הוא"
+        "quote": "דאילו מזבח החיצון לאו לפני ה' הוא"
        }
       },
       {
@@ -1022,29 +1055,18 @@
        }
       },
       {
-       "claim": "he starts at the northeast and goes to the northwest",
+       "claim": "order from northeast to southeast",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         2
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית"
-       }
-      },
-      {
-       "claim": "then southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
          3
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "start point of the outer sin offering is the finish on the inner altar",
+       "claim": "starting place on outer altar is finishing place on inner",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1055,25 +1077,25 @@
        }
       },
       {
-       "claim": "Rashi: this tanna holds the circuit is on foot",
+       "claim": "Rashi: circuit on foot",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "להאי תנא הקפה ברגל"
+        "quote": "הקפה ברגל"
        }
       },
       {
-       "claim": "Rashi: each application at the adjacent corner, from above downward",
+       "claim": "Rashi: each application at the corner before him, from above downward",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "בקרן שלפניו וסמוך לו וצריך ליתן מלמעלה למטה"
+        "quote": "וכל מתנה ומתנה היתה בקרן שלפניו וסמוך לו וצריך ליתן מלמעלה למטה"
        }
       }
      ],
@@ -1086,7 +1108,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The Mishnah lines state the order of the corners and its reference point, so explanation fits."
+     "note": "The Mishnah identifies the altar of the verse and sets out the corner order, so the step explains rather than argues."
     },
     {
      "path": "argumentFlow[yoma-058b-l04].label",
@@ -1094,14 +1116,14 @@
      "value": "R. Eliezer: he stood in his place",
      "claims": [
       {
-       "claim": "R. Eliezer: he stood in his place and applied it",
+       "claim": "R. Eliezer: he stood in his place",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "במקומו היה עומד ומחטא"
+        "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
        }
       }
      ],
@@ -1114,36 +1136,25 @@
      "value": "R. Eliezer says: he stood in his place and applied the blood. Rashi: he did not go round on foot, since the whole altar is only a cubit by a cubit.",
      "claims": [
       {
-       "claim": "R. Eliezer: he stood in his place and applied it",
+       "claim": "stood in his place and applied blood",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "במקומו היה עומד ומחטא"
+        "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
        }
       },
       {
-       "claim": "Rashi: he did not go round on foot",
+       "claim": "Rashi: did not circle, altar is a cubit by a cubit",
        "hebrew": {
         "src": "r",
         "lines": [
-         12,
-         12
-        ],
-        "quote": "מקיפו ברגליו"
-       }
-      },
-      {
-       "claim": "Rashi: the altar is a cubit by a cubit",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         13,
+         11,
          13
         ],
-        "quote": "אמה על אמה מרובעת"
+        "quote": "לא היה מקיפו ברגליו שהרי כולו אינו אלא אמה על אמה"
        }
       }
      ],
@@ -1156,7 +1167,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "R. Eliezer offers a view against the circuit just described, so dispute fits."
+     "note": "R. Eliezer's standing in one place opposes the first tanna, who has the priest go round the corners."
     },
     {
      "path": "argumentFlow[yoma-058b-l05].label",
@@ -1164,18 +1175,29 @@
      "value": "From below upward, except the corner before him; seven sprinklings",
      "claims": [
       {
-       "claim": "from below upward except the one before him",
+       "claim": "upward on all",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "מלמטה למעלה חוץ מזו שהיתה לפניו"
+        "quote": "ועל כולן היה נותן מלמטה למעלה"
        }
       },
       {
-       "claim": "seven sprinklings on the tohoro of the altar",
+       "claim": "except the one before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "חוץ מזו שהיתה לפניו שהיה נותן מלמעלה למטה"
+       }
+      },
+      {
+       "claim": "seven sprinklings",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1195,51 +1217,62 @@
      "value": "On all of them he would give the blood from below upward, except the one that was before him, where he would give it from above downward. Rashi explains this in line with R. Eliezer: the other three corners are not close to him, so he can give it upward; at the corner next to him he cannot turn his fingertips down, and an upward stroke would let the blood run into his sleeve. He sprinkled on the altar's tohoro (its pure part) seven times. Rashi: after he finished the applications at the corners.",
      "claims": [
       {
-       "claim": "all from below upward, except the one before him from above downward",
+       "claim": "from below upward on all",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "ועל כולן היה נותן מלמטה למעלה חוץ מזו שהיתה לפניו שהיה נותן מלמעלה"
+        "quote": "ועל כולן היה נותן מלמטה למעלה"
        }
       },
       {
-       "claim": "Rashi: other corners are not close so he gives upward",
+       "claim": "except the corner before him, downward",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
-         14,
-         14
+         5,
+         6
         ],
-        "quote": "שלשת הקרנות סמוכות לו יכול ליתן"
+        "quote": "חוץ מזו שהיתה לפניו שהיה נותן מלמעלה למטה"
        }
       },
       {
-       "claim": "Rashi: at the adjacent corner he cannot tilt fingertips down",
+       "claim": "Rashi, following R. Eliezer: other three are not close, so upward is possible",
        "hebrew": {
         "src": "r",
         "lines": [
-         17,
+         13,
+         15
+        ],
+        "quote": "וכיון שאין שלשת הקרנות סמוכות לו יכול ליתן מלמטה למעלה"
+       }
+      },
+      {
+       "claim": "cannot tilt fingertips down at the near corner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
          17
         ],
-        "quote": "לצדד ראשי אצבעותיו למטה"
+        "quote": "שאי אפשר לו לצדד ראשי אצבעותיו למטה"
        }
       },
       {
-       "claim": "Rashi: blood would run into the sleeve",
+       "claim": "upward stroke would run blood into the sleeve",
        "hebrew": {
         "src": "r",
         "lines": [
-         20,
+         19,
          20
         ],
-        "quote": "הדם זב לתוך בית יד כתנתו"
+        "quote": "שאם מושכה מלמטה למעלה הדם זב לתוך בית יד כתנתו"
        }
       },
       {
-       "claim": "seven sprinklings on the tohoro of the altar",
+       "claim": "seven sprinklings on its tohoro",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1255,9 +1288,9 @@
         "src": "r",
         "lines": [
          21,
-         21
+         22
         ],
-        "quote": "אחר שגמר מתנות"
+        "quote": "אחר שגמר מתנות הקרנות מזה עליו שבע פעמים"
        }
       }
      ],
@@ -1270,7 +1303,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 5 and 6 set out how the blood is applied and sprinkled, an explanation of the rite."
+     "note": "Lines 5 and 6 describe the direction of each stroke and the seven sprinklings, which is a description of procedure."
     },
     {
      "path": "argumentFlow[yoma-058b-l06].label",
@@ -1278,14 +1311,14 @@
      "value": "The remainders of the blood",
      "claims": [
       {
-       "claim": "the remainders of the blood",
+       "claim": "remainder of the blood",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "ושירי הדם היה שופך"
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
        }
       }
      ],
@@ -1298,7 +1331,7 @@
      "value": "The remainder of the blood he would pour on the western base of the outer altar, and that of the outer altar (Rashi: of the outer sin offerings) on the southern base. These and those mix in the channel, go out to the Kidron valley and are sold to gardeners for fertilizer, and misuse applies to them. Rashi: it is forbidden to benefit from them without payment.",
      "claims": [
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "golden altar's remainder on western base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1309,7 +1342,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "outer altar's remainder on southern base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1320,36 +1353,58 @@
        }
       },
       {
-       "claim": "Rashi: of the outer sin offerings",
+       "claim": "Rashi: outer sin offerings",
        "hebrew": {
         "src": "r",
         "lines": [
          25,
          26
         ],
-        "quote": "שירי דמי חטאות החיצונות"
+        "quote": "שירי דמי חטאות החיצונות היה שופך על יסוד דרומי"
        }
       },
       {
-       "claim": "they mix in the channel and go out to Kidron",
+       "claim": "both mix in the channel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אלו ואלו מתערבין באמה"
+       }
+      },
+      {
+       "claim": "go out to Kidron valley",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ואלו מתערבין באמה ויוצאין לנחל קדרון"
+        "quote": "ויוצאין לנחל קדרון"
        }
       },
       {
-       "claim": "sold to gardeners and subject to misuse",
+       "claim": "sold to gardeners for fertilizer",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ונמכרין לגננין לזבל ומועלין בהן"
+        "quote": "ונמכרין לגננין לזבל"
+       }
+      },
+      {
+       "claim": "misuse applies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומועלין בהן"
        }
       },
       {
@@ -1357,10 +1412,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         33,
+         32,
          33
         ],
-        "quote": "איסור ליהנות בלא דמים"
+        "quote": "יש בהן איסור ליהנות בלא דמים"
        }
       }
      ],
@@ -1373,7 +1428,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 6 to 8 describe what is done with the remainders, which is explanatory."
+     "note": "Lines 6 to 8 state where the leftover blood goes and what becomes of it, without argument."
     },
     {
      "path": "argumentFlow[yoma-058b-l09].label",
@@ -1381,14 +1436,25 @@
      "value": "R. Nechemya: 'and he shall go out to the altar'",
      "claims": [
       {
-       "claim": "R. Nechemya on 'go out to the altar'",
+       "claim": "what the verse teaches",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "ויצא אל המזבח מה תלמוד לומר אמר רבי נחמיה"
+        "quote": "ויצא אל המזבח מה תלמוד לומר"
+       }
+      },
+      {
+       "claim": "R. Nechemya answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר רבי נחמיה לפי שמצינו בפר הבא על כל המצות"
        }
       }
      ],
@@ -1408,18 +1474,18 @@
          9,
          9
         ],
-        "quote": "תנו רבנן ויצא אל המזבח מה תלמוד לומר"
+        "quote": "ויצא אל המזבח מה תלמוד לומר"
        }
       },
       {
-       "claim": "with the bull for all the mitzvot the priest stands outside the altar",
+       "claim": "R. Nechemya: bull for all the mitzvot",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
+         9,
          10
         ],
-        "quote": "בפר הבא על כל המצות שכהן עומד חוץ למזבח"
+        "quote": "אמר רבי נחמיה לפי שמצינו בפר הבא על כל המצות"
        }
       },
       {
@@ -1434,29 +1500,29 @@
        }
       },
       {
-       "claim": "one might think the same here",
+       "claim": "priest stands outside the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שכהן עומד חוץ למזבח ומזה על הפרוכת"
+       }
+      },
+      {
+       "claim": "one might think the same here, so the verse",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          11
         ],
-        "quote": "יכול אף זה כן"
+        "quote": "יכול אף זה כן תלמוד לומר ויצא אל המזבח"
        }
       },
       {
-       "claim": "the verse excludes that",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "תלמוד לומר ויצא אל המזבח"
-       }
-      },
-      {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "he was on the inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1476,7 +1542,7 @@
      "value": "derivation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "R. Nechemya derives the priest's position from the words of a verse on lines 9 to 11."
+     "note": "A verse is brought with 'mah talmud lomar' and excludes a comparison, which is a derivation from Scripture."
     },
     {
      "path": "argumentFlow[yoma-058b-l12].label",
@@ -1484,14 +1550,14 @@
      "value": "R. Nechemya: 'before the Lord'",
      "claims": [
       {
-       "claim": "R. Nechemya on 'before the Lord'",
+       "claim": "before the Lord, R. Nechemya's second baraita",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "לפני ה' מה תלמוד לומר אמר רבי נחמיה"
+        "quote": "תניא אידך לפני ה' מה תלמוד לומר"
        }
       }
      ],
@@ -1504,7 +1570,7 @@
      "value": "Another baraita asks what 'before the Lord' teaches. R. Nechemya: with the bull and the goat of Yom Kippur the priest stands on the inner side of the altar when he sprinkles on the curtain; one might think the same applies to this one (Rashi: the anointed priest's bull). So the verse says 'the altar of the incense of spices before the Lord, which is in the Tent of Meeting': the altar is before the Lord, and the priest is not before the Lord. How so? He stands on the outer side of the altar and sprinkles.",
      "claims": [
       {
-       "claim": "another baraita asks what 'before the Lord' teaches",
+       "claim": "another baraita asks about before the Lord",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1515,25 +1581,36 @@
        }
       },
       {
-       "claim": "on Yom Kippur the priest stands inside the altar",
+       "claim": "Yom Kippur bull and goat: inner side",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         12,
          13
         ],
-        "quote": "של יום הכפורים שכהן עומד לפנים מן המזבח"
+        "quote": "בפר ושעיר של יום הכפורים שכהן עומד לפנים מן המזבח ומזה על הפרוכת"
        }
       },
       {
-       "claim": "Rashi: the second baraita concerns the anointed priest's bull",
+       "claim": "one might think the same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יכול אף זה כן"
+       }
+      },
+      {
+       "claim": "Rashi: anointed priest's bull",
        "hebrew": {
         "src": "r",
         "lines": [
-         45,
-         45
+         48,
+         48
         ],
-        "quote": "גבי פר כהן משיח"
+        "quote": "תניא אידך גבי פר כהן משיח"
        }
       },
       {
@@ -1542,9 +1619,9 @@
         "src": "g",
         "lines": [
          14,
-         14
+         15
         ],
-        "quote": "מזבח קטרת הסמים לפני ה' אשר באהל"
+        "quote": "תלמוד לומר מזבח קטרת הסמים לפני ה' אשר באהל מועד"
        }
       },
       {
@@ -1559,14 +1636,14 @@
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "he stands on the outer side and sprinkles",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       }
      ],
@@ -1579,7 +1656,7 @@
      "value": "derivation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The second baraita learns the outer position from a verse, a derivation."
+     "note": "The words 'before the Lord' are shown to be needed to place the priest outside the altar, a derivation from the verse."
     },
     {
      "path": "difficulty",
@@ -1587,7 +1664,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A Mishnah with two parallel derivations and Rashi's explanation is of middle difficulty."
+     "note": "A Mishnah of ritual detail and two mirrored baraitot need some background but no long dialectic."
     },
     {
      "path": "display.hint",
@@ -1595,7 +1672,18 @@
      "value": "When the priest sprinkled on the curtain, on which side of the golden altar was he standing?",
      "claims": [
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "priest sprinkles on the curtain",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ומזה על הפרוכת"
+       }
+      },
+      {
+       "claim": "one side: inner",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1606,14 +1694,14 @@
        }
       },
       {
-       "claim": "the sprinkling on the curtain is what fixes his place",
+       "claim": "other side: outer",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         13
+         15,
+         15
         ],
-        "quote": "ומזה על הפרוכת"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       }
      ],
@@ -1626,14 +1714,14 @@
      "value": "The blood on the golden altar, and where the priest stood",
      "claims": [
       {
-       "claim": "blood applied on the golden altar",
+       "claim": "blood on the golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "זה מזבח הזהב התחיל מחטא"
+        "quote": "זה מזבח הזהב"
        }
       },
       {
@@ -1657,7 +1745,7 @@
      "value": "The Mishnah: the altar 'before the Lord' is the golden altar. He applies blood at the northeast, northwest, southwest and southeast corners; R. Eliezer says he stood in his place and applied it. On all of them he gives the blood from below upward, except the one before him, where he gives it from above downward; Rashi explains this in line with R. Eliezer, while for the first Tanna each application is given from above downward. He sprinkles seven times on the altar's tohoro (its pure part). The remainder goes on the western base of the outer altar, and that of the outer altar on its southern base; both mix in the channel, go out to the Kidron valley and are sold to gardeners for fertilizer, and misuse applies to them. Then two baraitot of R. Nechemya: on Yom Kippur the priest sprinkled on the curtain from the inner side of the altar, and for the other bull (Rashi: the anointed priest's bull) from the outer side.",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "altar before the Lord is the golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1668,73 +1756,73 @@
        }
       },
       {
-       "claim": "he starts at the northeast and goes to the northwest",
+       "claim": "order of the four corners",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         2
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית"
-       }
-      },
-      {
-       "claim": "then southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
          3
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "R. Eliezer: he stood in his place and applied it",
+       "claim": "R. Eliezer",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "במקומו היה עומד ומחטא"
+        "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
        }
       },
       {
-       "claim": "from below upward except the one before him",
+       "claim": "upward on all",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "ועל כולן היה נותן מלמטה למעלה חוץ מזו"
+        "quote": "ועל כולן היה נותן מלמטה למעלה"
        }
       },
       {
-       "claim": "Rashi: with R. Eliezer the other corners allow an upward stroke",
+       "claim": "downward at the one before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "חוץ מזו שהיתה לפניו שהיה נותן מלמעלה למטה"
+       }
+      },
+      {
+       "claim": "Rashi ties this to R. Eliezer",
        "hebrew": {
         "src": "r",
         "lines": [
-         14,
-         14
+         13,
+         15
         ],
-        "quote": "שלשת הקרנות סמוכות לו יכול ליתן"
+        "quote": "וכיון שאין שלשת הקרנות סמוכות לו יכול ליתן מלמטה למעלה"
        }
       },
       {
-       "claim": "Rashi: for the first tanna each is from above downward",
+       "claim": "Rashi: for the first tanna each is downward",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "וצריך ליתן מלמעלה למטה"
+        "quote": "וכל מתנה ומתנה היתה בקרן שלפניו וסמוך לו וצריך ליתן מלמעלה למטה"
        }
       },
       {
-       "claim": "seven sprinklings on the tohoro of the altar",
+       "claim": "seven sprinklings on tohoro",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1745,7 +1833,7 @@
        }
       },
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "golden altar's remainder on western base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1756,7 +1844,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "outer altar's remainder on southern base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1767,29 +1855,51 @@
        }
       },
       {
-       "claim": "they mix in the channel and go out to Kidron",
+       "claim": "both mix in the channel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אלו ואלו מתערבין באמה"
+       }
+      },
+      {
+       "claim": "go out to Kidron valley",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ואלו מתערבין באמה ויוצאין לנחל קדרון"
+        "quote": "ויוצאין לנחל קדרון"
        }
       },
       {
-       "claim": "sold to gardeners and subject to misuse",
+       "claim": "sold to gardeners for fertilizer",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ונמכרין לגננין לזבל ומועלין בהן"
+        "quote": "ונמכרין לגננין לזבל"
        }
       },
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "misuse applies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומועלין בהן"
+       }
+      },
+      {
+       "claim": "Yom Kippur: inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1800,25 +1910,25 @@
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "other bull: outer side",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       },
       {
-       "claim": "Rashi: the second baraita concerns the anointed priest's bull",
+       "claim": "Rashi: anointed priest's bull",
        "hebrew": {
         "src": "r",
         "lines": [
-         45,
-         45
+         48,
+         48
         ],
-        "quote": "גבי פר כהן משיח"
+        "quote": "תניא אידך גבי פר כהן משיח"
        }
       }
      ],
@@ -1831,7 +1941,7 @@
      "value": "The Mishnah: the remainder of the blood is poured on the western base of the outer altar, and that of the outer altar on its southern base; both mix in the channel and go out to the Kidron valley, they are sold to gardeners for fertilizer, and misuse applies to them.",
      "claims": [
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "golden altar's remainder on western base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1842,7 +1952,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "outer altar's remainder on southern base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1853,25 +1963,47 @@
        }
       },
       {
-       "claim": "they mix in the channel and go out to Kidron",
+       "claim": "both mix in the channel",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
          8
         ],
-        "quote": "ואלו מתערבין באמה ויוצאין לנחל קדרון"
+        "quote": "אלו ואלו מתערבין באמה"
        }
       },
       {
-       "claim": "sold to gardeners and subject to misuse",
+       "claim": "go out to Kidron valley",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ונמכרין לגננין לזבל ומועלין בהן"
+        "quote": "ויוצאין לנחל קדרון"
+       }
+      },
+      {
+       "claim": "sold to gardeners for fertilizer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונמכרין לגננין לזבל"
+       }
+      },
+      {
+       "claim": "misuse applies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומועלין בהן"
        }
       }
      ],
@@ -1884,7 +2016,7 @@
      "value": "The golden altar; the Mishnah identifies it as the altar 'before the Lord' and also calls it the inner altar.",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "the term the Mishnah uses is golden altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1895,14 +2027,25 @@
        }
       },
       {
-       "claim": "the Mishnah also calls it the inner altar",
+       "claim": "it is the altar before the Lord",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אל המזבח אשר לפני ה'"
+       }
+      },
+      {
+       "claim": "the Mishnah also says inner altar",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "היה גומר על מזבח הפנימי"
+        "quote": "מזבח הפנימי"
        }
       }
      ],
@@ -1915,14 +2058,14 @@
      "value": "מִזְבַּח הַזָּהָב",
      "claims": [
       {
-       "claim": "term golden altar is on the page",
+       "claim": "Hebrew term on the page",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "מזבח הזהב"
+        "quote": "זה מזבח הזהב"
        }
       }
      ],
@@ -1935,14 +2078,14 @@
      "value": "mizbach hazahav",
      "claims": [
       {
-       "claim": "transliterates mizbach hazahav",
+       "claim": "mizbach hazahav transliterates the term",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "מזבח הזהב"
+        "quote": "זה מזבח הזהב"
        }
       }
      ],
@@ -1955,18 +2098,7 @@
      "value": "The remainder of the blood; the Mishnah has it poured on the western base of the outer altar.",
      "claims": [
       {
-       "claim": "meaning: remainder of the blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "ושירי הדם"
-       }
-      },
-      {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "remainder poured on western base of outer altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1986,14 +2118,14 @@
      "value": "שְׁיָרֵי הַדָּם",
      "claims": [
       {
-       "claim": "term remainder of the blood is on the page",
+       "claim": "shyarei hadam stands on line 6 with a prefix",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "ושירי הדם"
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
        }
       }
      ],
@@ -2006,14 +2138,14 @@
      "value": "shyarei hadam",
      "claims": [
       {
-       "claim": "transliterates shyarei hadam",
+       "claim": "transliterates the words for remainder of the blood",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "ושירי הדם"
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
        }
       }
      ],
@@ -2026,7 +2158,7 @@
      "value": "Misuse of consecrated property applies. Rashi: it is forbidden to benefit from the blood without payment.",
      "claims": [
       {
-       "claim": "misuse applies to the blood",
+       "claim": "misuse applies to them",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2037,14 +2169,14 @@
        }
       },
       {
-       "claim": "Rashi: benefit without payment is forbidden",
+       "claim": "Rashi: no benefit without payment",
        "hebrew": {
         "src": "r",
         "lines": [
-         33,
+         32,
          33
         ],
-        "quote": "איסור ליהנות בלא דמים"
+        "quote": "יש בהן איסור ליהנות בלא דמים"
        }
       }
      ],
@@ -2057,7 +2189,7 @@
      "value": "מוֹעֲלִין",
      "claims": [
       {
-       "claim": "term mo'alin is on the page",
+       "claim": "the word mo'alin, with prefix",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2097,7 +2229,7 @@
      "value": "The curtain on which the priest sprinkles the blood.",
      "claims": [
       {
-       "claim": "the curtain receives the sprinkling",
+       "claim": "priest sprinkles on the curtain",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2117,14 +2249,14 @@
      "value": "פָּרוֹכֶת",
      "claims": [
       {
-       "claim": "term parochet is on the page",
+       "claim": "the word parochet, with prefix",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "על הפרוכת"
+        "quote": "ומזה על הפרוכת"
        }
       }
      ],
@@ -2144,7 +2276,7 @@
          10,
          10
         ],
-        "quote": "על הפרוכת"
+        "quote": "ומזה על הפרוכת"
        }
       }
      ],
@@ -2157,18 +2289,18 @@
      "value": "The two baraitot mirror each other: the first starts from the bull brought for all the mitzvot and shows that Yom Kippur is different; the second starts from Yom Kippur and shows that the other bull is different.",
      "claims": [
       {
-       "claim": "with the bull for all the mitzvot the priest stands outside the altar",
+       "claim": "first baraita starts from the bull for all the mitzvot",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
+         9,
          10
         ],
-        "quote": "בפר הבא על כל המצות שכהן עומד חוץ למזבח"
+        "quote": "אמר רבי נחמיה לפי שמצינו בפר הבא על כל המצות"
        }
       },
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "Yom Kippur is different",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2179,25 +2311,25 @@
        }
       },
       {
-       "claim": "on Yom Kippur the priest stands inside the altar",
+       "claim": "second starts from Yom Kippur",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         12,
          13
         ],
-        "quote": "של יום הכפורים שכהן עומד לפנים מן המזבח"
+        "quote": "בפר ושעיר של יום הכפורים שכהן עומד לפנים מן המזבח ומזה על הפרוכת"
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "the other bull is different",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       }
      ],
@@ -2210,18 +2342,18 @@
      "value": "R. Nechemya reads each verse as blocking that comparison. 'And he shall go out to the altar': where was he until then? On the inner side of the altar. 'The altar of the incense of spices before the Lord': the altar is before the Lord and the priest is not before the Lord, so he stands on the outer side of the altar and sprinkles. Rashi: the altar comes between the priest and the curtain.",
      "claims": [
       {
-       "claim": "each verse blocks the comparison",
+       "claim": "the verse blocks the comparison",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          11
         ],
-        "quote": "יכול אף זה כן תלמוד לומר"
+        "quote": "יכול אף זה כן תלמוד לומר ויצא אל המזבח"
        }
       },
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "he had been on the inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2243,25 +2375,25 @@
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "stands outside and sprinkles",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       },
       {
-       "claim": "Rashi: the altar comes between priest and curtain",
+       "claim": "Rashi: altar comes between priest and curtain",
        "hebrew": {
         "src": "r",
         "lines": [
-         50,
+         49,
          50
         ],
-        "quote": "מפסיק בין הכהן לפרוכת"
+        "quote": "המזבח מפסיק בין הכהן לפרוכת"
        }
       }
      ],
@@ -2274,36 +2406,36 @@
      "value": "Blood is sprinkled on the curtain both on Yom Kippur and with the bull brought for all the mitzvot, so one might think the priest stands in the same place in both.",
      "claims": [
       {
-       "claim": "with the bull for all the mitzvot the priest stands outside the altar",
+       "claim": "sprinkling on the curtain on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בפר ושעיר של יום הכפורים שכהן עומד לפנים מן המזבח ומזה על הפרוכת"
+       }
+      },
+      {
+       "claim": "sprinkling on it with the other bull",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "בפר הבא על כל המצות שכהן עומד חוץ למזבח"
+        "quote": "שכהן עומד חוץ למזבח ומזה על הפרוכת"
        }
       },
       {
-       "claim": "on Yom Kippur the priest stands inside the altar",
+       "claim": "one might think the same applies",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         13
+         11,
+         11
         ],
-        "quote": "של יום הכפורים שכהן עומד לפנים מן המזבח"
-       }
-      },
-      {
-       "claim": "one might think the same place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "יכול אף זה כן"
+        "quote": "יכול אף זה כן תלמוד לומר ויצא אל המזבח"
        }
       }
      ],
@@ -2316,7 +2448,7 @@
      "value": "What do the words 'and he shall go out to the altar' and 'before the Lord' teach about where the priest stood?",
      "claims": [
       {
-       "claim": "first verse asked",
+       "claim": "what and he shall go out teaches",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2327,14 +2459,25 @@
        }
       },
       {
-       "claim": "second verse asked",
+       "claim": "what before the Lord teaches",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "לפני ה' מה תלמוד לומר"
+        "quote": "תניא אידך לפני ה' מה תלמוד לומר"
+       }
+      },
+      {
+       "claim": "about where he stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "היכן היה לפנים מן המזבח"
        }
       }
      ],
@@ -2347,7 +2490,7 @@
      "value": "Learners take 'before the Lord' in the second baraita as describing the priest. R. Nechemya reads it of the altar: the altar is before the Lord, and the priest is not.",
      "claims": [
       {
-       "claim": "R. Nechemya reads it of the altar, not the priest",
+       "claim": "before the Lord is said of the altar, not the priest",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2367,7 +2510,7 @@
      "value": "Yom Kippur: inner side of the altar, then 'he shall go out'. The other bull: outer side, the altar 'before the Lord' and not the priest.",
      "claims": [
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "Yom Kippur: inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2378,36 +2521,36 @@
        }
       },
       {
-       "claim": "'go out' verse",
+       "claim": "then and he shall go out",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          11
         ],
-        "quote": "תלמוד לומר ויצא אל המזבח"
+        "quote": "יכול אף זה כן תלמוד לומר ויצא אל המזבח"
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "other bull: outer side",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       },
       {
-       "claim": "altar before the Lord and not the priest",
+       "claim": "altar before the Lord, not the priest",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "מזבח לפני ה' ואין כהן"
+        "quote": "מזבח לפני ה' ואין כהן לפני ה'"
        }
       }
      ],
@@ -2420,7 +2563,7 @@
      "value": "Each baraita answers its own question: on Yom Kippur the priest stood on the inner side of the altar, and for the other bull (Rashi: the anointed priest's bull) he stands on the outer side. The Mishnah records the first view and R. Eliezer side by side.",
      "claims": [
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "first baraita's answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2431,47 +2574,47 @@
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "second baraita's answer",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       },
       {
-       "claim": "Rashi: the second baraita concerns the anointed priest's bull",
+       "claim": "Rashi: anointed priest's bull",
        "hebrew": {
         "src": "r",
         "lines": [
-         45,
-         45
+         48,
+         48
         ],
-        "quote": "גבי פר כהן משיח"
+        "quote": "תניא אידך גבי פר כהן משיח"
        }
       },
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "Mishnah's first view, circling",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
-         1
+         2,
+         3
         ],
-        "quote": "זה מזבח הזהב"
+        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "R. Eliezer: he stood in his place and applied it",
+       "claim": "R. Eliezer beside it",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "במקומו היה עומד ומחטא"
+        "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
        }
       }
      ],
@@ -2484,7 +2627,18 @@
      "value": "R. Nechemya learns from 'and he shall go out to the altar' that on Yom Kippur the priest had been on the inner side of the altar, and from 'before the Lord' that for the other bull (Rashi: the anointed priest's bull) he stands on the outer side.",
      "claims": [
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "learned from and he shall go out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יכול אף זה כן תלמוד לומר ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "he had been on the inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2495,25 +2649,36 @@
        }
       },
       {
-       "claim": "'before the Lord' teaches the outer side",
+       "claim": "learned from before the Lord",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "מזבח לפני ה' ואין כהן לפני ה' הא כיצד עומד חוץ למזבח"
+        "quote": "מזבח לפני ה' ואין כהן לפני ה'"
        }
       },
       {
-       "claim": "Rashi: the second baraita concerns the anointed priest's bull",
+       "claim": "other bull: outer side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
+       }
+      },
+      {
+       "claim": "Rashi: anointed priest's bull",
        "hebrew": {
         "src": "r",
         "lines": [
-         45,
-         45
+         48,
+         48
         ],
-        "quote": "גבי פר כהן משיח"
+        "quote": "תניא אידך גבי פר כהן משיח"
        }
       }
      ],
@@ -2526,7 +2691,7 @@
      "value": "derivation_principle",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway states what two verses teach, so a derivation principle label fits."
+     "note": "The takeaway states what R. Nechemya derives from each of two verses about where the priest stood."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2534,25 +2699,25 @@
      "value": "R. Nechemya: on Yom Kippur he stands on the inner side of the altar; with the bull brought for all the mitzvot he stands on the outer side.",
      "claims": [
       {
-       "claim": "on Yom Kippur the priest stands inside the altar",
+       "claim": "Yom Kippur: inner side",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         12,
          13
         ],
-        "quote": "של יום הכפורים שכהן עומד לפנים מן המזבח"
+        "quote": "בפר ושעיר של יום הכפורים שכהן עומד לפנים מן המזבח ומזה על הפרוכת"
        }
       },
       {
-       "claim": "with the bull for all the mitzvot the priest stands outside the altar",
+       "claim": "bull for all the mitzvot: outer side",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "בפר הבא על כל המצות שכהן עומד חוץ למזבח"
+        "quote": "שכהן עומד חוץ למזבח ומזה על הפרוכת"
        }
       }
      ],
@@ -2565,14 +2730,14 @@
      "value": "The priest stands in the same place whenever he sprinkles blood on the curtain.",
      "claims": [
       {
-       "claim": "the premise the baraita rejects",
+       "claim": "the assumption the baraita raises and rejects",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
-         14
+         11,
+         11
         ],
-        "quote": "יכול אף זה כן"
+        "quote": "יכול אף זה כן תלמוד לומר ויצא אל המזבח"
        }
       }
      ],
@@ -2585,7 +2750,7 @@
      "value": "The Mishnah: it is poured on the western base of the outer altar. The remainder from the outer altar goes on that altar's southern base.",
      "claims": [
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "western base of the outer altar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2596,7 +2761,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "outer altar's own remainder on southern base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2616,14 +2781,14 @@
      "value": "The remainder of the blood from the golden altar is poured at the golden altar itself.",
      "claims": [
       {
-       "claim": "the remainder is in fact poured on the outer altar",
+       "claim": "error refuted: it is poured at the outer altar",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "על יסוד מערבי של מזבח החיצון"
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
        }
       }
      ],
@@ -2636,26 +2801,50 @@
      "value": "Background from 58a: R. Yoshiya and R. Yonatan disagree whether the bull's blood and the goat's blood are mixed together or each is applied by itself.",
      "claims": [
       {
-       "claim": "R. Yonatan: each applied by itself",
+       "claim": "R. Yonatan: each by itself",
        "hebrew": {
         "src": "p",
         "lines": [
          1,
-         1
+         2
         ],
-        "quote": "רבי יונתן אומר מזה בפני עצמו ומזה בפני"
+        "quote": "רבי יונתן אומר מזה בפני עצמו ומזה בפני עצמו"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "R. Yoshiya says once, so mixed",
+       "claim": "other view: mixed together",
        "hebrew": {
         "src": "p",
         "lines": [
-         2,
-         2
+         7,
+         7
         ],
-        "quote": "אמר לו רבי יאשיה והלא כבר נאמר"
+        "quote": "שיהיו מעורבין זה בזה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the mixed view is R. Yoshiya's",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וסתמא כרבי יאשיה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the blood of bull and goat",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ולקח מדם הפר ומדם השעיר"
        },
        "previousAmudContext": true
       }
@@ -2669,7 +2858,7 @@
      "value": "Two altars are named here: the golden altar, which the Mishnah also calls the inner altar, and the outer altar.",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
+       "claim": "golden altar named",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2680,14 +2869,14 @@
        }
       },
       {
-       "claim": "inner altar named",
+       "claim": "called the inner altar",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "על מזבח הפנימי"
+        "quote": "מזבח הפנימי"
        }
       },
       {
@@ -2695,10 +2884,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
-         3
+         7,
+         7
         ],
-        "quote": "על מזבח החיצון"
+        "quote": "ושל מזבח החיצון היה שופך אל יסוד דרומי"
        }
       }
      ],
@@ -2711,7 +2900,7 @@
      "value": "That until then the priest had been standing on the inner side of the altar, unlike the priest with the bull brought for all the mitzvot, who stands on the outer side when he sprinkles on the curtain.",
      "claims": [
       {
-       "claim": "'go out' shows he had been on the inner side",
+       "claim": "he had been on the inner side",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2722,14 +2911,14 @@
        }
       },
       {
-       "claim": "with the bull for all the mitzvot the priest stands outside the altar",
+       "claim": "unlike the bull for all the mitzvot",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "בפר הבא על כל המצות שכהן עומד חוץ למזבח"
+        "quote": "שכהן עומד חוץ למזבח ומזה על הפרוכת"
        }
       }
      ],
@@ -2742,25 +2931,25 @@
      "value": "What does R. Nechemya learn from 'and he shall go out to the altar'?",
      "claims": [
       {
-       "claim": "the question is about R. Nechemya on 'go out'",
+       "claim": "what the verse teaches",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "אמר רבי נחמיה"
+        "quote": "ויצא אל המזבח מה תלמוד לומר"
        }
       },
       {
-       "claim": "the verse asked about",
+       "claim": "R. Nechemya's statement",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
-         11
+         9,
+         10
         ],
-        "quote": "תלמוד לומר ויצא אל המזבח"
+        "quote": "אמר רבי נחמיה לפי שמצינו בפר הבא על כל המצות"
        }
       }
      ],
@@ -2784,14 +2973,14 @@
        }
       },
       {
-       "claim": "for the other bull he stands on the outer side",
+       "claim": "so he stands outside and sprinkles",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "עומד חוץ למזבח ומזה"
+        "quote": "הא כיצד עומד חוץ למזבח ומזה"
        }
       }
      ],
@@ -2804,14 +2993,14 @@
      "value": "In the second baraita, who or what is 'before the Lord', and what follows from it?",
      "claims": [
       {
-       "claim": "second baraita asks about 'before the Lord'",
+       "claim": "second baraita on before the Lord",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "לפני ה' מה תלמוד לומר"
+        "quote": "תניא אידך לפני ה' מה תלמוד לומר"
        }
       }
      ],
@@ -2824,7 +3013,7 @@
      "value": "The remainder from the golden altar on the western base of the outer altar, and the remainder from the outer altar on its southern base.",
      "claims": [
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "golden altar's remainder",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2835,7 +3024,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "outer altar's remainder",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2855,14 +3044,25 @@
      "value": "Where are the two remainders of blood poured?",
      "claims": [
       {
-       "claim": "two remainders of blood are poured",
+       "claim": "first remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ושירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
+       }
+      },
+      {
+       "claim": "second remainder",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          7
         ],
-        "quote": "היה שופך אל יסוד דרומי"
+        "quote": "ושל מזבח החיצון היה שופך אל יסוד דרומי"
        }
       }
      ],
@@ -2875,36 +3075,14 @@
      "value": "The golden altar seen from above, with the Mishnah's order: northeast, northwest, southwest, southeast",
      "claims": [
       {
-       "claim": "the altar before the Lord is the golden altar",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "זה מזבח הזהב"
-       }
-      },
-      {
-       "claim": "he starts at the northeast and goes to the northwest",
+       "claim": "four corners in the Mishnah's order",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         2
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית"
-       }
-      },
-      {
-       "claim": "then southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
          3
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       }
      ],
@@ -2917,7 +3095,7 @@
      "value": "diagram",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "A top view with a corner order is naturally a diagram."
+     "note": "An overhead plan with four corners in order is a diagram of the altar."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2925,25 +3103,36 @@
      "value": "Where the priest stands: on Yom Kippur between the altar and the curtain; for the bull brought for all the mitzvot, with the altar between him and the curtain (Rashi)",
      "claims": [
       {
-       "claim": "on Yom Kippur the priest stands inside the altar",
+       "claim": "Yom Kippur: inner side of the altar",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         13
+         11,
+         11
         ],
-        "quote": "של יום הכפורים שכהן עומד לפנים מן המזבח"
+        "quote": "היכן היה לפנים מן המזבח"
        }
       },
       {
-       "claim": "with the bull for all the mitzvot the priest stands outside the altar",
+       "claim": "other bull: outside the altar",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "בפר הבא על כל המצות שכהן עומד חוץ למזבח"
+        "quote": "שכהן עומד חוץ למזבח ומזה על הפרוכת"
+       }
+      },
+      {
+       "claim": "Rashi: not between altar and curtain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ואינו עומד בין המזבח לפרוכת"
        }
       },
       {
@@ -2951,10 +3140,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         50,
+         49,
          50
         ],
-        "quote": "מפסיק בין הכהן לפרוכת"
+        "quote": "המזבח מפסיק בין הכהן לפרוכת"
        }
       }
      ],
@@ -2967,7 +3156,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item sets two standing positions against each other, a contrast."
+     "note": "The item sets two standing places side by side, so contrast fits."
     },
     {
      "path": "visualizableElements[2].item",
@@ -2975,7 +3164,7 @@
      "value": "The outer altar: remainder from the golden altar on the western base, remainder from the outer altar on the southern base, both mixing in the channel that goes out to the Kidron valley",
      "claims": [
       {
-       "claim": "remainder goes on the western base of the outer altar",
+       "claim": "western base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2986,7 +3175,7 @@
        }
       },
       {
-       "claim": "outer altar's blood goes on its southern base",
+       "claim": "southern base",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2997,14 +3186,25 @@
        }
       },
       {
-       "claim": "they mix in the channel and go out to Kidron",
+       "claim": "both mix in the channel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אלו ואלו מתערבין באמה"
+       }
+      },
+      {
+       "claim": "go out to the Kidron valley",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "ואלו מתערבין באמה ויוצאין לנחל קדרון"
+        "quote": "ויוצאין לנחל קדרון"
        }
       }
      ],
@@ -3017,7 +3217,7 @@
      "value": "diagram",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The base locations and channel flow are a spatial diagram."
+     "note": "The item maps two pouring places and one channel, which is a spatial diagram."
     }
    ]
   },
@@ -3033,82 +3233,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Checked every authored field on two orders, Shmuel, Rami bar Yechezkel suggestion and rejection against the Hebrew; no leftover error seen."
+     "note": "Corner orders on lines 16 to 19 are given correctly throughout."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked speakers and Rashi labels in the fields on two orders, Shmuel, Rami bar Yechezkel suggestion and rejection."
+     "note": "R. Akiva, R. Yosei HaGelili, Shmuel and Rami bar Yechezkel are each named as printed."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared steps, learning and quiz attributions for two orders, Shmuel, Rami bar Yechezkel suggestion and rejection; they agree."
+     "note": "R. Akiva is consistently the one who does not learn inside from outside (line 29)."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor and quiz with the steps; same conclusion."
+     "note": "The rejected suggestion is always presented as rejected."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Looked at resolution and takeaway; nothing beyond what these lines settle is claimed (catchword shows more follows)."
+     "note": "The resolution says no decision is made between the two tannaim."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Looked for the alternative explanations of the next amud; none is stated."
+     "note": "The alternatives about circling by hand or foot on 59a are not mentioned."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Each claim quoted to a Gemara or Rashi line of this amud (previous amud only for background)."
+     "note": "Each statement was matched to lines 15 to 29 or Rashi 52 to 61."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the lines."
+     "note": "Three quiz items checked against lines 16 to 19, 21 to 22 and 23 to 29."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "Final ruling field has no entry for this topic."
+     "note": "The ruling field is empty, which fits an undecided dispute."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the page summary and topic overview against lines 1 to 33."
+     "note": "display.whats follows lines 16 to 29 in order."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields; only the loose 'opposite points' wording in ahaMoment, logged S3, not stale."
+     "note": "coreTension and coreMove checked against lines 22 to 29."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read both misconceptions and corrections against the lines."
+     "note": "Both corrections match lines 20 to 22 and 27 to 29."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "No related sugya description is authored for this topic."
+     "note": "No related sugya is listed here."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked corner orders and positions in the visual items."
+     "note": "Routes and the oxen's order match lines 16 to 19 and 24 to 25."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared step and quiz source links with the lines that carry the words."
+     "note": "Links for the suggestion and rejection stand on lines 23 and 26 to 29."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Claims rest on lines inside this topic's range."
+     "note": "All links lie on lines 16 to 29."
     }
    ],
    "entries": [
@@ -3118,36 +3318,25 @@
      "value": "Baraita: southeast first or northeast first",
      "claims": [
       {
-       "claim": "baraita on where he began",
+       "claim": "southeast first",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         18
         ],
-        "quote": "תנו רבנן התחיל מחטא ויורד מהיכן היה מתחיל"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
-       }
-      },
-      {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "northeast first",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         19
         ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       }
      ],
@@ -3171,51 +3360,40 @@
        }
       },
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva's order",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili's order",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
-       }
-      },
-      {
-       "claim": "and goes on southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "Rashi: R. Akiva holds there were two curtains",
+       "claim": "Rashi: two curtains for R. Akiva",
        "hebrew": {
         "src": "r",
         "lines": [
          53,
          53
         ],
-        "quote": "קסבר שתי פרוכת היו"
+        "quote": "קסבר שתי פרוכת היו והחיצונה פרופה מן הדרום"
        }
       },
       {
-       "claim": "Rashi: he exits by the south",
+       "claim": "comes out by the south",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3226,18 +3404,18 @@
        }
       },
       {
-       "claim": "Rashi: R. Yosei HaGelili holds like R. Yosei, one curtain",
+       "claim": "R. Yosei HaGelili like R. Yosei, one curtain",
        "hebrew": {
         "src": "r",
         "lines": [
-         56,
+         55,
          56
         ],
-        "quote": "כרבי יוסי דמתני' דאמר לא היתה שם אלא פרוכת אחת"
+        "quote": "סבר לה כרבי יוסי דמתני' דאמר לא היתה שם אלא פרוכת אחת"
        }
       },
       {
-       "claim": "Rashi: he exits by the north",
+       "claim": "comes out by the north",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3257,7 +3435,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 16 to 19 give two named tannaim with different orders, a dispute."
+     "note": "Two named tannaim give opposite corner orders in one baraita."
     },
     {
      "path": "argumentFlow[yoma-058b-l19].label",
@@ -3265,25 +3443,14 @@
      "value": "Where one begins, the other ends",
      "claims": [
       {
-       "claim": "where R. Yosei HaGelili begins R. Akiva ends",
+       "claim": "one begins where the other ends",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         19
-        ],
-        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא"
-       }
-      },
-      {
-       "claim": "where R. Akiva begins R. Yosei HaGelili ends",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
          20
         ],
-        "quote": "מקום שרבי עקיבא מתחיל שם רבי יוסי הגלילי פוסק"
+        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא פוסק"
        }
       }
      ],
@@ -3296,18 +3463,18 @@
      "value": "The place where R. Yosei HaGelili begins is where R. Akiva ends, and the place where R. Akiva begins is where R. Yosei HaGelili ends.",
      "claims": [
       {
-       "claim": "where R. Yosei HaGelili begins R. Akiva ends",
+       "claim": "R. Yosei HaGelili begins, R. Akiva ends",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         19
+         20
         ],
-        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא"
+        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא פוסק"
        }
       },
       {
-       "claim": "where R. Akiva begins R. Yosei HaGelili ends",
+       "claim": "R. Akiva begins, R. Yosei HaGelili ends",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3327,7 +3494,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 19 and 20 spell out how the two orders relate, an explanation."
+     "note": "Lines 19 and 20 only observe how the two orders relate to each other."
     },
     {
      "path": "argumentFlow[yoma-058b-l20].label",
@@ -3335,25 +3502,25 @@
      "value": "All agree: not at the corner he meets first; Shmuel's verse",
      "claims": [
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "not at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       },
       {
-       "claim": "Shmuel: the verse, until he has gone out past the whole altar",
+       "claim": "Shmuel's verse",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "אמר שמואל דאמר קרא ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
        }
       }
      ],
@@ -3366,36 +3533,47 @@
      "value": "All agree, in any case, that at the corner he meets first he does not do it. Rashi: he comes from the west, so he meets the west side of the altar first. What is the reason? Shmuel: because the verse says 'and he shall go out to the altar', until he has gone out past the whole altar.",
      "claims": [
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "all agree",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       },
       {
-       "claim": "Rashi: he comes from the west and meets the west side first",
+       "claim": "Rashi: comes from the west and meets west side first",
        "hebrew": {
         "src": "r",
         "lines": [
-         58,
+         57,
          58
         ],
-        "quote": "המערב הוא בא ובמערבה של מזבח פוגע תחילה"
+        "quote": "מן המערב הוא בא ובמערבה של מזבח פוגע תחילה"
        }
       },
       {
-       "claim": "Shmuel: the verse, until he has gone out past the whole altar",
+       "claim": "Shmuel cites the verse",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "אמר שמואל דאמר קרא ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "until he is out past the whole altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       }
      ],
@@ -3408,7 +3586,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The common ground is stated and Shmuel gives its reason, so explanation fits."
+     "note": "Shmuel supplies the reason, asked with 'mai taama', for a point on which both sides agree."
     },
     {
      "path": "argumentFlow[yoma-058b-l22].label",
@@ -3416,7 +3594,7 @@
      "value": "For R. Akiva, let him go round by the right",
      "claims": [
       {
-       "claim": "the Gemara asks that R. Akiva go round to the right",
+       "claim": "let him go round by the right",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3436,7 +3614,7 @@
      "value": "The Gemara asks: and for R. Akiva, let him go round by way of the right. Rashi: R. Akiva's order goes from the southeast by way of the left to the southwest.",
      "claims": [
       {
-       "claim": "the Gemara asks that R. Akiva go round to the right",
+       "claim": "the question on R. Akiva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3447,14 +3625,14 @@
        }
       },
       {
-       "claim": "Rashi: from southeast by the left to southwest",
+       "claim": "Rashi: southeast by the left to southwest",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
          55
         ],
-        "quote": "ומתחיל שם וחוזר דרך שמאל למערבית דרומית"
+        "quote": "יוצא למזרחית דרומית ומתחיל שם וחוזר דרך שמאל למערבית דרומית"
        }
       }
      ],
@@ -3467,7 +3645,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The words on line 22 ask why R. Akiva does not turn right."
+     "note": "The Gemara asks why R. Akiva's route is not by the right (line 22)."
     },
     {
      "path": "argumentFlow[yoma-058b-l23].label",
@@ -3475,7 +3653,7 @@
      "value": "Suggestion: they disagree about Rami bar Yechezkel's teaching",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "the suggestion",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3495,7 +3673,7 @@
      "value": "Let us say that they disagree about Rami bar Yechezkel. He said of the sea that Solomon made, which stood on twelve oxen, three facing north, three west, three south and three east: you have learned that all turns that you turn are to be only by way of the right, to the east. Rashi: the verse counts round the sea by way of the right. On this suggestion, one master accepts his teaching and one does not.",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "let us say they disagree",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3506,69 +3684,58 @@
        }
       },
       {
-       "claim": "sea on twelve oxen, three north and three west",
+       "claim": "the sea on twelve oxen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
+       }
+      },
+      {
+       "claim": "three to each side",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
-        ],
-        "quote": "שלמה עומד על שנים עשר בקר שלשה פונים צפונה ושלשה פונים ימה"
-       }
-      },
-      {
-       "claim": "three south and three east",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
          25
         ],
-        "quote": "ושלשה פונים נגבה ושלשה פונים מזרחה"
+        "quote": "שלשה פונים צפונה ושלשה פונים ימה ושלשה פונים נגבה ושלשה פונים מזרחה"
        }
       },
       {
-       "claim": "Rami bar Yechezkel: all turns are by way of the right",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "כל פינות שאתה פונה לא יהו אלא דרך ימין"
-       }
-      },
-      {
-       "claim": "turns by the right, to the east",
+       "claim": "all turns by the right, to the east",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          27
         ],
-        "quote": "דרך ימין למזרח"
+        "quote": "שכל פינות שאתה פונה לא יהו אלא דרך ימין למזרח"
        }
       },
       {
-       "claim": "Rashi: the verse counts round the sea by the right",
+       "claim": "Rashi: verse counts by the right",
        "hebrew": {
         "src": "r",
         "lines": [
          59,
-         59
+         60
         ],
-        "quote": "מקרא זה מונה והולך דרך ימין"
+        "quote": "מקרא זה מונה והולך דרך ימין המקיף את הים"
        }
       },
       {
-       "claim": "one master accepts and one does not",
+       "claim": "one master accepts, one does not",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "מר אית ליה דרמי בר יחזקאל ומר לית ליה"
+        "quote": "מר אית ליה דרמי בר יחזקאל ומר לית ליה דרמי בר יחזקאל"
        }
       }
      ],
@@ -3581,7 +3748,7 @@
      "value": "proposal",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The Gemara opens with leima, floating a basis for the dispute, a proposal."
+     "note": "The word 'leima' introduces a tentative explanation of the dispute."
     },
     {
      "path": "argumentFlow[yoma-058b-l27].label",
@@ -3589,25 +3756,25 @@
      "value": "Rejected: they disagree whether the inside is learned from the outside",
      "claims": [
       {
-       "claim": "the suggestion is rejected",
+       "claim": "rejected",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          28
         ],
-        "quote": "לא דכולי עלמא אית להו"
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "inside from outside is the issue",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         29,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
@@ -3620,30 +3787,52 @@
      "value": "No, all accept Rami bar Yechezkel's teaching. Here they disagree about this: one master holds that we learn the inside from the outside, and one master holds that we do not learn the inside from the outside.",
      "claims": [
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "all accept the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "here they disagree about this",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "והכא בהא קא מיפלגי"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "one learns inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
+       }
+      },
+      {
+       "claim": "one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "Remark, not a defect: no field says plainly that the turn by the right is practised at the outer altar, which is how R. Akiva can accept it and still go left inside; Rashi 61 (the ramp) only hints at it."
     },
     {
      "path": "argumentFlow[yoma-058b-l27].type",
@@ -3651,7 +3840,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The word lo on line 27 rejects the proposal before giving another basis."
+     "note": "The word 'la' dismisses the suggestion and puts another ground of dispute in its place."
     },
     {
      "path": "difficulty",
@@ -3659,7 +3848,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The dispute needs spatial tracking and a rejected suggestion, so intermediate fits."
+     "note": "The topic follows a dispute, a suggestion and its rejection, and needs the corners kept in mind."
     },
     {
      "path": "display.hint",
@@ -3667,14 +3856,25 @@
      "value": "If both sages accept that all turns are by way of the right, what do they disagree about?",
      "claims": [
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "both accept",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "turns by the right",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "לא יהו אלא דרך ימין"
        }
       },
       {
@@ -3698,14 +3898,25 @@
      "value": "Which corner first: R. Akiva and R. Yosei HaGelili",
      "claims": [
       {
-       "claim": "R. Akiva and R. Yosei HaGelili on the first corner",
+       "claim": "R. Akiva's first corner",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
+         16,
          18
         ],
-        "quote": "דברי רבי עקיבא רבי יוסי הגלילי אומר"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
+       }
+      },
+      {
+       "claim": "R. Yosei HaGelili's first corner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       }
      ],
@@ -3718,84 +3929,73 @@
      "value": "A baraita: R. Akiva has him begin at the southeast corner and go on to the southwest, northwest and northeast; R. Yosei HaGelili has him begin at the northeast and go on to the northwest, southwest and southeast. Where one begins, the other ends. All agree that he does not apply blood first at the corner he meets first; Shmuel: 'and he shall go out to the altar' means until he has gone out past the whole altar. The Gemara asks why R. Akiva does not have him go round by the right, and suggests that they disagree about Rami bar Yechezkel's teaching that all turns are by way of the right. It rejects this: all accept that teaching, and they disagree whether the inside is learned from the outside.",
      "claims": [
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva's order",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili's order",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         19
         ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "and goes on southwest and southeast",
+       "claim": "one ends where the other begins",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         19
+         20
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא פוסק"
        }
       },
       {
-       "claim": "where R. Yosei HaGelili begins R. Akiva ends",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא"
-       }
-      },
-      {
-       "claim": "where R. Akiva begins R. Yosei HaGelili ends",
+       "claim": "all agree not at corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         20
-        ],
-        "quote": "מקום שרבי עקיבא מתחיל שם רבי יוסי הגלילי פוסק"
-       }
-      },
-      {
-       "claim": "all agree he does not apply at the corner met first",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       },
       {
-       "claim": "Shmuel: the verse, until he has gone out past the whole altar",
+       "claim": "Shmuel's verse",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "אמר שמואל דאמר קרא ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
        }
       },
       {
-       "claim": "the Gemara asks that R. Akiva go round to the right",
+       "claim": "past the whole altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עד דנפיק מכוליה מזבח"
+       }
+      },
+      {
+       "claim": "question on R. Akiva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3806,7 +4006,7 @@
        }
       },
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "suggested dispute",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3817,36 +4017,36 @@
        }
       },
       {
-       "claim": "Rami bar Yechezkel: all turns are by way of the right",
+       "claim": "turns by the right",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         26
+         27
         ],
-        "quote": "כל פינות שאתה פונה לא יהו אלא דרך ימין"
+        "quote": "שכל פינות שאתה פונה לא יהו אלא דרך ימין למזרח"
        }
       },
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "rejected, all accept",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         29,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
@@ -3859,25 +4059,25 @@
      "value": "By way of the right; Rami bar Yechezkel teaches that all turns are to be only this way.",
      "claims": [
       {
-       "claim": "by way of the right",
+       "claim": "by way of the right only",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "אלא דרך ימין"
+        "quote": "לא יהו אלא דרך ימין"
        }
       },
       {
-       "claim": "Rami bar Yechezkel: all turns are by way of the right",
+       "claim": "the teaching is Rami bar Yechezkel's on Solomon's sea",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         26
+         23,
+         24
         ],
-        "quote": "כל פינות שאתה פונה לא יהו אלא דרך ימין"
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
        }
       }
      ],
@@ -3890,14 +4090,14 @@
      "value": "דֶּרֶךְ יָמִין",
      "claims": [
       {
-       "claim": "term derech yamin is on the page",
+       "claim": "derech yamin appears in the question",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         26
+         22,
+         22
         ],
-        "quote": "דרך ימין"
+        "quote": "ולרבי עקיבא נקיף דרך ימין"
        }
       }
      ],
@@ -3917,7 +4117,7 @@
          22,
          22
         ],
-        "quote": "דרך ימין"
+        "quote": "ולרבי עקיבא נקיף דרך ימין"
        }
       }
      ],
@@ -3930,14 +4130,25 @@
      "value": "We learn the inside from the outside; the Gemara says here that the two sages disagree about this.",
      "claims": [
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "one master learns inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
+       }
+      },
+      {
+       "claim": "they disagree about this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "והכא בהא קא מיפלגי"
        }
       }
      ],
@@ -3950,14 +4161,14 @@
      "value": "יָלְפִינַן פְּנִים מִחוּץ",
      "claims": [
       {
-       "claim": "term learning inside from outside",
+       "claim": "the phrase itself",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
        }
       }
      ],
@@ -3977,7 +4188,7 @@
          28,
          29
         ],
-        "quote": "ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
        }
       }
      ],
@@ -3990,7 +4201,7 @@
      "value": "The sea that Solomon made, standing on twelve oxen; Rashi: the bronze sea.",
      "claims": [
       {
-       "claim": "sea of Solomon on twelve oxen",
+       "claim": "Solomon's sea on twelve oxen",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4021,14 +4232,14 @@
      "value": "יָם שֶׁעָשָׂה שְׁלֹמֹה",
      "claims": [
       {
-       "claim": "term the sea Solomon made",
+       "claim": "the phrase itself",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "ים שעשה שלמה"
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
        }
       }
      ],
@@ -4048,7 +4259,7 @@
          23,
          24
         ],
-        "quote": "ים שעשה שלמה"
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
        }
       }
      ],
@@ -4061,18 +4272,18 @@
      "value": "The two orders start and end at opposite points: where R. Yosei HaGelili begins R. Akiva ends, and where R. Akiva begins R. Yosei HaGelili ends. Yet both agree that he does not apply blood first at the corner he meets first.",
      "claims": [
       {
-       "claim": "where R. Yosei HaGelili begins R. Akiva ends",
+       "claim": "first pair of opposite points",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         19
+         20
         ],
-        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא"
+        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא פוסק"
        }
       },
       {
-       "claim": "where R. Akiva begins R. Yosei HaGelili ends",
+       "claim": "second pair",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4083,24 +4294,19 @@
        }
       },
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "both agree about the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "",
-     "defect": "S3: 'start and end at opposite points' is loose, since the northeast and southeast corners named on lines 18 to 20 are neighbouring corners, not diagonally opposite ones; the rest of the sentence states the swap correctly.",
-     "leadRuling": {
-      "severity": "S3",
-      "ruling": "Read by the lead and kept at the auditor level: 'start and end at opposite points' is loose, since the northeast and southeast corners named on lines 18 to 20 are neighbouring corners, not diagonally opposite ones; the rest of the sentence states the swap correctly."
-     }
+     "note": ""
     },
     {
      "path": "learning.coreMove",
@@ -4108,51 +4314,62 @@
      "value": "The Gemara first suggests that one master accepts Rami bar Yechezkel's teaching and the other does not. It answers no: all accept it, and they disagree about something else. One master holds that we learn the inside from the outside, and one holds that we do not; R. Akiva is the one who does not, as the next words on line 29 say.",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "לימא בדרמי בר יחזקאל קא מיפלגי"
-       }
-      },
-      {
-       "claim": "suggestion: one master accepts, one does not",
+       "claim": "suggested: one accepts, one does not",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "מר אית ליה דרמי בר יחזקאל ומר לית ליה"
+        "quote": "מר אית ליה דרמי בר יחזקאל ומר לית ליה דרמי בר יחזקאל"
        }
       },
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "no, all accept",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "another issue",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "והכא בהא קא מיפלגי"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "one learns inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
        }
       },
       {
-       "claim": "R. Akiva is the one who does not learn it",
+       "claim": "one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
+       }
+      },
+      {
+       "claim": "line 29 names R. Akiva as the one who does not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4172,36 +4389,36 @@
      "value": "Rami bar Yechezkel teaches that all turns are only by way of the right, yet R. Akiva's order (Rashi: from the southeast by way of the left to the southwest) does not follow it.",
      "claims": [
       {
-       "claim": "Rami bar Yechezkel: all turns are by way of the right",
+       "claim": "all turns by the right",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         26
+         27
         ],
-        "quote": "כל פינות שאתה פונה לא יהו אלא דרך ימין"
+        "quote": "שכל פינות שאתה פונה לא יהו אלא דרך ימין למזרח"
        }
       },
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
-       }
-      },
-      {
-       "claim": "Rashi: R. Akiva goes by the left",
+       "claim": "Rashi: R. Akiva's order goes by the left",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
          55
         ],
-        "quote": "וחוזר דרך שמאל למערבית דרומית"
+        "quote": "יוצא למזרחית דרומית ומתחיל שם וחוזר דרך שמאל למערבית דרומית"
+       }
+      },
+      {
+       "claim": "the Gemara presses this on R. Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ולרבי עקיבא נקיף דרך ימין"
        }
       }
      ],
@@ -4214,25 +4431,36 @@
      "value": "Why do R. Akiva and R. Yosei HaGelili go round the altar in opposite directions?",
      "claims": [
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva's direction",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili's direction",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         19
         ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
+       }
+      },
+      {
+       "claim": "Rashi: one circles left, the other right",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "רבי עקיבא שמקיף לשמאל ורבי יוסי הגלילי המקיף לימין"
        }
       }
      ],
@@ -4245,7 +4473,7 @@
      "value": "Learners stop at 'let us say they disagree about Rami bar Yechezkel' and conclude that R. Akiva rejects his teaching. The Gemara answers: no, all accept it.",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "where learners stop",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4256,14 +4484,25 @@
        }
       },
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "one master would reject it",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
+         27
+        ],
+        "quote": "מר אית ליה דרמי בר יחזקאל ומר לית ליה דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "the Gemara: all accept",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
        }
       }
      ],
@@ -4276,47 +4515,36 @@
      "value": "R. Akiva: southeast to northeast. R. Yosei HaGelili: northeast to southeast. Both: not at the corner he meets first.",
      "claims": [
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva: southeast to northeast",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili: northeast to southeast",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
-       }
-      },
-      {
-       "claim": "and goes on southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       },
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "both: not at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       }
      ],
@@ -4329,25 +4557,36 @@
      "value": "The suggestion about Rami bar Yechezkel is rejected, and the Gemara explains the dispute as whether the inside is learned from the outside. It does not decide between R. Akiva and R. Yosei HaGelili here.",
      "claims": [
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "suggestion rejected",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "dispute explained by inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "מר סבר ילפינן פנים מחוץ"
+       }
+      },
+      {
+       "claim": "both sides left standing, no decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
@@ -4360,25 +4599,47 @@
      "value": "In the Gemara's explanation here both sages accept Rami bar Yechezkel's teaching about turning by the right; they disagree whether the inside is learned from the outside.",
      "claims": [
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "both accept the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "turning by the right",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "לא יהו אלא דרך ימין"
+       }
+      },
+      {
+       "claim": "dispute is elsewhere",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "והכא בהא קא מיפלגי"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "whether inside is learned from outside",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         29,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
@@ -4391,7 +4652,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway concerns the underlying principle in dispute, a conceptual point."
+     "note": "The takeaway names the idea that divides the two sages, not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -4399,7 +4660,7 @@
      "value": "That is only the Gemara's suggestion (lines 23 to 27). It answers: no, all accept his teaching, and they disagree whether the inside is learned from the outside.",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "only a suggestion",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4410,25 +4671,25 @@
        }
       },
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "answer: all accept",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "dispute on inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         29,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
@@ -4441,14 +4702,25 @@
      "value": "R. Akiva rejects Rami bar Yechezkel's teaching that all turns are by way of the right.",
      "claims": [
       {
-       "claim": "the suggestion that one master lacks the teaching",
+       "claim": "the view the suggestion would give one master",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "ומר לית ליה דרמי בר יחזקאל"
+        "quote": "מר אית ליה דרמי בר יחזקאל ומר לית ליה דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "turns by the right",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "לא יהו אלא דרך ימין"
        }
       }
      ],
@@ -4461,25 +4733,36 @@
      "value": "All agree that he does not. Shmuel: 'and he shall go out to the altar' means until he has gone out past the whole altar.",
      "claims": [
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "all agree he does not",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       },
       {
-       "claim": "Shmuel: the verse, until he has gone out past the whole altar",
+       "claim": "Shmuel's verse",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "אמר שמואל דאמר קרא ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "past the whole altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       }
      ],
@@ -4492,14 +4775,14 @@
      "value": "One of the two sages has him begin at the corner he meets first.",
      "claims": [
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "error refuted by universal agreement",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       }
      ],
@@ -4512,36 +4795,25 @@
      "value": "R. Akiva: begins at the southeast and ends at the northeast. R. Yosei HaGelili: begins at the northeast and ends at the southeast.",
      "claims": [
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva's beginning and end",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili's beginning and end",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
-       }
-      },
-      {
-       "claim": "and goes on southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       }
      ],
@@ -4554,7 +4826,7 @@
      "value": "At which corner does each sage have him begin and end?",
      "claims": [
       {
-       "claim": "the baraita on the starting corner",
+       "claim": "where he begins",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4562,6 +4834,17 @@
          16
         ],
         "quote": "מהיכן היה מתחיל"
+       }
+      },
+      {
+       "claim": "where each ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מקום שרבי יוסי הגלילי מתחיל שם רבי עקיבא פוסק"
        }
       }
      ],
@@ -4574,14 +4857,25 @@
      "value": "From the verse 'and he shall go out to the altar': until he has gone out past the whole altar.",
      "claims": [
       {
-       "claim": "Shmuel: the verse, until he has gone out past the whole altar",
+       "claim": "from the verse",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "אמר שמואל דאמר קרא ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "until past the whole altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       }
      ],
@@ -4594,25 +4888,25 @@
      "value": "How does Shmuel explain why he does not apply blood first at the corner he meets first?",
      "claims": [
       {
-       "claim": "all agree he does not apply at the corner met first",
+       "claim": "Shmuel's explanation",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
-         21
+         22
         ],
-        "quote": "בההוא קרן דפגע ברישא לא עביד"
+        "quote": "מאי טעמא אמר שמואל דאמר קרא ויצא אל המזבח"
        }
       },
       {
-       "claim": "Shmuel is asked the reason",
+       "claim": "not at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         20,
          21
         ],
-        "quote": "מאי טעמא אמר שמואל"
+        "quote": "דכולי עלמא מיהא בההוא קרן דפגע ברישא לא עביד"
        }
       }
      ],
@@ -4625,7 +4919,7 @@
      "value": "It suggests they disagree about Rami bar Yechezkel's teaching that all turns are by way of the right. It rejects this: all accept that teaching, and they disagree whether the inside is learned from the outside.",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "suggestion",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4636,25 +4930,36 @@
        }
       },
       {
-       "claim": "rejected: all accept Rami bar Yechezkel",
+       "claim": "turns by the right",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
-         28
+         26,
+         26
         ],
-        "quote": "דכולי עלמא אית להו דרמי בר יחזקאל"
+        "quote": "לא יהו אלא דרך ימין"
        }
       },
       {
-       "claim": "they disagree whether inside is learned from outside",
+       "claim": "rejected",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
+         28
+        ],
+        "quote": "לא דכולי עלמא אית להו דרמי בר יחזקאל"
+       }
+      },
+      {
+       "claim": "inside from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
          29
         ],
-        "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+        "quote": "ומר סבר לא ילפינן פנים מחוץ"
        }
       }
      ],
@@ -4667,7 +4972,7 @@
      "value": "What does the Gemara first suggest R. Akiva and R. Yosei HaGelili disagree about, and what does it say instead?",
      "claims": [
       {
-       "claim": "suggestion that they disagree about Rami bar Yechezkel",
+       "claim": "first suggestion",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4678,7 +4983,7 @@
        }
       },
       {
-       "claim": "what they disagree about instead",
+       "claim": "what it says instead",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4698,36 +5003,25 @@
      "value": "Two routes round the golden altar: R. Akiva southeast, southwest, northwest, northeast; R. Yosei HaGelili northeast, northwest, southwest, southeast",
      "claims": [
       {
-       "claim": "R. Akiva: southeast, southwest, northwest, northeast",
+       "claim": "R. Akiva's route",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         17
+         16,
+         18
         ],
-        "quote": "מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית"
+        "quote": "מקרן מזרחית דרומית דרומית מערבית מערבית צפונית צפונית מזרחית דברי רבי עקיבא"
        }
       },
       {
-       "claim": "R. Yosei HaGelili begins northeast then northwest",
+       "claim": "R. Yosei HaGelili's route",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "מקרן מזרחית צפונית צפונית מערבית מערבית"
-       }
-      },
-      {
-       "claim": "and goes on southwest and southeast",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "דרומית דרומית מזרחית"
+        "quote": "רבי יוסי הגלילי אומר מקרן מזרחית צפונית צפונית מערבית מערבית דרומית דרומית מזרחית"
        }
       }
      ],
@@ -4740,7 +5034,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two opposing routes around one altar are a contrast."
+     "note": "The item draws two opposing routes round one altar for comparison."
     },
     {
      "path": "visualizableElements[1].item",
@@ -4748,25 +5042,25 @@
      "value": "The sea that Solomon made on twelve oxen, three facing each side, counted north, west, south, east",
      "claims": [
       {
-       "claim": "twelve oxen, north and west",
+       "claim": "sea on twelve oxen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ים שעשה שלמה עומד על שנים עשר בקר"
+       }
+      },
+      {
+       "claim": "three to a side, north, west, south, east",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
-        ],
-        "quote": "עומד על שנים עשר בקר שלשה פונים צפונה ושלשה פונים ימה"
-       }
-      },
-      {
-       "claim": "then south and east",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
          25
         ],
-        "quote": "ושלשה פונים נגבה ושלשה פונים מזרחה"
+        "quote": "שלשה פונים צפונה ושלשה פונים ימה ושלשה פונים נגבה ושלשה פונים מזרחה"
        }
       }
      ],
@@ -4779,7 +5073,7 @@
      "value": "diagram",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Oxen facing four sides under a basin are best drawn as a diagram."
+     "note": "A layout of oxen on four sides of the sea is a diagram."
     }
    ]
   },
@@ -4795,82 +5089,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Checked every authored field on R. Akiva question, Reish Lakish, verse, return to first corner against the Hebrew; no leftover error seen."
+     "note": "The question and answer on lines 29 to 33 are rendered in their own order."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked speakers and Rashi labels in the fields on R. Akiva question, Reish Lakish, verse, return to first corner."
+     "note": "The answer is given as what R. Akiva could say; the rule is Reish Lakish's."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared steps, learning and quiz attributions for R. Akiva question, Reish Lakish, verse, return to first corner; they agree."
+     "note": "No field credits the rule to anyone but Reish Lakish."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor and quiz with the steps; same conclusion."
+     "note": "The free choice of direction is always shown as the question only."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Looked at resolution and takeaway; nothing beyond what these lines settle is claimed (catchword shows more follows)."
+     "note": "The resolution says the text continues, matching the catchword."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Looked for the alternative explanations of the next amud; none is stated."
+     "note": "Nothing from the alternative that opens 59a is stated."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Each claim quoted to a Gemara or Rashi line of this amud (previous amud only for background)."
+     "note": "Each statement was matched to lines 29 to 33."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the lines."
+     "note": "Two quiz items checked against lines 30 to 33."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "Final ruling field has no entry for this topic."
+     "note": "The ruling field is empty, as fits an analytical answer."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the page summary and topic overview against lines 1 to 33."
+     "note": "display.whats follows lines 29 to 33."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields for this topic."
+     "note": "coreMove, takeaway and learningBlocker checked against lines 30 to 33."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read both misconceptions and corrections against the lines."
+     "note": "Both corrections match lines 30 to 33."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Related reason only says the text continues on 59a, which the catchword shows."
+     "note": "The one related item says only that the text continues."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked corner orders and positions in the visual items."
+     "note": "The path item was compared with lines 31 to 33."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Compared step and quiz source links with the lines that carry the words."
+     "note": "Links on lines 29 to 33 carry the words cited."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Claims rest on lines inside this topic's range."
+     "note": "All links lie on lines 29 to 33."
     }
    ],
    "entries": [
@@ -4880,7 +5174,7 @@
      "value": "Let him do it whichever way he wants",
      "claims": [
       {
-       "claim": "let him do it either way",
+       "claim": "whichever way he wants",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4900,14 +5194,25 @@
      "value": "The Gemara asks: and R. Akiva, granted that he does not learn the inside from the outside, if he wants let him do it this way, and if he wants let him do it that way.",
      "claims": [
       {
-       "claim": "the step's question: granted no learning from outside, either way should do",
+       "claim": "R. Akiva does not learn inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          30
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ אי בעי הכי נעביד אי בעי הכי נעביד"
+        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ"
+       }
+      },
+      {
+       "claim": "let him do it either way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
        }
       }
      ],
@@ -4920,7 +5225,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 29 and 30 pose a question about R. Akiva's freedom of choice."
+     "note": "The Gemara asks why R. Akiva does not leave the direction open (lines 29 and 30)."
     },
     {
      "path": "argumentFlow[yoma-058b-l30].label",
@@ -4928,7 +5233,7 @@
      "value": "By rights, the corner he meets first comes first",
      "claims": [
       {
-       "claim": "label: the first corner has first claim by rights",
+       "claim": "by rights the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4959,7 +5264,7 @@
        }
       },
       {
-       "claim": "by rights he does that corner first",
+       "claim": "corner met first should be done first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4970,7 +5275,7 @@
        }
       },
       {
-       "claim": "the source cited is Reish Lakish",
+       "claim": "Reish Lakish's rule",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4990,7 +5295,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Amar lach Rabbi Akiva introduces the reply to that question."
+     "note": "'Amar lakh Rabbi Akiva' opens the reply given on R. Akiva's behalf."
     },
     {
      "path": "argumentFlow[yoma-058b-l32].label",
@@ -4998,25 +5303,25 @@
      "value": "The verse holds him back, and then he returns to that corner",
      "claims": [
       {
-       "claim": "label: the verse holds him back",
+       "claim": "the verse holds him back",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
        }
       },
       {
-       "claim": "label: he then returns to that corner",
+       "claim": "then he returns",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
          33
         ],
-        "quote": "וכיון דיהיב בההוא קרן הדר אתי לההוא קרן דאיחייב למיתב ברישא"
+        "quote": "הדר אתי לההוא קרן דאיחייב למיתב ברישא"
        }
       }
      ],
@@ -5029,18 +5334,29 @@
      "value": "And why does he not do so? Because it is written 'and he shall go out to the altar', until he has gone out past the whole altar. And once he has applied blood at that corner, he goes back to the corner where he was obligated to apply it first.",
      "claims": [
       {
-       "claim": "the step asks why not and cites the verse",
+       "claim": "why he does not, the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "until past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       },
       {
-       "claim": "the step's close: back to the corner first obligated",
+       "claim": "after that corner he returns to the one owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5052,7 +5368,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "Remark, not a defect: this topic never names the corners; Rashi 54 and 55, shown in the topic before, give southwest as the corner met first and southeast as the one he begins at."
     },
     {
      "path": "argumentFlow[yoma-058b-l32].type",
@@ -5060,7 +5376,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 32 and 33 explain why the rightful corner is deferred and then revisited."
+     "note": "Lines 32 and 33 explain how the verse and the rule combine to fix the second corner."
     },
     {
      "path": "difficulty",
@@ -5068,7 +5384,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The answer balances a legal principle against a verse, which is intermediate."
+     "note": "One question with a two part answer, relying on the dispute before it."
     },
     {
      "path": "display.hint",
@@ -5076,25 +5392,25 @@
      "value": "If the inside is not learned from the outside, why may he not go round whichever way he wants?",
      "claims": [
       {
-       "claim": "hint: why not whichever way he wants",
+       "claim": "inside is not learned from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          30
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ אי בעי הכי נעביד אי בעי הכי נעביד"
+        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ"
        }
       },
       {
-       "claim": "hint's answer turns on the verse",
+       "claim": "why not either way",
        "hebrew": {
         "src": "g",
         "lines": [
-         32,
-         32
+         30,
+         30
         ],
-        "quote": "ואמאי לא עביד משום דכתיב"
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
        }
       }
      ],
@@ -5107,14 +5423,25 @@
      "value": "Why R. Akiva does not leave the order open",
      "claims": [
       {
-       "claim": "R. Akiva's order is not left open",
+       "claim": "order left open is the question",
        "hebrew": {
         "src": "g",
         "lines": [
-         29,
-         29
+         30,
+         30
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף פנים"
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
+       }
+      },
+      {
+       "claim": "the answer fixes the next corner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הדר אתי לההוא קרן דאיחייב למיתב ברישא"
        }
       }
      ],
@@ -5127,18 +5454,40 @@
      "value": "The Gemara asks: granted that R. Akiva does not learn the inside from the outside, let him do it this way if he wants and that way if he wants. R. Akiva could answer: by rights he should begin at the corner he meets first, since Reish Lakish said that one does not pass over mitzvot. Why does he not? Because it is written 'and he shall go out to the altar', until he has gone out past the whole altar. And once he has applied blood at that corner, he goes back to the corner where he should have applied it first.",
      "claims": [
       {
-       "claim": "overview: the question put to R. Akiva",
+       "claim": "R. Akiva does not learn inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          30
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ אי בעי הכי נעביד אי בעי הכי נעביד"
+        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ"
        }
       },
       {
-       "claim": "overview: what he should do by rights",
+       "claim": "let him do either",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
+       }
+      },
+      {
+       "claim": "R. Akiva could answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמר לך רבי עקיבא"
+       }
+      },
+      {
+       "claim": "corner met first by rights",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5149,7 +5498,7 @@
        }
       },
       {
-       "claim": "overview: Reish Lakish's rule",
+       "claim": "Reish Lakish",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5160,18 +5509,29 @@
        }
       },
       {
-       "claim": "overview: the verse that prevents it",
+       "claim": "why not: the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       },
       {
-       "claim": "overview: the return to the corner",
+       "claim": "returns to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5191,7 +5551,7 @@
      "value": "One does not pass over mitzvot; said by Reish Lakish. The Gemara uses it to say that by rights he should begin at the corner he meets first.",
      "claims": [
       {
-       "claim": "the term is Reish Lakish's rule",
+       "claim": "said by Reish Lakish: one does not pass over mitzvot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5202,7 +5562,7 @@
        }
       },
       {
-       "claim": "the Gemara applies it to the corner met first",
+       "claim": "used for beginning at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5222,7 +5582,7 @@
      "value": "אֵין מַעֲבִירִין עַל הַמִּצְוֹת",
      "claims": [
       {
-       "claim": "term one does not pass over mitzvot",
+       "claim": "the phrase itself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5242,7 +5602,7 @@
      "value": "ein ma'avirin al hamitzvot",
      "claims": [
       {
-       "claim": "transliterates ein ma'avirin al hamitzvot",
+       "claim": "transliterates the rule",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5262,7 +5622,7 @@
      "value": "The corner that was passed over is not simply dropped from first place: because he should have begun there, it is the corner he goes back to once he has applied blood at the other.",
      "claims": [
       {
-       "claim": "the passed corner had first claim",
+       "claim": "he should have begun there",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5273,7 +5633,7 @@
        }
       },
       {
-       "claim": "so it is the one returned to",
+       "claim": "it is where he goes back",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5293,7 +5653,18 @@
      "value": "The Gemara answers for R. Akiva with two considerations. By rights the corner he meets first should be done first, since one does not pass over mitzvot (Reish Lakish). The verse 'and he shall go out to the altar' holds him back until he has gone out past the whole altar. So after applying blood at the corner where he does begin, he goes back to the corner that should have been first.",
      "claims": [
       {
-       "claim": "first consideration: by rights",
+       "claim": "answer for R. Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמר לך רבי עקיבא"
+       }
+      },
+      {
+       "claim": "by rights first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5304,7 +5675,7 @@
        }
       },
       {
-       "claim": "its ground is not passing over mitzvot",
+       "claim": "Reish Lakish",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5315,18 +5686,29 @@
        }
       },
       {
-       "claim": "second consideration: the verse",
+       "claim": "the verse holds him back",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       },
       {
-       "claim": "result: apply, then go back",
+       "claim": "then back to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5346,14 +5728,25 @@
      "value": "If R. Akiva does not learn the inside from the outside, it would seem that either way of going round should be acceptable.",
      "claims": [
       {
-       "claim": "without learning from outside, both ways seem open",
+       "claim": "does not learn inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          30
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ אי בעי הכי נעביד אי בעי הכי נעביד"
+        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ"
+       }
+      },
+      {
+       "claim": "either way seems acceptable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
        }
       }
      ],
@@ -5366,25 +5759,25 @@
      "value": "For R. Akiva, what fixes the order of the corners if it is not learned from the outside?",
      "claims": [
       {
-       "claim": "he does not learn inside from outside",
+       "claim": "not learned from the outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         29
+         30
         ],
-        "quote": "נהי דלא יליף פנים"
+        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ"
        }
       },
       {
-       "claim": "what then fixes where he applies first",
+       "claim": "what fixes the order",
        "hebrew": {
         "src": "g",
         "lines": [
-         31,
-         31
+         33,
+         33
         ],
-        "quote": "בההוא עביד ברישא"
+        "quote": "הדר אתי לההוא קרן דאיחייב למיתב ברישא"
        }
       }
      ],
@@ -5397,7 +5790,18 @@
      "value": "Learners take 'one does not pass over mitzvot' as meaning that he begins at the corner he meets first. That is only what he should do by rights; the verse 'and he shall go out to the altar' keeps him from beginning there.",
      "claims": [
       {
-       "claim": "the rule states only what is done by rights",
+       "claim": "the rule learners misapply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אין מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "only by rights",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5413,9 +5817,9 @@
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
        }
       }
      ],
@@ -5428,7 +5832,7 @@
      "value": "By rights, first corner first. The verse: go out past the whole altar. Then back to the corner that should have been first.",
      "claims": [
       {
-       "claim": "anchor: first corner first by rights",
+       "claim": "first corner first by rights",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5439,25 +5843,25 @@
        }
       },
       {
-       "claim": "anchor: go out past the altar",
+       "claim": "past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       },
       {
-       "claim": "anchor: then back",
+       "claim": "back to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
          33
         ],
-        "quote": "וכיון דיהיב בההוא קרן הדר אתי לההוא קרן דאיחייב למיתב ברישא"
+        "quote": "הדר אתי לההוא קרן דאיחייב למיתב ברישא"
        }
       }
      ],
@@ -5470,7 +5874,18 @@
      "value": "The Gemara answers the question for R. Akiva: once he has applied blood at the corner where he begins, he goes back to the corner where he should have applied it first. The text continues on the next amud.",
      "claims": [
       {
-       "claim": "resolution: he returns to the deferred corner",
+       "claim": "answer for R. Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמר לך רבי עקיבא"
+       }
+      },
+      {
+       "claim": "he goes back to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5481,7 +5896,7 @@
        }
       },
       {
-       "claim": "the answer's last words before the catchword",
+       "claim": "these are the topic's last words before the catchword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5501,7 +5916,7 @@
      "value": "For R. Akiva, as the Gemara answers here, the corner he meets first keeps its claim: the verse stops it from being first, so he goes back to it right after the corner where he begins.",
      "claims": [
       {
-       "claim": "takeaway: the first corner keeps its claim",
+       "claim": "corner met first has the claim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5512,18 +5927,18 @@
        }
       },
       {
-       "claim": "takeaway: the verse stops it being first",
+       "claim": "the verse stops it",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
        }
       },
       {
-       "claim": "takeaway: he goes back to it",
+       "claim": "he goes back to it after the first application",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5543,7 +5958,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point is how a principle still operates when a verse overrides it, a conceptual takeaway."
+     "note": "The takeaway explains why a passed-over corner comes second, an idea and not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -5551,18 +5966,18 @@
      "value": "That is the Gemara's question. The answer: he goes back to the corner where he should have applied the blood first, so the order is not left open.",
      "claims": [
       {
-       "claim": "the free choice is only the question",
+       "claim": "that is the question",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "אי בעי הכי נעביד"
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
        }
       },
       {
-       "claim": "answer: a fixed return to the first corner",
+       "claim": "answer: he goes back to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5582,14 +5997,25 @@
      "value": "Since R. Akiva does not learn the inside from the outside, he lets the priest choose either way round.",
      "claims": [
       {
-       "claim": "the wrong view echoes the question asked",
+       "claim": "R. Akiva does not learn inside from outside",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         29
+         30
         ],
-        "quote": "ורבי עקיבא נהי דלא יליף"
+        "quote": "ורבי עקיבא נהי דלא יליף פנים מחוץ"
+       }
+      },
+      {
+       "claim": "the choice is only asked about",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי בעי הכי נעביד אי בעי הכי נעביד"
        }
       }
      ],
@@ -5613,14 +6039,25 @@
        }
       },
       {
-       "claim": "but the verse overrides",
+       "claim": "the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "until past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       }
      ],
@@ -5633,14 +6070,25 @@
      "value": "Because one does not pass over mitzvot, he begins at the corner he meets first.",
      "claims": [
       {
-       "claim": "the rule that invites the mistake",
+       "claim": "the rule",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          32
         ],
-        "quote": "דאמר ריש לקיש אין מעבירין על המצות"
+        "quote": "אין מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "error refuted: he does not begin there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
        }
       }
      ],
@@ -5653,7 +6101,7 @@
      "value": "Because, as Reish Lakish said, one does not pass over mitzvot.",
      "claims": [
       {
-       "claim": "answer: Reish Lakish's rule",
+       "claim": "Reish Lakish's rule",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5673,14 +6121,14 @@
      "value": "Why, by rights, should he begin at the corner he meets first?",
      "claims": [
       {
-       "claim": "question about the corner met first by rights",
+       "claim": "by rights at the corner met first",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          31
         ],
-        "quote": "מדינא בההוא קרן דפגע ברישא"
+        "quote": "מדינא בההוא קרן דפגע ברישא בההוא עביד ברישא"
        }
       }
      ],
@@ -5693,18 +6141,29 @@
      "value": "Because 'and he shall go out to the altar' means until he has gone out past the whole altar. Once he has applied blood at the corner where he does begin, he goes back to the corner where he should have applied it first.",
      "claims": [
       {
-       "claim": "answer part one: the verse",
+       "claim": "because of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
+       }
+      },
+      {
+       "claim": "past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       },
       {
-       "claim": "answer part two: the return",
+       "claim": "then he goes back to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5724,38 +6183,18 @@
      "value": "Why does he not begin there, and what happens to that corner?",
      "claims": [
       {
-       "claim": "why not there",
+       "claim": "why he does not begin there",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          32
         ],
-        "quote": "ואמאי לא עביד"
+        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח"
        }
       },
       {
-       "claim": "what becomes of that corner",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "הדר אתי לההוא קרן"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "relatedSugyot[0].reason",
-     "class": "SEMANTIC",
-     "value": "The text continues there.",
-     "claims": [
-      {
-       "claim": "the amud's last words lead into the next amud",
+       "claim": "what happens to that corner",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5770,12 +6209,32 @@
      "note": ""
     },
     {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The text continues there.",
+     "claims": [
+      {
+       "claim": "topic's last words; a catchword follows on line 34, so the text goes on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דאיחייב למיתב ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "visualizableElements[0].item",
      "class": "SEMANTIC",
      "value": "The path in the Gemara's answer for R. Akiva: he passes the corner he meets first, goes out past the whole altar, applies blood at the corner where he begins, then goes back to the corner that should have been first",
      "claims": [
       {
-       "claim": "path: the first corner is due",
+       "claim": "the corner he meets first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5786,18 +6245,18 @@
        }
       },
       {
-       "claim": "path: he goes out past the altar",
+       "claim": "out past the whole altar",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          33
         ],
-        "quote": "ואמאי לא עביד משום דכתיב ויצא אל המזבח עד דנפיק מכוליה מזבח"
+        "quote": "עד דנפיק מכוליה מזבח"
        }
       },
       {
-       "claim": "path: then returns to it",
+       "claim": "applies, then returns to the corner owed first",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5817,7 +6276,7 @@
      "value": "sequence",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item is a series of moves in order, a sequence."
+     "note": "The item follows one path in order: pass, go out, apply, return."
     }
    ]
   }

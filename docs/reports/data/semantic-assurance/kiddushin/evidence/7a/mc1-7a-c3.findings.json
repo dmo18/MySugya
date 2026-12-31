@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-7a-c3",
+ "daf": "7a",
+ "pageReading": "Lines 1-4 finish Rava's sentence begun on 6b: give a maneh to so-and-so and I will be betrothed to you, betrothed from the law of a guarantor. 4-9: here is a maneh, be betrothed to so-and-so, from a Canaanite slave who loses nothing. 9-13: give a maneh to so-and-so and I will be betrothed to him, from both. 13-21: guarantor differs since the acquirer loses money, the slave answers; the slave differs since the transferor acquires, the guarantor answers. 21-31: Rava asks about a woman who gives the maneh; Mar Zutra in Rav Pappa's name says betrothed; Rav Ashi objects from the Mishnah on acquiring land and movables together; Mar Zutra answers that it is an important man and his acceptance is her benefit. 31-37: in Rava's name, so too for money; the Gemara shows why both are needed, citing Reish Lakish. 37-42: Rava on half of me and half of you, Abaye's objection, Rava's answer. 42-46: Mar Zutra son of Rav Mari to Ravina, let it spread, from a baraita on an animal's leg; answer, another mind. 46-49: it is like Rabbi Yochanan's animal of two partners; three things are learned, and the list is left for 7b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning, P7",
+   "quote": "that the guarantor becomes exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהערב משתעבד"
+   },
+   "problem": "Rashi says the guarantor becomes obligated to the lender. 'Exempt' is the opposite and destroys the derivation.",
+   "fix": "that the guarantor becomes obligated"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "even though the money is the sender's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דממונא לאו של משלח"
+   },
+   "problem": "Rashi says the money is NOT the sender's. The negative was dropped, and it contradicts the start of the same line (he betroths her with his own money).",
+   "fix": "and even though the money is not the sender's,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its Hebrew line, P7",
+   "quote": "half of it; and it is to be sold, and he brings another with its money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שתרצה זאת לתת פרוטה"
+   },
+   "problem": "This is the English of Rashi entry 64 about the animal of two partners. The Hebrew here explains the benefit: this woman would be willing to give a perutah.",
+   "fix": "benefit\", etc. - for this woman would be willing to give a perutah [a small coin]"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its Hebrew line, P7",
+   "quote": "for this woman would be willing to give a perutah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ותמכר ויקריב אחרת בדמיה"
+   },
+   "problem": "This is the English of Rashi entry 33. The Hebrew here says the half-consecrated animal is sold and another brought with its money, and explains the temurah.",
+   "fix": "half of it; and it is to be sold, and he brings another with its money: \"And it makes a temurah\" - if he exchanged [an animal] for it: \"And its temurah is like it\" - that it is not offered, for it comes by force of a holiness that was pushed aside:"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The third case is learned from three sources together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקודשת מדין שניהם"
+   },
+   "problem": "The third case is learned from both, two sources: the guarantor and the slave. The sentence itself lists only two.",
+   "fix": "The third case is learned from two sources together"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "לו מקודשת מדין שניהם"
+   },
+   "problem": "No line of the topic states that the halacha follows Rava. The field may hold only the ruling the lines state, named as that source's.",
+   "fix": "Rava: in all three cases she is betrothed. (Or leave empty.)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בעי רבא הילך מנה ואקדש"
+   },
+   "problem": "Rava raises this question, not Rav Ashi. The step's own source note says 'Rava asks'.",
+   "fix": "Rava asks about a woman who says...; speaker: Rava; text: Rava asked: ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר ליה רב אשי למר"
+   },
+   "problem": "The objection about property with a guarantee, and the Mishnah cited for it, are Rav Ashi's words to Mar Zutra, not Rava's. The page summary says so correctly.",
+   "fix": "Rav Ashi objects; Rav Ashi's objection; Rav Ashi; Rav Ashi, citing a Mishnah; What is Rav Ashi's objection..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "an important man rejects a gift from her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דקא מקבל מתנה מינה"
+   },
+   "problem": "The benefit is that he accepts the gift, not that he rejects it.",
+   "fix": "For the benefit that an important man accepts a gift from her."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The third case is learned from two sources together: the slave loses no money and still acquires",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "עבד כנעני יוכיח דלא קא"
+   },
+   "problem": "This sentence is about the third betrothal case on lines 9 to 21, which belongs to the first topic. This topic (lines 31 to 37) has no 'third case' and says only why betrothal and money both had to be taught.",
+   "fix": "Delete the sentence; end at 'So the law is stated for both.'"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Stated in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דהו כדריש לקיש דאמר"
+   },
+   "problem": "The statement in Rava's name is only 'and so for money matters'. The Reish Lakish saying is quoted by the Gemara within its own explanation of why both are needed, as the steps before and after are labelled.",
+   "fix": "Gemara, citing Reish Lakish"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "brings a Mishnah in which the holiness of one leg",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מי לא תניא האומר"
+   },
+   "problem": "The source is introduced with תניא, a baraita, not a Mishnah. Step 6 and the second misconception of the same topic call it a baraita.",
+   "fix": "brings a baraita in which the holiness of one leg"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise left partly implicit",
+   "quote": "it is holy, but it is not offered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "בתחלת הקדישה לא נראית לקרב"
+   },
+   "problem": "No field gives Rashi's reason that the animal is not offered (it was not fit to be offered when first consecrated), nor says outright that the second partner is the 'other mind' that makes the case like the woman's. The comparison can still be followed from Rashi's last sentence in the step.",
+   "fix": "Add: Rashi explains that the other partner is another mind that holds it back, and that it is not offered because it was not fit for offering when first consecrated.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 591,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Tosefta reference (Temura 1:5) and the Mishnah page reference (26a) in the shown English were not checked against outside sources."
+ ]
+}
