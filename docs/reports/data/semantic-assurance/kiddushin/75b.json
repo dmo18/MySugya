@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "75b",
- "candidateFingerprint": "d6918120960c73b0b8ec2e95f36fdcfce42fda3c0ef31f3257f13f85131a2b50",
+ "candidateFingerprint": "67b6d9bb220f0c9e8eecd13d7b001cd05bc91f94aa0686af1e81a33312a15b9c",
  "layerFingerprints": {
-  "writeup": "adfc3ad1991af2d6bf26f9acce2d019643242699477febbd9ecdc18e997d9e2f",
+  "writeup": "51f40f6738ef0bf840d40516a72a6a9755ccffba0364a336610262023100d5c5",
   "rashiEn": "fb6b79c85aaeedacf470d5810fef7b95fd516dc2ad11c0e9df711d53ab949966",
   "rashiLink": "a29499b1b4218fc1071aabdd967c1e9c4f6775268cea4eb800dc3c14f1386492",
   "segmentEn": "f275c0917168a64382899d367b189f07e14c41308f4e24035c07b9b7e483a986",
@@ -122,16 +122,83 @@
     "handback": "b4329f7a7c7a401ed400698e15301f213d19888e53b6ef5c18c83ef7deb76b01"
    },
    "ledgerEntries": 191,
-   "ledgerClaims": 321,
+   "ledgerClaims": 321
+  },
+  {
+   "reviewId": "mc1-75b-c3",
+   "contextId": "a79b0a14027f5c488",
+   "role": "confirmation",
+   "candidateFingerprint": "67b6d9bb220f0c9e8eecd13d7b001cd05bc91f94aa0686af1e81a33312a15b9c",
+   "reviewerModel": "opus",
+   "agentId": "a79b0a14027f5c488",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9fc57765f695a2c78ef435e30ea0b5746532a25a232b44e5e0665d98a9f9f905",
+    "handback": "7455403579079b694329c22b70355fd36485e2c0a455350728d5249a9867be4b",
+    "key": "987b9a903878eb30b78a825bfa5367425a0fe899a04ec3c6f0f033b7b9836527"
+   }
+  },
+  {
+   "reviewId": "mc1-75b-c4",
+   "contextId": "a6eced08fb3f45919",
+   "role": "confirmation",
+   "candidateFingerprint": "67b6d9bb220f0c9e8eecd13d7b001cd05bc91f94aa0686af1e81a33312a15b9c",
+   "reviewerModel": "sonnet",
+   "agentId": "a6eced08fb3f45919",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "92a99d908e65f939797925cb4c427c40e549b2d91b92d37c77b01491cc2855ff",
+    "handback": "f16f650d8d0caae94b35558a633923c8ab0c57564aebb5c592e8710f727cb2e7",
+    "key": "84ec1d8d54a2ea246afadfca75bd0a68fcaefbcc544a9aacef6d91212500d136"
+   }
+  },
+  {
+   "reviewId": "mc1-75b-l2",
+   "contextId": "adeda979c7eb32b9e",
+   "role": "ledger",
+   "candidateFingerprint": "67b6d9bb220f0c9e8eecd13d7b001cd05bc91f94aa0686af1e81a33312a15b9c",
+   "reviewerModel": "sonnet",
+   "agentId": "adeda979c7eb32b9e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "ba2416620ad773ebe9cc6f2c655df314e5add7562b904d569ff557ae6a6cdf6f",
+    "handback": "66b1b5b63d90a3257087729569a65b559831faf714886f86bbddbf003a30f967"
+   },
+   "ledgerEntries": 191,
+   "ledgerClaims": 287,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "e6de63d36987e7acca387811fa3554f1c5118c71a6393d241f7a7df1f4b7e4a7",
- "independentRulingsSha256": "af00157fbfff16c9a2f12b8b1e82e05ca7860bc745c93495a010339b7ead0fa2",
+ "adjudicationSha256": "b0c9c8dbea6643f634ade74e94010b11f606601de4023b0eb40c0ce37ef414c0",
+ "independentRulingsSha256": "ef5094625b506bcca6782517e876c780a3d500dcd9cc64d97f6b24987192012e",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -142,6 +209,8 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found explanations missing that this amud's own Hebrew supplies (precedent P21). Added: why, by Rabbi Elazar's own words, the child of a gentile or a slave is not a mamzer.",
+  "The auditor of ledger mc1-75b-l2 looked outside its folder and saw lines of the ledger checker's source code. It saw no findings, keys or rulings."
  ]
 }

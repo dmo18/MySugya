@@ -1,0 +1,17 @@
+Review id mc1-75b-c4 (Kiddushin 75b). Findings are in /tmp/rv/75b-c4/findings.json, and reviewer_selfcheck.py reports OK.
+
+Covered: all Vilna lines, all 10 segments with their shown English (including the empty catchword), all 41 Rashi lines with their links, the summary, the glossary and every authored field of both topics. Verse and page references were checked from knowledge only, and the third of the three opinions is on the next amud.
+
+Counts: S1 = 12, S2 = 3, S3 = 1.
+
+Main findings:
+- S1: topic 2 gives Rabbi Yishmael's opinion to "Rabba" in several fields (F1 to F5), and calls Rabba bar bar Chana "Rabbi Yishmael bar bar Chana" (F6).
+- S1: coreMove says the verse words are "in the Mishnah" (F7).
+- S1: topic 1, argumentFlow[4] says a man whose betrothal is invalid does not bar her; Rashi says the opposite (F10).
+- S1: Rashi English is wrong on lines 14 (the "not" is dropped), 20 and 27 (their English is swapped) and 32 ("permitted" for forbidden).
+- S2: finalRuling states that the halacha follows Rabbi Akiva, which is not on the page.
+- S2: a statement is credited to the Gemara when it is Rashi's.
+- S2 (marked doubtful): argumentFlow[3] names "Gemara" as speaker of Rabbi Yishmael's question.
+- S3 (marked doubtful): the resolution does not say that the Gemara drops the explanation when it turns to Ravin's account.
+
+I found no error in the shown Sefaria English or in the Rashi links.
