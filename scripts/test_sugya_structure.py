@@ -125,12 +125,17 @@ def check_one_daf_certificates() -> None:
     prefix_rule = "newCertificateReviewIdPrefixes"
     try:
         # Pipeline review 2026-12-11: a certificate new in a pull request must use
-        # an mc1 review id. The 2a/3a records carry rv3 ids, so each is refused ...
+        # an mc1 review id. Records with rv3 ids are each refused ... (the older ids are
+        # set here, because a live page gets mc1 ids once it is measured)
+        import copy
+        older = copy.deepcopy(registry)
+        for sid in fresh:
+            for k in ("firstPass", "secondPass", "finalAudit"):
+                older["records"][sid][k]["reviewId"] = "rv3i-" + older["records"][sid][k]["reviewId"]
         ratchet.authorized_certification_dafs = lambda module, base: {"2a", "3a"}
-        failures = ratchet.undeclared_certification_failures("yoma", "HEAD", base_reg, registry, details)
+        failures = ratchet.undeclared_certification_failures("yoma", "HEAD", base_reg, older, details)
         assert len(failures) == len(fresh) and all(prefix_rule in f for f in failures), failures
         # ... and the same records with mc1 ids are not.
-        import copy
         relabeled = copy.deepcopy(registry)
         for sid in fresh:
             for k in ("firstPass", "secondPass", "finalAudit"):
