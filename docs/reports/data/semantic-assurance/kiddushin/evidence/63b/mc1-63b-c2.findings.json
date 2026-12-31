@@ -1,0 +1,955 @@
+{
+ "reviewId": "mc1-63b-c2",
+ "daf": "63b",
+ "pageReading": "Lines 1-11: Gemara on 'my father wants': silent; challenged by the son-died clause; 'will not object'; then two explanations; Rabbi Yannai says yes; Reish Lakish draws the inference; Rav Yosef bar Ami: no objection for thirty days. Lines 11-15: Mishnah, father does not know whom; one claimant believed; two give gets, or one gets and one marries. Lines 16-31: Rav believed to give get only; Rav Asi even to marry, not on woman's word; Mishnah challenge answered; baraita for Rav Asi. Lines 31-49: stoning; Rav no, Rav Asi yes (not on her word), roof breakers resolved; Rav Chisda neither; age teaching; baraita for him cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yannai rejects that the Mishnah speaks of two different conditions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "א\"ר ינאי אין"
+   },
+   "problem": "Rabbi Yannai answers yes: he accepts two explanations, he does not reject them.",
+   "fix": "Rabbi Yannai accepts that the Mishnah's clauses have two different explanations."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "we push to explain a baraita with two explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מתני' בתרי טעמא"
+   },
+   "problem": "The text explained is the Mishnah, not a baraita.",
+   "fix": "we push to explain a Mishnah with two explanations"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Yosef bar Ami's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב יוסף בר אמי אמר"
+   },
+   "problem": "The page states no ruling; this is one side of an undecided question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three men come and each says that he betrothed her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "If two men come and each says that he betrothed her"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one man or three men claim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "one man or two men claim"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what is done when three men do",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "what is done when two men do"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah separates one claimant from three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "The Mishnah separates one claimant from two."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three come, both give a get",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "If two come, both give a get"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When three say so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "When two say so"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Even when three men make the same claim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "Even when two men make the same claim"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Two come: three gets",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "Two come: two gets"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When three men claim to have betrothed her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "When two men claim to have betrothed her"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "facing three men who each say it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "facing two men who each say it"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three outcomes when three men come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "The outcomes when two men come"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three outcomes does the Mishnah give?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "What two outcomes does the Mishnah give?"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three men say so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זה אמר אני קידשתיה וזה אמר אני קידשתיה"
+   },
+   "problem": "The Mishnah's second case has two claimants and two outcomes, not three.",
+   "fix": "If two men say so"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "or for the whole matter, as Rav Asi says?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "The topic (lines 16-31) ends with a question about the Torah believing the father only to forbid or for the whole matter. That belongs to the stoning discussion on lines 33-36, in the next topic.",
+   "fix": "Delete the closing question."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תניא כוותיה דרב אסי"
+   },
+   "problem": "The clause about a second man coming after the marriage is part of the baraita, not Rav's words (and Rav would not let him marry her).",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda says that we stone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב אסי אמר סוקלין לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi says that we stone ... Rav Chisda says that we do not stone in either case ... a baraita that agrees with Rav Chisda"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda extends it to the whole matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב אסי אמר סוקלין לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi extends it to the whole matter"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda raises a problem with his own two teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi raises a problem with his own two teachings"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav and Rav Asi say that we do not stone on the father's word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ורב חסדא אמר אחד זה ואחד זה אין סוקלין"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav and Rav Chisda say we do not stone on the father's word, Rav Asi says we do; the baraita agrees with Rav Chisda."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "for the whole matter, as Rav Chisda says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב אסי אמר סוקלין לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "for the whole matter, as Rav Asi says"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda himself says that his teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi himself says that his teachings"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda: stoned on her father's word, not on her own. Rav Asi: stoned on neither.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ורב חסדא אמר אחד זה ואחד זה אין סוקלין"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi: stoned on her father's word, not on her own. Rav Chisda: stoned on neither."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב אסי אמר סוקלין לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב אסי ומודינא באומרת"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rashi explains that Rav Chisda himself says this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "רב אסי קא מסיק למילתיה"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rashi explains that Rav Asi himself says this"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ורב חסדא אמר אחד זה ואחד זה אין סוקלין"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Gemara, citing Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואזדא רב חסדא לטעמיה"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Gemara, citing Rav Chisda"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Asi follows his own reasoning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואזדא רב חסדא לטעמיה"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Chisda follows his own reasoning."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "A baraita that agrees with Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "תניא כוותיה דרב חסדא"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "A baraita that agrees with Rav Chisda"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "A baraita is taught that agrees with Rav Asi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "תניא כוותיה דרב חסדא"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "A baraita is taught that agrees with Rav Chisda."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda says that a woman is stoned on her own word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב אסי ומודינא באומרת"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi says ... (correction: he says we stone on the father's word, not on hers)"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda says stoning, Rav Asi says no stoning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ורב חסדא אמר אחד זה ואחד זה אין סוקלין"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi says stoning, Rav Chisda says no stoning; on the woman's word Rav Asi says no stoning"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda's image",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi's image"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Asi's father stating his child's age",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "דאמר רב חסדא בני זה בן תשע שנים ויום"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Chisda's father stating his child's age"
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda says it believed him for the whole matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב אסי אמר סוקלין לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi says it believed him for the whole matter (and ask about Rav and Rav Asi)"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav and Rav Chisda disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב אסי אמר סוקלין לכולה מילתיה הימניה רחמנא לאב"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav and Rav Asi disagree"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda's difficulty with his own teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי מרפסן איגרי"
+   },
+   "problem": "Rav Asi and Rav Chisda are swapped: Rav Asi says we stone (and concedes about the woman, and calls his teachings roof breakers); Rav Chisda says we stone in neither case, with the age teaching and the supporting baraita.",
+   "fix": "Rav Asi's difficulty with his own teachings"
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "she is betrothed, for we say: who is there anymore to object? If there died",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שלשים ולא מיחה הרי זו מקודשת"
+   },
+   "problem": "Line 24 says thirty days and he did not object, she is betrothed; the English shown is that of line 27.",
+   "fix": "thirty [days] passed and he did not object, she is betrothed;"
+  },
+  {
+   "id": "F45",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "thirty [days] passed and he did not object, she is betrothed;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "מקודשת דאמרי' תו מאן מחי מת"
+   },
+   "problem": "Line 27 says she is betrothed, for we say who is there to object; if there died. The English shown is that of line 24.",
+   "fix": "she is betrothed, for we say: who is there anymore to object? If there died"
+  },
+  {
+   "id": "F46",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he is afraid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "לא מירתת"
+   },
+   "problem": "The Hebrew says he is not afraid.",
+   "fix": "know from whom, and one man came, etc., he is not afraid,"
+  },
+  {
+   "id": "F47",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "one of the women permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "לחייב אחת מן העריות"
+   },
+   "problem": "The arayot are forbidden relations, not women permitted to him.",
+   "fix": "to make one of the forbidden relations liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse citation in Rashi 57 checked from memory only (Deuteronomy 22:16)."
+ ]
+}

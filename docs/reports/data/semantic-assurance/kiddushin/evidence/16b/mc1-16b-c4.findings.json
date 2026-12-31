@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-16b-c4",
+ "daf": "16b",
+ "pageReading": "Line 1 ends Rav Safra's answer (a limit below). Lines 1-5 baraita on two hairs: mole from nine to twelve and a day, Rabbi Yosei b. Rabbi Yehuda says sign, all agree at thirteen. Lines 5-20 Rav Sheshet objects to Reish Lakish from Rabbi Shimon's four; answered that the master's death is not counted. Lines 20-31 Rav Amram objects from a list naming the master's death; Reish Lakish refuted, his kal vachomer refutable. Lines 31-45 two baraitot on who keeps the maidservant's gift; Rav Yosef and Abaye on the slave's. Lines 45-55 the list, Rabbi Meir, Rabbi Shimon, derivation, one who flees, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet son of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר' יוסי בר' יהודה אומר סימן"
+   },
+   "problem": "The baraita's dissenter is Rabbi Yosei son of Rabbi Yehuda, not Rav Sheshet.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "מתיב רב ששת"
+   },
+   "problem": "Rav Sheshet raises the objection from Rabbi Shimon's baraita and argues it through; the write-up gives it to Rabbi Yosei.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "they are signs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אינן סימנין"
+   },
+   "problem": "Rashi says hairs grown before the time are not signs; the English drops the negative.",
+   "fix": "they are not signs"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "only payment for lost work time, for as long as she was idle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "דיש לה קצבה למטה: מיתת אדון"
+   },
+   "problem": "The English does not translate this line at all.",
+   "fix": "that it has a limit below. \"The death of the master\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that it has a limit below. \"The death of the master\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "אלא שכר בטלה כמה שבטלה"
+   },
+   "problem": "The English does not translate this line, which speaks of payment for idle time.",
+   "fix": "only payment for lost work time, for as long as she was idle"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "that he rejects the deducted payment and sends him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "Rashi says the master accepts the deducted payment; the English says he rejects it.",
+   "fix": "that he accepts the deducted payment and sends him"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Sheshet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואם איתא באשה מיהא משכחת לה ארבעה שמע מינה"
+   },
+   "problem": "No line of the topic states any halachic ruling for Rav Sheshet.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's lines",
+   "quote": "In this baraita, \"send him\" and \"and when you send him\" add those who leave in other ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "ת\"ל תשלחנו וכי תשלחנו"
+   },
+   "problem": "The derivation stands on lines 50 to 53 in the fourth topic; this topic (lines 20 to 31) and its baraita have no such verse.",
+   "fix": "Remove the second sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In this Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "דת\"ר יכול לא יהו מעניקים"
+   },
+   "problem": "The derivation is a baraita (\"the Sages taught\"), not a Mishnah.",
+   "fix": "In this baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The baraita raises this idea and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "יכול לא יהו מעניקים אלא ליוצא בשש"
+   },
+   "problem": "The baraita raises the idea and rejects it, as the rest of the same sentence shows.",
+   "fix": "The baraita raises this idea and rejects it"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading number",
+   "quote": "He separates the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "בורח אין מעניקין לו ויוצא בגרעון כסף מעניקים לו"
+   },
+   "problem": "Rabbi Meir separates two cases, one who flees and one who leaves by deducting money.",
+   "fix": "He separates the two cases",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואם איתא ניתני"
+   },
+   "problem": "This step is part of Rav Amram's objection, and the following steps name Rav Amram.",
+   "fix": "Rav Amram",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Readings in other editions and Niddah cross-reference"
+ ]
+}

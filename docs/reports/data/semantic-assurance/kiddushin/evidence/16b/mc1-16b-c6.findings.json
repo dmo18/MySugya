@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-16b-c6",
+ "daf": "16b",
+ "pageReading": "Line 1: end of Rav Safra's limit below. 1-5: baraita on two hairs at nine, twelve and thirteen. 5-20: Rav Sheshet objects to Reish Lakish from Rabbi Shimon's four; master's death is not counted; the four are years, Jubilee, Jubilee of piercing, signs; supported by the end clause. 20-28: Rav Amram objects from another baraita that lists the master's death; Reish Lakish is refuted. 28-31: his kal vachomer is refutable (body changed). 31-37: two baraitot on the maidservant's gift, resolved by whether there is a father. 38-45: her own excludes brothers; slave's own is obvious; Rav Yosef, then Abaye citing Rav Sheshet (Tutai). 45-55: the list again, flight and deduction, Rabbi Meir, Rabbi Shimon, derivation from send him and from you; the one who flees must complete six years, open at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Safra",
+   "problem": "The view refuted here, and the author of the kal vachomer, is Reish Lakish, not Rav Safra (also line 28: והא ריש לקיש ק\"ו אמר). The page summary says Reish Lakish, so the screen contradicts itself.",
+   "fix": "Say Reish Lakish in each of these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תיובתא דריש לקיש"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "as Reish Lakish said",
+   "problem": "The view that signs have a limit below, raised as a possible reply, is Rav Safra's, not Reish Lakish's.",
+   "fix": "as Rav Safra said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כדרב ספרא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the page",
+   "quote": "Rabbi Shimon's view is the halacha.",
+   "problem": "No line on the amud rules like Rabbi Shimon; he is only quoted in a baraita cited as an objection.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ר' שמעון אומר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "One Mishnah says",
+   "problem": "Both sources are baraitot (תני חדא, ותניא אידך), not Mishnayot.",
+   "fix": "One baraita says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "תני חדא ענק עבד עברי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "problem": "This step is a second baraita; Rav Yosef does not speak until line 42 to 43.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ותניא אידך ענק אמה העבריה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting outside the topic's lines",
+   "quote": "The kal vachomer from signs to the father's death is refuted by a difference between them",
+   "problem": "The refutation of the kal vachomer belongs to lines 28 to 31, the previous topic; it has nothing to do with who keeps the severance gift.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "פריכא היא משום דאיכא למיפרך"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of a dispute",
+   "quote": "Rabbi Meir disagrees about one who flees",
+   "problem": "Rabbi Meir agrees that one who flees is given nothing; he disagrees about one who leaves by deducting money.",
+   "fix": "Rabbi Meir agrees about one who flees, but says that one who leaves by deducting money is given one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "בורח אין מעניקין לו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.argumentFlow[2].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "He separates the three cases",
+   "problem": "Rabbi Meir separates two cases, the one who flees and the one who deducts money; there is no third.",
+   "fix": "He separates the two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ויוצא בגרעון כסף מעניקים לו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "within the six [years].",
+   "problem": "The English belongs to another Rashi line: this line says 'a limit below. Four are given a severance gift - Tannaim'.",
+   "fix": "a limit below. \"Four are given a severance gift\" - Tannaim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "קצבה למטה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "a limit below. \"Four are given a severance gift\" - Tannaim",
+   "problem": "The English belongs to another Rashi line: this line says 'within the six. And the Jubilee year of piercing - and the Jubilee year'.",
+   "fix": "within the six [years]. \"And the Jubilee year of piercing\" - and the Jubilee year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "בתוך שש"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "are among them",
+   "problem": "The Hebrew says that neither one who flees nor one who deducts is among them.",
+   "fix": "and neither one who flees nor one who deducts is among them. And the assumption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ואין בורח וגרעון אחד מהן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "that he rejects the deducted payment",
+   "problem": "מקבל means he accepts the deducted payment, not rejects it.",
+   "fix": "from you\" - that he accepts the deducted payment and sends him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 786,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

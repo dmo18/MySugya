@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-76a-c6",
+ "daf": "76a",
+ "pageReading": "Lines 1-5 finish the sentence from 75b: the Kutim exempt married women by reading the verse as barring only the one who sits outside; Rabbi Akiva holds there is mamzer from plain prohibitions. 6-15: some say they are not expert in mitzvot; Rav Idi bar Avin: Rabbi Eliezer (baraita on Kuti matzah, with Rabban Shimon ben Gamliel); here meaning betrothal and divorce. 15-18: Rav Nachman, two mamzerim mixed in. 19-21: Rava, slave and maidservant. 21-33: Mishnah, four mothers who are eight, limits on checking, Rabbi Yosei and Rabbi Chanina ben Antigonus add cases. 33-38: why women and not men, quarrels. 38-41: why she does not check him, supports Rav. 41-44: Rav Adda bar Ahava twelve, baraita sixteen, sentence cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 word reverses the statement",
+   "quote": "and they obligated the married women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ופוטרים את הנשואות"
+   },
+   "problem": "The Hebrew says they exempted the married women, not obligated them.",
+   "fix": "and they exempt the married women"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting outside the topic's lines",
+   "quote": "According to the Mishnah the check covers named mothers on both sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "צריך לבדוק אחריה ארבע אמהות"
+   },
+   "problem": "The Kutim topic's takeaway states the content of the Mishnah, which belongs to the next topic.",
+   "fix": "Delete the second sentence from this takeaway."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha is in accordance with Rav Idi bar Avin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רב אידי בר אבין רבי אליעזר היא"
+   },
+   "problem": "Rav Idi bar Avin only identifies the author of an opinion; no ruling in his favour is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[16].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the slave married one of their daughters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "נשא מבנותיהם ושפחה נשאת"
+   },
+   "problem": "The details of the marriages and the unknown family are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that the slave married one of their daughters, ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "צריך לבדוק אחריה ארבע אמהות"
+   },
+   "problem": "The list of the mother's side is the anonymous Mishnah; Rabbi Yosei first speaks on line 30.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   },
+   "problem": "The case of one signed as a witness in the archei is Rabbi Yosei's.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר"
+   },
+   "problem": "The army list case is Rabbi Chanina ben Antigonus's.",
+   "fix": "Rabbi Chanina ben Antigonus"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina adds one who was signed as a witness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   },
+   "problem": "The two names are swapped: Rabbi Yosei adds the signed witness and Rabbi Chanina ben Antigonus adds the army list.",
+   "fix": "Rabbi Yosei adds one who was signed ..., and Rabbi Chanina ben Antigonus adds one written in the king's army list."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina and Rabbi Yosei ben Antigonus each add a case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר"
+   },
+   "problem": "There is no Rabbi Yosei ben Antigonus; the sages are Rabbi Yosei and Rabbi Chanina ben Antigonus.",
+   "fix": "Rabbi Yosei and Rabbi Chanina ben Antigonus each add a case."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more women are added to each pair",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "מוסיף אמה של עליונה ואם אמה"
+   },
+   "problem": "Sixteen means two more women per pair of the Mishnah, and the two named are the only ones.",
+   "fix": "two more women are added to each pair"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it adds three women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "מוסיף אמה של עליונה ואם אמה"
+   },
+   "problem": "Rashi adds two women to each pair, not three.",
+   "fix": "it adds two women"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of her father\" - of this one whom he is marrying, and her mother:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "קדושין ונשאת לאחר"
+   },
+   "problem": "The English belongs to another line. This line says the betrothal is not valid, she married another, and begins the lemma about a Kuti's matzah.",
+   "fix": "betrothal,\" and she was married to another: \"The matzah of a Kuti"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a betrothal,\" and she was married to another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אביה. של זו שהוא נושא ואמה"
+   },
+   "problem": "The English belongs to line 10. This line is about her father of the woman he marries, and her mother.",
+   "fix": "of her father\" - of this one whom he is marrying, \"and her mother\":"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line says the opposite",
+   "quote": "is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מותרת. לאכלה בפסח"
+   },
+   "problem": "The Hebrew word is permitted, not forbidden.",
+   "fix": "is permitted\" - to eat on Pesach, and it is not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 word reverses the statement",
+   "quote": "do usually appoint a judge who is not of good lineage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שאין רגילין בני המקום למנות דיין"
+   },
+   "problem": "The Hebrew says the townspeople do not usually appoint such a judge.",
+   "fix": "do not usually appoint a judge who is not of good lineage"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Verse wording and chapter references were not checked outside the packet.",
+  "The print spelling of names was not compared with other witnesses."
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-20a-c5",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: end of Rabbi Eliezer's words in the baraita: \"leamah\" teaches a sale to relatives; it is needed because an unfit buyer can designate her and a relative cannot. 5-7: Rabbi Meir takes unfit men from Rabbi Eliezer's verse and holds like the Rabbis on relatives. 7-13: two baraitot (to his father but not his son; to neither); the first is also the Rabbis, who agree where designation is possible (Rashi: the grandfather's other son). 13-24: begapo: with his body (Rava: not freed by loss of limbs; Abaye objects; the answer) or alone (Rabbi Eliezer ben Yaakov, explained by Rav Nachman bar Yitzchak). 25-31: baraita on redemption at the lower value, for one sold to a non-Jew and by gezerah shavah to a Jew. 31-38: Abaye as Ben Azzai, why lenient, the Torah was lenient, with you in food and drink. 38-55: perhaps strict about redemption, from Rabbi Yosei son of Rabbi Chanina's chain: goods, fields, house, (wording change, Rav Huna), daughter, interest, himself, to a resident stranger and a non-Jew; \"le'eker\" is cut off and the suggestion is unanswered.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "for she is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאסורה"
+   },
+   "problem": "Rashi says she is forbidden to him, as his son's daughter; the English says permitted.",
+   "fix": "for she is forbidden"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English belongs to another line",
+   "quote": "the passages, and in all of them each one is harsher than the one before it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "לא תצא בראשי אברים"
+   },
+   "problem": "The English of Rashi line 69 stands here. This line says: \"I would have said\" - she does not go out through the tips of the limbs.",
+   "fix": "\"I would have said\" - she does not go out through the tips of the limbs"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English belongs to another line",
+   "quote": "she does not go out through the tips of the limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "וכולן זו קשה משלפניה"
+   },
+   "problem": "The English of Rashi line 12 stands here. This line speaks of the order of the passages, each harsher than the one before, and of the separate passage \"to a stranger\".",
+   "fix": "the passages, and in all of them each one is harsher than the one before it. \"As it says: to a stranger\" - this is another passage, the one adjacent to \"and is sold to you\": \"And if a stranger and resident with you gains means, etc.\" [Leviticus 25:47]."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "it does come to his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "לא באת לידו"
+   },
+   "problem": "The Hebrew is negative; the English drops the \"not\".",
+   "fix": "\"it does not come to his hand\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "about relatives he disagrees with the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "סבר לה כרבנן"
+   },
+   "problem": "Rabbi Meir holds like the Rabbis about relatives. This also contradicts step 6 of the same topic.",
+   "fix": "about relatives he agrees with the Rabbis"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Meir's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ור\"מ לפסולין נפקא ליה מהיכא דנפקא ליה לר\"א"
+   },
+   "problem": "No line gives a ruling for Rabbi Meir; the Gemara only finds his sources, and the topic's resolution says the dispute is not decided here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "According to the baraita, whether the slave rose from a maneh to two hundred or fell from two hundred to a maneh, only a maneh is counted for him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "נמכר במנה והשביח ועמד על מאתים"
+   },
+   "problem": "This is the teaching of lines 25 to 29, in topic 3. Nothing in lines 1 to 13 speaks of a slave's value.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "three possible buyers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "מוכרה לאביו ואין מוכרה לבנו"
+   },
+   "problem": "The baraitot name two buyers, his father and his son. The grandfather's other son is not a buyer; in Rashi she is designated for him.",
+   "fix": "two possible buyers"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states how that would still differ from the slaves in the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כעבד שיוצא ואין נוטל כלום אבל זו תצא ותטול דמי עינה"
+   },
+   "problem": "The contrast between a slave who goes out and takes nothing and she who takes the value of her eye is Rashi's. The Gemara says only \"let him give him the value of his eye and let him go free\".",
+   "fix": "Rashi explains how that would still differ from the slaves in the verse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אין לי אלא עבד הנמכר לעובד כוכבים"
+   },
+   "problem": "These words continue the baraita opened with תנו רבנן on line 25. Abaye first speaks at the end of line 31.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "כדרב הונא דאמר רב הונא"
+   },
+   "problem": "The statement that a repeated sin becomes as if permitted is Rav Huna's, not Rabbi Yosei's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[12].speaker",
+    "sugyot[3].argumentFlow[13].speaker",
+    "sugyot[3].argumentFlow[14].speaker",
+    "sugyot[3].argumentFlow[15].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רבי יוסי ברבי חנינא"
+   },
+   "problem": "The baraita on the dust of the Sabbatical year is by Rabbi Yosei son of Rabbi Chanina. The page has no Rav Huna son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, secondary",
+   "quote": "something bought from hand to hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "שאסרתי לכם בו סופך למכור ממכריך"
+   },
+   "problem": "The step quotes two adjacent verses without saying how they show the punishment. Rashi supplies it: if you sell and buy what I forbade you in it, you will end up selling your goods. The coreMove gives the general idea of a chain read from the order of the passages.",
+   "fix": "Add: Rashi explains: if you trade in what was forbidden to you in that year, you will end up selling your own goods.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 758,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Bekhorot 58a, Kiddushin 66b and the Tosefta wording that Rashi cites, which are not in the packet"
+ ]
+}

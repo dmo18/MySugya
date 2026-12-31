@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-20a-c4",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: end of the baraita on leamah teaching sale to relatives, with the a fortiori objection. 5-7: Gemara on Rabbi Meir. 7-13: two baraitot on sale to father or son; the Rabbis agree where designation is possible. 13-24: begapo, with the body or alone; Rava, Abaye's objection and answer; Rav Nachman bar Yitzchak. 25-31: baraita on redemption at the lower value, non-Jew and Jew. 31-38: Abaye like Ben Azzai; why lenient; with you in food and drink. 38-55: perhaps strict on redemption; Rabbi Yosei b. R. Chanina's chain of losses, with Rav Huna on a repeated sin; ger toshav; breaks off at le'eker. The suggestion to be strict stays open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[12].speaker",
+    "sugyot[3].argumentFlow[13].speaker",
+    "sugyot[3].argumentFlow[14].speaker",
+    "sugyot[3].argumentFlow[15].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Huna son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "רבי יוסי ברבי חנינא"
+   },
+   "problem": "The baraita about the dust of the Sabbatical year is by Rabbi Yosei son of Rabbi Chanina, not Rav Huna. The summary names him correctly, so the screen also contradicts itself.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "כדרב הונא דאמר רב הונא"
+   },
+   "problem": "The statement that a repeated sin becomes permitted to him is Rav Huna's, not Rabbi Yosei's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "about relatives he disagrees with the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בקרובים סבר לה כרבנן"
+   },
+   "problem": "Rabbi Meir holds like the Rabbis about relatives, not against them.",
+   "fix": "about relatives he agrees with the Rabbis, who say that he may not sell her to relatives"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ור\"מ לפסולין נפקא ליה"
+   },
+   "problem": "The question and answer about Rabbi Meir are the Gemara's Aramaic discussion, not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests outside the topic's lines",
+   "quote": "In this topic the verse is read in two ways: that the slave does not go free through the loss of the tips of his limbs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "רבו מוסר לו שפחה כנענית"
+   },
+   "problem": "This sentence belongs to the begapo topic (lines 13 to 24). Nothing in lines 25 to 38 reads a verse about limbs or a Canaanite maidservant.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "לא סלקא דעתך מדאקיל רחמנא לגביה"
+   },
+   "problem": "The page states no halachic ruling in Abaye's name; he only answers a question, and the next topic challenges the leniency.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted / forbidden reversed",
+   "quote": "with those [permitted] on pain of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "בחייבי כריתות"
+   },
+   "problem": "The Hebrew means those liable to karet, that is, forbidden relations. The bracketed word says the opposite.",
+   "fix": "in cases of those liable to karet, as [stated] below (daf 66b)."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "That we do count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שאין מחשבין"
+   },
+   "problem": "The Hebrew says that we do NOT count.",
+   "fix": "That we do not count"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not the Hebrew of the line",
+   "quote": "each one is harsher than the one before it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "מ\"ש דקתני לא הרגיש"
+   },
+   "problem": "The English of this line is that of entry 69 (the two appear swapped). The Hebrew is the lemma about why it teaches 'he did not notice'.",
+   "fix": "Why is it different, that it teaches 'he did not notice' - which implies"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not the Hebrew of the line",
+   "quote": "Why is it different, that it teaches 'he did not notice'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69,
+     69
+    ],
+    "quote": "וכולן זו קשה משלפניה"
+   },
+   "problem": "The English of this line is that of entry 59. The Hebrew says each passage is harsher than the one before, then comments on 'to a stranger'.",
+   "fix": "the passages, and in all of them each one is harsher than the one before it. 'As it says: to a stranger' - this is another passage, adjacent to 'and is sold to you': 'And if a stranger and resident with you gains means, etc.' [Leviticus 25:47]."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S2 layer test, lowered for doubt",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "נמכר לישראל מנלן"
+   },
+   "problem": "The Aramaic question 'menalan' reads as the Gemara's own, not as part of the baraita.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "You should not eat clean bread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אוכל פת נקיה"
+   },
+   "problem": "Pat nekiyah is fine (white) bread, not 'clean' bread.",
+   "fix": "fine bread"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020a-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added ruling beyond the page",
+   "quote": "although the master must reimburse him for the loss of his eye",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020a-l19",
+    "quote": "ניתיב ליה דמי עיניה וניפוק"
+   },
+   "problem": "Payment for the eye appears only in the rejected suggestion. Neither the Hebrew nor Rashi says that the master must still pay after the Gemara's conclusion.",
+   "fix": "Drop the clause that says the master must reimburse him.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory; no Tanakh text is in the packet."
+ ]
+}

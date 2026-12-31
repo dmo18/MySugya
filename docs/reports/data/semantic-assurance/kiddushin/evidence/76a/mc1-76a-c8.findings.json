@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-76a-c8",
+ "daf": "76a",
+ "pageReading": "Lines 1-5 finish the Kutim's exempting of married widows: they read 'outside' as the woman who sits outside; Rabbi Akiva holds a mamzer arises from a plain prohibition. Lines 6-15: some say they are not expert in mitzvot; Rav Idi bar Avin: Rabbi Eliezer (matzah baraita: permitted, R. Eliezer prohibits, RSBG: they are very careful); here it means betrothal and divorce. Lines 15-21: Rav Nachman (two mamzerim), Rava (slave and maidservant), both 'that is how it happened'. Lines 21-33 Mishnah: four mothers who are eight, Levite or Israelite one more, limits, R. Yosei (archei), R. Chanina ben Antigonus (army list). Lines 33-41: why women not men; why not the groom, supports Rav. Lines 41-44: Rav Adda twelve, baraita sixteen, 'granted for Rav Adda' cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a Kuti's matzah is forbidden",
+   "problem": "The baraita's first view permits the Kuti's matzah; the text says forbidden.",
+   "fix": "a Kuti's matzah is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מצת כותי מותרת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina says: also one who was signed",
+   "problem": "The witness in the archei of Yeshana is Rabbi Yosei's addition, not Rabbi Chanina's.",
+   "fix": "Rabbi Yosei says: also one who was signed...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei ben Antigonus says",
+   "problem": "The army-list addition is by Rabbi Chanina ben Antigonus.",
+   "fix": "Rabbi Chanina ben Antigonus says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina and Rabbi Yosei ben Antigonus each add a case",
+   "problem": "The two names are swapped: Rabbi Yosei adds the archei case and Rabbi Chanina ben Antigonus adds the army list. The same swap is in display.whats.",
+   "fix": "Rabbi Yosei and Rabbi Chanina ben Antigonus each add a case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "for necessarily, when an idol worshipper or a slave has relations with",
+   "problem": "This English belongs to another Rashi line (35); line 8 says a possible married-woman case occurred in the betrothals.",
+   "fix": "and a case of a possibly married woman occurred in the betrothals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ואירע ספק אשת איש"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "and a case of a possibly married woman occurred in the betrothals",
+   "problem": "This English belongs to line 8; line 35 speaks of an idol worshipper or slave who has relations.",
+   "fix": "for necessarily, when an idol worshipper or a slave has relations with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "עובד כוכבים ועבד הבא על"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and did teach",
+   "problem": "The Hebrew says he did not simply teach 'a mamzer'.",
+   "fix": "specified from what he came, and did not teach 'a mamzer'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ולא תנא ממזר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "There is a mamzer from those exempt",
+   "problem": "מחייבי means from those liable, not exempt.",
+   "fix": "There is a mamzer from those liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "יש ממזר מחייבי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rav Adda bar Ahava.",
+   "problem": "No ruling is stated; the sentence about Rav Adda bar Ahava is cut off and the topic itself says it stays open.",
+   "fix": "Leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "בשלמא לרב אדא בר אהבה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "To each pair in the baraita it adds two women",
+   "problem": "Rashi says the two women are added to each pair of our Mishnah, not of the baraita.",
+   "fix": "To each pair in our Mishnah it adds two women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "על כל זוג של משנתינו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Rav Adda bar Ahava counts twelve and the baraita counts sixteen, and this page ends in the middle",
+   "problem": "The Mishnah topic (lines 21-33) takeaway states Gemara content from lines 41-44, which belongs to the last topic.",
+   "fix": "Drop the second sentence; state only the Mishnah's cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "רב אדא בר אהבה תני"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "The three questions get different kinds of answers",
+   "problem": "The text then names only a first and a second question; the topic treats two (men, then the groom).",
+   "fix": "The two questions get different kinds of answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואיהי נמי תבדוק"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 layer not shown on the page",
+   "quote": "Baraita",
+   "problem": "Nothing on this page says that the 'some say' opinion is from a baraita.",
+   "fix": "Some say (unnamed)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ויש אומרים לפי שאין בקיאין"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Verse citations and Pesachim/Yevamot references were not looked up outside the packet."
+ ]
+}

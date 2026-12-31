@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-20a-c3",
+ "daf": "20a",
+ "pageReading": "1-5: end of Rabbi Eliezer's statement from 19b: 'leamah' teaches sale to relatives; logical objection from unfit men refuted since they can designate and relatives cannot. 5-7: Rabbi Meir learns unfit men where Rabbi Eliezer does, and agrees with the Rabbis on relatives. 7-13: two baraitot; the one permitting his father but not his son is the Rabbis, who agree where designation is possible. 13-24: baraita on begapo, two readings, with his body (Rava: not freed by limbs; Abaye objects from another verse; answered) and alone (R. Eliezer b. Yaakov, explained by Rav Nachman bar Yitzchak: maidservant only if he has a wife and children). 25-31: baraita, slave who rose or fell in value, only a maneh is counted; extended to a slave of a Jew by sachir. 31-38: Abaye like Ben Azzai; why read leniently; the Torah was lenient, with you in food and drink. 38-55: perhaps only food and drink, but strict on redemption, from R. Yosei b. R. Chanina: chain of losses from Sabbatical trade: movables, fields, house, daughter, interest, himself, to a resident stranger and a non-Jew. Gemara insertions at 45-48 (wording, Rav Huna) and 49-51 (daughter before interest). Le'eker is cut off; the suggestion is left unanswered.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "The sale to unfit men he learns from the place where Rabbi Meir learns it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ור\"מ לפסולין נפקא ליה מהיכא דנפקא ליה לר\"א"
+   },
+   "problem": "Rabbi Meir and Rabbi Eliezer are exchanged throughout the topic. Rabbi Eliezer (named at the foot of 19b) learns the sale to relatives from \"leamah\"; the Gemara then asks about Rabbi Meir, who learns the sale to unfit men where Rabbi Eliezer does and agrees with the Rabbis about relatives. Line 12 also says the first baraita is not like Rabbi Eliezer.",
+   "fix": "Exchange the two names in every listed field: speaker \"Rabbi Eliezer (continued from 19b)\"; \"And Rabbi Meir?\"; \"Rabbi Meir's sources\"; \"from the place where Rabbi Eliezer learns it\"; \"neither the Rabbis nor Rabbi Eliezer\"; and so on."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "בגופו נכנס בגופו יצא רבי אליעזר בן יעקב אומר יחידי נכנס יחידי"
+   },
+   "problem": "The baraita gives two readings, with his body and alone, not three. The topic contradicts itself (\"Both readings are explained\") and the page summary (\"two ways\").",
+   "fix": "Two readings / read in two ways / between the two readings."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לא סלקא דעתך מדאקיל רחמנא לגביה"
+   },
+   "problem": "No line of the topic gives a halachic ruling like Abaye; he only answers a question about reading the verses, and the matter is challenged again in the next topic.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range, P4",
+   "quote": "Is the leniency toward a Hebrew slave only about food and drink, so that we should be strict about his redemption? On this amud the question stays open.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואימא הני מילי לענין אכילה ושתיה כי היכי דלא ליצטער ליה הא לענין פדיון נחמיר עליה"
+   },
+   "problem": "This is the next topic's takeaway, resting on its lines. Added to a legal principle here, it makes the baraita's plain rule look like an open question.",
+   "fix": "End the takeaway after \"only a maneh is counted for him.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei son of Rabbi Chanina, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מאי שנא התם דאמר לא הרגיש ומאי שנא הכא דאמר לא באת לידו"
+   },
+   "problem": "The question about the baraita's wording is asked by the Gemara about the tanna's words, not by Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[14].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דתניא רבי יוסי ברבי חנינא"
+   },
+   "problem": "The source is introduced with \"detanya\", a baraita, not a Mishnah. Every other step of the topic says baraita.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina, in a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It is not really forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הותרה לו סלקא דעתך אלא נעשית לו כהיתר"
+   },
+   "problem": "The Gemara rejects the thought that the sin is permitted. The answer says the opposite, that it is not really forbidden.",
+   "fix": "It is not really permitted. It becomes to him as if it were permitted."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "with those [permitted] on pain of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בחייבי כריתות כדלקמן"
+   },
+   "problem": "Chayavei keritot are relations forbidden on pain of karet. The added word says the opposite.",
+   "fix": "with those [forbidden] on pain of karet, as [stated] below (daf 66b)."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "And we do say: he has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ולא אמרינן הרי"
+   },
+   "problem": "The Hebrew is \"and we do not say\". Rashi rejects counting two hundred when he rose in value; the English affirms it, against the baraita.",
+   "fix": "And we do not say: he has"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "his purchase. \"From Rabbi Yosei son of Rabbi Chanina\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "חוץ מן הקרח הזה נדרשינהו"
+   },
+   "problem": "The English of Rashi lines 40 and 43 is exchanged. Line 40 says \"except for this bald one. Let us expound them\", and line 43 says \"his purchase. From Rabbi Yosei son of Rabbi Chanina\".",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "once a person commits a sin and repeats it, it is permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     64
+    ],
+    "quote": "דמשמע דפשיטא ליה לתנא דדרכו בכך דלא תבא לידו שישוב בתשובה עד שיקבל עוד פורענות"
+   },
+   "problem": "Rav Huna's statement is given as the answer to why the wording changes, but no field says what the two wordings imply, so the answer cannot be followed. Rashi supplies it: \"he did not notice\" means if he did not notice, while \"it does not come to his hand until\" takes for granted that he will not repent before more punishment.",
+   "fix": "Add: Rashi explains that \"he did not notice\" leaves it open, while \"until\" takes for granted that he will not repent before more punishment, since the repeated sin now seems permitted to him.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise partly given in coreMove",
+   "quote": "It says \"In the Jubilee year you shall return, each man to his holding\", and next to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אם תמכרו ותקנו מה שאסרתי לכם בו סופך למכור ממכריך"
+   },
+   "problem": "The step does not say how the Jubilee verses show a punishment for trading in Sabbatical-year produce. Rashi supplies the link: if you sell and buy what I forbade you in it, you will end up selling your goods.",
+   "fix": "Add Rashi's explanation of the two adjacent verses.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "clarity, near P21",
+   "quote": "as a slave does",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "שאינו יוצא בראשי אברים כעבד"
+   },
+   "problem": "The topic calls both the man of the verse and the one who goes free through his limbs a \"slave\" and never says that the first is a Hebrew slave and the second a Canaanite slave. The glossary entry for rashei evarim likewise says \"this one\" without saying who.",
+   "fix": "A Hebrew slave does not go free through the loss of the tips of his limbs, as a Canaanite slave does.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 758,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Rashi's references to Bekhorot 58a, Kiddushin 66b and the Tosefta could not be looked up.",
+  "Speaker of the reply on line 19: the Hebrew names nobody; the write-up says Gemara and the shown English says Rava. Not filed."
+ ]
+}

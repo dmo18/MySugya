@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-76a-c5",
+ "daf": "76a",
+ "pageReading": "Lines 1-4: end of the report on Rabbi Akiva begun on 75b: the Kutim exempted married widows (Rashi: from chalitza), reading 'outside' as the woman who sits outside, only betrothed. 5-6: Rabbi Akiva follows his view that a mamzer comes from a plain prohibition. 6-15: some say they are not expert in details of mitzvot; Rav Idi bar Avin: this is Rabbi Eliezer, who prohibits a Kuti's matzah in a baraita, against the first view that permits it; Rabban Shimon ben Gamliel says they are more exacting than Israel in what they took on; here it means betrothal and divorce. 15-18: Rav Nachman for Rabba bar Avuh: mamzerim from a sister and a brother's wife mixed in; why two, so it happened. 19-21: Rava: slave and maidservant; same question and answer. 21-33: Mishnah: four mothers who are eight, one more for a Levite or Israelite; no check above altar, platform, Sanhedrin; officers and charity collectors; Rabbi Yosei: witness in archei of Yeshana; Rabbi Chanina ben Antigonus: king's army list. 33-38: women are checked, men not, because men's quarrels voice lineage. 38-41: she need not check him, support for Rav. 41-44: Rav Adda bar Ahava twelve, baraita sixteen; 'granted for Rav Adda' is cut off, line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to require them to check. And even on account of mamzer status and shetuki status",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אבותיו שנתקדשה לאחר ואמרו אינן"
+   },
+   "problem": "The English is that of another comment (entry 66, on fit women). This line says that a woman of his ancestors was betrothed to another and they said it was not a betrothal.",
+   "fix": "of his ancestors: she was betrothed to someone and they said, \"This is not"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "of his ancestors: she was betrothed to someone and they said, \"This is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "לאצרוכינהו בדיקה ואפילו מחמת ממזרות ושתוקות"
+   },
+   "problem": "The English is that of entry 9. This line says the Rabbis did not require the women to check, even for mamzer or shetuki status, unless the prohibition is established in him; the line also opens the comment \"who are twelve\".",
+   "fix": "to require them to check. And even on account of mamzer status and shetuki status [one whose father is unknown], it is only when a prohibition is established in him; but out of mere concern, and to check, they did not require them: \"Who are"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew, P7",
+   "quote": "is forbidden\" - to eat on Pesach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מותרת לאכלה בפסח"
+   },
+   "problem": "Rashi quotes and explains \"permitted\"; the English says forbidden.",
+   "fix": "is permitted\" - to eat on Pesach, and it is not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "with the matzah of a Kuti he does need to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אבל מצת כותי א\"צ לאכול"
+   },
+   "problem": "The Hebrew says he does NOT need to eat other matzah at the end, because the Kutim are expert in guarding matzah.",
+   "fix": "the mitzvah. But with the matzah of a Kuti he does not need to eat"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "a union permitted by a plain Torah prohibition can produce a mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "יש ממזר מחייבי לאוין"
+   },
+   "problem": "Rabbi Akiva speaks of a union forbidden by a plain prohibition, one for which the parties are liable; \"permitted\" reverses it.",
+   "fix": "a union forbidden by a plain Torah prohibition can produce a mamzer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   },
+   "problem": "The one who adds the witness signed in the archei of Yeshana is Rabbi Yosei, not Rabbi Chanina.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר"
+   },
+   "problem": "The one who adds the king's army list is Rabbi Chanina ben Antigonus. No Rabbi Yosei ben Antigonus is on the page.",
+   "fix": "Rabbi Chanina ben Antigonus"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "According to the baraita the check covers named mothers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מתני' הנושא אשה כהנת צריך לבדוק אחריה"
+   },
+   "problem": "The list of mothers and the limits are the Mishnah's. The baraita on this page (line 42) is a different teaching, with sixteen.",
+   "fix": "According to the Mishnah the check covers named mothers"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions get different kinds of answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואיהי נמי תבדוק"
+   },
+   "problem": "The topic has two questions: why women and not men (lines 33 to 34), and why she does not check him (lines 38 to 39). The field itself goes on to list only a first and a second.",
+   "fix": "The two questions get different kinds of answers"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "This topic gives several explanations for the prohibition: exempting married widows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "רב אדא בר אהבה תני ד' אמהות שהם שתים עשרה"
+   },
+   "problem": "This topic is about the counts twelve and sixteen. The sentence on the prohibition of the Kutim belongs to the first topic and nothing in lines 41 to 44 supports it.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "רב אדא בר אהבה תני ד' אמהות שהם שתים עשרה"
+   },
+   "problem": "Twelve is taught by Rav Adda bar Ahava; the baraita is the source of sixteen. The step's own text names Rav Adda.",
+   "fix": "Rav Adda bar Ahava"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Adda bar Ahava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "בשלמא לרב אדא בר אהבה"
+   },
+   "problem": "No ruling is given. The page quotes both counts and is cut off mid discussion, as the resolution field says, so the ruling must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "P21",
+   "quote": "not expert in the laws of betrothal and divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "ואירע ספק אשת איש בקידושי אבותיו שנתקדשה לאחר ואמרו אינן קדושין ונשאת לאחר"
+   },
+   "problem": "No field of the topic says why lack of expertise in betrothal and divorce is a problem of lineage. Rashi supplies it: an ancestor may have been betrothed, been told it was no betrothal, and married another while possibly still a married woman.",
+   "fix": "Add: Rashi explains the concern: a woman among their ancestors may have been betrothed to one man, been told that it was not a betrothal, and married another while possibly still a married woman.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise largely inferable from other fields of the topic",
+   "quote": "he says that there is a mamzer from those liable for a plain prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולרבי עקיבא בני חייבי לאוין ממזרים הם"
+   },
+   "problem": "The step does not tie Rabbi Akiva's view to the case: a fully married widow let go to a stranger without chalitza is in a union under a plain prohibition, so her children are mamzerim. The reader must join the steps alone.",
+   "fix": "Add: so the children of a widow who married a stranger without chalitza are mamzerim in his view.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 303,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Tosefta reference added in the English of segment l06, and Rashi's references to other tractates, which are not in the packet"
+ ]
+}

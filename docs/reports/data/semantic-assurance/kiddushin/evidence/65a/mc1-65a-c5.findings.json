@@ -1,0 +1,348 @@
+{
+ "reviewId": "mc1-65a-c5",
+ "daf": "65a",
+ "pageReading": "Lines 1-2: end of Rav Adda bar Mattana's objection to Abaye (middle daughter of second group should be permitted); answer: only older and younger there. Lines 2-7: support, challenge from first group's middle daughter, distinction. Lines 7-9: Rav Huna son of Rav Yehoshua asks Rava from Passover; Rava: dispute about usage. Lines 10-16: Mishnah, four cases of conflicting claims. Lines 16-22: Gemara on why each is needed. Lines 22-29: Rav we force, Shmuel we ask; applies to latter clause; said together; Rav Acha bar Adda's report. Lines 29-32: one witness, Rav Yehuda, Rav Nachman in Shmuel's name. Lines 32-43: Rava's two objections, answers; cut off at Beit Shammai hold we do not.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "The middle one should be forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שבכת שניה תשתרי"
+   },
+   "problem": "The objection is that the middle daughter of the second group should be permitted; the label says forbidden and contradicts the step text.",
+   "fix": "The middle one should be permitted"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Mattana (continued from 64b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הכא אם איתא דאיכא ניתנייה"
+   },
+   "problem": "The closing part of the answer beginning הכי השתא is the Gemara's defence, not Rav Adda bar Mattana's objection.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that one view calls even the middle days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "לימים אמצעיים נמי קרי פני"
+   },
+   "problem": "The point about the middle days and a later day is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that one view calls even the middle days \"before\", since there is a day later than them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "In this case he is asked, not forced, to give a bill of divorce.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מבקשין ממנו ליתן גט"
+   },
+   "problem": "The write-up of the middle daughter topic (lines 1 to 9) ends with two sentences about the bill of divorce and the ketubah, which belong to lines 22 to 29.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rav Adda bar Mattana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הכא במאי עסקינן"
+   },
+   "problem": "No line states any halacha for Rav Adda bar Mattana; the Gemara answers the objection.",
+   "fix": "Empty"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Adda says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר שמואל מבקשין ממנו"
+   },
+   "problem": "The one who says we ask is Shmuel. Rav Acha bar Adda only transmits, in Rav's name, that we force and we ask.",
+   "fix": "Shmuel says: we ask (and Rav and Shmuel in coreMove)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel said that Rav said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב אחא בר אדא אמר רב"
+   },
+   "problem": "The matching report is from Rav Acha bar Adda, not Shmuel.",
+   "fix": "Rav Acha bar Adda said that Rav said, and some say that Rav Acha bar Adda said that Rav Hamnuna said that Rav said: we force and we ask."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava raises three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "Rava raises two objections (איתיביה on line 32 and line 36), not three, and the sources are two.",
+   "fix": "two objections; two sources"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three named witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בפני פלוני ופלוני"
+   },
+   "problem": "He names two witnesses, so-and-so and so-and-so, not three; the dilemma is also about witnesses (two) or none, not three.",
+   "fix": "two named witnesses; fits neither two witnesses nor none"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three were alone together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "דאיכא עדי יחוד וליכא עדי ביאה"
+   },
+   "problem": "The seclusion is of the divorced man and woman, two people; there is no third.",
+   "fix": "the two were alone together"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number on the same screen",
+   "quote": "with the first three crossed out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא לאו בעד אחד"
+   },
+   "problem": "Only two options (witnesses, no witnesses) are crossed out, leaving the third; as written all three are crossed out.",
+   "fix": "with the first two crossed out and a question mark over the third",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English belongs to another line",
+   "quote": "two witnesses a matter shall stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ארישא קאי דמספקא לכל כת שניה"
+   },
+   "problem": "Rashi line 1 carries the English of line 64 (the verse and Yes and no), nothing of its own Hebrew.",
+   "fix": "\"The middle one of the second group should be permitted\" - this refers to the first clause, where there is doubt about the whole second group"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English belongs to another line",
+   "quote": "this refers to the first clause, where there is doubt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "אין ולא. לא היה מחזיק בדבריו"
+   },
+   "problem": "Rashi line 64 carries the English of line 1.",
+   "fix": "two witnesses a matter shall stand\" (there 19) [19:15]: \"Yes and no\" - he did not hold firmly to his words, neither to forbid nor to permit; sometimes he said yes and sometimes he said no: \"And it was loose in his hand\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation reversed",
+   "quote": "since he did teach her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "דכי לא תנא לה"
+   },
+   "problem": "The Hebrew says he did not teach her.",
+   "fix": "that is second, since he did not teach her, one could say"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "for the one who permits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "דמאן דאסר לאו משום"
+   },
+   "problem": "The Hebrew says the one who forbids.",
+   "fix": "they disagree\" - for the one who forbids, it is not because"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-065a-l08].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; an added gloss that contradicts the page's own sugya",
+   "quote": "<b>Sage,</b> Rabbi Meir, <b>holds</b> that the phrase",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-065a-l08",
+    "quote": "מָר\nסָבַר"
+   },
+   "problem": "The Hebrew names no one. The previous amud (context lines 39 and 40) concludes the positions are reversed: Rabbi Meir says until it ends and Rabbi Yosei until it arrives. The gloss gives each Sage the other's reading.",
+   "fix": "Rabbi Yosei holds until just before Passover, and Rabbi Meir holds until Passover passes."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Rashi verse citations checked only from the text given, no outside text",
+  "Vilna page layout"
+ ]
+}

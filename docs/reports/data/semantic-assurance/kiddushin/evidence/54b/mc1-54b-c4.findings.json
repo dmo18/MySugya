@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-54b-c4",
+ "daf": "54b",
+ "pageReading": "L1 two Tannaim on Rabbi Yehuda. L1-6 Ulla in bar Padda's name: Meir, intentional use desacralizes, error does not; 'in error desacralizes' only for an offering; objection. L6-9 Ravin: only for eating. L9-13 Rav Nachman in Rav Adda bar Ahava's name: like Meir on tithe, like Yehuda on hekdesh. L13-23 fourth-year vineyard mishnah, derivation, Beit Hillel like Meir. L23-26 agent and storekeeper mishnah. L26-33 gift of tithe, answered: untithed. L34-40 fourth-year gift, answered: bud, not like Yosei. L40-45 pulled tithe: Yehuda. L45-49 one against two, objection, Rav Nachman bar Yitzchak: Bechirata. L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three Tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "תרי תנאי נינהו"
+   },
+   "problem": "The Hebrew says two Tannaim, not three (the step label itself says Two Tannaim).",
+   "fix": "two Tannaim"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Nachman bar Yitzchak bases the ruling like Rabbi Meir on where the teaching was learned, in Bechirata.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר רב נחמן בר יצחק הלכה כר' מאיר"
+   },
+   "problem": "This stands on lines 48-49, in the third topic; the first topic covers lines 1-9 only.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated in the topic's lines",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "והלכה כר' יהודה בהקדש"
+   },
+   "problem": "Lines 1-9 state no ruling. Later the page follows Rabbi Yehuda only about consecrated property and Rabbi Meir about tithe, so the unqualified ruling misleads.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "אמר רב נחמן אמר רב אדא בר אהבה הלכה כר\"מ"
+   },
+   "problem": "Rav Nachman speaks in the name of Rav Adda bar Ahava, not Rabbi Yehuda.",
+   "fix": "Rav Nachman, in the name of Rav Adda bar Ahava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, roles of Rabbi Yehuda and Rav Adda bar Ahava swapped",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "כר' יהודה אמאי כולו לגת"
+   },
+   "problem": "The page follows Rabbi Yehuda about consecrated property, and it is Rabbi Yehuda who says tithe is an ordinary person's property. Rav Adda bar Ahava only transmits the ruling.",
+   "fix": "Replace Rav Adda bar Ahava with Rabbi Yehuda as the authority followed and as the holder of the view on tithe."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that for Beit Shammai the poor eat these grapes in Jerusalem or redeem them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אוכלין אותן בירושלים או פודין אותן"
+   },
+   "problem": "The Gemara says nothing of the poor eating or redeeming the grapes; this is Rashi.",
+   "fix": "Rashi explains that for Beit Shammai the poor eat these grapes in Jerusalem or redeem them."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לעולם ר\"מ והכא במאי"
+   },
+   "problem": "The answer on lines 31-33 is the anonymous Gemara; Rav Nachman bar Yitzchak speaks only at line 48.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a bud is permitted because it is fruit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר סמדר אסור מפני שהוא פרי"
+   },
+   "problem": "Rabbi Yosei says a bud is forbidden, not permitted.",
+   "fix": "a bud is forbidden because it is fruit"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "a bud of orlah is permitted because it is fruit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "סמדר ערלה אסור מפני שהוא פרי"
+   },
+   "problem": "The Hebrew says forbidden.",
+   "fix": "a bud of orlah is forbidden because it is fruit"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped (P7)",
+   "quote": "for it does have the name of tithe on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "דאין שם מעשר עליו"
+   },
+   "problem": "The Hebrew says it does not have the name of tithe on it.",
+   "fix": "for it does not have the name of tithe on it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line",
+   "quote": "is decisive, what difference is it to me if there is one unattributed teaching",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "תרי תנאי ואליבא דר' יהודה"
+   },
+   "problem": "Line 1 shows the English of line 70; it has nothing to do with its Hebrew.",
+   "fix": "Swap with the English now on line 70."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line",
+   "quote": "there is one who says that Jerusalem was consecrated like consecrated property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     70
+    ],
+    "quote": "הואיל ותנן בבחירתא כוותיה"
+   },
+   "problem": "Line 70 shows the English of line 1; it has nothing to do with its Hebrew.",
+   "fix": "Swap with the English now on line 1."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left implicit",
+   "quote": "a person who sent something with a competent agent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שילח ביד פיקח ונזכר"
+   },
+   "problem": "The write-up never says that what was sent is consecrated, which is why misuse arises.",
+   "fix": "sent consecrated money with a competent agent",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah citation numbers in the shown English against the Mishnah text itself"
+ ]
+}
