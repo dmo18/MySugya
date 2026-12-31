@@ -1,0 +1,356 @@
+{
+ "reviewId": "mc1-6a-c14",
+ "daf": "6a",
+ "pageReading": "Lines 1-8: the belt. Together view: the girding verses teach the High Priest's belt differs from the ordinary priest's. Aaron-first view: 'gird them' teaches it is the same, and the two verses teach order; 'at once' means girding in advance. Lines 8-15: why separate him is reread as why from his house; R. Yehuda ben Beteira, reworded. Lines 15-34: Sages tie it to R. Akiva; Rav Chisda: even the Rabbis; R. Zeira: bo'el niddah immerses by day; Rav Shimi answers; two baraitot objections; second still open. Line 35 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כמאן כרבי עקיבא דאמר נדה מטמאה"
+   },
+   "problem": "The view that a niddah renders her bo'el impure, which the Rabbis dispute, is Rabbi Akiva's, not Rabbi Zeira's.",
+   "fix": "Replace 'Rabbi Zeira' with 'Rabbi Akiva' wherever it names the holder of this view."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר ר' זירא שמע מינה בועל נדה אינו כנדה"
+   },
+   "problem": "The inference that a bo'el niddah is not like a niddah and immerses by day is Rabbi Zeira's, not Rabbi Akiva's; Rav Shimi answers Rabbi Zeira.",
+   "fix": "Replace 'Rabbi Akiva' with 'Rabbi Zeira' wherever it names the author of this inference."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רב שימי מנהרדעא אמר"
+   },
+   "problem": "This answer is said by name by Rav Shimi of Nehardea, not by the anonymous Gemara.",
+   "fix": "Rav Shimi of Nehardea"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Zeira.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רב שימי מנהרדעא אמר אפי' תימא בועל נדה כנדה"
+   },
+   "problem": "No line of the amud states a ruling; the question stays disputed and the discussion is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal (pure/impure)",
+   "quote": "a bo'el niddah is pure seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ובועל נדה טמא שבעת ימים"
+   },
+   "problem": "Rashi says a bo'el niddah is impure seven days.",
+   "fix": "a bo'el niddah is impure seven days"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The amud does not decide between the three views.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולמאן דאמר אהרן ואח\"כ בניו"
+   },
+   "problem": "There are only two views here: Aaron then his sons, or Aaron and his sons at once.",
+   "fix": "The amud does not decide between the two views."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "whether the three belts are the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אבנטו של כהן גדול זהו אבנטו של כהן הדיוט"
+   },
+   "problem": "The question concerns two belts, the High Priest's and the ordinary priest's.",
+   "fix": "whether the two belts are the same"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: number of readings",
+   "quote": "The same belt verses are read three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולמאן דאמר אהרן ואח\"כ בניו"
+   },
+   "problem": "The takeaway and the page give two readings, one for each of the two views.",
+   "fix": "The same belt verses are read two ways",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose count",
+   "quote": "The three belts according to Rashi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כלומר שניהם של כלאים"
+   },
+   "problem": "There are two belts (High Priest's and ordinary priest's); the third entry is only the other view's version of the second.",
+   "fix": "The two belts according to Rashi",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the High Priest's belt is described",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "במעשה האבנט של כהן גדול"
+   },
+   "problem": "The Exodus 39 description, the kilaim and the unspecified sons' belt are Rashi's words; the Gemara says none of this.",
+   "fix": "Rashi: the High Priest's belt is described (Exodus 39) ..."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rabbi Zeira infers from the separation that a bo'el niddah immerses by day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר ר' זירא שמע מינה בועל נדה"
+   },
+   "problem": "The topic covers lines 8 to 15, but its takeaway states content from lines 21 to 35, which belongs to the next topic.",
+   "fix": "End the takeaway with the reworded concern.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "him with the robe, and afterward 'and he brought near",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שזה של כלאים וזה של בוץ"
+   },
+   "problem": "The English belongs to Rashi line 24 and does not translate this line.",
+   "fix": "since this one is kilaim and this one is plain linen. 'That is his belt' -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "since this one is kilaim and this one is plain linen. 'That is his belt' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אותו את המעיל ואח\"כ ויקרב את"
+   },
+   "problem": "The English belongs to Rashi line 9 and does not translate this line.",
+   "fix": "him with the robe, and afterward 'and he brought near"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversal (pure/impure)",
+   "quote": "they are uncertainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שהרחיקה בדיקה טמאים מספק"
+   },
+   "problem": "The Hebrew says they are impure out of doubt.",
+   "fix": "they are impure out of doubt"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversal (dropped not)",
+   "quote": "since they did enact the twenty-four-hour retroactive impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שלא גזרו טומאת מעת לעת"
+   },
+   "problem": "Rashi says the Sages did not enact retroactive impurity for the partner.",
+   "fix": "since they did not enact the twenty-four-hour retroactive impurity"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "always means literally at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לעולם קרא דצוואה דווקא בבת אחת"
+   },
+   "problem": "Here לעולם means 'actually', not 'always'.",
+   "fix": "actually the verse of the command means literally at once"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 382,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse wording and Niddah, Megillah, Pesachim citations against their sources"
+ ]
+}

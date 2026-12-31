@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-6a-c9",
+ "daf": "6a",
+ "pageReading": "Lines 1 to 8: for the 'together' view the separate girding verses teach that the High Priest's belt differs from the ordinary priest's; for the 'Aaron first' view 'gird them' teaches that they are the same, and the separate verses teach the order. 'At once' means girding in sequence. Lines 8 to 15: the Gemara asks why he is separated, rereads this as why from his house, and brings Rabbi Yehuda ben Beteira's doubtful niddah concern, reworded because we do not deal with wicked people. Lines 15 to 21: the Sages say before Rav Chisda that this follows Rabbi Akiva; he answers that the Rabbis agree in a single 'afterward'. Lines 21 to 26: Rabbi Zeira infers that a bo'el niddah immerses by day. Lines 26 to 28: Rav Shimi of Nehardea answers with separation an hour before sunset. Lines 28 to 31: first baraita objection, answered by the inclusion. Lines 31 to 35: second baraita, read as about their impurity, but that is written explicitly; the page ends at 'ela', open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnahs 'he girded him with a belt' and 'he girded them'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ויחגור אותו אבנט ויחגור אותם"
+   },
+   "problem": "These are Torah verses (Rashi 22 to 26 quotes them in the account of the performance), not Mishnahs.",
+   "fix": "the verses 'he girded him with a belt' and 'he girded them'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "impure eight days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ובועל נדה טמא שבעת ימים"
+   },
+   "problem": "Rashi says a bo'el niddah is impure seven days, not eight; the Gemara on lines 33 to 34 also says seven-day impurity.",
+   "fix": "impure seven days"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The same belt verses are read two ways: the 'together' view reads 'he girded him' and 'he girded them' as teaching that the High Priest's belt is not the ordinary priest's belt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אלא שמא יבא על אשתו ותמצא"
+   },
+   "problem": "This passage belongs to the first topic (lines 1 to 8). Nothing in lines 8 to 15 speaks of belts, so it presents belt verses as part of the doubtful niddah discussion.",
+   "fix": "Delete everything after 'so no wrongdoing is assumed.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "למה מפרישין למה מפרישין"
+   },
+   "problem": "The question on the mishna is asked by the Gemara. Rabbi Yehuda ben Beteira speaks only from line 12.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara accepts that wording",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אטו ברשיעי עסקינן אלא"
+   },
+   "problem": "The Gemara objects to that wording and replaces it with 'rather'; it does not accept it.",
+   "fix": "The Gemara rejects that wording"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אי לר' יוחנן כדאית ליה אי לריש לקיש כדאית"
+   },
+   "problem": "The page gives both views side by side and rules for neither.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Shimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר להו רב חסדא אפילו תימרו רבנן"
+   },
+   "problem": "The Sages spoke before Rav Chisda, and Rav Chisda answered that the Rabbis agree in a single 'afterward'. The topic credits Rav Shimi, against the Hebrew, the summary and the glossary.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רב שימי מנהרדעא אמר אפי' תימא בועל נדה כנדה"
+   },
+   "problem": "The answer about separating him one hour before sunset is Rav Shimi of Nehardea's, not Rav Chisda's.",
+   "fix": "Rav Shimi of Nehardea (Rav Shimi)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "part of that day as a full day like a niddah, and immerses on the eve of Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אי לרשב\"ל כדאית ליה דיליף מסיני"
+   },
+   "problem": "The line says 'if for Reish Lakish, as per his own view, who derives from Sinai'. The English is that of entry 56.",
+   "fix": "'if for Reish Lakish as per his own view' - who derives from Sinai."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'if for Reish Lakish as per his own view' - who derives from Sinai.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "היום ככולו כנדה וטובל ערב"
+   },
+   "problem": "The line is about counting part of the day as a whole day and immersing by day on the eve of Yom Kippur. The English is that of entry 29.",
+   "fix": "part of that day as a full day like a niddah, and immerses on the eve of Yom Kippur, which is his seventh day, by day, and his sun sets that evening, and he enters the Temple on Yom Kippur. 'For if you think a bo'el niddah is like a niddah, when would he immerse?' - this is if he"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "since they did enact the twenty-four-hour retroactive impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שלא גזרו טומאת מעת לעת לענין טומאת בועלה"
+   },
+   "problem": "The Hebrew says they did NOT enact it for her partner, which is why she does not render him impure.",
+   "fix": "since they did not enact the twenty-four-hour retroactive impurity"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "uncertainly pure, and they do not disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "והתם קתני טמאים מספק"
+   },
+   "problem": "Joined across the two lines the Hebrew says they are impure out of doubt.",
+   "fix": "uncertainly impure, and they do not disagree"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "of the High Priest - this is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דאבנטו של כהן גדול לא זהו"
+   },
+   "problem": "Entry 7 already ends with 'the High Priest's belt', so the joined comment reads 'the High Priest's belt of the High Priest'.",
+   "fix": "- this is not the ordinary priest's belt,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "the belt of the High Priest is made of fine blue and purple linen",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-006a-l01",
+    "quote": "אַבְנֵטוֹ שֶׁל כֹּהֵן גָּדוֹל"
+   },
+   "problem": "The added gloss makes the blue and purple material linen. Rashi (entries 4, 5 and 10) says the belt is kilaim because the linen is flax and the blue is wool.",
+   "fix": "of linen together with blue and purple wool (kilaim)",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l02].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "Both of them were from fine blue and purple linen",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-006a-l02",
+    "quote": "אַבְנֵטוֹ שֶׁל כֹּהֵן הֶדְיוֹט"
+   },
+   "problem": "The added gloss makes the blue and purple material linen. Rashi (entries 4, 5 and 10) says the belt is kilaim because the linen is flax and the blue is wool.",
+   "fix": "of linen together with blue and purple wool (kilaim)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 382,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether requiresUnderstanding id yoma-005b-s02 exists: only the packet was available.",
+  "The marginal note marked in Rashi 53 (the printed text says she renders her partner impure, while entries 49 to 51 say she does not): its wording is not in the packet."
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "reviewId": "mc1-6a-c12",
+ "daf": "6a",
+ "pageReading": "L1-8 belt verses: the together view reads 'he girded him / them' as showing the belts differ; the Aaron-first view reads 'gird them with a belt' as same belt, and the separate verses as order; 'at once' means he girded in advance. L8-15 why separate him from his house: Rabbi Yehuda ben Beteira, doubtful niddah, reworded. L15-21 Sages say Rabbi Akiva; Rav Chisda: even the Rabbis. L21-26 Rabbi Zeira: bo'el niddah immerses by day. L26-28 Rav Shimi of Nehardea: separate an hour before sunset. L28-35 two baraita objections; ends open at ela.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Like Rav Shimi, who says a niddah renders her bo'el impure",
+   "problem": "The view that a niddah renders her bo'el impure, which the Rabbis dispute, is Rabbi Akiva's, not Rav Shimi's.",
+   "fix": "Replace Rav Shimi with Rabbi Akiva in these places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כמאן כרבי עקיבא דאמר נדה מטמאה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Akiva of Nehardea",
+   "problem": "The answer to Rabbi Zeira is given by Rav Shimi of Nehardea; the topic names him Rabbi Akiva of Nehardea.",
+   "fix": "Rav Shimi of Nehardea (and 'Rav Shimi' where shortened).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "רב שימי מנהרדעא אמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Chisda's view is the halacha.",
+   "problem": "No line of the amud rules like Rav Chisda, and the topic's resolution says the discussion is not settled.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר להו רב חסדא אפילו תימרו רבנן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "a bo'el niddah is pure seven days",
+   "problem": "Rashi says a bo'el niddah is impure seven days.",
+   "fix": "a bo'el niddah is impure seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ובועל נדה טמא שבעת ימים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnahs 'he girded him' and 'he girded them'",
+   "problem": "These are Torah verses, not Mishnahs.",
+   "fix": "the verses 'he girded him' and 'he girded them'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ויחגור אותו אבנט ויחגור אותם"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "does not decide between the three views",
+   "problem": "The girding dispute on this page has two views (together, or Aaron first), not three.",
+   "fix": "does not decide between the two views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולמאן דאמר אהרן ואח\"כ בניו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction",
+   "quote": "The same belt verses are read three ways",
+   "problem": "Only two readings exist and the sentence itself lists only two.",
+   "fix": "The same belt verses are read two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולמאן דאמר אהרן ואח\"כ בניו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the three belts",
+   "problem": "Rashi compares two kinds of belt, the High Priest's and the ordinary priest's; there are no three belts to compare, and the listed item names only two.",
+   "fix": "'whether the two belts are the same' and 'The belts according to Rashi'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שזה של כלאים וזה של בוץ"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The same belt verses are read two ways",
+   "problem": "The doubtful niddah topic carries a passage about the belt verses, which belong to lines 1 to 8 of the previous topic.",
+   "fix": "Delete everything from 'The same belt verses' on.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ויחגור אותו אבנט ויחגור אותם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer or speaker",
+   "quote": "Gemara",
+   "problem": "This step's words are Rabbi Yehuda ben Beteira's in a baraita, not the Gemara's.",
+   "fix": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "תניא ר' יהודה בן בתירה אומר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped; P7",
+   "quote": "that the belts are the same",
+   "problem": "Rashi says the belts are NOT the same.",
+   "fix": "that the belts are not the same",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאין האבנטים שוין"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "forbidden to enter the Temple on Yom Kippur.",
+   "problem": "The English of this line is that of line 43.",
+   "fix": "she is found to be a safek niddah' - meaning she finds blood on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "תמצא ספק נדה. שתמצא דם על"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "she is found to be a safek niddah' - meaning she finds blood on",
+   "problem": "The English of this line is that of line 39.",
+   "fix": "forbidden to enter the Temple on Yom Kippur.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אסור לבוא במקדש ביום הכפורים"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "both are pure the entire seven days",
+   "problem": "Rashi says both are impure.",
+   "fix": "both are impure the entire seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "טמאין שניהן כל שבעה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "always means literally at once",
+   "problem": "לעולם here means 'in fact', not 'always'.",
+   "fix": "in fact the verse of the command means literally at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לעולם קרא דצוואה דווקא בבת אחת"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 omitted condition",
+   "quote": "Rabbi Zeira's case per Rashi: relations on the day of separation, immersion on the night of Yom Kippur",
+   "problem": "Immersion at night is only the case if a bo'el niddah were like a niddah, which Rabbi Zeira rejects; the item omits the condition.",
+   "fix": "Add 'if a bo'el niddah were like a niddah'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אימת טביל בליליא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the man who had with relations with her",
+   "problem": "Garbled English (also 'twenty-fours').",
+   "fix": "the man who had relations with her; twenty-four hours",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-006a-l15",
+    "quote": "מְטַמְּאָה אֶת בּוֹעֲלָהּ"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse wording beyond what is quoted on the page was checked from memory only",
+  "Printed Vilna letters not checked against a scan"
+ ]
+}

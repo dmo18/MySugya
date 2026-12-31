@@ -1,14 +1,14 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "6a",
- "candidateFingerprint": "00cbac521d917aaf7ad2204f0422f9ac8146969d19ae1bb15145152c6e1c1b20",
+ "candidateFingerprint": "4dc61a332dde97c301114a448e3befd44786b901294625237bd51735168f9e2f",
  "layerFingerprints": {
-  "writeup": "37764757642928761b700eccbe7608f60f7cc1cb8fcbe7de371f4a89bc968b91",
+  "writeup": "c6828710256033b944dc782993c4c4e90ee1d7a5a03f54620d64c9c57f85ad4e",
   "rashiEn": "ba65de307cc74c2665bda655ea2c65b0e7f9e6604d074b3f8eae5950b0358b6d",
   "rashiLink": "6c2baa3435586935f055de3acf0d48746fc6245110f7f4bd5aff4661e7f5cdc1",
-  "segmentEn": "12215d5ee88c9430678473cac2ac2decb5b3f4fddc19012a4a9ba03ffc389c1f",
+  "segmentEn": "ff4232969ed2077f6c5d2409e98be47c2d6851311dabe8b684ff8708c7b16ffc",
   "layout": "92ce5a371c95040867bf353eb50639b9ed368d2b1e64ce75107b2cbde75cd402",
   "rashiHe": "79b34205db5a6b300e9ea5ac49aabf06f609aefd8a595d6fd7841c39d51e8103"
  },
@@ -166,10 +166,66 @@
    }
   },
   {
-   "reviewId": "mc1-6a-L3",
-   "contextId": "isolated-agent-folder-mc1-6a-L3",
+   "reviewId": "mc1-6a-c9",
+   "contextId": "a71ca4da2d0210b83",
+   "role": "discovery",
+   "candidateFingerprint": "6ddec26c88f60d7f09577850c27944cd00b5b2829b5ce0ccb2e2681365a8475a",
+   "reviewerModel": "opus",
+   "agentId": "a71ca4da2d0210b83",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "59afc0e78e27354f4ec593a83ec0dea0f805977e2f7aaff58dd0e94bd8c796a1",
+    "handback": "a36c70423760a744e435a96e387235a2326985b3d5d9d859e0afd8c73f3e644e",
+    "key": "a463008aeacc72f010f9606a35aff268a4a862995cc9b0d2a4c091846a4d1474"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-c10",
+   "contextId": "a889d13db700a2f2b",
+   "role": "discovery",
+   "candidateFingerprint": "6ddec26c88f60d7f09577850c27944cd00b5b2829b5ce0ccb2e2681365a8475a",
+   "reviewerModel": "sonnet",
+   "agentId": "a889d13db700a2f2b",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 2,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F22",
+     "F23"
+    ]
+   },
+   "evidence": {
+    "findings": "6e7023c73bc1531ddd826b92a4797f63499770642b892e9f8e65758e99aaf2dd",
+    "handback": "79f1641bc27e7033339a4886222e591bba20e1cba2dace3c7533876b584dd8aa",
+    "key": "35aeccca1a1acac0b9d2ffe0dd521a31a049e1b548c36ca834890bb8191dc5bc"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-l1",
+   "contextId": "ac4f833b097098943",
    "role": "ledger",
-   "candidateFingerprint": "00cbac521d917aaf7ad2204f0422f9ac8146969d19ae1bb15145152c6e1c1b20",
+   "candidateFingerprint": "6ddec26c88f60d7f09577850c27944cd00b5b2829b5ce0ccb2e2681365a8475a",
+   "reviewerModel": "opus",
+   "agentId": "ac4f833b097098943",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -180,19 +236,167 @@
     "S3": 0
    },
    "evidence": {
-    "ledger": "2d2866b2daf4aa172186a73ff898e362e8f331f80184566059bc80ba473628fa"
+    "ledger": "3a910f9cec25af59395a6e8134232868b34f490142bb5aa058955f8bda5cf14f",
+    "handback": "fff6ffd73343c54c50b90783623c340508b3b4e5203b5a12d57b998ea88ba3d3"
    },
    "ledgerEntries": 249,
-   "ledgerClaims": 613,
+   "ledgerClaims": 564
+  },
+  {
+   "reviewId": "mc1-6a-c11",
+   "contextId": "a94842108bd3bd7d7",
+   "role": "discovery",
+   "candidateFingerprint": "e2ee2fc7df727d909fb55666143bac4c03c069f40345fbbc866dbcb687f90e5b",
+   "reviewerModel": "opus",
+   "agentId": "a94842108bd3bd7d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "8522721e0ec960fa4f5f95648b769b636b3d48f1043870003c01ead70adb0680",
+    "handback": "c28d06918900fbdde291dded3a2ccfd9a4ac367f646c2177eff5275233909cef",
+    "key": "481111052267f26ca6e9d58faae6368eb67208589cef910a52d42f31e3636f97"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-c12",
+   "contextId": "ab3d956c505e27081",
+   "role": "discovery",
+   "candidateFingerprint": "e2ee2fc7df727d909fb55666143bac4c03c069f40345fbbc866dbcb687f90e5b",
+   "reviewerModel": "sonnet",
+   "agentId": "ab3d956c505e27081",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "d28c8c5c1685629eb5813f17069c1385697549708a47e5178aedb86ece007d9a",
+    "handback": "04961edd2b2a9abd3708e7764887ed900619b8ab0e8701172d2f635d5e974ea5",
+    "key": "cbc10248e71d47777f2043219a473cc367818abfd546b0771c940aebb6aba393"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-l2",
+   "contextId": "aebb4e39c9018cd4b",
+   "role": "ledger",
+   "candidateFingerprint": "e2ee2fc7df727d909fb55666143bac4c03c069f40345fbbc866dbcb687f90e5b",
+   "reviewerModel": "opus",
+   "agentId": "aebb4e39c9018cd4b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "095d86be32faef2d83f7ebbb0630de81030144478b016c8ec7cfe5b249c62a5c",
+    "handback": "064450b04ea7d63c94ea63b99f858a4126b415d00da7ee693d6b55f9663f1add"
+   },
+   "ledgerEntries": 249,
+   "ledgerClaims": 630
+  },
+  {
+   "reviewId": "mc1-6a-c13",
+   "contextId": "a60dfcfe79a807f2c",
+   "role": "confirmation",
+   "candidateFingerprint": "4dc61a332dde97c301114a448e3befd44786b901294625237bd51735168f9e2f",
+   "reviewerModel": "opus",
+   "agentId": "a60dfcfe79a807f2c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "4ed635ec4f8136de6bd02b8386bdb3a9f209367b2f0f4a90ea3b4ab6d5c3cbeb",
+    "handback": "4436ecdc5d4e98571e7b7ae6c02cf7f88ebb40aea9ea5fafc7ec48cbaa8a7afa",
+    "key": "c5e437e8f3c94e030e235c71cff4a395c450896435bfa3eb4855362191dac2bb"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-c14",
+   "contextId": "a507e1034711d1100",
+   "role": "confirmation",
+   "candidateFingerprint": "4dc61a332dde97c301114a448e3befd44786b901294625237bd51735168f9e2f",
+   "reviewerModel": "sonnet",
+   "agentId": "a507e1034711d1100",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "5f7ced0dd7db7d8d1e3fad6c27cad94107c903c21fe34d0f63107ede93c35a4f",
+    "handback": "5bf1b9f37821cf549fac7de630f5f577f06728b0de95791ba8b441ae45962505",
+    "key": "f5898e6be8a87c8689f13cd847769f34b92df5ea03bff7b7fdcb660e7a835580"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-l3",
+   "contextId": "adc550461c01efe8f",
+   "role": "ledger",
+   "candidateFingerprint": "4dc61a332dde97c301114a448e3befd44786b901294625237bd51735168f9e2f",
+   "reviewerModel": "opus",
+   "agentId": "adc550461c01efe8f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c8084fbf06e16910ed328c82c5a80fd7029f950246403b3f883fbec64e961518",
+    "handback": "e1f0f648f4ad6cba54bce70b95b5677b0c9ac99ff3d37dc7ef3d4610f35f75b9"
+   },
+   "ledgerEntries": 249,
+   "ledgerClaims": 636,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9a8233a8af3c20c4a1a32804e21f15435c3ffc043daeb8132f1e5ee242c142bd",
+ "adjudicationSha256": "13d0ad8ac173b0f89e07e5225a440e6525a6ec24744b3eabb9fd8e255c02f151",
+ "independentRulingsSha256": "273ddb7484f24dff1138621a014ec3fbba343c0ca315d8c9b1df8bbb470b67e3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 4
  },
+ "ownerFlaggedFindings": [
+  "mc1-6a-c9 F14",
+  "mc1-6a-c9 F15",
+  "mc1-6a-c10 F22",
+  "mc1-6a-c10 F23"
+ ],
+ "ownerLayerFlags": [
+  "mc1-6a-c9 F14 segments[yoma-006a-l01].en: The added gloss makes the blue and purple material linen. Rashi (entries 4, 5 and 10) says the belt is kilaim because the linen is flax and the blue is wool. Independent ruling S2: The earlier Sefaria English calls the High Priest's belt 'fine blue and purple linen', but Rashi on this page says של כלאים (דשש כיתנא ותכלת עמרא): blue is wool. Here זה של כלאים וזה של בוץ is the very difference lost. Both outside checkers agree from Rashi and Exodus 39:29.",
+  "mc1-6a-c9 F15 segments[yoma-006a-l02].en: The added gloss makes the blue and purple material linen. Rashi (entries 4, 5 and 10) says the belt is kilaim because the linen is flax and the blue is wool. Independent ruling S2: The earlier Sefaria English calls both belts 'fine blue and purple linen', but Rashi on this page says של כלאים (דשש כיתנא ותכלת עמרא): blue is wool. Here שניהם של כלאים, so the stated material is false. Both outside checkers agree from Rashi and Exodus 39:29.",
+  "mc1-6a-c10 F22 segments[yoma-006a-l01].en: Rashi on this line says the blue is wool and the belt is kilaim; the gloss makes it blue and purple linen. Independent ruling S2: The earlier Sefaria English calls the High Priest's belt 'fine blue and purple linen', but Rashi on this page says של כלאים (דשש כיתנא ותכלת עמרא): blue is wool. Here זה של כלאים וזה של בוץ is the very difference lost. Both outside checkers agree from Rashi and Exodus 39:29.",
+  "mc1-6a-c10 F23 segments[yoma-006a-l02].en: Rashi says both belts are kilaim (linen and wool), not blue and purple linen. Independent ruling S2: The earlier Sefaria English calls both belts 'fine blue and purple linen', but Rashi on this page says של כלאים (דשש כיתנא ותכלת עמרא): blue is wool. Here שניהם של כלאים, so the stated material is false. Both outside checkers agree from Rashi and Exodus 39:29."
+ ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -202,10 +406,14 @@
  "notes": [
   "Four versions of the page went to reviewers, which is the limit of the stop rule: the page as it stood after an earlier independent audit and repair (mc1-6a-c1, mc1-6a-c2); the page as first measured on 2026-12-16 (mc1-6a-c5, mc1-6a-c6); the page with three source links moved to the Vilna line their words stand on, lines 8, 31 and 33 (mc1-6a-c3, mc1-6a-c4), which was measured and merged earlier the same day; and the final page (mc1-6a-c7, mc1-6a-c8), which also renumbers segment Sefaria Yoma.6a.13 from printed line 30 to line 31 and removes the display break after its first word. The packet the last two reviewers read equals the packet the page builds now. No further version of this page may go to reviewers without the owner.",
   "The label correction renames two line ids. The owner approved it and the two guard changes it needed on decision cards on 2026-12-16 (PR 842). The printed line was confirmed on a typeset Vilna-layout page and agrees with the stored printed line list. The two earlier records are kept beside the evidence as withdrawn copies.",
-  "Ledger: auditors mc1-6a-L, mc1-6a-L2 and mc1-6a-L3 wrote the ledger of the page as first measured on 2026-12-16. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the three source-link entries as repaired."
+  "Ledger: auditors mc1-6a-L, mc1-6a-L2 and mc1-6a-L3 wrote the ledger of the page as first measured on 2026-12-16. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the three source-link entries as repaired.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "2026-12-31: a late ruling had raised one finding of the previous version to S2 (topic 3 gave Rashi's 'that small part is not counted' as the reason for the immersion). The owner approved finishing the page on a decision card (2026-12-31, 15:43 UTC); the passage was rewritten and the page measured again. The auditor of ledger mc1-6a-l3 reported that it also listed the parent folder's file names and ran one text search of scripts/measured_cert.py. Three wording points on the Rashi helper English (Rashi 2 'always', Rashi 1 'his belt', Rashi 7 and 8 'the High Priest' twice) stay logged as S3.",
+  "Adjudicator mc1-6a-i3 ruled only on reviewer S3 findings of an earlier version, in one session that did the same for four other pages."
  ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KXpWoazPRCPL2Rk3SDR6mtF",
+  "date": "2026-12-31",
+  "reason": "The owner approved finishing this page, one review round past the usual limit, on a decision card (2026-12-31). Two earlier cards (2026-12-30, cmsg_01S9Qp6SdGLURg9CpaL7vX2K9oMbAwDNjztiMdc5m7jQ1X and cmsg_01S9Qp6SdGLURg9CpaL7vX2KKXE4DL1PoaBW29eBvg4HFV) allowed the two rounds before it. The page had reached the version limit in earlier work."
  }
 }
