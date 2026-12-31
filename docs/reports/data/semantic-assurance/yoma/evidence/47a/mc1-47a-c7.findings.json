@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-47a-c7",
+ "daf": "47a",
+ "pageReading": "L1-4 Mishnah: spoon and pan; two handfuls into the spoon; pan right, spoon left. L5-10 pan of incense vs pan of coals; baraita. L10-22 why a spoon: one bringing only; not with teeth; as the princes. L22-26 pan in right: larger; when equal, hot. L27-40 stories of R. Yishmael ben Kimchit; zered: arsan or semen (R. Abbahu's verses); two brothers served. L40-42 Kimchit's seven sons. L43-48 measure for the incense scoop, open. L48-50 how a kometz is taken; L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].glossary[0].en",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Abbahu",
+   "problem": "The names are swapped in this topic: the stories (four kav, mother's zered, spittle, brothers) are about R. Yishmael ben Kimchit, and it is R. Abbahu (דרבי אבהו רמי) who contrasts the two verses.",
+   "fix": "R. Yishmael ben Kimchit in the stories; R. Abbahu for the two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמרו עליו על רבי ישמעאל בן קמחית"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three full hands",
+   "problem": "The High Priest scoops the fill of his two hands (חפניו), not three.",
+   "fix": "his two full hands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מלא חפניו ונתן לתוך הכף"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three pans",
+   "problem": "Only two pans are distinguished: one of coals and one of incense.",
+   "fix": "two pans",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "התם מחתה דגחלים והכא מחתה דקטורת"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "'And such was its measure' has three readings on this page",
+   "problem": "This discussion stands on lines 45-48, outside this topic (lines 10-22).",
+   "fix": "Delete the last two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "וכך היתה מדתה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this",
+   "problem": "The Gemara rejects two bringings; it does not accept it.",
+   "fix": "The Gemara rejects this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הבאה אחת אמר רחמנא ולא שתי הבאות"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's hands are quoted",
+   "problem": "The words quoted are the Mishnah's (line 4), not a baraita's.",
+   "fix": "The Mishnah's hands are quoted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "נטל את המחתה בימין ואת הכף בשמאל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Yechiel's view is the halacha.",
+   "problem": "No line states a halachic ruling; R. Yechiel only says arsan is good for the sick.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יחיאל ערסן יפה לחולה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different questions",
+   "problem": "The Mishnah's words are brought as evidence on two questions (a measure, and scooping twice), not three.",
+   "fix": "two different questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "שמעת מינה חופן וחוזר וחופן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other readings",
+   "problem": "Only two other readings are offered here: he may make a measure, or neither less nor more.",
+   "fix": "two other readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אי נמי שלא יחסר ושלא יותיר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides of the question",
+   "problem": "The dilemma has two sides, and the answer gives two.",
+   "fix": "two sides of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "או דילמא יליף מלא מלא מקומצו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "he should take a little with his fingertips",
+   "problem": "This English belongs to Rashi 62; line 2 says 'Gemara: a pan of incense, to scoop from it. To bring in: the pan'.",
+   "fix": "Gemara: 'a pan' of incense - to scoop from within it. 'To bring in' - the pan,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מחתה דקטורת. לחפון מתוכה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "to scoop from within it",
+   "problem": "This English belongs to Rashi 2; line 62 says 'with his fingertips he takes a little, and the more'.",
+   "fix": "with his fingertips he should take a little, and the more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "בראשי אצבעותיו יקמוץ מעט"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "'Kimchit' - his mother's name",
+   "problem": "This English belongs to Rashi 13.",
+   "fix": "whose handfuls are large and who scoops three kabin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "שחפניו גדולים וחופן שלשת קבין"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "whose handfuls are large and who scoops three kabin",
+   "problem": "This English belongs to Rashi 10.",
+   "fix": "in the left hand. 'Kimchit' - his mother's name. 'Went up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בשמאל: קימחית. שם אמו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "that he should make a measure for the fistful",
+   "problem": "The Hebrew says he should NOT make a measure.",
+   "fix": "that he should not make a measure for the fistful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שלא יעשה מדה לקומץ"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 587,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Jerusalem Talmud passage cited by Rashi"
+ ]
+}
