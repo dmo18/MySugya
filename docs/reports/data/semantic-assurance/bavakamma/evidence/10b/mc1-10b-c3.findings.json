@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-10b-c3",
+ "daf": "10b",
+ "pageReading": "Lines 1-2 finish the bundle case (begun on 10a): obvious, or what did he do. 2-6 Rav Pappa objects from the baraita of five on a bench, such as Pappa bar Abba. 6-9 the same dilemma, and how is the baraita explained. 9-12 two hours became one; 12-13 he can answer them back. 13-16 it broke as he leaned on them; his force is like his body. 17-21 baraita of ten with ten sticks: all exempt; Rabbi Yehuda ben Beteira: the last is liable if in sequence. 21-25 not speaking of killing, or not of a dispute; like the Rabbis against Rabbi yes, like Ben Beteira against the Rabbis no. 25-27 'payments of its damage': owners tend the carcass. 27-28 Rabbi Ami from yeshalmena; 28-30 Rav Kahana from ed/ad terefah; 30-32 Chizkiyah and his school from vehamet yihyeh lo; 32-34 Abaye explains 'it was not so'. 34-39 all three verses needed: striking uncommon, terefah by itself, ox common and by hand but only his property. 39-42 Rav Kahana asks Rav why a verse is needed since he may pay even with bran. 42-43 for the lost value of the carcass. 43-44 is that a dispute of Tannaim; the baraita is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is not exempt at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואינו חייב כלום"
+   },
+   "problem": "Rashi says he is not liable for anything; the English says he is not exempt at all.",
+   "fix": "\"What did he do\" - and he is not liable for anything"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "for it is not known by whom he was killed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "היכי דחופר בור ט' הזיקתו הבל"
+   },
+   "problem": "This line compares with one who digs a pit of nine, where the air damaged; the English belongs to line 49.",
+   "fix": "with one who digs a pit of nine, where the air"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "with one who digs a pit of nine, where the air",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שאין ידוע על ידי מי נהרג"
+   },
+   "problem": "This line gives the reason all ten are exempt: it is not known by whom he was killed. The English belongs to line 32.",
+   "fix": "for it is not known by whom he was killed: \"He brought"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the guard did mean it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "והשומר לא נתכוון"
+   },
+   "problem": "Rashi says the guard did not intend it; the \"not\" is missing.",
+   "fix": "tore it and the guard did not mean it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "Payment for damage completes what was lost. The owner of the animal keeps the carcass.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "אלא בתשלומי נזקו"
+   },
+   "problem": "These two sentences are the subject of the next topic (from the end of line 25 on); nothing in the ten sticks discussion says them.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "not by the one who agrees with them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בן בתירא ולא כרבנן"
+   },
+   "problem": "Rabbi Yehudah ben Beteira disagrees with the Rabbis; that is why the rule is not explained by his view.",
+   "fix": "Explain the rule by the view of the many, not by the one who disagrees with them."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "The halacha is in accordance with Rabbi Yehudah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דהלכה כרבים"
+   },
+   "problem": "The page states no such ruling. The Gemara will not follow Rabbi Yehudah ben Beteira against the Rabbis, and Rashi says the law is like the many.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר ר' אמי דאמר קרא"
+   },
+   "problem": "The derivation from \"shall complete it\" is Rabbi Ami's, not Rav Kahana's.",
+   "fix": "Rabbi Ami"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב כהנא אמר מהכא"
+   },
+   "problem": "The derivation from the torn animal (ed read as ad) is Rav Kahana's, not Abaye's.",
+   "fix": "Rav Kahana (speaker), \"Rav Kahana reads the word\", \"Rav Kahana learns it from the verse about an animal that was torn\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר אביי אי ס\"ד נבילה דמזיק"
+   },
+   "problem": "Abaye, not Rav Kahana, explains that the verse could have said \"an ox for the ox\" and stopped.",
+   "fix": "Abaye (speaker), \"Abaye explains why it cannot mean\", \"Why does Abaye say\""
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "From these three I would not learn to an ox that gores",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ואי אשמועינן הני תרתי"
+   },
+   "problem": "The Gemara says \"these two\" (striking and the torn animal); the ox is itself the third verse. The same slip follows in \"the other three\".",
+   "fix": "From these two I would not learn to an ox that gores ... And from the ox alone I would not learn to the other two"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 468,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 29
+ },
+ "notChecked": []
+}
