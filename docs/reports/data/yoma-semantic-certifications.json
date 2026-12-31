@@ -287604,7 +287604,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "c881aca9d267d1092b6d1e56a623cea5fbeb752b",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-29b-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-29b-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-29b-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-29b-c3",
+    "reviewedSemanticFingerprint": "2fbdfb62d9edea339762659c963f849396ea1706b698c0d772665fcc12a46b9a",
+    "reviewedSourceFingerprint": "ddb6f23d5fd90e6d277b84c83011e15a564cd79bb5cfb265450ac82fa658fe9d",
+    "reviewerContextId": "a8d85179243b29063",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "2fbdfb62d9edea339762659c963f849396ea1706b698c0d772665fcc12a46b9a",
+   "sourceFingerprint": "ddb6f23d5fd90e6d277b84c83011e15a564cd79bb5cfb265450ac82fa658fe9d",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-029b-s01"
   },
   "yoma-030a-s01": {
