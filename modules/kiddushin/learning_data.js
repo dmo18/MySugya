@@ -213594,7 +213594,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Set aside and worshipped",
             speaker: "Rav Shmuel bar Rav Yitzchak (continued from 57a)",
-            text: "An animal set aside and an animal that was worshipped are living creatures, and they are forbidden. Rashi explains that \"set aside\" means set aside as an offering for idol worship, and \"worshipped\" means that someone bowed to it.",
+            text: "An animal set aside and an animal that was worshipped are living creatures, and they are forbidden. This objects to the statement that we have not found living creatures that are forbidden. Rashi explains that \"set aside\" means set aside as an offering for idol worship, and \"worshipped\" means that someone bowed to it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213666,7 +213666,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Like a field",
             speaker: "The school of Rabbi Yishmael",
-            text: "The verse says, \"and he shall send away upon the face of the field\": like a field. Just as a field is permitted, this too is permitted.",
+            text: "The verse says, \"and he shall send away upon the face of the field\": like a field. Just as a field is permitted, the bird that is sent away is permitted too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213708,7 +213708,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Where the bird is thrown",
             speaker: "Baraita",
-            text: "\"Field\" teaches that he should not stand in Jaffa and throw it to the sea, or in Gevat and throw it to the desert, or outside the city and throw it into the city. Rather, he stands in the city and throws it outside the wall.",
+            text: "\"Field\" teaches that he should not stand in Jaffa and throw it to the sea, or in Gevat and throw it to the desert, or outside the city and throw it into the city. Rather, he stands in the city and throws it outside the wall. Rashi explains that Jaffa's wall is on the sea and Gevat's wall is on the desert, while the Torah said \"field\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213762,7 +213762,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Not to cause a mishap",
             speaker: "Rava",
-            text: "The Torah did not say \"send away\" to cause a mishap. Rashi explains that a person could trap the bird and eat it.",
+            text: "The Torah did not say \"send away\" to cause a mishap. If the bird were forbidden, it would be a stumbling block: Rashi explains that a person could trap it and eat it. Rashi adds that for Rava this reasoning is the source, and the verse brought earlier to include the bird that is sent away is merely a support.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213936,7 +213936,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Like holy property?",
             speaker: "Gemara",
-            text: "If so, just as kodesh passes its holiness to its money and becomes ordinary, the hair of a nazir should also pass its holiness to its money and become ordinary.",
+            text: "If so, just as kodesh, holy property, passes its holiness to its money and becomes ordinary, the hair of a nazir should also pass its holiness to its money and become ordinary.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214060,7 +214060,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A firstborn donkey: does the Mishnah fit Rabbi Shimon?",
-          whats: "The Gemara takes up the Mishnah's words \"with a firstborn donkey\" and suggests that the Mishnah does not follow Rabbi Shimon. A baraita is quoted: it is forbidden to benefit from a firstborn donkey, these are the words of Rabbi Yehuda, and Rabbi Shimon permits it. Rav Nachman answers in the name of Rabba bar Avuh that the Mishnah speaks of the donkey after its neck has been broken, and it is according to everyone. Rashi explains that Rabbi Shimon concedes that after the neck is broken it is forbidden.",
+          whats: "The Gemara takes up the Mishnah's words \"with a firstborn donkey\" and suggests that the Mishnah, which counts it among the things forbidden for benefit, does not follow Rabbi Shimon. A baraita is quoted: it is forbidden to benefit from a firstborn donkey, these are the words of Rabbi Yehuda, and Rabbi Shimon permits it. Rav Nachman answers in the name of Rabba bar Avuh that the Mishnah speaks of the donkey after its neck has been broken, and it is according to everyone. Rashi explains that Rabbi Shimon concedes that after the neck is broken it is forbidden.",
           hint: "Can a Mishnah fit both sides of a dispute if it speaks of a later stage?"
         },
         learning: {
@@ -214087,7 +214087,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Not like Rabbi Shimon?",
             speaker: "Gemara",
-            text: "\"With a firstborn donkey\": shall we say that the Mishnah is not like Rabbi Shimon?",
+            text: "\"With a firstborn donkey\": the Mishnah takes it as forbidden for benefit. Shall we say that the Mishnah is not like Rabbi Shimon, who permits benefit from it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214308,7 +214308,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "The Mishnah differs from this tanna",
             speaker: "Gemara",
-            text: "The Mishnah is not like the following tanna.",
+            text: "The Mishnah is not like the following tanna, who permits benefit from meat in milk.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214356,7 +214356,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Two verses about a holy people",
             speaker: "Rabbi Shimon ben Yehuda, in a baraita",
-            text: "One verse says, \"for you are a holy people to the Lord your God; you shall not cook a kid in its mother's milk\". Another says, \"and people of holiness shall you be to Me\". Just as there it is forbidden to eat and permitted for benefit, so it is here. Rashi explains that benefit is permitted there because it is written, \"to the dog you shall throw it\".",
+            text: "One verse says, \"for you are a holy people to the Lord your God; you shall not cook a kid in its mother's milk\". Another says, \"and people of holiness shall you be to Me\". Just as what that second verse speaks of is forbidden to eat and permitted for benefit, so is meat in milk. Rashi explains that benefit is permitted there because it is written there, \"to the dog you shall throw it\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214547,7 +214547,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Mine and yours",
             speaker: "Rabbi Yochanan in the name of Rabbi Meir",
-            text: "The Torah said: slaughter for Me in My place, and yours in your place. Just as Mine in your place is forbidden, so yours in My place is forbidden. Rashi explains that \"Mine\" is offerings and that \"forbidden\" means for benefit.",
+            text: "The Torah said: slaughter for Me in My place, and yours in your place. Just as Mine in your place is forbidden, so yours in My place is forbidden. Rashi explains that \"Mine\" is offerings, that My place is the Temple courtyard, and that \"forbidden\" means for benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214622,7 +214622,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The comparison can be refuted",
             speaker: "Gemara",
-            text: "One can refute it: what is special about Mine in your place is that it is punished with karet.",
+            text: "One can refute it: what is special about Mine in your place is that it is punished with karet. Ordinary animals in the courtyard do not carry karet, so their prohibition cannot be learned from offerings slaughtered outside.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214643,7 +214643,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Three extra verses",
             speaker: "Abaye",
-            text: "Rather, learn it from here: \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\", three extra verses. What do they teach? Rashi explains that they stand in three neighboring passages about peace offerings.",
+            text: "Rather, learn it from here: \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\", three extra verses. What do they teach? Rashi explains that they stand in three neighboring passages about peace offerings, and that each one excludes: this one is slaughtered in the courtyard, and not another.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214663,8 +214663,8 @@ const DAF_CONTENT = {
             id: "s05-step-07",
             type: "derivation",
             label: "Far, and not near",
-            speaker: "Abaye",
-            text: "Since it says, \"when the place is far from you\", \"and you shall slaughter\", you slaughter at a distance from the place and not in a near place. This excludes ordinary animals, which may not be slaughtered in the courtyard.",
+            speaker: "The teaching that Abaye cites",
+            text: "Since it says, \"when the place is far from you\", \"and you shall slaughter\", you slaughter at a distance from the place and not in a near place. This excludes ordinary animals, which may not be slaughtered in the courtyard. Rashi explains that the verse speaks of permitting meat that is not from an offering, once the people are in the land and far from the Tabernacle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214696,8 +214696,8 @@ const DAF_CONTENT = {
             id: "s05-step-08",
             type: "derivation",
             label: "Blemished animals",
-            speaker: "Abaye",
-            text: "From this I know only about unblemished animals, which are fit to be offered. From where are blemished animals included? I include them because they are of a kind that is fit.",
+            speaker: "The teaching that Abaye cites",
+            text: "From this I know only about unblemished animals, which are fit to be offered. From where are blemished animals included? I include them because they are of a kind that is fit, which Rashi explains as fit to be offered.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214723,7 +214723,7 @@ const DAF_CONTENT = {
             id: "s05-step-09",
             type: "analogy",
             label: "Wild animals",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "From where are wild animals included? I include them because in slaughter they are like domestic animals.",
             sourceRefs: [
               {
@@ -214750,8 +214750,8 @@ const DAF_CONTENT = {
             id: "s05-step-10",
             type: "derivation",
             label: "Birds",
-            speaker: "Abaye",
-            text: "From where are birds included? The Torah says, \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\". Rashi explains that one of the three is for wild animals, one is for birds, and one is to forbid eating after the fact.",
+            speaker: "The teaching that Abaye cites",
+            text: "From where are birds included? The Torah says, \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\". Rashi explains that one of the three is for wild animals, one is for birds, and one is to forbid eating after the fact. Wild animals were already included by reasoning. Rashi answers that without a verse one could have said that they are included only with difficulty.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214771,7 +214771,7 @@ const DAF_CONTENT = {
             id: "s05-step-11",
             type: "question",
             label: "And if it was already slaughtered?",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "One might think that he should not slaughter, but if he did, it would be permitted.",
             sourceRefs: [
               {
@@ -214792,7 +214792,7 @@ const DAF_CONTENT = {
             id: "s05-step-12",
             type: "answer",
             label: "What is slaughtered near may not be eaten",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "The verse says, \"when the place is far from you\", \"and you shall slaughter\", \"and you shall eat\". What you slaughter at a distance you eat, and you do not eat what you slaughter in a near place. This excludes ordinary animals that were slaughtered in the courtyard.",
             sourceRefs: [
               {
@@ -214819,7 +214819,7 @@ const DAF_CONTENT = {
             id: "s05-step-13",
             type: "unresolved",
             label: "The sentence is cut off",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "From this I know only about unblemished animals. The amud ends in the middle of this sentence.",
             sourceRefs: [
               {
