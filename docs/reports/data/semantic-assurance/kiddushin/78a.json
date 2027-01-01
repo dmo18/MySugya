@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "78a",
- "candidateFingerprint": "e7f767f314ea756ae3d16dc1ef599822a47acc702886290f9d7ca70e34ef153e",
+ "candidateFingerprint": "ba99254304054f4e3ff3b1c68838b913f79f28412380b29ab0f5aae4f1cc8956",
  "layerFingerprints": {
-  "writeup": "b9494f5f99ce9ad810a3f60601565eca7de51f304f403dc05836797a9b51a7ab",
+  "writeup": "8c90949803692ec6c35eaca925547b9e9a002d7c4c039c4ff4442d200781d861",
   "rashiEn": "40cd4139a3148d5fa163fb6394148cc32a7143c06102b849b72dcad414d28e30",
   "rashiLink": "0ba2fc95356ba82d3ce227892c3e45959649daa4a69706d1ad1bd3f8433e7f61",
   "segmentEn": "723bbcc098b4748c8826e33aaf184c7af4dc9ffaeb916e483a007cc3757152c4",
@@ -257,12 +257,79 @@
     "handback": "73efef1ba23559a039567dc3d307177a4c759ed752bcfa5d9451db0af4415bd6"
    },
    "ledgerEntries": 405,
-   "ledgerClaims": 694,
+   "ledgerClaims": 694
+  },
+  {
+   "reviewId": "mc1-78a-c7",
+   "contextId": "a4c88546a3f06e00d",
+   "role": "confirmation",
+   "candidateFingerprint": "ba99254304054f4e3ff3b1c68838b913f79f28412380b29ab0f5aae4f1cc8956",
+   "reviewerModel": "opus",
+   "agentId": "a4c88546a3f06e00d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a6767e3b7315457a7a7d08bc6d58e74efde240c92a708d59cd9a18507f3008c4",
+    "handback": "580534c0b3c3849a3dd7bee016f47f5fb51c92f0ca2b841ed6de94e6d0ba7305",
+    "key": "e32a45194d1720c4a891a1ad0aa27c42973f1bd807d793a778211267f71a5e8f"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-c8",
+   "contextId": "aba472424ee4afdce",
+   "role": "confirmation",
+   "candidateFingerprint": "ba99254304054f4e3ff3b1c68838b913f79f28412380b29ab0f5aae4f1cc8956",
+   "reviewerModel": "sonnet",
+   "agentId": "aba472424ee4afdce",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9ec197652c4e7d602a47b5bf770918f6f0cbe55c7490c17aee2ed1da544c26ac",
+    "handback": "a2c2fada72521902a68f728b4b0eca4c21b06934dd6d3597ad86874d6f625681",
+    "key": "1dde09830b9968081f5395a5ab1b8b83097530057bcf8235266f05cbaa20311c"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-l4",
+   "contextId": "ac0d3ef44af76baf0",
+   "role": "ledger",
+   "candidateFingerprint": "ba99254304054f4e3ff3b1c68838b913f79f28412380b29ab0f5aae4f1cc8956",
+   "reviewerModel": "sonnet",
+   "agentId": "ac0d3ef44af76baf0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "b5dd49277c8f870ca576e6bf8840f6a49eebff64999ed9fd1dd7751cc0c71b89",
+    "handback": "80a2703a97de47059211bf7a8e7a0ebbe635e8e5b6f642a940612586b61dcaa6"
+   },
+   "ledgerEntries": 405,
+   "ledgerClaims": 458,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "c757255873ced2eaadc787fdaf103b13617e6122a0b0308057528a8c6f2b3ad3",
- "independentRulingsSha256": "c52979b674d708e864ef593887eb25bb34f01c13a76b87e27b0ced95f005c221",
+ "adjudicationSha256": "511ee9053d5f4033ee17bfe4d66bd2dedf2dd654db79283bb6499c4b5da54d64",
+ "independentRulingsSha256": "18f6707d568a790f826a0a5d3cf8c413565231c2b8ab36c5cdc6ff4a07bbcc15",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -281,6 +348,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
   "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
-  "2026-12-31: a late ruling had raised one finding of the previous version to S2 (the English of line 36 said 'the daughter of a priest' where Rashi says a woman). The owner approved finishing the page on a decision card (2026-12-31, 15:43 UTC). Two blind outside checkers (opus, sonnet) both answered IMPROVE: Steinsaltz holds the narrower reading, and the new wording follows the Rashi printed on the page. The page was measured again."
+  "2026-12-31: a late ruling had raised one finding of the previous version to S2 (the English of line 36 said 'the daughter of a priest' where Rashi says a woman). The owner approved finishing the page on a decision card (2026-12-31, 15:43 UTC). Two blind outside checkers (opus, sonnet) both answered IMPROVE: Steinsaltz holds the narrower reading, and the new wording follows the Rashi printed on the page. The page was measured again.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added in the background which woman is meant, why betrothal alone is not enough, and how each case differs from the rest of the congregation."
  ]
 }
