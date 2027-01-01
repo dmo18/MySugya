@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-95b-c3",
+ "daf": "95b",
+ "pageReading": "Lines 1-7: from 95a, the buyer collects principal from liened and gain from unsold property since the owner took land and gain; proposal: an unlearned buyer, so Rabbi Meir penalizes the unintentional; rejected: a scholar who knew. Lines 7-13: the dyer gives the value of the wool and not its gain, so no penalty for the unintentional; conclusion 'learn from it'. Lines 13-34: Rabbi Yehuda and Rabbi Shimon; Rav Zevid: whose is the gain on the stolen thing; Rav Pappa: the robber's for all, dispute on all or a share; Mishnah raised and answered; a baraita like Rav Pappa. Lines 34-41: Rav Ashi's question, money or meat, resolved from Rav Nachman in Shmuel's name: three are paid in money. Lines 42-48: Ravina and Rav Ashi on whether a creditor gives the buyer the gain; reaches the shoulders or not; daily cases; the last answer is cut off. Line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "And he agrees with Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ופליגא אדר' מאיר דאמר"
+   },
+   "problem": "The Hebrew says he disagrees with Rabbi Meir.",
+   "fix": "that he robbed from him. And he disagrees with Rabbi Meir, who says:"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "Rather, if he wishes, he removes him with money and gives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "למימר אפילו שבחא עליה נוטלו"
+   },
+   "problem": "The English belongs to Rashi line 51. This line says that even when the gain is on it, the robber takes it.",
+   "fix": "to say: even when the gain is on it, it is taken by"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "to say: even when the gain is on it, it is taken by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "אלא אם רצה מסלקו בדמים ונותן"
+   },
+   "problem": "The English belongs to Rashi line 25. This line says the firstborn may remove his brother with money.",
+   "fix": "Rather, if he wishes, he removes him with money and gives"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "that he does pay for the fleeces and the calves as they are now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דלא משלם גיזות וולדות כדהשתא"
+   },
+   "problem": "The Hebrew says he does not pay for them as they are now.",
+   "fix": "that he does not pay for the fleeces and the calves as they are now,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The Gemara accepts that proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמרי לא בלוקח תלמיד חכם וידע"
+   },
+   "problem": "The Gemara rejects the proof from the field; it does not accept it.",
+   "fix": "The Gemara rejects that proof, because the buyer may be a Torah scholar who knew"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be heard in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ובעיניה דקאמר ר' יהודה כדמעיקרא קאמר"
+   },
+   "problem": "Only two readings exist, Rav Zevid's and Rav Pappa's, and the field itself lists two.",
+   "fix": "can be heard in two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Shmuel lists three for whom the gain is appraised and they are paid in money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר רב נחמן אמר שמואל שלשה שמין"
+   },
+   "problem": "Shmuel's list stands in the next topic (lines 39 to 41), not in lines 13 to 34, and is not part of this dispute.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi, reporting a question asked in the house of Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר רב נחמן אמר שמואל שלשה שמין"
+   },
+   "problem": "These cases are the rest of Shmuel's list as Rav Nachman reports it, not the question from Rav Kahana's house. The step before is rightly labelled.",
+   "fix": "Rav Nachman, in the name of Shmuel"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the brother cannot demand land worth two zuz instead.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ואין יכול לומר לו הפשוט תן לי קרקע"
+   },
+   "problem": "Rashi says this, not the Gemara.",
+   "fix": "Rashi explains that the brother cannot demand land worth two zuz instead."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Nachman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ופשטנא מהא דאמר רב נחמן אמר שמואל"
+   },
+   "problem": "No such ruling is on the page; Rav Nachman only reports Shmuel's statement.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Shmuel lists three for whom the gain is appraised and they are paid in money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר רב נחמן אמר שמואל שלשה שמין"
+   },
+   "problem": "The list of three belongs to the previous topic (lines 39 to 41), not to lines 42 to 49, and is no part of Ravina's objection.",
+   "fix": "Delete the last sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 287,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Mishnah passages quoted from 93b and 100b were not opened."
+ ]
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "95b",
- "candidateFingerprint": "80a6267e55514b4ab643300bc7818dfbf5ce3149ebce9adabaef47242753477e",
+ "candidateFingerprint": "9edd087cb9e903b45f51d2734bfeb0b63e493df027a30a76e12733bcbb4ecc12",
  "layerFingerprints": {
-  "writeup": "fe1977ad1fd6b6e324ddaf31e6d02ad8e040238b19c81b337fbc8b161731d062",
+  "writeup": "70541f3cc839298731881f919f70a58da943036cb35e1b72d44b43274e1a5b32",
   "rashiEn": "afb909a70c62876827d00583aa0d9bd3aff2544d03e7193a615500ee87b59aef",
   "rashiLink": "b256779217e9f91fae772a78294be0ba5576036f3ab713ed43ca8d2868b208c6",
   "segmentEn": "25e42ed7f773180ff95d5bb76eac640a9314a05cd80a7e51be90326b040151b9",
@@ -78,12 +78,79 @@
     "handback": "274b8daf8ba3320ef6fcfc75a5109c2a4add6e9732711b967a00434417310ff4"
    },
    "ledgerEntries": 271,
-   "ledgerClaims": 401,
+   "ledgerClaims": 401
+  },
+  {
+   "reviewId": "mc1-95b-c3",
+   "contextId": "a25b1faf088b53356",
+   "role": "confirmation",
+   "candidateFingerprint": "9edd087cb9e903b45f51d2734bfeb0b63e493df027a30a76e12733bcbb4ecc12",
+   "reviewerModel": "opus",
+   "agentId": "a25b1faf088b53356",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9de5ce2b7ca9bfa511e68983ad1e2dda977a4af7cfe85885398cd1e6c07ba086",
+    "handback": "6d3c5ccb012d1532061c3010b55ceda272b792f5f034a8d3264696aafa9c6abd",
+    "key": "1d89d653fc9607cc5e5b2aab25f88872752f171978b414ea4b4501d45d196837"
+   }
+  },
+  {
+   "reviewId": "mc1-95b-c4",
+   "contextId": "af309df6c9f3db819",
+   "role": "confirmation",
+   "candidateFingerprint": "9edd087cb9e903b45f51d2734bfeb0b63e493df027a30a76e12733bcbb4ecc12",
+   "reviewerModel": "sonnet",
+   "agentId": "af309df6c9f3db819",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "748a0943b6c0a20dd9a09da895f25eeafdd4a9012b436d9d85bd4ad1d10ed8a2",
+    "handback": "61778d61706c057c591619a13a7c53505bb7bec73a6a28eb9aa51b5af8627818",
+    "key": "26f4d635da006642777a08bb4daa8a23ef7e4e4fef65b6f95bf18aaa7ea40702"
+   }
+  },
+  {
+   "reviewId": "mc1-95b-l2",
+   "contextId": "a5076d38e7b22ecb1",
+   "role": "ledger",
+   "candidateFingerprint": "9edd087cb9e903b45f51d2734bfeb0b63e493df027a30a76e12733bcbb4ecc12",
+   "reviewerModel": "sonnet",
+   "agentId": "a5076d38e7b22ecb1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "31457e753a86c511507e924e4b13b0fbb4b62d7cbe95461d6decdd61f396c64e",
+    "handback": "cdfa733a640847a66dcba629827eed79eb74d5a6f3ceef56113f6526d50583c3"
+   },
+   "ledgerEntries": 271,
+   "ledgerClaims": 335,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "dd8c0bafd5e76f6cd3673cb62ec27f9970e9a4cd914ed45355a904acfbf06aaf",
- "independentRulingsSha256": "d7cb47b89128054accc00e7d3a18f89f80aae34f48c8f02c209e1f94acaa2a1c",
+ "adjudicationSha256": "8fe72835098a6085c380e657cb4a8869a0c8015fa117ebd0e5659c6e0ebef438",
+ "independentRulingsSha256": "4fc7a3689724e2c9b55be81336fafd1dd3fdc4f2d7bce05ce1ba38a8f51bfcb4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -101,6 +168,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of two Vilna copies before measuring.",
   "The adjudicators' own hand-backs carry the working ids a1 and a2; they are filed as i1 and i2, each with one line above it that says so.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added who pays whom in each case, why the mishna fits neither view for Rav Pappa, and why the firstborn's brother takes a share of the gain."
  ]
 }

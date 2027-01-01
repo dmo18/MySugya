@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-95b-c4",
+ "daf": "95b",
+ "pageReading": "L1-3: end of the stolen field case: buyer collects principal from liened, gain from free property. L3-7: proof that R. Meir penalizes the unintentional, rejected (buyer a scholar). L7-13: dyer wool; value of wool not gain; penalizes only intentional. L13-22: R. Yehuda / R. Shimon; Rav Zevid: whose gain; Rav Pappa: how much. L22-32: mishna cow/ewe raised against Rav Pappa, answered. L32-34: baraita like Rav Pappa. L34-41: Rav Ashi: at Rav Kahana, money or meat; resolved from Shmuel's three. L42-49: Ravina: creditor and gain; shoulders; daily cases; lo kashya, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "And he agrees with Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ופליגא אדר' מאיר"
+   },
+   "problem": "ופליגא means he DISAGREES with Rabbi Meir.",
+   "fix": "And he disagrees with Rabbi Meir, who says:"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the buyer. The creditor removes him with money and gives him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מעוברת וילדה רחל טעונה וגזזה"
+   },
+   "problem": "This English belongs to Rashi line 57; line 35 reads 'pregnant and it gave birth, a ewe laden with wool and he sheared it'.",
+   "fix": "that was pregnant and it gave birth, a ewe laden with wool and he sheared it,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that was pregnant and it gave birth, a ewe laden with wool and he sheared it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "לוקח ומסלקו ב\"ח בדמים"
+   },
+   "problem": "This English belongs to Rashi line 35; line 57 says the creditor removes the buyer with money.",
+   "fix": "the buyer. The creditor removes him with money and gives him"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "and does give him from the land.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ואין נותן לו מן הקרקע"
+   },
+   "problem": "Rashi says he does NOT give him from the land.",
+   "fix": "to him in money and does not give him from the land."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "reversed statement",
+   "quote": "The Gemara accepts that proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמרי לא בלוקח תלמיד חכם"
+   },
+   "problem": "The Gemara rejects the proof from the stolen field.",
+   "fix": "The Gemara rejects that proof, because the buyer may be a Torah scholar who knew"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker and layer",
+   "quote": "Baraita, Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אמר לך רב פפא"
+   },
+   "problem": "This step is the answer given for Rav Pappa by the Gemara, not a baraita of Rabbi Shimon.",
+   "fix": "Gemara, for Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, ruling not on the page",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תניא כוותיה דרב פפא"
+   },
+   "problem": "No line rules between Rabbi Yehuda and Rabbi Shimon; the topic's resolution says the same.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8, wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר רב אשי כי הוינן בי רב כהנא"
+   },
+   "problem": "Rav Ashi reports the question, not Rabbi Shimon.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong name",
+   "quote": "For Rav Ashi, who says that the robber takes a half",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "איבעיא לן לר' שמעון דאמר"
+   },
+   "problem": "It is Rabbi Shimon who says the robber takes a share; the text says Rav Ashi.",
+   "fix": "For Rabbi Shimon, who says that the robber takes a half"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     39
+    ],
+    "quote": "אמר רב אשי כי הוינן"
+   },
+   "problem": "Rav Ashi says they resolved the question from Shmuel's statement; Rabbi Shimon is not speaking.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim from outside the topic's range",
+   "quote": "Rabbi Meir penalizes for an intentional act, and does not penalize for an unintentional one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "במזיד קניס בשוגג לא קניס"
+   },
+   "problem": "The second sentence is the first topic's conclusion and is not in lines 34 to 41.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer: Rashi given as the Gemara",
+   "quote": "The Gemara states: and returns nothing to the buyer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "ואינו מחזיר ללוקח כלום"
+   },
+   "problem": "These are Rashi's words explaining 'collects the gain'; the Gemara does not say them.",
+   "fix": "Rashi explains: and returns nothing to the buyer."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 458,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "95a beyond the context lines"
+ ]
+}
