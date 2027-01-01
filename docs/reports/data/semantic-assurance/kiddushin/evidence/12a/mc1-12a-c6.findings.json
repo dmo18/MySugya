@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-12a-c6",
+ "daf": "12a",
+ "pageReading": "1-4: rejection of a suggestion from 11b, deduction like designation. 4-10: Beit Shammai learn betrothal from the Hebrew maidservant, question about half a dinar or two perutot, Rava's reason. 10-19: Beit Hillel's peruta; Rav Yosef any amount, Abaye's figure; Rav Dimi and Ravin; Rav Yosef's objection from two sela, old man's wording, 1,536. 19-31: the two reports and the baraita; Rav Dimi: both follow the first tanna, dear or cheap issar. 31-41: Shmuel on a date; certain vs doubtful; rags (Rav Shimi bar Chiya before Rav); stone (Rav Chisda does not hold as Shmuel); his mother's claim and his refusal; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "relatives who are permitted to her",
+   "problem": "Rashi speaks of relatives to whom she is forbidden, not permitted.",
+   "fix": "relatives to whom she is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שהיא אסורה להם משום ערוה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "For Shmuel, an item that is not worth a peruta here may still create a doubtful betrothal",
+   "problem": "Shmuel's rule and Rav Chisda's disagreement stand on lines 31-39, outside this topic (1-10).",
+   "fix": "delete from \"For Shmuel\" to the end",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "חיישינן שמא שוה פרוטה במדי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sela",
+   "problem": "The teaching counts the perutot in two sela, not three.",
+   "fix": "two sela",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "בשני סלעים יותר מאלפים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "close to three thousand",
+   "problem": "The figure is two thousand (more than / close to two thousand), not three thousand.",
+   "fix": "two thousand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "קרוב לאלפים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three large coins",
+   "problem": "There are two sela.",
+   "fix": "two large coins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "בשני סלעים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[7].label",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rav Shimi bar Chiya",
+   "problem": "The ruling about the date and the concern that it is worth a peruta in Media are Shmuel's, not Rav Shimi bar Chiya's.",
+   "fix": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אמר שמואל קידשה בתמרה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "before Rav",
+   "problem": "It was Rav Shimi bar Chiya who sat before Rav and examined the bundle, not Shmuel.",
+   "fix": "Rav Shimi bar Chiya sat before Rav and examined it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "יתיב רב שימי בר חייא קמיה דרב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "problem": "The one who answers the mother (אמר לה) is Rav Chisda.",
+   "fix": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל אמרה ליה אימיה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "Rav Shimi bar Chiya's view is the halacha.",
+   "problem": "The page states no ruling; it records a disagreement (and the view is Shmuel's).",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "one 192nd of a dinar, was one eighth of an issar.",
+   "problem": "The English belongs to line 55; this line says he voided the betrothal, then 'one sixth'.",
+   "fix": "and he voided the betrothal. \"One sixth\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "וביטל את הקידושין אחד מששה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and he voided the betrothal. \"One sixth\"",
+   "problem": "The English belongs to line 18 and does not translate this line.",
+   "fix": "192nd of a dinar, was one eighth of an issar. \"In Media\" - ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "היתה אחד משמנה באיסר במדי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "is because they added to the perutot",
+   "problem": "The negative לאו is lost: Ravin's figure is not because perutot were added.",
+   "fix": "is not because they added to the perutot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "לאו שהוסיפו על הפרוטות אלא האיסרין הוזלו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "she is not forbidden to another man without a bill of divorce",
+   "problem": "Rashi says she is not permitted to another man without a bill of divorce.",
+   "fix": "she is not permitted to another man without a bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "ואינה מותרת לאחר בלא גט"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 579,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}
