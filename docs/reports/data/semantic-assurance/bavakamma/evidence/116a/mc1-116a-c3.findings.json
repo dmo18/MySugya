@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-116a-c3",
+ "daf": "116a",
+ "pageReading": "1-3 (from 115b) impure terumah wine: Beit Shammai pour it all out, Beit Hillel sprinkling; Rabbi Yishmael son of Rabbi Yosei decides: house sprinkling, field poured. 3-5 another version: old sprinkling, new poured; \"a third decision does not decide\" (Rashi 2-17: neither side mentioned house and field; a real decision would give two against one on each point). 6-7 Mishnah \"I will save yours\": why not say \"I was joking\"? 7-11 baraita of one fleeing prison: only his wage. 11-13 our case is like its end, \"as your wage\": in full. 13-16 Rami bar Chama: a fisherman who lost fish worth a zuz. 16-23 both Mishnah cases needed: loss by hand and by itself. 24-25 Rav Kahana asks Rav: his own came up by itself; Heaven had mercy (Rashi: he is paid). 26-29 Rav Safra and the lion; he acquired the uneaten donkey. 29-32 Rav Acha of Difti to Ravina: why acquire; to be on the safe side. 32-33 Rav asks Rabbi: did not save; only his wage. 33-34 objection from hiring a worker, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Of one whose own property came up by itself, Rav says that Heaven had mercy on him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ירד להציל ועלה שלו מאליו"
+   },
+   "problem": "The last sentence is about one who went down to save (lines 24-33), a different topic; nothing in lines 1-5 speaks of it.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תשפך הכל וב\"ה אומרים תעשה זילוף"
+   },
+   "problem": "Only two sides disagree, Beit Shammai and Beit Hillel; Rabbi Yishmael son of Rabbi Yosei is the third who comes to decide between the two.",
+   "fix": "between the two views (hint: When two sides disagree and a third person offers a middle position)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three against one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "בית תרי ולגבי שדה תרי והלכתא כתרי שאין עומדין דברי יחיד במקום שנים"
+   },
+   "problem": "Rashi counts two about the house and two about the field, against one: \"the words of one do not stand against two\".",
+   "fix": "two against one"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אין הכרעה שלישית מכרעת"
+   },
+   "problem": "No line rules like Rabbi Yosei, who is not a party here; his son's decision is rejected and no side is chosen. The resolution field itself says the lines do not say which view is followed.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "The pure wine should be used for sprinkling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בין נטמאת בבית בין בשדה"
+   },
+   "problem": "The dispute is about wine that became impure (Rashi: \"whether it became impure in the house or in the field\"), not pure wine.",
+   "fix": "The impure wine should be used for sprinkling"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the end of the Mishnah and not to its beginning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     12
+    ],
+    "quote": "מי לא תניא הרי שהיה"
+   },
+   "problem": "The beginning and end compared are those of the baraita about the man fleeing prison (introduced by \"tanya\"), not of the Mishnah.",
+   "fix": "the end of the baraita and not to its beginning"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בעא מיניה רב כהנא מרב ירד להציל"
+   },
+   "problem": "The one who asks Rav about a man whose own came up by itself is Rav Kahana, not Rav Safra.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person, P8",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "כי הא דרב ספרא הוה קא אזיל בשיירתא"
+   },
+   "problem": "The man in the caravan whose donkey the lion did not eat is Rav Safra, not Rav Kahana. The summary says Rav Safra.",
+   "fix": "Rav Safra"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אל רב אחא מדיפתי לרבינא למה ליה למיזכי ביה"
+   },
+   "problem": "Rav Acha of Difti asks this, to Ravina; Rabbi enters only on line 32.",
+   "fix": "Rav Acha of Difti, to Ravina"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "A third decision does decide",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אין הכרעה שלישית מכרעת"
+   },
+   "problem": "The Hebrew says a third decision does NOT decide.",
+   "fix": "\"A third decision does not decide\" - a reason"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "whether it became pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בין נטמאת"
+   },
+   "problem": "The Hebrew says impure: whether it became impure in the house or in the field.",
+   "fix": "whether it became impure"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"That you made me lose fish worth a zuz\" - and this is the \"as his wage\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אומרים בין בבית ובין בשדה תעשה"
+   },
+   "problem": "This is the English of Rashi line 19. Line 6 continues Beit Hillel: whether in the house or in the field it should be used for sprinkling.",
+   "fix": "say, whether in the house or in the field, it should be used for"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "say, whether in the house or in the field, it should be used for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דאפסדתן כוורי בזוזא והיינו בשכרו"
+   },
+   "problem": "This is the English of Rashi line 6. Line 19 explains \"you made me lose fish worth a zuz\".",
+   "fix": "\"That you made me lose fish worth a zuz\" - and this is the \"as his wage\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 514,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; the Mishnah text on 115b beyond the context lines"
+ ]
+}
