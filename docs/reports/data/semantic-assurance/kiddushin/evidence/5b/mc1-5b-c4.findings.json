@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-5b-c4",
+ "daf": "5b",
+ "pageReading": "1-14: chuppah a fortiori continued: money, intercourse, document and their common side; objection 'against her will'; reply for Rav Huna. 15-24: Rava's two refutations of Rav Huna; Abaye answers both (Rav Huna too says this). 24-39: baraita on betrothal with money; Rav Pappa's contradiction; two readings. 39-48: Shmuel on formulas in betrothal and divorce; Rav Pappa asks Abaye about unclear handles; nazir; answer 'to me'; cut off at 'these'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "a father rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון אב מקבל קידושין"
+   },
+   "problem": "Rashi says the father accepts (receives) the betrothal for his minor daughter.",
+   "fix": "as when a father accepts"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "she needs a get from both of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אבל סיפא דסתרא לרישא לא תני"
+   },
+   "problem": "The English of entry 17 belongs to entry 25; this line says a second clause contradicting the first is not taught.",
+   "fix": "but a second clause that contradicts the first clause is not taught by"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "but a second clause that contradicts the first clause is not taught by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "צריכה גט משניהם שמא לא היו"
+   },
+   "problem": "Entry 25 says she needs a get from both; its English is that of entry 17.",
+   "fix": "she needs a get from both of them: perhaps that of the first was not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "there is here even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין כאן אפי' ספק קידושין"
+   },
+   "problem": "Rashi says there is NOT even an uncertain betrothal; 'not' is missing.",
+   "fix": "there is not here even"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states, and even so it acquires here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואפ\"ה קונה כאן ואף על כרחה"
+   },
+   "problem": "'elsewhere' and 'even so it acquires here' are Rashi's explanation, not stated by the Gemara.",
+   "fix": "as Rashi explains, and even so it acquires here"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says that there are two refutations of the matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבא שתי תשובות בדבר"
+   },
+   "problem": "Rava raises the two refutations against Rav Huna; the title and summary swap the names, and later call the defended argument 'Rava's own'.",
+   "fix": "Rava's two refutations; Abaye answers that Rav Huna too says this."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אביי הא דקאמרת"
+   },
+   "problem": "Rava raises both refutations and Abaye answers Rava; the steps name Rav Huna.",
+   "fix": "Rava; Abaye, to Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רב הונא נמי ה\"ק"
+   },
+   "problem": "Abaye says Rav Huna is also saying this; these fields attribute the argument to Rava.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבא שתי תשובות בדבר"
+   },
+   "problem": "The objector is Rava and the defended view is Rav Huna's; these fields swap them.",
+   "fix": "Exchange Rava and Rav Huna"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rav Huna's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב הונא נמי ה\"ק"
+   },
+   "problem": "The page states no ruling; the topic's resolution says so.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "For Rava, chuppah that comes with kiddushin cannot teach about chuppah without it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כלום חופה גומרת אלא"
+   },
+   "problem": "Two sentences about the previous topic (lines 15-24), about chuppah, sit in the takeaway of the baraita on money betrothal.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רישא דוקא סיפא כדי נסבה"
+   },
+   "problem": "The baraita has two clauses (reisha and seifa), and these are what conflict.",
+   "fix": "two clauses"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ואב\"א נתן הוא ואמר הוא"
+   },
+   "problem": "The Gemara gives two readings of the baraita (this one and the 'if you wish' one); the same fields then describe only two.",
+   "fix": "two readings"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 self-contradicting number",
+   "quote": "There are three questions in each case: who gave, and who spoke.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "נתן הוא ואמרה היא"
+   },
+   "problem": "Only two questions exist and only two are named.",
+   "fix": "There are two questions in each case"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר שמואל בקידושין"
+   },
+   "problem": "The statement is Shmuel's.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "You are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The formula is 'you are hereby permitted to any man'.",
+   "fix": "You are hereby permitted to any man"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 19
+ },
+ "notChecked": []
+}

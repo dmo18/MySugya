@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "5b",
- "candidateFingerprint": "a528c9adec6bd5675e5c4b6c24db35d8f763e88ab1cb5edbabd385cd5e2a73e4",
+ "candidateFingerprint": "4f5b9fc7d0b475db9ca20940d18c48b5f891fcd3de2213a4da3fbf1ac1a22b03",
  "layerFingerprints": {
-  "writeup": "e570cc4cb2b6a60d476a76592cb127a12ce54b781fd3eff2ce73b3745d35e533",
+  "writeup": "5af3071369b6cd7f24c01008b6318a67621822f04af22406b2435d92c17fd624",
   "rashiEn": "8b27ebf7f7d4626ef29b392917a7bbb13b69b1d52d84766cc0c54dff82a6efc7",
   "rashiLink": "af937c9e425042cf3006e85aea75b6d49ee6e392b2e8d9f41df010e25f2b54b7",
   "segmentEn": "3c347e6f1718b45680b722c29940e41e3c364f96c873e728634550850b7211d7",
@@ -122,16 +122,83 @@
     "handback": "5b4087e5dd95af147b2753d6b3aa65545c26e0c0dc642d8010f6440992465c8d"
    },
    "ledgerEntries": 295,
-   "ledgerClaims": 497,
+   "ledgerClaims": 497
+  },
+  {
+   "reviewId": "mc1-5b-c3",
+   "contextId": "afe362cb9c4435bd9",
+   "role": "confirmation",
+   "candidateFingerprint": "4f5b9fc7d0b475db9ca20940d18c48b5f891fcd3de2213a4da3fbf1ac1a22b03",
+   "reviewerModel": "opus",
+   "agentId": "afe362cb9c4435bd9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1611b1983dd3d301c0d0297894077ac3ef4037b1716e3fe452ccdeae3e59057f",
+    "handback": "d403715b306a505fdc4a638190c6a457ccf3ac1511e9cf6bf6b22adfe8cd5846",
+    "key": "8b6270aaadf3c4cec7585208b1931c2f5da64fd28dea9108d8d583d374646c97"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-c4",
+   "contextId": "adf2deb57d75587fa",
+   "role": "confirmation",
+   "candidateFingerprint": "4f5b9fc7d0b475db9ca20940d18c48b5f891fcd3de2213a4da3fbf1ac1a22b03",
+   "reviewerModel": "sonnet",
+   "agentId": "adf2deb57d75587fa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ce8f1ee75d26bd2fc78eb76ddf52a36b4f087256dfd2e6649f870e46b638937c",
+    "handback": "16c93dbccc296aeb7a6aaf9f0278c5ee683699fe92f7ec12c753064b89a13923",
+    "key": "ea2d31c8bdee5a9d5ab73ec29a510e2529765e837130334cac0b136aa2c75029"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-l3",
+   "contextId": "a0f7ed8d46b460d15",
+   "role": "ledger",
+   "candidateFingerprint": "4f5b9fc7d0b475db9ca20940d18c48b5f891fcd3de2213a4da3fbf1ac1a22b03",
+   "reviewerModel": "sonnet",
+   "agentId": "a0f7ed8d46b460d15",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "36b464c1f3d4236dc8c205b849e2c169457f1774f2d4f3819be0258ecf5ac047",
+    "handback": "b6c3b132ffd0c8270a5ac002a05e5fc01ec7a31fd514982e6adaabe281ead1c7"
+   },
+   "ledgerEntries": 295,
+   "ledgerClaims": 353,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "035a6533880abbfdc6d26b11be98ec192b9e83574ab688899c417853c1ddb2bd",
- "independentRulingsSha256": "43dd8e48e68e25518458f6394fccd3bd5b5df3ec5e7144564716084a4237e716",
+ "adjudicationSha256": "f2ab61994cd1c0bac52a84968fae6bdbef608c82eae774aa526923897d340d27",
+ "independentRulingsSha256": "e33d4cee7f58aec9577d82e5da67b012394248e71f03210dedda311596494d2b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -141,5 +208,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard.",
   "The claim ledger of the final version was made twice. The first (no defect found) came with a closing report shorter than the rules ask for, so a new auditor did the whole ledger again; only the second is counted here."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that the question is whether chuppah alone acquires, what each objection attacks, what \"against her will\" means, how the two clauses conflict and are explained, and what an unclear handle is."
+ ]
 }

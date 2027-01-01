@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-5b-c3",
+ "daf": "5b",
+ "pageReading": "1-7: chuppah argued from money; redemption objected, intercourse answers, yevamah objected, shared side of the two. 7-13: great benefit objected, document answers, it releases, shared side of all three. 13-14: against her will; reply for Rav Huna on money in marriage. 15-18: Rava's two refutations. 18-24: Abaye answers both on Rav Huna's behalf. 24-29: baraita on money: he gave and spoke, she gave and spoke. 29-34: Rav Pappa's contradiction. 34-35: suggestion and its rejection by the Gemara. 35-39: two readings of he gave and she spoke. 39-43: Shmuel's wordings in betrothal and divorce. 43-47: Rav Pappa to Abaye on unclear handles and the nazir. 47-48: he said 'to me'; what does he teach us, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Huna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מה להצד השוה שבהן שכן ישנן"
+   },
+   "problem": "These lines answer an objection for Rav Huna and state no ruling; the topic's own resolution says so.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "אל אביי הא דקאמרת"
+   },
+   "problem": "Abaye answers Rava here, and the view he defends is Rav Huna's (רב הונא נמי ה\"ק). The topic swaps the two names throughout: it is Abaye who answers both points and Rav Huna's argument that he restates.",
+   "fix": "Speaker 'Abaye, to Rava' in both steps, and exchange the names Abaye and Rav Huna in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "סיפא כדי נסבה ותני סיפא מילתא דסתרא לה לרישא"
+   },
+   "problem": "This is the Gemara asking about the baraita, rejecting the answer it just suggested; the baraita is not speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Pappa compares Shmuel's three statements.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "למימרא דסבר שמואל ידים שאין מוכיחות הויין ידים"
+   },
+   "problem": "Rav Pappa sets two statements of Shmuel against each other: the one on betrothal wording and the one on the nazir passing by.",
+   "fix": "Rav Pappa compares Shmuel's two statements."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic range",
+   "quote": "Money, intercourse and a document are not like one another, but they share this: they acquire elsewhere and acquire here. The argument here brings in chuppah through that shared point.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "הצד השוה שבהן שקונין בעלמא וקונין כאן"
+   },
+   "problem": "These sentences belong to the first topic (lines 1-14). Shmuel's topic, lines 39-48, says nothing about chuppah or a shared feature.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "You are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": 42,
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "מותרת means permitted. The divorce wording permits her to any man.",
+   "fix": "You are hereby permitted to any man"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is not even an uncertain betrothal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין כאן אפי ספק קידושין"
+   },
+   "problem": "Only Rashi says that there is not even an uncertain betrothal; Shmuel's words are 'there is no room for concern here'.",
+   "fix": "Rashi explains that it is not even an uncertain betrothal."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "as when a father rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון אב מקבל קידושין לבת קטנה"
+   },
+   "problem": "מקבל is accepts. The father accepts betrothal for his minor daughter, which is how it works against her will.",
+   "fix": "as when a father accepts"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "spoke\" - this is like a woman taking [herself] to a man. \"And we are concerned",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "שתי תשובות בדבר להא"
+   },
+   "problem": "The English is that of another line (Rashi 23). This line ends the comment with 'chuppah' and opens 'Two refutations of the matter - of this'.",
+   "fix": "chuppah. \"Two refutations of the matter\" - of this"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that did need to be taught",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "דלא איצטריך למיתניה ותנייה בכדי"
+   },
+   "problem": "דלא איצטריך: it did NOT need to be taught. The negative is dropped, so the definition is reversed.",
+   "fix": "that did not need to be taught"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "chuppah. \"Two refutations of the matter\" - of this",
+   "hebrew": {
+    "src": "r",
+    "lines": 23,
+    "quote": "דמי לתקח אשה לאיש וחיישינן"
+   },
+   "problem": "The English is that of another line (Rashi 6). This line says that her speaking is like a woman taking [herself] to a man, and opens 'and we are concerned'.",
+   "fix": "spoke\" - this is like a woman taking [herself] to a man. \"And we are concerned"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; sources quoted from outside the packet"
+ ]
+}
