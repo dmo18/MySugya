@@ -24,7 +24,7 @@ from the baseline.
 
 <!-- rashi-status-summary:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit) -->
 - Current VERSION: 15.1021
-- Generated from commit: b7332d66 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
+- Generated from commit: 00d36663 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
 - Total scaffold-debt entries (all rules, current inventory): 0
 - Unique affected daf: 0
 - Tracked daf in status table: 93 (93 resolved, 0 open)
@@ -64,99 +64,99 @@ Context on the two rule families tracked in the table:
 <!-- scaffold-status-table:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit rows) -->
 | daf | contaminated | total | severity | task recommendation | status | last verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | b7332d66 |
-| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | b7332d66 |
-| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | b7332d66 |
-| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | b7332d66 |
-| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | b7332d66 |
-| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | b7332d66 |
-| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | b7332d66 |
-| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | b7332d66 |
+| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 00d36663 |
+| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 00d36663 |
+| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 00d36663 |
+| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 00d36663 |
+| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 00d36663 |
+| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 00d36663 |
+| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 00d36663 |
+| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 00d36663 |
 <!-- scaffold-status-table:end -->
 
 The remediation campaign runs one daf per PR (order and per-batch bounds in
