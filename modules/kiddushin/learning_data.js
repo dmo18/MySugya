@@ -209027,7 +209027,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The mouse and the hole: penalize the seller or the buyer?",
-          whats: "The amud opens with the words \"where he fled\". Rashi explains that this is the seller, and that the money is in his hand. The Gemara draws an inference: the reason is that he fled, so if he had not fled, would we penalize the seller? Rashi explains that this is said in wonder. The Gemara says: let us penalize the buyer! The answer is a saying: \"It is not the mouse that stole, but the hole that stole.\" The Gemara turns the saying around: if not for the mouse, what does the hole do? It then answers that it stands to reason that wherever the forbidden thing is, there we penalize.",
+          whats: "The amud opens with the words \"where he fled\". Rashi explains that this is the seller, and that the money is in his hand. The Gemara draws an inference: the reason is that he fled, so if he had not fled, would we penalize the seller? Rashi explains that this is said in wonder. The Gemara says: let us penalize the buyer! The answer is a saying: \"It is not the mouse that stole, but the hole that stole.\" The Gemara turns the saying around: if not for the mouse, what does the hole do? It then answers that it stands to reason that wherever the forbidden thing is, there we penalize. Here that is the money, which is in the seller's hand.",
           hint: "When a seller and a buyer both have a part, which of them should be penalized?"
         },
         learning: {
@@ -209057,7 +209057,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "\"Where he fled\"",
             speaker: "Shmuel (continued from 56a)",
-            text: "The case is one where he fled. Rashi explains that this is the seller, and that the money is in his hand.",
+            text: "The case is one where the seller fled. Rashi explains that it is the seller, for the money is in the seller's hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209072,7 +209072,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "And if he did not flee?",
             speaker: "Gemara",
-            text: "The reason is that he fled. If he had not fled, would we penalize the seller? Rashi explains that this is said in wonder.",
+            text: "The reason is that the seller fled. If the seller had not fled, would we penalize the seller? Rashi explains that this is said in wonder.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209108,7 +209108,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The hole is the thief",
             speaker: "Gemara",
-            text: "\"It is not the mouse that stole, but the hole that stole.\" Rashi explains: were it not for the hole where the mouse hides what it stole, it would not have stolen.",
+            text: "\"It is not the mouse that stole, but the hole that stole.\" The buyer is compared to the mouse and the seller to the hole. Rashi explains: were it not for the hole where the mouse hides what it stole, it would not have stolen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209150,7 +209150,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Where the forbidden thing is",
             speaker: "Gemara",
-            text: "It stands to reason that wherever the forbidden thing is, there we penalize.",
+            text: "It stands to reason that wherever the forbidden thing is, there we penalize. Here the forbidden thing is the money, and Rashi said that it is in the seller's hand. So the seller is penalized, and not the buyer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209192,7 +209192,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What does the Gemara answer when it asks why the buyer is not penalized?",
-            answer: "It says that it is not the mouse that stole, but the hole that stole. After that is challenged, it says that wherever the forbidden thing is, there we penalize.",
+            answer: "It says that it is not the mouse that stole, but the hole that stole. After that is challenged, it says that wherever the forbidden thing is, there we penalize. Here that is the money in the seller's hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209357,7 +209357,7 @@ const DAF_CONTENT = {
           },
           {
             type: "object",
-            item: "The nine items of the Mishnah side by side: tree fruit, a mixed vineyard, an ox, a heifer, birds, hair, a young donkey, meat in milk, and an animal slaughtered in the Temple courtyard"
+            item: "The nine items of the Mishnah side by side: tree fruit, a mixed vineyard, an ox, a heifer, birds, hair, a firstborn donkey, meat in milk, and an animal slaughtered in the Temple courtyard"
           }
         ],
         quizSeeds: [
@@ -209508,7 +209508,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Source for mixed planting",
             speaker: "Gemara",
-            text: "With mixed planting in a vineyard, from where do we derive it?",
+            text: "With mixed planting in a vineyard, from where do we derive that benefit from it is forbidden?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209756,7 +209756,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Forbidden even if slaughtered",
             speaker: "Baraita",
-            text: "\"The ox shall surely be stoned\" already tells me that it is a neveilah, and a neveilah may not be eaten. So \"its flesh shall not be eaten\" tells you that if he slaughtered it after its verdict was completed, it may not be eaten.",
+            text: "\"The ox shall surely be stoned\" already tells me that it is a neveilah, an animal that died without kosher slaughter, and a neveilah may not be eaten. So \"its flesh shall not be eaten\" tells you that if he slaughtered it after its verdict was completed, it may not be eaten.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209789,7 +209789,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Benefit",
             speaker: "Baraita",
-            text: "From where do we know that benefit is forbidden? The verse says \"and the owner of the ox is clear\". What shows this?",
+            text: "From where do we know that benefit is forbidden? The verse says \"and the owner of the ox is clear\". The Gemara asks: what in these words shows this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209837,7 +209837,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps it speaks of a stoned ox",
             speaker: "Gemara",
-            text: "How do we know that \"its flesh shall not be eaten\" is about one who slaughtered it after its verdict? Perhaps that is permitted, and the verse is about an ox that was stoned, following Rabbi Abbahu in the name of Rabbi Elazar. Rashi explains: to forbid benefit from it.",
+            text: "How do we know that \"its flesh shall not be eaten\" is about one who slaughtered it after its verdict? Perhaps an ox slaughtered then is permitted, and the verse is about an ox that was stoned, following Rabbi Abbahu in the name of Rabbi Elazar. Rashi explains: the verse would come to forbid benefit from the stoned ox. \"The owner of the ox is clear\" would then teach something else, that the owner does not pay half of the ransom or the value of unborn children.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209864,7 +209864,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Eating and benefit together",
             speaker: "Rabbi Abbahu in the name of Rabbi Elazar",
-            text: "Wherever it says \"he shall not eat\" or \"you shall not eat\", in the singular or the plural, both eating and benefit are forbidden, until the verse specifies for you as it did for a neveilah. Rashi explains that there the Torah says \"to the stranger who is in your gates you shall give it, and he shall eat it\", to permit benefit.",
+            text: "Wherever it says \"he shall not eat\" or \"you shall not eat\", in the singular or the plural, both eating and benefit are forbidden, until the verse specifies for you as it did for a neveilah. Rashi explains that there the Torah says \"to the stranger who is in your gates you shall give it, and he shall eat it\", to permit benefit. Since the Torah had to permit benefit there, where it had written only \"you shall not eat\", Rashi learns that \"you shall not eat\" otherwise forbids benefit as well.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209897,7 +209897,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "It would say \"he shall not benefit\"",
             speaker: "Gemara",
-            text: "That applies where the prohibition of eating is derived from \"he shall not eat\". Here it is derived from \"shall surely be stoned\". If this verse were written for the prohibition of benefit, it should have said \"he shall not benefit\".",
+            text: "That applies where the prohibition of eating is derived from \"he shall not eat\". Here it is derived from \"shall surely be stoned\". If this verse were written for the prohibition of benefit, it should have said \"he shall not benefit\". Rashi explains that a verse needed to forbid eating can include benefit in the language of eating, but a verse needed only for benefit would say so. So this verse is needed for eating, where he slaughtered the ox.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210112,7 +210112,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The hide of the ox and \"the owner of the ox is clear\"",
-          whats: "The Gemara now takes both prohibitions, eating and benefit, as derived from \"it shall not be eaten\". So it asks what \"the owner of the ox is clear\" comes to teach. The answer is benefit from the hide. Since the verse says \"its flesh\", you might have thought that the flesh is forbidden and the hide is permitted. The Gemara then asks about the tanna'im (sages of the time of the Mishnah) who use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. Rashi explains that the owner is clear of paying these. From where do they know about the hide? They learn it from the words \"et besaro\": the word et adds what is secondary to its flesh. The Gemara asks \"And the other?\", and the discussion continues on the next amud.",
+          whats: "The Gemara now takes both prohibitions, eating and benefit, as derived from \"it shall not be eaten\", since those words are needed for eating and so, by Rabbi Abbahu's rule, forbid benefit too. So it asks what \"the owner of the ox is clear\" comes to teach. The answer is benefit from the hide. Since the verse says \"its flesh\", you might have thought that the flesh is forbidden and the hide is permitted. The Gemara then asks about the tanna'im (sages of the time of the Mishnah) who use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. Rashi explains that the owner is clear of paying these. From where do they know about the hide? They learn it from the words \"et besaro\": the word et adds what is secondary to its flesh. The Gemara asks \"And the other?\", and the discussion continues on the next amud.",
           hint: "If a verse says that the flesh is forbidden, what do you do with the hide?"
         },
         learning: {
@@ -210148,7 +210148,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is \"clear\" for?",
             speaker: "Gemara",
-            text: "Now that both the prohibition of eating and the prohibition of benefit are derived from \"it shall not be eaten\", what does \"the owner of the ox is clear\" come to teach?",
+            text: "The Gemara now takes \"it shall not be eaten\" as needed to forbid eating the ox that was slaughtered. So Rabbi Abbahu's rule, quoted earlier on this amud, applies to it: such words forbid both eating and benefit. Benefit no longer needs \"the owner of the ox is clear\" as its source, so what do those words come to teach?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210175,7 +210175,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Benefit from the hide",
             speaker: "Gemara",
-            text: "It comes for benefit from the hide. You might have said that since \"its flesh shall not be eaten\" is written, its flesh is forbidden and its hide is permitted.",
+            text: "It comes to forbid benefit from the hide. You might have said that since \"its flesh shall not be eaten\" is written, its flesh is forbidden and its hide is permitted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210202,7 +210202,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What of the other tanna'im?",
             speaker: "Gemara",
-            text: "Some tanna'im use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. From where do they know about benefit from the hide? Rashi explains that the owner is clear of paying these.",
+            text: "Some tanna'im use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. From where do they know about benefit from the hide? Rashi explains the two payments. If an ox that was not forewarned killed a person, its owner is clear of half of the ransom, although the owner of a forewarned ox pays a full ransom. If an ox struck a pregnant woman and her children came out, its owner does not pay the husband their value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210244,7 +210244,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "\"And the other?\"",
             speaker: "Gemara",
-            text: "The Gemara asks: \"And the other?\" The discussion continues on the next amud.",
+            text: "The Gemara asks: \"And the other?\", meaning the one who learns the hide from \"the owner of the ox is clear\". The discussion continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
