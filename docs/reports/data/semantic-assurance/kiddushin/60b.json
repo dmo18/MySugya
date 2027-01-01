@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "60b",
- "candidateFingerprint": "6374ec648b397bc2bdf4155784303a07882fce07516d1314067c09cf92952934",
+ "candidateFingerprint": "2bab06f16eb775992eab2738dc905f793690ba495996c710d7fc18f2cfe9de14",
  "layerFingerprints": {
-  "writeup": "e49c2121c2078289d24d85fa7306fe5494aca8af746f867eb4c2b58c84d11b02",
+  "writeup": "4fff7355b13963f73941c6b235b43098feb56215efb85cf9ddd466238aaaae74",
   "rashiEn": "8d6001285d2672e29ae20ecb355d4f1f9d740c44b026c5555126907a9efea6f1",
   "rashiLink": "29aa4a557042416ad087b4fc58fffcba90112a820c051502a2130f42fc205c54",
   "segmentEn": "620b89d5344d2c75192896240963425f9d79010fe3e926ed2d935cdbd80cb17d",
@@ -78,18 +78,87 @@
     "handback": "5c266e1fbd0df7b32d65f1693cc1d6e4cda5d6ad1e89234299b3b3f839ae73c4"
    },
    "ledgerEntries": 412,
-   "ledgerClaims": 665,
+   "ledgerClaims": 665
+  },
+  {
+   "reviewId": "mc1-60b-c1",
+   "contextId": "a28cd58cd2c1c86eb",
+   "role": "confirmation",
+   "candidateFingerprint": "2bab06f16eb775992eab2738dc905f793690ba495996c710d7fc18f2cfe9de14",
+   "reviewerModel": "opus",
+   "agentId": "a28cd58cd2c1c86eb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a1c1970e8e97c598ff91ec780370817810ee7065b579f049e75933c53dd83c80",
+    "handback": "71664828ba5ee0bf195b98d2c42909528e02403edba06a555b5484ebd349a72b",
+    "key": "53915394636d94f5a5df7b76a7aafe2b40c62d94029f413bc5475f607db06a29"
+   }
+  },
+  {
+   "reviewId": "mc1-60b-c2",
+   "contextId": "a2839f01ac68faf95",
+   "role": "confirmation",
+   "candidateFingerprint": "2bab06f16eb775992eab2738dc905f793690ba495996c710d7fc18f2cfe9de14",
+   "reviewerModel": "sonnet",
+   "agentId": "a2839f01ac68faf95",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "03d8c72dcbcdc5ffd303dd2afeaf2c2d228a8b50722e61163817e1dc7a4139dd",
+    "handback": "fb45c547d2b603ca581d2181298e5bbfc1d902513eb3c055da1ffea229d41fdd",
+    "key": "80b82ca4cba8b2605d6c9bed8001baf522986b47ff7eb802f3cc615ccba310da"
+   }
+  },
+  {
+   "reviewId": "mc1-60b-l2",
+   "contextId": "adb5114b33816b63e",
+   "role": "ledger",
+   "candidateFingerprint": "2bab06f16eb775992eab2738dc905f793690ba495996c710d7fc18f2cfe9de14",
+   "reviewerModel": "sonnet",
+   "agentId": "adb5114b33816b63e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "68d1ef8cbb1c1b71aedf0cb2d5f42e5a939d3d47af15e8cfb5f6eb66bb19c679",
+    "handback": "1a7bb9cd9f905134cf0eb2b17ff98c26e2e9f4051c1c143bcdb283bd3f9709e1"
+   },
+   "ledgerEntries": 412,
+   "ledgerClaims": 526,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "1ba1ca0b4b171167a075ac11e5fd23c7ad67e02ac39d459b18f117b0d3d873a9",
- "independentRulingsSha256": "c96fa45b6ee784ec52506f304dedcc3b00ebf138a03abf2e361a80ed6916b462",
+ "adjudicationSha256": "8007e2e8f89de3030947e782837c1d8da8d6dcdf7a7c139b1f1589a570f3d829",
+ "independentRulingsSha256": "1e28347e58c0744e9ea5ada36656155e32f2f9dc775e29d706372aef752bb689",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-60b-c2 F14 (S3), segments[kiddushin-060b-l35].en: Hebrew: להודיעך כח דרבנן. Sefaria's gloss says that for the Rabbis it is not a valid bill of divorce even in that case; they hold only that \"on condition\" is not like \"from now\". Loose gloss; logged."
+ ],
  "limitations": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
@@ -97,6 +166,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Sefaria English at Kiddushin 60b:20: a correction was proposed and not made, because the blind outside checkers did not both accept it."
+  "Sefaria English at Kiddushin 60b:20: a correction was proposed and not made, because the blind outside checkers did not both accept it.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: Rashi's reasons why both disputes are needed, what each teaching is raised against, which source speaks of definite and which of doubtful betrothal, and what the clauses about land mean."
  ]
 }

@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-62a-c1",
+ "daf": "62a",
+ "pageReading": "L1-4: 'devoured by the sword': Rava: coarse salt, hard barley bread, onions; supported by the Master. L4-8 'hinnaki': fits R. Chanina b. Gamliel; R. Meir should have 'chinki'; R. Tanchum: written hnky. L8-11 then why does R. Chanina need it? Against 'merely a prohibition'. L12-17 'he shall purify himself ... and if not' fits R. Meir; R. Chanina: that one day is not enough. L17-22 'the pure shall sprinkle': against third and eighth. L22-24 'he shall purify him on the seventh': also for terumah. L25-29 Mishnah: mistaken about her, betrothed, she did not mislead him. L29-34 after I convert etc.: not betrothed. L34-38 unborn girl; valid if the pregnancy was noticeable. L38-40 Mishnah Terumot: detached for attached. L40-45 Rav Asi asks R. Yochanan; whatever is in his power is not lacking an act. L46-51 objection from conversion. L51-53 conversion is not in his power, as R. Chiyya bar Abba said in the name of R. Yochanan: cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Here the Gemara explains each repeated phrase about the third and seventh days by the mistake it prevents.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "סד\"א מצות הזאה בשלישי ובשביעי"
+   },
+   "problem": "This belongs to topic 3 (lines 12 to 24). Lines 1 to 4 deal only with the sword.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "חרב תאכלו אמר רבא"
+   },
+   "problem": "The quoted words are a verse in Isaiah, as the step's text, link note and the display say.",
+   "fix": "The words of the verse"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which four foods does Rava name?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מילחא גללניתא נהמא דשערי אקושא ובצלי"
+   },
+   "problem": "Rava names three foods, and the answer lists three.",
+   "fix": "Which three foods does Rava name?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker, the step contradicts itself",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר ר' תנחום הנקי כתיב"
+   },
+   "problem": "The answer is spoken by Rabbi Tanchum, whom the step's own text names.",
+   "fix": "Rabbi Tanchum",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two names swapped)",
+   "quote": "Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     45
+    ],
+    "quote": "בעא מיניה רב אסי מר' יוחנן"
+   },
+   "problem": "Rav Asi asks Rabbi Yochanan, and the rule is Rabbi Yochanan's. Rabbi Chiyya bar Abba is only the one who reports Rabbi Yochanan on line 52. The topic exchanges the two names, even writing \"Rabbi Yochanan bar Abba in the name of Rabbi Chiyya\".",
+   "fix": "Rabbi Yochanan throughout, and \"Rabbi Chiyya bar Abba in the name of Rabbi Yochanan\" in the last answer."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "attached produce is not exempt in terumah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מחובר אינו חייב בתרומה"
+   },
+   "problem": "Rashi says attached produce is not OBLIGATED in terumah; \"not exempt\" is the opposite.",
+   "fix": "attached produce is not obligated in terumah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "א\"ל כל שבידו לאו כמחוסר מעשה דמי"
+   },
+   "problem": "The page gives Rabbi Yochanan's answer and an objection to it, and never states a halachic decision; the discussion is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "mislead him\" - rather, he misled himself,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ובז' ואי עבד בחד מנייהו עבד"
+   },
+   "problem": "This is the English of Rashi line 45. Line 21 finishes the quotation about sprinkling.",
+   "fix": "and on the seventh, and if he did it on one of them, it is done\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and on the seventh, and if he did it on one of them, it is done",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "הטעתו אלא הוא הטעה את עצמו"
+   },
+   "problem": "This is the English of Rashi line 21. Line 45 says that he misled himself.",
+   "fix": "mislead him\" - rather, he misled himself,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (P7)",
+   "quote": "And the impure one shall sprinkle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "והזה הטהור"
+   },
+   "problem": "The pure one sprinkles on the impure one (Numbers 19:19).",
+   "fix": "\"And the pure one shall sprinkle"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "And we do read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ולא גריס ברביעי ובשמיני"
+   },
+   "problem": "Rashi rejects the reading \"on the fourth and on the eighth\"; the \"not\" is missing.",
+   "fix": "purity, I would say it is fine\". And we do not read"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 684,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "References to Yoma 8b and Terumot checked only against what the page prints."
+ ]
+}

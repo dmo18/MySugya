@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-21b-c3",
+ "daf": "21b",
+ "pageReading": "L1-8: the verse sets an obligation, also for Rabbi Yehoshua; baraita on \"yigalenu\" three times; suggestion rejected; Rav Nachman bar Yitzchak: nearest first. L8-12: sources for the pierced slave. L12-23: baraita: tools (Rabbi Yosei b. Rabbi Yehuda: anything in the hand; Rabbi: metal), large awl, Yudan Beribbi: lobe, Sages: priest not pierced, upper ear. L23-32: two ways of reading, caustic substance excluded, \"the awl\" like \"the thigh\". L32-41: priest and blemish, Rabba bar Rav Sheila; Canaanite maidservant for a priest: Rav permits, Shmuel forbids; Rav Nachman to Rav Anan: proof against Shmuel, no answer. L41-51: priest and captive, two versions. L51-53: baraita on the verse, cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Anan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "א\"ל רב נחמן לרב ענן"
+   },
+   "problem": "The Hebrew has Rav Nachman speaking to Rav Anan, who studied in Shmuel's house. The topic reverses the two throughout and so contradicts the page summary, which credits the proof to Rav Nachman.",
+   "fix": "Rav Nachman speaks, to Rav Anan (swap the two names in every field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word",
+   "quote": "the Torah forbidden a Canaanite maidservant to a Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שהתיר שפחה כנענית לישראל"
+   },
+   "problem": "Rashi says the novelty is that the Torah PERMITTED her. \"Forbidden\" reverses it and there would be no novelty.",
+   "fix": "the Torah permitted a Canaanite maidservant to a Jew"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite word",
+   "quote": "forbidden a Canaanite maidservant to a Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שהתיר שפחה כנענית לישראל"
+   },
+   "problem": "The Hebrew says permitted, not forbidden.",
+   "fix": "permitted a Canaanite maidservant to a Jew"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabba.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רב אמר מותר ושמואל"
+   },
+   "problem": "No ruling is stated in these lines, and Rabba is not a party to the dispute (Rav and Shmuel are). The topic's own resolution says no ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ways of reading the same three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' יוסי דריש ריבויי ומיעוטי"
+   },
+   "problem": "The Gemara gives two ways of reading: Rabbi by generalizations and details (line 24), Rabbi Yosei by amplifications and restrictions.",
+   "fix": "two ways of reading the same three phrases"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong or missing speaker, P8",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "דברי ר' יוסי בר' יהודה"
+   },
+   "problem": "The page names the speaker of this position. The step gives only \"Baraita\", in label and text too, so the side that Rabbi disputes in the next step is not identified there.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Is the dispute of Rav and Shmuel about the first intercourse or the second? In the first version all permit the first, and in the second version all forbid the second.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "כי פליגי בביאה שניה"
+   },
+   "problem": "This belongs to the last topic (lines 41 to 53) and has nothing to do with the sources for the pierced slave in lines 8 to 12.",
+   "fix": "Delete these sentences from this topic."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Why does the Mishnah say \"may redeem him\" three times?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מה ת\"ל יגאלנו"
+   },
+   "problem": "The baraita asks about words of the Torah (Leviticus 25:48-49), not of a Mishnah; display.whats of the same topic says \"the Torah\".",
+   "fix": "Why does the Torah say \"may redeem him\" three times?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "So they do pierce, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הא אין רוצעים כו'"
+   },
+   "problem": "The Hebrew says they do NOT pierce (except in the upper part of the ear), as the next Rashi lines explain.",
+   "fix": "So they do not pierce, etc."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "woman\": that the evil inclination provokes him. Therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אלא בגובה של אזן"
+   },
+   "problem": "This is the English of Rashi line 61.",
+   "fix": "anywhere but in the upper part of the ear. \"About what do they disagree\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "anywhere but in the upper part of the ear. \"About what do they disagree\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שיצר הרע מתגרה בו הילכך"
+   },
+   "problem": "This is the English of Rashi line 21.",
+   "fix": "woman\": that the evil inclination provokes him. Therefore"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 824,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Tosafot or other sources not on the page"
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-20b-c4",
+ "daf": "20b",
+ "pageReading": "1-20: end of the exchange from 20a (Abaye: the verse brought him back; school of R. Yishmael); redemption price lenient: Rav Nachman bar Yitzchak's two verses; Rav Yosef. 20-33: Rav Huna bar Chinana asks Rav Sheshet about half redemption of a slave; Rav Sheshet: all not half; Abaye's lenient and strict cases (100/50/200; 200/100/100). 33-43: house in walled city by halves; Rav Sheshet from R. Shimon's exposition. 44-51: objection from the baraita; not difficult, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "we say it to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לקולא אמרינן"
+   },
+   "problem": "The Hebrew says we say it to be lenient.",
+   "fix": "we say it to be lenient"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "the master did acquire them [the coins] as redemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לא קנאן האדון"
+   },
+   "problem": "Rashi says the master did NOT acquire the coins as redemption.",
+   "fix": "the master did not acquire them as redemption"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "his inheritance is not lost, for it returns to him in the Jubilee year,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דבעינן והשיגה ידו"
+   },
+   "problem": "The English of entries 54 and 62 is swapped.",
+   "fix": "where we need 'and he can afford it' (Leviticus 25). It implies"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "where we need \"and he can afford it\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "נחלתו נפקעת שהרי חוזרת לו ביובל"
+   },
+   "problem": "Entry 62 says his inheritance is not lost since it returns in the Jubilee; its English is that of entry 54.",
+   "fix": "his inheritance is not lost, for it returns to him in the Jubilee year,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Yosei son of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מדרבי יוסי ברבי חנינא"
+   },
+   "problem": "The sage is Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina (continued from 20a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר ליה התם הא אהדריה קרא"
+   },
+   "problem": "The answer 'there the verse brought him back' is Abaye's reply to the sage who questioned him on 20a, not Rabbi Chanina's.",
+   "fix": "Abaye (continued from 20a)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina's answer to that claim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר ליה התם הא אהדריה קרא"
+   },
+   "problem": "The answer to the claim is Abaye's.",
+   "fix": "Abaye's answer to that claim"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "Rashi says of the first that it is to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "חשוב כמשעת קנייה להקל"
+   },
+   "problem": "Rashi says the risen value is reckoned as at purchase to be lenient.",
+   "fix": "to be lenient"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואשבח וקם על מאתן"
+   },
+   "problem": "In Abaye's lenient case the value rose to two hundred, not three hundred.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "bought for three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "זבניה במאתן יהיב מאה"
+   },
+   "problem": "The purchase price in these cases is two hundred, so one hundred is half.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     30
+    ],
+    "quote": "וקם על מאתן"
+   },
+   "problem": "The figures in Abaye's cases are two hundred, not three hundred.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rav Sheshet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "נגאל כולו ולא חציו"
+   },
+   "problem": "The page states no halachic ruling; Rav Sheshet's answer is only his.",
+   "fix": "Leave empty, or name it as Rav Sheshet's answer."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches from \"if he redeems, redeem\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "דתניא אם גאל יגאל"
+   },
+   "problem": "The source is a baraita (tanya), not a Mishnah.",
+   "fix": "A baraita teaches"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "As Abaye shows, counting a half payment as redemption helps the slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי אם תימצי לומר"
+   },
+   "problem": "A sentence about Abaye and the slave (lines 26-33) is placed in the house topic.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "שיכול והלא דין הוא"
+   },
+   "problem": "This reasoning is the continuation of the baraita, not the Gemara's.",
+   "fix": "Baraita"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": []
+}

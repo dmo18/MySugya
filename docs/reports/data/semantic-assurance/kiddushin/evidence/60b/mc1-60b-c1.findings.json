@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-60b-c1",
+ "daf": "60b",
+ "pageReading": "L1-3: difference between Rav Huna (get at once, payment is a condition) and Rav Yehuda (get when paid): get torn or lost. L3-9: why both betrothal and divorce are needed. L9-19: two baraitot against Rav Yehuda. L19-22: Rav Yehuda: that is Rabbi, I follow the Rabbis. L22-27: Rav Huna in the name of Rabbi; Rabbi Zeira: in Babylonia, Rabbis disagree. L27-33: Rabbi Asi for Rabbi Yochanan: all agree, dispute only in \"from today and after death\", with a baraita. L33-37: for Rav Yehuda, why not dispute \"al menat\": strength of the lenient view. L38-44: Mishnah clauses on money: time limit, having (definite or doubtful), showing his own, money in iska. L44-47: Mishnah on land. L47-53: same questions for land, named place, sharecropper. L53-54: starts a Mishnah about consecrated property.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב הונא אמר רבי"
+   },
+   "problem": "The statement in the name of Rabbi Yehuda HaNasi is Rav Huna's, not Rav Yehuda's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ולרב יהודה דאמר בעל מנת נמי פליגי"
+   },
+   "problem": "The one who says that the Rabbis disagree also about \"on condition that\" is Rav Yehuda (as he answers in lines 19 to 22), not Rav Huna. The question and its answer are given to the wrong side.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which The Gemara states as Eretz Yisrael",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כשעליתי לארץ ישראל"
+   },
+   "problem": "The Gemara says only \"there\"; it is Rashi who explains that this is Eretz Yisrael.",
+   "fix": "which Rashi explains as Eretz Yisrael"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed position",
+   "quote": "one could say that he disagrees with Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אימא מודי ליה לרב יהודה"
+   },
+   "problem": "The Hebrew says he would concede to Rav Yehuda. With \"disagrees\" the step gives no reason why both cases are needed.",
+   "fix": "one could say that he agrees with Rav Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואנא דאמרי כרבנן"
+   },
+   "problem": "No ruling is given here. The topic's own resolution says the Gemara does not decide between Rav Yehuda and Rav Huna; \"Rabbi Yehuda\" is also not a party.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "In this Mishnah the betrothal depends on what he said: having a beit kor of land, having it in a certain place, or showing it to her.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "על מנת שיש לי בית כור עפר"
+   },
+   "problem": "The Mishnah about land is the next topic (lines 44 to 47). This topic is the Gemara about money.",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "תנא לא נתכונה אלא לראות"
+   },
+   "problem": "The statement is a baraita, introduced by \"it was taught\", as display.whats says and as the parallel step on land (topic 5, step 8) is labelled.",
+   "fix": "Baraita, cited by the Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred and seventy-three cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מאתים ושבעים ושלשה"
+   },
+   "problem": "Rashi gives two hundred and seventy-three cubits and five handbreadths.",
+   "fix": "two hundred and seventy-three cubits"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his, she is not betrothed. \"In a business arrangement\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ולא קפדה אשלשים יום אלא"
+   },
+   "problem": "This is the English of Rashi line 37.",
+   "fix": "and she is not particular about thirty days; rather,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and she is not particular about thirty days; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שלו אינה מקודשת"
+   },
+   "problem": "This is the English of Rashi line 24.",
+   "fix": "his, she is not betrothed. \"In a business arrangement\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "and she is not forbidden to another man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ואינה מותרת לאחר"
+   },
+   "problem": "The Hebrew says she is NOT permitted to another man.",
+   "fix": "and she is not permitted to another man"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "if we do know that he has it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אי לא ידעינן דיש לו"
+   },
+   "problem": "The Hebrew says if we do NOT know that he has it.",
+   "fix": "if we do not know that he has it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 764,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Tosefta references in the shown English"
+ ]
+}

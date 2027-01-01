@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "62a",
- "candidateFingerprint": "cdb81f7a44779ec12314198804a0afc2a5f84381165a4b314f97ec7f70b9ba74",
+ "candidateFingerprint": "6bb0b5b88393d542bc110b9bd995639672a4e3096bf3b988a03474798f2652b4",
  "layerFingerprints": {
-  "writeup": "5b648a7a997563f7671529618ae9ae4fcdbe5d06b0776b66113fc2a58e728775",
+  "writeup": "48361b6435cbc56c320a1f9a7ec258b2c65a7291574775c6b8479dc95e6fca19",
   "rashiEn": "46049611c627fea18926394eb812fcbf06862126ff92fced255b7d245e65355c",
   "rashiLink": "7d8e57c46c87a87af0b179459bff67014c83b13029f6da47126e21f00463f3e4",
   "segmentEn": "e9f719a4973b3830149b1340ead63d978e523c274abbde932a46df43aa398832",
@@ -78,16 +78,83 @@
     "handback": "1d4d86cc47640f79befdaa943ace3a931243aef5e191cef20d37523e920b4954"
    },
    "ledgerEntries": 344,
-   "ledgerClaims": 491,
+   "ledgerClaims": 491
+  },
+  {
+   "reviewId": "mc1-62a-c1",
+   "contextId": "a7c9df42486d4b23a",
+   "role": "confirmation",
+   "candidateFingerprint": "6bb0b5b88393d542bc110b9bd995639672a4e3096bf3b988a03474798f2652b4",
+   "reviewerModel": "opus",
+   "agentId": "a7c9df42486d4b23a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "55f949c917b35c9e563850c90228603d96623786d5267ca98661232968bcf5b0",
+    "handback": "ae5e2e2d558d223fd585a09f106d6d4168c75f145832c3df4fff1bd0ebda9cc6",
+    "key": "65a275905d511499552623819ee32f75d4781ead9da537c5258303d6643357aa"
+   }
+  },
+  {
+   "reviewId": "mc1-62a-c2",
+   "contextId": "ab6ea16868d55790c",
+   "role": "confirmation",
+   "candidateFingerprint": "6bb0b5b88393d542bc110b9bd995639672a4e3096bf3b988a03474798f2652b4",
+   "reviewerModel": "sonnet",
+   "agentId": "ab6ea16868d55790c",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "bdf70ea644ac96c39ecca24113f7800e63384b67383f825b0cc214e6643380ba",
+    "handback": "6f5861ea31e2c5a4c37fe04f29465edc3fdf4d543b31f83f44dee16fc9db6e07",
+    "key": "b8c5801728a7d77b30720c6008bc13aaee6f036563e73fd5111c73b82d8262b4"
+   }
+  },
+  {
+   "reviewId": "mc1-62a-l2",
+   "contextId": "a8f861f44957f7f74",
+   "role": "ledger",
+   "candidateFingerprint": "6bb0b5b88393d542bc110b9bd995639672a4e3096bf3b988a03474798f2652b4",
+   "reviewerModel": "sonnet",
+   "agentId": "a8f861f44957f7f74",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "d019fbf881fb68ff5fc79b28ea8aff90f2dc24ab6fe9a1aea29c35acfe82af22",
+    "handback": "52e24bc2b3c0d6e1e67702650d5ff0b96dde0c7e5faad4227a4bb3668c884312"
+   },
+   "ledgerEntries": 344,
+   "ledgerClaims": 363,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "400aeb6e0b1e9b1ed51b5c2d6afba11788468aa03c2df359c841eefba6e7a0a6",
- "independentRulingsSha256": "65de2b8751795818f907896d55ddf3e1d711e4be2ab8cbd22d0db3f0309c2d8b",
+ "adjudicationSha256": "692f1e0192a830a818b45b7f76207e4d60b49f184d6566bf025c2e26139167cc",
+ "independentRulingsSha256": "a72e644df4be528626c0de2352c8b1418d6d59f1fd14f3cf42fa1b248ad8c892",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-62a-d1 F18: segments[kiddushin-062a-l12].en: All the quoted words are in Numbers 19:12. Verse 11 (one who touches a corpse is impure seven days) is not quoted. The range is loose, not false.",
@@ -99,5 +166,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's explanations the steps were missing and the persons each statement is about."
+ ]
 }

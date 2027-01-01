@@ -1,0 +1,397 @@
+{
+ "reviewId": "mc1-18a-c4",
+ "daf": "18a",
+ "pageReading": "1: end of the answer about a convert's son born in holiness. 2-10: Rav Hiyya bar Avin (R. Yohanan) on a gentile inheriting; Esau, Lot; why not as Rava and vice versa. 10-21: baraita on Hebrew slave vs maidservant; Rav Sheshet: designated. 21-37: thief sold again? Rava one/two thefts, Abaye one/two people; baraita on values; Rava for R. Eliezer. 37-52: redeemed against whose will: Rava master, Abaye father; not sold again is R. Shimon; baraita; link to bevigdo vah, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and betroths her to another man, and her betrothal money is his,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "כאן בשתי גניבות"
+   },
+   "problem": "Entry 17 speaks of two thefts; its English is that of entry 56.",
+   "fix": "here it is two thefts - for one theft, one"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "here it is two thefts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "וכסף קידושיה שלו"
+   },
+   "problem": "Entry 56 says he betroths her to another and the betrothal money is his; its English is that of entry 17.",
+   "fix": "and betroths her to another man, and her betrothal money is his,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is sold at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "אלף אינו נמכר כלל"
+   },
+   "problem": "The Hebrew says he is NOT sold at all.",
+   "fix": "he is not sold at all"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he does sell her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "סימנין אינו מוכרה"
+   },
+   "problem": "The Hebrew says he does not sell her once she has signs.",
+   "fix": "he does not sell her"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiya bar Avin, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "משום כבודו דאברהם שאני"
+   },
+   "problem": "This answers why Rava does not use Rav Chiya bar Avin's source; it is the Gemara's answer for Rava.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "According to Abaye, a Hebrew maidservant is redeemed against her father's will",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "בעל כרחיה דאב"
+   },
+   "problem": "Two sentences about lines 37-52 are placed in the topic of lines 1-10.",
+   "fix": "Delete them."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three thefts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כאן בשתי גניבות"
+   },
+   "problem": "Rava distinguishes one theft from two thefts (and Abaye one person from two), not three.",
+   "fix": "two thefts / two people"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בשני בני אדם"
+   },
+   "problem": "Abaye speaks of two people.",
+   "fix": "two people"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for three thefts, both together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "אם עמד על שתיהן"
+   },
+   "problem": "Rashi speaks of two thefts.",
+   "fix": "for two thefts"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava and Abaye give three different answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "כאן בגניבה אחת"
+   },
+   "problem": "There are two resolutions (Rava's and Abaye's) of two teachings; also 'separates the three' is wrong.",
+   "fix": "two different answers"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Eliezer, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ת\"ר גניבו אלף"
+   },
+   "problem": "Rabbi Eliezer's opinion stands in the baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "Rabbi Eliezer, in the baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אלא אמר אביי לא קשיא"
+   },
+   "problem": "The page states no ruling; the topic's resolution says so.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon asks how that would work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     41
+    ],
+    "quote": "א\"ל אביי מאי"
+   },
+   "problem": "Abaye, not Rabbi Shimon, objects and reinterprets; and the not-sold-again view is Rabbi Shimon's, not Abaye's.",
+   "fix": "Abaye asks and explains; the view is Rabbi Shimon's."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     41
+    ],
+    "quote": "אלא אמר אביי"
+   },
+   "problem": "The objection to Rava and the new explanation are Abaye's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     48
+    ],
+    "quote": "ומני ר\"ש היא"
+   },
+   "problem": "The view that she is not sold again, and the dispute with the first tanna, are Rabbi Shimon's.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "א\"ל אביי"
+   },
+   "problem": "These give Abaye's objection and reading to Rabbi Shimon.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ר\"ש היא"
+   },
+   "problem": "Abaye and Rabbi Shimon are swapped: the father's-will reading is Abaye's and the not-sold-again view is Rabbi Shimon's.",
+   "fix": "Exchange the two names"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "That is Abaye's view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "רש\"א כשם שאין אדם"
+   },
+   "problem": "It is Rabbi Shimon's view.",
+   "fix": "That is Rabbi Shimon's view."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The words \"for his theft\" are read here in several ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בגניבתו ולא בכפילו"
+   },
+   "problem": "A sentence about the thief topic (lines 21-37) is placed in this topic.",
+   "fix": "Delete it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

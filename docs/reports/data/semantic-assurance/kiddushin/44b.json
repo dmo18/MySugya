@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "44b",
- "candidateFingerprint": "9950397331e650af4afe90c042ba4e348cc44252f9a7ce1a88d6f3cc807d6735",
+ "candidateFingerprint": "b823d49dd5f99658c4e32705d16f2b845cbb0fee2da969303d60cc276f804600",
  "layerFingerprints": {
-  "writeup": "40868c0d82020a5a177af49a65e8fdbd4aaa2760bcd70a87ea65c458788575d6",
+  "writeup": "7084cb21b8ca31c92769e00200f7b008eea3772ef5e158dbfe766b81908489f2",
   "rashiEn": "7db30cba3f577bb92e653b1bdcd95de50776df21f7d2db9b60019e95d6d972e1",
   "rashiLink": "9413b8fd33eb5bbbf285f62385afa8ee5607be5956949844c368bcc11f7c639e",
   "segmentEn": "e74469e1989ad5be5f51e47ec05f0c0bd52078f7eb97036d3e1984a45c449fae",
@@ -126,8 +126,7 @@
     "handback": "27fc3a1bb75d8f7fe3a2b34c486e31aea66964eb3cd587fbd30f3d3f31a70ec4"
    },
    "ledgerEntries": 223,
-   "ledgerClaims": 330,
-   "ledgerCheck": "PASS"
+   "ledgerClaims": 330
   },
   {
    "reviewId": "mc1-44b-c3",
@@ -176,10 +175,82 @@
     "handback": "5d664b4cc929abf0ceddaca8eb1ce6790343099dca504f33c5e9acefa7fe9c14",
     "key": "ab7451fa9de8d3a380cfd323a52f885af3701636a7ef33682a79270558a451f6"
    }
+  },
+  {
+   "reviewId": "mc1-44b-c5",
+   "contextId": "ad35f3e10a9ec152b",
+   "role": "confirmation",
+   "candidateFingerprint": "b823d49dd5f99658c4e32705d16f2b845cbb0fee2da969303d60cc276f804600",
+   "reviewerModel": "opus",
+   "agentId": "ad35f3e10a9ec152b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "72e7a956c85e5912407ce69123fb74ba2bc321beab05863d13eab9465ad0e1c1",
+    "handback": "351da1b4d347a35256a48ed5f549535952d304df347489f3dc42c5b34bf4f6e0",
+    "key": "9ceff75cee26d623b8e15508b2c04bbfff307f6376c5b76b7b50d1a855017da1"
+   }
+  },
+  {
+   "reviewId": "mc1-44b-c6",
+   "contextId": "a20794379499e6932",
+   "role": "confirmation",
+   "candidateFingerprint": "b823d49dd5f99658c4e32705d16f2b845cbb0fee2da969303d60cc276f804600",
+   "reviewerModel": "sonnet",
+   "agentId": "a20794379499e6932",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "beaf191d828db56dd0c476f9502ad0dc5120c0deaa647a72a31801cac503d994",
+    "handback": "a507d12ecc8c0cbf475a01ac9f21471993607c15171fd69d205e9d351777384c",
+    "key": "2d010fd300ba7fc10136087e8b179ba9df4e0b5d570d12c3504bdab1bfcaf38d"
+   }
+  },
+  {
+   "reviewId": "mc1-44b-l2",
+   "contextId": "af6297fff389e7a4a",
+   "role": "ledger",
+   "candidateFingerprint": "b823d49dd5f99658c4e32705d16f2b845cbb0fee2da969303d60cc276f804600",
+   "reviewerModel": "sonnet",
+   "agentId": "af6297fff389e7a4a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "bbcd10e8381a60e4428de87d24757a8ae214f8a3fe0267a7e8f69eb889a02fe5",
+    "handback": "2207963ab7ea333c5f399f5c8758fa04c7251db88b9b3ded86b9cf62fc27daf2"
+   },
+   "ledgerEntries": 223,
+   "ledgerClaims": 285,
+   "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "8d0203add6222015ff9b8c1315f89b8db5c86b203e5287c2b268d03b2bf759c0",
- "independentRulingsSha256": "886886e080eb47251a8012b8f89588220cab59120485c8fdea4fd6b73c1c732f",
+ "adjudicationSha256": "111c931793e74abf6dbdc9100210f45fd6a84139fda92e651b2effbc720216a5",
+ "independentRulingsSha256": "9b38d3776ddccec8af7cc0489c2a7f7c055eef66d646b6db8778810a08154487",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -187,11 +258,13 @@
  },
  "ownerFlaggedFindings": [
   "mc1-44b-c2 F14",
-  "mc1-44b-c4 F12"
+  "mc1-44b-c4 F12",
+  "mc1-44b-c6 F12"
  ],
  "ownerLayerFlags": [
   "mc1-44b-c2 F14 segments[kiddushin-044b-l37].en says that in the first version Ulla spoke only of a match that was not arranged; Rashi does not say so. Two blind outside checkers (opus, sonnet, 2026-12-22) both kept it: Tosafot, Tosafot HaRosh and Penei Yehoshua hold that reading. Not corrected. See docs/reports/english-correction-kiddushin-44a.md.",
-  "mc1-44b-c4 F12 raises the same point on segments[kiddushin-044b-l37].en again (see the flag of mc1-44b-c2 F14). Not corrected."
+  "mc1-44b-c4 F12 raises the same point on segments[kiddushin-044b-l37].en again (see the flag of mc1-44b-c2 F14). Not corrected.",
+  "mc1-44b-c6 F12 (S3), segments[kiddushin-044b-l37].en: Hebrew: מאן דמתני הא לא מתני הא. The added gloss limits Ulla to a match that was not arranged; Rashi says that whoever teaches that Ulla disputes Shmuel does not teach that limit. Two blind outside checkers kept this English on 2026-12-22, because Tosafot, Tosafot HaRosh and Penei Yehoshua read it that way, so the lead leaves it at the reviewer's S3. The independent adjudicator rates it S1 against Rashi: flagged in the owner layer. Our own text follows Rashi."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -203,6 +276,7 @@
  "notes": [
   "Rashi helper English changes of 43a and 44b landed first in their own pull request.",
   "A separate sweep of all Rashi helper English on 42a to 44b by two blind readers led to one change on this page (line 69), made before the final version was reviewed.",
-  "2026-12-22: the printed text of the whole tractate went in, so this page's packet now shows lines of 45a. The page itself did not change. Two new final reviews (mc1-44b-c3, mc1-44b-c4) read the packet with those lines; the earlier reviews of the same text stay in the record. The claim ledger of the same text stands."
+  "2026-12-22: the printed text of the whole tractate went in, so this page's packet now shows lines of 45a. The page itself did not change. Two new final reviews (mc1-44b-c3, mc1-44b-c4) read the packet with those lines; the earlier reviews of the same text stay in the record. The claim ledger of the same text stands.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added from this page's own Rashi: what the \"such a thing\" of Rav's oath is, why a bill of divorce harms the sister, Ulla's reason, which statement goes with which, who the fifteen women are, and why the mishna speaks of a girl who is an orphan in her father's lifetime."
  ]
 }

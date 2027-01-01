@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "73b",
- "candidateFingerprint": "32d6da999f1776b4c7fa3f0b3bbe45fcfb9d9780a2da333b2c4b75b654009a88",
+ "candidateFingerprint": "da03bf58589f3a9e81520e014ab493c3a5cfb0b0caec104bf929dcc742800a14",
  "layerFingerprints": {
-  "writeup": "232fdeeafe31a9b15f607f91086df64356a4c31bb3f8249f6d5b479743e117ae",
+  "writeup": "ccefa07bd4b2ffdb02edfdf5f069d877fce2d21517d2c32da573de06e7fdd874",
   "rashiEn": "607bd0a93d19be38d5046cbe49cfbb2f85ff7b56f200fb39ded205b3b7ad6fe0",
   "rashiLink": "65b3fc03bc1efa316dc1e8c0b7c90b0478281efb70e421893e9114ac304587de",
   "segmentEn": "5de7c4952c60fec8b852d2ce2c112524ee52a8a4e2d7edacf84a247b213f4843",
@@ -100,16 +100,83 @@
     "handback": "722b4c16ccf3d637bd2aa8f4d35d700a8cbc7e7cfe93bd9c0dc0df26f7b513f3"
    },
    "ledgerEntries": 361,
-   "ledgerClaims": 576,
+   "ledgerClaims": 576
+  },
+  {
+   "reviewId": "mc1-73b-c3",
+   "contextId": "a7c9df42486d4b23a",
+   "role": "confirmation",
+   "candidateFingerprint": "da03bf58589f3a9e81520e014ab493c3a5cfb0b0caec104bf929dcc742800a14",
+   "reviewerModel": "opus",
+   "agentId": "a7c9df42486d4b23a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "dc303b3819e0800dfb1d1d3cc0acd8b0ccbea613f9a9879f5ae55fd036ddbe88",
+    "handback": "ae5e2e2d558d223fd585a09f106d6d4168c75f145832c3df4fff1bd0ebda9cc6",
+    "key": "1783b409ac4203fbbaaf6ab4c244da38c9c162e245282eb9378fbae0642bc79c"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-c4",
+   "contextId": "ab6ea16868d55790c",
+   "role": "confirmation",
+   "candidateFingerprint": "da03bf58589f3a9e81520e014ab493c3a5cfb0b0caec104bf929dcc742800a14",
+   "reviewerModel": "sonnet",
+   "agentId": "ab6ea16868d55790c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c3d04e04698deff8044954a892a0cfc2f3498d6892e5f2de3e31794084fa14a0",
+    "handback": "6f5861ea31e2c5a4c37fe04f29465edc3fdf4d543b31f83f44dee16fc9db6e07",
+    "key": "db23cc2260467ea92a703b2bd1c831acdbea92847c7697c37b981131e078a258"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-l2",
+   "contextId": "a8f861f44957f7f74",
+   "role": "ledger",
+   "candidateFingerprint": "da03bf58589f3a9e81520e014ab493c3a5cfb0b0caec104bf929dcc742800a14",
+   "reviewerModel": "sonnet",
+   "agentId": "a8f861f44957f7f74",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "54edc47165aa017b0aec6a10b09e528bf49d96246a6533344fd3f9b45a5ca396",
+    "handback": "52e24bc2b3c0d6e1e67702650d5ff0b96dde0c7e5faad4227a4bb3668c884312"
+   },
+   "ledgerEntries": 361,
+   "ledgerClaims": 398,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0c2df0ee5e55ffc96aa07686ef25ce0202c7f32380ef39aa905b12fd09ce780f",
- "independentRulingsSha256": "66f9079ab7b98569debf11dc08243fcfe7a3084f697beb79a5872fd9afe9d198",
+ "adjudicationSha256": "a019a5fdad7ea35fc34c1eb66f77a816686bbb9a662b9d2c165285716c8457f7",
+ "independentRulingsSha256": "1e75038bba8523612af510b22a61ebc17c4820df8acfcb8d01d6075ec37b3a11",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-73b-c1 F16 (S3), segments[kiddushin-073b-l33].en: The added words make shiur veset the time needed for menstruation to begin. Rashi (lines 60-64) explains it as right after the blood was found, the time in which a cloth standing by the doorpost is used to wipe. The 'i.e., immediately' that follows agrees with Rashi, so the practical sense is kept."
@@ -123,6 +190,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's explanations the steps were missing and the persons each statement is about."
  ]
 }

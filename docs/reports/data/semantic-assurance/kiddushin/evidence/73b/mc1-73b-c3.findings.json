@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-73b-c3",
+ "daf": "73b",
+ "pageReading": "L1-4: signs of care (circumcised, limbs set, oil, eye paint, beads, note, amulet): no asufi status. L4-5 palm tree: depends on a wild animal. L6-7 zardeta near town: asufi. L7-9 synagogue near town with many people: not. L10-14 Ameimar: date pit yes, swift river no, pishrei yes, sides of the public domain no, public domain yes. L14-18 Rava on famine years: to which case? Neither the public domain nor its sides. L18-25: it refers to Rav's ruling that parents are believed while the child is in the market, not once gathered; in famine years even then. L25-37 Rav Chisda: three believed at once: foundling, midwife (baraita, two views differing where she turned her face), woman who clears her friends (Mishnah, shiur veset). L37-46 midwife on lineage unless challenged: two challengers, or one where there is no presumption of fitness. L47-49 seller believed while the purchase is in his hand. L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "P8 / P15 wrong name of the continued speaker",
+   "quote": "Rav Huna bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אין בו משום אסופי"
+   },
+   "problem": "The statement this line completes is introduced at the foot of 73a (context) by אמר רבא בר רב הונא, Rava bar Rav Huna. The write-up reverses the name into another person.",
+   "fix": "Rava bar Rav Huna (continued from 73a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "A seller is believed about which person he sold to when the purchase is in his hand, and not when it is out of his hand.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "נאמן בעל מקח לומר"
+   },
+   "problem": "The seller belongs to topic 5 (lines 47 to 50), not to the signs of a foundling in lines 1 to 14.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The Gemara accepts both places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "אילימא ארשות הרבים איידי דשני רעבון קטלא ליה ואלא אצידי רשות הרבים"
+   },
+   "problem": "The Gemara rejects both the public domain and its sides as the case Rava meant.",
+   "fix": "The Gemara rejects both places"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three opinions about the midwife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "רבי אליעזר אומר הוחזקה על עומדה נאמנת"
+   },
+   "problem": "There are two opinions, the first one and Rabbi Eliezer; the sentence itself goes on with \"both\".",
+   "fix": "The two opinions about the midwife"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מאי בינייהו איכא בינייהו דאהדר אפה"
+   },
+   "problem": "Only two opinions are compared: the first one and Rabbi Eliezer.",
+   "fix": "between the two opinions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When are three of them pure?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "היא טמאה וכולן טהורות"
+   },
+   "problem": "The one who checked is impure; only the other two are pure.",
+   "fix": "When are two of them pure?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A midwife beside three newborn babies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "זה יצא ראשון וזה יצא שני"
+   },
+   "problem": "The baraita speaks of two babies, a first and a second.",
+   "fix": "A midwife beside two newborn babies",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Eliezer's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "מאי בינייהו איכא בינייהו דאהדר אפה"
+   },
+   "problem": "The page does not rule between the two views, and the topic's own resolution says the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the wives of a priest, a Levite, a netin and a mamzer gave birth in one house.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "נשים שילדו בבית אחת אשת כהן ולוי נתין וממזר"
+   },
+   "problem": "Only Rashi says this; the display text credits Rashi correctly.",
+   "fix": "Rashi explains that the wives of a priest, ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "וכי אמר רבי יוחנן אין ערער פחות משנים הני מילי"
+   },
+   "problem": "The Gemara is speaking, limiting an amora's rule; a baraita does not do that.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Catchword: 'And let us see' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "להשליכו אלא מחמת רעבון הושלך"
+   },
+   "problem": "Line 4 is a full line of comment; the English belongs to the catchword, entry 71.",
+   "fix": "to throw him out; rather, he was thrown out because of hunger. Another version: \"meshaltei hadamei\" - his limbs are large,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to throw him out; rather, he was thrown out because of hunger.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71
+    ],
+    "quote": "וניחזי"
+   },
+   "problem": "Entry 71 is only the catchword; the English belongs to entry 4.",
+   "fix": "Catchword: 'And let us see' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "and she did care about him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "השליכתהו ולא חסה עליו"
+   },
+   "problem": "The Hebrew says she did NOT care about him; that is what makes him an asufi.",
+   "fix": "that she threw him out, and she did not care about him, he has"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "where ships do usually",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "שאין דרך ספינות לעבור שם"
+   },
+   "problem": "Ships do NOT usually pass there.",
+   "fix": "the melting of snows, where ships do not usually"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 651,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "References to other tractates checked only against the numbers Rashi prints."
+ ]
+}

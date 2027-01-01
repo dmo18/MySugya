@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "68b",
- "candidateFingerprint": "7e57f80209d2aeb2f9c8c322da883325d4645055acc7a691e119cd6c2e2be5a0",
+ "candidateFingerprint": "d7e9bfdae7944656a3c3525f7bb46a975b5ef6f9c00c679a5d73b322899ec595",
  "layerFingerprints": {
-  "writeup": "42b29d119aec980b0196484d007911e34ecfa7d89c346ec7582685a5c3008609",
+  "writeup": "0ee218e080b471a6137c82e737f0101e10f9e6be779fc548fbead8d83f858461",
   "rashiEn": "a201b86a3fc6a3c05dc5152e7e1a080e5dd94e7edced5899046d4cd0c01f364f",
   "rashiLink": "b0e29460b736e18aae513f5a6835b90291b45f7927e1aca1d1c8ad59581e5196",
   "segmentEn": "2f6be519fa11d4c19706752192a9110cad3f577e108c568d011b233f82776864",
@@ -100,12 +100,79 @@
     "handback": "e7b06a36eb73b25ea54f0177c9d3064d6283432cc12e714eb7787cc561788433"
    },
    "ledgerEntries": 263,
-   "ledgerClaims": 379,
+   "ledgerClaims": 379
+  },
+  {
+   "reviewId": "mc1-68b-c3",
+   "contextId": "a7c9df42486d4b23a",
+   "role": "confirmation",
+   "candidateFingerprint": "d7e9bfdae7944656a3c3525f7bb46a975b5ef6f9c00c679a5d73b322899ec595",
+   "reviewerModel": "opus",
+   "agentId": "a7c9df42486d4b23a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b35e8e9c4c9e7648e19facea44a3329b18e0ad1b8e89bff1a2d919326386bb18",
+    "handback": "ae5e2e2d558d223fd585a09f106d6d4168c75f145832c3df4fff1bd0ebda9cc6",
+    "key": "10df4df3f0489f4fa4482997ec9ad4dd036516f02c8cadc775e5050837415132"
+   }
+  },
+  {
+   "reviewId": "mc1-68b-c4",
+   "contextId": "ab6ea16868d55790c",
+   "role": "confirmation",
+   "candidateFingerprint": "d7e9bfdae7944656a3c3525f7bb46a975b5ef6f9c00c679a5d73b322899ec595",
+   "reviewerModel": "sonnet",
+   "agentId": "ab6ea16868d55790c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ad5df0ffa504282998fe44c4544ca4645f9de7a61956bd0bea270bf417d5e3bc",
+    "handback": "6f5861ea31e2c5a4c37fe04f29465edc3fdf4d543b31f83f44dee16fc9db6e07",
+    "key": "6f90126bf9d65727b7ad1e28aa420b78ccba9edb9379d536ee2b82dac79e4936"
+   }
+  },
+  {
+   "reviewId": "mc1-68b-l2",
+   "contextId": "a8f861f44957f7f74",
+   "role": "ledger",
+   "candidateFingerprint": "d7e9bfdae7944656a3c3525f7bb46a975b5ef6f9c00c679a5d73b322899ec595",
+   "reviewerModel": "sonnet",
+   "agentId": "a8f861f44957f7f74",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e0125d10109d55c52c49fd9e3e8450d29cf7411042386fe258de2ca5563767b9",
+    "handback": "9bc7d9157029442e95a87ad60e855f80ac3ca0ddaf6f1bfdc3c93c156658ac5b"
+   },
+   "ledgerEntries": 263,
+   "ledgerClaims": 317,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "da9c7813ecbe1298858b0d6f6ebbe84462169c0e5777c80ba6fd89e11e0bbaea",
- "independentRulingsSha256": "9e24509354b920488b8ab49ef8d0303d105860e45c9a4cf4b059ed507db4f205",
+ "adjudicationSha256": "a96e04915800e75cd4defcd28d0b5723c295bb17669bc82f68ff9e4f35223d51",
+ "independentRulingsSha256": "d1b703ccf79542f9934df4cfb36638da73596aa563da7e8c7f83dd641c74a77b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -121,6 +188,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: which verse and reason were written about the seven nations, what the words of the captive woman's verse speak of, and who each question is about."
  ]
 }

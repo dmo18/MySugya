@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "36a",
- "candidateFingerprint": "5fd4781352fd569bf328d5a0e74ee2b268425c7a820f0d51ffeeb959054a5998",
+ "candidateFingerprint": "46be379acd9ec4a483ce28e223eafaa1ff7dcbc829379b516d7cef34fada11a5",
  "layerFingerprints": {
-  "writeup": "a8d3ea7be065e1f849a7b851da65c726d16e6dcd49d7506d3aa0b6507274319e",
+  "writeup": "3e3863d18e81eda3b7d55306d8780f92d12151f771d595cd4ba7dc144e6a905a",
   "rashiEn": "cc1ff1d34b572fdd5ebf427b389954dfb7e13fd335785252866bb698629daee6",
   "rashiLink": "50e97f18ad86adc45eeca1232dfb4b00c299553501ed50b9a4ac7cf90f3050aa",
   "segmentEn": "883126b4cf298802adfa0bc163e990421dd8abf885b45203dd651c4dbe8e4928",
@@ -122,16 +122,83 @@
     "handback": "67d5f2ca07c5e00d2f6f8a5444e3ad3c38eeb35f5f617b3c4bd658de012644c9"
    },
    "ledgerEntries": 277,
-   "ledgerClaims": 436,
+   "ledgerClaims": 436
+  },
+  {
+   "reviewId": "mc1-36a-c3",
+   "contextId": "a7c9df42486d4b23a",
+   "role": "confirmation",
+   "candidateFingerprint": "46be379acd9ec4a483ce28e223eafaa1ff7dcbc829379b516d7cef34fada11a5",
+   "reviewerModel": "opus",
+   "agentId": "a7c9df42486d4b23a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "37f67b8f525723de87e597c44532c06426b4d0906684b653db3da7d3be60e037",
+    "handback": "ae5e2e2d558d223fd585a09f106d6d4168c75f145832c3df4fff1bd0ebda9cc6",
+    "key": "827f68c62c172960afe89a175ab52cfd700b238cc01edb6caa1deba809ee38ac"
+   }
+  },
+  {
+   "reviewId": "mc1-36a-c4",
+   "contextId": "ab6ea16868d55790c",
+   "role": "confirmation",
+   "candidateFingerprint": "46be379acd9ec4a483ce28e223eafaa1ff7dcbc829379b516d7cef34fada11a5",
+   "reviewerModel": "sonnet",
+   "agentId": "ab6ea16868d55790c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "288f12a8715d572eec591ba0af9ff2feaaddd169d4c2a7ae8c7245d74bd798d4",
+    "handback": "6f5861ea31e2c5a4c37fe04f29465edc3fdf4d543b31f83f44dee16fc9db6e07",
+    "key": "9848a857167b6a2f45ba3d04fa8a386473130c07599cc00a247d7410a832415b"
+   }
+  },
+  {
+   "reviewId": "mc1-36a-l2",
+   "contextId": "a8f861f44957f7f74",
+   "role": "ledger",
+   "candidateFingerprint": "46be379acd9ec4a483ce28e223eafaa1ff7dcbc829379b516d7cef34fada11a5",
+   "reviewerModel": "sonnet",
+   "agentId": "a8f861f44957f7f74",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "fbed7f79568031a175af8e5d9790d7ed31b4db222528dc6a8d3fd2261f8d9870",
+    "handback": "9bc7d9157029442e95a87ad60e855f80ac3ca0ddaf6f1bfdc3c93c156658ac5b"
+   },
+   "ledgerEntries": 277,
+   "ledgerClaims": 299,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7cdf43595b1910214d670228ba5a205fdcde5f9be63b706c7d0b9aee88468269",
- "independentRulingsSha256": "3ad820317204507e18f7e37eda81e7a1fccb1cfe9496638349dd3b0d3a8e5923",
+ "adjudicationSha256": "7691692cb0b868f6db527dfb6fbd0a67eacb937ad4f3872a608cfaddbb0c1fb9",
+ "independentRulingsSha256": "ab7f97dc9679c83b446619896e0dbff2ec13beee243c99a149eaf06a4bda26b5",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -144,6 +211,7 @@
   "New page: written from the Hebrew, then read in full a second time before the first blind reviews.",
   "The first round of two blind reviews was used to repair the page; every later version was reviewed by fresh readers.",
   "Every line of the Rashi English was swept by two readers on two models before the final version, and every Rashi comment with a negative was read whole by two more.",
-  "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it."
+  "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the verses on laying hands, waving and the priestly acts teach, and corrected where pinching is learned from."
  ]
 }

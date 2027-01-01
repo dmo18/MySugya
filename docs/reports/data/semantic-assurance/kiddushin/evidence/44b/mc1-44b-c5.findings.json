@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-44b-c5",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: Rava asks Rav Nachman (named at the foot of 44a) whether a na'arah can appoint an agent to receive her get: like her father's hand or his courtyard. 6-12: the Gemara objects that Rava's ruling on a sleeping or awake slave excludes the courtyard. 12-15: she is like his hand; is she as strong? Rav Nachman: she does not appoint. 15-18: objection from the mishna about a minor; answer: no father. 18-25: the last clause has a father; the mishna is filled in. 26-29: Shmuel, a minor betrothed without her father's knowledge needs get and refusal; Karna is puzzled. 29-32: names switched, sent to Rav, who requires both. 32-36: Rav Acha's reason. 36-37: Rav Nachman, only where they arranged the match. 37-39: Ulla, not even refusal; two versions. 39-42: Rav Kahana objects from the co-wives mishna and answers with an orphan in her father's lifetime. 42-44: Rav Hamnuna objects from selling to relatives; the amud ends before the point.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla limits this to a case where they arranged the match. Rav Nachman says that she does not need even refusal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר ר\"נ והוא ששדכו עולא אמר אפילו מיאון אינה צריכה"
+   },
+   "problem": "The two speakers are swapped through the whole topic. Rav Nachman limits the ruling to an arranged match; Ulla says that not even refusal is needed. The summary, the source note and the third topic have it right, so the screen also contradicts itself.",
+   "fix": "Swap the names back in every listed field: Rav Nachman limits it to a case where they arranged the match; Ulla says that she does not need even refusal, and there are two versions of his statement."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "When it is not known which of two situations is true, a ruling may require what each of them would need.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "א\"ל אין עושה שליח"
+   },
+   "problem": "This principle belongs to the next topic (a minor who needs both a bill of divorce and refusal). Nothing on lines 1 to 25 requires two things because of a doubt; the answer here is simply that she does not appoint an agent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "כיד אביה דמיא או כחצר אביה דמיא"
+   },
+   "problem": "The question has two sides, hand or courtyard, not three.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman (continued from 44a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ומי מספקא ליה לרבא הא והאמר רבא"
+   },
+   "problem": "The Gemara asks about Rava in the third person whether he can be in doubt. Rav Nachman speaks only at line 14, where he answers Rava.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "who obligated their co-wives from levirate marriage and from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "שפוטרות צרותיהן וצרות צרותיהן מן החליצה ומן היבום"
+   },
+   "problem": "Rashi says that these women exempt their co-wives; the text says obligated.",
+   "fix": "who exempt their co-wives from levirate marriage and from chalitzah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Kahana's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הוא מותיב לה והוא מפרק לה"
+   },
+   "problem": "No line states a ruling here. Rav Kahana raises an objection and answers it, and the topic ends in an unfinished objection.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the first view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "לקרובים שאין להם קידושין בה דבעינן ראויה לייעוד"
+   },
+   "problem": "The reason (relatives have no betrothal with her, and she must be fit for designation) is Rashi's; the Gemara on this amud gives no reason.",
+   "fix": "Rashi explains the first view"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "where her father married her to another man and she was widowed or divorced while a minor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לרבנן דאמרי מקבלת את גיטה מהו שתעשה אחר שליח לקבל"
+   },
+   "problem": "The English belongs to Rashi line 66 (an orphan in her father's lifetime), not to this line.",
+   "fix": "\"A na'arah\" - according to the Rabbis, who say that she receives her bill of divorce, can she appoint another person as an agent to receive"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "can she appoint another person as an agent to receive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "כגון שהשיאה אביה לאחר ונתארמלה או נתגרשה בקטנותה"
+   },
+   "problem": "The English belongs to Rashi line 1, not to this line.",
+   "fix": "of the father\" - for example, where her father married her to another man and she was widowed or divorced while a minor, for she is like an orphan in her father's lifetime, since once he married her off her father has no authority over her;"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "\"He may take it back\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא יחזור דשליח לקבלה הויא הוא"
+   },
+   "problem": "The Hebrew says he may not take it back, because the agent is for receiving and she is divorced once it reaches him.",
+   "fix": "\"He may not take it back\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "is liable, and exempts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שהיא עליו בכרת פטורה ופוטרת"
+   },
+   "problem": "The forbidden woman is exempt and exempts her co-wife; the English says she is liable.",
+   "fix": "is exempt, and exempts"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 227,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Outside sources cited by the page (Gittin 65a, Yevamot, Moed Katan 16b) were not opened."
+ ]
+}
