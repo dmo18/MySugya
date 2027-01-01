@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "47a",
- "candidateFingerprint": "215f6d2db4a84f4242a2cb0574cd5f0acadf3e30c12b9a50d0fc59084fe9cf06",
+ "candidateFingerprint": "d8a9d642cbd04f4a88dca40c17b1edc6f4d3dc43f92b424804ba736dd318171d",
  "layerFingerprints": {
-  "writeup": "fde6e4981403ec327a353b035052ca516271c5adcfbec18076e36aa63929ffce",
+  "writeup": "fc24885b12ac1b0750dae1cb07f2ccbdf5e49e3aa898aec3f95ae9c25e5e4bd4",
   "rashiEn": "c4aa65146802af9aea8110ea131cd13e3bd1f1f46d164cf4b7c77a3f06bc1900",
   "rashiLink": "4becfb691cbde015e2b38d502264dc642914372cc45b909361b07bafe3e52dfb",
   "segmentEn": "90bb5692b60924c76162ca11600297221d97916a663fde8f7f89473e4eedd107",
@@ -189,12 +189,79 @@
     "handback": "2e465338f5b752050d810626c4006695c25d44dd9653987ae16c15789a626a73"
    },
    "ledgerEntries": 257,
-   "ledgerClaims": 391,
+   "ledgerClaims": 391
+  },
+  {
+   "reviewId": "mc1-47a-c5",
+   "contextId": "a9a892ce99f9143fe",
+   "role": "confirmation",
+   "candidateFingerprint": "d8a9d642cbd04f4a88dca40c17b1edc6f4d3dc43f92b424804ba736dd318171d",
+   "reviewerModel": "opus",
+   "agentId": "a9a892ce99f9143fe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d713867d7ea5dcbb8e33dbb3250f77495fed1fd3866171efedf6249d16c0cfe5",
+    "handback": "e6861c57456c2338aa38b880d48d96c972fbb2dabf7b94320f5af59e14862cf0",
+    "key": "833a83ab297bbca5adf21d6f61299cac679deaf2cf226accfe776f67f1a2a459"
+   }
+  },
+  {
+   "reviewId": "mc1-47a-c6",
+   "contextId": "a300471da994a72b8",
+   "role": "confirmation",
+   "candidateFingerprint": "d8a9d642cbd04f4a88dca40c17b1edc6f4d3dc43f92b424804ba736dd318171d",
+   "reviewerModel": "sonnet",
+   "agentId": "a300471da994a72b8",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b93db9678382a454b287c0b472220cb469eb438d03e2ce1f2eb238eb8979875f",
+    "handback": "32c9d38761d3be05d46952cfc7d07674cebf063a5c0046975811a9c07ed5b24a",
+    "key": "6da49199e74c02488fc3a0b470d568dd06732d95d66e20d4350db35ccd75a752"
+   }
+  },
+  {
+   "reviewId": "mc1-47a-l3",
+   "contextId": "a3338854485c44bc0",
+   "role": "ledger",
+   "candidateFingerprint": "d8a9d642cbd04f4a88dca40c17b1edc6f4d3dc43f92b424804ba736dd318171d",
+   "reviewerModel": "sonnet",
+   "agentId": "a3338854485c44bc0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "3220063f5c67405fd864f3c3ac5f247641a7cd07ab3ae3ca6651527d88423459",
+    "handback": "2188db9fc99ca18486899496369f4625a720ea1d0d3d3aa1331d6065efde809d"
+   },
+   "ledgerEntries": 257,
+   "ledgerClaims": 311,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "414509b26dafe323ca45ca450aaec189ec376e5408969b0ab2bd7215dc8298db",
- "independentRulingsSha256": "53a531068e4db87cdb4bccd727364d0be33c76e5f3d57666c32b8a9bb8655510",
+ "adjudicationSha256": "382c8cbc965d0a27469b73d2036a69b7b5e5305334508fd7e9ea7c0a59466c46",
+ "independentRulingsSha256": "f7264691e26c89c3774db40bff81a1f086971d1a05b66097cdcb48d7168ab94a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -208,6 +275,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "2026-12-30, accuracy run on Kiddushin 42a to 50b: Gemara English on this page was corrected after two blind outside checks (docs/reports/accuracy-run-kiddushin-42a-50b-2026-12-30.md). The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected English."
+  "2026-12-30, accuracy run on Kiddushin 42a to 50b: Gemara English on this page was corrected after two blind outside checks (docs/reports/accuracy-run-kiddushin-42a-50b-2026-12-30.md). The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected English.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added that the limit is Rava's, which clause each view places the case of eating in, and what the missing dinar has to do with a loan."
  ]
 }
