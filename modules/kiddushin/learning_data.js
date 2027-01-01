@@ -159689,7 +159689,7 @@ const DAF_CONTENT = {
             type: "derivation_principle",
             text: "When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah."
           },
-          ahaMoment: "The two views disagree about how verses teach and still reach the same rule, each with its own source.",
+          ahaMoment: "The two views disagree about how verses teach and still reach the same rule, one from verses and the other from reasoning.",
           learningBlocker: "The questions \"and the other?\" at the end switch sides. First the Gemara asks about the view that two verses do teach, and then about the view that they do not.",
           memoryAnchor: "\"That man\": he, and not his agent."
         },
@@ -159722,7 +159722,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Learn from misuse",
             speaker: "Gemara (continued from 42b)",
-            text: "Let us derive from it. Rashi explains: from misuse.",
+            text: "Let us derive from it. Rashi explains: from misuse of consecrated property. The question is why we do not learn from there that there is an agent for other transgressions too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159752,7 +159752,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "\"And slaughters it or sells it\"",
             speaker: "Gemara",
-            text: "What is the source for slaughter and sale? \"And slaughters it or sells it\": just as a sale is through another person, so slaughter can be through another person. Rashi explains that in a sale the thief sells and the buyer buys.",
+            text: "What is the source for slaughter and sale? \"And slaughters it or sells it\": just as a sale is through another person, so slaughter can be through another person. Rashi explains that in a sale the thief sells and the buyer buys. He adds that even if an agent slaughtered the animal, the thief is liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159788,7 +159788,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "\"In place of\"",
             speaker: "The school of Chizkiyah",
-            text: "\"In place of\" comes to include the agent.",
+            text: "\"In place of\" comes to include the agent. Rashi explains that the verse says \"in place of the ox\" and \"in place of the sheep\", and one of the two is extra. It teaches that if the thief appointed an agent to slaughter in his place, the thief is liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159803,7 +159803,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "What if two verses do teach?",
             speaker: "Gemara",
-            text: "This works for the one who says that two verses that come as one do not teach. What is there to say for the one who says that they do teach?",
+            text: "This works for the one who says that two verses that come as one do not teach. What is there to say for the one who says that they do teach? Rashi explains the question: on that view, let us learn from there that there is an agent for a matter of transgression.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159854,7 +159854,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Learn from the other verses instead",
             speaker: "Gemara",
-            text: "Instead of learning from offerings slaughtered outside, let us learn from those others.",
+            text: "Instead of learning from offerings slaughtered outside, let us learn from those others, misuse and the slaughter or sale of a stolen animal, where there is an agent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159890,7 +159890,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What does the other view learn from \"that\"?",
             speaker: "Gemara",
-            text: "The one who says that two verses that come as one do not teach: what does he learn from the two mentions of \"that\"? One excludes two people who hold a knife and slaughter together. The other teaches: he, and not one who was forced; he, and not one who acted in error; he, and not one who was mistaken.",
+            text: "The one who says that two verses that come as one do not teach: what does he learn from the two mentions of \"that\"? Rashi explains why this is asked: this view does not learn from misuse and slaughter, and by reasoning there is no agent for a transgression, since one can say that he should have listened to the words of the Master (God). The Gemara answers: One excludes two people who hold a knife and slaughter together. Rashi explains that they are exempt from the sin-offering for offerings slaughtered outside. The other teaches: he, and not one who was forced; he, and not one who acted in error; he, and not one who was mistaken.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159917,7 +159917,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "\"He\" and \"that\"",
             speaker: "Gemara",
-            text: "And the other view? It learns these from the difference between \"he\" and \"that\". And the other? He does not learn anything from that difference.",
+            text: "And the view that two such verses do teach, from where does it learn these exclusions? From the difference between \"he\" and \"that\". And the view that they do not teach? It does not learn anything from that difference.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160102,7 +160102,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "He learns from two verses",
             speaker: "Gemara",
-            text: "What is Shammai the Elder's reason? He holds that two verses that come as one do teach, and he does not learn from the difference between \"he\" and \"that\".",
+            text: "What is Shammai the Elder's reason? He holds that two verses that come as one do teach, and he does not learn from the difference between \"he\" and \"that\". Rashi explains that Shammai learns from misuse of consecrated property and from the slaughter of a stolen animal that there is an agent for a transgression. He uses the two mentions of \"that\", in the passage on offerings slaughtered outside, for two other exclusions: two people who hold the knife together, and one who was forced. So neither mention is left to teach \"he and not his agent\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160123,7 +160123,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Liable in the law of Heaven",
             speaker: "Gemara",
-            text: "If you wish, say that he does learn from it, and \"liable\" means liable in the law of Heaven.",
+            text: "If you wish, say that Shammai does learn from the difference between \"he\" and \"that\", and \"liable\" means liable in the law of Heaven.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160174,7 +160174,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "The other reading of the verse",
             speaker: "Gemara, for the other opinion",
-            text: "It is for you like the sword of the children of Ammon: just as you are not punished for the sword of the children of Ammon, so you are not punished for Uriah the Hittite. Why? He was a rebel against the kingship, for he said to him, \"and my lord Yoav, and the servants of my lord, are camped on the open field\". Rashi explains that the rebellion was calling Yoav \"lord\" before the king.",
+            text: "The first opinion reads the verse this way: It is for you like the sword of the children of Ammon: just as you are not punished for the sword of the children of Ammon, so you are not punished for Uriah the Hittite. Why? He was a rebel against the kingship, for Uriah said to the king, \"and my lord Yoav, and the servants of my lord, are camped on the open field\". Rashi explains that the rebellion was calling Yoav \"lord\" before the king.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160201,7 +160201,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Where the agent benefits",
             speaker: "Rava",
-            text: "If you say that Shammai holds that two verses that come as one do teach, and does not learn from \"he\" and \"that\", he concedes that when one tells his agent \"go, have forbidden relations\" or \"eat the forbidden fat\", the agent is liable and the sender is exempt, for we do not find in the whole Torah that one person benefits and another becomes liable.",
+            text: "If you say that Shammai holds that two verses that come as one do teach, and does not learn from \"he\" and \"that\", he concedes that when one tells his agent \"go, have forbidden relations\" or \"eat the forbidden fat\", the agent is liable and the sender is exempt, for we do not find in the whole Torah that one person benefits and another becomes liable. Rashi explains that this is said if Shammai's \"liable\" means liable in human law. Even so, Shammai concedes here, since the agent had the benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160348,7 +160348,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Rav and the school of Rabbi Sheila",
             speaker: "Rav; the school of Rabbi Sheila",
-            text: "Rav said that an agent becomes a witness. The school of Rabbi Sheila say that an agent does not become a witness.",
+            text: "Rav said that an agent becomes a witness. The school of Rabbi Sheila say that an agent does not become a witness. Rashi explains the first view: the agent joins with another witness to make two, or two agents testify together, whether about a betrothal or about money sent to a creditor.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160369,7 +160369,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "He was not appointed as a witness",
             speaker: "Gemara",
-            text: "What is the reason of the school of Rabbi Sheila? Perhaps it is because he did not say to him, \"be a witness for me\".",
+            text: "What is the reason of the school of Rabbi Sheila? Perhaps it is because the sender did not say to the agent, \"be a witness for me\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160384,7 +160384,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Betrothal before two people",
             speaker: "Gemara",
-            text: "If so, when a man betrothed a woman before two people and did not say to them \"you are my witnesses\", would that also not be a betrothal?",
+            text: "If so, when a man betrothed a woman before two people and did not say to them \"you are my witnesses\", would that also not be a betrothal? Rashi explains: after all, they saw it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160399,7 +160399,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "What the dispute is about",
             speaker: "Gemara",
-            text: "Rather, Rav says that an agent becomes a witness because this strengthens the matter. The school of Rabbi Sheila say that he does not, because the master said that a person's agent is like himself, so he is like his own person.",
+            text: "Rather, Rav says that an agent becomes a witness because this strengthens the matter. Rashi explains: it strengthens the testimony, when he did the thing through the agent. The school of Rabbi Sheila say that he does not, because the master said that a person's agent is like himself, so the agent is like the sender's own person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160420,7 +160420,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A baraita about three people",
             speaker: "Gemara, citing a baraita",
-            text: "If he said to three people, \"go and betroth the woman for me\", Beit Shammai say that one is the agent and two are witnesses, and Beit Hillel say that they are all agents, and an agent does not become a witness. They disagree only about three people, but with two, all agree that he does not.",
+            text: "This is raised against Rav. If he said to three people, \"go and betroth the woman for me\", Beit Shammai say that one is the agent and two are witnesses, and Beit Hillel say that they are all agents, and an agent does not become a witness. They disagree only about three people, but with two, all agree that an agent does not become a witness.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160447,7 +160447,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Rav follows another tanna",
             speaker: "Gemara, citing Rabbi Natan",
-            text: "He says it like this tanna: Rabbi Natan says that Beit Shammai say an agent and one witness, and Beit Hillel say an agent and two witnesses.",
+            text: "Rav says it like this tanna: Rabbi Natan says that Beit Shammai say an agent and one witness, and Beit Hillel say an agent and two witnesses. Rashi explains that the agent and the one witness can testify to the matter. So in this version Beit Shammai count the agent as a witness, as Rav does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160468,7 +160468,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Reverse the opinions",
             speaker: "Gemara",
-            text: "Would Rav follow Beit Shammai? Reverse the opinions. Rashi explains: give Beit Hillel's opinion to Beit Shammai.",
+            text: "Would Rav follow Beit Shammai? Reverse the opinions. Rashi explains: give Beit Hillel's opinion to Beit Shammai. Then it is Beit Hillel who say \"an agent and one witness\", and Rav follows them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160483,7 +160483,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "The dispute taught the other way",
             speaker: "Rav Acha son of Rava",
-            text: "He teaches the opposite: Rav said that an agent does not become a witness, and the school of Rabbi Sheila say that he does.",
+            text: "Rav Acha teaches the opposite: Rav said that an agent does not become a witness, and the school of Rabbi Sheila say that he does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160513,7 +160513,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "Two people sent to betroth",
             speaker: "Rava, in the name of Rav Nachman",
-            text: "If he said to two people, \"go and betroth the woman for me\", they are his agents and they are his witnesses. The same is so in divorce.",
+            text: "If he said to two people, \"go and betroth the woman for me\", they are his agents and they are his witnesses. The same is so in divorce. Rashi explains: if he sent a bill of divorce to his wife through two people.",
             sourceRefs: [
               {
                 sourceType: "gemara",
