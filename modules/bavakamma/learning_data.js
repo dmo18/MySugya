@@ -424738,7 +424738,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Returning a stolen lamb: Rav Chisda's reason, and what Rava and Rav said",
-          whats: "The amud opens with the reason for Rav Chisda's view: the thief taught the lamb to step outside. Rashi explains that it now needs good guarding, and owners who did not know of the theft are not careful with it. The Gemara asks whether Rava could have said this, since Rava holds a person liable when the owner saw him lift a lamb, shouted at him, he threw it down, and the owner does not know whether he returned it. The Gemara suggests that this is so even if the owner counted, and rejects that: it is where he did not count. It then asks how Rav's view fits with another statement of Rav, that one who returned the lamb to a flock in the wilderness has fulfilled his obligation. Rav Chanan bar Abba answers that Rav concedes about a spotted lamb.",
+          whats: "The amud opens with the reason for Rav Chisda's view: the thief taught the lamb to step outside. Rashi explains that it now needs good guarding, and owners who did not know of the theft are not careful with it. The Gemara asks whether Rava could have said this, since Rava spoke of a person whom the owner saw lifting a lamb: the owner shouted, the person threw it down, and the owner does not know whether it was returned. If it then died or was stolen, Rava holds that person liable. The Gemara suggests that this is so even if the owner counted, and rejects that: it is where he did not count. It then asks how Rav's view fits with another statement of Rav, that one who returned the lamb to a flock in the wilderness has fulfilled his obligation. Rav Chanan bar Abba answers that Rav concedes about a spotted lamb.",
           hint: "When a thief puts a stolen lamb back in the flock, what does the owner need to know?"
         },
         learning: {
@@ -424789,7 +424789,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Did Rava say this?",
             speaker: "Gemara",
-            text: "Did Rava really say this? Rava said about one who saw another person lift a lamb from his flock, shouted at him, and he threw it down, and the owner does not know whether he returned it or not: if it died or was stolen, he is liable for it.",
+            text: "Did Rava really say this? Rava said about one who saw another person lift a lamb from his flock, shouted at him, and that person threw it down, and the owner does not know whether it was returned or not: if it died or was stolen, the one who lifted it is liable for it. Rashi explains that he lifted it in order to steal it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424816,7 +424816,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Even if he counted?",
             speaker: "Gemara",
-            text: "Is this not so even if the owner counted? Rashi explains that this would mean that when the owner knew of the theft, his knowledge of the return is required.",
+            text: "Is this not so even if the owner counted? Rashi explains that this would mean that when the owner knew of the theft, his knowledge of the return is required. That would not fit Rav Chisda's view, since Rashi explains that for Rav Chisda, when the owner knew of the theft, counting exempts.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424846,7 +424846,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Did Rav say this?",
             speaker: "Gemara",
-            text: "Did Rav really say this? Rav said that if he returned it to a flock in the wilderness, he has fulfilled his obligation. Rashi explains the difficulty: here there is neither knowledge nor counting, and for Rav one of these is needed.",
+            text: "Did Rav really say this? Rav said that if a thief returned the lamb to the owner's flock in the wilderness, the thief has fulfilled his obligation. Rashi explains the difficulty: here there is neither knowledge nor counting, and for Rav one of these is needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424867,7 +424867,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A spotted lamb",
             speaker: "Rav Chanan bar Abba",
-            text: "Rav concedes about a spotted lamb. Rashi explains that such a lamb is noticeable when it is stolen, and the shepherd in the wilderness notices when it is added to his flock, even if he did not count.",
+            text: "Rav's statement about the wilderness is only for a spotted lamb: there he concedes that returning it is enough. Rashi explains that such a lamb is noticeable when it is stolen, and the shepherd in the wilderness notices when it is added to his flock, even if he did not count.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424902,7 +424902,7 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Rava holds a person liable for a lamb that the owner saw him lift and throw down. According to the Gemara's answer, did the owner count his flock?",
+            question: "The owner saw a person lift a lamb and throw it down, and does not know whether it was returned. It died or was stolen, and Rava holds that person liable. According to the Gemara's answer, did the owner count his flock?",
             answer: "No. Rava's statement is about a case where he did not count.",
             sourceRefs: [
               {
@@ -425033,7 +425033,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "A sela, when the owner knew",
             speaker: "Gemara",
-            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about a sela where the owner knew, in the dispute of Rav and Shmuel? Rashi explains that Rabbi Yishmael would be like Shmuel, that counting exempts, and Rabbi Akiva like Rav, that knowledge is needed.",
+            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about a sela where the owner knew, in the dispute of Rav and Shmuel? Rashi explains that a person who feels his purse also counts it: the owner knew of the theft because he counted and money was missing, and after the return he counted and it was complete. Rabbi Yishmael would be like Shmuel, that this counting exempts the thief, and Rabbi Akiva like Rav, that the owner's knowledge of the return is needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425054,7 +425054,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "A lamb, when the owner did not know",
             speaker: "Gemara",
-            text: "No, they disagree about a lamb where the owner did not know, in the dispute of Rav Chisda and Rabbi Yochanan. Rashi explains that Rabbi Yishmael is like Rabbi Yochanan, that even counting is not needed, and Rabbi Akiva is like Rav Chisda, that knowledge is needed.",
+            text: "No, they disagree about a lamb where the owner did not know, in the dispute of Rav Chisda and Rabbi Yochanan. Rashi explains that Rabbi Yishmael is like Rabbi Yochanan, that even counting is not needed, and Rabbi Akiva is like Rav Chisda, that the owner's knowledge of the return is needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425069,7 +425069,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "From the owner's domain, all agree",
             speaker: "Rav Zevid, in the name of Rava",
-            text: "Where a guardian stole from the owner's domain, no one disagrees: it is as Rav Chisda says. Rashi reads here \"one who steals from the owner's domain\", without the word guardian.",
+            text: "Where a guardian stole from the owner's domain, no one disagrees: it is as Rav Chisda says. Rashi explains that when the owner did not know of the theft, his knowledge of the return is needed, because the lamb was taught to step outside. Rashi reads here \"one who steals from the owner's domain\", without the word guardian.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425090,7 +425090,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "A guardian who stole from his own domain",
             speaker: "Rav Zevid, in the name of Rava",
-            text: "Here they disagree about a guardian who stole from his own domain, whether he returns it to the place from which he stole. Rabbi Akiva holds that his guarding has ended, and Rabbi Yishmael holds that his guarding has not ended. Rashi explains that for Rabbi Yishmael the guardian's own knowledge is therefore enough.",
+            text: "Here they disagree about a guardian who stole from his own domain, whether he returns it to the place from which he stole. Rabbi Akiva holds that his guarding has ended, and Rabbi Yishmael holds that his guarding has not ended. Rashi explains that for Rabbi Akiva, once the guardian became a thief the owners no longer trust him. He is like anyone who steals without the owner's knowledge, so the owner must know of the return, and the guardian's own knowledge is not enough. For Rabbi Yishmael he is still the guardian, so his own knowledge is enough.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425277,7 +425277,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "They disagree about counting",
             speaker: "Gemara",
-            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about this: one holds that counting exempts, and the other holds that counting does not exempt?",
+            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about this: one holds that counting exempts, and the other holds that counting does not exempt? Rashi explains that to feel the purse here means also to count what is in it. The robbed person counted right after the payment, found more than the price of what he sold, and recognized that the robbed money had been returned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425325,7 +425325,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "In the purse or in the hand",
             speaker: "Gemara",
-            text: "If you wish, say that everyone accepts Rabbi Yitzchak, and there is no difficulty: in one case he counted it and put it in his purse, and in the other he counted it and put it in his hand. Rashi explains that he has not fulfilled his obligation when he put it in the other's hand, since that person may have thrown it into his box without counting it.",
+            text: "If you wish, say that everyone accepts Rabbi Yitzchak, and there is no difficulty: in one case the robber counted the money and put it in the robbed person's purse, and in the other the robber counted it and put it in the robbed person's hand. Rashi explains that in the purse the robber has fulfilled his obligation, since we accept Rabbi Yitzchak's statement and counting exempts. In the hand he has not, since the robbed person may have thrown the money into his box without counting it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425346,7 +425346,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "With other coins or without",
             speaker: "Gemara",
-            text: "If you wish, say that in both cases he counted it and put it in his purse. In one case the owner has other zuz (coins) in his purse, and in the other he has no other zuz in his purse. Rashi adds that he does not know how many other coins there are.",
+            text: "If you wish, say that in both cases the robber counted it and put it in the robbed person's purse. In one case the robbed person has other zuz (coins) in his purse, and in the other he has no other zuz in his purse. Rashi explains that he does not know how many other coins there are, so he does not notice that money was added. This fits the baraita that says the robber has not fulfilled his obligation, and the purse without other coins fits the baraita that says he has.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425717,7 +425717,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Milk and cheese",
             speaker: "Baraita",
-            text: "One may buy milk and cheese from them in the wilderness, but not in a settled place. Rashi explains that owners do not usually go to the wilderness to take them, while in a settled place they are usually brought to the owner's house.",
+            text: "One may buy milk and cheese from them in the wilderness, but not in a settled place. Rashi explains that owners do not usually go to the wilderness to take them, and the shepherd takes them, while in a settled place they are usually brought to the owner's house.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425732,7 +425732,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Four or five, but not two",
             speaker: "Baraita",
-            text: "One may buy from them four or five sheep, or four or five fleeces, but not two sheep and not two fleeces.",
+            text: "One may buy from them four or five sheep, or four or five fleeces, but not two sheep and not two fleeces. Rashi explains that the loss of four or five sheep is noticeable in the flock.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425867,7 +425867,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Healthy sheep and lean sheep",
             speaker: "Gemara",
-            text: "There is no difficulty: one is about healthy sheep and the other about lean ones. Rashi explains that the owner's eye is always on the healthy ones and he notices three, while the lean ones do not matter to him and he does not notice.",
+            text: "There is no difficulty: one is about healthy sheep and the other about lean ones. Rashi explains that the owner's eye is always on the healthy ones and he notices three, while the lean ones do not matter to him and he does not notice. So three healthy sheep may be bought, and three lean ones may not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
