@@ -173771,7 +173771,7 @@ const DAF_CONTENT = {
   "47a": {
     canonicalRef: "Kiddushin 47a",
     daf: "47a",
-    summary: "The amud opens with a limit on the teaching about a woman who eats the foods given to her for kiddushin: if he said \"with these\", she is betrothed even if she eats, because she is eating her own. A baraita about an acorn, a pomegranate and a nut is brought to support Rava. The Gemara then asks how the baraita's last clause fits two views, and answers for Rav and Shmuel that it follows Rabbi. Next, Rav says that a woman is not betrothed with a loan, because a loan is given to be spent. The Gemara suggests that this is a dispute of tannaim (early Sages), but Rav Nachman reports that Rav Huna explains that dispute as about a promised maneh that was one dinar short. The amud ends in the middle of an objection from a baraita that compares a deposit with a loan.",
+    summary: "The amud opens with a limit that Rava puts on the teaching about a woman who eats the foods given to her for kiddushin: if he said \"with these\", she is betrothed even if she eats, because she is eating her own. A baraita about an acorn, a pomegranate and a nut is brought to support Rava. The Gemara then asks how the baraita's last clause fits two views, and answers for Rav and Shmuel that it follows Rabbi. Next, Rav says that a woman is not betrothed with a loan, because a loan is given to be spent. The Gemara suggests that this is a dispute of tannaim (early Sages), but Rav Nachman reports that Rav Huna explains that dispute as about a promised maneh that was one dinar short. The amud ends in the middle of an objection from a baraita that compares a deposit with a loan.",
     sugyot: [
       {
         id: "kiddushin-047a-s01",
@@ -173786,7 +173786,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"With these\": when she eats what he gives her",
-          whats: "The amud opens with a limit: the teaching about a woman who eats applies where he said \"with this and with this and with this\". If he said \"with these\", she is betrothed even if she eats, because she is eating her own food. A baraita (an early teaching) is brought in support of Rava. It speaks of one who names an acorn, a pomegranate and a nut, or who says \"with these\", and she is betrothed if they are worth a perutah (a small coin) all together. The Gemara asks what exactly he said in that first clause. It rejects \"or\" and \"and\", and concludes that the words \"with these\" explain the case. Since the latter clause speaks of eating and the first clause makes no distinction between eating and leaving the food, the Gemara concludes that with \"with these\" she eats her own.",
+          whats: "The amud opens with Rava's limit: the teaching about a woman who eats applies where he said \"with this and with this and with this\". If he said \"with these\", she is betrothed even if she eats, because she is eating her own food. A baraita (an early teaching) is brought in support of Rava. It speaks of one who names an acorn, a pomegranate and a nut, or who says \"with these\", and she is betrothed if they are worth a perutah (a small coin) all together. The Gemara asks what exactly he said in that first clause. It rejects \"or\" and \"and\", and concludes that the words \"with these\" explain the case. Since the latter clause speaks of eating and the first clause makes no distinction between eating and leaving the food, the Gemara concludes that with \"with these\" she eats her own.",
           hint: "If a woman eats each food as she receives it, do all of them still count together for her kiddushin?"
         },
         learning: {
@@ -173828,7 +173828,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Where the teaching applies",
             speaker: "Rava (continued from 46b)",
-            text: "They taught it only where he said to her, \"with this and with this and with this\". Rashi explains that this is the teaching that when she eats them one after another, they do not join together to make a perutah.",
+            text: "They taught it only where he said to her, \"with this and with this and with this\". Rashi explains that this is the teaching that when she eats them one after another, they do not join together to make a perutah. Rashi adds that with these words the kiddushin is complete only at the last giving, and by then the first ones were already a loan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -173933,7 +173933,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What did he say in the first clause?",
             speaker: "Gemara",
-            text: "What is the case of \"with an acorn, with a pomegranate, with a nut\"? If he said \"or with an acorn, or with a pomegranate, or with a nut\", would she be betrothed if all of them together are worth a perutah? But he said \"or\"!",
+            text: "What is the case of \"with an acorn, with a pomegranate, with a nut\"? If he said \"or with an acorn, or with a pomegranate, or with a nut\", would she be betrothed if all of them together are worth a perutah? But he said \"or\", so the three are not joined together!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -173954,7 +173954,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Not \"and\" either",
             speaker: "Gemara",
-            text: "And if he said \"with an acorn and with a pomegranate and with a nut\", that is the same as \"with this and with this and with this\".",
+            text: "And if he said \"with an acorn and with a pomegranate and with a nut\", that is the same as \"with this and with this and with this\", which the baraita teaches as its next case.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174059,7 +174059,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "The conclusion",
             speaker: "Gemara",
-            text: "Learn from this that wherever he said to her \"with these\", when she eats, she eats her own.",
+            text: "Learn from this that wherever he said to her \"with these\", when she eats, she eats her own. This is what Rava said.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174159,7 +174159,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"Until one of them is worth a perutah\": whose view is it?",
-          whats: "The Gemara asks how the baraita's words \"until one of them is worth a perutah\" fit two readings of an earlier teaching. Rashi explains that this is the Mishnah's case of a woman who was eating. One view says that it refers to the latter clause, and that \"one of them\" means the last one. The baraita can be read the same way. Rav and Shmuel both say that it refers to the first clause, and that the case of eating needed to be taught. But the baraita lists general statements and not individual ones. The Gemara answers that the baraita follows Rabbi, who says that there is no difference between \"an olive's amount, an olive's amount\" and \"an olive's amount and an olive's amount\": each is an individual statement.",
+          whats: "The Gemara asks how the baraita's words \"until one of them is worth a perutah\" fit two readings of an earlier teaching. Rashi explains that this is the Mishnah's case of a woman who was eating. One view, which Rashi says is Rabbi Ami's, places that case in the Mishnah's latter clause. Rashi explains that the latter clause is a general statement, one that takes the items together, like \"with this and with this and with this\". On this view \"one of them\" means the last one, and the baraita can be read the same way. Rav and Shmuel both place the case in the Mishnah's first clause. Rashi explains that this is an individual statement, in which \"be betrothed\" is said for each item, and that \"one of them\" can then be even one of the first. But the baraita lists general statements and not individual ones, so how can they explain it? The Gemara answers that the baraita follows Rabbi, who says that there is no difference between \"an olive's amount, an olive's amount\" and \"an olive's amount and an olive's amount\": each is an individual statement.",
           hint: "When a man says \"with this, and also with this\", is that one statement or several separate ones?"
         },
         learning: {
@@ -174192,7 +174192,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "It fits the view about the latter clause",
             speaker: "Gemara",
-            text: "This works for the one who says that it refers to the latter clause, and that \"until one of them is worth a perutah\" means until the last one is worth a perutah. Rashi explains that this is Rabbi Ami, speaking of the Mishnah's case of a woman who was eating.",
+            text: "This works for the one who says that the Mishnah's case of a woman who was eating refers to the latter clause, and that \"until one of them is worth a perutah\" means until the last one is worth a perutah. Rashi explains that this is Rabbi Ami, and that the latter clause is a general statement, which takes the items together.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174228,7 +174228,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "But what of Rav and Shmuel?",
             speaker: "Gemara",
-            text: "But Rav and Shmuel both say that it refers to the first clause, and that the case of eating needed to be taught. Here, general statements are listed; individual ones are not listed.",
+            text: "But Rav and Shmuel both say that the Mishnah's case refers to the first clause, and that the case of eating needed to be taught. Rashi explains that the first clause is an individual statement, with \"be betrothed\" said for each item, so \"one of them\" can be even one of the first. Here, in the baraita, general statements are listed; individual ones are not listed. Rashi explains the difficulty: in a general statement, the first ones, which she ate right away, were a loan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174255,7 +174255,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "It follows Rabbi",
             speaker: "Gemara",
-            text: "Whose view is this? It is Rabbi's, who says that there is no difference between \"an olive's amount, an olive's amount\" and \"an olive's amount and an olive's amount\": it is an individual statement. Rashi explains that the last clause is by another tanna, who holds like Rabbi, and for whom \"be betrothed\" refers to each one.",
+            text: "Whose view is this? It is Rabbi's, who says that there is no difference between \"an olive's amount, an olive's amount\" and \"an olive's amount and an olive's amount\": it is an individual statement. Rashi explains that the last clause is by another tanna, who holds like Rabbi, and for whom \"be betrothed\" refers to each one. Rashi adds that this tanna needed to teach the case of eating, to tell us that even though her benefit is immediate, she is not betrothed with less than a perutah's worth.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174353,7 +174353,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can a man betroth a woman with a loan?",
-          whats: "Rav says that if a man betroths a woman with a loan, she is not betrothed, because a loan is given to be spent. The Gemara suggests that tannaim (early Sages) already disagree about this, since one opinion says that she is not betrothed and some say that she is. It rejects this, because both sides agree that in a sale he acquires. Rav Nachman reports that Rav Huna explains the dispute as another case: he promised a maneh (a hundred dinars) and it was found to be one dinar short. The question there is whether she is embarrassed to ask for the missing dinar. The Gemara then checks whether Rabbi Elazar's ruling depends on that dispute, and answers that when ninety-nine are missing she is not embarrassed to ask. At the end, an objection is raised from a baraita about a deposit and a loan, and it is cut off at the foot of the amud.",
+          whats: "Rav says that if a man betroths a woman with a loan, she is not betrothed, because a loan is given to be spent. The Gemara suggests that tannaim (early Sages) already disagree about this, since one opinion says that she is not betrothed and some say that she is. It rejects this, because both sides agree that in a sale he acquires. Rav Nachman reports that Rav Huna explains the dispute as another case: he promised a maneh (a hundred dinars) and it was found to be one dinar short. The question there is whether she is embarrassed to ask for the missing dinar. The Gemara then checks whether Rabbi Elazar's ruling depends on that dispute, and answers that when ninety-nine are missing she is not embarrassed to ask. At the end, an objection to Rav is raised from a baraita about a deposit and a loan, and it is cut off at the foot of the amud.",
           hint: "Can money that a woman already owes a man serve as her kiddushin?"
         },
         learning: {
@@ -174365,7 +174365,7 @@ const DAF_CONTENT = {
             type: "open_question",
             text: "Rav says that a woman is not betrothed with a loan. The amud ends in the middle of an objection from a baraita that says she is."
           },
-          ahaMoment: "In the answer about Rabbi Elazar's ruling, being short by one dinar is more of a problem than being short by ninety-nine: she is embarrassed to ask for the one, and not embarrassed to ask for the ninety-nine.",
+          ahaMoment: "In the answer about Rabbi Elazar's ruling, being short by one dinar is more of a problem than being short by ninety-nine: she is embarrassed to ask for the one, and not embarrassed to ask for the ninety-nine. Rashi explains that one dinar out of a maneh is a small thing.",
           learningBlocker: "The loan changes direction. For Rav it is a loan that he gave her. In Rav Huna's explanation it is the missing dinar, and Rashi explains that he says to her that it is on him as a loan.",
           memoryAnchor: "A loan is given to be spent."
         },
@@ -174395,7 +174395,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Betrothing with a loan",
             speaker: "Rav",
-            text: "If a man betroths a woman with a loan, she is not betrothed, for a loan is given to be spent. Rashi explains that this is so even if the money is still there: since it is given to be spent, it is like her own, and he is giving her nothing.",
+            text: "If a man betroths a woman with a loan that she owes him, she is not betrothed, for a loan is given to be spent. Rashi explains that this is so even if the money is still there: since it is given to be spent, it is like her own, and he is giving her nothing.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174437,7 +174437,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "They agree about a sale",
             speaker: "Gemara",
-            text: "Can you think so? Look at the latter clause: \"and they agree that in a sale, this one acquires\". If you say that a loan is given to be spent, with what does he acquire? Rashi explains that the seller owes the buyer a loan, the buyer offers that loan as the payment for land, and the seller accepts; the buyer acquires the land if the loan money is still there.",
+            text: "Can you think so? Look at the latter clause: \"and they agree that in a sale, this one acquires\". If you say that a loan is given to be spent, with what does the buyer acquire? Rashi explains that the seller owes the buyer a loan, the buyer offers that loan as the payment for land, and the seller accepts; the buyer acquires the land if the loan money is still there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174458,7 +174458,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "A maneh that is a dinar short",
             speaker: "Rav Nachman, reporting Rav Huna",
-            text: "Our colleague Huna explains it as about other matters. Here we are dealing with a case where he said to her \"be betrothed to me with a maneh\", and the maneh was found to be a dinar short.",
+            text: "Our colleague Huna explains it as about other matters. Here we are dealing with a case where he said to her \"be betrothed to me with a maneh\", and the maneh was found to be a dinar short. Rashi explains that the \"loan\" is the missing dinar, for he said to her: it is on me as a loan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174479,7 +174479,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Is she embarrassed to ask?",
             speaker: "Rav Nachman, reporting Rav Huna",
-            text: "One holds that she is embarrassed to ask for it, and the other holds that she is not embarrassed to ask for it. Rashi explains that if she is embarrassed, her mind did not rely on it, and so she is not betrothed.",
+            text: "The one who says that she is not betrothed holds that she is embarrassed to ask for the missing dinar. The one who says that she is betrothed holds that she is not embarrassed to ask for it. Rashi explains that if she is embarrassed, her mind did not rely on it, and so she is not betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174521,7 +174521,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "One missing or ninety-nine missing",
             speaker: "Gemara",
-            text: "They say: when a maneh is a dinar short, she is embarrassed to ask for it. When a maneh is ninety-nine short, she is not embarrassed to ask for it.",
+            text: "They say: when a maneh is a dinar short, she is embarrassed to ask for it. When a maneh is ninety-nine short, she is not embarrassed to ask for it. So Rabbi Elazar's ruling does not have to be one side of that dispute.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174542,7 +174542,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A baraita: a deposit",
             speaker: "Gemara, citing a baraita",
-            text: "An objection is raised. If a man says to a woman \"be betrothed to me with the deposit that I have in your hand\", and she went and found that it was stolen or lost: if a perutah's worth of it is left she is betrothed, and if not, she is not betrothed.",
+            text: "An objection is raised against Rav. If a man says to a woman \"be betrothed to me with the deposit that I have in your hand\", and she went and found that it was stolen or lost: if a perutah's worth of it is left she is betrothed, and if not, she is not betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -174569,7 +174569,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The baraita: a loan",
             speaker: "Baraita",
-            text: "But with a loan, even if a perutah's worth of it is not left, she is betrothed. Rashi explains that this is through the benefit that he gives up the debt to her.",
+            text: "But with a loan, even if a perutah's worth of it is not left, she is betrothed. Rashi explains that this is through the benefit that he gives up the debt to her. This is the part that goes against Rav, who says that she is not betrothed with a loan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
