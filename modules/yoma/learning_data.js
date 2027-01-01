@@ -121455,7 +121455,7 @@ const DAF_CONTENT = {
   "44b": {
     canonicalRef: "Yoma 44b",
     daf: "44b",
-    summary: "The Gemara raises a further difference between the Sanctuary and the area between the Entrance Hall and the altar: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, from the other area only for that of the Sanctuary. Rava answers that it is all one category of withdrawal. Rabbi Pedat derives the withdrawal during the blood presentations of certain bulls and goats by linking 'atonement' to 'atonement' from Yom Kippur. Rav Acha bar Ahava infers that the levels of holiness are Torah law, and Rava infers that the Entrance Hall and the Sanctuary share one sanctity; the Gemara rejects both inferences. It then takes up the coal pan. Silver was used on every other day because the Torah spared Israel's money; on Yom Kippur one gold pan served for scooping and bringing in because of the High Priest's weakness. One baraita says one kav of coals scattered and another says two; Rav Chisda and Rav Ashi each identify a view for the second. The daily pan was heavy, thick-walled and short; the Yom Kippur pan was light, soft and long, and the son of the Deputy says it had a niashtik (Rashi: a ring that rattles). Last, Rav Chisda lists seven kinds of gold, and the amud ends as their names are being explained.",
+    summary: "The Gemara raises a further difference between the Sanctuary and the area between the Entrance Hall and the altar: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, from the other area only for that of the Sanctuary. Rava answers that it is all one category of withdrawal. Rabbi Pedat derives the withdrawal during the blood presentations of certain bulls and goats by linking 'atonement' to 'atonement' from Yom Kippur. Rav Acha bar Ahava infers that the levels of holiness are Torah law, and Rava infers that the Entrance Hall and the Sanctuary share one sanctity; the Gemara rejects both inferences. It then takes up the coal pan. Silver was used on every other day because the Torah spared Israel's money; on Yom Kippur one gold pan served for scooping and bringing in because of the High Priest's weakness. One baraita says one kav of coals scattered and another says two; Rav Chisda and Rav Ashi each identify a view for the second. The daily pan was heavy, thick-walled and short; the Yom Kippur pan was light, soft and long (the handle, in the English shown here), and the son of the Deputy says it had a niashtik (Rashi: a ring that rattles). Last, Rav Chisda lists seven kinds of gold, and the amud ends as their names are being explained.",
     sugyot: [
       {
         id: "yoma-044b-s01",
@@ -121476,7 +121476,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "What do the rules of withdrawal show about how holy each part of the Temple is, and by whose authority?",
           coreTension: "Withdrawal applies between the Entrance Hall and the altar but not in the whole courtyard. That may show that the levels of holiness are Torah law, or that the Entrance Hall shares the Sanctuary's sanctity, or there may be a simpler explanation.",
-          coreMove: "Rav Acha bar Ahava argues that if the levels were rabbinic, there would be no reason to single out the area between the Entrance Hall and the altar, because someone might happen to enter from anywhere in the courtyard. The Gemara answers that next to the Entrance Hall nothing separates, so the matter is not noticeable, while in the courtyard the outer altar separates and makes it noticeable. Rava argues that if the Entrance Hall and the Sanctuary had two sanctities, the Entrance Hall itself would be a decree, and the area in front of it would be a decree upon a decree. The Gemara answers that the Entrance Hall and that area are one sanctity, while the Sanctuary and the Entrance Hall are two.",
+          coreMove: "Rav Acha bar Ahava argues that if the levels were rabbinic, there would be no reason to single out the area between the Entrance Hall and the altar, because someone might happen to enter the Sanctuary from anywhere in the courtyard. Rashi: if the levels are Torah law, the courtyard is a separate level, and adding it would be a decree upon a decree. The Gemara answers that next to the Entrance Hall nothing separates, so the matter is not noticeable, while in the courtyard the outer altar separates and makes it noticeable. Rava argues that if the Entrance Hall and the Sanctuary had two sanctities, the Entrance Hall itself would be a decree, and the area in front of it would be a decree upon a decree. The Gemara answers that the Entrance Hall and that area are one sanctity, while the Sanctuary and the Entrance Hall are two.",
           resolution: "Rava answers the further difference by calling it all one category of withdrawal, and Rabbi Pedat supplies the source for the blood presentations. The inferences of Rav Acha bar Ahava and of Rava are both rejected.",
           takeaway: {
             type: "conceptual",
@@ -121518,7 +121518,7 @@ const DAF_CONTENT = {
             type: "objection",
             speaker: "Gemara",
             label: "A further difference between the two areas",
-            text: "After the words 'except during the burning', the Gemara objects that there is also this difference: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, but from between the Entrance Hall and the altar they withdraw only for the sanctification of the Sanctuary. Rashi: 'sanctification' here is the giving of the blood.",
+            text: "After the words 'except during the burning', the Gemara objects that there is also this difference: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, but from between the Entrance Hall and the altar they withdraw only for the sanctification of the Sanctuary. Rashi: 'sanctification' here is the giving of the blood. The objection is aimed at a statement that named only one difference between the two areas; the background to this topic tells which.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121594,7 +121594,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Rav Acha bar Ahava",
             label: "The levels of holiness are Torah law",
-            text: "Rav Acha bar Ahava: learn from this that the levels are Torah law, and so they received them. Rashi: these are the levels listed in the Mishnah in Kelim, a law given to Moses at Sinai.",
+            text: "Rav Acha bar Ahava: learn from this that the levels are Torah law, and so they received them. Rashi: these are the levels listed in the Mishnah in Kelim, a law given to Moses at Sinai. Rashi explains what this is learned from: the verse requires withdrawal only from the Sanctuary, and the Sages decreed it for the area between the Entrance Hall and the altar, lest someone happen to enter the Sanctuary. The rest of the courtyard was not drawn into that decree, because it is a separate level of holiness, and adding it would be a decree upon a decree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121608,7 +121608,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Rav Acha bar Ahava",
             label: "If they were rabbinic, why only this area?",
-            text: "For if you think they are rabbinic, what is different about the area between the Entrance Hall and the altar? If the concern is that they might happen to enter, let them withdraw from the whole courtyard too, since they might happen to enter from there.",
+            text: "For if you think they are rabbinic, what is different about the area between the Entrance Hall and the altar? If the concern is that they might happen to enter the Sanctuary, let them withdraw from the whole courtyard too, since they might happen to enter from there. Rashi: on that view, by Torah law this area and the whole courtyard are one level of holiness, so withdrawing from all of it would be one single decree, not a decree upon a decree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121632,7 +121632,7 @@ const DAF_CONTENT = {
             type: "refutation",
             speaker: "Gemara",
             label: "The outer altar separates",
-            text: "The Gemara rejects the argument. Between the Entrance Hall and the altar nothing separates, so the matter is not noticeable; in the courtyard the outer altar separates, so the matter is noticeable.",
+            text: "The Gemara rejects the argument. Between the Entrance Hall and the altar nothing separates, so the matter is not noticeable; in the courtyard the outer altar separates, so the matter is noticeable. So the two areas can be treated differently even if the levels are rabbinic.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121651,7 +121651,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Rava",
             label: "The Entrance Hall and the Sanctuary are one sanctity",
-            text: "Rava: learn from this that the sanctity of the Entrance Hall and of the Sanctuary is one matter. If they were two sanctities, the Entrance Hall itself would be a decree, and shall we go and make a decree upon a decree?",
+            text: "Rava: learn from this that the sanctity of the Entrance Hall and of the Sanctuary is one matter. If they were two sanctities, the Entrance Hall itself would be a decree, and shall we go and make a decree upon a decree? Rashi explains that on Rava's view the Entrance Hall too is called the Tent of Meeting, which the verse says no man shall be in. Withdrawing from the area before it is then a first safeguard, lest someone enter the Entrance Hall and transgress the verse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121905,7 +121905,7 @@ const DAF_CONTENT = {
             type: "conceptual",
             text: "On Yom Kippur one gold pan serves both for scooping and for bringing in because of the High Priest's weakness; Rashi explains that pouring from vessel to vessel is a strain."
           },
-          ahaMoment: "As Rashi reads it, the reason explains why there is no second pan. It is not a reason for choosing gold.",
+          ahaMoment: "As Rashi reads it, the reason explains why there is no second pan: pouring from one vessel into another is a strain.",
           learningBlocker: "Learners may read the question as 'why gold?' and look for a reason about splendor. The answer, weakness, fits the use of one pan: Rashi says pouring from vessel to vessel is a strain.",
           memoryAnchor: "One pan, no pouring: the High Priest is weak."
         },
@@ -122080,7 +122080,7 @@ const DAF_CONTENT = {
             type: "question",
             speaker: "Gemara",
             label: "Whose view is two kav?",
-            text: "The baraita of one kav is understandable: it is the Rabbis. But whose view is the one of two kav? It is neither the Rabbis nor Rabbi Yosei. Rashi: according to Rabbi Yosei, three would scatter.",
+            text: "The baraita of one kav is understandable: it is the Rabbis. Rashi: they say he scoops with a pan of four kav, and when he pours from four into three, one kav scatters. But whose view is the one of two kav? It is neither the Rabbis nor Rabbi Yosei. Rashi: according to Rabbi Yosei, three would scatter. Rabbi Yosei's pans, as Rav Ashi's answer below shows, are a se'a poured into three kav, and Rashi there counts six kav in the se'a.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122099,7 +122099,7 @@ const DAF_CONTENT = {
             type: "answer",
             speaker: "Rav Chisda",
             label: "Rabbi Yishmael son of Rabbi Yochanan ben Beroka",
-            text: "Rav Chisda: it is Rabbi Yishmael son of Rabbi Yochanan ben Beroka, as a baraita teaches in his name that he would bring in with a pan of two kav. Rashi: and he scoops with a pan of four kav, like the Rabbis.",
+            text: "Rav Chisda: it is Rabbi Yishmael son of Rabbi Yochanan ben Beroka, as a baraita teaches in his name that he would bring in with a pan of two kav. Rashi: and he scoops with a pan of four kav, like the Rabbis. Four kav poured into a pan of two leaves two.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122220,7 +122220,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "How the Yom Kippur pan differed: lighter, softer, longer, with a niashtik",
-          whats: "The Mishnah says that the pan was heavy on every day and light today. A teaching explains: on every day its wall was thick, and today it was soft (Rashi: thin). On every day it was short, and today long, so that the arm of the High Priest would help him. Another teaching adds that on every day it had no niashtik and today it had one, the words of the son of the Deputy. Rashi: a ring at its top that rattles and makes a sound, because of the verse 'and its sound shall be heard when he comes in'.",
+          whats: "The Mishnah says that the pan was heavy on every day and light today. A teaching explains: on every day its wall was thick, and today it was soft (Rashi: thin). On every day it was short, and today long (the handle, in the English shown here), so that the arm of the High Priest would help him. Another teaching adds that on every day it had no niashtik and today it had one, the words of the son of the Deputy. Rashi: a ring at its top that rattles and makes a sound, because of the verse 'and its sound shall be heard when he comes in'.",
           hint: "Which of the pan's differences on Yom Kippur is explained by the help of the High Priest's arm?"
         },
         learning: {
@@ -122230,7 +122230,7 @@ const DAF_CONTENT = {
           resolution: "The Gemara gives a reason for the length: so that the High Priest's arm would help him. For the niashtik, the reason comes from Rashi.",
           takeaway: {
             type: "conceptual",
-            text: "On Yom Kippur the pan was light, soft and long. The Gemara explains the length: so that the arm of the High Priest would help him. The son of the Deputy adds that it had a niashtik."
+            text: "On Yom Kippur the pan was light, soft and long (the handle, in the English shown here). The Gemara explains the length: so that the arm of the High Priest would help him. The son of the Deputy adds that it had a niashtik."
           },
           ahaMoment: "The Gemara asks 'what is the reason' only after the change from short to long, and its answer is practical: the High Priest's arm helps him.",
           learningBlocker: "Learners may apply the arm's help to the ring as well. The Gemara says it about the longer pan; Rashi connects the ring to the verse about sound.",
@@ -122269,7 +122269,7 @@ const DAF_CONTENT = {
             type: "explanation",
             speaker: "Gemara",
             label: "Short and long: the arm helps",
-            text: "On every day it was short, and today long. What is the reason? So that the arm of the High Priest would help him.",
+            text: "The same teaching goes on: on every day it was short, and today long. The English shown here takes this as the length of the pan's handle. The Gemara asks: what is the reason? So that the arm of the High Priest would help him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122334,7 +122334,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "Why was the pan long on Yom Kippur?",
-            answer: "So that the arm of the High Priest would help him.",
+            answer: "So that the arm of the High Priest would help him. The English shown here takes the length as that of the handle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
