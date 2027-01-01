@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "57b",
- "candidateFingerprint": "66768676a9a9410ed8c4605443102efac3e95a5b243aa12a290403aa564e66de",
+ "candidateFingerprint": "f32c0196454245feba4c96ffe26d38999547f3afc6a68930a658a3a77dea3e92",
  "layerFingerprints": {
-  "writeup": "c97a6d73a589806a0a627001e59e50e5ddb6858021caca6df67a0ca6312bf0cd",
+  "writeup": "f1738276e24cc2e079a070cf5d16c9ac26768a4b281f4cf1c332aff263f6e436",
   "rashiEn": "0e257d98b37da9b7570d7a4deeda99eccef7114b4ea8e2edbdd2f6419b1f10ad",
   "rashiLink": "58b737a343385a8cbbfed525831d2247586fa3a13badc77fb1c8886a2b8bcfb1",
   "segmentEn": "3ca1e052dbcfdb43bcea8430dc7b49a590bd7aa204d2f8f3d2d98a431ca2a0c7",
@@ -79,16 +79,83 @@
     "handback": "c0184a982fecc72b148eb03866d0611e205791803a5ab84b9a932b73840d1ba5"
    },
    "ledgerEntries": 382,
-   "ledgerClaims": 530,
+   "ledgerClaims": 530
+  },
+  {
+   "reviewId": "mc1-57b-c1",
+   "contextId": "a497f2b3c1a7104ce",
+   "role": "confirmation",
+   "candidateFingerprint": "f32c0196454245feba4c96ffe26d38999547f3afc6a68930a658a3a77dea3e92",
+   "reviewerModel": "opus",
+   "agentId": "a497f2b3c1a7104ce",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6b39cbb5bf7df5a4610289de55a37f82ada58970a3b18948ed58e1b3ef156ee6",
+    "handback": "219bbd1cc4af8e0db85d67f1bf0f0f02d2147bd39f29837650e0e94de22611e4",
+    "key": "3a78218c18df93df8be65d23f8db9a533f88b18b18282d81af3686681f3edb12"
+   }
+  },
+  {
+   "reviewId": "mc1-57b-c2",
+   "contextId": "abd9641793bbd4054",
+   "role": "confirmation",
+   "candidateFingerprint": "f32c0196454245feba4c96ffe26d38999547f3afc6a68930a658a3a77dea3e92",
+   "reviewerModel": "sonnet",
+   "agentId": "abd9641793bbd4054",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "dd92ceaa5c5d0019d37b40f1a72098098cc52b350963a0a3a9ca1db11a420231",
+    "handback": "8d20ae8646e998892ae036934ecb4cd07d194136a83320ca63ac4970f1a31a19",
+    "key": "d9e7eb8fcd04d8a0ead07b96f4b6e7a27d8bf428a9aea7e4ce6d255f0b1290a8"
+   }
+  },
+  {
+   "reviewId": "mc1-57b-l2",
+   "contextId": "ab62a1bf59ee5dc09",
+   "role": "ledger",
+   "candidateFingerprint": "f32c0196454245feba4c96ffe26d38999547f3afc6a68930a658a3a77dea3e92",
+   "reviewerModel": "sonnet",
+   "agentId": "ab62a1bf59ee5dc09",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "710d88f48a411a84f1038e144a577f3b22be6b2ffa899f467b4da0b2fe8cd948",
+    "handback": "33a8699fa0c2b32682f74603bf3315e3d28cb982a76a8290b026e3574c043042"
+   },
+   "ledgerEntries": 382,
+   "ledgerClaims": 514,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "b04e9ffaaf6a708ae217bf5e9ae38c01a566cd2cfb96e3a03f3b56a59cf6d78a",
- "independentRulingsSha256": "3aa1bf37d6dc2616de83c25a5bac92b34bdb26f6598e44448af921e6f34e3e18",
+ "adjudicationSha256": "4310f4e6c7f659dda46d6192615bafef57430c59268e7dbdb80bfbbe2a1a41e4",
+ "independentRulingsSha256": "170eaeb88637bff99971fb75346f0627fdf6a79bee7a9094ee105626358818bb",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -97,5 +164,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the first objection attacks, whose teaching each step quotes, and Rashi's reasons for the verses about the Temple courtyard."
+ ]
 }

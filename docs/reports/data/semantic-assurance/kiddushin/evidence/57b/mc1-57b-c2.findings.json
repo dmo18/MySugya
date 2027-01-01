@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-57b-c2",
+ "daf": "57b",
+ "pageReading": "1-15: objections (set aside, worshipped; Rabbi Yirmeya), statement limited to most; school of Rabbi Yishmael from field; baraita on where to throw; two conclusions; Rava. 15-20 nazir hair, kadosh not kodesh. 20-24 firstborn donkey: Rabbi Yehuda vs Rabbi Shimon, Rav Nachman in the name of Rabba bar Avuh: after neck broken. 24-34 meat in milk: three verses; Rabbi Shimon ben Yehuda permits benefit. 34-58 chullin in the courtyard: Rabbi Yochanan from Rabbi Meir, refuted; Abaye's baraita; blemished, wild, birds, eating; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "It is forbidden to benefit from a firstborn donkey; these are the words of Rav Nachman.",
+   "problem": "In the baraita the one who forbids is Rabbi Yehuda. Rav Nachman only transmits the later answer. The label, whats and the quiz repeat the error.",
+   "fix": "these are the words of Rabbi Yehuda. Rabbi Shimon permits it. (Use Rabbi Yehuda in the other listed fields.)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בהנאה דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The dispute between Rav Nachman and Rabbi Shimon itself is not decided here.",
+   "problem": "The dispute is between Rabbi Yehuda and Rabbi Shimon, not Rav Nachman.",
+   "fix": "Rabbi Yehuda and Rabbi Shimon (in all listed fields).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בהנאה דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda in the name of Rabba bar Avuh",
+   "problem": "The answer is given by Rav Nachman in the name of Rabba bar Avuh.",
+   "fix": "Rav Nachman in the name of Rabba bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב נחמן אמר רבה בר אבוה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda, in the name of Rabba bar Avuh, places the Mishnah's case after the donkey's neck was broken.",
+   "problem": "Rav Nachman, not Rabbi Yehuda, says this in the name of Rabba bar Avuh.",
+   "fix": "Rav Nachman, in the name of Rabba bar Avuh (in all listed fields).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב נחמן אמר רבה בר אבוה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara learns three things: where the bird is thrown, and that it is permitted",
+   "problem": "The Gemara learns two things from 'the field' (tarti), and only two are named. All listed fields say three.",
+   "fix": "two things (in all listed fields)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "שמע מינה תרתי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "and the Mishnah brought earlier to include the bird that is sent away is merely a support",
+   "problem": "Rashi calls the verse cited earlier a mere support, not a Mishnah.",
+   "fix": "and the verse brought earlier to include the bird that is sent away is merely a support",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וקרא דאמרן לעיל לרבות את"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three birds of a leper",
+   "problem": "The leper's purification uses two birds, one slaughtered and the living one sent away.",
+   "fix": "the two birds of a leper",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ושלח את הצפור החיה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "In the verse about the nazir's hair, the word is read kadosh and not kodesh",
+   "problem": "This sentence belongs to the nazir topic (lines 15-20) and has nothing to do with meat in milk (lines 24-34).",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מי קרינן קודש"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "One permits eating, one forbids benefit",
+   "problem": "The first mention forbids eating.",
+   "fix": "One forbids eating, one forbids benefit and one forbids cooking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אחד איסור אכילה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yishmael's view is the halacha.",
+   "problem": "No line on the page states a halachic ruling; it is also the school of Rabbi Yishmael, not a stated ruling.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מתניתין דלא כי האי תנא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "The step 'Far, and not near' is part of the baraita that Abaye cites, not the Gemara's own voice.",
+   "fix": "The teaching that Abaye cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "לומר לפי שנאמר כי ירחק"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "it is permitted, even if he slaughtered it",
+   "problem": "נאסר means it becomes forbidden.",
+   "fix": "it is forbidden, even if he slaughtered it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "נאסר ואפילו שחטו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "This is why we read kadosh [holy]:",
+   "problem": "This English belongs to rashi[28]; this line says 'The verse says holy shall he be - lacking a vav'. The two are exchanged.",
+   "fix": "\"The verse says: holy shall he be\" - It is written lacking a vav,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "אמר קרא קדש יהיה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"The verse says: holy shall he be\" - It is written lacking a vav,",
+   "problem": "This English belongs to rashi[25].",
+   "fix": "\"We read kadosh\" - This is why we read kadosh [holy]:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "להכי קרינן קדוש"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 300,
+  "rashiLinesChecked": 75,
+  "segmentsChecked": 19
+ },
+ "notChecked": []
+}

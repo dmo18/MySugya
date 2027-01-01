@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-57b-c1",
+ "daf": "57b",
+ "pageReading": "1-2: muktzeh and worshipped animals are alive and forbidden; answer: only to God, permitted to an ordinary person. 2-6: Rabbi Yirmeya: rove'a and nirba before witnesses; so 'most living creatures'. 6-8 school of Rabbi Yishmael: like a field. 8-14: field is needed for where it is thrown; 'the field', learn two. 14-15 Rava: not 'send' for a mishap. 15-20 nazir's hair: kadosh, not kodesh. 20-24 firstborn donkey: not like Rabbi Shimon, who permits? Rav Nachman: after the neck is broken, all agree. 24-27 meat in milk, three verses, school of Rabbi Yishmael. 27-34 not like Rabbi Shimon ben Yehuda, who permits benefit. 34-38 chullin in the courtyard: Rabbi Yochanan for Rabbi Meir, Mine in yours and yours in Mine. 38-42 karet only for an offering. 42-43 refuted. 44-57 Abaye: three extra verses; far and not near; blemished, wild animals, birds; after the fact not eaten. 57-58 cut off at unblemished animals.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "who forbids benefit from it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ור' שמעון מתיר"
+   },
+   "problem": "Rabbi Shimon permits benefit from a firstborn donkey; that is why the Mishnah seems not to follow him. The step says he forbids it.",
+   "fix": "who permits benefit from it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "In the verse about the nazir's hair, the word is read kadosh and not kodesh, so the hair is not compared to kodesh with regard to its money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מי קרינן קודש קדוש קרינן"
+   },
+   "problem": "This sentence is the conclusion of the previous topic on the nazir's hair and has nothing to do with the firstborn donkey.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "school of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "דתנא דבי ר' ישמעאל"
+   },
+   "problem": "The teaching of three mentions, three prohibitions is from the school of Rabbi Yishmael. The names of the two sources are exchanged throughout the topic.",
+   "fix": "the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael ben Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ר\"ש בן יהודה"
+   },
+   "problem": "The tanna who permits benefit is Rabbi Shimon ben Yehuda, as the pointed text spells out. No Rabbi Yishmael ben Yehuda is on the page.",
+   "fix": "Rabbi Shimon ben Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Yehuda, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בשר בחלב מנלן"
+   },
+   "problem": "The question 'from where do we know it' is the Gemara's. The baraita of Rabbi Shimon ben Yehuda comes only on line 28.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The Gemara states that benefit is permitted there because it is written there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דכתיב (שמות כב) לכלב תשליכון אותו"
+   },
+   "problem": "The proof from 'to the dog you shall throw it' is Rashi's, not the Gemara's. The Gemara only says that benefit is permitted there.",
+   "fix": "Rashi explains that benefit is permitted there because it is written there"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מתניתין דלא כי האי תנא"
+   },
+   "problem": "The page rules no halacha on this dispute; the Gemara only says whom the Mishnah does not follow. The topic's own resolution says his view is not refuted.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases are now unequal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מה שלי בשלך אסור אף שלך בשלי אסור"
+   },
+   "problem": "Two cases are compared: Mine in your place and yours in My place.",
+   "fix": "The two cases are now unequal"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three separate questions here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "יכול לא ישחוט ואם שחט יהא מותר"
+   },
+   "problem": "The field itself lists two questions, whether one may slaughter and whether one may eat afterward, and the page has these two.",
+   "fix": "There are two separate questions here"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "it is permitted, even if he slaughtered it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "נאסר ואפילו שחטו"
+   },
+   "problem": "The Hebrew says the animal becomes forbidden once its verdict is completed.",
+   "fix": "it is forbidden, even if he slaughtered it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and to forbid. \"Which in slaughter is like a domestic animal\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "כך מיתת השור: יפו. חומתה על"
+   },
+   "problem": "This is the English of Rashi line 66. Line 11 ends the comparison with the death of the ox and begins the comment on Jaffa.",
+   "fix": "so is the death of the ox. \"Jaffa\" - Its wall is on"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "so is the death of the ox. \"Jaffa\" - Its wall is on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "ולאסור: שהיא בשחיטה כבהמה"
+   },
+   "problem": "This is the English of Rashi line 11. Line 66 ends 'to be strict and to forbid' and opens the comment on wild animals.",
+   "fix": "and to forbid. \"Which in slaughter is like a domestic animal\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "the Torah did say \"send away\" for a mishap",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דלא אמרה התורה שלח לתקלה"
+   },
+   "problem": "The negative at the end of the previous printed line governs this one: the Torah did not say 'send away' for a mishap. The English says the opposite.",
+   "fix": "the Torah did not say \"send away\" for a mishap"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 757,
+  "rashiLinesChecked": 75,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}
