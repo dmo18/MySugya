@@ -41326,7 +41326,7 @@ const DAF_CONTENT = {
             type: "conclusion",
             label: "The Chamber of the Lambs was in the southwest",
             speaker: "Gemara",
-            text: "If the Chamber of the Lambs was in the southwest, that is how the contradiction between the two sources on the shewbread chamber is answered; if it was in the northwest, in the end what is the answer for the shewbread? So the Gemara concludes it was in the southwest.",
+            text: "Two sources seem to disagree about where the shewbread chamber stood, and the answer depends on where the count of the four corner chambers begins. Rashi: the count goes by way of the left. If the Chamber of the Lambs was in the southwest, the Chamber of the Seals comes out in the northwest, the Chamber of the Hearth in the northeast and the shewbread chamber in the southeast, as Middot teaches, so the two sources agree. If the Chamber of the Lambs was in the northwest, the same count puts the shewbread chamber in the southwest, and the Gemara asks: in the end, what is the answer for the shewbread? So it concludes that the Chamber of the Lambs was in the southwest. Why then did the tanna of tractate Tamid teach 'northwest'? Rashi: he agrees that it was more toward the southwest, but he worded it by how it looks to the eye, since to one coming from the south it appears to be in the north.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41347,7 +41347,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Objection: all turns must be to the right",
             speaker: "Gemara",
-            text: "The Gemara objects from what the Master said: all turns that you turn should be only by way of the right, to the east. How then may the chambers be counted by way of the left?",
+            text: "The Gemara objects from what the Master said: all turns that you turn should be only by way of the right, to the east. This is raised against the count just used: how may the chambers be counted by way of the left?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41379,7 +41379,7 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The dispute over whether the Chamber of the Lambs was in the southwest or northwest",
+          "Background from the previous amud: the Gemara asks where the Chamber of the Lambs stood, and says it is reasonable that it was in the southwest. The proof is from a contradiction between two sources on the shewbread chamber, which Rav Huna son of Rav Yehoshua answered: one counts by way of the right and the other counts by way of the left.",
           "The 'all turns to the right' rule in Temple service"
         ],
         misconceptions: [
@@ -41407,7 +41407,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why does the Gemara conclude that the Chamber of the Lambs was in the southwest?",
-            answer: "Only if it was in the southwest does the answer to the contradiction about the shewbread chamber work; if it was in the northwest, in the end there is no answer for the shewbread."
+            answer: "Only if it was in the southwest does the answer to the contradiction about the shewbread chamber work; if it was in the northwest, in the end there is no answer for the shewbread. Rashi: counting by way of the left from the southwest puts the shewbread chamber in the southeast, as Middot teaches; counting from the northwest would put it in the southwest."
           }
         ],
         finalRuling: "",
@@ -41445,15 +41445,15 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "If the High Priest's privilege is to take the first portion, why would he ever receive less than half the Shewbread loaves?",
           coreTension: "One loaf of the two loaves is half, which is Rabbi's view; four or five of the shewbread is not half, which is the Rabbis' view; and the last clause is Rabbi again. Is the baraita split, first and last clauses Rabbi and the middle clause the Rabbis?",
-          coreMove: "The Gemara tests the baraita's clauses against the dispute. One of two Shavuot loaves appears to follow Rabbi Yehuda HaNasi's half-share rule; four or five Shewbread loaves appears to follow the Rabbanan, who give less than half; and the final clause explicitly gives Rabbi's ruling of five. Abaye instead assigns the first and middle clauses to the Rabbanan: although their share would be less than one Shavuot loaf, they concede that it is inappropriate to give the KG a piece, so he receives a whole loaf.",
-          resolution: "The dispute remains between Rabbi Yehuda HaNasi, who says the KG always takes five, and the Rabbanan, who give him less than half. Abaye reads the first and middle clauses of the baraita as Rabbanan, with their concession that the KG receives a whole Shavuot loaf.",
+          coreMove: "The Gemara tests the baraita's clauses against the dispute. One of the two Shavuot loaves appears to follow Rabbi (Yehuda HaNasi), who gives the High Priest half; four or five of the shewbread appears to follow the Rabbis, who give him less than half; and the last clause states Rabbi's ruling of five by name. Abaye instead assigns the first and middle clauses to the Rabbis: although they give him less than half, they concede that it is not fitting to give the High Priest a piece of a loaf, so he receives a whole Shavuot loaf.",
+          resolution: "The dispute remains between Rabbi, who says the High Priest always takes five of the shewbread, and the Rabbis, who give him less than half. Abaye reads the first and middle clauses of the baraita as the Rabbis, who concede that the High Priest receives a whole Shavuot loaf.",
           takeaway: {
             type: "legal_principle",
             text: "Even the Rabbis, who hold that the High Priest does not take half, give him a whole loaf of the two loaves, because it is not fitting to give the High Priest a piece."
           },
-          ahaMoment: "Although the Rabbanan give the KG less than half, they concede that he takes one whole Shavuot loaf, since it is inappropriate to give the High Priest a piece of a loaf.",
-          learningBlocker: "Learners may assume that 'takes the first portion' means the KG must receive half. The baraita instead records the Rabbanan's less-than-half position, while granting him one whole Shavuot loaf because giving him a piece would be inappropriate.",
-          memoryAnchor: "KG chooses first and takes first. Rabbi Yehuda HaNasi: always five Shewbread loaves. Rabbanan: less than half, four or five; but one whole Shavuot loaf, because a piece is inappropriate."
+          ahaMoment: "Although the Rabbis give the High Priest less than half, they concede that he takes one whole Shavuot loaf, since it is not fitting to give him a piece of a loaf.",
+          learningBlocker: "Learners may assume that 'takes a portion first' means all agree that the High Priest receives half. The baraita also records the view of the Rabbis, who give him less than half, yet grant him one whole Shavuot loaf because giving him a piece is not fitting.",
+          memoryAnchor: "The High Priest chooses first and takes first. Rabbi: always five of the shewbread. The Rabbis: less than half, four or five; but one whole Shavuot loaf, because a piece is not fitting."
         },
         lines: [
           { id: "yoma-017b-l09", kind: "gemara", he: "שֶׁכֹּהֵן גָּדוֹל מַקְרִיב חֵלֶק בָּרֹאשׁ וְנוֹטֵל חֵלֶק\nבָּרֹאשׁ. תָּנוּ רַבָּנַן: כֵּיצַד מַקְרִיב חֵלֶק בָּרֹאשׁ?\nאוֹמֵר: עוֹלָה זוֹ אֲנִי מַקְרִיב, מִנְחָה זוֹ אֲנִי\nמַקְרִיב.",
@@ -41493,7 +41493,7 @@ const DAF_CONTENT = {
             type: "elaboration",
             label: "Baraita: how he chooses first, and his loaves",
             speaker: "Baraita",
-            text: "How does he sacrifice first? He says: this burnt-offering I sacrifice, this meal-offering I sacrifice. How does he take first? He says: this sin-offering I eat, this guilt-offering I eat. And he takes one loaf of the two loaves, and four or five of the shewbread. Rabbi says: always five, as it says 'and it shall be for Aaron and his sons', half to Aaron and half to his sons.",
+            text: "How does he sacrifice first? He says: this burnt-offering I sacrifice, this meal-offering I sacrifice. How does he take first? He says: this sin-offering I eat, this guilt-offering I eat. And he takes one loaf of the two loaves (Rashi: of Shavuot), and four or five of the shewbread (Rashi: each Shabbat). Rabbi says: always five, as it says 'and it shall be for Aaron and his sons', half to Aaron and half to his sons. Rashi: the verse is written about the shewbread, and although there are twelve loaves, two of them are not divided. Ten are left to divide, and five is half of them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41520,7 +41520,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Is the baraita split between Rabbi and the Rabbis?",
             speaker: "Gemara",
-            text: "The baraita is itself difficult: one loaf of the two loaves is Rabbi, who says he takes half; four or five of the shewbread is the Rabbis, who say he does not take half; and the last clause is Rabbi, always five. Are the first and last clauses Rabbi and the middle clause the Rabbis?",
+            text: "The baraita is itself difficult: one loaf of the two loaves is half, so this is Rabbi, who says he takes half; four or five of the shewbread is the Rabbis, who say he does not take half (Rashi: if he took half, he would not take less than five); and the last clause is Rabbi, always five. Are the first and last clauses Rabbi and the middle clause the Rabbis?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41541,7 +41541,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Abaye: first and middle clauses are the Rabbis",
             speaker: "Abaye",
-            text: "Abaye says: the first and middle clauses are the Rabbis, and the Rabbis concede about a piece, since it is not fitting to give it to the High Priest; so he takes a whole loaf of the two loaves.",
+            text: "Abaye says: the first and middle clauses are the Rabbis. Rashi: they give him less than half. But the Rabbis concede about a piece of a loaf, since it is not fitting to give it to the High Priest; so he takes a whole loaf of the two loaves.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41559,7 +41559,7 @@ const DAF_CONTENT = {
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
           "The Shewbread system (12 loaves)",
-          "The KG's first-distribution privilege",
+          "The High Priest's right to take his portion first",
           "The Shavuot communal loaves"
         ],
         misconceptions: [
@@ -41580,22 +41580,22 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Shewbread distribution: 12 loaves, of which the KG takes four or five. From the two Shavuot loaves, he takes one whole loaf.",
+            item: "Shewbread distribution: 12 loaves, two of which are not divided (Rashi). For the Rabbis the High Priest takes four or five; for Rabbi, always five. From the two Shavuot loaves he takes one whole loaf.",
             type: "comparison"
           },
           {
-            item: "Rabbi Yehuda HaNasi: the KG always takes five of the twelve Shewbread loaves. Rabbanan: the KG takes four or five. Two columns comparing the positions.",
+            item: "Rabbi: the High Priest always takes five of the shewbread loaves. The Rabbis: the High Priest takes four or five. Two columns comparing the positions.",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the dispute between Rabbi Yehuda HaNasi and the Rabbanan about the KG's Shewbread portion?",
-            answer: "Rabbi holds that the High Priest always takes five of the shewbread, deriving half to Aaron and half to his sons from the verse. The Rabbis hold that he does not take half; the baraita's middle clause gives four or five."
+            question: "What is the dispute between Rabbi and the Rabbis about the High Priest's share of the shewbread?",
+            answer: "Rabbi holds that the High Priest always takes five of the shewbread, deriving half to Aaron and half to his sons from the verse. The Rabbis hold that he does not take half; the baraita's middle clause gives four or five. Rashi: two of the twelve loaves are not divided, so five is half of the rest."
           },
           {
-            question: "How does Abaye resolve the apparent inconsistency within the baraita's own wording about the KG's portion?",
-            answer: "He reads the baraita's opening and middle clauses as following the Rabbanan. They concede that the KG takes one whole Shavuot loaf because it is inappropriate to give him a piece; the closing clause follows Rabbi Yehuda HaNasi."
+            question: "How does Abaye resolve the apparent inconsistency within the baraita's own wording about the High Priest's portion?",
+            answer: "He reads the baraita's first and middle clauses as following the Rabbis. They concede that the High Priest takes one whole Shavuot loaf because it is not fitting to give him a piece; the last clause follows Rabbi."
           }
         ],
         finalRuling: "",
