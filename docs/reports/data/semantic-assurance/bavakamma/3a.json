@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "3a",
- "candidateFingerprint": "b713733236fbf77e71bc25c1043eb32c2df899a4c81380490777dc3b6ebe5b26",
+ "candidateFingerprint": "842313eb95770792df85aae99b1d55fd7938f0cb4ee213d1acbb0ba06ddc74c5",
  "layerFingerprints": {
-  "writeup": "a81f2373f515ffd255384b6c2e28bd87b36a0a70dff953aad59f521008b5486b",
+  "writeup": "a3a76e1173b3646e3d41449379b5f65a2e6bc091407b74f577ac18d38f6576a9",
   "rashiEn": "d5a65e9f7c8c41a5e08e88be59b7766ec34a191a423b2289bb4ecb04ae32ac60",
   "rashiLink": "548f7d0ac1041de357250dc2cb7983dbc96237035afc512353558d37b80836b3",
   "segmentEn": "a7b6bfa90766d3169a59f5d291ecc130add0513fb18a065253da92e7c4dd3923",
@@ -78,16 +78,83 @@
     "handback": "c85e4d5a6faf0d509da9b492ea2b749ce5d3e6d23f76e5fff662f83d808e9304"
    },
    "ledgerEntries": 320,
-   "ledgerClaims": 450,
+   "ledgerClaims": 450
+  },
+  {
+   "reviewId": "mc1-3a-c3",
+   "contextId": "af5e7972f95e182f5",
+   "role": "confirmation",
+   "candidateFingerprint": "842313eb95770792df85aae99b1d55fd7938f0cb4ee213d1acbb0ba06ddc74c5",
+   "reviewerModel": "opus",
+   "agentId": "af5e7972f95e182f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "814bd2ca342a27b172302f223655ba012f976b25e254cdba9189475bddebdfd3",
+    "handback": "902625448beb19e1b91b7ef34ba3e8b4eddf69893d08a9743ed189e52e545b49",
+    "key": "b53dd338847cf6d782679fef6d4416f430eb74602aa3090bce3b6c138a824188"
+   }
+  },
+  {
+   "reviewId": "mc1-3a-c4",
+   "contextId": "a831f10465feb07cf",
+   "role": "confirmation",
+   "candidateFingerprint": "842313eb95770792df85aae99b1d55fd7938f0cb4ee213d1acbb0ba06ddc74c5",
+   "reviewerModel": "sonnet",
+   "agentId": "a831f10465feb07cf",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "27f44b45fb18667bd27ec8b4b91b60f59a62cfe4b2a1c59f45ec45a8ffd9c7f5",
+    "handback": "04469ec5af80cd1ed974ce955c8ff830459c2c74bb283e82900f5c3da67cb9f1",
+    "key": "071624284b24d698f11b7031be8d6395e468a1b22572088f3919853cd32eb72d"
+   }
+  },
+  {
+   "reviewId": "mc1-3a-l2",
+   "contextId": "abf69b86c8e30be70",
+   "role": "ledger",
+   "candidateFingerprint": "842313eb95770792df85aae99b1d55fd7938f0cb4ee213d1acbb0ba06ddc74c5",
+   "reviewerModel": "sonnet",
+   "agentId": "abf69b86c8e30be70",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "7b984e92e28e9c77b8a322c81c1b84f28265c45c32d52ea1740b052395d0df92",
+    "handback": "a3554f2468ea7713e42f562b91a810fc4e0f23ea0adaa5b7ab30125620f096ef"
+   },
+   "ledgerEntries": 321,
+   "ledgerClaims": 389,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9340ed06f7c10cde2d739d73bd4717feee1f39b9aee6c15c9b942b8834c31fb7",
- "independentRulingsSha256": "c17f60719c288c355170e4ca3eeb3fd545905a2875aa5f0cd1ca9a25564abda9",
+ "adjudicationSha256": "e6d653864bf19fe802ee198e3cdc328ffe6b564c2461c0745a25e6b2b9fb75f3",
+ "independentRulingsSha256": "0b51727fbce352fc0271e2839286613243fa710537083727b9dfe7416edab1fa",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what Rav Pappa is looking for, why the question about the tooth arises, and why a pit of nine is not liable for death."
  ]
 }
