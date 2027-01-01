@@ -345266,7 +345266,7 @@ const DAF_CONTENT = {
   "97b": {
     canonicalRef: "Bava Kamma 97b",
     daf: "97b",
-    summary: "The amud continues a dispute about one who owes a coin that is no longer in circulation: the first opinion says that he gives a coin in circulation at that time, and Shmuel says that he can tell the lender to go spend the old one in Meishan. Rav Nachman limits Shmuel to a lender who has a way to go there, and answers Rava's objection by distinguishing between kingdoms that are particular about one another's coins and kingdoms that are not. A second teaching, about redeeming onto coins of here and of Babylonia, is explained as a case where the kingdoms are particular, and Rabbi Zeira answers a difficulty about coins of Babylonia in Jerusalem by speaking of two different times. A baraita describes the coin of Jerusalem and the coin of Abraham. Rava then asks Rav Chisda about a coin that was made larger after the loan, and Rav Chisda says that the borrower gives the coin in circulation at that time. The objection is raised that produce has become cheaper, and Rav Ashi's answer, which depends on the reason for the lower price, is cut off at the foot of the amud.",
+    summary: "The amud continues a dispute about one who owes a coin that is no longer in circulation: Rav says that he gives a coin in circulation at that time, and Shmuel says that he can tell the lender to go spend the old one in Meishan. Rav Nachman limits Shmuel to a lender who has a way to go there, and answers Rava's objection by distinguishing between kingdoms that are particular about one another's coins and kingdoms that are not. A second teaching, about redeeming onto coins of here and of Babylonia, is explained as a case where the kingdoms are particular, and Rabbi Zeira answers a difficulty about coins of Babylonia in Jerusalem by speaking of two different times. A baraita describes the coin of Jerusalem and the coin of Abraham. Rava then asks Rav Chisda about a coin that was made larger after the loan, and Rav Chisda says that the borrower gives the coin in circulation at that time. The objection is raised that produce has become cheaper, and Rav Ashi's answer, which depends on the reason for the lower price, is cut off at the foot of the amud.",
     sugyot: [
       {
         id: "bavakamma-097b-s01",
@@ -345281,7 +345281,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"Go spend it in Meishan\": repaying with a coin no longer used here",
-          whats: "The amud opens with the end of the first opinion: the borrower gives the lender a coin that is in circulation at that time, which Rashi explains as the time of repayment. Shmuel says that the borrower can tell him, \"Go spend it in Meishan\". Rav Nachman finds this reasonable when the lender has a way to go to Meishan, but not when he has none. Rava objects from a teaching about redeeming onto coins, which Rashi explains is the redeeming of second tithe. It rules out coins of early kings, and Rava infers that later coins are allowed. Rashi explains that these too are not in circulation here, but are used in another province. Rav Nachman answers that the teaching speaks of kingdoms that are not particular with one another. The Gemara asks how anyone could bring the coins to Meishan if Shmuel's case is one of kingdoms that are particular, and answers that he can bring them with difficulty: they do not search, but if they find such coins they are particular.",
+          whats: "The amud opens with the end of Rav's opinion: the borrower gives the lender a coin that is in circulation at that time, which Rashi explains as the time of repayment. Shmuel says that the borrower can tell him, \"Go spend it in Meishan\". Rav Nachman finds this reasonable when the lender has a way to go to Meishan, but not when he has none. Rava objects from a teaching about redeeming onto coins, which Rashi explains is the redeeming of second tithe. It rules out coins of early kings, and Rava infers that later coins are allowed. Rashi explains that these too are not in circulation here, but are used in another province. Rav Nachman answers that the teaching speaks of kingdoms that are not particular with one another. The Gemara asks how anyone could bring the coins to Meishan if Shmuel's case is one of kingdoms that are particular, and answers that he can bring them with difficulty: they do not search, but if they find such coins they are particular.",
           hint: "Can a borrower repay with a coin that is no longer used here but is still used in Meishan?"
         },
         learning: {
@@ -345317,7 +345317,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "A coin in circulation at that time",
             speaker: "Rav (continued from 97a)",
-            text: "He gives him a coin that is in circulation at that time. Rashi explains that this means the time of repayment, since he undertook to give him a coin, and the old one is not a coin. Rashi adds that this applies where he lent him merchandise; if he lent him coins, the borrower pays him those that he lent.",
+            text: "The borrower gives the lender a coin that is in circulation at that time. Rashi explains that this means the time of repayment, since he undertook to give him a coin, and the old one is not a coin. Rashi adds that this applies where he lent him merchandise; if he lent him coins, the borrower pays him those that he lent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345332,7 +345332,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "\"Go spend it in Meishan\"",
             speaker: "Shmuel",
-            text: "The borrower can say to him, \"Go spend it in Meishan\".",
+            text: "The borrower can repay with the old coin and say to the lender, \"Go spend it in Meishan\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345374,7 +345374,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A teaching about redeeming onto coins",
             speaker: "Rava to Rav Nachman, citing a teaching",
-            text: "One may not redeem onto coins that are not in circulation. How so? If he had kozviyot coins of Jerusalem, or coins of the early kings, he may not redeem onto them. Rashi explains that this is about second tithe, and that kozviyot are coins of ben Koziva. He also brings another version, \"kozviyot, or those of Jerusalem\", in which these are two separate kinds of coin.",
+            text: "One may not redeem onto coins that are not in circulation. How so? If he had kozviyot coins of Jerusalem, or coins of the early kings, he may not redeem onto them. Rashi explains that this is about second tithe, and that kozviyot are coins of ben Koziva. He also brings another version, \"kozviyot, or those of Jerusalem\", in which kozviyot are coins of Keziv, and these are two separate kinds of coin.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345401,7 +345401,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "But later coins are allowed",
             speaker: "Rava",
-            text: "It follows that onto coins of later kings that are similar to those of the early ones, he may redeem. Rashi explains that these are used in another province but not here, and that he may redeem onto them even though he has no way to go there. This is difficult for Rav Nachman.",
+            text: "It follows that onto coins of later kings that are similar to those of the early ones, he may redeem. Rashi explains that these are used in another province but not here, and that he may redeem onto them even though he has no way to go there. This is difficult for Rav Nachman, who said that Shmuel's statement does not hold for one who has no way to go there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345422,7 +345422,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The kingdoms are not particular",
             speaker: "Rav Nachman",
-            text: "Here we are dealing with a case where the kingdoms are not particular with one another.",
+            text: "Here we are dealing with a case where the kingdoms are not particular with one another. So the teaching can allow the coins even for one who has no way to go to the other province. Shmuel spoke of kingdoms that are particular, and Rashi explains that there the lender cannot show the coins here in public to people from Meishan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345563,7 +345563,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Coins of here and coins of Babylonia: redeeming second tithe",
-          whats: "The Gemara brings another teaching: one may not redeem onto coins of here when they are in Babylonia, nor onto coins of Babylonia when they are here, but one may redeem onto coins of Babylonia when they are in Babylonia. Rashi explains that this is about second tithe, that \"here\" is Jerusalem, and that \"they\" are the coins and their owners. The first case is a difficulty, since the owner will in the end go up there, and still he may not redeem onto those coins. The Gemara answers that the kingdoms are particular with one another, and Rashi explains that they are extremely particular and do search. Then what use are Babylonian coins in Babylonia? One can buy an animal with them and bring it up to Jerusalem. The Gemara then asks from a teaching that it was instituted that the coins should circulate in Jerusalem, and Rabbi Zeira distinguishes between a time when Israel's hand is strong over the nations and a time when the nations' hand is strong over them.",
+          whats: "The Gemara brings another teaching: one may not redeem onto coins of here when they are in Babylonia, nor onto coins of Babylonia when they are here, but one may redeem onto coins of Babylonia when they are in Babylonia. Rashi explains that this is about second tithe, that \"here\" is Jerusalem, and that \"they\" are the coins and their owners. The first case is a difficulty for Shmuel, who lets a borrower repay with a coin used elsewhere if the lender has a way to go there, since the owner will in the end go up there, and still he may not redeem onto those coins. The Gemara answers that the kingdoms are particular with one another, and Rashi explains that they are extremely particular and do search. Then what use are Babylonian coins in Babylonia? One can buy an animal with them and bring it up to Jerusalem. The Gemara then asks from a teaching that it was instituted that the coins should circulate in Jerusalem, and Rabbi Zeira distinguishes between a time when Israel's hand is strong over the nations, when the coins circulate there, and a time when the nations' hand is strong over Israel.",
           hint: "If the owner will in the end go up to Jerusalem, why can he not redeem in Babylonia onto coins of here?"
         },
         learning: {
@@ -345623,7 +345623,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Even though he will go up there",
             speaker: "Gemara",
-            text: "In any case it teaches that one may not redeem onto coins of here when they are in Babylonia, even though in the end he will go up there. Rashi explains that money found in one's hand is required, and that these coins are not called coins in circulation even though he has a way to go to the place where they are used.",
+            text: "In any case it teaches that one may not redeem onto coins of here when they are in Babylonia, even though in the end he will go up there. Rashi explains that money found in one's hand is required, and that these coins are not called coins in circulation even though he has a way to go to the place where they are used. This is an objection to Shmuel, who, as Rav Nachman explained him, lets a borrower repay with a coin that is used elsewhere when the lender has a way to go there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345644,7 +345644,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The kingdoms are particular",
             speaker: "Gemara",
-            text: "Here we are dealing with a case where the kingdoms are particular with one another. Rashi explains that they are extremely particular, and search and check.",
+            text: "Here we are dealing with a case where the kingdoms are particular with one another. Rashi explains that they are extremely particular, and search and check. Shmuel spoke of a case where they do not search, and so the coins can be brought with difficulty.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345707,7 +345707,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Coins were to circulate in Jerusalem",
             speaker: "Gemara, citing a baraita",
-            text: "But was it not taught that they instituted that the coins should circulate in Jerusalem for this reason? Rashi explains the question: why then was it taught above that one may not redeem onto coins of Babylonia when they are here?",
+            text: "But was it not taught that they instituted that the coins should circulate in Jerusalem \"for this reason\"? The reason itself is not spelled out in these lines. Rashi explains the question: why then was it taught above that one may not redeem onto coins of Babylonia when they are here?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345728,7 +345728,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Two different times",
             speaker: "Rabbi Zeira",
-            text: "It is not difficult. One is at a time when Israel's hand is strong over the nations of the world, and the other is at a time when the hand of the nations of the world is strong over them.",
+            text: "It is not difficult. The teaching that the coins circulate in Jerusalem is about a time when Israel's hand is strong over the nations of the world. The teaching that one may not redeem onto coins of Babylonia in Jerusalem is about a time when the hand of the nations is strong over Israel.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345800,7 +345800,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does Rabbi Zeira answer the question from the teaching that coins should circulate in Jerusalem?",
-            answer: "The teachings speak of different times: one when Israel's hand is strong over the nations, and one when the nations' hand is strong over them.",
+            answer: "The teachings speak of different times: the coins circulate in Jerusalem when Israel's hand is strong over the nations, and one may not redeem onto Babylonian coins there when the nations' hand is strong over Israel.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346041,7 +346041,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "They added to the coin",
             speaker: "Rava to Rav Chisda",
-            text: "If one lends to another on the coin, and they added to it, what is the law? Rashi explains that this is asked according to Rav, who says that he gives him a coin of that time.",
+            text: "If one lends to another on the coin, and they added to it, making the coin larger, what is the law? Rashi explains that this is asked according to Rav, who says that the borrower gives the lender a coin of that time.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346062,7 +346062,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A coin in circulation at that time",
             speaker: "Rav Chisda",
-            text: "He gives him a coin that is in circulation at that time. Rashi explains: at the time of repayment.",
+            text: "The borrower gives the lender a coin that is in circulation at that time. Rashi explains: at the time of repayment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346113,7 +346113,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The produce has become cheaper",
             speaker: "Speaker not named",
-            text: "But the produce has become cheaper. Rashi explains that this is measured by this coin, so the one who receives it gains from the addition, and it is interest.",
+            text: "This is an objection to Rav Chisda's answer: but the produce has become cheaper. Rashi explains that this is measured by this coin, so the lender who receives it gains from the addition, and it is interest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346128,7 +346128,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Was it because of the coin?",
             speaker: "Rav Ashi",
-            text: "We look: if it became cheaper because of the coin, we deduct for him. The statement continues past the foot of the amud.",
+            text: "We look: if the produce became cheaper because of the coin, we deduct for the borrower. The statement continues past the foot of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
