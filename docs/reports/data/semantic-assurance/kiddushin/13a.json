@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "13a",
- "candidateFingerprint": "c5d9d3530e4fb18765f9cd28e246e31bf668d45eaca30445deab895e60e9e799",
+ "candidateFingerprint": "cae82e94151c07f563a502342c83a9a370ca8db217874a3206d9e6250fc683ac",
  "layerFingerprints": {
-  "writeup": "c9aa0d801c3ef0a3d27146b914cc4dfe446364af22c9c3340f9b8766a013a3df",
+  "writeup": "9b33597eb00a0818a8fa453d6e7cbf95b38d836e44974d698b3e5ffd9bcb52d7",
   "rashiEn": "e77705001612885afa957c7fa3c62272cc9728477bf91b083725a50f03790c78",
   "rashiLink": "b5c8b4a5c2831e08ce80a6d99d6f0ef5a19a4480a406c28e130289c420191b95",
   "segmentEn": "2bae433e597f75438b841a81de9c929fadc11ec0c583767f7f69f0392b6ad2aa",
@@ -122,18 +122,87 @@
     "handback": "fcbc91028e0b75be93afd60d29302ac22006eb7a94b4231220994a7e322a4016"
    },
    "ledgerEntries": 342,
-   "ledgerClaims": 495,
+   "ledgerClaims": 495
+  },
+  {
+   "reviewId": "mc1-13a-c3",
+   "contextId": "adc5b77b2c5b854af",
+   "role": "confirmation",
+   "candidateFingerprint": "cae82e94151c07f563a502342c83a9a370ca8db217874a3206d9e6250fc683ac",
+   "reviewerModel": "opus",
+   "agentId": "adc5b77b2c5b854af",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9748f90a3a1c38348e1efc88cdc4513cad0bda112571f36659dc7bc342369b73",
+    "handback": "bf9edfc1167a0bf138b229d4c74e3fcbee04b474f29635424235b54d95b2af33",
+    "key": "bf16d7d498f9a34d55ac442d1fe660dc9cf233f61c707687133111c9c24637d1"
+   }
+  },
+  {
+   "reviewId": "mc1-13a-c4",
+   "contextId": "a75d31b8eadd952c2",
+   "role": "confirmation",
+   "candidateFingerprint": "cae82e94151c07f563a502342c83a9a370ca8db217874a3206d9e6250fc683ac",
+   "reviewerModel": "sonnet",
+   "agentId": "a75d31b8eadd952c2",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "c4088d712b99d45f1aeab265bbf9d55db15e07082116e0070bc10e554a1acc28",
+    "handback": "6a51e921a8a141fabc53aa03b8a0d1ca6cf6e22d75a7444e97806c73c3b3dcad",
+    "key": "c2c1f3ff46a9d274ce7e9f588d6cdae3ff18755e3cdd466412f4e541650d9f95"
+   }
+  },
+  {
+   "reviewId": "mc1-13a-l2",
+   "contextId": "a2526972279e50124",
+   "role": "ledger",
+   "candidateFingerprint": "cae82e94151c07f563a502342c83a9a370ca8db217874a3206d9e6250fc683ac",
+   "reviewerModel": "sonnet",
+   "agentId": "a2526972279e50124",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "126ad08ae456675982f6b0ded2ec0170970e7ee6a3b22fac5407d8be90dfbba3",
+    "handback": "962122b1c13881a1a47007033ac2e4bdf71d9e6e605d6e7db25b0ef4bd469348"
+   },
+   "ledgerEntries": 342,
+   "ledgerClaims": 396,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "368c92188202b8ddd9a3785d33ee5af7df00b13b23f166016a54dee3e0a60594",
- "independentRulingsSha256": "7177c2c5d9b13bfb5598a23abe49e7e4513082e35fc473ef432139824d2ce2b5",
+ "adjudicationSha256": "fdc0d3bf0e9d58ce786fb7eb809b091f2e4a60d66faeea0d3669053b47f83256",
+ "independentRulingsSha256": "91df1caa7154b877fd194bbfff80d1c62ba1ed0ddd03f8276664893b4b7434d1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-13a-c4 F20 (S3), segments[kiddushin-013a-l28].en: Hebrew: מאי רצתה ומאי לא רצתה. Sefaria's English names a speaker where the Hebrew names none; it can be read as his own words going on. Owner's layer; logged."
+ ],
  "limitations": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
@@ -141,6 +210,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which case is the deposit and which the mat, Rashi's source for exchange, and what the question about swearing asks."
  ]
 }

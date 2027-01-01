@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-13a-c3",
+ "daf": "13a",
+ "pageReading": "Lines 1-4: Rava's proof (from 12b): \"did not want\" is silence, so silence after the money is given is nothing. 5-10: in Pum Nahara, in the name of Rav Huna son of Rav Yehoshua: a deposit differs, she fears liability; betrothal money she should throw away. 10-12: Rav Achai: do all women know the law? 12-15: Rav Acha bar Rav asks Ravina: we did not hear it, you who did, be concerned. 15-20: belt snatched and taken back in silence; Rav Nachman: she can say I took my own. 20-22: Rava objects from the robbed or snatched sela; answer: arranged match. 23-33: source, baraita of the owed sela: \"did not want\" is silence and she is not betrothed. 34-37: the two teachings are settled by arranged or not. 37-41: Rabbi Yaakov reports Rabbi Asi in the name of Rabbi Mani: land not for less than a peruta; the contrary baraita is about exchange with a vessel. 41-49: Shmuel: one who does not know divorce and betrothal should not deal with them; Rabbi Yochanan: harder than the flood; Hosea, Rav Yosef's translation, the fish; only for all sins? no, because of swearing; perhaps swearing is separate: open at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "משמיה דרב הונא בריה דרב יהושע"
+   },
+   "problem": "The challenge is cited in the name of Rav Huna son of Rav Yehoshua. Ravina is a different sage, the one who was asked the question on lines 12 to 15. The page summary names him correctly.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שלחה רב אחא בר רב לקמיה דרבינא"
+   },
+   "problem": "Rav Acha bar Rav sent the question to Ravina, and Ravina answered \"we did not hear it\". The write-up names Rav Huna as the one asked and the one answering.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ונתני מקודשת סתם כי התם"
+   },
+   "problem": "No speaker is named on these lines. The step is the anonymous Gemara's rejection of its own proposal, as the steps before and after it are labelled.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הא דשדיך הא דלא שדיך"
+   },
+   "problem": "Only two teachings are set against each other: the robbed or snatched sela (betrothed) and the owed sela (not betrothed). The fields themselves go on to \"one\" and \"the other\".",
+   "fix": "two teachings"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הא דשדיך הא דלא שדיך"
+   },
+   "problem": "Silence is read in two ways, by whether the match was arranged beforehand or not. No third reading stands on the page.",
+   "fix": "read in two ways"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content from outside the topic's range",
+   "quote": "a woman's silence after the money was given is nothing: it does not make a betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שתיקה דלאחר מתן מעות ולא כלום היא"
+   },
+   "problem": "This sentence, including \"the proof at the start of this topic\", belongs to topic 1 (lines 1 to 4). Nothing on lines 37 to 41 speaks of silence.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is by exchange, and cites the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "בחליפין שלף איש נעלו"
+   },
+   "problem": "It is Rashi who adds \"by exchange\" here and who cites Ruth. The Gemara cites no verse on these lines.",
+   "fix": "Rashi explains that this is by exchange, and cites the verse"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "rulings on permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דיינים המורים הוראה בעריות"
+   },
+   "problem": "עריות are the forbidden relations. \"Permitted\" reverses Rashi's words, and it disagrees with step 2 of the same topic.",
+   "fix": "rulings on forbidden relations"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Asi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר ר' אסי אמר רבי יוחנן וקשין לעולם"
+   },
+   "problem": "No line rules that the halacha follows Rabbi Asi. He only reports Rabbi Yochanan's saying, and the topic ends with an open question.",
+   "fix": "Leave empty, or give only Shmuel's own rule, named as his."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another Rashi line",
+   "quote": "when the money was given, she is betrothed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כי אמרה לא נמי הוו קידושין"
+   },
+   "problem": "The Hebrew asks in astonishment whether it would be a betrothal even when she said no. The English is that of Rashi 27 and states that she is betrothed.",
+   "fix": "\"Would it also be a betrothal when she said no\" - in astonishment. \"That she was silent\" - and the \"she did not want\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another Rashi line",
+   "quote": "Would it also be a betrothal when she said no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "בשעת מתן מעות מקודשת"
+   },
+   "problem": "The Hebrew quotes the deposit baraita, \"when the money was given, she is betrothed\", and then opens the next comment. The English is that of Rashi 1.",
+   "fix": "\"when the money was given, she is betrothed\". \"She did not want,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "become exempt to guard it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דהא לא נתחייבה בשמירתה"
+   },
+   "problem": "נתחייבה is \"became obligated\". Rashi's point is that she never took on a duty to guard the money.",
+   "fix": "become obligated to guard it; and since she did not throw them away,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "where he does give payment. \"One who takes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "גזל דלא יהיב דמי"
+   },
+   "problem": "Rashi defines robbery as where he does NOT give payment, in contrast with the one who takes by force, who does.",
+   "fix": "\"Robbery\" - where he does not give payment."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 667,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

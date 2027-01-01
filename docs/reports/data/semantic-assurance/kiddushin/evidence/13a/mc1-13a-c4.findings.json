@@ -1,0 +1,405 @@
+{
+ "reviewId": "mc1-13a-c4",
+ "daf": "13a",
+ "pageReading": "L1-4: Rava's argument continued: if 'no' still betroths? so lo ratzta = silence; silence after money is nothing. L5-10: Pum Nahara in name of Rav Huna b. Rav Yehoshua: deposit differs; here she should throw it. L10-15: Rav Achai: women don't know law; Rav Acha bar Rav asks Ravina; Ravina: we did not hear it, you who did be concerned. L15-20: belt seller; took silently; Rav Nachman: I took my own. L20-37: Rava objects from snatched sela; match arranged; baraita of owed sela; lo ratzta = silent; so arranged vs not. L37-41: Rabbi Asi's death; R. Yaakov: land not under peruta; baraita; answered as chalifin. L41-48: Shmuel; R. Yochanan: worse than flood; Rav Yosef's targum; fish; swearing alone; open question. L49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "In Pum Nahara they raised a difficulty in the name of Rav Huna son of Ravina",
+   "problem": "The sage is Rav Huna son of Rav Yehoshua. The same field also says the question was sent to Rav Yehoshua, who answered, but it was sent to Ravina.",
+   "fix": "Rav Huna son of Rav Yehoshua; sent to Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דרב הונא בריה דרב יהושע"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Acha bar Rav sent the question to Rav Yehoshua",
+   "problem": "The question was sent to Ravina, who answered.",
+   "fix": "Rav Acha bar Rav sent the question to Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לקמיה דרבינא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Yehoshua says that he did not hear the statement of Rav Huna son of Ravina",
+   "problem": "Ravina answered, about the statement of Rav Huna son of Rav Yehoshua.",
+   "fix": "Ravina says that he did not hear the statement of Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לקמיה דרבינא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rav Huna son of Ravina, cited in Pum Nahara",
+   "problem": "Wrong patronymic.",
+   "fix": "Rav Huna son of Rav Yehoshua, cited in Pum Nahara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דרב הונא בריה דרב יהושע"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "sent to Rav Yehoshua",
+   "problem": "The recipient is Ravina.",
+   "fix": "A question sent to Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לקמיה דרבינא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Yehoshua",
+   "problem": "Ravina answers.",
+   "fix": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לקמיה דרבינא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "We did not hear this statement of Rav Huna son of Ravina",
+   "problem": "The statement is Rav Huna son of Rav Yehoshua's.",
+   "fix": "Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא דרב הונא בריה דרב יהושע"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "In the name of Rav Huna son of Ravina",
+   "problem": "Wrong patronymic.",
+   "fix": "Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דרב הונא בריה דרב יהושע"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Yehoshua said, \"We did not hear this statement.\"",
+   "problem": "Ravina said it.",
+   "fix": "Ravina said...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לקמיה דרבינא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "Rabbi Yochanan says that such people are harder on the world than the generation of the flood.",
+   "problem": "The takeaway of the silence topic (lines 1-15) carries Shmuel's and Rabbi Yochanan's statements from lines 42-44.",
+   "fix": "Delete the last two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "כל שאינו יודע בטיב גיטין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "\"There\" and \"here\" are three different cases",
+   "problem": "There are two cases: the deposit and the betrothal.",
+   "fix": "\"There\" and \"here\" are two different cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "התם בתורת פקדון יהבינהו ניהלה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker not named",
+   "quote": "Rav Nachman",
+   "problem": "Line 33 names no speaker and the neighbouring steps are labelled Gemara; the formula repeats Rav Nachman's.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "According to the Gemara's reading of the Mishnah",
+   "problem": "The teaching is a baraita (דתניא), not a Mishnah.",
+   "fix": "According to the Gemara's reading of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ומנא תימרא דשני לן בין שדיך ודלא שדיך דתניא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "The baraita disagrees with the report about a woman",
+   "problem": "The baraita agrees about a woman and differs only about land.",
+   "fix": "The baraita agrees with the report about a woman and disagrees only about land...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אע\"פ שאין אשה נקנית בפחות משוה פרוטה קרקע נקנית בפחות מש\"פ"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rav Yosef.",
+   "problem": "Rav Yosef only translates a verse; the page states no such ruling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "כדמתרגם רב יוסף"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed negation",
+   "quote": "if she throws them she will not be exempt",
+   "problem": "לא תחייב means she will not be liable; 'not exempt' says the opposite.",
+   "fix": "if she throws them she will not be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אי שדיא להו לא תחייב"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "like \"and so they would spread\" (Exodus 1): having children.",
+   "problem": "This is line 49's English; line 22 says she was silent because she is pleased.",
+   "fix": "when she was silent, it is because she is pleased.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כי שתקה משום דניחא לה הוא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "when she was silent, it is because she is pleased.",
+   "problem": "This is line 22's English; line 49 explains 'burst out' by Exodus 1.",
+   "fix": "like \"and so they would spread\" (Exodus 1): having children.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "כמו וכן יפרוץ"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed negation",
+   "quote": "he is giving her anything",
+   "problem": "The Hebrew says he is not giving her anything.",
+   "fix": "he is not giving her anything.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "לא קיהיב לה מידי"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "speaker not in the Hebrew",
+   "quote": "Rav Naḥman clarifies",
+   "problem": "The Hebrew names no speaker here.",
+   "fix": "The Gemara clarifies",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013a-l28",
+    "quote": "מאי ״רָצְתָה״ וּמַאי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse wording and verse numbers checked from memory only."
+ ]
+}
