@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "84b",
- "candidateFingerprint": "131197441d3ae3fe5d299f058f8408ffe850d19434591c2d38b85e12241ee6e6",
+ "candidateFingerprint": "9b2ca88f23835dcc156b744c0e9ab3e1c984f10144d98a76b8a27330ae8f07b8",
  "layerFingerprints": {
-  "writeup": "09f7a1e35249098c0859aa3a79dc181905f818f4d001cd568e388e69d466a42a",
+  "writeup": "e6aca531d5349187409647fc80721f7b0647eb72126ec41c4442163521cb9600",
   "rashiEn": "ff9e41973f491042451017045b8af53f84b424a006b687e7b2c2c777993061cd",
   "rashiLink": "0ef0bca13a06ae53583ba18107848e3cf400aca644ce9c93eb52dd5ab09d0e45",
   "segmentEn": "a42816e8f55dd578bd29ed8d9bddd93e8034d0a5dc09641273d1347e4b908856",
@@ -194,22 +194,90 @@
     "handback": "821fc026642260abe210a1de50f29d73f8111b6277f31ec63f54b7e739f25046"
    },
    "ledgerEntries": 226,
-   "ledgerClaims": 404,
+   "ledgerClaims": 404
+  },
+  {
+   "reviewId": "mc1-84b-c5",
+   "contextId": "a5de1ce3358877da9",
+   "role": "confirmation",
+   "candidateFingerprint": "9b2ca88f23835dcc156b744c0e9ab3e1c984f10144d98a76b8a27330ae8f07b8",
+   "reviewerModel": "opus",
+   "agentId": "a5de1ce3358877da9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "00ba483da7975d82d44697dadb4a0f4c953bd6bbdfa8228df214ed75a79f5ffc",
+    "handback": "185fe2b75d4d90f8b4a2e763b1fac386afad2e2e0536451118ee10f31821d2a9",
+    "key": "eced971e8b90d2f0a2ae5cead88e1f35ff57d2590e2f3af3ae7431aa793036f4"
+   }
+  },
+  {
+   "reviewId": "mc1-84b-c6",
+   "contextId": "a54fc2c7b412f23d4",
+   "role": "confirmation",
+   "candidateFingerprint": "9b2ca88f23835dcc156b744c0e9ab3e1c984f10144d98a76b8a27330ae8f07b8",
+   "reviewerModel": "sonnet",
+   "agentId": "a54fc2c7b412f23d4",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "99a34f0f7d7390fa0b623b52a2cfa02df8f8a67caeb32094c7971c58f20b4e78",
+    "handback": "dbfb29cc4897900392ae2541be3777fd96fe01fa496a3cdacba1965f2f80e782",
+    "key": "1c3ccc7f6fddc669f1fa85eafed05552e29a76a09c79c9c0a7ae1fb324502596"
+   }
+  },
+  {
+   "reviewId": "mc1-84b-l3",
+   "contextId": "a17368fe8f65963b9",
+   "role": "ledger",
+   "candidateFingerprint": "9b2ca88f23835dcc156b744c0e9ab3e1c984f10144d98a76b8a27330ae8f07b8",
+   "reviewerModel": "sonnet",
+   "agentId": "a17368fe8f65963b9",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "424759efded22042bdf7389658286f48c59a5be494ebd01667792998b1195cc1",
+    "handback": "7165db70c5b1cd06598a0a786fc9cde2c2b5c03a9bd4fa15956424b990e2b6d3"
+   },
+   "ledgerEntries": 226,
+   "ledgerClaims": 313,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "ebe8c49439dcc045d3452b084243b320badb5a2d0b39ecc0478ace6649fcc9c2",
- "independentRulingsSha256": "47805202194511fe0c1cc224f9f1a2070dede5f1518c330281d1a1d4265a4e6e",
+ "adjudicationSha256": "35d6a9a612e06e49668eee676368c7916353a23ca803ebee64416552b0f87734",
+ "independentRulingsSha256": "cf089e9fbe6d3ca9e70d2a3bd6ea286b9e9cc25d8f9ecfc38ac4fc1cbf6867dd",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-84b-c3 F15"
  ],
  "ownerLayerFlags": [
-  "mc1-84b-c3 F15: segments[yoma-084b-l34].en: The gloss says there are lives in the burning courtyard and that the added point is stopping the spread as such. Rashi says the fire is in this courtyard and the endangered lives are in the other, sick people or minors. Compared with Steinsaltz's Hebrew, Rashi, Goldschmidt and Rabbeinu Chananel on 2026-12-22: Steinsaltz speaks of danger to people in the other courtyard, which the English shortens; ruled minor and left as is."
+  "mc1-84b-c3 F15: segments[yoma-084b-l34].en: The gloss says there are lives in the burning courtyard and that the added point is stopping the spread as such. Rashi says the fire is in this courtyard and the endangered lives are in the other, sick people or minors. Compared with Steinsaltz's Hebrew, Rashi, Goldschmidt and Rabbeinu Chananel on 2026-12-22: Steinsaltz speaks of danger to people in the other courtyard, which the English shortens; ruled minor and left as is.",
+  "mc1-84b-c5 F14 (S3), segments[yoma-084b-l41].en: Hebrew: הא דפרוש כולהו. Sefaria's English gives another reason than Rashi for the same ruling. Our own text is not affected. Owner's layer; logged."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -221,6 +289,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 81a to 88a (222 lines, 36 placements; docs/reports/rashi-step6-batch-measured-81a-88a-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 81a to 88a was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-81a-88a-2026-12-22.md).",
-  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings."
+  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which two rulings are meant, why he may die by the coming Shabbat, that the even though remarks are the Gemara's, and that the discussion breaks off at the page end."
  ]
 }
