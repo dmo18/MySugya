@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-75b-c6",
+ "daf": "75b",
+ "pageReading": "L1-9 (Rav Ashi, continued): inference from the Mishnah: only where theft is by two witnesses and slaughter by one or self, so no principal self-obligation, is self-admission like one witness; not where theft too rests on one witness or self. L9-16: baraita 'I stole but did not slaughter'; long wording implies slaughter admission is no admission. L16-19: rejected; the case itself is taught, five-payment not four or three. L19-23: kitnaei: baraita of two and two witnesses, Sumakhos. L23-26: neither clause. L26-33: another case; Rabbis: slaughter admission counts, Sumakhos: not. L33-40: Rav Acha b. Rav Ika: dispute is testimony not subject to hazama. L40-42: objection and answer (day and hour). L42-43: principal question, R. Elazar in name of Rav begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "על פי שנים"
+   },
+   "problem": "The theft was shown by two witnesses, not three.",
+   "fix": "two (witnesses)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's inference put in the Gemara's mouth",
+   "quote": "The Gemara states that we would then have learned that admitting only the slaughter is an admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ושמעינן מינה תרתי"
+   },
+   "problem": "The Gemara only asks why the baraita did not teach the shorter cases. What would have been learned from them is Rashi's explanation.",
+   "fix": "Rashi explains that we would then have learned that admitting only the slaughter is an admission."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "In this case both sides treat the theft as admitted because of the witnesses. They differ over whether the admission of the slaughter still counts.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ובהודאת טביחה קמיפלגי"
+   },
+   "problem": "These sentences describe the dispute of Sumakhos and the Rabbis (lines 29-32, next topic). In this topic's baraita there are no two sides, and the thief denied the slaughter.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 names",
+   "quote": "Rav Ika son of Rav Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב אחא בריה דרב איקא"
+   },
+   "problem": "The names are reversed: the speaker is Rav Acha son of Rav Ika.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rav Acha's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב אחא בריה דרב איקא"
+   },
+   "problem": "The page states no ruling; it only offers a second explanation of the Tannaitic dispute, and the topic ends mid-answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "could have admitted and been obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "דמודה ומיפטר"
+   },
+   "problem": "Rashi says he might have admitted and been exempt from the double payment, not obligated.",
+   "fix": "could have admitted and been exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "And that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ומה דמחייב"
+   },
+   "problem": "The Hebrew says that he is obligated (for principal and double payment), not exempt.",
+   "fix": "And that he is liable"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "say that they did this because they were afraid that witnesses would come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "עלמא הודאה דטביחה"
+   },
+   "problem": "The English of Rashi lines 48 and 62 is swapped: line 48 reads 'everyone [holds] an admission of slaughter without an admission', line 62 'say that they did this because they were afraid...'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "[and does serve] to exempt him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לאו כלום היא לפוטרו"
+   },
+   "problem": "Rashi says the admission of slaughter without one of theft is worth nothing to exempt him where there are witnesses. The bracket says that it does exempt him.",
+   "fix": "is nothing to exempt him where there are"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אלא הא קמ\"ל"
+   },
+   "problem": "This step is still Rav Ashi's proof from the baraita (the answer to his own question), as the previous steps are labelled.",
+   "fix": "Rav Ashi (continued from 75a)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 221,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Talmudic text against outside editions (not permitted)"
+ ]
+}
