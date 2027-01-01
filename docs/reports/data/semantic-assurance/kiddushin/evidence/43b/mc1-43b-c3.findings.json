@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-43b-c3",
+ "daf": "43b",
+ "pageReading": "Lines 1-5: Rav Nachman's ruling (from 43a) that two agents are also the witnesses applies to monetary law too; the Gemara shows why betrothal (they come to forbid her), divorce (an agent may have set eyes on her; but a woman is not fit for two) and money (they may divide it) were all needed. 6-11: what does he hold about a loan before witnesses? If repayment needs witnesses the agents are interested parties; rather it does not, and since they could say they returned it to the borrower they can say they paid the lender. 12-14: the Gemara: now that the oath of heset was instituted, the agents swear they gave, the lender swears he did not take, the borrower pays. 14-19: the lemma of the mishna, then the mishna elsewhere: a betrothed na'arah, she and her father receive her get; Rabbi Yehuda: two hands do not acquire as one, only her father; whoever cannot guard her get cannot be divorced. 19-22: Reish Lakish: the same dispute in betrothal; Rabbi Yochanan: in betrothal all agree her father and not she. 22-26: Rabbi Yosei son of Rabbi Chanina explains Rabbi Yochanan according to the Rabbis. 26-28: an objection from ma'amar opens and is cut off; line 28 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "In betrothal the two come to make her permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "משום דלמיסרה קאתי"
+   },
+   "problem": "The agents come to make her forbidden (to everyone else), not permitted. The sentence also stops making sense with the reason that follows.",
+   "fix": "In betrothal the two come to make her forbidden"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "According to the reason given for Rabbi Yochanan, an act that brings her back into her father's authority and an act that takes her out of it need not follow the same rule.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מאי טעמיה דר' יוחנן אליבא דרבנן"
+   },
+   "problem": "This belongs to the second topic (lines 22-26), not to the topic on lines 1-14; \"her\" has no referent here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: why would they lie to make her forbidden to themselves and to the whole world?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הלכך מה להם לאוסרה עליהם ועל כל העולם בשקר"
+   },
+   "problem": "The argument about lying is Rashi's; the Gemara says only that they come to make her forbidden.",
+   "fix": "Rashi explains: why would they lie ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman (continued from 43a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והשתא דתקון רבנן שבועת היסת"
+   },
+   "problem": "Lines 12-14 are the Gemara's comment on how the law stands now that the oath of heset was instituted. After the Gemara has asked what Rav Nachman holds and answered, this is not a continuation of his statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבי יהודה אין שתי ידים זוכות כאחד"
+   },
+   "problem": "\"Two hands do not acquire as one; rather, her father receives it\" is said by Rabbi Yehuda in the mishna, not by Reish Lakish. The page summary has it right.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר ר\"ל כמחלוקת לגירושין כך מחלוקת לקידושין"
+   },
+   "problem": "The statement that the same dispute applies to betrothal is Reish Lakish's, and it is he who disputes with Rabbi Yochanan.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "for Reish Lakish she is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ולר' יהודה אינה מקודשת"
+   },
+   "problem": "Rashi says that for Rabbi Yehuda she is not betrothed.",
+   "fix": "for Rabbi Yehuda she is not"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "People who have an interest in what they say are not ordinary witnesses. Whether the agents have such an interest depends on what else they could have said.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני נוגעים בעדות נינהו"
+   },
+   "problem": "These sentences belong to the first topic (lines 6-14); nothing in lines 14-28 speaks of agents or interested witnesses.",
+   "fix": "Delete the two sentences."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, wrong ruling",
+   "quote": "The halacha follows Rabbi Chanina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ר' יוסי בר' חנינא מאי טעמיה דר' יוחנן"
+   },
+   "problem": "No ruling is given on these lines, and no Rabbi Chanina rules here; Rabbi Yosei son of Rabbi Chanina only explains Rabbi Yochanan. The topic's own resolution says the dispute is open.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "They come to make her permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלמיסרה קאתי"
+   },
+   "problem": "The word means to make her forbidden.",
+   "fix": "\"They come to make her forbidden\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "they do even have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואין עליהם אפי' שבועה"
+   },
+   "problem": "Rashi says they do not even have an oath to take.",
+   "fix": "and they do not even have"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the same is so for a minor, and the reason they dispute about a na'arah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "הקצוב בשבועות"
+   },
+   "problem": "This is the English of Rashi line 37. Line 30 says the law is set out in Shevuot (44b) about a shopkeeper.",
+   "fix": "set out in Shevuot (44b) about a shopkeeper"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "set out in Shevuot (44b) about a shopkeeper",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לקטנה והאי דפליגי בנערה"
+   },
+   "problem": "This is the English of Rashi line 30. Line 37 says the same is so for a minor, and the reason they dispute about a na'arah (is to show Rabbi Yehuda's reach).",
+   "fix": "the same is so for a minor, and the reason they dispute about a na'arah"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "P19, unsettled line",
+   "quote": "<b>we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l26",
+    "quote": "מֵרְשׁוּת אָבִיהָ, וּתְנַן"
+   },
+   "problem": "The Hebrew opens the quotation with the Mishnah formula ותנן and the gloss calls it a baraita. This line is not among those P19 lists as settled.",
+   "fix": "we learned (in a mishna), unless an outside check shows it is a baraita",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against the Hebrew",
+   "quote": "If the young woman is able to acquire an item on her own, her father cannot receive her bill of divorce.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l14",
+    "quote": "אֶלָּא אָבִיהָ\nמְקַבֵּל אֶת גִּיטָּהּ"
+   },
+   "problem": "The gloss makes Rabbi Yehuda say that the father cannot receive the bill of a young woman who can acquire for herself; his words, about this very young woman, are that her father receives it.",
+   "fix": "Drop the gloss, or: therefore she cannot receive it alongside her father.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 260,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the source opened by ותנן at line 27 is a mishnah or a baraita: only its first words are on the next amud."
+ ]
+}

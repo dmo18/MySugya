@@ -1,0 +1,461 @@
+{
+ "reviewId": "mc1-43b-c4",
+ "daf": "43b",
+ "pageReading": "Lines 1-14: conclusion of Rav Nachman's rule that two agents are witnesses, also in money (1); why betrothal, divorce and money each were needed (1-5); what he holds about repaying before witnesses (6-9); answer by migo (9-11); after the heset oath both sides swear and the borrower pays (12-14). Lines 14-28: mishna 'a man betroths'; the mishna in Gittin on a betrothed naarah's get, Rabbi Yehuda, guarding the get (14-19); Reish Lakish vs Rabbi Yochanan on betrothal (19-22); Rabbi Yosei b. Rabbi Chanina's reason (23-26); objection from ma'amar, open at the foot (26-28).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The ruling that three agents are also the witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "two agents, through two people, a woman cannot belong to two, the two might divide it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What could three agents gain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "What could two agents gain"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three people sent to repay a loan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "the two people sent to repay a loan"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "through three people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "through two people"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are believed there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "the two are believed there"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a woman is not fit for three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לבי תרי לא חזיא"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "a woman is not fit for two; since they are two; these two divide it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "if a man tells three people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "if a man tells two people"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three agents' word",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "the two agents' word"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three agents are believed about divorce",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לבי תרי לא חזיא"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "two agents; a woman is not fit for two, but two people can divide money"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "hands money to three agents",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ע\"י שנים"
+   },
+   "problem": "The agents are two, not three (Rashi 1: through two; 'two' is used throughout).",
+   "fix": "two agents"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "why would they make her permitted to them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לאוסרה עליהם ועל כל העולם"
+   },
+   "problem": "Rashi says 'make her forbidden', not permitted.",
+   "fix": "so why would they make her forbidden to themselves and to the whole world by a lie?"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "once she is married her father has no authority over her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דתקון רבנן שבועת היסת"
+   },
+   "problem": "Line 17's English is a translation of a different line (42), nothing to do with the oath.",
+   "fix": "that the Sages instituted the oath of heset - for even"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "that the Sages instituted the oath of heset",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מן הנישואין היא ולא אביה"
+   },
+   "problem": "Line 42's English is that of line 17.",
+   "fix": "from marriage, she and not her father, for once she is married her father has no authority over her. \"There are not"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped 'not')",
+   "quote": "about money, they are suspected about an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אממונא לא חשידי אשבועתא"
+   },
+   "problem": "Rashi says they are not suspected about an oath.",
+   "fix": "about money, they are not suspected about an oath. Therefore"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina says that the same dispute applies to betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר ר\"ל כמחלוקת לגירושין"
+   },
+   "problem": "The speaker is Reish Lakish.",
+   "fix": "Reish Lakish says"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina and Rabbi Yochanan remain in dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר ר\"ל כמחלוקת לגירושין"
+   },
+   "problem": "The disputant is Reish Lakish.",
+   "fix": "Reish Lakish and Rabbi Yochanan"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר ר\"ל כמחלוקת לגירושין"
+   },
+   "problem": "This step is Reish Lakish's statement.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1/P8 wrong name",
+   "quote": "Rabbi Yosei son of Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ר' יוסי בר' חנינא"
+   },
+   "problem": "He is Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מקדש את בתו: תנן התם"
+   },
+   "problem": "The quotation of the mishna and turn to another mishna is by the Gemara; Reish Lakish speaks only from line 19.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic",
+   "quote": "People who have an interest in what they say are not ordinary witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אביה בין היא ובין אביה"
+   },
+   "problem": "Sentences about agents and witnesses from the first topic are stated in the topic on a young woman's get, where nothing says this.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not on the page",
+   "quote": "Rabbi Yehuda's view is the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבי יהודה אין שתי ידים"
+   },
+   "problem": "No line on the amud rules like Rabbi Yehuda.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F22",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "P19 wrong layer",
+   "quote": "we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l26",
+    "quote": "אָבִיהָ, וּתְנַן"
+   },
+   "problem": "The Hebrew cites with the Mishnah formula utnan, the English calls it a baraita.",
+   "fix": "we learned in a mishna",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וכן בדיני ממונות"
+   },
+   "problem": "The amud opens inside Rav Nachman's statement begun on 43a.",
+   "fix": "Rav Nachman (continued from 43a)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Wording against outside editions"
+ ]
+}
