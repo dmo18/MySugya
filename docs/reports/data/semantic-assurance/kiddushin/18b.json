@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "18b",
- "candidateFingerprint": "59f3610c178ede5f19ca3e923f328de8b9535fcdb43ecc8a7d8e83078692b16a",
+ "candidateFingerprint": "db9ad06a9e79f3e51c92185dcf5dab971a2a58c45dee96d5c3a7d32dea6af345",
  "layerFingerprints": {
-  "writeup": "303a3426bf5315d348b92483df7d7573d703be7252521c85a698912204f73c94",
+  "writeup": "a91fa5f60d59fe56c0a6f9f0f01a990fe5e22040de948eb64ecbb3f6f7dd0c65",
   "rashiEn": "fe774d66d5e5b2655a7a095e21563bc3072704b9d9354120883871558d0443c7",
   "rashiLink": "b9efccd7fd056bb965b1f5b5803bd40c824a640b61a0f9999744b8be7ce9bd84",
   "segmentEn": "56be25a2915aa23265f9c1b51db62e73132c1dd0b535a80ff8055cecde7c67e2",
@@ -127,16 +127,83 @@
     "handback": "843f44bfe44d791e489a8eddc656027603497de4382a2c444c4babb0e0ce3067"
    },
    "ledgerEntries": 240,
-   "ledgerClaims": 352,
+   "ledgerClaims": 352
+  },
+  {
+   "reviewId": "mc1-18b-c3",
+   "contextId": "a4c88546a3f06e00d",
+   "role": "confirmation",
+   "candidateFingerprint": "db9ad06a9e79f3e51c92185dcf5dab971a2a58c45dee96d5c3a7d32dea6af345",
+   "reviewerModel": "opus",
+   "agentId": "a4c88546a3f06e00d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "630e3f463e8c88bac7800acbae12bda3172c6975da44903610ac56a56d64c592",
+    "handback": "580534c0b3c3849a3dd7bee016f47f5fb51c92f0ca2b841ed6de94e6d0ba7305",
+    "key": "2306eae81ea18ec7db10b9d213852d2cdb2c1bdd050b0a4c2c911ecf63eef4a7"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-c4",
+   "contextId": "aba472424ee4afdce",
+   "role": "confirmation",
+   "candidateFingerprint": "db9ad06a9e79f3e51c92185dcf5dab971a2a58c45dee96d5c3a7d32dea6af345",
+   "reviewerModel": "sonnet",
+   "agentId": "aba472424ee4afdce",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "4e52dbbd116ce68e354ee9ee0aa1684d1734f8832441154b512a9a9485c68c91",
+    "handback": "a2c2fada72521902a68f728b4b0eca4c21b06934dd6d3597ad86874d6f625681",
+    "key": "dec8dc5a49ad2a4e42470e28e5948ffd3644b53d7df0f17456ee8f0fe4d630f1"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-l2",
+   "contextId": "ac0d3ef44af76baf0",
+   "role": "ledger",
+   "candidateFingerprint": "db9ad06a9e79f3e51c92185dcf5dab971a2a58c45dee96d5c3a7d32dea6af345",
+   "reviewerModel": "sonnet",
+   "agentId": "ac0d3ef44af76baf0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "7da281d15c56e1f653b3234147867bdaa343c4d977e14c7f6f70bf18fed7b64e",
+    "handback": "48b54ffc9bea07588ece7538c4bbc63659595f4ac83aa0dc280f0c9be204cbf9"
+   },
+   "ledgerEntries": 240,
+   "ledgerClaims": 318,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6c2c3b1c8edeca1e3b207139a747c13a5f7279fe13617c8954c92595dd0200a1",
- "independentRulingsSha256": "d95bfe532b6fddfebc0ab290efbcba49a9cf074aee99b0041147b46b54f5df2b",
+ "adjudicationSha256": "f783e5c7655d343dabf1347240532013869b209defc9c2287916ee0aa958075d",
+ "independentRulingsSha256": "e36c15a8e2eeb2a43f4df0f6ba8ab93eafb24d0defd8c9667cfaca827048d55b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-18b-d1 F15",
@@ -153,6 +220,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added when the father may sell her again, why the question about yiud matters, and why the betrothal of yiud is not her father's."
  ]
 }

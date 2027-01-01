@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-18b-c4",
+ "daf": "18b",
+ "pageReading": "Lines 1-3 Rabbi Akiva (spread garment) and Rabbi Eliezer (betrayed) on when he may no longer sell; 3-6 the Gemara: written form, read form, Rabbi Shimon both. 6-8 Rabba bar Avuh asks whether yiud makes marriage or betrothal. 8-13 proof for betrothal from the garment teaching; 13-16 Rav Nachman bar Yitzchak: ordinary betrothal. 16-19 baraita on relatives and widow; 19-23 which widow; 23-26 Rabbi Yitzchak via Rav Amram: yiud, per Rabbi Yosei son of Rabbi Yehuda; 26-33 proof, counter, distinction; 33-35 challenge, unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "you declare [them] invalid, the written form is not expounded. But here it is possible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ודריש ליה נמי כר\"ע"
+   },
+   "problem": "The English belongs to another line. The Hebrew says he also expounds it like Rabbi Akiva, once he has spread.",
+   "fix": "and he also expounds it like Rabbi Akiva: once he has spread"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and he also expounds it like Rabbi Akiva: once he has spread",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "תפסול לא תדרש מסורת"
+   },
+   "problem": "The English belongs to another line. The Hebrew says: you declare invalid, the written form is not expounded, but here one can.",
+   "fix": "you declare [them] invalid, the written form is not expounded. But here it is possible"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "walls you have declared invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "דפנות הכשרת לא תדרש מקרא"
+   },
+   "problem": "הכשרת means declared valid, not invalid.",
+   "fix": "walls you have declared valid, the read form is not expounded, and if"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "was given for betrothal, and when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "לאו לקידושין ניתנו"
+   },
+   "problem": "Rashi says the original money was not given for betrothal; the English says the opposite.",
+   "fix": "was not given for betrothal, and when"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "ר\"א סבר יש אם למסורת"
+   },
+   "problem": "The written-form view is Rabbi Eliezer's, not Rabbi Akiva's.",
+   "fix": "Gemara, explaining Rabbi Eliezer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Her betrothal by yiud differs from a betrothal made by her father. Can the same be said of a marriage?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "שאני אירוסין דידה מאירוסין דאביה"
+   },
+   "problem": "These sentences come from the third topic (lines 30 to 35); nothing in lines 1 to 6 says this.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rav Nachman bar Yitzchak bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בעי רבה בר אבוה"
+   },
+   "problem": "The question is asked by Rabba bar Avuh; no such person as named here appears.",
+   "fix": "Rabba bar Avuh"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The answer that the teaching deals with an ordinary betrothal is Rav Nachman bar Yitzchak's, not Rabba's.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "became exempt in her food, clothing and conjugal rights",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "למי שנתחייב בשארה כסותה ועונתה"
+   },
+   "problem": "The man becomes obligated in these, not exempt.",
+   "fix": "became obligated in her food, clothing and conjugal rights"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "one can say that the Mishnah is strict with the father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "אאב קפיד קרא"
+   },
+   "problem": "Rashi says the verse is strict about the father, not a Mishnah.",
+   "fix": "one can say that the verse is strict with the father"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rabbi Yitzchak.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ואמר רב עמרם א\"ר יצחק"
+   },
+   "problem": "Nothing on the page rules this way; Rabbi Yitzchak only explains the case and the discussion is unfinished.",
+   "fix": ""
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "between the three scenes",
+   "problem": "Only two scenes are described.",
+   "fix": "between the two scenes"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 strawman misconception",
+   "quote": "explaining three different words",
+   "problem": "Only two sages are named and the count of three words matches nothing; a strawman.",
+   "fix": "are explaining different words in the verse."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Vilna letters against a printed edition"
+ ]
+}
