@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "49b",
- "candidateFingerprint": "679e8b6f7c55f221bacce6115cb6fb4ca393470cc17c69fc7196160c4ef6365d",
+ "candidateFingerprint": "d9234e1fd704fcef68bcd89da4fbb1dc0e1c072087714f3350379a71c98a0e2c",
  "layerFingerprints": {
-  "writeup": "3a3480797a2314a26f1f8f55a2813b4c53468e78277cb90b3a16750a6b374dc0",
+  "writeup": "b51d651a3435c96db3809d1849cdffa7e95a358a2e5b3324a9fd50c54e97f676",
   "rashiEn": "9a5d32b00fc5ddff9d0fb094d086e6917ea7dede08a13b5bda11aacf5dc05f11",
   "rashiLink": "6e84b718d87990005e9851fb7af9b3fc18206b044fc57f94f59a5d8610d203bd",
   "segmentEn": "03c52ea76a9df0390061aa227f1d6996b8f7c1bf2b075a2d5b574f0aa858692c",
@@ -82,16 +82,84 @@
     "handback": "66dcf154defe69837c76e0c322db554c46ee3e8ecdd55e9826cd6a834c786e2f"
    },
    "ledgerEntries": 345,
-   "ledgerClaims": 578,
+   "ledgerClaims": 578
+  },
+  {
+   "reviewId": "mc1-49b-c3",
+   "contextId": "ae506e56a55ddba9f",
+   "role": "confirmation",
+   "candidateFingerprint": "d9234e1fd704fcef68bcd89da4fbb1dc0e1c072087714f3350379a71c98a0e2c",
+   "reviewerModel": "opus",
+   "agentId": "ae506e56a55ddba9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "40ba87bb35bbf265906fb006b1c9342eecf93dc94ed1d04cf3ca14783696b3db",
+    "handback": "4f3718672bdf3cd9d9054286dc1f52b456cf8a4a0fe728a02e04870944024069",
+    "key": "c56d5c009a55eca833a6d01327962b7add190e21d8fc81dbfbf713cd42d835d2"
+   }
+  },
+  {
+   "reviewId": "mc1-49b-c4",
+   "contextId": "adc4aa30dcfc11fba",
+   "role": "confirmation",
+   "candidateFingerprint": "d9234e1fd704fcef68bcd89da4fbb1dc0e1c072087714f3350379a71c98a0e2c",
+   "reviewerModel": "sonnet",
+   "agentId": "adc4aa30dcfc11fba",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "8d97bac5cc75c309f34aa0c9dd85921b777c1e58566213cfe81a6202986c5052",
+    "handback": "25425cf511ecfee19ffbd9f6abbfb750f13962d3f7a48e4bc3d5417d2d949f90",
+    "key": "89c7a4e0d1335f8f22861fdc7bd4bb04d7d02a03ee1af05cab1f8c33c8e39d0f"
+   }
+  },
+  {
+   "reviewId": "mc1-49b-l2",
+   "contextId": "af169456b131b7d93",
+   "role": "ledger",
+   "candidateFingerprint": "d9234e1fd704fcef68bcd89da4fbb1dc0e1c072087714f3350379a71c98a0e2c",
+   "reviewerModel": "sonnet",
+   "agentId": "af169456b131b7d93",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "221e6b0b4ca57442bda2fbecf13a614c003e469a91de60ad504e3fbc1556f0a2",
+    "handback": "2ed26afd90243d21763777bc3d7dc519a855407788a2b81b0e52af5c8cf8b73d"
+   },
+   "ledgerEntries": 345,
+   "ledgerClaims": 447,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "5033c9ea6a82bec28ddf7dc523c9dfb697956a7b5c429600e95e42586593363b",
- "independentRulingsSha256": "ed60f3b68a06b6d642cb78c70dbf856b3aec4ea031cde19259f726e5c9c514d4",
+ "adjudicationSha256": "fa602fb9f6fa9bcece5deead8e6787626a7f7f1f75d01c976b968434295bdd82",
+ "independentRulingsSha256": "92ed790b7b0e9257db605b115355c9fbbbc7a3eef6d936a7b7d970bd94f6e699",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerFlaggedFindings": [
   "mc1-49b-c1 F12"
@@ -108,6 +176,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "One finding on the shown Sefaria English was first set aside by the lead and then accepted as confirmed after the independent adjudicator upheld it. It is flagged and Sefaria's words stand, because the outside checkers did not both support a change."
+  "One finding on the shown Sefaria English was first set aside by the lead and then accepted as confirmed after the independent adjudicator upheld it. It is flagged and Sefaria's words stand, because the outside checkers did not both support a change.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which baraita follows whom, who the dead convert is, that the question is about acquiring the paper, and when the other Jew acquires the rest."
  ]
 }
