@@ -31416,7 +31416,7 @@ const DAF_CONTENT = {
   "10a": {
     canonicalRef: "Bava Kamma 10a",
     daf: "10a",
-    summary: "The baraita finishes its comparison of the ox, the pit and the fire, and shows that fire is stricter in some points and the ox and the pit are each stricter in others. The Gemara asks why it does not mention that the ox is liable for vessels and the pit is not, and looks for the view that it follows, the Rabbis or Rabbi Yehudah. Rav Ashi makes the second answer harder. The Gemara then returns to the Mishnah's rule about one who prepared part of the damage. A baraita gives the case of a pit that one dug to nine tefachim and another completed to ten, and Rav Pappa says that it speaks of death, so that everyone agrees. Rabbi Zeira and Rav Sheshet ask whether there are no other cases, and the question about the second one is cut off at the foot of the amud.",
+    summary: "The baraita finishes its comparison of the ox, the pit and the fire, and shows that fire is stricter in some points and the ox and the pit are each stricter in others. The Gemara asks why it does not mention that the ox is liable for vessels and the pit is not, and looks for the view that it follows, the Rabbis or Rabbi Yehudah. Rav Ashi makes the second answer harder. The Gemara then returns to the Mishnah's rule about one who prepared part of the damage. A baraita gives the case of a pit that one dug to nine tefachim and another completed to ten, and Rav Pappa says that the Mishnah's rule speaks of death, so that everyone agrees. Rabbi Zeira and Rav Sheshet ask whether there are no other cases, and the discussion of the second one is cut off at the foot of the amud.",
     sugyot: [
       {
         id: "bavakamma-010a-s01",
@@ -31432,7 +31432,7 @@ const DAF_CONTENT = {
         display: {
           title: "Ox, pit and fire compared",
           whats: "The baraita goes on to compare. The ox is stricter than fire: it pays kofer (the payment for a life) and the thirty that are paid for a slave, no benefit may be had from it once its judgment is finished, and one who gave it to a deaf-mute, a person of unsound mind or a child must pay. Fire is stricter than the ox in that it is mu'ad (it counts as already warned about) from its start. The pit is stricter than fire: from the start it is made for damage, and one who gave it to a deaf-mute, a person of unsound mind or a child must pay. Fire is stricter than the pit: it usually goes about and does damage, and it is mu'ad to consume both what is fit for it and what is not fit for it.",
-          hint: "Which is the most dangerous: an ox, a pit or a fire?"
+          hint: "Which carries the stricter law: an ox, a pit or a fire?"
         },
         learning: {
           learnerQuestion: "In what way is fire stricter or less strict than the ox and the pit?",
@@ -31467,7 +31467,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The ox is stricter than fire",
             speaker: "Baraita (continued from 9b)",
-            text: "The ox pays kofer and must pay the thirty for a slave. Once its judgment is finished, no benefit may be had from it. One who gave it to a deaf-mute, a person of unsound mind or a child must pay. This is not so with fire.",
+            text: "The ox pays kofer and must pay the thirty for a slave. Once its judgment is finished, no benefit may be had from it. One who gave it to a deaf-mute, a person of unsound mind or a child must pay. This is not so with fire. Rashi explains that one is not liable for a person burned in a fire, for he should have run away.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31494,7 +31494,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Fire is stricter than the ox",
             speaker: "Baraita",
-            text: "Fire is mu'ad from its start, which is not so with an ox.",
+            text: "Fire is mu'ad from its start, which is not so with an ox. Rashi explains that \"ox\" here speaks of damage with the horn, and not of tooth or foot.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31643,7 +31643,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "What did the baraita leave out?",
-          whats: "Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But the end of the baraita says that fire consumes what is not fit for it, which is vessels, \"which is not so with a pit\". So it cannot be Rabbi Yehudah! Rather, it follows the Rabbis, and it taught some points and left out others. What else did it leave out? Hidden things. Or it can still be Rabbi Yehudah, and \"what is not fit\" is a fire that licked a person's plowed field and singed his stones. Rav Ashi objects that the baraita also does not teach damage to a disqualified offering. For the Rabbis that is one more point left out, but for Rabbi Yehudah, what else was left out? The Gemara suggests an ox that trampled a plowed field, and rejects it, since the baraita already said that it usually goes about and does damage.",
+          whats: "Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But the end of the baraita says that fire consumes what is not fit for it, which is vessels, \"which is not so with a pit\". So it cannot be Rabbi Yehudah! Rather, it follows the Rabbis, and it taught some points and left out others. What else did it leave out? Hidden things. Or it can still be Rabbi Yehudah, and \"consumes what is not fit\" is about a fire that licked a person's plowed field and singed his stones. Rav Ashi objects that the baraita also does not teach damage to a disqualified offering: one pays if an ox gored it, but not if it fell into a pit. Rashi explains that the verse says of a pit, \"and the dead one shall be his\", and this dead animal is not his. For the Rabbis that is one more point left out. But Rabbi Yehudah, as Rashi explains, makes one pay both for vessels in a pit and for hidden things in a fire, so what else was left out? The Gemara suggests an ox that trampled a plowed field, and rejects it, since the baraita already said that it usually goes about and does damage.",
           hint: "If a list leaves something out, does that prove that the thing is not true?"
         },
         learning: {
@@ -31691,7 +31691,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Vessels",
             speaker: "Gemara",
-            text: "Let it teach that the ox is stricter than the pit, since the ox is liable for vessels, which is not so with a pit!",
+            text: "Let it teach that the ox is stricter than the pit, since the ox is liable for vessels, which is not so with a pit! Rashi explains that the ox broke them by goring or kicking.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31712,7 +31712,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "It is Rabbi Yehudah",
             speaker: "Gemara",
-            text: "Whose view is this? It is Rabbi Yehudah, who says that one must pay for damage to vessels in a pit.",
+            text: "Whose view is this? It is Rabbi Yehudah, who says that one must pay for damage to vessels in a pit. So for him this is not a difference between an ox and a pit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31754,7 +31754,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The Rabbis",
             speaker: "Gemara",
-            text: "Rather, it is the Rabbis, and it taught some and left out others. What did it leave out together with this? It left out hidden things.",
+            text: "Rather, it is the Rabbis, who do not make one pay for vessels in a pit, and the baraita taught some and left out others. What did it leave out together with this? It left out hidden things. Rashi explains that here the ox and the pit are stricter than fire. One must pay if an ox kicked a sack full of vessels and broke them, or if a donkey carrying a sack full of grain fell into a pit, even though these things were hidden in the sack. With fire, one is liable only for what is in the open.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31802,7 +31802,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A disqualified offering",
             speaker: "Rav Ashi",
-            text: "Let it teach that the ox is stricter than the pit, since the ox is liable for an ox that is a disqualified offering, which is not so with a pit! For the Rabbis, since it left out the one it left out the other too. But for Rabbi Yehudah, what did it leave out together with this?",
+            text: "Let it teach that the ox is stricter than the pit, since the ox is liable for an ox that is a disqualified offering, which is not so with a pit! Rashi explains that this is an offering that was redeemed. The verse says of a pit, \"and the dead one shall be his\", and this dead animal is not his, since it may not be fed to dogs. But if an ox gored it one must pay, since after it was redeemed it is called \"the ox of his fellow\". For the Rabbis, since the baraita left out hidden things, it left out this too. But for Rabbi Yehudah, what did it leave out together with this? Rashi explains that he makes one pay for vessels in a pit and also for hidden things in a fire, so neither of these was left out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31829,7 +31829,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Trampling a plowed field",
             speaker: "Gemara",
-            text: "It left out an ox that trampled his plowed field. But that is not left out, for it taught, \"It usually goes about and does damage.\"",
+            text: "It left out an ox that trampled his plowed field. Rashi explains that the ox meant to do damage, and that damage to land does not apply to a pit. But that is not left out, for it taught, \"It usually goes about and does damage.\" Rashi explains that the baraita said this about the ox too, and that it includes all damages.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31873,7 +31873,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "How can the baraita follow Rabbi Yehudah even though it says that a pit differs from fire in \"what is not fit for it\"?",
-            answer: "\"What is not fit for it\" does not mean vessels. It means a fire that licked a plowed field and singed stones.",
+            answer: "\"What is not fit for it\" does not mean vessels. It means the plowed field that the fire licked and the stones that it singed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -31942,13 +31942,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The pit of nine and ten",
-          whats: "The Gemara returns to the Mishnah: \"I prepared part of its damage.\" A baraita gives the case. One digs a pit of nine tefachim, and another comes and completes it to ten. The last one must pay. This is not like the view of Rabbi (Rabbi Yehudah HaNasi), for it was taught: the last one must pay. Rabbi says: for death, we go after the last one, and for damage, after both of them. Rav Pappa says that the baraita speaks of death, and everyone agrees. In another version, the Gemara asks whether to say that it is not like Rabbi, and Rav Pappa answers that it speaks of death, and everyone agrees.",
+          whats: "The Gemara returns to the Mishnah: \"I prepared part of its damage.\" A baraita gives the case. One digs a pit of nine tefachim, and another comes and completes it to ten. The last one must pay. This is not like the view of Rabbi (Rabbi Yehudah HaNasi), for it was taught: the last one must pay. Rabbi says: for death, we go after the last one, and for damage, after both of them. Rav Pappa says that it speaks of death, and everyone agrees. Rashi explains that he speaks of our Mishnah. In another version, the Gemara asks whether to say that it is not like Rabbi, and Rav Pappa answers that it speaks of death, and everyone agrees.",
           hint: "Two people dug one pit. Who pays when an animal falls in?"
         },
         learning: {
           learnerQuestion: "What is a case where one prepared part of the damage and pays for all of it?",
           coreTension: "The first one dug nine tefachim of the ten, and yet the last one, who dug a single tefach, is the one who pays.",
-          coreMove: "Rabbi divides between death and damage, and Rav Pappa uses that to make the baraita fit everyone.",
+          coreMove: "Rabbi divides between death and damage, and Rav Pappa uses that to make the Mishnah's rule fit everyone.",
           resolution: "The last one pays when the animal dies, and that is agreed by all. Rabbi says that for damage both of them pay.",
           takeaway: {
             type: "legal_principle",
@@ -31981,7 +31981,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Nine and ten",
             speaker: "Baraita",
-            text: "If I prepared part of its damage, I must pay for its damage like one who prepared all of it. How so? One digs a pit of nine, and another comes and completes it to ten. The last one must pay.",
+            text: "If I prepared part of its damage, I must pay for its damage like one who prepared all of it. How so? One digs a pit of nine tefachim (handbreadths), and another comes and completes it to ten. The last one must pay. Rashi explains: whether the ox died in it or was only hurt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32008,7 +32008,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Death and damage",
             speaker: "Gemara, quoting Rabbi",
-            text: "This is not like Rabbi, for he says: for death we go after the last one, and for damage we go after both of them.",
+            text: "This is not like Rabbi, for he says: for death we go after the last one, and for damage we go after both of them. Rashi explains that if the ox died, the first digger pays nothing, since nine tefachim are not enough to kill. If it was hurt and did not die, both of them pay between them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32035,7 +32035,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Everyone agrees",
             speaker: "Rav Pappa",
-            text: "It is about death, and everyone agrees.",
+            text: "It is about death, and everyone agrees. Rashi explains that Rav Pappa speaks of our Mishnah: only the last one is liable when the ox died, and even Rabbi says this about death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32129,7 +32129,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "The baraita says that if one dug a pit of nine and another completed it to ten, the last one must pay. Rav Pappa says that this is about death, and that everyone agrees.",
+        finalRuling: "The baraita says that if one dug a pit of nine and another completed it to ten, the last one must pay. Rav Pappa says that the Mishnah's rule is about death, and that everyone agrees to it.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -32157,7 +32157,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Are there no other cases?",
-          whats: "Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If without him the ox would not have been guarded, it is obvious that he did it. And if it would be guarded even without him, what did he do? Then Rav Sheshet objects: there is one who adds a bundle to a fire! What is the case? The discussion is cut off at the foot of the amud.",
+          whats: "Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If without him the ox would not have been guarded, it is obvious that he did it. And if it would be guarded even without him, what did he do? Then Rav Sheshet objects: there is one who adds a bundle (to a fire)! What is the case? The discussion is cut off at the foot of the amud.",
           hint: "Five people guard one ox and one of them walks off. Is the damage all that one's fault?"
         },
         learning: {
@@ -32196,7 +32196,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Five guards",
             speaker: "Rabbi Zeira",
-            text: "Is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay.",
+            text: "Is there nothing else? Rashi explains: no other case of one who pays \"like one who prepared all of its damage\". There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. Rashi explains that the careless one went off and did not guard it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32217,7 +32217,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "All or nothing",
             speaker: "Gemara",
-            text: "What is the case? If without him it would not have been guarded, it is obvious that he did it. And if even without him it is guarded, what did he do?",
+            text: "What is the case? If without this one guard the ox would not have been guarded, it is obvious that he did it. And if even without him it is guarded, what did he do?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32244,7 +32244,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Adding a bundle",
             speaker: "Rav Sheshet",
-            text: "But there is one who adds a bundle to a fire!",
+            text: "He brings another case that was not mentioned: there is one who adds a bundle (to a fire)!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32309,7 +32309,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What case does Rav Sheshet bring?",
-            answer: "One who adds a bundle to a fire.",
+            answer: "One who adds a bundle (to a fire).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -32360,7 +32360,7 @@ const DAF_CONTENT = {
       {
         he: "מרבה בחבילה",
         translit: "marbeh bachavilah",
-        en: "One who adds a bundle to a fire."
+        en: "One who adds a bundle (to a fire)."
       }
     ],
     rashiLines: [
