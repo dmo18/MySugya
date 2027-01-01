@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-69b-c5",
+ "daf": "69b",
+ "pageReading": "1-4 rule: only kings of David's house sit in the courtyard; here it was the women's courtyard, as Rav Chisda said. 4-8 where he said it: baraita on where they read, courtyard or (R. Eliezer ben Yaakov) Temple Mount. 8-12 'great': Rav Yosef citing Rav, the Explicit Name; Rav Giddel, a blessing. 12-15 Abaye and Rav Dimi: not said in the gevulin; Ezra's was a ruling for that hour. 16-19 the cry against the inclination for idolatry. 19-21 note 'Truth'; Rav Chanina. 21-28 it comes out, is cast into a lead pot. 28-33 inclination for sin: held, no egg, blinded and let go. 33-35 the West: Rav Giddel, Rav Mattana. 35-42 R. Yehoshua ben Levi: Jeremiah omitted 'awesome', Daniel 'mighty', the Great Assembly restored both. 42-43 R. Elazar: they did not speak falsely. 43-44 two readings against no skipping in the Torah. 44-47 translator answer, refuted. 47-48 Abaye: one topic or two. 48-50 supporting baraita; cut off.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "והיכא איתמר דרב חסדא"
+   },
+   "problem": "The statement 'in the women's courtyard' is Rav Chisda's, both where the Gemara asks about it and in the source itself (lines 7 to 8). Rav Dimi appears only in the exchange with Abaye.",
+   "fix": "Rav Chisda (in all places that speak of 'in the women's courtyard')",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר ליה אביי לרב דימי ודילמא"
+   },
+   "problem": "Abaye speaks to Rav Dimi, and it is Rav Dimi who answers that the Explicit Name is not said in the gevulin. The page glossary has it right.",
+   "fix": "Rav Dimi (in all places that speak of the exchange with Abaye)",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "In R. Yehoshua ben Levi's teaching, the Men of the Great Assembly restored 'mighty' and 'awesome'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "דאמר רבי יהושע בן לוי למה נקרא שמן אנשי כנסת הגדולה"
+   },
+   "problem": "The last two sentences belong to the second topic (lines 35 to 43); this topic is lines 1 to 4, on sitting in the courtyard.",
+   "fix": "End the field at 'It says where the case took place.'",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The topic follows three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ויצעקו אל ה אלהים בקול גדול"
+   },
+   "problem": "The sentence names two verses, Ezra's blessing (line 8) and the loud cry (line 16), and those are the two the topic expounds.",
+   "fix": "The topic follows two verses",
+   "doubt": true,
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three inclinations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "נבעי רחמי איצרא דעבירה"
+   },
+   "problem": "There are two inclinations in the story: for idolatry (line 23) and for sin (line 29). Each of these fields itself lists only two.",
+   "fix": "two inclinations",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "איה נוראותיו לא אמר נורא אתא דניאל אמר נכרים משתעבדים בבניו איה גבורותיו"
+   },
+   "problem": "There are two questions, Jeremiah's and Daniel's, and the sentence quotes two.",
+   "fix": "The two questions",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the patience as holding back through all the decrees against His children.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ומאריך אפו על כל הגזירות שגוזרים על בניו"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only that He is patient with the wicked.",
+   "fix": "Rashi explains the patience as holding back through all the decrees against His children.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[14].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "He disagrees with the truth and hates falsehood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מסכים על האמת ושונא את השקר"
+   },
+   "problem": "Rashi says He agrees with (upholds) the truth; 'disagrees' reverses it.",
+   "fix": "He agrees with the truth and hates falsehood",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Eliezer ben Yaakov.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "היכן קורין בו בעזרה ראב\"י אומר בהר הבית"
+   },
+   "problem": "The page rules nothing between the two views in the baraita.",
+   "fix": "Leave empty.",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "והתניא מדלגין בתורה בענין אחד ובנביא בשני ענינין"
+   },
+   "problem": "The words of this step are a baraita (והתניא) brought in support of Abaye, not Abaye's own statement.",
+   "fix": "Baraita",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "and we do find sitting mentioned regarding it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולא מצינו בה ישיבה"
+   },
+   "problem": "The Hebrew says we do not find sitting there.",
+   "fix": "and we do not find sitting mentioned regarding it",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "had already conceived would no longer develop inside her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "עדו ביניתא שיער בדודא"
+   },
+   "problem": "The line says 'Iddo. A hair - a strand of hair. In a cauldron'. The English belongs to Rashi line 19 (the two are exchanged).",
+   "fix": "Iddo. 'A hair' - a strand of hair. 'In a cauldron",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "Iddo. 'A hair' - a strand of hair. 'In a cauldron",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "התרנגולת כבר אינן מתבשלין במעיה"
+   },
+   "problem": "The line says 'the hen had already conceived would no longer develop inside her'. The English belongs to Rashi line 9.",
+   "fix": "had already conceived would no longer develop inside her.",
+   "id": "F13"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "the lead and does emerge from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "העופרת ואינו יוצא ממנו"
+   },
+   "problem": "The Hebrew says the sound does not come out of the lead; that is why lead absorbs it.",
+   "fix": "the lead and does not emerge from it",
+   "id": "F14"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 458,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page; passages cited from other tractates."
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-69b-c6",
+ "daf": "69b",
+ "pageReading": "Lines 1-4: only Davidic kings sit in the courtyard; answered: women's courtyard (Rav Chisda). 4-8: where Rav Chisda said it: baraita on the reading, courtyard or Temple Mount. 8-16: Ezra called God great: Explicit Name or a blessing; Abaye and Rav Dimi; ruling for that hour. 16-33: cry, idolatry inclination sealed in lead, sin inclination blinded. 33-43: West version; Great Assembly restores awesome and mighty; R. Elazar. 43-49: skipping in Torah and Prophets; Abaye; baraita; 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three inclinations",
+   "problem": "The page has two inclinations, for idolatry and for sin, not three.",
+   "fix": "the two inclinations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "נבעי רחמי איצרא דעבירה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "The topic follows three verses",
+   "problem": "The sentence names two verses, Ezra's blessing and the cry with a loud voice, not three.",
+   "fix": "The topic follows two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ויצעקו אל ה' אלהים בקול גדול"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions",
+   "problem": "There are two questions, Jeremiah's and Daniel's.",
+   "fix": "The two questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "איה נוראותיו לא אמר נורא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah and Rav Chisda",
+   "problem": "The source quoted is a baraita (דתניא), not a Mishnah.",
+   "fix": "Gemara, citing a baraita and Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "מיתיבי דתניא היכן קורין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnahs speak of standing to serve",
+   "problem": "Rashi quotes verses of Deuteronomy 18, not Mishnahs.",
+   "fix": "the verses speak of standing to serve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אין ישיבה בעזרה. דכתיב לעמוד לשרת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "The rule about sitting in the courtyard, with its exception for kings of the House of David, stands.",
+   "problem": "This topic on skipping (lines 43 to 49) states the conclusion of the sitting topic (lines 1 to 4).",
+   "fix": "Delete the two sentences about sitting.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אין ישיבה בעזרה אלא למלכי בית דוד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 direction reversed",
+   "quote": "Learners may think Abaye forbids any skip within one topic.",
+   "problem": "Abaye permits skipping within one topic; the likely error the next sentence corrects is that he permits any such skip.",
+   "fix": "Learners may think Abaye permits any skip within one topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "כאן בענין אחד"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The answer is Abaye's, as the step's own label says.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "אמר אביי לא קשיא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Abaye's view is the halacha.",
+   "problem": "The page gives Abaye's resolution but states no ruling that it is the halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "אמר אביי לא קשיא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that is distant from this one, since before he rolls the Torah",
+   "problem": "This English belongs to entry 44; the line quotes the verse.",
+   "fix": "into the bosom of their children after them, the great God,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אל חיק בניהם אחריהם"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "into the bosom of their children after them, the great God,",
+   "problem": "This English belongs to entry 29; the line speaks of a passage far from this one.",
+   "fix": "that is distant from this one, since before he rolls the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "הרחוקה מזה שקודם שגולל"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "that the translator does pause.",
+   "problem": "The Hebrew says the translator does NOT pause.",
+   "fix": "that the translator does not pause. And that which is taught,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "שלא יפסיק התורגמן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Catchword: 'From the end'",
+   "problem": "This line is part of the comment, not the catchword; its English belongs to entry 60.",
+   "fix": "enter the listeners' hearts, and when a person moves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "שיכנסו בלב השומעין"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "enter the listeners' hearts, and when a person moves",
+   "problem": "This entry is the catchword, a single word; its English belongs to entry 57.",
+   "fix": "Catchword: 'From the end'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "מסוף"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer in shown English",
+   "quote": "The <i>baraita</i> implies that the qualification",
+   "problem": "The same English calls the source the continuation of the mishna and then calls it a baraita.",
+   "fix": "The mishna implies that the qualification",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-069b-l45",
+    "quote": "וְהָא עֲלַהּ\nקָתָנֵי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse and tractate cross references outside the page were checked from memory only."
+ ]
+}
