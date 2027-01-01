@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "100b",
- "candidateFingerprint": "1972bf8e944acf6c3f8415740683e153ed9dea2b1aa9210770527d424573ee03",
+ "candidateFingerprint": "a89bb02fcf222de686088a930a312fb26d7c13858bca3d27cacaaf86960ac37c",
  "layerFingerprints": {
-  "writeup": "bf35fc7aca6cf36be07fba57f0e51b7ffc5c871547e3d049e97528bf7d5a5fdb",
+  "writeup": "ff4fbd7ecd9aee0e2c49f9de675e26733bc74c54d5689f4066cade6dc6866ede",
   "rashiEn": "a4d7efd3e239e8bad05fe76b8950d5b647ca7f53c0f6832dcd0d0c8b5723a607",
   "rashiLink": "3461f86768795d7174d34b588b852a18d88a11a350e522ea94ef2fd7c3a4fce3",
   "segmentEn": "e4bfbda2d7772987ad78857dcce552137b7ed80bfa100b9ebab1bce04504a705",
@@ -78,12 +78,79 @@
     "handback": "b28613ed8b6470478e22ed6aa5714ee22a62640b2aec12c0c34432a4cb38a0ab"
    },
    "ledgerEntries": 149,
-   "ledgerClaims": 242,
+   "ledgerClaims": 242
+  },
+  {
+   "reviewId": "mc1-100b-c3",
+   "contextId": "a747b92819f2788ba",
+   "role": "confirmation",
+   "candidateFingerprint": "a89bb02fcf222de686088a930a312fb26d7c13858bca3d27cacaaf86960ac37c",
+   "reviewerModel": "opus",
+   "agentId": "a747b92819f2788ba",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "49e0b6db3051f6104478074a30612209516f1a799032609ff8c6a5353be2e6bb",
+    "handback": "b5d9650715f5ed3d4d60e2019c9257a130442ed25b70501bbfbf8c235663eecf",
+    "key": "09f7df530a0dd1722dba5f6fd5ec459198a24338cf850c821139c33821d1a0fe"
+   }
+  },
+  {
+   "reviewId": "mc1-100b-c4",
+   "contextId": "a371a5099740d2962",
+   "role": "confirmation",
+   "candidateFingerprint": "a89bb02fcf222de686088a930a312fb26d7c13858bca3d27cacaaf86960ac37c",
+   "reviewerModel": "sonnet",
+   "agentId": "a371a5099740d2962",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2bc656c5adea5f70af5078bc1514a315002dd7112b77b1964bc2341159f72e14",
+    "handback": "0d46eb02c33808e1a85eb46e69a4d7d7593fdcb37bee8a50c6662a856b17aa72",
+    "key": "ae7c0eee4a6c732e70a02846d64af4cf330b6536347dc6cff1307d857f617f26"
+   }
+  },
+  {
+   "reviewId": "mc1-100b-l2",
+   "contextId": "afb1df0b10090b622",
+   "role": "ledger",
+   "candidateFingerprint": "a89bb02fcf222de686088a930a312fb26d7c13858bca3d27cacaaf86960ac37c",
+   "reviewerModel": "sonnet",
+   "agentId": "afb1df0b10090b622",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "57fd25fcc333980ae3d840de67b59cc4d49d40f480ac778ef19028d90057b751",
+    "handback": "ae65fa879d3050b5c2c04183b1fe068ef6d93d5deee272d72c40424c8e000a6d"
+   },
+   "ledgerEntries": 149,
+   "ledgerClaims": 181,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "e4a668e4988e14addf072edd36ef3f2e0b7c3c226202ad61ff093ba83eefc195",
- "independentRulingsSha256": "d9ef3055160bc7cb572689d431cdb301fd81edf1307bff17a9b15e72eead8c14",
+ "adjudicationSha256": "ff4691ccccae8a5fa4a228b6c2cc8d491e375d6e724b0f70b7337d1410d3ca04",
+ "independentRulingsSha256": "1cb07133a3f578f30cb32be93d4d033a8909fc6a200e167ba6d3689c0e0872e4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -101,6 +168,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of two Vilna copies before measuring.",
   "The adjudicators' own hand-backs carry the working ids a1 and a2; they are filed as i1 and i2, each with one line above it that says so.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added in the background whose partition it is, and who gives what to whom in each case of the dyer."
  ]
 }
