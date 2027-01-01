@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "29a",
- "candidateFingerprint": "d2324f8b6096d4bd10485bf7f23acc196aaa00ddfb37229b374fa07adde5080a",
+ "candidateFingerprint": "cf54ac5b7bb89d7de386630960ab7b6efbd683874a3b896e2c75403649fdcda4",
  "layerFingerprints": {
-  "writeup": "7856865556c5ef2ee4f8ff3209b5ee24f2eaefa65b0d29a398bb931576618b03",
+  "writeup": "72a35c3abc017102c6f4f72205324575b09812d56c643f3b00c52230c94785c3",
   "rashiEn": "ee9cb73979e263626da4facc5420626737c46723f202f99695db508860700348",
   "rashiLink": "8d426a526af4a09ba464038483b902ba74582a4c6b630964dfadb8962ef9bed2",
   "segmentEn": "ec7e49e9abe2dac1eebb88aef8e09112752e574e2c02dbb779dabfdbcb4cf8b9",
@@ -78,16 +78,83 @@
     "handback": "86f959e24e1d545c68ef1f28c9a3cb0a790062e7890d283cc9fabdd0f67ecec4"
    },
    "ledgerEntries": 216,
-   "ledgerClaims": 404,
+   "ledgerClaims": 404
+  },
+  {
+   "reviewId": "mc1-29a-c3",
+   "contextId": "a0487ca51282821f5",
+   "role": "confirmation",
+   "candidateFingerprint": "cf54ac5b7bb89d7de386630960ab7b6efbd683874a3b896e2c75403649fdcda4",
+   "reviewerModel": "opus",
+   "agentId": "a0487ca51282821f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "16fd6720f00a6f3bed99d705e943c5e2eb2ed0908d65ccf063ba37ac61efdb51",
+    "handback": "37c821b1623762b3586d83dbdac2d423fd5694bf25db1fd58c7d9deeccd4b6c3",
+    "key": "02a5e24d5637a46f3403720025a938419e919383f73dbb85d0f78c99368a05cd"
+   }
+  },
+  {
+   "reviewId": "mc1-29a-c4",
+   "contextId": "a13ada71248722223",
+   "role": "confirmation",
+   "candidateFingerprint": "cf54ac5b7bb89d7de386630960ab7b6efbd683874a3b896e2c75403649fdcda4",
+   "reviewerModel": "sonnet",
+   "agentId": "a13ada71248722223",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "f5f8e1e642c37ef47130a09c57b604e7783a138442d708c34c8d627d96359120",
+    "handback": "0e0f88e47627ac7d2f920058619a8d12ffc1bb79357cdee26f17e71f23a955bd",
+    "key": "bbbdff1744139c1c03b5e68d5a75acae1ec6f218495d1de76a24fdb3ed077b0d"
+   }
+  },
+  {
+   "reviewId": "mc1-29a-l2",
+   "contextId": "af6dbc47c40a71e85",
+   "role": "ledger",
+   "candidateFingerprint": "cf54ac5b7bb89d7de386630960ab7b6efbd683874a3b896e2c75403649fdcda4",
+   "reviewerModel": "sonnet",
+   "agentId": "af6dbc47c40a71e85",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "51ab4c863a9e5548d7b5393afd482ee244e6105877df232b8fcf6109a7632872",
+    "handback": "eaf220dc53e5b6098002c8c194ce936b8feb91d669b37de2ebb4d12de37ac551"
+   },
+   "ledgerEntries": 216,
+   "ledgerClaims": 275,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7cfc57ff7af6017ccd898aaa9f10b41c0de3ea0e2fc76b5a7d4af58b913b90b5",
- "independentRulingsSha256": "0f1f1d051ee914d9a4353ded48326e956e70f95ee5a259c5088aa65994be7833",
+ "adjudicationSha256": "7de1992829418cd63e3a0b99ea9aa942210f12f46cd92cc8d0135e2f26b6665d",
+ "independentRulingsSha256": "ab8e9a27d33161717d16e67e23137c15f44a85fe591970acfafce7f1be5cbd3e",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -100,6 +167,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which dispute is meant in each step, Rabbi Yehuda's view of one who stumbles, and who liability falls on after the fall."
  ]
 }

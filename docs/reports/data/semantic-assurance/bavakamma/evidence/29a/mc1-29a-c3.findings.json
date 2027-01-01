@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-29a-c3",
+ "daf": "29a",
+ "pageReading": "L1 ends the Sages' view from the 28b baraita: exempt in human law, liable in Heaven's. L1-4 Sages concede to Rabbi Meir about stone, knife, load in a common wind: liable. L4-6 Rabbi Meir concedes about pitchers in an uncommon wind: exempt. L6-11 Abaye: two disputes, at the time of the fall (is one who stumbles negligent) and after it (one who gives up ownership of his hazards). L12-15 proof from the mishna's two cases. L15-20 the baraita too is about two; the jug fits both, the camel fits after the fall, but at the time of the fall? L20-21 Rav Acha: flooded river. L21-22 the Gemara rejects: negligent or beyond control. L23-24 he stumbled and the camel stumbled over him. L24-26 what intention is there after giving up ownership? Rav Yosef and Rav Ashi: to acquire the shards. L26-31 Rabbi Elazar: the dispute is at the time of the fall; after it neither 'all exempt' nor 'all liable' is possible; he means even at the time of the fall, like Abaye. L32 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye then says that they disagree about three things.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר אביי בתרתי פליגי"
+   },
+   "problem": "Abaye says they disagree about two things, the mishna teaches two cases (line 12), at two times, and two Sages disagree. The topic says three throughout while listing only two.",
+   "fix": "Two: two disputes, two things, two cases, two times, two Sages."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "In the Mishnah, in which case does Rabbi Meir concede",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ומודה ר\"מ לרבנן במעלה קנקנין על הגג"
+   },
+   "problem": "These concessions are the continuation of the baraita cited on 28b, as the topic itself says, not the Mishnah.",
+   "fix": "In the baraita, in which case does Rabbi Meir concede"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מר סבר מפקיר נזקיו חייב ומר סבר פטור"
+   },
+   "problem": "The page decides neither dispute, and the topic says itself that they are not decided here. No ruling like Rabbi Meir is stated.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda suggests that he led the camel through water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר רב אחא כגון דעברה במיא"
+   },
+   "problem": "The flooded river case is Rav Acha's, not Rabbi Yehuda's. The names are exchanged in the topic: the view that he is liable when he intends, and the exemption of one who gives up ownership, are Rabbi Yehuda's (Rashi 7 to 13), not Rav Acha's.",
+   "fix": "Rav Acha suggests the flooded river; it is Rabbi Yehuda who makes him liable when he intends and whose view is that the owner who gave up his shards is exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef; Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ה\"ד אי דאיכא דרכא אחרינא פושע הוא"
+   },
+   "problem": "The objection about another road is asked anonymously by the Gemara. Rav Yosef and Rav Ashi speak only on lines 25 and 26 about acquiring the shards.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "After the fall, is he obligated?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לאחר נפילה מאי דברי הכל פטור"
+   },
+   "problem": "This step raises and rejects the possibility that everyone agrees that he is exempt. The label says the opposite; liability is the next step.",
+   "fix": "After the fall, is he exempt?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "According to Abaye there are two disputes here: whether one who stumbles is negligent, and whether one who gives up ownership of his hazards is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "פליגי לאחר נפילה במפקיר נזקיו"
+   },
+   "problem": "This sentence is the takeaway of the first topic and rests on lines 6 to 11, outside this topic's range (26 to 32). These lines only say 'as Abaye'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "that he is liable, [holds] that where he gave up ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ור' יהודה דסבר פטור"
+   },
+   "problem": "Rashi says that Rabbi Yehuda holds that he is exempt.",
+   "fix": "that he is exempt, [holds] that where he gave up ownership of his domain but did not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and when he does intend this, but intends to lower it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ובשאין מתכוין אלא מתכוין להורידה"
+   },
+   "problem": "Rashi says when he does not intend to break it, but intends to lower it. The negative was dropped.",
+   "fix": "and when he does not intend this, but intends to lower it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since it teaches in the baraita \"and he did not remove it\" and \"he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "היה הדרך מגולה לא נתקל גמלו"
+   },
+   "problem": "The English of Rashi lines 26 and 34 is exchanged: line 26 says that if the road had been uncovered the camel would not have stumbled; line 34 quotes the baraita.",
+   "fix": "Exchange the English of the two lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 51,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Parts of the 28b background that stand before the five context lines (Rabbah and the handle of the jug)"
+ ]
+}
