@@ -22213,20 +22213,20 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Cheap in Tishrei, expensive in Nisan",
-          whats: "The amud opens in the middle of the Master's question: then not even a little should be given to him. Rashi explains that his lands are worth two hundred zuz. The Master answers that it is about the time of year. In Nisan land is expensive and in Tishrei it is cheap. Everyone waits until Nisan and sells then, but this person needs money and sells at today's price. It is the way of land to become cheaper by up to half, and not by more. Abaye uses this for damages. The law is payment from the best land. If the one who was harmed says, \"Give me a little more middle land\", the other can answer: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
+          whats: "The amud opens in the middle of the Master's question: then the landowner should not be given even a little from the tithe for the poor. Rashi explains that his lands are worth two hundred zuz. The Master answers that it is about the time of year. In Nisan land is expensive and in Tishrei it is cheap. Everyone waits until Nisan and sells then, but this person needs money and sells at today's price. It is the way of land to become cheaper by up to half, and not by more. Rashi explains that he is therefore given enough to bring him up to two hundred zuz, and this is the half. Abaye uses this for damages. The law is payment from the best land. If the one who was harmed says, \"Give me a little more middle land\", the other can answer: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
           hint: "If you would rather have a bigger piece of a worse field, does the price stay the same?"
         },
         learning: {
           learnerQuestion: "How does the price of land in Tishrei and Nisan explain the verses about payment?",
           coreTension: "The law gives the one who was harmed the best land at today's price. If he asks for middle land, is the price still today's?",
           coreMove: "Abaye takes the difference between today's price and the later price from the case of the landowner who needs money and uses it for payment of damages.",
-          resolution: "In Abaye's explanation, one who takes the best land takes it at today's price, and one who asks for other land takes it at the later price.",
+          resolution: "In Abaye's explanation, one who takes the best land takes it at today's price, and this is the verse \"the best\". Rashi explains that the verse \"he shall give back\", which includes even bran, is for one who wants something else: he takes it at the later, expensive price.",
           takeaway: {
             type: "conceptual",
             text: "Abaye says that today's low price goes with taking what the law gives. One who asks for something else takes it at the later, higher price."
           },
           ahaMoment: "Rashi explains the prices: a buyer in Nisan can plow in the summer and sow in the autumn. In Tishrei there is no time left to sow that year.",
-          learningBlocker: "\"Up to half\" is about how far land falls in price. It is not a rule about how much food a poor person needs.",
+          learningBlocker: "\"Up to half\" is about how far land falls in price, and so also about how much the landowner is given. In Rashi's explanation, two hundred zuz decides who is poor. In Nisan his lands are worth two hundred, so he is not so poor that he may take even the worth of a thousand dinar. In Tishrei they are not worth two hundred for anyone, so he is not rich. Therefore he is given only what is missing up to two hundred, and this is half.",
           memoryAnchor: "Take your due at today's price, or your choice at Nisan's price."
         },
         lines: [
@@ -22252,7 +22252,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Not even a little",
             speaker: "The Master (continued from 7a)",
-            text: "Then even a little they should not feed him. Rashi explains that his lands are worth two hundred zuz.",
+            text: "Then they should not feed the landowner even a little from the tithe for the poor. Rashi explains that his lands are worth two hundred zuz.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22288,7 +22288,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "He cannot wait",
             speaker: "The Master",
-            text: "Everyone waits until Nisan and sells. This one, since he needs money, sells at today's price. Up to half is the way of land to become cheaper, and more than that is not its way.",
+            text: "Everyone waits until Nisan and sells. This one, since he needs money, sells at today's price. Up to half is the way of land to become cheaper, and more than that is not its way. Rashi explains that they therefore complete it for him up to two hundred zuz, and this is the half.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22315,7 +22315,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "So too with damages",
             speaker: "Abaye (continued from 7a)",
-            text: "Here too, for damages, his law is from the best land.",
+            text: "Here too, for damages, the law of the one who was harmed is to be paid from the best land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22336,7 +22336,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "Today's price or the later one",
             speaker: "Abaye",
-            text: "If he says, \"Give me a little more middle land\", the other says to him: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
+            text: "If the one who was harmed says, \"Give me a little more middle land\", the one who did the damage says to him: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22443,7 +22443,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A creditor or a ketubah?",
-          whats: "Rav Acha bar Yaakov objects to Abaye. If so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there is something to compare it to, it is a creditor, whose law is from middle land and who asks for a little more poor land. Rav Acha son of Rav Ika objects: if so, you have locked the door in front of borrowers, for the lender could say, \"If I had my money I would buy at today's price.\" He says instead that it can be compared to a woman's ketubah, whose law is from poor land. If she asks for a slightly smaller piece of middle land, he can tell her to take poor land at today's price or middle land at the later price.",
+          whats: "Abaye said that one who was harmed and asks for middle land takes it only at the later, expensive price. Rav Acha bar Yaakov objects: if so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there is something to compare it to, it is a creditor, whose law is from middle land and who asks for a little more poor land. Rav Acha son of Rav Ika objects: if so, you have locked the door in front of borrowers, for the lender could say, \"If I had my money I would buy at today's price.\" He says instead that it can be compared to a woman's ketubah, whose law is from poor land. If she asks for a slightly smaller piece of middle land, he can tell her to take poor land at today's price or middle land at the later price.",
           hint: "Who may be told to take land at the later, higher price, and who may not?"
         },
         learning: {
@@ -22479,7 +22479,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "You weakened the one harmed",
             speaker: "Rav Acha bar Yaakov",
-            text: "If so, you have weakened those who were harmed with regard to middle and poor land. The Torah said from the best, and you say not even from middle and poor land?",
+            text: "He objects to Abaye, who said that one who was harmed and asks for middle land takes it at the later, expensive price. If so, you have weakened those who were harmed with regard to middle and poor land. The Torah said from the best, and you say that he does not take even from middle and poor land? Rashi explains: at today's price.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22506,7 +22506,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Compare it to a creditor",
             speaker: "Rav Acha bar Yaakov",
-            text: "If there is something to compare, it is a creditor. His law is from middle land. If he says, \"Give me a little more poor land\", the other says: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
+            text: "If there is something to compare, it is a creditor. His law is from middle land. If he says, \"Give me a little more poor land\", the borrower says: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22560,7 +22560,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Compare it to a ketubah",
             speaker: "Rav Acha son of Rav Ika",
-            text: "If there is something to compare, it is a woman's ketubah, whose law is from poor land. If she says, \"Give me a slightly smaller piece of middle land\", he says to her: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
+            text: "If there is something to compare, it is a woman's ketubah, whose law is from poor land. If she says, \"Give me a slightly smaller piece of middle land\", the husband says to her: \"If you take according to your law, take at today's price. If not, take at the later, expensive price.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22697,7 +22697,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Still difficult",
             speaker: "Gemara",
-            text: "In any case, the difficulty remains.",
+            text: "In any case, the difficulty remains. Rashi explains: one verse says \"the best\", and \"he shall give back\" includes even bran.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22712,7 +22712,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The best of whatever he gives",
             speaker: "Rava",
-            text: "Whatever he gives him, let him give him from the best. Rashi gives an example: if he pays him with bran, he must give him his finest bran.",
+            text: "Whatever the one who did the damage gives, let him give from the best of it. Rashi gives an example: if he pays him with bran, he must give him his finest bran.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22727,7 +22727,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"His field\"",
             speaker: "Gemara",
-            text: "But \"the best of his field\" is written.",
+            text: "But \"the best of his field\" is written. Rashi explains that if Rava were right, the verse should have written \"the best\" and no more.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22742,7 +22742,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "It can be sold elsewhere",
             speaker: "Rav Pappa and Rav Huna son of Rav Yehoshua",
-            text: "When they came from the study hall they explained it: everything is the best, for if it is not sold here, it is sold in another town.",
+            text: "When they came from the study hall they explained it: everything is the best, for if it is not sold here, it is sold in another town. Rashi explains that this is about movable things, which can be carried from place to place.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22850,7 +22850,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The best of his own, or the best in the world?",
-          whats: "Rav Shmuel bar Abba of Akronya asks Rabbi Abba: when land is valued, is it by his own land or by the land of the whole world? For Rabbi Yishmael there is no question, since he values by the one who was harmed. The question is for Rabbi Akiva, who values by the one who did damage. Does \"the best of his field\" leave out only the land of the one who was harmed, or the land of the whole world too? Rabbi Abba answers that the Torah said \"the best of his field\", and you say by the whole world? Rav Shmuel bar Abba objects from a baraita, which lists what is collected by those who were harmed, by a creditor and by a woman for her ketubah, when a person has only one kind of land, or three kinds, or two. The baraita is cut off at the foot of the amud.",
+          whats: "Rav Shmuel bar Abba of Akronya asks Rabbi Abba: when land is valued, is it by his own land or by the land of the whole world? Rashi explains when this matters: the one who did the damage has best land and poor land, and his poor land is worth as much as the best land of the world. If we value by his own, he must pay from his own best land. If we value by the world's, he may pay from his poor land. For Rabbi Yishmael there is no question, since he values by the one who was harmed. The question is for Rabbi Akiva, who values by the one who did damage. Does \"the best of his field\" leave out only the land of the one who was harmed, or the land of the whole world too? Rabbi Abba answers that the Torah said \"the best of his field\", and you say by the whole world? Rav Shmuel bar Abba objects from a baraita, which lists what is collected by those who were harmed, by a creditor and by a woman for her ketubah, when a person has only one kind of land, or three kinds, or two. The baraita is cut off at the foot of the amud.",
           hint: "If all of a person's fields are better than anyone else's, is his worst field still \"poor land\"?"
         },
         learning: {
@@ -22898,7 +22898,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "His own or the world's?",
             speaker: "Rav Shmuel bar Abba of Akronya, to Rabbi Abba",
-            text: "When they value, do they value by his own land or by the land of the world?",
+            text: "When they value, do they value by his own land or by the land of the world? Rashi explains the case: the poor land of the one who did the damage is worth as much as the best land of the world. By his own land, he must give from his own best land. By the world's, he gives from his poor land, since for the whole world it is the best.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22919,7 +22919,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "For whom is this asked?",
             speaker: "Gemara",
-            text: "For Rabbi Yishmael do not ask, since he says that we value by the one who was harmed. Ask it for Rabbi Akiva, who says that we value by the one who did damage.",
+            text: "For Rabbi Yishmael do not ask, since he says that we value by the one who was harmed. Ask it for Rabbi Akiva, who says that we value by the one who did damage. Rashi explains that for Rabbi Yishmael, if the poor land of the one who did the damage is worth as much as the best land of the one who was harmed, he gives from that poor land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22961,7 +22961,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "His field",
             speaker: "Rabbi Abba",
-            text: "The Torah said \"the best of his field\", and you say that they value by the land of the world?",
+            text: "The Torah said \"the best of his field\", and you say that they value by the land of the world? Rashi explains that we go by his own land, and he gives from the best of it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -22982,7 +22982,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "One kind of land",
             speaker: "Baraita, quoted by Rav Shmuel bar Abba",
-            text: "If he has only the best land, all of them collect from the best. If only middle land, all collect from middle land. If only poor land, all collect from poor land.",
+            text: "This is brought against Rabbi Abba's answer. Rashi explains that it is about a person who owes a creditor, a woman's ketubah and damages. If he has only the best land, all of them collect from the best. If only middle land, all collect from middle land. If only poor land, all collect from poor land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
