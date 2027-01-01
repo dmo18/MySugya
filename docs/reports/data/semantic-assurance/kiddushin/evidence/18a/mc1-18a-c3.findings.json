@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-18a-c3",
+ "daf": "18a",
+ "pageReading": "1: end of the answer from 17b, born in holiness. 2-6: R. Chiya bar Avin for R. Yochanan, non-Jew inherits by Torah law; Esau, objection, Lot. 6-10: why each of him and Rava did not use the other's verse. 10-15: baraita, what the slave has and what the maidservant has. 15-21: contradiction, Rav Sheshet: designated; obvious?; signs if not designated. 21-25: slave sold again? contrary baraita on 'his theft'. 25-29: Rava, one theft or two; Abaye objects, one person or two. 29-33: baraita on values, Rabbi Eliezer. 33-37: Rava, Rabbi Eliezer defeated the Rabbis. 37-41: against his will: Rava thought the master, Abaye objects, the father. 41-45: family of a slave; he sells himself; she is not sold again. 45-50: Rabbi Shimon's view and baraita. 51-52: another dispute, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic range",
+   "quote": "According to Rav Sheshet's answer, a Hebrew maidservant whom the master designated does not go out by years, the Jubilee year or his death. She needs a bill of divorce.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רב ששת כגון שיעדה יעדה פשיטא גיטא בעיא"
+   },
+   "problem": "Rav Sheshet's answer about the designated maidservant is in the next topic (lines 10-21), not in this one on a non-Jew's inheritance.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Sheshet.",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר רב ששת כגון שיעדה"
+   },
+   "problem": "Rav Sheshet only explains which case the baraita speaks of; the lines state no halachic ruling in his favor.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here, where he is sold again, it is three thefts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "כאן בגניבה אחת כאן בשתי גניבות"
+   },
+   "problem": "Rava says one theft against TWO thefts and Abaye one person against TWO people; there are likewise two baraitot and two answers. The topic says three throughout.",
+   "fix": "Replace 'three' with 'two' in every listed field (two thefts, two people, two answers, the two teachings)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אלא אמר אביי לא קשיא כאן באדם אחד"
+   },
+   "problem": "The distinction between one person and two people is Abaye's own answer.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the first opinion in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "תר גניבו אלף ושוה חמש מאות נמכר וחוזר ונמכר"
+   },
+   "problem": "The passage opens ת\"ר, a baraita, not a Mishnah.",
+   "fix": "the first opinion in the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye thought to say: against the will of the master.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     41
+    ],
+    "quote": "סבר רבא למימר בעל כרחיה דאדון אל אביי"
+   },
+   "problem": "Rava first thought it is the master's will; Abaye objects with the pearl and the shard and explains that it is the father's will. The topic swaps the two names throughout.",
+   "fix": "Exchange the names Rava and Abaye in every listed field: Rava proposes, Abaye objects and explains."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the first opinion agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "לשפחות ושונה לאישות אחר שפחות"
+   },
+   "problem": "The first opinion allows servitude and again servitude, so it disagrees with Rabbi Shimon.",
+   "fix": "the first opinion disagrees"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "her. \"And whose view is this\" - that which is taught, \"she is not sold",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "ולידתו בקדושה היכא דלידתו של בן בקדושה"
+   },
+   "problem": "The English is that of another line (Rashi 52). This line says that where the son's birth was in holiness he can be mistaken for a full Jew.",
+   "fix": "\"And his birth was in holiness\" - where the son's birth was in holiness, he can be mistaken for a full Jew."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "What is the reason he did say as Rava did",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "לא אמר כרבא"
+   },
+   "problem": "לא אמר: he did NOT say as Rava did. The negative is dropped.",
+   "fix": "What is the reason he did not say as Rava did"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "where the son's birth was in holiness, he can be mistaken for a full Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": 52,
+    "quote": "אותה ומני הא דקתני אינה נמכרת"
+   },
+   "problem": "The English is that of another line (Rashi 1). This line ends 'he redeems her' and asks whose view is 'she is not sold and sold again'.",
+   "fix": "her. \"And whose view is this\" - that which is taught, \"she is not sold"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he does sell her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "לא מכרה מעולם והביאה סימנין אינו מוכרה"
+   },
+   "problem": "אינו מוכרה: once she has shown signs he does NOT sell her, even if he never sold her before.",
+   "fix": "he does not sell her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 533,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; sources quoted from outside the packet"
+ ]
+}

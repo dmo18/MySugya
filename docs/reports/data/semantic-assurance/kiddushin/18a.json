@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "18a",
- "candidateFingerprint": "cafa3250abe3b538ce6deb9275747711573177781c7a4daa6ed58357d4abbb90",
+ "candidateFingerprint": "8d460161f567ead2c6c4eb87bf53262b824fd2b4d742221de53ac7f28e880c24",
  "layerFingerprints": {
-  "writeup": "7dd123e990556e8353ece318025a5e47178ec1a85a6f7368a0e63889f4ee7412",
+  "writeup": "0ebe2104a88dad9f7ef3094e786fdaec017de3c8d2c3b8387ae42a26e36837b6",
   "rashiEn": "939879e7a8ff89c4e44acc16f76e9c5cb130f27dc625834c0e6deca660f737dc",
   "rashiLink": "d915e8e96d7b7f3da74e900fc98d1edcb5bc7f41f8a7bbc4dd7d237209af21dd",
   "segmentEn": "6a32f3f8799ab51d684aa7d7162b12415c879fc73c8e511366bd76926316f3b8",
@@ -130,12 +130,79 @@
     "handback": "180bbef64c742de9a9cc767fe7e9f17e089888792e7af0a8eca3a3bdd14a64ea"
    },
    "ledgerEntries": 329,
-   "ledgerClaims": 524,
+   "ledgerClaims": 524
+  },
+  {
+   "reviewId": "mc1-18a-c3",
+   "contextId": "afe362cb9c4435bd9",
+   "role": "confirmation",
+   "candidateFingerprint": "8d460161f567ead2c6c4eb87bf53262b824fd2b4d742221de53ac7f28e880c24",
+   "reviewerModel": "opus",
+   "agentId": "afe362cb9c4435bd9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "145b339a10a639fade6fdf678e301e4005769b67f800ff53470c6031dfe5f1e1",
+    "handback": "d403715b306a505fdc4a638190c6a457ccf3ac1511e9cf6bf6b22adfe8cd5846",
+    "key": "5466da0bdacd44cbfbe4e66e97fb9b37939f8bdf7d19be154540724e3f74f462"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-c4",
+   "contextId": "adf2deb57d75587fa",
+   "role": "confirmation",
+   "candidateFingerprint": "8d460161f567ead2c6c4eb87bf53262b824fd2b4d742221de53ac7f28e880c24",
+   "reviewerModel": "sonnet",
+   "agentId": "adf2deb57d75587fa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a9bcdded868687243b36772385e017fd357472f426824d2a5f23f53213080686",
+    "handback": "16c93dbccc296aeb7a6aaf9f0278c5ee683699fe92f7ec12c753064b89a13923",
+    "key": "91855b2b8cfbedb1b302fcdc1ae0719354f8f9b0b830c1dffc08c3bcb0c9ca69"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-l2",
+   "contextId": "a0f7ed8d46b460d15",
+   "role": "ledger",
+   "candidateFingerprint": "8d460161f567ead2c6c4eb87bf53262b824fd2b4d742221de53ac7f28e880c24",
+   "reviewerModel": "sonnet",
+   "agentId": "a0f7ed8d46b460d15",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "d6c1b8b55e6e5c43e3eb98415e6af2fbd9b93cd6218815d9b93f477e16b8206b",
+    "handback": "359bd6e2d22623e8a626efa185077ae0824770bba47e3830ec6d3966827d7409"
+   },
+   "ledgerEntries": 329,
+   "ledgerClaims": 382,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "563131be8672380c9f72518931ede880b40c696228c4e30c664929c528186352",
- "independentRulingsSha256": "5389deb0b98982a0ec2797a7bfd1d2f77e89c4617c19b83248f8b8ddf9f82654",
+ "adjudicationSha256": "ea509988d5998b48735e45f7742b161321cabeea804a8c00d7d9c5cbed524e69",
+ "independentRulingsSha256": "b62b69e785534424aa5e89a306edacca6d7befea359523303711607020f3b8b7",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -156,6 +223,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what each proof about inheritance supports, when a thief is sold a second time, why the document for the maidservant comes up, and what selling for marriage means."
  ]
 }
