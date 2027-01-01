@@ -199510,7 +199510,7 @@ const DAF_CONTENT = {
   "53b": {
     canonicalRef: "Kiddushin 53b",
     daf: "53b",
-    summary: "The amud opens with a question about a verse, and Ravin the Elder answers it before Rav from the word \"hu\": as it is, it shall be. Rashi explains that this word is said about tithe. The Gemara then quotes the dispute of Rabbi Meir and Rabbi Yehuda about betrothal with consecrated property, on purpose or in error. Rabbi Yaakov heard from Rabbi Yochanan two reasons for cases of error in which a woman is not betrothed, and Rabbi Yirmeya and Rabbi Yaakov match the reasons to tithe and consecrated property in opposite ways. Rava asks whether the money becomes ordinary when the woman is not betrothed, and Rav Chisda answers: how would it? He says that in a sale, too, he did not acquire, and an objection from the dispute about the storekeeper is answered. A statement of Rav begins at the foot of the amud.",
+    summary: "The amud opens with a question about a verse, and Ravin the Elder answers it before Rav from the word \"hu\": as it is, it shall be. Rashi explains that this word is said about tithe. The Gemara then quotes the dispute of Rabbi Meir and Rabbi Yehuda about betrothal with consecrated property, on purpose or in error. Rabbi Yaakov heard from Rabbi Yochanan two reasons for cases of error in which a woman is not betrothed, and Rabbi Yirmeya and Rabbi Yaakov match the reasons to tithe and consecrated property in opposite ways. Rava asks whether the money becomes ordinary when the woman is not betrothed, and Rav Chisda answers: how would it? He says that in a sale, too, the buyer did not acquire, and an objection from the dispute about the storekeeper is answered. A statement of Rav begins at the foot of the amud.",
     sugyot: [
       {
         id: "kiddushin-053b-s01",
@@ -199532,7 +199532,7 @@ const DAF_CONTENT = {
           learnerQuestion: "If terumah can also be called \"holy to the Lord\", as Rashi explains the question, what is special in the verse about tithe?",
           coreTension: "Rashi explains that the verse \"Israel is holy to the Lord, the first of His produce\" lets us understand that terumah too is holy to the Lord.",
           coreMove: "Ravin the Elder points to one word, \"it is\" (hu), and reads it as \"as it is, it shall be\".",
-          resolution: "The answer is the word \"hu\": as it is, it shall be. Rashi explains that it is said about tithe.",
+          resolution: "The answer is the word \"hu\" in the verse: as it is, it shall be. Rashi explains that this is said about tithe, which shall stay the Lord's. So even if terumah too is holy to the Lord, this word sets tithe apart. The background to this topic tells what this decides about betrothal.",
           takeaway: {
             type: "derivation_principle",
             text: "Here Ravin the Elder reads the word \"hu\" in the verse to mean \"as it is, it shall be\"."
@@ -199552,7 +199552,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Is it not understood by itself?",
             speaker: "Gemara (continued from 53a)",
-            text: "Is it not understood from it by itself? Rashi explains: it is written \"Israel is holy to the Lord, the first of His produce\". They are to Him like terumah, so understand from it that terumah too is holy to the Lord.",
+            text: "Is it not understood from it by itself? Rashi explains: it is written \"Israel is holy to the Lord, the first of His produce\". They are to Him like terumah, so understand from it that terumah too is holy to the Lord. The background to this topic tells which answer is being challenged.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199588,7 +199588,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "As it is, it shall be",
             speaker: "Ravin the Elder, before Rav",
-            text: "The word teaches: as it is, it shall be. Rashi explains: as it is, it shall be to the Lord.",
+            text: "The word teaches: as it is, it shall be. Rashi explains: as it is, it shall be to the Lord. So tithe is set apart by this word, even if terumah too is holy to the Lord.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199724,7 +199724,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Two things from Rabbi Yochanan",
             speaker: "Rabbi Yaakov",
-            text: "I heard two things from Rabbi Yochanan: the error with tithe of Rabbi Yehuda and the error with consecrated property of Rabbi Meir. In both of them a woman is not betrothed with them. Rashi explains that he heard the reason for these two clauses of the Mishnah.",
+            text: "I heard two things from Rabbi Yochanan: the error with tithe of Rabbi Yehuda and the error with consecrated property of Rabbi Meir. In both of them a woman is not betrothed with them. Rashi explains that he heard the reason for these two clauses of the Mishnah. He also explains why they need a reason. Rabbi Yehuda holds that tithe is an ordinary person's property, so why is she not betrothed in error? And Rabbi Meir holds that with consecrated property on purpose he betrothed her, so why is error different?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199751,7 +199751,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "One reason each",
             speaker: "Rabbi Yaakov",
-            text: "One is because the woman does not want it, and one is because the two of them do not want it. Rashi explains the first: if she had known that it is so, she would not have accepted it for betrothal, so it is a betrothal made in error.",
+            text: "One is because the woman does not want it, and one is because the two of them do not want it. Rashi explains the first: if she had known that it is so, she would not have accepted it for betrothal, so it is a betrothal made in error. He also explains what depends on this. Where the reason is the woman alone, if she says that she does not mind, we do not need to check with the man, for presumably he is pleased.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199814,7 +199814,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Consecrated property: neither wants it",
             speaker: "Rabbi Yirmeya",
-            text: "But with consecrated property, both of them are not pleased that it should become ordinary through them. Rashi explains that this is a forbidden thing.",
+            text: "But with consecrated property, both of them are not pleased that it should become ordinary through them. Rashi explains that this is a forbidden thing: if it is a betrothal, the property has become ordinary, because he took it out of the Temple's possession and gave it to her.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199862,7 +199862,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why a mishap troubles him",
             speaker: "Rashi",
-            text: "Rashi gives two explanations. Tithe is not worth a perutah (a small coin) until it is in Jerusalem, so the risk of the road would be on him. Or the risk is not on him, but he does not want her to lose it and say, \"You betrothed me with something from which I did not benefit\".",
+            text: "Rashi gives two explanations. Betrothal needs something worth a perutah (a small coin). Tithe may be spent only in Jerusalem, so here it does not have that worth, and the risk of the road would be on him. Had he known that it was tithe, he would not have betrothed her with it. Or the risk is not on him, but he does not want her to lose it and say, \"You betrothed me with something from which I did not benefit\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199877,7 +199877,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Consecrated property: she does not want it",
             speaker: "Rabbi Yaakov",
-            text: "But with consecrated property, granted that she is not pleased that it should become ordinary through her; but is he not pleased to acquire a wife by itself? Rashi explains that although he must pay the Temple, for now he is pleased, since perhaps he has nothing of his own at the moment.",
+            text: "But with consecrated property, granted that she is not pleased that it should become ordinary through her; but is he not pleased to acquire a wife by itself? Rashi explains that she has no benefit from its becoming ordinary, for if she refuses it he will need to betroth her with something of his own. And although he must pay the Temple, for now he is pleased, since perhaps he has nothing of his own at the moment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -199993,7 +199993,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "If the betrothal fails, does the consecrated money become ordinary?",
-          whats: "Rava asks Rav Chisda: a woman is not betrothed, but does the money become ordinary? Rav Chisda answers: if the woman is not betrothed, how would the money become ordinary? Rav Chiyya bar Avin asks him about a sale, and he answers that in a sale, too, he did not acquire. An objection is raised from a dispute about whether a storekeeper is like a householder or like a money changer: everyone there seems to agree that if he spent the money, there is misuse of consecrated property. The Gemara answers that Rabbi Meir was speaking according to Rabbi Yehuda's view, and that for himself there is no misuse even if he spent it. The amud ends as a statement of Rav begins.",
+          whats: "Rava asks Rav Chisda: a woman is not betrothed, but does the money become ordinary? Rav Chisda answers: if the woman is not betrothed, how would the money become ordinary? Rav Chiyya bar Avin asks him about a sale, and he answers that in a sale, too, the buyer did not acquire. An objection is raised from a dispute about whether a storekeeper is like a householder or like a money changer: everyone there seems to agree that if he spent the money, there is misuse of consecrated property. The Gemara answers that Rabbi Meir was speaking according to Rabbi Yehuda's view, and that for himself there is no misuse even if he spent it. The amud ends as a statement of Rav begins.",
           hint: "If consecrated money is handed over and the betrothal or the sale does not work, has anything changed about the money?"
         },
         learning: {
@@ -200092,7 +200092,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A sale, too",
             speaker: "Rav Chisda",
-            text: "In a sale, too, he did not acquire. Rashi explains that the money did not become ordinary, and that for Rabbi Meir there is misuse only when one eats consecrated food, and not when one spends consecrated money.",
+            text: "In a sale, too, the buyer did not acquire. Rashi explains that the money did not become ordinary, and that for Rabbi Meir there is misuse only when one eats consecrated food, and not when one spends consecrated money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -200107,7 +200107,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The storekeeper",
             speaker: "Rav Chiyya bar Avin, citing Rabbi Meir and Rabbi Yehuda",
-            text: "He raised an objection to him: a storekeeper is like a householder; these are the words of Rabbi Meir. Rabbi Yehuda says: a storekeeper is like a money changer. Rashi explains that this is a Mishnah about consecrated money that the Temple treasurer left with someone.",
+            text: "He raised an objection to him: a storekeeper is like a householder; these are the words of Rabbi Meir. Rabbi Yehuda says: a storekeeper is like a money changer. Rashi explains that this is a Mishnah about consecrated money that the Temple treasurer left with someone. The dispute decides who committed misuse if the storekeeper spent it. Rashi explains that if he is like a householder, he did and not the treasurer, and if he is like a money changer, the treasurer did.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -200155,7 +200155,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Speaking according to Rabbi Yehuda",
             speaker: "Gemara, explaining Rabbi Meir",
-            text: "Rabbi Meir spoke according to the words of Rabbi Yehuda: \"For me, even if he spent it there is no misuse. But for you, at least concede to me that a storekeeper is like a householder\".",
+            text: "Rabbi Meir spoke according to the words of Rabbi Yehuda: \"For me, even if he spent it there is no misuse. But for you, at least concede to me that a storekeeper is like a householder\". Rashi explains that for Rabbi Meir himself there is misuse only with food and not with money. So his words about the storekeeper do not show that for him a sale takes effect.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -200239,7 +200239,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What does Rav Chisda answer about someone who buys with consecrated money?",
-            answer: "In a sale, too, he did not acquire.",
+            answer: "In a sale, too, the buyer did not acquire.",
             sourceRefs: [
               {
                 sourceType: "gemara",
