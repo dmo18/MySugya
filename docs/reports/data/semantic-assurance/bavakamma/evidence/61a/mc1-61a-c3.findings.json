@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-61a-c3",
+ "daf": "61a",
+ "pageReading": "L1-3: for the view that David asked about tamun ba'esh, why the verses? He asked that and one of the other two. L3-8: 'he would not drink' fits the other two (there is a prohibition); for tamun, a tradition was sent, so it means he did not say it in their names, by the tradition of Shmuel of Ramah (8-11). L11-14: 'he poured them' - for Heaven's sake, or said in the name of the tradition. L14-16 Mishnah: fire crossed a 4-cubit fence, public road or river: exempt. L16-22 baraita says liable; Rav Pappa: our Tanna counts down, the other counts up (Rashi: at four all exempt). L22-24 Rava: even in a field of thorns; Rav Pappa: four from the top of the thorns. L24-28 Rav: Mishnah is of a shooting flame, bent is liable to 100 cubits; Shmuel: Mishnah is of a bent flame, shooting is exempt at any distance. L28-31 baraita like Rav; river or shelulit 8 wide exempt. L31-33 Rava: Tanna is R. Eliezer, 16 cubits. L34-36 river: Rav actual river even dry, Shmuel a channel only with water. L36-41 Mishnah Peah; shelulit: Shmuel rain gathers, R. Yochanan channel; second view excludes rain pools, sentence open at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong thing named",
+   "quote": "are the Mishnahs needed?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "איבעי ליה קראי"
+   },
+   "problem": "The Gemara asks why David needed the verses (kra'ei), not Mishnahs.",
+   "fix": "Why, on this view, are the verses needed?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false ruling; P3",
+   "quote": "Shmuel's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מאי ויסך אותם לה"
+   },
+   "problem": "The topic is about the meaning of verses on David. It has no view of Shmuel the amora and no ruling; only the court of Shmuel of Ramah is mentioned.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אמר רב פפא תנא דידן קא חשיב"
+   },
+   "problem": "The answer about counting down and up is given by Rav Pappa, not Rava. The summary rightly says Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רבא ד' אמות שאמרו דפטור אפילו בשדה קוצים"
+   },
+   "problem": "Rava, not Rav Pappa, says that the exemption holds even in a field of thorns.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רב פפא ומשפת קוצים ולמעלה"
+   },
+   "problem": "Rav Pappa, not Rava, says the four cubits are measured from the top of the thorns.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "goes through three more phrases of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     34
+    ],
+    "quote": "או נהר"
+   },
+   "problem": "The topic treats only two phrases, the public road and the river.",
+   "fix": "two more phrases"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "then spells out the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מ\"ד נהר ממש אע\"ג דליכא מיא ומ\"ד אריתא דדלאי"
+   },
+   "problem": "There are two views, Rav (actual river) and Shmuel (channel).",
+   "fix": "then spells out the two views"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a fire that crosses leaves him liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שש עשרה אמות כדרך רה\"ר (פטור)"
+   },
+   "problem": "Sixteen cubits is the width at which he is exempt, as the Mishnah of the public road says.",
+   "fix": "This is the width at which a fire that crosses leaves him exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, on Shmuel's view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רב אמר נהר ממש"
+   },
+   "problem": "Rav says an actual river; Shmuel says a channel.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "For Rav, the Mishnah's exemption is for a flame that shoots up, and with a bent flame he is liable even up to a hundred cubits. For Shmuel, the exemption is for a bent flame, and with one that shoots up he is exempt even at the smallest distance.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא שנו אלא בקולחת אבל בנכפפת"
+   },
+   "problem": "These sentences belong to the dispute of lines 24 to 28, not to the topic of the word shelulit (36 to 41).",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "cubits or four cubits, liable\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אמות או ד' אמות פטור"
+   },
+   "problem": "Rashi says exempt (patur) for our Tanna, not liable.",
+   "fix": "cubits or four cubits, exempt\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "\"until\" does include the end point",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "עד ולא עד בכלל"
+   },
+   "problem": "For the Tanna of the baraita \"until\" does NOT include the end point.",
+   "fix": "\"until\" does not include the end point."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "that if it crossed a road of the public domain, he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שנוח האש לבער בה ולדלג פטור"
+   },
+   "problem": "The line says that fire easily burns and leaps there; it says nothing of a road of the public domain.",
+   "fix": "where the fire easily burns and leaps, he is exempt."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "where the fire easily burns and leaps, he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דאם עברה דרך רה\"ר פטור"
+   },
+   "problem": "The line explains \"these words\": that if it crossed a road of the public domain he is exempt. Nothing here about burning and leaping easily.",
+   "fix": "that if it crossed a road of the public domain, he is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 599,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

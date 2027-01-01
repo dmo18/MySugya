@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-61a-c4",
+ "daf": "61a",
+ "pageReading": "L1-14: how David's refusal and libation fit each view of his question (two other views beside something concealed). L14-16 Mishnah: fence four cubits, public road, river: exempt. L16-24 baraita says liable; Rav Pappa: direction of counting; Rava: even in thorns; Rav Pappa: from top of thorns. L24-31 Rav vs Shmuel on a shooting or bent flame; baraita supports Rav; river or shelulit eight cubits. L31-36 Tanna of public road is Rabbi Eliezer (Rava); Rav vs Shmuel on river. L36-41 Peah dividers; shelulit defined two ways; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "למ\"ד הני תרתי"
+   },
+   "problem": "The Gemara says these two (the two other explanations), not three; there are also only two phrases in the visual item and blocker, and 'both of the last three' should be the last two.",
+   "fix": "these two explanations / the two other accounts / the last two questions / the two phrases"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer answers that it is Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רבא ר\"א היא"
+   },
+   "problem": "The names are reversed: Rava says that the Tanna is Rabbi Eliezer, who says sixteen cubits.",
+   "fix": "Rava answers that it is Rabbi Eliezer, who says: sixteen cubits."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "that liable him when a fire crosses them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "או דרך הרבים או נהר פטור"
+   },
+   "problem": "A public road or river crossed by the fire exempts him; it does not make him liable.",
+   "fix": "that exempt him when a fire crosses them"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רב אמר נהר ממש ושמואל אמר אריתא דדלאי"
+   },
+   "problem": "The page states no ruling between Rav and Shmuel.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "A Mishnah is then brought that agrees with Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "תניא כוותיה דרב"
+   },
+   "problem": "The support is a baraita (תניא), not a Mishnah.",
+   "fix": "A baraita is then brought that agrees with Rav."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "rests outside the topic's range",
+   "quote": "For Rav, the Mishnah's exemption is for a flame that shoots up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "מתני' בנכפפת אבל בקולחת"
+   },
+   "problem": "The aha moment of the fence topic goes on to the Rav and Shmuel dispute on lines 24 to 28, which belongs to the next topic.",
+   "fix": "End after the explanation of the word until."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Beivai, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מאן דאמר מקום שמי גשמים שוללין שם כ\"ש אמת המים"
+   },
+   "problem": "This inference is the Gemara's own, drawn about the first view; Rav Beivai does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "at four cubits he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "וד' אמות פטור"
+   },
+   "problem": "Rashi says that at four cubits he is exempt.",
+   "fix": "and at four cubits he is exempt, for he holds that \"until\" does not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "does include the end point",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "עד ולא עד בכלל"
+   },
+   "problem": "For the Tanna of the baraita, until does not include the end point.",
+   "fix": "\"until\" does not include the end point."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "water in it\" - since it is wide, it is like a public",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וכופה לצדדין ומפסיק השלהבת"
+   },
+   "problem": "The English belongs to another Rashi line; this line is about the wind forcing the flame to the sides.",
+   "fix": "and forces it to the sides, and breaks off the flame,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and forces it to the sides, and breaks off the flame",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ביה מיא. דהואיל ורחב"
+   },
+   "problem": "The English belongs to another Rashi line; this line says there is water in it not needed, since it is wide it is like a public road.",
+   "fix": "water in it\" - since it is wide, it is like a public"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 619,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse wording of II Samuel 23:16 against an external text",
+  "Mishnah on 61b beyond what the page quotes"
+ ]
+}
