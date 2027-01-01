@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-38a-c4",
+ "daf": "38a",
+ "pageReading": "Line 1 closes the reply 'in alternation' (beserugin). Lines 1-16 (baraita): Nicanor's doors, storm, one door thrown in, he embraces the other, sea rests, first door surfaces at Akko or is spat out by a creature; Solomon's verse as berit yam; all gates changed to gold except Nicanor's (miracles, or bright copper; R. Eliezer b. Yaakov: kelonita copper). Lines 16-18 Mishnah: those mentioned for disgrace. 18-27 baraita on House of Garmu: Alexandrian craftsmen, verse, doubled wages (12 to 24; R. Yehuda 24 to 48), fear of idolatry, praise for no refined bread. 27-36 House of Avtinas in parallel: smoke, wages, reason, no perfumed bride. 36-44 R. Yishmael, R. Yishmael b. Loga via R. Akiva, R. Yochanan b. Nuri; R. Akiva forbids speaking of their disgrace. 44 Ben Azzai begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "they shall call you, to come and return to your own place.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "להביא דלתות. לשער המזרח"
+   },
+   "problem": "The English is that of the Ben Azzai comment; this line reads 'and you, if you have gone astray): To bring doors, for the eastern gate of the courtyard, and they were of copper.'",
+   "fix": "if you have gone astray'). To bring doors - for the eastern gate of the courtyard, and they were of bronze."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "To bring doors - for the eastern gate of the courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "יקראוך לבא ולשוב במקומך"
+   },
+   "problem": "The line says 'they shall call you, to come and return to your place', not anything about doors.",
+   "fix": "they shall call you, to come and return to your own place."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "I saw across from me. A scroll of spices - in which are written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "והוא נחושת קלל"
+   },
+   "problem": "The line reads 'and it is burnished copper (nechoshet kalal): Mishnah: ben Levi'; the English belongs to line 29.",
+   "fix": "namely burnished bronze. Mishnah: 'ben Levi' -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "namely burnished bronze. Mishnah: 'ben Levi' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ראיתי כנגדי: מגילת סמנין"
+   },
+   "problem": "The line reads 'I saw across from me: A scroll of spices - in which are written'; the English belongs to line 13.",
+   "fix": "I saw across from me. A scroll of spices - in which are written"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "goes on in initials to the end of the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עד סוף המקרא"
+   },
+   "problem": "Rashi says the initials run to the end of the verse, not of the Mishnah.",
+   "fix": "goes on in initials to the end of the verse."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah then tells of the House of Garmu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "גמ' ת\"ר בית"
+   },
+   "problem": "The account of the House of Garmu is a baraita quoted in the Gemara, not a Mishnah.",
+   "fix": "A baraita then tells of the House of Garmu."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "שנים עשר מנה והיום עשרים וארבעה"
+   },
+   "problem": "The wage was doubled from twelve to twenty-four maneh; R. Yehuda: from twenty-four to forty-eight. 'Twenty-five' is wrong.",
+   "fix": "twenty-four"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 / S1 ruling not on page",
+   "quote": "The halacha follows R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ר' יהודה אומר בכל יום"
+   },
+   "problem": "The page records two versions of the wages and states no ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "tied five quills to his five fingers and wrote a name of five letters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ד' קולמוסין בד' אצבעותיו"
+   },
+   "problem": "Rashi says four quills, four fingers, the four-letter Name.",
+   "fix": "tied four quills to his four fingers and wrote the four-letter Name all at once."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "from now on it is permitted to speak of the disgrace of these",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "מעתה אסור לספר בגנותן"
+   },
+   "problem": "R. Akiva says it is forbidden, not permitted.",
+   "fix": "from now on it is forbidden to speak of the disgrace of these."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic lines",
+   "quote": "'In alternation', as Rashi explains it, is a text in which some words are written out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בסירוגין: ניקנור"
+   },
+   "problem": "A sentence about the first word of the amud is appended to the takeaways of the Garmu and Avtinas topics, which it does not concern.",
+   "fix": "Delete the appended sentence from both takeaways."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S3",
+   "rule": "P14 catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ומשלך"
+   },
+   "problem": "The catchword is not a comment.",
+   "fix": "Delete the last clause.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-038a-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "the door forged a covenant with the sea",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-038a-l11",
+    "quote": "אֶלָּא ״בְּרִית יָם״"
+   },
+   "problem": "Rashi explains the covenant as between the two doors (זו עם זו), not between a door and the sea.",
+   "fix": "the doors made a covenant with each other",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 526,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Claims about the previous amud beyond the context lines (Rashi on 37b) could not be checked."
+ ]
+}

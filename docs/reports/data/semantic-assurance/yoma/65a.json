@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "65a",
- "candidateFingerprint": "e4cc866961f91e53ddbf6635f81f455be8ab0eeacc63473022d14987d1b42842",
+ "candidateFingerprint": "34221d04de0893f6dfd6923b7237ed007a857ed19ab2c70a931c201a223a52f9",
  "layerFingerprints": {
-  "writeup": "858d64846b502ce40d2d3629f67b5a522ed1d5db5e5cda53ed2d81ad57acdefc",
+  "writeup": "852097f30bfccca5dd75c067cd06457e734556f49b2b181c5c1685951483acc7",
   "rashiEn": "ec1919877486d8ce087f16dcbd1186ffa1e088bd87392c2f08079a24f82117ad",
   "rashiLink": "8271f97696fd2335349d9a7d1d74b5034f017079a44b0acbf18010aabf9f544f",
   "segmentEn": "62b7f0db8741483acc4688647bfbd6e84876845cda94561599f2fd18c1e3fe48",
@@ -194,12 +194,84 @@
     "handback": "50fd40493087b402eb53f8146c3ced408ca82fc3e197d52538700a380a12ee28"
    },
    "ledgerEntries": 186,
-   "ledgerClaims": 329,
+   "ledgerClaims": 329
+  },
+  {
+   "reviewId": "mc1-65a-c5",
+   "contextId": "a4e7fec8d418673cc",
+   "role": "confirmation",
+   "candidateFingerprint": "34221d04de0893f6dfd6923b7237ed007a857ed19ab2c70a931c201a223a52f9",
+   "reviewerModel": "opus",
+   "agentId": "a4e7fec8d418673cc",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F12",
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "fa7a947927a62a763df13f2734bc41de2bcb7b88fda37c70586a59c287fe33f8",
+    "handback": "4b0e76a3350b192790868acc6b81cd79bf833be6b43814f957a60ad60c29172e",
+    "key": "44e3de7c1f0ffea548d76f963c788f6ccba007fb81d68d914c6c3ab0c58a77ee"
+   }
+  },
+  {
+   "reviewId": "mc1-65a-c6",
+   "contextId": "a3fe2bf4f18349bd5",
+   "role": "confirmation",
+   "candidateFingerprint": "34221d04de0893f6dfd6923b7237ed007a857ed19ab2c70a931c201a223a52f9",
+   "reviewerModel": "sonnet",
+   "agentId": "a3fe2bf4f18349bd5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2595528b7bdb99d136a6b6b741fd3bf78502fed4078b210ba8675d83d5d88f94",
+    "handback": "98369adf94f10f2c977e9ef58252297ecab703faac1407c494b0de6d8332104e",
+    "key": "a9e0955c7d13684b92901da1cfb2e04eccda6a156e4ffce7a2c717c5cf80796b"
+   }
+  },
+  {
+   "reviewId": "mc1-65a-l3",
+   "contextId": "ab220f90be584d9b0",
+   "role": "ledger",
+   "candidateFingerprint": "34221d04de0893f6dfd6923b7237ed007a857ed19ab2c70a931c201a223a52f9",
+   "reviewerModel": "sonnet",
+   "agentId": "ab220f90be584d9b0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "872889d51b8284b6e8c26cc459eb5c8d47f17ce9419a3a6ce2c6e90443325c35",
+    "handback": "29fab00f21d5f07f2c8c5d7ac707ab562e9b5c909d8b98f105ddc26229c06333"
+   },
+   "ledgerEntries": 186,
+   "ledgerClaims": 282,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9078544197aa4dafbd8f0fe385d554efaa0ff4f1b8e189ce0a91e77db1be072e",
- "independentRulingsSha256": "762dba21351982eed0e975acccfe581116c33b0fd965bff983c0f415903b9ab2",
+ "adjudicationSha256": "c9deed3d5946365467b23ccee57d29424a4838f62d9293fb335b1cd319bafdaf",
+ "independentRulingsSha256": "a6836320f509e7ad7d6a9e8a41937c865c2fc44f19c76cca81c9aa9d08e771d0",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -207,12 +279,16 @@
  },
  "ownerFlaggedFindings": [
   "mc1-65a-c3 F17",
-  "mc1-65a-c3 F18"
+  "mc1-65a-c3 F18",
+  "mc1-65a-c5 F12",
+  "mc1-65a-c5 F13"
  ],
  "ownerLayerFlags": [
   "mc1-65a-d1 F31 (S2): segments[yoma-065a-l26].en: The English follows Tosafot, Rambam and Bartenura (was the theft before or after the collection); Rashi and Meiri ask when the loss became known. A disputed reading, not an error; left as is.",
   "mc1-65a-c3 F17 (S2): segments[yoma-065a-l26].en: The English follows Tosafot, Rambam and Bartenura (was the theft before or after the collection); Rashi and Meiri ask when the loss became known. A disputed reading, not an error; left as is.",
-  "mc1-65a-c3 F18 (S2): segments[yoma-065a-l28].en: Same as l26: the English follows Tosafot, Rambam and Bartenura where Rashi and Meiri differ. Left as is."
+  "mc1-65a-c3 F18 (S2): segments[yoma-065a-l28].en: Same as l26: the English follows Tosafot, Rambam and Bartenura where Rashi and Meiri differ. Left as is.",
+  "mc1-65a-c5 F12 (S2), segments[yoma-065a-l26].en: Hebrew: נתרמה תרומה. Rashi sets the test as collected before it was known that they were lost. Sefaria's English makes it collected before the theft. Our own text follows Rashi. Owner's layer; the line gets the doubt label.",
+  "mc1-65a-c5 F13 (S2), segments[yoma-065a-l28].en: Hebrew: נתרמה תרומה. Rashi sets the test as collected before it was known that they were lost. Sefaria's English makes it collected before the theft. Our own text follows Rashi. Owner's layer; the line gets the doubt label."
  ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
@@ -227,6 +303,7 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Printed page: Rashi line 11 prints 'afilu' in short where this text spells it out. The sense is the same.",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which goat is left over for Rav, what Rabbi Yehuda's answer leaves to atone, and Rashi's test for shekels that were lost."
  ]
 }

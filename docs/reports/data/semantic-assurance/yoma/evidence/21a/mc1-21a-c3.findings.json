@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-21a-c3",
+ "daf": "21a",
+ "pageReading": "Lines 1-2: end of the baraita on sounds from 20b, some say also Ridya; the Sages prayed about the soul leaving the body and it was abolished. 3-6: baraita like R. Sheila: one who sets out before keriat hagever, his blood is on his head; R. Yoshiya until twice, some say three times; a medium rooster (Rashi: in its timing). 6-14: Rav Yehuda in the name of Rav: stand crowded, bow spaced, extend eleven cubits behind the Hall; explained: even though they extend and stand crowded they bow spaced, one of the ten miracles. 14-22: the Mishnah's list. 22-27: opens in the Temple and closes in Jerusalem; two more Temple miracles, rain and smoke. 27-29: Rav Shemaya's shards, Abaye's crop, feathers and ashes. 29-32: disqualifications count as one; swallowings also as one; R. Yehoshua ben Levi's hot shewbread fills the gap. 32-34: R. Levi on the Ark, Rabbenai in the name of Shmuel on the cherubs; only outside miracles are counted. 35-36: the shewbread is outside, as Reish Lakish on the pure table: pure implies it can be impure; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish said, a great miracle was performed with the shewbread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דאמר רבי יהושע בן לוי נס גדול היה נעשה בלחם הפנים"
+   },
+   "problem": "The miracle of the shewbread, its removal like its arrangement, is said by R. Yehoshua ben Levi, not Reish Lakish. The page summary has it right.",
+   "fix": "R. Yehoshua ben Levi in all five places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "as R. Yehoshua ben Levi said: what is meant by 'on the pure table'?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "דאמר ריש לקיש מאי דכתיב על השלחן הטהור"
+   },
+   "problem": "The teaching on 'the pure table' is said by Reish Lakish, not R. Yehoshua ben Levi. The page summary has it right.",
+   "fix": "Reish Lakish in all five places"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "On this amud the Mishnah's ten Temple miracles are reached by trading the two Jerusalem miracles for two from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "פתח במקדש וסיים בירושלים"
+   },
+   "problem": "This is the content of the next topic (lines 14 to 36); none of it stands on lines 1 to 6.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "On this amud the Mishnah's ten Temple miracles are reached by trading the two Jerusalem miracles for two from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "פתח במקדש וסיים בירושלים"
+   },
+   "problem": "The takeaway of the rooster topic ends with the takeaway of the next topic, whose lines are outside this range.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Yoshiya's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי יאשיה אומר עד שישנה ויש אומרים עד שישלש"
+   },
+   "problem": "The page lists the views and decides nothing between them.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ואמר אביי מוראה ונוצה ודישון מזבח הפנימי"
+   },
+   "problem": "Abaye only reports which things were swallowed in their place; no halacha is stated and the discussion is cut off on this amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "once, twice or four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "עד שישנה ויש אומרים עד שישלש"
+   },
+   "problem": "The last view is a third time, not four times.",
+   "fix": "once, twice or three times"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah accords with R. Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תניא כוותיה דר' שילא"
+   },
+   "problem": "The formula is תניא, a baraita, as the label of the same step says.",
+   "fix": "A baraita accords with R. Sheila"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four sounds travel from one end of the world to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ויש אומרים אף רידייא"
+   },
+   "problem": "The baraita on 20b (lines 41 to 44 in the context) says three sounds (שלש קולות), and the item itself lists three before the 'some say'. Ridya on line 1 here is a further 'some say' added to those three.",
+   "fix": "three sounds travel from one end of the world to the other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "No woman miscarried - her fetus, from craving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ולהתפשט אחורי בית הכפורת: הכי"
+   },
+   "problem": "The English of entries 34 and 42 is exchanged: 34 is the end of the question about spreading out behind the Hall, 42 is the comment on the woman who did not miscarry.",
+   "fix": "34: and spread out behind the Hall of the Ark Cover? This is what 42: No woman miscarried - her fetus, from craving"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "their absorbed taste becomes permitted as notar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ובליעתן נאסרת משום נותר"
+   },
+   "problem": "נאסרת means becomes forbidden; that is why the vessels must be broken.",
+   "fix": "their absorbed taste becomes forbidden as notar"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "the thickness of the body is of the measurement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "נמצא עובי הגוף אינו מן המדה"
+   },
+   "problem": "Rashi says the thickness of the body is NOT of the measurement; that is the miracle.",
+   "fix": "the thickness of the body is not of the measurement"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "on the ground, one to the north and one to the south",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "בארץ אצל ארון אחד בצפון"
+   },
+   "problem": "The words אצל ארון, beside the Ark, are not translated.",
+   "fix": "on the ground beside the Ark, one to the north and one to the south"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-021a-l03].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "</b> size. Clearly, this",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-021a-l03",
+    "quote": "בְּתַרְנְגוֹל בֵּינוֹנִי"
+   },
+   "problem": "The gloss makes the rooster medium in size. Rashi (entries 10 and 11) explains medium in the time of its call: שאינו ממהר קריאתו ולא מאחר. The write-up follows Rashi, so the screen disagrees with itself.",
+   "fix": "a medium rooster, one that is neither early nor late in its call",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-021a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "clearly this <i>baraita</i> understands <i>keriat hagever</i> as the proclamation of the Temple crier",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-021a-l01",
+    "quote": "וְיֵשׁ אוֹמְרִים: אַף רִידְיָיא"
+   },
+   "problem": "The words translated here belong to the baraita about the sounds, which does not mention keriat hagever; the gloss refers to the earlier baraita about the crier on 20b without saying so.",
+   "fix": "Name the earlier baraita about Gevini the crier, or drop the gloss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 312,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The citations Rashi makes to other tractates (Taanit, Zevachim, Tamid, Middot) were not looked up."
+ ]
+}

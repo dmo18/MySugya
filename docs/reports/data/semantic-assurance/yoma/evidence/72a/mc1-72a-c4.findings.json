@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-72a-c4",
+ "daf": "72a",
+ "pageReading": "Lines 1-20: robe's techelet derived from the curtain (six), not from hem and pomegranates (eight); vessel from vessel; 'for other garments'; curtain 24; breastplate/ephod 28 with four gold; why gold not six: Rav Acha b. Yaakov (cut cords), Rav Ashi (all makings equal). 20-32: Rachava in Rav Yehuda's name, lashes for tearing; R. Elazar, breastplate and staves; R. Acha b. Yaakov objects, answered; R. Yosei b. R. Chanina's contradiction, loose but not slipping out; baraita. 32-34: R. Chama b. Chanina on acacia wood standing, three explanations. 35: serad garments question, cut off; 36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a twisted cord, which has no fewer than three strands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ואין גדיל פחות משנים"
+   },
+   "problem": "Rashi says a twisted cord has no fewer than two strands; three strands of six would be eighteen, not twelve.",
+   "fix": "No fewer than two strands; two strands of six each make twelve."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "'cords' means three, and cutting each into three makes four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "פתילים משמע תרין"
+   },
+   "problem": "Rashi: 'cords' implies two, and cutting each into two makes four.",
+   "fix": "'Cords' means two, and cutting each into two makes four."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].misconceptions[2].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three strands in each would make eight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תרי דתרי תרי ותרי דחד"
+   },
+   "problem": "Rav Ashi's options are two strands in each of four (eight), and two kinds with two and two kinds with one (unequal). The write-up gives three strands, and three kinds with three and three with one.",
+   "fix": "Two strands in each of the four would be eight; two in two kinds and one in the other two would be unequal."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (accepts/rejects)",
+   "quote": "He raises that option and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ועשית שיהיו כל עשיותיו שוות"
+   },
+   "problem": "Rav Ashi rejects the uneven option because all makings must be equal.",
+   "fix": "He raises that option and rejects it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "gives three answers from verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "אמר רב אחא בר יעקב"
+   },
+   "problem": "Only two answers are given, Rav Acha bar Yaakov's and Rav Ashi's.",
+   "fix": "gives two answers from verses"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "R. Yosei son of R. Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "רבי יוסי בר' חנינא"
+   },
+   "problem": "The speaker is R. Yosei son of R. Chanina.",
+   "fix": "R. Yosei son of R. Chanina"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Chanina son of R. Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אמר רבי חמא ברבי חנינא"
+   },
+   "problem": "The names are reversed: R. Chama son of R. Chanina says it.",
+   "fix": "R. Chama son of R. Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ר' אלעזר המזיח"
+   },
+   "problem": "The ruling about the breastplate and staves is R. Elazar's, not another explanation.",
+   "fix": "R. Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "suggests the Mishnah means that a hem be made",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הכי קאמר רחמנא נעביד ליה שפה"
+   },
+   "problem": "Rav Acha bar Yaakov is interpreting the Torah's verse (the Merciful One), not a Mishnah.",
+   "fix": "suggests the verse means that a hem be made"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rachava in the name of Rav Yehuda gives lashes for tearing priestly vestments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "את בגדי השרד לשרת"
+   },
+   "problem": "Text about the lashes of lines 20 to 27 stands in the serad topic, including an unexplained 'the objection'; none of it is on line 35.",
+   "fix": "Delete everything after 'a remnant.'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "they were thin; therefore they were not forced tightly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "ובתוך הארגמן משמע שיערב ממנו"
+   },
+   "problem": "The English belongs to line 20; this line says 'and within the purple wool, implying some of it is to be mixed'.",
+   "fix": "and within the purple wool, implying that some of it must be mixed in"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and within the purple wool,' implying that some of it must be mixed in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "היו דקין הלכך לא היו נדחקין"
+   },
+   "problem": "The English belongs to line 9; this line says they were thin, so were not forced tightly.",
+   "fix": "they were thin; therefore they were not forced tightly"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "they did not become worm-eaten and their overlay did not fall off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ולכאן אבל אינן נשמטין לצאת"
+   },
+   "problem": "The English belongs to line 27; this line says they move to and fro but do not slip out.",
+   "fix": "and that way, but they would not slip out so as to leave them,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and that way, but they would not slip out so as to leave them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שלא התליעו ולא נפל ציפויין"
+   },
+   "problem": "The English belongs to line 22; this line says they did not become wormy and the overlay did not fall.",
+   "fix": "they did not become worm-eaten and their overlay did not fall off. 'Lest"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072a-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "since the Torah also says the threads are spun",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-072a-l01",
+    "quote": "כְּלִיל תְּכֵלֶת"
+   },
+   "problem": "The Hebrew gives no 'spun' for the robe; Rashi derives the doubling from 'kelil', a twisted cord of at least two strands.",
+   "fix": "Rashi: 'kelil' means a twisted cord, of at least two strands, so twelve.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 433,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 13
+ },
+ "notChecked": []
+}

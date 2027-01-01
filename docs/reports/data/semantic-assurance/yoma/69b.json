@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "69b",
- "candidateFingerprint": "09c9186ced5f69118ed014ede0cf84046e06658fd6a3db9468b78e074485e1c2",
+ "candidateFingerprint": "35c89b8aaed11829d6f44750d6aea9b6ea1dfa59194255a7384c03c5868f314d",
  "layerFingerprints": {
-  "writeup": "2cd208c4bf22f5adc36fa9fb0cc5291e486255f115600d9997c5e7cf9be7fef9",
+  "writeup": "512ffc1df149ecea25b976976c7faad9398d77bfc6e462e3c32526ed7f5b1211",
   "rashiEn": "d718aaefd7c744f589a90fd2782a8cb9c6761c792ab1f2b2beb571b13b5c99a7",
   "rashiLink": "f4bc1b688af04b357d9f47f06580e6a0fe551f38aa22b550c4bfe7af27d1c924",
   "segmentEn": "2198c07249dc7ce59c4a8265f3bdb2b10fdefbe05543498329d71f90b5dbc230",
@@ -193,12 +193,79 @@
     "handback": "30629810ef9f10fcd9ca536307a52b47c03f24d0b55edcafaee055b69f708f4f"
    },
    "ledgerEntries": 223,
-   "ledgerClaims": 432,
+   "ledgerClaims": 432
+  },
+  {
+   "reviewId": "mc1-69b-c5",
+   "contextId": "a97354559799b0531",
+   "role": "confirmation",
+   "candidateFingerprint": "35c89b8aaed11829d6f44750d6aea9b6ea1dfa59194255a7384c03c5868f314d",
+   "reviewerModel": "opus",
+   "agentId": "a97354559799b0531",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "fc7d243dd3996c247ece4cb6e0a547c2f2c8a414aece02bcd0fb1df7e0a44a86",
+    "handback": "14f2a7a47e21e6c8b8407f58222b7ebc2ed665cd5f840d40add2fa2746958c1d",
+    "key": "045261748ad39366f653ce26c6ae6ca37bc79818b25db055de6f21b55aa774a6"
+   }
+  },
+  {
+   "reviewId": "mc1-69b-c6",
+   "contextId": "a29e42dc5bfc63912",
+   "role": "confirmation",
+   "candidateFingerprint": "35c89b8aaed11829d6f44750d6aea9b6ea1dfa59194255a7384c03c5868f314d",
+   "reviewerModel": "sonnet",
+   "agentId": "a29e42dc5bfc63912",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "1443b52007b2cdcabe3f56c48f274624e9e6cac671b65d772e2038a811d5a8b0",
+    "handback": "8801f52f71d33ae9b5e244ef4e868d8250486edd92cee423e5e6e6b96a076ad1",
+    "key": "ad84b7ccbfb866cd81ee8c80079dd650434cdcb030e81a6cb9d53323a8acc43b"
+   }
+  },
+  {
+   "reviewId": "mc1-69b-l3",
+   "contextId": "a7efe4845d972f490",
+   "role": "ledger",
+   "candidateFingerprint": "35c89b8aaed11829d6f44750d6aea9b6ea1dfa59194255a7384c03c5868f314d",
+   "reviewerModel": "sonnet",
+   "agentId": "a7efe4845d972f490",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "63a276d9ead5ba249b54aaa2d000c5ad20d61f52cba185ad5c886f17ba6c0c98",
+    "handback": "a6366761415d31dda0a558ad2e42955128c3f8b44d3117d0ca9286bf6ce5c165"
+   },
+   "ledgerEntries": 223,
+   "ledgerClaims": 311,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6e071e7937c513ad0bf08e7ff877a9c82f4a166e38bc74939cdf112487502f53",
- "independentRulingsSha256": "6f7fb72611bab835b4ec9fd97d5f6966f150f8a361b1a67d1e8f00a8dfb28e6e",
+ "adjudicationSha256": "f0f0b52b4d744192c7efe10b6aa26f98dc476c3c642060d07bec4ce4ac4308c1",
+ "independentRulingsSha256": "c72ae101ebb67320da97c4512e096778a0c3adc598afaf20eb3a43293ef2bfe8",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -214,7 +281,8 @@
   "mc1-69b-c1 F12 (S2): segments[yoma-069b-l29].en: Corrected as an overlay after two blind outside checkers confirmed it (docs/reports/english-correction-69b.md).",
   "mc1-69b-c3 F11 (S3): segments[yoma-069b-l47].en: Minor; left as is after outside sources: The reason is not Rashi's (the listeners' minds must stay settled), but it is Steinsaltz's own explanation and does not state the opposite of the Gemara or of Rashi. The rule itself is given correctly.",
   "mc1-69b-c3 F12 (S3): segments[yoma-069b-l45].en: Minor; left as is after outside sources: The quoted text is in the Mishnah (Megillah 4:4), so 'mishna' is the right label and the English is inconsistent with itself. But Steinsaltz and the Kollel Iyun Hadaf outline also call it a baraita, and the content is right.",
-  "mc1-69b-c4 F14 (S3): segments[yoma-069b-l35].en: Minor; left as is after outside sources: A missing space ('awesomeGod'), a typing slip with no change of meaning. The name flag is a spelling difference only. The verse citations are right."
+  "mc1-69b-c4 F14 (S3): segments[yoma-069b-l35].en: Minor; left as is after outside sources: A missing space ('awesomeGod'), a typing slip with no change of meaning. The name flag is a spelling difference only. The verse citations are right.",
+  "mc1-69b-c6 F15 (S3), segments[yoma-069b-l45].en: Hebrew: והא עלה קתני. Sefaria's English names the same source once a mishna and once a baraita. Owner's layer; logged."
  ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
@@ -228,6 +296,7 @@
   "The Rashi helper English of this page was corrected in a batch pull request for 61a to 70b (288 lines, 132 placements; docs/reports/rashi-step6-batch-measured-61a-70b-report.md); every review of a repaired version read that English.",
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why the women's courtyard answers the objection, why the prophets left out words, and when the translator would have to pause."
  ]
 }

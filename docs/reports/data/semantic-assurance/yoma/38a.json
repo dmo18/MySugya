@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "38a",
- "candidateFingerprint": "56ad16da51175c84d91a36bd5b5420f94746c575807fda820114fda71bfcb354",
+ "candidateFingerprint": "bb12fc23921e6bbfdbf946930e4c5e56e27239067fd3caae663399dc1de091d9",
  "layerFingerprints": {
-  "writeup": "ee8fec440897ce617f5571dba7f9fbd90a3046c409226bebe6bfda72730bc7b0",
+  "writeup": "dfbaf7191d96d081498fae50b67b8dc16d2d8851db2d1a436c11559296b45c79",
   "rashiEn": "76fcf5b8e4993a1007aea6d7d1c97c65d3edf47f4b77b071f7f08fb671390499",
   "rashiLink": "dfd30a81f06e739aa73302726f34d1665db07814ee00c9309339a75c447f4650",
   "segmentEn": "a092214c1a7badf835beeff3ef544612407cdfbc12f889d1f9a183ec73e2abe9",
@@ -126,22 +126,90 @@
     "handback": "d66a417e3ca5a991e18516a99d2081767ac1b4e37f3a9d215db63691dfde1ab6"
    },
    "ledgerEntries": 223,
-   "ledgerClaims": 499,
+   "ledgerClaims": 499
+  },
+  {
+   "reviewId": "mc1-38a-c3",
+   "contextId": "a6f978a0c021bc60f",
+   "role": "confirmation",
+   "candidateFingerprint": "bb12fc23921e6bbfdbf946930e4c5e56e27239067fd3caae663399dc1de091d9",
+   "reviewerModel": "opus",
+   "agentId": "a6f978a0c021bc60f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "86457756b25a19d6533e3df7dabcdf1bd354085aabf3a2cfe3f78efa28d4645d",
+    "handback": "71db271ddbad4d15a3e44c0dcbfe3ac53e3e7d3616078ac615d8973fea35af03",
+    "key": "15cc3a1f1d3e7802a647cbf26c320cd892f4a5b27b05e61499884ea81ca5ecb6"
+   }
+  },
+  {
+   "reviewId": "mc1-38a-c4",
+   "contextId": "a28ea213838bd3bd7",
+   "role": "confirmation",
+   "candidateFingerprint": "bb12fc23921e6bbfdbf946930e4c5e56e27239067fd3caae663399dc1de091d9",
+   "reviewerModel": "sonnet",
+   "agentId": "a28ea213838bd3bd7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "681a18f9671ac443984bcc843c8abc12d17922bc3800735fb1d53643d8696a16",
+    "handback": "ea884013a1d9e23adfdd81e0e72ac0ee738b425a82a58253ad9426cdd0c10dd5",
+    "key": "04dc8150650d8435abd3789f9fcd8f19badc218a41ee837d2499fedfb6fe0f00"
+   }
+  },
+  {
+   "reviewId": "mc1-38a-l2",
+   "contextId": "a1188478401681aee",
+   "role": "ledger",
+   "candidateFingerprint": "bb12fc23921e6bbfdbf946930e4c5e56e27239067fd3caae663399dc1de091d9",
+   "reviewerModel": "sonnet",
+   "agentId": "a1188478401681aee",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "dca70ba1a6966f6d4c69b6d36806db12bf7f2f7ca7e8c2ce622821cc19deac92",
+    "handback": "53b48fef8eccbe33a4f98357ddafe40924c8416d9fb199710ed13c4156f4a5a1"
+   },
+   "ledgerEntries": 223,
+   "ledgerClaims": 397,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "88fbed93fbe30982968ca647254f86aead6e520ae59b8815daf995365f002602",
- "independentRulingsSha256": "12a1ca027a1b358cd02948e1c991cfae30f7456bb4ca1dd3f51903d208013783",
+ "adjudicationSha256": "7b678943fb5372b04651d207054d47e4b576d45a02d7f2a0527a0b778159b7d7",
+ "independentRulingsSha256": "8e9546a3346de9395ccc7289d543f0c6a72e8b20691a78ea1dfb781047f4fc2a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 4
  },
  "ownerFlaggedFindings": [
   "mc1-38a-d1 F75"
  ],
  "ownerLayerFlags": [
-  "mc1-38a-d1 F75: Rashi says the scroll held the names of the incense spices, not their location and formula. yoma-038a-l41: checked against outside sources on 2026-12-22 and ruled minor, text left as is. The Hebrew says only 'a scroll of spices'. Rashi says the names of the incense spices were written in it; other recognised commentators say it also held the way to identify and blend them, which is the English reading."
+  "mc1-38a-d1 F75: Rashi says the scroll held the names of the incense spices, not their location and formula. yoma-038a-l41: checked against outside sources on 2026-12-22 and ruled minor, text left as is. The Hebrew says only 'a scroll of spices'. Rashi says the names of the incense spices were written in it; other recognised commentators say it also held the way to identify and blend them, which is the English reading.",
+  "mc1-38a-c4 F13 (S3), segments[yoma-038a-l11].en: Hebrew: ברית ים. The gloss has the door make a covenant with the sea; Rashi says that the doors made it with each other. Sefaria's English, owner layer. Loose gloss; logged."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -153,6 +221,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 31a to 40b (docs/reports/rashi-step6-batch-measured-31a-40b-report.md); every review of a repaired version read that English and those links.",
   "The shown Sefaria English of 31a to 40b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md).",
-  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review."
+  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the word at the top of the page answers, who \"these\" and \"those\" are in the stories of the House of Garmu and the House of Avtinas, that the wages came from Temple funds, and how the bread was shaped and removed."
  ]
 }

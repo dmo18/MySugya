@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-17b-c4",
+ "daf": "17b",
+ "pageReading": "Lines 1-6: if the lamb chamber is southwest, the shewbread answer works; if northwest, none, so southwest. 6-8: objection that turns are only rightward; that is in the service, here a reckoning. 9-10: Mishnah words, HP offers and takes first. 10-17: baraita: names offerings, takes one of two loaves, four or five shewbread; Rabbi: always five. 17-23: is it split between Rabbi and Rabbis? 23-24: Abaye: first and middle are Rabbis, who concede a piece is unfitting. 25 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three loaves",
+   "problem": "The High Priest takes one of the two loaves of Shavuot, not one of three.",
+   "fix": "the two loaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ונוטל חלה משתי חלות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three of the twelve loaves are not divided",
+   "problem": "Rashi says two of the twelve loaves are not divided, leaving ten, of which five is half.",
+   "fix": "two of the twelve loaves are not divided",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שתי חלות שאינן מתחלקות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "problem": "This step is Abaye's answer, not a baraita.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "אמר אביי רישא ומציעתא רבנן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita: the High Priest sacrifices first and takes first",
+   "problem": "These words are the Mishnah's; the baraita only begins after תנו רבנן. The label also contradicts the step's speaker field.",
+   "fix": "Mishnah: the High Priest sacrifices first and takes first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ונוטל חלק בראש תנו רבנן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "The Gemara limits the rule 'all turns that you turn are only to the right' to the service",
+   "problem": "This topic (lines 9 to 25) includes the turning rule, which belongs to lines 6 to 8.",
+   "fix": "Delete that sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כל פינות שאתה פונה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "The objection mixes three things",
+   "problem": "The answer separates two things, the service and a mere reckoning; there are not three.",
+   "fix": "The objection mixes two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "בעבודה אבל הכא חושבנא בעלמא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Abaye.",
+   "problem": "Abaye explains the baraita; the page states no ruling that the halacha follows him.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "אמר אביי רישא ומציעתא רבנן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "disagrees that it was more toward the southwest",
+   "problem": "The Hebrew says the tanna agrees that it was more toward the southwest.",
+   "fix": "agrees that it was more toward the southwest, but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מודי הוא דלצד מערבית דרומית"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "among them two loaves that are not divided,",
+   "problem": "The English belongs to entry 24; this line says 'Four or five' on each and every Shabbat.",
+   "fix": "'Four or five' - on each and every Shabbat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "בכל שבת ושבת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'Four or five' - on each and every Shabbat,",
+   "problem": "The English belongs to entry 19; this line says there are among them two loaves that are not divided.",
+   "fix": "among them two loaves that are not divided,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שתי חלות שאינן מתחלקות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "a half, he would take less than five.",
+   "problem": "The Hebrew says he would NOT take less than five.",
+   "fix": "a half, he would not take less than five.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "בציר מחמש לא שקיל"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Rashi 58b reference and the other tractate passages were not looked up."
+ ]
+}

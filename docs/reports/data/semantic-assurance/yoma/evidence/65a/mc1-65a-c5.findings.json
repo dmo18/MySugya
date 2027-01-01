@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-65a-c5",
+ "daf": "65a",
+ "pageReading": "Lines 1-2: R. Abba in the name of Rav (from 64b): all agree that if he atoned with the animal not lost, the lost one dies. 2-5: Gemara: but for Rav this is like two sin-offerings set aside as a guarantee, where R. Oshaya says the second grazes. 5-7: since Rava said Rav holds like R. Yosei, mitzvah with the first, the second is from the outset as if set aside for loss. 7-10: R. Yehuda's 'it shall die' fits R. Yochanan. 10-12: for Rav, what atones? 12-14: R. Yehuda means the second of the first pair. 14-19: another version, from 'and furthermore': fine for Rav (two disputes), difficult for R. Yochanan. 19-23: spilled blood, scapegoat dies: understandable; dead scapegoat, why spill the blood? 23-26: house of R. Yannai from the verse: alive until its fellow's blood is applied. 26-33: Mishnah on stolen or lost shekels; do recovered ones count next year, first opinion no, R. Yehuda yes. 33-35: Rava: this year's obligations are offered next year. 35-41: Abaye objects from the lost bull and goats, which R. Yehuda says all die; R. Eliezer and R. Shimon: graze. 41-42: 'he said to him', cut off, and catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The house of R. Yannai learn from the verse that the scapegoat must be alive until the blood of its fellow is applied. Rava's reason for R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי"
+   },
+   "problem": "These two sentences belong to the next topic (lines 23-41). This topic ends with \"it is difficult\" on line 19 and holds neither the house of R. Yannai nor Abaye's objection.",
+   "fix": "End the field at \"It is difficult.\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Abba in the name of Rav (continued from 64b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
+   },
+   "problem": "The answer is the Gemara's, resting on what Rava said about Rav. It is not part of R. Abba's statement in the name of Rav, which is only the agreed rule on lines 1-2.",
+   "fix": "Gemara (citing Rava)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Abba in the name of Rav (continued from 64b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי"
+   },
+   "problem": "The answer \"do you think R. Yehuda refers to...\" is the anonymous Gemara's reply to its own question, not R. Abba in the name of Rav.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי רבי יהודה אשני שבזוג ראשון קאי"
+   },
+   "problem": "The Gemara rejects the assumption that R. Yehuda and Rav speak of the same goat, as the rest of the correction itself shows.",
+   "fix": "The Gemara rejects this."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara rejects this, since the mitzvah of the blood was not yet performed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה"
+   },
+   "problem": "בשלמא means the Gemara finds this case understandable, because the mitzvah was not yet performed. It does not reject it.",
+   "fix": "The Gemara accepts this, since the mitzvah of the blood was not yet performed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source",
+   "quote": "The house of R. Yannai answer from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמרי דבי ר' ינאי אמר קרא"
+   },
+   "problem": "They answer from a verse, \"shall be stood alive before the Lord\", not from the Mishnah.",
+   "fix": "The house of R. Yannai answer from the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+   },
+   "problem": "No line gives such a ruling. Rava only explains R. Yehuda's reason, and his explanation is still under Abaye's objection when the amud ends.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong word",
+   "quote": "why should an communal's [in such a case] die?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הא דיחיד תמות"
+   },
+   "problem": "דיחיד means an individual's sin-offering; \"communal\" is the opposite.",
+   "fix": "why should an individual's [in such a case] die?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "one shall graze, even according to Rabbi, since it was set aside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ירעה אפילו לרבי שהרי לא הופרש לאיבוד"
+   },
+   "problem": "The Hebrew says it was NOT set aside for a loss, which is why it grazes even according to Rabbi. The English drops the negative.",
+   "fix": "one shall graze, even according to Rabbi, since it was not set aside"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "performed in white garments, is written; and he must bring other blood, and this is impossible without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "נדחין ויתכפר בראשון ואתא איהו"
+   },
+   "problem": "The English belongs to Rashi line 54. This line says the Rabbis hold the animals are not rejected and atonement is achieved through the first, and R. Yehuda comes to say otherwise.",
+   "fix": "rejected and atonement is achieved through the first, and he comes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "rejected and atonement is achieved through the first, and he comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "הנעשים בבגדי לבן כתיבא וצריך להביא דם אחר"
+   },
+   "problem": "The English belongs to Rashi line 47. This line speaks of the acts performed in white garments and the need to bring other blood.",
+   "fix": "performed in white garments, is written; and he must bring other blood, and this is impossible without"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-065a-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "were taken from the chamber before the money was stolen",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-065a-l26",
+    "quote": "נִתְרְמָה תְּרוּמָה"
+   },
+   "problem": "The Hebrew says only that the terumah was collected. Rashi 65-68 explains: collected before it became KNOWN that they were lost (קודם שנודע שאבדו), since one collects also on behalf of what is already lost but not known to be. The gloss makes the test whether the collection came before the theft, which gives the opposite result when the theft came first but was unknown.",
+   "fix": "were taken from the chamber before it was known that the money was lost",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-065a-l28].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "yet collected when these coins were stolen",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-065a-l28",
+    "quote": "וְאִם לָאו — נִשְׁבָּעִין לִבְנֵי הָעִיר"
+   },
+   "problem": "Same point as in the previous segment: by Rashi 65-68 the test is whether the terumah was collected before the loss became known, not whether it was collected by the time of the theft.",
+   "fix": "yet collected when the loss became known",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 197,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Rashi's cross references to other tractates"
+ ]
+}

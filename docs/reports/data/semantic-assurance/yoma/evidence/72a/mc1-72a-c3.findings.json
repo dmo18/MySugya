@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-72a-c3",
+ "daf": "72a",
+ "pageReading": "Lines 1-2: 'kelil techelet' of the robe; techelet-techelet from the curtain, six. 2-5: why not from hem and pomegranates, eight? Vessel from vessel, not from an ornament. 5-7: derive it from itself! Answer: 'for other garments where shesh is not said'. 7-8: curtain 24, four of six. 8-13: breastplate and ephod 28, 24 plus four of gold. 14-16: why not six gold? Rav Acha bar Yaakov: 'and he cut cords' is four. 16-20: Rav Ashi: gold goes into each kind; eight is too many, 2-2-1-1 is uneven. 20-24: Rachava in the name of Rav Yehuda, tearing vestments, lashes; Rav Acha bar Yaakov objects, answered. 24-27: R. Elazar, breastplate and staves, same objection and answer. 27-32: R. Yosei son of R. Chanina, two verses on the staves, loose but not out; baraita. 32-34: R. Chama son of R. Chanina, 'standing', three explanations. 35: R. Chama bar Chanina asks about the serad garments; cut off, 36 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi learns the four from 'and he cut cords'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אמר רב אחא בר יעקב אמר קרא וקצץ פתילים"
+   },
+   "problem": "The derivation from 'and he cut cords' is Rav Acha bar Yaakov's, not Rav Ashi's. The page summary and the shown English say so too.",
+   "fix": "Rav Acha bar Yaakov learns the four from 'and he cut cords' (Rav Acha bar Yaakov in all listed fields)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].misconceptions[2].misconception",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Yaakov learns that gold cannot be six, because it goes into each kind",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רב אשי אמר אמר קרא לעשות בתוך התכלת ובתוך הארגמן"
+   },
+   "problem": "The proof from working the gold into the other kinds, with the two rejected options, is Rav Ashi's, not Rav Acha bar Yaakov's.",
+   "fix": "Rav Ashi learns that gold cannot be six, because it goes into each kind (Rav Ashi in all listed fields)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversing word accepts / rejects",
+   "quote": "He raises that option and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ועשית שיהיו כל עשיותיו שוות"
+   },
+   "problem": "The uneven option is rejected, because all its makings must be equal. The sentence says it is accepted and contradicts its own reason.",
+   "fix": "He raises that option and rejects it"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses about",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "וכתיב והובא את בדיו בטבעות הא כיצד"
+   },
+   "problem": "R. Yosei son of R. Chanina sets two verses against each other ('they shall not be removed' and 'its staves shall be brought'), not three. The fields themselves then name only 'one' and 'the other'.",
+   "fix": "two verses about"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yosei son of R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ד\"א עומדים שמא תאמר אבד סברן"
+   },
+   "problem": "This is 'another explanation' in the series on 'acacia wood, standing' that R. Chama son of R. Chanina opens. R. Yosei son of R. Chanina spoke only about the staves (lines 27 to 29).",
+   "fix": "Another explanation"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2, claim resting on lines outside the topic range",
+   "quote": "Rachava in the name of Rav Yehuda gives lashes for tearing priestly vestments, and R. Elazar for detaching the breastplate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רחבא אמר רב יהודה המקרע בגדי כהונה לוקה"
+   },
+   "problem": "These sentences belong to the previous topic (lines 20 to 27). This topic is line 35 only, the question about the serad garments; the passage suggests the lashes are part of it.",
+   "fix": "Delete everything after 'his statement continues on the next amud.'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Chama bar Chanina's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "מאי דכתיב את בגדי השרד לשרת בקודש"
+   },
+   "problem": "On this amud he only asks what a verse means. He states no view and there is no ruling; the statement is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "in the Mishnah R. Chama bar Chanina quotes",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "מאי דכתיב את בגדי השרד"
+   },
+   "problem": "He quotes a verse of the Torah ('what is written'), not a Mishnah.",
+   "fix": "in the verse R. Chama bar Chanina quotes"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for it is written regarding it, 'to make it within the blue wool",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "כליל. גדיל ואין גדיל פחות משנים"
+   },
+   "problem": "This is the English of Rashi line 8. The line explains 'kelil' as a twisted cord, which has no fewer than two strands, and opens the comment on the ornament of a vessel.",
+   "fix": "'Kelil' [of sky-blue wool] - a twisted cord, and a twisted cord is no fewer than two strands. 'And we do not derive a vessel from an ornament of a vessel'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a twisted cord, and a twisted cord is no fewer than two strands.",
+   "hebrew": {
+    "src": "r",
+    "lines": 8,
+    "quote": "דכתב ביה לעשות אותו בתוך התכלת"
+   },
+   "problem": "This is the English of Rashi line 1. The line says: for it is written regarding it, 'to make it within the techelet'.",
+   "fix": "for it is written regarding it, 'to make it within the blue wool"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "once they were stored away, their hope was lost, that they would not return",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "וכתיב (שמות כה) והבאת אלמא הולכים"
+   },
+   "problem": "This is the English of Rashi line 28. The line says: yet it is written (Exodus 25) 'and you shall bring', implying that they go.",
+   "fix": "yet it is written (Exodus 25), 'and you shall bring,' implying they go"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "yet it is written (Exodus 25), 'and you shall bring,' implying they go",
+   "hebrew": {
+    "src": "r",
+    "lines": 28,
+    "quote": "תאמר. משנגנזו אבד סיברן שלא ישובו"
+   },
+   "problem": "This is the English of Rashi line 16. The line says: you say, once they were stored away their hope was lost, that they would not return.",
+   "fix": "you say' - once they were stored away, their hope was lost, that they would not return"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "therefore they were forced tightly",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "היו דקין הלכך לא היו נדחקין"
+   },
+   "problem": "The Hebrew says that because the middle was thin they were not tight in the rings. The English says the opposite.",
+   "fix": "they were thin; therefore they were not forced tightly"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 515,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Background items on 71b were checked only against the lines of 71b in the packet."
+ ]
+}

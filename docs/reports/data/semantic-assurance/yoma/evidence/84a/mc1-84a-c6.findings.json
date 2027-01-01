@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-84a-c6",
+ "daf": "84a",
+ "pageReading": "Lines 1-7: kill the mad dog with a thrown object; baraita for Shmuel; rubbing endangers (remedy: strip and run), bite kills. 8-17: Abaye's remedy for a bite. 17-27: R. Yochanan's tzefidna, matron, oath, two objections answered; remedies of three sages and Abaye's. 27-30: cause, sign, Shabbat use, Rav Nachman bar Yitzchak. 30-32: Rav Chiyya bar Abba asks; in this one only. 32-40: what do in these exclude; baraita of R. Yishmael b. R. Yosei; open. 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The page distinguishes two dangers, rubbing and biting, not three.",
+   "fix": "two dangers / two kinds of contact",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דחייף ביה מסתכן דנכית ליה מיית"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "run the three remedies together",
+   "problem": "There are two remedies, one for rubbing and Abaye's for a bite.",
+   "fix": "run the two remedies together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דחייף ביה מסתכן מאי תקנתיה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "on three counts",
+   "problem": "Two objections are answered, the oath and desecration of God's name.",
+   "fix": "on two counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והא אישתבע לה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three separate objections",
+   "problem": "The Gemara raises two objections about the oath, not three.",
+   "fix": "two separate objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "והא איכא חלול השם"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The oath read in three parts",
+   "problem": "The oath is read in two parts: not to the God of Israel, but to His people.",
+   "fix": "The oath read in two parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "לא מגלינא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "problem": "Rav Chiyya bar Abba asks Rabbi Yochanan, not Rabbi Yosei.",
+   "fix": "Rav Chiyya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר ליה רב חייא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael son of Rav Chiyya bar Abba",
+   "problem": "The baraita is reported by Rabbi Yishmael son of Rabbi Yosei.",
+   "fix": "Rabbi Yishmael son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שלשה דברים א\"ר ישמעאל בר' יוסי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "problem": "The page leaves the question open and states no ruling; no Rabbi Yosei holds a position here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Ashi.",
+   "problem": "The page lists three opinions on the remedy and rules for none; Abaye says none cured him.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רב אשי אמר משחא דגדפא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "The Gemara separates two kinds of contact with a mad dog",
+   "problem": "This topic (lines 27 to 40) includes the conclusion of the mad dog topic (lines 1 to 17).",
+   "fix": "Delete that sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דחייף ביה מסתכן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah brought to back it up",
+   "problem": "The support is a baraita (דתניא), not a Mishnah.",
+   "fix": "The baraita brought to back it up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מסתברא דתניא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and the phrase excludes medicine, since it does constitute a remedy.",
+   "problem": "This English belongs to entry 44; the line is about the demon that leaped from the dog.",
+   "fix": "of the demon' - that leaped from the dog onto him and he is endangered.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "שקפץ מן הכלב עליו ומסתכן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that leaped from the dog onto him and he is endangered.",
+   "problem": "This English belongs to entry 7; the line says the words exclude medicine, which counts as a remedy.",
+   "fix": "and the phrase excludes medicine, since it does constitute a remedy.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ולמעוטי סם דיש בו משום רפואה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "'I did swear",
+   "problem": "The Hebrew says 'I did not swear'; the not is missing.",
+   "fix": "from that very moment he revealed to her, saying: 'I did not swear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "לא נשבעתי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for it was taught: three things Rabbi Elazar",
+   "problem": "This English belongs to entry 51.",
+   "fix": "Is it not to exclude medicine? And this is what they say to him:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "לאו למעוטי סם. והכי קאמרי ליה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Is it not to exclude medicine? And this is what they say to him:",
+   "problem": "This English belongs to entry 41.",
+   "fix": "for it was taught: three things Rabbi Elazar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "דתניא שלשה דברים אמר רבי אלעזר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi vernacular glosses and cross references to Avodah Zarah were not checked outside the page."
+ ]
+}

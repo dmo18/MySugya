@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "32a",
- "candidateFingerprint": "dd9c403ac3d90efa9cc9e58e7106cfd8a734596b4463098f299737c75985ced9",
+ "candidateFingerprint": "f5b0cf3cf1e9d001fd4c8f624753bed0c2f6819d9cf4a844c2032bfbb75c114f",
  "layerFingerprints": {
-  "writeup": "d07f84573f4a9a9ecc9a38e4b5f7e8d73c083c94fa2794a805a9cfee0103355f",
+  "writeup": "d795b648bd60776d281cce9c8219e2d130dc615c665c575adcefa97430713e58",
   "rashiEn": "4290e50643558beb73fcf77c19e550cc1cfce23ad523adea69587307d1c5ff75",
   "rashiLink": "ddbc6ed15130eb5e82d40a6f65b4cd27278b657d1e2bc44e7ac93cc9165bb70d",
   "segmentEn": "426a525286fa373fde985322fa419e4fffe1e53d357ebd756b9164aaf8c6d632",
@@ -122,16 +122,83 @@
     "handback": "7e5e4273930cdc71b43fab1b71c0aee0f533274c668a5aec8a8cf5b73afc4463"
    },
    "ledgerEntries": 125,
-   "ledgerClaims": 249,
+   "ledgerClaims": 249
+  },
+  {
+   "reviewId": "mc1-32a-c3",
+   "contextId": "a6f978a0c021bc60f",
+   "role": "confirmation",
+   "candidateFingerprint": "f5b0cf3cf1e9d001fd4c8f624753bed0c2f6819d9cf4a844c2032bfbb75c114f",
+   "reviewerModel": "opus",
+   "agentId": "a6f978a0c021bc60f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b150ad8df9020b79d12602d62ca85f96db50233d83702f627ee0efde56243f79",
+    "handback": "71db271ddbad4d15a3e44c0dcbfe3ac53e3e7d3616078ac615d8973fea35af03",
+    "key": "8ca27ad22ddaaa2b2244beb3c7983efaa348ddfdf4653b298def40cc4773a03e"
+   }
+  },
+  {
+   "reviewId": "mc1-32a-c4",
+   "contextId": "a28ea213838bd3bd7",
+   "role": "confirmation",
+   "candidateFingerprint": "f5b0cf3cf1e9d001fd4c8f624753bed0c2f6819d9cf4a844c2032bfbb75c114f",
+   "reviewerModel": "sonnet",
+   "agentId": "a28ea213838bd3bd7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a3aa20d07b5cbbf3a43b4a6d222760114a85ac2b4c253eb8bce34eb421ede226",
+    "handback": "ea884013a1d9e23adfdd81e0e72ac0ee738b425a82a58253ad9426cdd0c10dd5",
+    "key": "c1a71a0fec64aa46c0c8ce728427f6ec8391f955e565e01c7d92b0a3923817f9"
+   }
+  },
+  {
+   "reviewId": "mc1-32a-l2",
+   "contextId": "a1188478401681aee",
+   "role": "ledger",
+   "candidateFingerprint": "f5b0cf3cf1e9d001fd4c8f624753bed0c2f6819d9cf4a844c2032bfbb75c114f",
+   "reviewerModel": "sonnet",
+   "agentId": "a1188478401681aee",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "8721c556b464e4afba76b1984bc192a469b0b0560d2a76e141804db764b032ae",
+    "handback": "09fdcb2c0fbfa7690b4f146a24bd2ce7a30547b0b6506db8611d5020afef8769"
+   },
+   "ledgerEntries": 125,
+   "ledgerClaims": 200,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "375cc28857550cdd635048e9db5d3708b140ed68821fe8f79388e7056829ac00",
- "independentRulingsSha256": "c78aed66efc441b935693895d2809b4ea4d09218115f52742c30671bd78262ec",
+ "adjudicationSha256": "1647f3b59c6c8afbfe73b5dd29e45136beb8a2b1a54e52be68ab3cba1238fac3",
+ "independentRulingsSha256": "b0544a7b9d276c4bb892baeee151639948076850b24a2cdc42a26c2f48486930",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -145,6 +212,7 @@
   "The Rashi helper English of this page was corrected in a batch pull request for 31a to 40b (docs/reports/rashi-step6-batch-measured-31a-40b-report.md); every review of a repaired version read that English and those links.",
   "The shown Sefaria English of 31a to 40b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md).",
   "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review.",
-  "The hand-back of mc1-32a-d2 states counts that differ from its findings file; the file counts, and the hand-back is kept word for word."
+  "The hand-back of mc1-32a-d2 states counts that differ from its findings file; the file counts, and the hand-back is kept word for word.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: which three immersions there would be if the verses were in order, why five services need five immersions, how the washing is learned to be two, and what is still asked at the end of the page."
  ]
 }

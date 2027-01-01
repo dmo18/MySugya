@@ -17333,7 +17333,7 @@ const DAF_CONTENT = {
   "8a": {
     canonicalRef: "Yoma 8a",
     daf: "8a",
-    summary: "8a has two sections. First, the kal v'chomer from tzitz to tefillin is completed: the tzitz, with only one mention of the Name, must be 'on his forehead tamid' so that he not divert his attention from it, so tefillin, with many mentions, all the more so. The Gemara then traces the verses behind R. Yehuda's and R. Shimon's views on the tzitz: R. Shimon (who reads 'tamid' as 'it atones') first assigns 'al mitzcho v'nasa' to fixing the tzitz's place; R. Yehuda learns the place from 'al mitzcho', and the Gemara agrees R. Shimon can too, so he uses 'al mitzcho v'nasa' to teach that what is fit for the forehead atones and what is not does not, excluding a broken tzitz. R. Yehuda learns the broken-tzitz exclusion from 'metzach'/'mitzcho'; R. Shimon does not find that implied there. Second, a baraita on sprinkling (hazaah) for 'this one and that one' (Rashi: the High Priest of Yom Kippur and the priest who burns the parah): R. Meir says they sprinkle on him all seven days from all the chataot there; R. Yosei says only on the third and seventh; R. Chanina Segan HaKohanim says the priest who burns the parah all seven, the High Priest on Yom Kippur only third and seventh. The Gemara proposes that R. Meir holds tumah is dechuya (overridden) in the public setting and R. Yosei that it is hutra (permitted), but rejects this: if R. Yosei held hutra, why sprinkle at all? So all hold dechuya. It next proposes that they dispute whether immersion at its time is a mitzva, but a baraita about one who has the Name written on his flesh, where R. Yosei says he goes down and immerses normally, is established as R. Yosei holding that it is a mitzva. So all hold it is a mitzva, and they dispute whether sprinkling is compared (hekesh) to immersion: R. Meir compares, R. Yosei does not. R. Chanina Segan in fact does not compare, and the parah priest's sprinkling is merely an added stringency (maalah). The amud ends mid-sentence as the Gemara asks whose view a baraita follows that begins 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...'.",
+    summary: "8a has two sections. First, the kal v'chomer from tzitz to tefillin is completed: the tzitz, with only one mention of the Name, must be 'on his forehead tamid' so that he not divert his attention from it, so tefillin, with many mentions, all the more so. The Gemara then traces the verses behind R. Yehuda's and R. Shimon's views on the tzitz: R. Shimon (who reads 'tamid' as 'it always atones') first assigns 'al mitzcho v'nasa' to fixing the tzitz's place; R. Yehuda learns the place from 'al mitzcho', and the Gemara agrees R. Shimon can too, so he uses 'al mitzcho v'nasa' to teach that what is fit for the forehead atones and what is not does not, excluding a broken tzitz. R. Yehuda learns the broken-tzitz exclusion from 'metzach'/'mitzcho'; R. Shimon does not find that implied there. Second, a baraita on sprinkling (hazaah) for 'this one and that one' (Rashi: the High Priest of Yom Kippur and the priest who burns the parah): R. Meir says they sprinkle on him all seven days from all the chataot there (the red heifer ashes, sprinkled in water); R. Yosei says only on the third and seventh; R. Chanina Segan HaKohanim says the priest who burns the parah all seven, the High Priest on Yom Kippur only third and seventh. The Gemara proposes that R. Meir holds tumah is dechuya (overridden) in the public setting and R. Yosei that it is hutra (permitted), but rejects this: if R. Yosei held hutra, why sprinkle at all? So all hold dechuya. It next proposes that they dispute whether immersion at its time is a mitzva, but a baraita about one who has the Name written on his flesh, where R. Yosei says he goes down and immerses normally, is established as R. Yosei holding that it is a mitzva. So all hold it is a mitzva, and they dispute whether sprinkling is compared (hekesh) to immersion: R. Meir compares, R. Yosei does not. R. Chanina Segan in fact does not compare, and the parah priest's sprinkling is merely an added stringency (maalah). The amud ends mid-sentence as the Gemara asks whose view a baraita follows that begins 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...'.",
     sugyot: [
       {
         id: "yoma-008a-s01",
@@ -17349,7 +17349,7 @@ const DAF_CONTENT = {
         display: {
           title: "Kal v'chomer to tefillin; source derivations for R. Yehuda and R. Shimon",
           oneLine: "The tefillin kal v'chomer is completed; then the Gemara traces which words of the tzitz verses R. Shimon and R. Yehuda use for the forehead location and for excluding a broken tzitz.",
-          shortSummary: "The kal v'chomer: the tzitz has only one mention of the Name, and the Torah says it is 'on his forehead tamid', that he not divert his attention from it; tefillin, with many mentions, all the more so. Then: according to R. Shimon, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'? That comes to fix its place. And R. Yehuda, from where does he learn its place? From 'al mitzcho'. Let R. Shimon also learn it from 'al mitzcho'! Indeed so. Then what does he do with 'al mitzcho v'nasa'? What is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. And R. Yehuda, from where does he learn the broken-tzitz rule? From 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+          shortSummary: "The kal v'chomer: the tzitz has only one mention of the Name, and the Torah says it is 'on his forehead tamid', that he not divert his attention from it; tefillin, with many mentions, all the more so. Then: according to R. Shimon, who says 'tamid' means it always atones, is it not written 'al mitzcho v'nasa', which ties the atoning to the forehead? That comes to fix its place. And R. Yehuda, from where does he learn its place? From 'al mitzcho'. Let R. Shimon also learn it from 'al mitzcho'! Indeed so. Then what does he do with 'al mitzcho v'nasa'? What is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. And R. Yehuda, from where does he learn the broken-tzitz rule? From 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
           whats: "After the kal v'chomer to tefillin is completed, the Gemara asks how each tanna uses the words of the verse. R. Shimon's use of 'al mitzcho v'nasa' moves from fixing the tzitz's place to teaching 'ראוי למצח מרצה' (what is fit for the forehead atones), which excludes a broken tzitz. R. Yehuda reaches the broken-tzitz exclusion from 'metzach'/'mitzcho' instead.",
           hint: "If R. Shimon also learns the tzitz's place from 'al mitzcho', what does he learn from 'al mitzcho v'nasa'?"
         },
@@ -17394,7 +17394,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Kal v'chomer from tzitz to tefillin completed",
             speaker: "Rabbah bar Rav Huna (statement begun on 7b)",
-            text: "The tzitz has only one mention of the Name, and the Torah said 'on his forehead tamid', that he not divert his attention from it; tefillin, which have many mentions, all the more so.",
+            text: "This is a kal v'chomer, an argument from the lighter case to the weightier one. The tzitz (the plate on the High Priest's forehead) has only one mention of the Name, and the Torah said 'on his forehead tamid', that he not divert his attention from it; tefillin, which have many mentions, all the more so.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17409,7 +17409,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "For R. Shimon, what about 'al mitzcho v'nasa'?",
             speaker: "Gemara",
-            text: "According to R. Shimon, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'.",
+            text: "R. Shimon says 'tamid' (always) means that the tzitz always atones (the background to this topic gives his view). The Gemara challenges him: the verse says 'al mitzcho v'nasa' ('on his forehead, and he shall bear'), which ties the atoning to the forehead!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17424,7 +17424,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "That verse fixes the tzitz's place",
             speaker: "Gemara",
-            text: "That phrase comes to fix the tzitz's place.",
+            text: "That phrase comes to fix the tzitz's place. On this answer it tells where the tzitz is worn, and does not limit its atoning to the time it is worn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17439,7 +17439,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "R. Yehuda's source for the place",
             speaker: "Gemara",
-            text: "From where does R. Yehuda learn the tzitz's place? From 'al mitzcho'.",
+            text: "From where does R. Yehuda learn the tzitz's place? From the words 'al mitzcho' ('on his forehead').",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17475,7 +17475,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "R. Shimon: fit for the forehead atones",
             speaker: "Gemara (on behalf of R. Shimon)",
-            text: "He would say: what is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone.",
+            text: "He would say: what is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. So for R. Shimon the tzitz need not be on the forehead at that moment, but it must be fit to be there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17511,7 +17511,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "From 'metzach'/'mitzcho'; R. Shimon does not read it so",
             speaker: "Gemara",
-            text: "He learns it from 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+            text: "He learns it from 'metzach'/'mitzcho': the Torah says 'mitzcho' ('his forehead') and not just 'metzach' ('forehead'). R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17541,7 +17541,8 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [
           "The tzitz verse and both tanaim's positions from 7b",
           "How kal v'chomer works as a logical form",
-          "Background only (previous amud, 7b): at the end of 7b Rabbah bar Rav Huna begins a kal v'chomer from the tzitz to tefillin; 8a lines 1-4 complete his statement."
+          "Background only (previous amud, 7b): at the end of 7b Rabbah bar Rav Huna begins a kal v'chomer from the tzitz to tefillin; 8a lines 1-4 complete his statement.",
+          "Background from the previous amud (7b): R. Shimon says the tzitz atones whether or not it is on the High Priest's forehead, and R. Yehuda says it atones only while it is on his forehead. R. Yehuda relies on 'al mitzcho v'nasa', and R. Shimon on 'tamid'."
         ],
         misconceptions: [
           {
@@ -17679,7 +17680,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Baraita: three views on sprinkling days",
             speaker: "Gemara, citing a baraita",
-            text: "The Gemara asks whether these tanaim parallel other tanaim, and cites a baraita: 'this one and that one' (Rashi: the Yom Kippur High Priest and the parah priest) are sprinkled all seven days from all the chataot there - R. Meir. R. Yosei: only third and seventh. R. Chanina Segan HaKohanim: the parah priest all seven, the High Priest on Yom Kippur only third and seventh.",
+            text: "The Gemara asks whether the tanaim of a baraita disagree over the same point as two other tanaim, R. Yehuda and R. Shimon, in their dispute about the tzitz. The point is whether impurity is only overridden (dechuya) or fully permitted (hutra) in the public setting. It cites a baraita: 'this one and that one' (Rashi: the Yom Kippur High Priest and the parah priest) are sprinkled all seven days from all the chataot there (here this means the red heifer ashes, put in water and sprinkled against impurity from the dead, not sin offerings) - R. Meir. R. Yosei: only third and seventh. R. Chanina Segan HaKohanim: the parah priest all seven, the High Priest on Yom Kippur only third and seventh.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17694,7 +17695,7 @@ const DAF_CONTENT = {
             type: "hypothesis",
             label: "First proposal: dechuya vs. hutra",
             speaker: "Gemara",
-            text: "Perhaps R. Meir holds tumah is dechuya in the public setting and R. Yosei holds it is hutra. Rashi explains R. Meir: since it is only overridden, full purity is needed, and each day might be his third or seventh, so he is sprinkled every day.",
+            text: "Perhaps R. Meir holds that tumah (impurity) is dechuya, only overridden, in the public setting, and R. Yosei holds that it is hutra, fully permitted. Rashi explains R. Meir: since it is only overridden, full purity is needed, and sprinkling at its proper time. Each of the first three days might be the third day of his impurity, and each of the last three might be the seventh, so he is sprinkled every day. Rashi on R. Yosei: since it is permitted, the sprinkling is only an added stringency, learned from the inauguration days.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17709,7 +17710,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "If R. Yosei held hutra, why sprinkle at all?",
             speaker: "Gemara",
-            text: "If R. Yosei held tumah is hutra in the public setting, why is sprinkling needed at all? Rather, all these tanaim hold it is dechuya.",
+            text: "If R. Yosei held tumah is hutra in the public setting, why is sprinkling needed at all? Rashi: that is, sprinkling under the law of third and seventh. Rather, all these tanaim hold it is dechuya.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17751,7 +17752,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "R. Yosei holds immersion at its time is a mitzva",
             speaker: "Gemara",
-            text: "Does R. Yosei hold that? A baraita: one who had the Name written on his flesh may not bathe, anoint, or stand in a filthy place; if a mitzva immersion comes his way, he wraps a reed over it and immerses; R. Yosei says he goes down and immerses normally, provided he does not rub. And it is established that they dispute whether immersion at its time is a mitzva: the first tanna holds it is not, R. Yosei holds it is.",
+            text: "Does R. Yosei hold that it is not a mitzva? A baraita: one who had the Name written on his flesh may not bathe, anoint, or stand in a filthy place (Rashi: he may not bathe, so that he not erase the Name); if a mitzva immersion comes his way, he wraps a reed over it and immerses; R. Yosei says he goes down and immerses normally, provided he does not rub. And it is established that they dispute whether immersion at its time is a mitzva: the first tanna holds it is not, R. Yosei holds it is. Rashi: R. Yosei therefore does not require the reed, since he may not find one and would delay his immersion to another day.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17772,7 +17773,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "They dispute whether sprinkling is compared to immersion",
             speaker: "Gemara",
-            text: "Rather, all these tanaim hold immersion at its time is a mitzva, and they dispute whether sprinkling is compared to immersion: R. Meir compares it, R. Yosei does not.",
+            text: "Rather, all these tanaim hold immersion at its time is a mitzva, and they dispute whether sprinkling is compared to immersion: R. Meir compares it, R. Yosei does not. Rashi explains R. Yosei: sprinkling at its time is not a mitzva. 'Third and seventh' means only that he not sprinkle too early and that he wait four days between the two sprinklings; a delay does no harm.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17793,7 +17794,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "R. Chanina Segan's split",
             speaker: "Gemara",
-            text: "And R. Chanina Segan HaKohanim: if he compares sprinkling to immersion, then even the High Priest on Yom Kippur should be sprinkled all seven; if he does not, then not even the priest who burns the parah.",
+            text: "R. Chanina Segan HaKohanim gives the parah priest all seven days and the High Priest only third and seventh. How can he divide them? If he compares sprinkling to immersion, then even the High Priest on Yom Kippur should be sprinkled all seven; if he does not, then not even the priest who burns the parah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17814,7 +17815,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He does not compare; the parah priest is an added stringency",
             speaker: "Gemara",
-            text: "In fact he does not compare, and the priest who burns the parah is merely an added stringency (maalah).",
+            text: "In fact he does not compare, and sprinkling the priest who burns the parah on all seven days is merely an added stringency (maalah).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17943,7 +17944,7 @@ const DAF_CONTENT = {
       {
         he: "הַזָּאָה",
         translit: "Hazaah",
-        en: "Sprinkling. On this amud, the sprinkling performed on the High Priest of Yom Kippur and on the priest who burns the parah, from the chataot there, either all seven days or only on the third and seventh."
+        en: "Sprinkling. On this amud, the sprinkling performed on the High Priest of Yom Kippur and on the priest who burns the parah, from the chataot there, either all seven days or only on the third and seventh. The 'chataot' here are not sin offerings but the ashes of the red heifer (parah), put in water and sprinkled on a person against possible impurity from the dead."
       },
       {
         he: "טְבִילָה בִּזְמַנָּהּ מִצְוָה",
@@ -41325,7 +41326,7 @@ const DAF_CONTENT = {
             type: "conclusion",
             label: "The Chamber of the Lambs was in the southwest",
             speaker: "Gemara",
-            text: "If the Chamber of the Lambs was in the southwest, that is how the contradiction between the two sources on the shewbread chamber is answered; if it was in the northwest, in the end what is the answer for the shewbread? So the Gemara concludes it was in the southwest.",
+            text: "Two sources seem to disagree about where the shewbread chamber stood, and the answer depends on where the count of the four corner chambers begins. Rashi: the count goes by way of the left. If the Chamber of the Lambs was in the southwest, the Chamber of the Seals comes out in the northwest, the Chamber of the Hearth in the northeast and the shewbread chamber in the southeast, as Middot teaches, so the two sources agree. If the Chamber of the Lambs was in the northwest, the same count puts the shewbread chamber in the southwest, and the Gemara asks: in the end, what is the answer for the shewbread? So it concludes that the Chamber of the Lambs was in the southwest. Why then did the tanna of tractate Tamid teach 'northwest'? Rashi: he agrees that it was more toward the southwest, but he worded it by how it looks to the eye, since to one coming from the south it appears to be in the north.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41346,7 +41347,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Objection: all turns must be to the right",
             speaker: "Gemara",
-            text: "The Gemara objects from what the Master said: all turns that you turn should be only by way of the right, to the east. How then may the chambers be counted by way of the left?",
+            text: "The Gemara objects from what the Master said: all turns that you turn should be only by way of the right, to the east. This is raised against the count just used: how may the chambers be counted by way of the left?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41378,7 +41379,7 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The dispute over whether the Chamber of the Lambs was in the southwest or northwest",
+          "Background from the previous amud: the Gemara asks where the Chamber of the Lambs stood, and says it is reasonable that it was in the southwest. The proof is from a contradiction between two sources on the shewbread chamber, which Rav Huna son of Rav Yehoshua answered: one counts by way of the right and the other counts by way of the left.",
           "The 'all turns to the right' rule in Temple service"
         ],
         misconceptions: [
@@ -41406,7 +41407,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why does the Gemara conclude that the Chamber of the Lambs was in the southwest?",
-            answer: "Only if it was in the southwest does the answer to the contradiction about the shewbread chamber work; if it was in the northwest, in the end there is no answer for the shewbread."
+            answer: "Only if it was in the southwest does the answer to the contradiction about the shewbread chamber work; if it was in the northwest, in the end there is no answer for the shewbread. Rashi: counting by way of the left from the southwest puts the shewbread chamber in the southeast, as Middot teaches; counting from the northwest would put it in the southwest."
           }
         ],
         finalRuling: "",
@@ -41444,15 +41445,15 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "If the High Priest's privilege is to take the first portion, why would he ever receive less than half the Shewbread loaves?",
           coreTension: "One loaf of the two loaves is half, which is Rabbi's view; four or five of the shewbread is not half, which is the Rabbis' view; and the last clause is Rabbi again. Is the baraita split, first and last clauses Rabbi and the middle clause the Rabbis?",
-          coreMove: "The Gemara tests the baraita's clauses against the dispute. One of two Shavuot loaves appears to follow Rabbi Yehuda HaNasi's half-share rule; four or five Shewbread loaves appears to follow the Rabbanan, who give less than half; and the final clause explicitly gives Rabbi's ruling of five. Abaye instead assigns the first and middle clauses to the Rabbanan: although their share would be less than one Shavuot loaf, they concede that it is inappropriate to give the KG a piece, so he receives a whole loaf.",
-          resolution: "The dispute remains between Rabbi Yehuda HaNasi, who says the KG always takes five, and the Rabbanan, who give him less than half. Abaye reads the first and middle clauses of the baraita as Rabbanan, with their concession that the KG receives a whole Shavuot loaf.",
+          coreMove: "The Gemara tests the baraita's clauses against the dispute. One of the two Shavuot loaves appears to follow Rabbi (Yehuda HaNasi), who gives the High Priest half; four or five of the shewbread appears to follow the Rabbis, who give him less than half; and the last clause states Rabbi's ruling of five by name. Abaye instead assigns the first and middle clauses to the Rabbis: although they give him less than half, they concede that it is not fitting to give the High Priest a piece of a loaf, so he receives a whole Shavuot loaf.",
+          resolution: "The dispute remains between Rabbi, who says the High Priest always takes five of the shewbread, and the Rabbis, who give him less than half. Abaye reads the first and middle clauses of the baraita as the Rabbis, who concede that the High Priest receives a whole Shavuot loaf.",
           takeaway: {
             type: "legal_principle",
             text: "Even the Rabbis, who hold that the High Priest does not take half, give him a whole loaf of the two loaves, because it is not fitting to give the High Priest a piece."
           },
-          ahaMoment: "Although the Rabbanan give the KG less than half, they concede that he takes one whole Shavuot loaf, since it is inappropriate to give the High Priest a piece of a loaf.",
-          learningBlocker: "Learners may assume that 'takes the first portion' means the KG must receive half. The baraita instead records the Rabbanan's less-than-half position, while granting him one whole Shavuot loaf because giving him a piece would be inappropriate.",
-          memoryAnchor: "KG chooses first and takes first. Rabbi Yehuda HaNasi: always five Shewbread loaves. Rabbanan: less than half, four or five; but one whole Shavuot loaf, because a piece is inappropriate."
+          ahaMoment: "Although the Rabbis give the High Priest less than half, they concede that he takes one whole Shavuot loaf, since it is not fitting to give him a piece of a loaf.",
+          learningBlocker: "Learners may assume that 'takes a portion first' means all agree that the High Priest receives half. The baraita also records the view of the Rabbis, who give him less than half, yet grant him one whole Shavuot loaf because giving him a piece is not fitting.",
+          memoryAnchor: "The High Priest chooses first and takes first. Rabbi: always five of the shewbread. The Rabbis: less than half, four or five; but one whole Shavuot loaf, because a piece is not fitting."
         },
         lines: [
           { id: "yoma-017b-l09", kind: "gemara", he: "שֶׁכֹּהֵן גָּדוֹל מַקְרִיב חֵלֶק בָּרֹאשׁ וְנוֹטֵל חֵלֶק\nבָּרֹאשׁ. תָּנוּ רַבָּנַן: כֵּיצַד מַקְרִיב חֵלֶק בָּרֹאשׁ?\nאוֹמֵר: עוֹלָה זוֹ אֲנִי מַקְרִיב, מִנְחָה זוֹ אֲנִי\nמַקְרִיב.",
@@ -41492,7 +41493,7 @@ const DAF_CONTENT = {
             type: "elaboration",
             label: "Baraita: how he chooses first, and his loaves",
             speaker: "Baraita",
-            text: "How does he sacrifice first? He says: this burnt-offering I sacrifice, this meal-offering I sacrifice. How does he take first? He says: this sin-offering I eat, this guilt-offering I eat. And he takes one loaf of the two loaves, and four or five of the shewbread. Rabbi says: always five, as it says 'and it shall be for Aaron and his sons', half to Aaron and half to his sons.",
+            text: "How does he sacrifice first? He says: this burnt-offering I sacrifice, this meal-offering I sacrifice. How does he take first? He says: this sin-offering I eat, this guilt-offering I eat. And he takes one loaf of the two loaves (Rashi: of Shavuot), and four or five of the shewbread (Rashi: each Shabbat). Rabbi says: always five, as it says 'and it shall be for Aaron and his sons', half to Aaron and half to his sons. Rashi: the verse is written about the shewbread, and although there are twelve loaves, two of them are not divided. Ten are left to divide, and five is half of them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41519,7 +41520,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Is the baraita split between Rabbi and the Rabbis?",
             speaker: "Gemara",
-            text: "The baraita is itself difficult: one loaf of the two loaves is Rabbi, who says he takes half; four or five of the shewbread is the Rabbis, who say he does not take half; and the last clause is Rabbi, always five. Are the first and last clauses Rabbi and the middle clause the Rabbis?",
+            text: "The baraita is itself difficult: one loaf of the two loaves is half, so this is Rabbi, who says he takes half; four or five of the shewbread is the Rabbis, who say he does not take half (Rashi: if he took half, he would not take less than five); and the last clause is Rabbi, always five. Are the first and last clauses Rabbi and the middle clause the Rabbis?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41540,7 +41541,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Abaye: first and middle clauses are the Rabbis",
             speaker: "Abaye",
-            text: "Abaye says: the first and middle clauses are the Rabbis, and the Rabbis concede about a piece, since it is not fitting to give it to the High Priest; so he takes a whole loaf of the two loaves.",
+            text: "Abaye says: the first and middle clauses are the Rabbis. Rashi: they give him less than half. But the Rabbis concede about a piece of a loaf, since it is not fitting to give it to the High Priest; so he takes a whole loaf of the two loaves.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41558,7 +41559,7 @@ const DAF_CONTENT = {
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
           "The Shewbread system (12 loaves)",
-          "The KG's first-distribution privilege",
+          "The High Priest's right to take his portion first",
           "The Shavuot communal loaves"
         ],
         misconceptions: [
@@ -41579,22 +41580,22 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Shewbread distribution: 12 loaves, of which the KG takes four or five. From the two Shavuot loaves, he takes one whole loaf.",
+            item: "Shewbread distribution: 12 loaves, two of which are not divided (Rashi). For the Rabbis the High Priest takes four or five; for Rabbi, always five. From the two Shavuot loaves he takes one whole loaf.",
             type: "comparison"
           },
           {
-            item: "Rabbi Yehuda HaNasi: the KG always takes five of the twelve Shewbread loaves. Rabbanan: the KG takes four or five. Two columns comparing the positions.",
+            item: "Rabbi: the High Priest always takes five of the shewbread loaves. The Rabbis: the High Priest takes four or five. Two columns comparing the positions.",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the dispute between Rabbi Yehuda HaNasi and the Rabbanan about the KG's Shewbread portion?",
-            answer: "Rabbi holds that the High Priest always takes five of the shewbread, deriving half to Aaron and half to his sons from the verse. The Rabbis hold that he does not take half; the baraita's middle clause gives four or five."
+            question: "What is the dispute between Rabbi and the Rabbis about the High Priest's share of the shewbread?",
+            answer: "Rabbi holds that the High Priest always takes five of the shewbread, deriving half to Aaron and half to his sons from the verse. The Rabbis hold that he does not take half; the baraita's middle clause gives four or five. Rashi: two of the twelve loaves are not divided, so five is half of the rest."
           },
           {
-            question: "How does Abaye resolve the apparent inconsistency within the baraita's own wording about the KG's portion?",
-            answer: "He reads the baraita's opening and middle clauses as following the Rabbanan. They concede that the KG takes one whole Shavuot loaf because it is inappropriate to give him a piece; the closing clause follows Rabbi Yehuda HaNasi."
+            question: "How does Abaye resolve the apparent inconsistency within the baraita's own wording about the High Priest's portion?",
+            answer: "He reads the baraita's first and middle clauses as following the Rabbis. They concede that the High Priest takes one whole Shavuot loaf because it is not fitting to give him a piece; the last clause follows Rabbi."
           }
         ],
         finalRuling: "",
@@ -50025,11 +50026,11 @@ const DAF_CONTENT = {
           resolution: "The baraita is cited as according with R. Sheila; nothing further on this amud weighs it.",
           takeaway: {
             type: "conceptual",
-            text: "The baraita on the road speaks of keriat hagever in terms of a rooster, one that repeats its call and is of medium size, so the Gemara says it accords with R. Sheila."
+            text: "The baraita on the road speaks of keriat hagever in terms of a rooster, one that repeats its call and is medium in when it calls (Rashi: neither early nor late), so the Gemara says it accords with R. Sheila."
           },
           ahaMoment: "The baraita's last question, which rooster they meant, answers itself as a medium rooster, and that one word shows the baraita reads keriat hagever as a rooster's call.",
           learningBlocker: "Learners take Ridya for a new topic the Gemara raises with a question. No question is asked: the words 'and some say: also Ridya' stand at the head of the amud, and Rashi explains who Ridya is.",
-          memoryAnchor: "Ridya: angel over the waters, like a calf, named for plowing (Rashi). The road at night: wait for the medium rooster, twice or three times."
+          memoryAnchor: "Ridya: angel over the waters, like a calf, named for plowing (Rashi). The road at night: wait for the medium rooster: once, twice or three times."
         },
         lines: [
           { id: "yoma-021a-l01", kind: "gemara", he: "וְיֵשׁ אוֹמְרִים: אַף רִידְיָיא. וּבְעוֹ רַבָּנַן רַחֲמֵי\nאַנְּשָׁמָה בְּשָׁעָה שֶׁיּוֹצְאָה מִן הַגּוּף, וּבַטְּלוּהּ.",
@@ -50044,7 +50045,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l01",
             type: "teaching",
             label: "The Sages' baraita (continued from 20b): some say also Ridya",
-            text: "And some say: also Ridya. Rashi: the angel appointed over watering the earth from the rain of the heavens above and from the deep below, which calls to them, as it is said 'deep calls to deep'; citing Ta'anit, Rashi says it resembles a calf, and so it is called Ridya, from the Aramaic for an ox that plows (the Targum renders 'you shall not plow' as lo tirdi). Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it.",
+            text: "And some say: also Ridya. Rashi: Ridya is the angel appointed over watering the earth from the rain of the heavens above and from the deep below, which calls to them, as it is said 'deep calls to deep'; citing Ta'anit, Rashi says it resembles a calf, and so it is called Ridya, from the Aramaic for an ox that plows (the Targum renders 'you shall not plow' as lo tirdi). Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it. The background of this topic tells what 'it' is.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50062,7 +50063,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l03",
             type: "proof",
             label: "A baraita in accordance with R. Sheila",
-            text: "A baraita accords with R. Sheila (Rashi: who says keriat hagever means the rooster crowed): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: one who goes out alone, because of the demons; the guilt of his death is on him, for he has killed himself). R. Yoshiya says: until it repeats; and some say: until a third time. With which rooster did they say this? With a medium rooster (Rashi: one that neither hastens nor delays its call).",
+            text: "A baraita accords with R. Sheila (Rashi: who says keriat hagever means the rooster crowed): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: one who goes out alone, because of the demons; the guilt of his death is on him, for he has killed himself). R. Yoshiya says: until it repeats; and some say: until a third time. With which rooster did they say this? With a medium rooster (Rashi: one that neither hastens nor delays its call). So keriat hagever in this baraita is a rooster's call, as R. Sheila says.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50092,7 +50093,7 @@ const DAF_CONTENT = {
           "yoma-020b-s02"
         ],
         prerequisiteKnowledge: [
-          "Background from the previous amud (20b): Rav read keriat hagever as 'the man called' and R. Sheila as 'the rooster called', and the Gemara said a baraita accords with each. The Sages also taught there that three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth; the amud ended as another 'some say' began."
+          "Background from the previous amud (20b): Rav read keriat hagever as 'the man called' and R. Sheila as 'the rooster called', and the Gemara said a baraita accords with each. The Sages also taught there that three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth; the amud ended as another 'some say' began. The first words of this amud add Ridya to these sounds. What the Sages asked mercy about, and abolished, is the sound of the soul leaving the body."
         ],
         misconceptions: [
           {
@@ -50227,7 +50228,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l06",
             type: "teaching",
             label: "Rav Yehuda citing Rav: crowded standing, spaced bowing",
-            text: "Rav Yehuda said that Rav said: when Israel go up for the Festival, they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. Rashi: 'crowded' is from 'floating', so pressed that their feet were lifted off the ground; when they bowed, a miracle widened the place until there were four cubits between them, so that no one would hear his fellow's confession and be shamed.",
+            text: "Rav Yehuda said that Rav said: when Israel go up for the Festival, they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover (the room where the Ark stood). Rashi: 'crowded' is from 'floating', so pressed that their feet were lifted off the ground; when they bowed, a miracle widened the place until there were four cubits between them, so that no one would hear his fellow's confession and be shamed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50306,7 +50307,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l22",
             type: "objection",
             label: "Opened in the Temple, ended in Jerusalem; two more Temple miracles",
-            text: "The Gemara objects: the list opened with the Temple and ended with Jerusalem. It answers that there are two other miracles in the Temple, as a baraita teaches: rain never put out the fire of the wood arrangement, and the smoke of the arrangement, even if all the winds in the world came and blew on it, they did not move it from its place.",
+            text: "The Gemara objects: the list opened with the Temple and ended with Jerusalem, so its last two miracles were not in the Temple. It answers that there are two other miracles in the Temple, as a baraita teaches: rain never put out the fire of the wood arrangement, and the smoke of the arrangement, even if all the winds in the world came and blew on it, they did not move it from its place.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50334,7 +50335,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l27",
             type: "objection",
             label: "And no more? Things swallowed in their place",
-            text: "And are there no more? Rav Shemaya taught in Kalnevo: shards of earthenware vessels were swallowed in their place (Rashi: vessels in which offerings of the highest sanctity were cooked, which had to be broken; otherwise heaps of shards would have piled up in the Courtyard). And Abaye said: the crop and feathers, the ashes of the inner altar and the ashes of the candelabrum were swallowed in their place.",
+            text: "The Gemara asks against the count of ten: and are there no more Temple miracles? Rav Shemaya taught in Kalnevo: shards of earthenware vessels were swallowed in their place (Rashi: vessels in which offerings of the highest sanctity were cooked, which had to be broken; otherwise heaps of shards would have piled up in the Courtyard). And Abaye said: the crop and feathers, the ashes of the inner altar and the ashes of the candelabrum were swallowed in their place.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50352,7 +50353,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l29",
             type: "answer",
             label: "Count the three disqualifications as one",
-            text: "The disqualifications were three (Rashi: the omer, the two loaves and the shewbread, counted as three miracles): count them as one, take out two and bring in two.",
+            text: "The disqualifications were three (Rashi: the omer, the two loaves and the shewbread, counted as three miracles): count them as one, take out two and bring in two, the shards and the things Abaye named.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50370,7 +50371,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l30",
             type: "answer",
             label: "Swallowings as one leaves a gap: the hot shewbread",
-            text: "If so, the swallowings are also two (Rashi: the shards are one, and the crop and feathers with everything placed there are one): count them as one, and the list is short. There is another: R. Yehoshua ben Levi said, a great miracle was performed with the shewbread: its removal was like its arrangement (Rashi: when removed it was still hot), as it is said, 'to put hot bread on the day it was taken' (Rashi: a verse in the Book of Samuel about the shewbread).",
+            text: "If so, the swallowings are also two (Rashi: the shards are one, and the crop and feathers with everything placed there are one): count them as one, and the list is one short. There is another: R. Yehoshua ben Levi said, a great miracle was performed with the shewbread: its removal was like its arrangement (Rashi: when removed it was still hot), as it is said, 'to put hot bread on the day it was taken' (Rashi: a verse in the Book of Samuel about the shewbread).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50393,7 +50394,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l32",
             type: "objection",
             label: "And no more? The Ark and the cherubs",
-            text: "And are there no more? R. Levi said: this is a tradition in our hands from our fathers, the place of the Ark is not of the measure (Rashi: with ten cubits of space on every side in a room only twenty by twenty, it took up nothing). And Rabbenai said that Shmuel said: the cherubs stood by a miracle (Rashi: their wings, twenty cubits, spread from wall to wall, so their bodies took up no part of the measure).",
+            text: "The Gemara asks again against the count: and are there no more? R. Levi said: this is a tradition in our hands from our fathers, the place of the Ark is not of the measure (Rashi: with ten cubits of space on every side in a room only twenty by twenty, it took up nothing). And Rabbenai said that Shmuel said: the cherubs stood by a miracle (Rashi: their wings, twenty cubits, spread from wall to wall, so their bodies took up no part of the measure).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50416,7 +50417,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l34",
             type: "answer",
             label: "Outside miracles are counted, inside ones are not",
-            text: "The list counts outside miracles and does not count inside miracles. Rashi: outside, in the Courtyard, miracles known to all.",
+            text: "The list counts outside miracles and does not count inside miracles, so the Ark and the cherubs are left out. Rashi: outside, in the Courtyard, miracles known to all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50429,7 +50430,7 @@ const DAF_CONTENT = {
             id: "yoma-021a-l35",
             type: "objection",
             label: "Is the shewbread not an inside miracle? Reish Lakish begins",
-            text: "If so, the shewbread is also an inside miracle! The Gemara answers that the shewbread is an outside miracle, as Reish Lakish said: what is meant by 'on the pure table'? 'Pure' implies that it is impure (Rashi: that it can receive impurity). His teaching is cut off at the foot of the amud and continues on the next amud.",
+            text: "If so, the shewbread is also an inside miracle! The Gemara answers that the shewbread is an outside miracle, as Reish Lakish said: what is meant by 'on the pure table'? 'Pure' implies that the table can be impure (Rashi: that it can receive impurity). His teaching is cut off at the foot of the amud and continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -50461,7 +50462,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "The Ark and the cherubs are left out of the ten because they are not real miracles.",
-            correction: "R. Levi and Rabbenai citing Shmuel call them miracles; the Gemara leaves them out because the list counts outside miracles and not inside ones (ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב)."
+            correction: "Rabbenai citing Shmuel says that the cherubs stood by a miracle, and R. Levi says that the place of the Ark is not part of the measure. The Gemara leaves both out because the list counts outside miracles and not inside ones (ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב)."
           },
           {
             misconception: "Rav Shemaya taught that the crop and feathers were swallowed in their place.",
@@ -82604,7 +82605,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l02",
             type: "answer",
             label: "The Rabbis: the last one is when he removes the sacred garments",
-            text: "The Rabbis can say to you: the last sanctification, when he removes the sacred garments and puts on ordinary garments, he does there. Rashi: he does it when he comes to remove the sacred garments, because they hold that one sanctification is for removing and one for donning; according to R. Meir he does not sanctify then, since he is not coming to put on sacred garments.",
+            text: "The Rabbis can say to you: the last sanctification, when he removes the sacred garments and puts on ordinary garments, the High Priest does there. Rashi: he does it when he comes to remove the sacred garments, because they hold that one sanctification is for removing and one for donning; according to R. Meir he does not sanctify then, since he is not coming to put on sacred garments.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -82627,7 +82628,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 31b: a baraita says that after the linen sheet is spread between him and the people, the High Priest removes his garments, goes down and immerses, comes up and dries himself, puts on golden garments and sanctifies his hands and feet. R. Meir says he also sanctifies his hands and feet after removing his garments, before he goes down to immerse.",
+          "Background from 31b: a baraita says that after the linen sheet is spread between him and the people, the High Priest removes his garments, goes down and immerses, comes up and dries himself, puts on golden garments and sanctifies his hands and feet, once. This is the view of the Rabbis. R. Meir says he also sanctifies his hands and feet after removing his garments, before he goes down to immerse.",
           "Background from 31b: the sentence that ends at the top of 32a begins there: 'It is well for R. Meir, that is how you find ten'."
         ],
         misconceptions: [
@@ -82762,7 +82763,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l03",
             type: "explanation",
             label: "Baraita: he comes only to take out the ladle and fire-pan",
-            text: "The Sages taught: 'And Aaron shall come into the Tent of Meeting', why does he come? He comes only to take out the ladle and the fire-pan, for the whole passage is stated in order except for this verse. Rashi: the verse should have been written after 'and he shall go out and perform his burnt-offering'.",
+            text: "The Sages taught: 'And Aaron shall come into the Tent of Meeting', why does he come? He comes only to take out the ladle and the fire-pan (Rashi: which he had placed between the poles), for the whole passage is stated in order except for this verse. Rashi: the verse should have been written after 'and he shall go out and perform his burnt-offering'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -82803,7 +82804,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l07",
             type: "answer",
             label: "Rav Chisda: a tradition of five and ten",
-            text: "Rav Chisda: there is a tradition that the High Priest immerses five times and sanctifies ten times on that day, and if the verses are in order you find only three immersions and six sanctifications.",
+            text: "Rav Chisda: there is a tradition that the High Priest immerses five times and sanctifies ten times on that day, and if the verses are in order you find only three immersions and six sanctifications. Rashi lists the three: one for the morning daily offering; one between it and the whole of the day's service, with the taking out of the ladle and fire-pan joined to it; and one between that and his ram and the people's ram, with the additional offerings and the afternoon daily offering. So the garments would change only from golden to white and back to golden.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -82902,7 +82903,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l22",
             type: "derivation",
             label: "Rabbi: 'they are sacred garments' compares all the garments",
-            text: "And it says 'they are sacred garments': all the garments are compared to one another.",
+            text: "And it says 'they are sacred garments': all the garments are compared to one another. The verse speaks of immersion with the white linen garments; since all the garments are compared, immersion applies to the golden garments too. Rashi: these words are extra in the verse and are there to be expounded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -82920,7 +82921,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l24",
             type: "premise",
             label: "The five services and their garments",
-            text: "And they are five services: the morning daily offering in golden garments; the day's service in white garments; his ram and the people's ram in golden garments; the ladle and fire-pan in white garments; the afternoon daily offering in golden garments. Rashi: this fits both Rabbi and R. Yehuda.",
+            text: "And they are five services: the morning daily offering in golden garments; the day's service in white garments; his ram and the people's ram in golden garments; the ladle and fire-pan in white garments; the afternoon daily offering in golden garments. Rashi: five services, so five immersions; this fits both Rabbi and R. Yehuda.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -82948,7 +82949,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l27",
             type: "derivation",
             label: "Two sanctifications for each immersion",
-            text: "And from where is it that each immersion requires two sanctifications? The verse says 'and he shall remove and wash', 'and wash and put on'. Rashi: Rabbi says this; 'and wash' stands between 'and he shall remove' and 'and put on', to give a washing to the removing and a washing to the donning.",
+            text: "And from where is it that each immersion requires two sanctifications? The verse says 'and he shall remove and wash', 'and wash and put on'. Rashi: Rabbi says this. He already learns the immersions from 'he shall wash his flesh in water', written of the white garments, so R. Yehuda's verse, 'And Aaron shall come', is left over for him, and he uses it for the sanctifications. In it 'and wash' stands between 'and he shall remove' and 'and put on', to give a washing to the removing and a washing to the donning.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -82994,7 +82995,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l31",
             type: "objection",
             label: "Then only one sanctification",
-            text: "If so, just as there one sanctification, so here one sanctification!",
+            text: "If so, just as there, during the year, one sanctification, so here, on Yom Kippur, one sanctification!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -83012,7 +83013,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l32",
             type: "answer",
             label: "'Which he put on' compares removing to donning",
-            text: "The verse says 'And Aaron shall come into the Tent of Meeting and he shall remove the linen garments which he put on'. Why say 'which he put on'? Does a person remove anything but what he put on? Rather, it comes to compare removing to donning: as donning requires sanctification, so removing requires sanctification.",
+            text: "The verse says 'And Aaron shall come into the Tent of Meeting and he shall remove the linen garments which he put on'. Why say 'which he put on'? Does a person remove anything but what he put on? Rather, it comes to compare removing to donning: as donning requires sanctification, so removing requires sanctification. That makes two. Rashi: that donning requires it is learned from the kal vachomer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -83083,7 +83084,7 @@ const DAF_CONTENT = {
             id: "yoma-032a-l42",
             type: "question",
             label: "From golden to white, from where?",
-            text: "The Gemara: we have found it for a change from white garments to golden garments; from golden garments to white garments, from where? The question is not answered on this amud; the discussion continues on the next amud.",
+            text: "The Gemara: we have found immersion for a change from white garments to golden garments; from golden garments to white garments, from where? In R. Yehuda's verse he removes the linen garments, washes and puts on his own garments, which Rashi says are the eight he wears all year. The question is not answered on this amud; the discussion continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101212,7 +101213,7 @@ const DAF_CONTENT = {
           learnerQuestion: "What does 'in alternation' (בסירוגין) mean here?",
           coreTension: "The word names a way of writing but does not describe it; Rashi supplies the description.",
           coreMove: "Rashi lists groups of words, among them 'the Lord shall make you' and 'and the water shall enter', and says that after each group come initials to the end of the verse.",
-          resolution: "The word ends the sentence it belongs to; no ruling is stated on this line.",
+          resolution: "The word completes a reply that the background of this topic tells. No ruling is stated on this line.",
           takeaway: {
             type: "conceptual",
             text: "'In alternation', as Rashi explains it, is a text in which some words are written out and are followed by initials to the end of the verse."
@@ -101244,7 +101245,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 37b: the Gemara there discusses Queen Helene's tablet and whether one may write a scroll for a child to learn from. A source is raised as an objection: when he writes, he looks and writes what is written on the tablet. The reply begins 'there', and its last word, 'in alternation', stands at the top of 38a."
+          "Background from the previous amud (37b): Queen Helene made a tablet, and the Gemara asks whether it shows that one may write a scroll for a child to learn from. Resh Lakish says in the name of R. Yannai that the tablet was written in 'alef-bet', which Rashi explains as the initial letters of the words. Two sources are raised against him. The first is answered. The second says that when the priest writes, he looks at the tablet and writes, and it quotes whole phrases of the verses, which sounds as if they stood there in full. The reply begins 'there', and its last word, 'in alternation', stands at the top of 38a: the verses were not written out in full."
         ],
         misconceptions: [
           {
@@ -101355,7 +101356,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l06",
             type: "elaboration",
             label: "Nicanor embraces the second door, and the first reappears",
-            text: "They wanted to throw in its companion. He stood and embraced it and said: throw me in with it. At once the sea rested from its rage, and he was grieved over the other door. When he reached the harbor of Akko, it was coming out from under the sides of the ship. Some say: a creature in the sea swallowed it and spat it out on dry land.",
+            text: "They wanted to throw in its companion, the second door. Nicanor stood and embraced it and said: throw me in with it. At once the sea rested from its rage, and he was grieved over the other door. When he reached the harbor of Akko, it was coming out from under the sides of the ship. Some say: a creature in the sea swallowed it and spat it out on dry land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101388,7 +101389,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l11",
             type: "derivation",
             label: "Solomon's verse: 'berotim' read as 'berit yam'",
-            text: "About it Solomon said: 'the beams of our houses are cedars, our doors are cypresses (berotim)'. Do not read 'berotim' but 'berit yam', a covenant of the sea. Rashi: as though they made a covenant with each other; and some say, a creature of the sea.",
+            text: "About it, the door, Solomon said: 'the beams of our houses are cedars, our doors are cypresses (berotim)'. Do not read 'berotim' but 'berit yam', a covenant of the sea. Rashi: as though the two doors made a covenant with each other; and some say, a creature of the sea.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101574,7 +101575,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l17",
             type: "elaboration",
             label: "Mishnah: Hugras ben Levi, ben Kamtzar, and the verse",
-            text: "Hugras ben Levi knew a chapter in song and did not want to teach it; ben Kamtzar did not want to teach about the work of writing. Of the first ones it is said 'the memory of the righteous is for a blessing', and of these it is said 'and the name of the wicked shall rot'. Rashi: ben Kamtzar tied four quills to his four fingers and wrote a name of four letters all at once.",
+            text: "Hugras ben Levi knew a chapter in song and did not want to teach it (Rashi: a 'chapter' here is a pleasant modulation of the voice); ben Kamtzar did not want to teach about the work of writing. Of the first ones, named before this list, it is said 'the memory of the righteous is for a blessing', and of these, who are listed for disgrace, it is said 'and the name of the wicked shall rot'. Rashi: ben Kamtzar tied four quills to his four fingers and wrote a name of four letters all at once.",
             sourceRefs: [
               {
                 sourceType: "mishnah",
@@ -101592,7 +101593,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l18",
             type: "elaboration",
             label: "Baraita: the craftsmen from Alexandria fall short",
-            text: "The Sages taught: the House of Garmu were expert in making the shewbread and did not want to teach. The Sages sent and brought craftsmen from Alexandria of Egypt, who knew how to bake like them but not how to remove the bread like them. These heat from outside and bake outside; those heat from inside and bake inside. The bread of these becomes moldy, and the bread of those does not. Rashi: the ones who baked outside are those who came from Alexandria; they did not know how to remove the bread from the oven without its breaking.",
+            text: "The Sages taught: the House of Garmu were expert in making the shewbread and did not want to teach. The Sages sent and brought craftsmen from Alexandria of Egypt, who knew how to bake like them but not how to remove the bread like them. The craftsmen from Alexandria heat from outside and bake outside; the House of Garmu heat from inside and bake inside. The bread of the Alexandrians becomes moldy, and the bread of the House of Garmu does not. Rashi connects the removing with the baking outside: the bread is shaped like an open box, like a boat, and the Alexandrians did not know how to remove it from the oven without its breaking. So they were afraid to stick it to the inside of the oven, and they baked it from outside.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101615,7 +101616,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l21",
             type: "derivation",
             label: "The Sages' verse, and the doubled wages",
-            text: "When the Sages heard of the matter they said: all that the Holy One, blessed be He, created, He created for His honor, as it is said 'everyone who is called by My name, and for My honor I created him'. And the House of Garmu returned to their place: the Sages sent for them and they did not come; they doubled their wages and they came. Rashi: from the collection of the chamber.",
+            text: "When the Sages heard of the matter they said: all that the Holy One, blessed be He, created, He created for His honor, as it is said 'everyone who is called by My name, and for My honor I created him'. And the House of Garmu returned to their place: the Sages sent for them and they did not come; they doubled their wages and they came. Rashi: the doubled wages were paid from the collection of the chamber, that is, from Temple funds.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101638,7 +101639,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l23",
             type: "dispute",
             label: "How much were the wages?",
-            text: "Every day they used to take twelve maneh, and today twenty-four. R. Yehuda says: every day twenty-four, and today forty-eight.",
+            text: "Every day the House of Garmu used to take twelve maneh (a sum of money), and today twenty-four. R. Yehuda says: every day twenty-four, and today forty-eight.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101656,7 +101657,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l24",
             type: "question",
             label: "The Sages ask why they did not teach",
-            text: "The Sages said to them: what did you see, not to teach? They said: those of father's house knew that this House is destined to be destroyed; perhaps an unworthy man will learn and go and serve idols with it.",
+            text: "The Sages said to them: what did you see, not to teach? They said: those of our father's house knew that this House, the Temple, is destined to be destroyed; perhaps an unworthy man will learn and go and serve idols with this craft.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101679,7 +101680,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l26",
             type: "elaboration",
             label: "The matter for which they are mentioned for praise",
-            text: "And for this matter they are mentioned for praise: refined bread was never found in the hands of their children, so that people should not say 'they are fed from the making of the shewbread', to fulfill what is said, 'and you shall be clear before the Lord and before Israel'.",
+            text: "And for this matter the House of Garmu are mentioned for praise: refined bread was never found in the hands of their children, so that people should not say 'they are fed from the making of the shewbread', to fulfill what is said, 'and you shall be clear before the Lord and before Israel'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101822,7 +101823,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "How does the passage speak of the House of Avtinas, who did not want to teach the making of the incense?",
-          coreTension: "R. Yishmael tells a descendant that his fathers sought to increase their own honor and to lessen the honor of the Place. The family's own answer is that they feared the craft would be used for idol worship.",
+          coreTension: "R. Yishmael tells a descendant that his fathers sought to increase their own honor and to lessen the honor of the Place. When the Sages had asked the family why it did not teach, its answer was different: it feared the craft would be used for idol worship.",
           coreMove: "The passage moves from the baraita's account of their return and their reason, through R. Yishmael's words to a descendant and another report of an oath not to show the smoke raiser, to an old man who hands over the scroll of spices. On hearing of that, R. Akiva says that from now on it is forbidden to speak of their disgrace.",
           resolution: "The reports end with R. Akiva's words, 'from now on it is forbidden to speak of the disgrace of these'. Ben Azzai's saying, which opens 'from here', is cut off at the foot of the amud and continues on the next amud.",
           takeaway: {
@@ -101861,7 +101862,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l27",
             type: "elaboration",
             label: "Baraita: they blend alike, but the smoke differs",
-            text: "'The House of Avtinas did not want to teach about the making of the incense.' The Sages taught: they were expert in it and did not want to teach. The Sages sent and brought craftsmen from Alexandria of Egypt, who knew how to blend like them but not how to raise smoke like them. The smoke of these rises straight up like a stick; the smoke of those spreads here and there. Rashi: the craftsmen from Alexandria did not recognize the plant that makes the smoke rise upright like a stick.",
+            text: "'The House of Avtinas did not want to teach about the making of the incense.' The Sages taught: they were expert in it and did not want to teach. The Sages sent and brought craftsmen from Alexandria of Egypt, who knew how to blend like them but not how to raise smoke like them. The smoke of the House of Avtinas rises straight up like a stick; the smoke of the Alexandrians spreads here and there. Rashi: the craftsmen from Alexandria did not recognize the plant that makes the smoke rise upright like a stick.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101912,7 +101913,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l32",
             type: "dispute",
             label: "How much were the wages?",
-            text: "Every day they used to take twelve maneh, and today twenty-four. R. Yehuda says: every day twenty-four, and today forty-eight.",
+            text: "Every day the House of Avtinas used to take twelve maneh (a sum of money), and today twenty-four. R. Yehuda says: every day twenty-four, and today forty-eight.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101930,7 +101931,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l33",
             type: "question",
             label: "The Sages ask why they did not teach",
-            text: "The Sages said to them: what did you see, not to teach? They said: those of father's house knew that this House is destined to be destroyed; they said, perhaps an unworthy man will learn and go and serve idols with it.",
+            text: "The Sages said to them: what did you see, not to teach? They said: those of our father's house knew that this House, the Temple, is destined to be destroyed; they said, perhaps an unworthy man will learn and go and serve idols with this craft.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101948,7 +101949,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l34",
             type: "elaboration",
             label: "The matter for which they are mentioned for praise",
-            text: "And for this matter they are mentioned for praise: a perfumed bride never went out of their houses, and when they marry a woman from another place they make a condition with her that she not perfume herself, so that people should not say 'they perfume themselves from the making of the incense', to fulfill what is said, 'and you shall be clear before the Lord and before Israel'.",
+            text: "And for this matter the House of Avtinas are mentioned for praise: a perfumed bride never went out of their houses, and when they marry a woman from another place they make a condition with her that she not perfume herself, so that people should not say 'they perfume themselves from the making of the incense', to fulfill what is said, 'and you shall be clear before the Lord and before Israel'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101971,7 +101972,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l36",
             type: "elaboration",
             label: "R. Yishmael's words to a descendant",
-            text: "It was taught: R. Yishmael said, once I was walking on the road and found one of their descendants. I said to him: your fathers sought to increase their own honor and wanted to lessen the honor of the Place; now the honor of the Place is in its place, and He has diminished their honor. Rashi: through the destruction of His House.",
+            text: "It was taught: R. Yishmael said, once I was walking on the road and found a descendant of the House of Avtinas. I said to him: your fathers sought to increase their own honor and wanted to lessen the honor of the Place (God); now the honor of the Place is in its place, and He has diminished their honor. Rashi: through the destruction of His House.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -101994,7 +101995,7 @@ const DAF_CONTENT = {
             id: "yoma-038a-l38",
             type: "elaboration",
             label: "R. Yishmael ben Loga's report: the smoke raiser and the oath",
-            text: "R. Akiva said: R. Yishmael ben Loga told me that he and one of their descendants went out to the field to gather plants, and he saw him laugh and weep. Why did you weep? I remembered the honor of my fathers. Why did you laugh? Because the Holy One, blessed be He, will restore it to us. Why did you remember? The smoke raiser is in front of me. Show it to me. He said: it is an oath in our hands that we do not show it to any person.",
+            text: "R. Akiva said: R. Yishmael ben Loga told me that he and a descendant of the House of Avtinas went out to the field to gather plants, and he saw the descendant laugh and weep. R. Yishmael ben Loga asked: why did you weep? He said: I remembered the honor of my fathers. Why did you laugh? Because the Holy One, blessed be He, will restore it to us. Why did you remember? The smoke raiser is in front of me (Rashi: the plant that raises smoke). Show it to me. He said: it is an oath in our hands that we do not show it to any person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121455,7 +121456,7 @@ const DAF_CONTENT = {
   "44b": {
     canonicalRef: "Yoma 44b",
     daf: "44b",
-    summary: "The Gemara raises a further difference between the Sanctuary and the area between the Entrance Hall and the altar: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, from the other area only for that of the Sanctuary. Rava answers that it is all one category of withdrawal. Rabbi Pedat derives the withdrawal during the blood presentations of certain bulls and goats by linking 'atonement' to 'atonement' from Yom Kippur. Rav Acha bar Ahava infers that the levels of holiness are Torah law, and Rava infers that the Entrance Hall and the Sanctuary share one sanctity; the Gemara rejects both inferences. It then takes up the coal pan. Silver was used on every other day because the Torah spared Israel's money; on Yom Kippur one gold pan served for scooping and bringing in because of the High Priest's weakness. One baraita says one kav of coals scattered and another says two; Rav Chisda and Rav Ashi each identify a view for the second. The daily pan was heavy, thick-walled and short; the Yom Kippur pan was light, soft and long, and the son of the Deputy says it had a niashtik (Rashi: a ring that rattles). Last, Rav Chisda lists seven kinds of gold, and the amud ends as their names are being explained.",
+    summary: "The Gemara raises a further difference between the Sanctuary and the area between the Entrance Hall and the altar: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, from the other area only for that of the Sanctuary. Rava answers that it is all one category of withdrawal. Rabbi Pedat derives the withdrawal during the blood presentations of certain bulls and goats by linking 'atonement' to 'atonement' from Yom Kippur. Rav Acha bar Ahava infers that the levels of holiness are Torah law, and Rava infers that the Entrance Hall and the Sanctuary share one sanctity; the Gemara rejects both inferences. It then takes up the coal pan. Silver was used on every other day because the Torah spared Israel's money; on Yom Kippur one gold pan served for scooping and bringing in because of the High Priest's weakness. One baraita says one kav of coals scattered and another says two; Rav Chisda and Rav Ashi each identify a view for the second. The daily pan was heavy, thick-walled and short; the Yom Kippur pan was light, soft and long (the handle, in the English shown here), and the son of the Deputy says it had a niashtik (Rashi: a ring that rattles). Last, Rav Chisda lists seven kinds of gold, and the amud ends as their names are being explained.",
     sugyot: [
       {
         id: "yoma-044b-s01",
@@ -121476,7 +121477,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "What do the rules of withdrawal show about how holy each part of the Temple is, and by whose authority?",
           coreTension: "Withdrawal applies between the Entrance Hall and the altar but not in the whole courtyard. That may show that the levels of holiness are Torah law, or that the Entrance Hall shares the Sanctuary's sanctity, or there may be a simpler explanation.",
-          coreMove: "Rav Acha bar Ahava argues that if the levels were rabbinic, there would be no reason to single out the area between the Entrance Hall and the altar, because someone might happen to enter from anywhere in the courtyard. The Gemara answers that next to the Entrance Hall nothing separates, so the matter is not noticeable, while in the courtyard the outer altar separates and makes it noticeable. Rava argues that if the Entrance Hall and the Sanctuary had two sanctities, the Entrance Hall itself would be a decree, and the area in front of it would be a decree upon a decree. The Gemara answers that the Entrance Hall and that area are one sanctity, while the Sanctuary and the Entrance Hall are two.",
+          coreMove: "Rav Acha bar Ahava argues that if the levels were rabbinic, there would be no reason to single out the area between the Entrance Hall and the altar, because someone might happen to enter the Sanctuary from anywhere in the courtyard. Rashi: if the levels are Torah law, the courtyard is a separate level, and adding it would be a decree upon a decree. The Gemara answers that next to the Entrance Hall nothing separates, so the matter is not noticeable, while in the courtyard the outer altar separates and makes it noticeable. Rava argues that if the Entrance Hall and the Sanctuary had two sanctities, the Entrance Hall itself would be a decree, and the area in front of it would be a decree upon a decree. The Gemara answers that the Entrance Hall and that area are one sanctity, while the Sanctuary and the Entrance Hall are two.",
           resolution: "Rava answers the further difference by calling it all one category of withdrawal, and Rabbi Pedat supplies the source for the blood presentations. The inferences of Rav Acha bar Ahava and of Rava are both rejected.",
           takeaway: {
             type: "conceptual",
@@ -121518,7 +121519,7 @@ const DAF_CONTENT = {
             type: "objection",
             speaker: "Gemara",
             label: "A further difference between the two areas",
-            text: "After the words 'except during the burning', the Gemara objects that there is also this difference: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, but from between the Entrance Hall and the altar they withdraw only for the sanctification of the Sanctuary. Rashi: 'sanctification' here is the giving of the blood.",
+            text: "After the words 'except during the burning', the Gemara objects that there is also this difference: from the Sanctuary they withdraw both for its own sanctification and for that of the innermost chamber, but from between the Entrance Hall and the altar they withdraw only for the sanctification of the Sanctuary. Rashi: 'sanctification' here is the giving of the blood. The objection is aimed at a statement that named only one difference between the two areas; the background to this topic tells which.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121594,7 +121595,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Rav Acha bar Ahava",
             label: "The levels of holiness are Torah law",
-            text: "Rav Acha bar Ahava: learn from this that the levels are Torah law, and so they received them. Rashi: these are the levels listed in the Mishnah in Kelim, a law given to Moses at Sinai.",
+            text: "Rav Acha bar Ahava: learn from this that the levels are Torah law, and so they received them. Rashi: these are the levels listed in the Mishnah in Kelim, a law given to Moses at Sinai. Rashi explains what this is learned from: the verse requires withdrawal only from the Sanctuary, and the Sages decreed it for the area between the Entrance Hall and the altar, lest someone happen to enter the Sanctuary. The rest of the courtyard was not drawn into that decree, because it is a separate level of holiness, and adding it would be a decree upon a decree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121608,7 +121609,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Rav Acha bar Ahava",
             label: "If they were rabbinic, why only this area?",
-            text: "For if you think they are rabbinic, what is different about the area between the Entrance Hall and the altar? If the concern is that they might happen to enter, let them withdraw from the whole courtyard too, since they might happen to enter from there.",
+            text: "For if you think they are rabbinic, what is different about the area between the Entrance Hall and the altar? If the concern is that they might happen to enter the Sanctuary, let them withdraw from the whole courtyard too, since they might happen to enter from there. Rashi: on that view, by Torah law this area and the whole courtyard are one level of holiness, so withdrawing from all of it would be one single decree, not a decree upon a decree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121632,7 +121633,7 @@ const DAF_CONTENT = {
             type: "refutation",
             speaker: "Gemara",
             label: "The outer altar separates",
-            text: "The Gemara rejects the argument. Between the Entrance Hall and the altar nothing separates, so the matter is not noticeable; in the courtyard the outer altar separates, so the matter is noticeable.",
+            text: "The Gemara rejects the argument. Between the Entrance Hall and the altar nothing separates, so the matter is not noticeable; in the courtyard the outer altar separates, so the matter is noticeable. So the two areas can be treated differently even if the levels are rabbinic.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121651,7 +121652,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Rava",
             label: "The Entrance Hall and the Sanctuary are one sanctity",
-            text: "Rava: learn from this that the sanctity of the Entrance Hall and of the Sanctuary is one matter. If they were two sanctities, the Entrance Hall itself would be a decree, and shall we go and make a decree upon a decree?",
+            text: "Rava: learn from this that the sanctity of the Entrance Hall and of the Sanctuary is one matter. If they were two sanctities, the Entrance Hall itself would be a decree, and shall we go and make a decree upon a decree? Rashi explains that on Rava's view the Entrance Hall too is called the Tent of Meeting, which the verse says no man shall be in. Withdrawing from the area before it is then a first safeguard, lest someone enter the Entrance Hall and transgress the verse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -121905,7 +121906,7 @@ const DAF_CONTENT = {
             type: "conceptual",
             text: "On Yom Kippur one gold pan serves both for scooping and for bringing in because of the High Priest's weakness; Rashi explains that pouring from vessel to vessel is a strain."
           },
-          ahaMoment: "As Rashi reads it, the reason explains why there is no second pan. It is not a reason for choosing gold.",
+          ahaMoment: "As Rashi reads it, the reason explains why there is no second pan: pouring from one vessel into another is a strain.",
           learningBlocker: "Learners may read the question as 'why gold?' and look for a reason about splendor. The answer, weakness, fits the use of one pan: Rashi says pouring from vessel to vessel is a strain.",
           memoryAnchor: "One pan, no pouring: the High Priest is weak."
         },
@@ -122080,7 +122081,7 @@ const DAF_CONTENT = {
             type: "question",
             speaker: "Gemara",
             label: "Whose view is two kav?",
-            text: "The baraita of one kav is understandable: it is the Rabbis. But whose view is the one of two kav? It is neither the Rabbis nor Rabbi Yosei. Rashi: according to Rabbi Yosei, three would scatter.",
+            text: "The baraita of one kav is understandable: it is the Rabbis. Rashi: they say he scoops with a pan of four kav, and when he pours from four into three, one kav scatters. But whose view is the one of two kav? It is neither the Rabbis nor Rabbi Yosei. Rashi: according to Rabbi Yosei, three would scatter. Rabbi Yosei's pans, as Rav Ashi's answer below shows, are a se'a poured into three kav, and Rashi there counts six kav in the se'a.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122099,7 +122100,7 @@ const DAF_CONTENT = {
             type: "answer",
             speaker: "Rav Chisda",
             label: "Rabbi Yishmael son of Rabbi Yochanan ben Beroka",
-            text: "Rav Chisda: it is Rabbi Yishmael son of Rabbi Yochanan ben Beroka, as a baraita teaches in his name that he would bring in with a pan of two kav. Rashi: and he scoops with a pan of four kav, like the Rabbis.",
+            text: "Rav Chisda: it is Rabbi Yishmael son of Rabbi Yochanan ben Beroka, as a baraita teaches in his name that he would bring in with a pan of two kav. Rashi: and he scoops with a pan of four kav, like the Rabbis. Four kav poured into a pan of two leaves two.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122220,7 +122221,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "How the Yom Kippur pan differed: lighter, softer, longer, with a niashtik",
-          whats: "The Mishnah says that the pan was heavy on every day and light today. A teaching explains: on every day its wall was thick, and today it was soft (Rashi: thin). On every day it was short, and today long, so that the arm of the High Priest would help him. Another teaching adds that on every day it had no niashtik and today it had one, the words of the son of the Deputy. Rashi: a ring at its top that rattles and makes a sound, because of the verse 'and its sound shall be heard when he comes in'.",
+          whats: "The Mishnah says that the pan was heavy on every day and light today. A teaching explains: on every day its wall was thick, and today it was soft (Rashi: thin). On every day it was short, and today long (the handle, in the English shown here), so that the arm of the High Priest would help him. Another teaching adds that on every day it had no niashtik and today it had one, the words of the son of the Deputy. Rashi: a ring at its top that rattles and makes a sound, because of the verse 'and its sound shall be heard when he comes in'.",
           hint: "Which of the pan's differences on Yom Kippur is explained by the help of the High Priest's arm?"
         },
         learning: {
@@ -122230,7 +122231,7 @@ const DAF_CONTENT = {
           resolution: "The Gemara gives a reason for the length: so that the High Priest's arm would help him. For the niashtik, the reason comes from Rashi.",
           takeaway: {
             type: "conceptual",
-            text: "On Yom Kippur the pan was light, soft and long. The Gemara explains the length: so that the arm of the High Priest would help him. The son of the Deputy adds that it had a niashtik."
+            text: "On Yom Kippur the pan was light, soft and long (the handle, in the English shown here). The Gemara explains the length: so that the arm of the High Priest would help him. The son of the Deputy adds that it had a niashtik."
           },
           ahaMoment: "The Gemara asks 'what is the reason' only after the change from short to long, and its answer is practical: the High Priest's arm helps him.",
           learningBlocker: "Learners may apply the arm's help to the ring as well. The Gemara says it about the longer pan; Rashi connects the ring to the verse about sound.",
@@ -122269,7 +122270,7 @@ const DAF_CONTENT = {
             type: "explanation",
             speaker: "Gemara",
             label: "Short and long: the arm helps",
-            text: "On every day it was short, and today long. What is the reason? So that the arm of the High Priest would help him.",
+            text: "The same teaching goes on: on every day it was short, and today long. The English shown here takes this as the length of the pan's handle. The Gemara asks: what is the reason? So that the arm of the High Priest would help him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122334,7 +122335,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "Why was the pan long on Yom Kippur?",
-            answer: "So that the arm of the High Priest would help him.",
+            answer: "So that the arm of the High Priest would help him. The English shown here takes the length as that of the handle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -129903,7 +129904,7 @@ const DAF_CONTENT = {
             type: "teaching",
             speaker: "Baraita (continued from 47a)",
             label: "Thumb above, little finger below",
-            text: "With a pan or a deep-pan offering, he wipes with his thumb above and with his little finger below, 'and this is a difficult service in the Temple'. Rashi: these are baked first and then crumbled, and their handful is harder to keep from being overfull, so he wipes off the overflow above and below.",
+            text: "With a meal offering made in a pan or a deep pan, the one scooping the handful wipes with his thumb above and with his little finger below, 'and this is a difficult service in the Temple'. Rashi: these are baked first and then crumbled, and their handful is harder to keep from being overfull, so he wipes off the overflow above and below.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -130166,7 +130167,7 @@ const DAF_CONTENT = {
             type: "objection",
             speaker: "Gemara",
             label: "Is this not under 'you shall not burn'?",
-            text: "If so, now too apply here: whatever has had part of it given to the fires is under 'you shall not burn'. Rashi: once the fire has been given its due, the remainder is under 'you shall not burn'.",
+            text: "If so, now too apply here: whatever has had part of it given to the fires is under 'you shall not burn'. Rashi: once the fire has been given its due, the remainder is under 'you shall not burn'. The in-between may be remainder, so burning it after the kometz may break this.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -130185,7 +130186,7 @@ const DAF_CONTENT = {
             type: "answer",
             speaker: "R. Yehuda son of R. Shimon ben Pazi",
             label: "He burns it as wood, following R. Eliezer",
-            text: "He burns it as wood, following R. Eliezer, as was taught in a baraita: R. Eliezer says, 'for a sweet savor' you may not bring it up, but you may bring it up as wood. Rashi: he makes a condition, saying that if it is remainder it is like any other wood.",
+            text: "He burns it as wood, following R. Eliezer, as was taught in a baraita: R. Eliezer says, 'for a sweet savor' you may not bring it up, but you may bring it up as wood. Rashi: he makes a condition, saying that if it is remainder it is like any other wood. Rashi gives R. Eliezer's case: limbs of a sin offering, which are remainder once its portions for the altar have been burned, were mixed with limbs of a burnt offering, which is wholly burned. R. Eliezer says to put them all on the altar and regard the flesh of the sin offering as wood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -130209,7 +130210,7 @@ const DAF_CONTENT = {
             type: "answer",
             speaker: "Gemara; Rav Mari",
             label: "For the Rabbis: the fat ones scoop",
-            text: "This is fine for R. Eliezer, but what can be said for the Rabbis? Rav Mari: the fat ones scoop. Rashi: fat priests, the flesh of whose fingers bulges and presses together, so there is no in-between.",
+            text: "This is fine for R. Eliezer, but what can be said for the Rabbis, who do not allow bringing up remainder as wood? Rav Mari: the fat ones scoop. Rashi: fat priests, the flesh of whose fingers bulges and presses together, so there is no in-between.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -130228,7 +130229,7 @@ const DAF_CONTENT = {
             type: "conclusion",
             speaker: "Gemara",
             label: "At the outset, for R. Eliezer too",
-            text: "Now that you have come to this, for R. Eliezer too, at the outset, the fat ones scoop. Rashi: R. Eliezer permitted bringing up remainder as wood only because of the mixture with the limbs of a burnt offering.",
+            text: "Now that you have come to this, for R. Eliezer too, at the outset, the fat ones scoop. Rashi: R. Eliezer permitted bringing up remainder as wood only because the limbs of a sin offering were mixed with the limbs of a burnt offering, so that the burnt offering's limbs would not have to go out to the place of burning, as the Rabbis say they do. Where fat priests can scoop, there is no such need.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -130414,7 +130415,7 @@ const DAF_CONTENT = {
             type: "challenge",
             speaker: "Gemara",
             label: "What is he asking?",
-            text: "What is his question? If he learns 'full' from 'full' there, this is the same as that. Rashi: 'that' is the question whether one may make a vessel for the double handful, since both have one reason.",
+            text: "What is his question? If he learns 'full' from 'full' there, this is the same as that. 'There' is the kometz, the handful of a meal offering, and its rules would then apply to the double handful too. Rashi: just as the overflow of a kometz is not burned, so the overflow of a double handful is invalid. Rashi: 'that' is the question whether one may make a vessel for the double handful, since both have one reason.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -130544,7 +130545,7 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "The kometz as Rashi describes each way: the usual way, side of the fingers down; with the fingertips, palm down; from below upward, back of the hand down with the fingertips lifting",
+            item: "The kometz as Rashi describes each way: the usual way, side of the fingers down; with the fingertips, palm down; from below upward, back of the hand down with the fingertips lifting; from the side, back of the hand down and moved along with pressure",
             type: "contrast"
           },
           {
@@ -181409,7 +181410,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Which goat grazes and which one dies: testing Rav and R. Yochanan",
-          whats: "All agree that if he gained atonement with the animal that was not lost, the lost one dies. But for Rav, the Gemara objects, the case is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes. The answer: Rava said Rav holds like R. Yosei, that the mitzvah is with the first, so the second is from the outset like one set aside for loss. Next, R. Yehuda's 'it shall die' is tested. By R. Yochanan's account of the two pairs, the goat that R. Yehuda says dies is the second of the first pair, and the second of the second pair atones. For Rav, who says the second of the second pair grazes, what is left to atone if R. Yehuda says that one dies? The answer: R. Yehuda speaks of the second of the first pair. Some raise the point differently, from R. Yehuda's 'and furthermore': for Rav the two clauses hold two disputes, but for R. Yochanan what does 'and furthermore' mean? It is difficult.",
+          whats: "All agree that if someone gained atonement with the animal that was not lost, the lost one dies. But for Rav, the Gemara objects, why should an individual's animal in such a case die (Rashi)? It is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes and does not die. The answer: Rava said Rav holds like R. Yosei, that the mitzvah is with the first, so the second is from the outset like one set aside for loss, and an individual's animal would indeed die. Next, R. Yehuda's 'it shall die' is tested. By R. Yochanan's account of the two pairs, the goat that R. Yehuda says dies is the second of the first pair, and the second of the second pair atones. For Rav, who says the second of the second pair grazes, what is left to atone if R. Yehuda says that one dies? The answer: R. Yehuda speaks of the second of the first pair. Some raise the point differently, from R. Yehuda's 'and furthermore': for Rav the two clauses hold two disputes, but for R. Yochanan what does 'and furthermore' mean? It is difficult.",
           hint: "When R. Yehuda says 'it shall die', which goat of which pair does he mean, and does that leave a goat to atone with according to Rav and according to R. Yochanan?"
         },
         learning: {
@@ -181451,7 +181452,7 @@ const DAF_CONTENT = {
           {
             type: "premise",
             speaker: "R. Abba in the name of Rav (continued from 64b)",
-            text: "All agree that if he gained atonement with the one that was not lost, the lost one dies.",
+            text: "All agree that if someone gained atonement with the animal that was not lost, the lost one dies.",
             id: "yoma-065a-l01",
             label: "The agreed rule about a lost animal",
             sourceRefs: [
@@ -181470,7 +181471,7 @@ const DAF_CONTENT = {
           {
             type: "challenge",
             speaker: "Gemara",
-            text: "But according to Rav, it is like setting aside two sin-offerings as a guarantee, and R. Oshaya said: if he set aside two sin-offerings as a guarantee, he gains atonement with one of them and the second shall graze. Rashi: why, then, should an individual's animal in such a case die, when the second was not set aside to replace a lost one?",
+            text: "But according to Rav, it is like setting aside two sin-offerings as a guarantee, and R. Oshaya said: if he set aside two sin-offerings as a guarantee, he gains atonement with one of them and the second shall graze. Rashi: for Rav, atonement comes through the surviving goat of the first pair, and the goat left over is the second of the second pair. Why, then, should an individual's animal in such a case die, when the second was not set aside to replace a lost one?",
             id: "yoma-065a-l02",
             label: "But for Rav this is a guarantee case",
             sourceRefs: [
@@ -181489,7 +181490,7 @@ const DAF_CONTENT = {
           {
             type: "answer",
             speaker: "Gemara, citing Rava",
-            text: "Since Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first, the second is from the outset like one set aside for loss. Rashi: when the second one is set aside, it is set aside with loss in mind, and it is no worse than one set aside for a lost animal.",
+            text: "Since Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first, the second is from the outset like one set aside for loss. Rashi: when the second one is set aside, it is set aside with loss in mind, and it is no worse than one set aside for a lost animal. So an individual's animal in such a case does die, and the objection to Rav is answered.",
             id: "yoma-065a-l05",
             label: "Rav holds like R. Yosei: the mitzvah is with the first",
             sourceRefs: [
@@ -181527,7 +181528,7 @@ const DAF_CONTENT = {
           {
             type: "challenge",
             speaker: "Gemara",
-            text: "But for Rav, who said the second of the second pair shall graze, for R. Yehuda that one dies. With what, then, does he gain atonement according to R. Yehuda? Rashi: he cannot do so with the first, since R. Yehuda says living animals are rejected.",
+            text: "But for Rav, who said the second of the second pair shall graze, for R. Yehuda that one dies. With what, then, does he gain atonement according to R. Yehuda? Rashi: he cannot do so with the first, since R. Yehuda says living animals are rejected. 'The first' is the goat of the first pair that was still alive when the scapegoat died, the same goat that is called 'the second of the first pair'. 'Rejected' means that it can no longer be offered, even though it is alive.",
             id: "yoma-065a-l10",
             label: "For Rav, what is left to atone?",
             sourceRefs: [
@@ -181546,7 +181547,7 @@ const DAF_CONTENT = {
           {
             type: "answer",
             speaker: "Gemara",
-            text: "Do you think R. Yehuda refers to the second of the second pair? R. Yehuda refers to the second of the first pair.",
+            text: "Do you think R. Yehuda refers to the second of the second pair? R. Yehuda refers to the second of the first pair. That one dies, and a goat of the second pair is left to atone.",
             id: "yoma-065a-l12",
             label: "R. Yehuda means the second of the first pair",
             sourceRefs: [
@@ -181603,7 +181604,7 @@ const DAF_CONTENT = {
           {
             type: "challenge",
             speaker: "Gemara",
-            text: "But for R. Yochanan, what is 'and furthermore'? Rashi: on his reading the Rabbis too say the first is rejected. The Gemara ends: it is difficult.",
+            text: "But for R. Yochanan, what is 'and furthermore'? Rashi: on his reading the Rabbis too say the first is rejected, so these words add no further dispute. The Gemara ends: it is difficult.",
             id: "yoma-065a-l18",
             label: "For R. Yochanan, 'and furthermore' is difficult",
             sourceRefs: [
@@ -181845,7 +181846,7 @@ const DAF_CONTENT = {
           {
             type: "teaching",
             speaker: "Mishnah, cited by the Gemara",
-            text: "We learned there: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected, an oath is taken to the treasurers. Rashi: the messengers swear the oath of bailees, and the loss falls on the Temple treasury, since the owners need not give shekels again.",
+            text: "We learned there: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected (Rashi: the three baskets of shekels, before it was known that these were lost), an oath is taken to the treasurers. Rashi: the messengers swear the oath of bailees, and the loss falls on the Temple treasury, since the owners need not give shekels again: the terumah is collected also on behalf of what was lost and is not yet known to be lost.",
             id: "yoma-065a-l26",
             label: "Shekels stolen or lost after the terumah was collected",
             sourceRefs: [
@@ -181883,7 +181884,7 @@ const DAF_CONTENT = {
           {
             type: "dispute",
             speaker: "Mishnah, cited by the Gemara: first opinion and R. Yehuda",
-            text: "If the shekels were found or the thieves returned them, both these and those are shekels, and they do not count for them for the next year. R. Yehuda says: they do count for them for the next year.",
+            text: "If the shekels were found or the thieves returned them, both these and those are shekels, and they do not count for them for the next year. R. Yehuda says: they do count for them for the next year. Rashi: 'for them' means for the owners; in the first opinion they must give shekels again the next year.",
             id: "yoma-065a-l30",
             label: "Do recovered shekels count for next year?",
             sourceRefs: [
@@ -181921,7 +181922,7 @@ const DAF_CONTENT = {
           {
             type: "objection",
             speaker: "Abaye",
-            text: "Abaye objected to him: if the bull and goat of Yom Kippur were lost and he set aside others in their place, and likewise if the goats for idol worship were lost and he set aside others in their place, they shall all die; these are the words of R. Yehuda. Rashi: this is when the first ones were then found, and we do not say they should be offered next year.",
+            text: "Abaye objected to Rava: if the bull and goat of Yom Kippur were lost and he set aside others in their place, and likewise if the goats for idol worship were lost and he set aside others in their place, they shall all die; these are the words of R. Yehuda. Rashi: this is when the first ones were then found, and we do not say they should be offered next year. This goes against Rava's explanation that for R. Yehuda this year's obligations are offered next year.",
             id: "yoma-065a-l35",
             label: "The lost bull and goat of Yom Kippur",
             sourceRefs: [
@@ -195684,13 +195685,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Sitting in the courtyard: only kings of the House of David",
-          whats: "A rule is quoted: there is no sitting in the Temple courtyard except for kings of the House of David alone, as it is stated, 'And King David came and sat before the Lord'. Rashi adds the verses behind the general rule: they speak of standing to serve and standing before the Lord, and we find no sitting there. The answer comes from Rav Chisda: as he said elsewhere, 'in the women's courtyard', so here too the place was the women's courtyard.",
+          whats: "A rule is quoted: there is no sitting in the Temple courtyard except for kings of the House of David alone, as it is stated, 'And King David came and sat before the Lord'. Rashi adds the verses behind the general rule: they speak of standing to serve and standing before the Lord, and we find no sitting there. The answer comes from Rav Chisda: as he said elsewhere, 'in the women's courtyard', so here too the sitting was in the women's courtyard, where that rule does not apply. The background to this topic tells whose sitting is meant.",
           hint: "If only kings of the House of David may sit in the courtyard, how does Rav Chisda's 'in the women's courtyard' answer the case here?"
         },
         learning: {
           learnerQuestion: "Who may sit in the Temple courtyard, and how does the Gemara square the case here with that rule?",
           coreTension: "The quoted rule allows sitting in the courtyard only to kings of the House of David, and the case under discussion here has to be squared with it.",
-          coreMove: "The Gemara answers by naming the place. Rav Chisda said of another source 'in the women's courtyard', and the Gemara applies the same words here: here too, in the women's courtyard. The rule and its verse about David are left as they are.",
+          coreMove: "The Gemara answers by naming the place. Rav Chisda said of another source 'in the women's courtyard', and the Gemara applies the same words here: here too, in the women's courtyard. The ban on sitting does not apply there, so the rule and its verse about David are left as they are.",
           resolution: "Answered: the case here was in the women's courtyard, as Rav Chisda said elsewhere.",
           takeaway: {
             type: "conceptual",
@@ -195711,7 +195712,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The rule: only kings of the House of David sit in the courtyard",
             speaker: "Gemara (continued from 69a)",
-            text: "There is no sitting in the courtyard except for kings of the House of David alone, as it is stated: 'And King David came and sat before the Lord.' Rashi: the verses speak of standing to serve and standing before the Lord, and we find no sitting there.",
+            text: "This rule is raised as an objection to a case of sitting (the background to this topic tells whose). There is no sitting in the courtyard except for kings of the House of David alone, as it is stated: 'And King David came and sat before the Lord.' Rashi: the verses speak of standing to serve and standing before the Lord, and we find no sitting there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195730,7 +195731,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Here too, in the women's courtyard",
             speaker: "Gemara, citing Rav Chisda",
-            text: "As Rav Chisda said, 'in the women's courtyard'; here too, it was in the women's courtyard.",
+            text: "As Rav Chisda said, 'in the women's courtyard'; here too, it was in the women's courtyard. The ban on sitting does not apply in the women's courtyard, so this case does not break the rule.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195743,7 +195744,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "On 69a the Gemara infers from the words 'and the High Priest stands' that he had been sitting until then, and objects from a rule that begins with the words 'there is no'; the wording of that rule opens 69b."
+          "Background from the previous amud: the Gemara infers from the words 'and the High Priest stands' that he had been sitting until then, and objects from a rule that begins with the words 'there is no'; the wording of that rule opens 69b."
         ],
         misconceptions: [
           {
@@ -195889,7 +195890,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Where was Rav Chisda's statement said?",
             speaker: "Gemara, citing a baraita and Rav Chisda",
-            text: "About this, which was raised as an objection: it was taught, where do they read? In the courtyard. R. Eliezer ben Yaakov says: on the Temple Mount, as it is stated, 'And he read from it before the square that is before the Water Gate'. And Rav Chisda said: in the women's courtyard.",
+            text: "Where did Rav Chisda say 'in the women's courtyard,' the words quoted just before this topic? About this, which was raised as an objection: it was taught, where do they read? In the courtyard. R. Eliezer ben Yaakov says: on the Temple Mount, as it is stated, 'And he read from it before the square that is before the Water Gate'. And Rav Chisda said: in the women's courtyard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195942,7 +195943,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Abaye asks Rav Dimi: perhaps the Explicit Name?",
             speaker: "Abaye; Rav Dimi",
-            text: "Abaye said to Rav Dimi: perhaps it means that he magnified Him with the Explicit Name? He answered: the Explicit Name is not said in the gevulin. Rashi: everything outside the courtyard is called gevulin.",
+            text: "Abaye questions Rav Giddel's reading of 'great' as the words of a blessing. He said to Rav Dimi: perhaps it means that Ezra magnified Him with the Explicit Name? He answered: the Explicit Name is not said in the gevulin. Rashi: everything outside the courtyard is called gevulin. The answer takes it that Ezra was outside the courtyard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195961,7 +195962,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But Ezra did so; it was a ruling for that hour",
             speaker: "Gemara, citing Rav Giddel",
-            text: "Is it not? But it is written, 'And Ezra the scribe stood on a wooden tower that they had made for the purpose', and Rav Giddel said that he magnified Him with the Explicit Name. Answer: it was a ruling for that hour.",
+            text: "The Gemara objects to Rav Dimi's words: is it not said there? But it is written, 'And Ezra the scribe stood on a wooden tower that they had made for the purpose', and Rav Giddel said that Ezra magnified Him with the Explicit Name. (This is Rav Giddel's reading in the version taught in the West, given later in this topic, not the one quoted from him above.) Answer: it was a ruling for that hour.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196104,7 +196105,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "Held three days, then blinded and let go",
             speaker: "Gemara",
-            text: "They were warned (the speaker is not named) that if they killed it the world would end; Rashi: there would be no procreation. They held it three days and sought an egg laid that day in all the Land of Israel, and none was found. Kill it? The world would end. Ask for half? Heaven does not give halves. (Rashi: half would mean desire for one's own wife and not for another.) They blinded its eyes and let it go, and it helped, in that a person is not stirred toward his relatives.",
+            text: "They were warned (the speaker is not named) that if they killed it the world would end; Rashi: there would be no procreation. They held it three days and sought an egg laid that day in all the Land of Israel, and none was found. Rashi: the heat inside the body had stopped, so that even eggs already formed in the hens no longer developed. They said: what shall we do? Kill it? The world would end. Ask for half? Heaven does not give halves. (Rashi: half would mean desire for one's own wife and not for another.) They blinded its eyes and let it go, and it helped, in that a person is not stirred toward his relatives.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196210,7 +196211,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "How could they uproot what Moses enacted?",
             speaker: "Gemara; R. Elazar",
-            text: "And the Rabbis (Rashi: Jeremiah and Daniel), how could they do this and uproot an enactment of Moses? R. Elazar: because they know of the Holy One, blessed be He, that He is truthful, they did not speak falsely of Him. Rashi: He agrees with the truth and hates falsehood.",
+            text: "And the Rabbis (Rashi: Jeremiah and Daniel), how could they leave out words and uproot an enactment of Moses? R. Elazar: because they know of the Holy One, blessed be He, that He is truthful, they did not speak falsely of Him. (Jeremiah had asked 'where are His awesome deeds?' and Daniel 'where are His mighty deeds?'. It seems that they left out the words because they did not see such deeds in their days.) Rashi: He agrees with the truth and hates falsehood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196287,7 +196288,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why was the inclination for sin not killed, and what was done instead?",
-            answer: "They were warned that killing it would end the world, and while it was held not even one egg laid that day was found in the Land of Israel. They blinded its eyes and let it go.",
+            answer: "They were warned that killing it would end the world, and while it was held not even one egg laid that day was found in the Land of Israel (Rashi: because the heat inside the body had stopped). They blinded its eyes and let it go.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196303,7 +196304,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Which word did Jeremiah leave out and which did Daniel, and how did the Men of the Great Assembly answer each?",
-            answer: "Jeremiah left out 'awesome' and Daniel left out 'mighty'. They answered that His might is that He conquers His inclination and is patient with the wicked, and His awesome deeds are that one nation survives among the nations.",
+            answer: "Jeremiah left out 'awesome' and Daniel left out 'mighty'. The Men of the Great Assembly answered that His might is that He conquers His inclination and is patient with the wicked, and His awesome deeds are that one nation survives among the nations.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196405,7 +196406,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The two readings against the rule of not skipping",
             speaker: "Gemara",
-            text: "'And he reads \"After the death\" and \"But on the tenth\".' A contradiction is raised: one skips in the Prophets, but one does not skip in the Torah.",
+            text: "'And he reads \"After the death\" and \"But on the tenth\".' These are two passages in the Torah, and to read both, one skips from the first to the second. A contradiction is raised: one skips in the Prophets, but one does not skip in the Torah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196424,7 +196425,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "First answer: will the translator pause?",
             speaker: "Gemara",
-            text: "No difficulty: here, the skip is long enough for the translator to pause; here, it is not. Rashi: in a distant passage the congregation would sit and wait, which is not to its honor; 'But on the tenth' is near 'After the death', so he can roll there before the translator pauses.",
+            text: "No difficulty: here, the skip is long enough for the translator to pause; here, it is not. Rashi: when the next passage is distant, the translator finishes the verse before the scroll has been rolled there, and the congregation would sit and wait, which is not to its honor; 'But on the tenth' is near 'After the death', so the reader can roll there before the translator pauses.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196462,7 +196463,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Abaye: one topic or two",
             speaker: "Abaye",
-            text: "No difficulty: here, it is one topic; here, it is two topics. Rashi: the two passages here both speak of Yom Kippur. Between two topics of the Torah one does not skip even briefly, because its warnings, punishments and commandments must enter the listeners' hearts, and moving from one subject to another makes it hard to take them in.",
+            text: "No difficulty: here, it is one topic; here, it is two topics. Rashi: the two passages here both speak of Yom Kippur, so one skips, as long as the translator does not pause. Between two topics of the Torah one does not skip even briefly, because its warnings, punishments and commandments must enter the listeners' hearts, and moving from one subject to another makes it hard to take them in.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196593,7 +196594,7 @@ const DAF_CONTENT = {
       {
         he: "תּוּרְגְּמָן",
         translit: "turgeman",
-        en: "The translator, who translates the verse the reader has read (Rashi). A skip must be short enough that he does not pause."
+        en: "The translator, who translates the verse the reader has read (Rashi). A skip must be short enough that he does not pause. To 'pause' here means that he finishes translating the verse before the reader has rolled the scroll to the new place, and the congregation is left sitting and waiting (Rashi)."
       }
     ],
     rashiLines: [
@@ -204411,8 +204412,8 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "From where does the Gemara learn the number of strands for the robe's techelet, the curtain, and the breastplate and ephod?",
           coreTension: "The robe's techelet can be compared with the curtain, which gives six, or with its own hem and pomegranates, which give eight. In the breastplate and ephod, the verse lists gold beside four materials of six strands each, so it could seem that gold should be six as well.",
-          coreMove: "For the robe, the Gemara prefers the curtain: a vessel is derived from a vessel, not from the ornament of a vessel. To the objection that a thing should be derived from itself, it answers with what was said, 'for the other garments in which shesh is not said.' For the breastplate and ephod it counts four of six each plus four of gold. Rav Acha bar Yaakov takes the four from 'and he cut cords' (Rashi: 'cords' means two, and cutting each into two makes four). Rav Ashi takes the verse that puts the gold in the techelet and in the argaman (Rashi: some gold is mixed with each kind) and tests the options: two strands in each of the four gives eight, and two in two of them with one in the other two is not equal.",
-          resolution: "The six for the robe's 'techelet' is derived from the curtain; Rashi adds that 'kelil' is a twisted cord, which has no fewer than two strands. The curtain has twenty-four, four of six each. The breastplate and ephod have twenty-eight, twenty-four and four of gold; Rav Acha bar Yaakov and Rav Ashi each answer from a verse why gold is not six.",
+          coreMove: "For the robe, the Gemara prefers the curtain: a vessel is derived from a vessel, not from the ornament of a vessel. To the objection that a thing should be derived from itself, it answers with what was said, 'for the other garments in which shesh is not said', so the six strands of 'shesh' apply to the robe as well. For the breastplate and ephod it counts four of six each plus four of gold. Rav Acha bar Yaakov takes the four from 'and he cut cords' (Rashi: 'cords' means two, and cutting each into two makes four). Rav Ashi takes the verse that puts the gold in the techelet and in the argaman (Rashi: some gold is mixed with each kind) and tests the options: two strands in each of the four gives eight, and two in two of them with one in the other two is not equal.",
+          resolution: "The six for the robe's 'techelet' is derived from the curtain; Rashi adds that 'kelil' is a twisted cord, which has no fewer than two strands, and two strands of six each make twelve, the number for the robe whose source is being sought (see the background to this topic). The curtain has twenty-four, four of six each. The breastplate and ephod have twenty-eight, twenty-four and four of gold; Rav Acha bar Yaakov and Rav Ashi each answer from a verse why gold is not six.",
           takeaway: {
             type: "conceptual",
             text: "The breastplate and ephod come to twenty-eight because four materials have six strands each and gold has four. Rav Acha bar Yaakov learns the four from 'and he cut cords'; Rav Ashi learns that gold cannot be six, because it goes into each kind and all the makings must be equal."
@@ -204450,7 +204451,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The robe: six, from the curtain",
             speaker: "Gemara",
-            text: "'Kelil techelet': the Gemara derives 'techelet' from 'techelet' of the curtain. Just as there it is six, so here it is six. Rashi on 'kelil': a twisted cord, and a twisted cord has no fewer than two strands.",
+            text: "The verse says of the robe 'kelil techelet'. The Gemara derives 'techelet' from 'techelet' of the curtain. Just as there it is six, so here it is six. Rashi on 'kelil': a twisted cord, and a twisted cord has no fewer than two strands. Two strands of six each make twelve, the number for the robe whose source is being sought (see the background to this topic).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -204502,7 +204503,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "On the contrary: a thing from itself",
             speaker: "Gemara",
-            text: "On the contrary, one derives a thing from itself, and does not derive a thing from elsewhere!",
+            text: "On the contrary, one derives a thing from itself, and does not derive a thing from elsewhere! So the robe should be learned from its own hem and pomegranates, and not from the curtain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -204516,7 +204517,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "'For the other garments'",
             speaker: "Gemara",
-            text: "That is what we said: 'for the other garments in which shesh is not said.'",
+            text: "That is what we said: 'for the other garments in which shesh is not said.' These words (see the background to this topic) speak of a mention of 'shesh' that serves garments in which it is not said, and the robe is such a garment. Rashi, on the curtain, cites the rule that where 'shesh' is said the thread is sixfold. So the robe's thread too is six, and not the eight of its hem.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -204650,7 +204651,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Neither eight nor an uneven six",
             speaker: "Rav Ashi",
-            text: "How shall we do it? If we make four of two each, they are eight. If we make two of two each and two of one each, the verse says 'and you shall make', that all its makings be equal. Rashi on the first option: two strands of gold in each of the four kinds would be eight of gold.",
+            text: "How shall we do it? If we make four of two each, they are eight, more than the six suggested. If we make two of two each and two of one each, the verse says 'and you shall make', that all its makings be equal. Rashi on the first option: two strands of gold in each of the four kinds would be eight of gold. What remains is one strand of gold in each of the four kinds, which is four.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -204872,7 +204873,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Perhaps it is only the purpose of the hem",
             speaker: "Rav Acha bar Yaakov",
-            text: "Perhaps this is what the Merciful One is saying: let us make it a hem, so that it not tear!",
+            text: "Perhaps this is what the Merciful One is saying: let us make it a hem, so that it not tear! The objection is to the lashes: on this reading the words only give the reason for the hem and do not forbid tearing.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -204896,7 +204897,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Is 'so that' written?",
             speaker: "Gemara",
-            text: "Is it written 'so that it not be torn'?",
+            text: "Is it written 'so that it not be torn'? It is not, so the words are not merely the reason for the hem.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205067,7 +205068,7 @@ const DAF_CONTENT = {
             type: "aggadah",
             label: "'Standing': forever and ever",
             speaker: "Another explanation",
-            text: "'Standing': lest you say their hope is lost and their expectation is void, the verse says 'standing', that they stand forever and ever. Rashi: once they were stored away, one might say that they will not return again.",
+            text: "'Standing': lest you say their hope is lost and the expectation for them is void, the verse says 'standing', that they stand forever and ever. Rashi: once they were stored away, one might say that they will not return again. The 'expectation' is ours: what we hope and look forward to for them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205864,7 +205865,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Cut from the loom in finished form, with a remnant",
             speaker: "R. Shmuel bar Nachmani, citing the school of R. Shimon",
-            text: "R. Shmuel bar Nachmani said that the school of R. Shimon taught: garments that are cut from their loom in their finished form, and something is left over from them. Rashi: they were made hollow, the way they are worn, and a small portion not woven together with them is left over.",
+            text: "R. Shmuel bar Nachmani said that the school of R. Shimon taught: garments that are cut from their loom in their finished form, and something is left over from them. Rashi: they were made hollow, the way they are worn, and a small portion not woven together with them is left over. Rashi adds that this is the meaning of the word 'serad', so the teaching explains the name 'serad garments'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205888,7 +205889,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "What is the remnant? Needlework",
             speaker: "Reish Lakish",
-            text: "What is it? Reish Lakish said: this is needlework. Rashi: a portion was woven by itself, and he attaches it with a needle.",
+            text: "What is that remnant? Reish Lakish said: this is needlework. Rashi: a portion was woven by itself, and he attaches it with a needle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205902,7 +205903,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Not needlework but weaver's work",
             speaker: "Gemara",
-            text: "The Gemara objects from a teaching: priestly garments are not made by needlework but by weaver's work, as it says, 'weaver's work'.",
+            text: "The Gemara objects to Reish Lakish from a teaching: priestly garments are not made by needlework but by weaver's work, as it says, 'weaver's work'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205921,7 +205922,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Only for the sleeve",
             speaker: "Abaye",
-            text: "Abaye said: it was needed only for their sleeve, as it was taught: the sleeve of the priestly garments is woven by itself and attached to the garment, and it reaches the palm of the hand.",
+            text: "Abaye said: the needlework was needed only for their sleeve, as it was taught: the sleeve of the priestly garments is woven by itself and attached to the garment, and it reaches the palm of the hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206075,7 +206076,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "How high was the outer ark, and what do the crowns of the altar, the ark and the table stand for?",
           coreTension: "Rav Yehuda gives the outer ark a height of ten and a bit, but another teaching gives eleven and a bit. Then, among R. Yochanan's three crowns, the ark's still lies there for the taking, and one might say it is lesser.",
-          coreMove: "The Gemara assigns the two heights to two views on whether the thickness was a handbreadth. Rashi explains this of the gold base. In the teaching of eleven and a bit the base is a handbreadth thick, and the bit is the crown; in Rav Yehuda's statement the bit is the thickness of the base. R. Yochanan then answers the thought that the ark's crown is lesser with the verse 'Through me kings shall reign'. Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
+          coreMove: "Rashi explains why an ark of nine needs an outer one of ten: the tenth handbreadth rises beside the ark-cover, which is a handbreadth thick. The Gemara assigns the two heights to two views on whether the thickness was a handbreadth. Rashi explains this of the gold base. In the teaching of eleven and a bit the base is a handbreadth thick, and the bit is the crown; in Rav Yehuda's statement the bit is the thickness of the base. R. Yochanan then answers the thought that the ark's crown is lesser with the verse 'Through me kings shall reign'. Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
           resolution: "It is not difficult: the two heights follow two views about the thickness. R. Yochanan says the ark's crown still lies there for whoever wishes to take it, and he answers the thought that it is lesser with the verse 'Through me kings shall reign'.",
           takeaway: {
             type: "conceptual",
@@ -206102,7 +206103,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Three arks",
             speaker: "Rachava, citing Rav Yehuda",
-            text: "Rachava said that Rav Yehuda said: Bezalel made three arks. The middle one, of wood, was nine; the inner one, of gold, eight; the outer one, ten and a bit. Rashi: the heights are in handbreadths; the wooden ark was set inside a gold one and a second gold one was set inside the wooden one, since it says, 'From within and from without you shall overlay it.'",
+            text: "Rachava said that Rav Yehuda said: Bezalel made three arks. The middle one, of wood, was nine; the inner one, of gold, eight; the outer one, ten and a bit. Rashi: the heights are in handbreadths, and the wooden ark was set inside a gold one and a second gold one was set inside the wooden one, since it says, 'From within and from without you shall overlay it.' Rashi explains the numbers. The base of the wooden ark is a handbreadth thick, so an inner ark of eight fills its hollow. Of the outer ark's ten and a bit, nine match the height of the wooden ark, the tenth rises beside the ark-cover, which is a handbreadth thick, and covers the place where cover and ark join, and the bit is the thickness of the outer ark's gold base.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206126,7 +206127,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But eleven and a bit was taught",
             speaker: "Gemara",
-            text: "But it was taught: eleven and a bit!",
+            text: "The Gemara objects to Rav Yehuda's height for the outer ark: but it was taught, eleven and a bit!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206140,7 +206141,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two views on the thickness",
             speaker: "Gemara",
-            text: "It is not difficult: this one follows the one who says its thickness is a handbreadth, and that one follows the one who says its thickness is not a handbreadth. Rashi: the thickness is that of the gold base. He adds that he does not know where they disagree about it.",
+            text: "It is not difficult: the teaching of eleven and a bit follows the one who says its thickness is a handbreadth, and Rav Yehuda's ten and a bit follows the one who says its thickness is not a handbreadth. Rashi: the thickness is that of the outer ark's gold base. He adds that he does not know where they disagree about it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206173,7 +206174,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Three crowns: two taken, one still there",
             speaker: "R. Yochanan",
-            text: "R. Yochanan said: there are three crowns, the altar's, the ark's and the table's. The altar's: Aaron merited it and took it. The table's: David merited it and took it. The ark's still lies there; whoever wishes to take it may come and take it. Rashi: they are symbols of the crowns of priesthood, Torah and kingship, and the table is a symbol of the wealth of kings.",
+            text: "R. Yochanan said: there are three crowns, the altar's, the ark's and the table's. The altar's: Aaron merited it and took it. The table's: David merited it and took it. The ark's still lies there; whoever wishes to take it may come and take it. Rashi: the altar's is a symbol of the crown of priesthood, the ark's of the crown of Torah and the table's of the crown of kingship, since the table is a symbol of the wealth of kings.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206207,7 +206208,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Not a lesser crown",
             speaker: "R. Yochanan",
-            text: "Lest you say it is lesser, the verse says, 'Through me kings shall reign.' Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
+            text: "Lest you say the ark's crown is lesser, the verse says, 'Through me kings shall reign.' Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206351,7 +206352,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "How can the same Torah be a crown and a stranger, a potion of life and a potion of death?",
           coreTension: "Verses seem to pull two ways: 'zar' is written but 'zeir' is read, and the Lord's precepts gladden the heart but His word is refined. Rava and R. Yonatan also describe people who have Torah learning but lack something: an inside like the outside, or fear of Heaven.",
-          coreMove: "Several statements divide between one who merits and one who does not. For the first it is a crown, a potion of life, a joy; for the second it is a stranger, a potion of death, a refining. Rashi on the crown explains meriting as learning for its own sake and fulfilling it. In between come the statements on the scholar whose inside is not like his outside and on those who engage in Torah without fear of Heaven. The topic closes with 'embroiderer's work' and 'designer's work'.",
+          coreMove: "Several statements divide between one who merits and one who does not. For the first it is a crown, a potion of life, a joy; for the second it is a stranger, a potion of death and, in R. Yonatan's reading, a refining. Reish Lakish has it refine both, the first for life and the second for death. Rashi on the crown explains meriting as learning for its own sake and fulfilling it. In between come the statements on the scholar whose inside is not like his outside and on those who engage in Torah without fear of Heaven. The topic closes with 'embroiderer's work' and 'designer's work'.",
           resolution: "R. Yochanan (on 'zar' and 'zeir') and R. Yonatan (on 'gladdening' and 'refined') each settle the contrast by assigning its two sides to one who merits and one who does not. Reish Lakish finds both outcomes in one verse: it refines him for life or for death.",
           takeaway: {
             type: "conceptual",
@@ -206408,7 +206409,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Written zar, read zeir",
             speaker: "R. Yochanan",
-            text: "R. Yochanan raised a contrast: it is written 'zar' and we read it 'zeir'. If he merits, it becomes a crown (zeir) for him; if he does not merit, it is a stranger (zarah) to him. Rashi: he merits by learning for its own sake and fulfilling it; it is a stranger in that it is forgotten by him.",
+            text: "R. Yochanan raised a contrast: it is written 'zar' (stranger) and we read it 'zeir', the word for the crown around the ark. If he merits, the Torah becomes a crown (zeir) for him; if he does not merit, it is a stranger (zarah) to him. Rashi: he merits by learning for its own sake and fulfilling it; it is a stranger in that it is forgotten by him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206456,7 +206457,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Inside like outside",
             speaker: "Rava",
-            text: "On 'From within and from without you shall overlay it', Rava said: any Torah scholar whose inside is not like his outside is not a Torah scholar.",
+            text: "On 'From within and from without you shall overlay it', said of the ark, Rava said: any Torah scholar whose inside is not like his outside is not a Torah scholar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206480,7 +206481,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "He is called loathsome",
             speaker: "Abaye, and some say Rabba bar Ulla",
-            text: "Abaye said, and some say it was Rabba bar Ulla: he is called loathsome, as it says, 'What then of one loathsome and foul, a man who drinks iniquity like water.' Rashi: he drinks Torah like water, and there is iniquity in him.",
+            text: "Abaye said, and some say it was Rabba bar Ulla: a scholar whose inside is not like his outside is called loathsome, as it says, 'What then of one loathsome and foul, a man who drinks iniquity like water.' Rashi: he drinks Torah like water, and there is iniquity in him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206581,7 +206582,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "A potion of life or of death",
             speaker: "R. Yehoshua ben Levi",
-            text: "R. Yehoshua ben Levi said: what is the meaning of 'And this is the Torah which Moses set (sam)'? If he merits, it becomes a potion (sam) of life for him; if he does not merit, it becomes a potion of death for him.",
+            text: "R. Yehoshua ben Levi said: what is the meaning of 'And this is the Torah which Moses set (sam)'? If he merits, the Torah becomes a potion (sam) of life for him; if he does not merit, it becomes a potion of death for him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206610,7 +206611,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "This is what Rava said",
             speaker: "Gemara, citing Rava",
-            text: "And this is what Rava said: for one who is skilled at it, it is a potion of life; for one who is not skilled at it, it is a potion of death.",
+            text: "And this is what Rava said: for one who is skilled at the Torah, it is a potion of life; for one who is not skilled at it, it is a potion of death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206629,7 +206630,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "It gladdens or it refines",
             speaker: "R. Shmuel bar Nachmani, citing R. Yonatan",
-            text: "R. Shmuel bar Nachmani said that R. Yonatan raised a contrast: it is written 'The precepts of the Lord are upright, gladdening the heart', and it is written 'The word of the Lord is refined'. If he merits, it gladdens him; if he does not merit, it refines him. Rashi: it refines him through suffering and Gehenna.",
+            text: "R. Shmuel bar Nachmani said that R. Yonatan raised a contrast: it is written 'The precepts of the Lord are upright, gladdening the heart', and it is written 'The word of the Lord is refined'. If he merits, the Torah gladdens him; if he does not merit, it refines him. Rashi: it refines him through suffering and Gehenna.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206653,7 +206654,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "From the verse itself",
             speaker: "Reish Lakish",
-            text: "Reish Lakish said: it comes out of the verse itself. If he merits, it refines him for life; if he does not merit, it refines him for death.",
+            text: "Reish Lakish said: both outcomes come out of the one verse itself, 'The word of the Lord is refined'. If he merits, it refines him for life; if he does not merit, it refines him for death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206902,8 +206903,8 @@ const DAF_CONTENT = {
             id: "yoma-072b-l47",
             type: "teaching",
             label: "In these one is consulted",
-            speaker: "Gemara",
-            text: "The passage opens with the words 'In these one is consulted on the Urim and Tummim'. Rav Dimi's statement about the garments follows.",
+            speaker: "Gemara, quoting the Mishnah",
+            text: "The Gemara quotes the words of the Mishnah that it now takes up: 'In these', the garments, 'one is consulted on the Urim and Tummim'. Rav Dimi's statement about the garments follows.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206955,7 +206956,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "One might have thought: his son too",
             speaker: "Rav Adda bar Ahava, and some say without a name",
-            text: "Rav Adda bar Ahava raised an objection, and some say it without a name: one might have thought that the son of the priest anointed for war serves in his place, just as the son of a High Priest serves in his place. The amud ends here in the middle of the teaching, which continues on the next amud. Rashi: one might have thought that the greatness of the anointed for war is an inheritance, so that his son comes before everyone else.",
+            text: "Rav Adda bar Ahava raised an objection to Rav Dimi, and some say it without a name: one might have thought that the son of the priest anointed for war serves in his place, just as the son of a High Priest serves in his place. The amud ends here in the middle of the teaching, which continues on the next amud. Rashi: one might have thought that the greatness of the anointed for war is an inheritance, so that his son comes before everyone else.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210271,7 +210272,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The Urim VeTummim: order of the answers, a decree that is not reversed, and how the letters answered",
-          whats: "David asked about Keilah out of order and was answered in order, and when he realized it he asked again in order. If the matter required two answers, he is given two, as with David's 'Shall I pursue?' and 'Will I overtake them?' A prophet's decree can be reversed, but the decree of the Urim VeTummim is not, as it says 'by the judgment of the Urim.' Urim: they illuminate their words. Tummim: they fulfill their words. Why, then, were they not fulfilled at Gibeah of Benjamin? At first they had not examined whether it was to win or to be defeated; the last time they did. How was the answer given? Rabbi Yochanan: the letters protrude. Reish Lakish: they join. No tzadi was written among them? Rav Shmuel bar Yitzchak: 'Abraham, Isaac and Jacob' was written there. No tet? Rav Acha bar Yaakov: 'Shivtei Yeshurun' was written there. An objection: a priest who does not speak with the Holy Spirit is not consulted, as shown by Zadok and Evyatar. Answer: he was assisting along with them (Rashi: the priest, together with the Urim VeTummim).",
+          whats: "David asked about Keilah out of order and was answered in order, and when he realized it he asked again in order. If the matter required two answers, he is given two, as with David's 'Shall I pursue?' and 'Will I overtake them?' A prophet's decree can be reversed, but the decree of the Urim VeTummim is not, as it says 'by the judgment of the Urim.' Urim: they illuminate their words. Tummim: they fulfill their words. Why, then, were they not fulfilled at Gibeah of Benjamin? At first they had not examined whether it was to win or to be defeated; the last time they did. How was the answer given? Rabbi Yochanan: the letters protrude (Rashi: letters in the names of the tribes). Reish Lakish: they join. No tzadi was written among them? Rav Shmuel bar Yitzchak: 'Abraham, Isaac and Jacob' was written there. No tet? Rav Acha bar Yaakov: 'Shivtei Yeshurun' was written there. An objection: a priest who does not speak with the Holy Spirit is not consulted, as shown by Zadok and Evyatar. Answer: he was assisting along with them (Rashi: the priest, together with the Urim VeTummim).",
           hint: "If the letters themselves protrude or join to give the answer, why must the priest who is consulted speak with the Holy Spirit?"
         },
         learning: {
@@ -210324,7 +210325,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l01",
             type: "teaching",
             label: "Asked out of order, answered in order",
-            text: "'Out of order, and they answered him in order.' Rashi: he should have asked first 'Will Saul come down?' and then 'Will they deliver me?', so he was answered on the question fit to be asked first. When David realized that he had asked out of order, he asked again in order: 'Will the men of Keilah deliver me and my men into the hand of Saul? And God said: They will deliver.'",
+            text: "'Out of order, and they answered him in order.' Rashi: David should have asked first 'Will Saul come down?' and then 'Will they deliver me?', so he was answered on the question fit to be asked first. When David realized that he had asked out of order, he asked again in order: 'Will the men of Keilah deliver me and my men into the hand of Saul? And God said: They will deliver.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210352,7 +210353,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l04",
             type: "teaching",
             label: "If the matter required two, two are answered",
-            text: "If the matter required two, he is answered on two, as it says: 'David asked of God, saying: Shall I pursue this troop? Will I overtake them?' and he was told: 'Pursue, for you will surely overtake and surely rescue.' Rashi: the matter was urgent and there was no time to wait.",
+            text: "If the matter required two answers, he is answered on two, as it says: 'David asked of God, saying: Shall I pursue this troop? Will I overtake them?' and he was told: 'Pursue, for you will surely overtake and surely rescue.' Rashi: the matter was urgent and there was no time to wait.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210421,7 +210422,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l10a",
             type: "objection",
             label: "But at Gibeah they were not fulfilled",
-            text: "If you say: at Gibeah of Benjamin, why did they not fulfill their words? Rashi: on the first two days the Urim VeTummim told them 'go up against him,' and they fell.",
+            text: "This questions the explanation just given, that the Urim VeTummim fulfill their words. If you say: at Gibeah of Benjamin, why did they not fulfill their words? Rashi: on the first two days the Urim VeTummim told those who went to war against the children of Benjamin 'go up against him,' and they fell.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210480,7 +210481,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l14",
             type: "answer",
             label: "The missing tzadi and tet",
-            text: "But no tzadi is written among them! Rav Shmuel bar Yitzchak said: 'Abraham, Isaac and Jacob' is written there. But no tet is written! Rav Acha bar Yaakov said: 'Shivtei Yeshurun' (the tribes of Yeshurun) is written there. Rashi: there is no tzadi in any of the tribes' names, and it is needed, for example, for 'you will surely rescue' (vehatzel tatzil).",
+            text: "But no tzadi is written among them! Rav Shmuel bar Yitzchak said: 'Abraham, Isaac and Jacob' is written there. But no tet is written! Rav Acha bar Yaakov said: 'Shivtei Yeshurun' (the tribes of Yeshurun) is written there. Rashi: there is no tzadi in any of the tribes' names, and it is needed, for example, for 'you will surely rescue' (vehatzel tatzil). So where would it come from? The two answers say that more words were written there besides the tribes' names.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210503,7 +210504,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l16",
             type: "objection",
             label: "The priest must speak with the Holy Spirit",
-            text: "An objection is raised: any priest who does not speak with the Holy Spirit and on whom the Divine Presence does not rest is not consulted, for Zadok asked and it succeeded for him, Evyatar and it did not succeed for him, as it says 'and Evyatar went up until all the people had finished.' Rashi: if a priest who speaks with the Holy Spirit is needed, the letters neither protruded nor joined; for if they did, why would the Holy Spirit be needed?",
+            text: "An objection is raised: any priest who does not speak with the Holy Spirit and on whom the Divine Presence does not rest is not consulted, for Zadok asked and it succeeded for him, Evyatar and it did not succeed for him, as it says 'and Evyatar went up until all the people had finished.' The verse is about the time when David was fleeing from Avshalom. Rashi cites Seder Olam: Evyatar asked through the Urim VeTummim, it did not succeed for him, and he was removed from the priesthood, and this is the verse brought for it. The teaching is an objection to both Rabbi Yochanan and Reish Lakish. Rashi: if a priest who speaks with the Holy Spirit is needed, the letters neither protruded nor joined; for if they did, why would the Holy Spirit be needed?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210682,20 +210683,20 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rabbi Abbahu's verse for the rule that one inquires only for a king",
-          whats: "The rule 'one inquires only for a king' is quoted, and the Gemara asks where it comes from. Rabbi Abbahu cites the verse 'And before Elazar the priest he shall stand, and he shall inquire for him by the judgment of the Urim ...' and reads its phrases: 'he' is a king, 'and all the children of Israel with him' is the priest anointed for war, 'and all the congregation' is the Sanhedrin. Rashi: 'he' is a king because the verse speaks of Joshua; the one anointed for war is the one whom all the children of Israel are with, to go out to war after him. The chapter then closes with 'We will return to you, Ba Lo Kohen Gadol.'",
+          whats: "The opening words of a rule about the Urim VeTummim, 'one inquires only for a king,' are quoted, and the Gemara asks where it comes from. Rabbi Abbahu cites the verse 'And before Elazar the priest he shall stand, and he shall inquire for him by the judgment of the Urim ...' and reads its phrases: 'he' is a king, 'and all the children of Israel with him' is the priest anointed for war, 'and all the congregation' is the Sanhedrin. Rashi: 'he' is a king because the verse speaks of Joshua; the one anointed for war is the one whom all the children of Israel are with, to go out to war after him. The chapter then closes with 'We will return to you, Ba Lo Kohen Gadol.'",
           hint: "Whom does Rabbi Abbahu find in the verse's words 'he,' 'all the children of Israel with him' and 'all the congregation'?"
         },
         learning: {
-          ahaMoment: "The rule says 'only for a king,' and Rabbi Abbahu reads the verse as naming three parties: a king, the priest anointed for war and the Sanhedrin.",
+          ahaMoment: "The rule is quoted here only by its opening words, 'one inquires only for a king.' The verse that Rabbi Abbahu brings as its source names three parties: a king, the priest anointed for war and the Sanhedrin.",
           memoryAnchor: "'He' is the king, 'all Israel with him' is the one anointed for war, 'all the congregation' is the Sanhedrin.",
           learnerQuestion: "For whom may one inquire of the Urim VeTummim, and what in the verse shows it?",
-          coreTension: "The quoted rule says that one inquires only for a king, and the Gemara asks for its source. The verse Rabbi Abbahu brings names three parties: 'he,' 'all the children of Israel with him' and 'all the congregation.'",
+          coreTension: "The Gemara quotes the opening words of a rule, 'one inquires only for a king,' and asks for its source. What has to be found is a verse that shows for whom one inquires, and who is meant by each of its phrases.",
           coreMove: "Rabbi Abbahu assigns each phrase of the verse to someone: 'he' to a king, 'all the children of Israel with him' to the priest anointed for war, and 'all the congregation' to the Sanhedrin. Rashi explains the first two: the verse speaks of Joshua, and the whole people go out to war after the one anointed for war.",
           takeaway: {
             type: "conceptual",
             text: "Rabbi Abbahu derives the rule about for whom one inquires from the verse about Elazar and the Urim, reading its phrases as a king, the priest anointed for war and the Sanhedrin."
           },
-          learningBlocker: "The quoted words name only a king, so it is easy to miss that Rabbi Abbahu's reading of the verse also names the priest anointed for war and the Sanhedrin.",
+          learningBlocker: "The quoted words are only the opening of the rule and name only a king, so it is easy to miss that Rabbi Abbahu's reading of the verse also names the priest anointed for war and the Sanhedrin.",
           resolution: "Rabbi Abbahu answers the Gemara's question with the verse about Elazar and the Urim, and the chapter ends."
         },
         lines: [
@@ -210711,7 +210712,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l19",
             type: "question",
             label: "For a king only: from where?",
-            text: "'And one inquires only for a king.' From where are these words derived?",
+            text: "'And one inquires only for a king.' These are the opening words of a rule about inquiring through the Urim VeTummim. From where are these words derived?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210747,7 +210748,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l21",
             type: "explanation",
             label: "King, anointed for war, Sanhedrin",
-            text: "'He' is a king; 'and all the children of Israel with him' is the priest anointed for war; 'and all the congregation' is the Sanhedrin. Rashi: 'he' is a king because the verse speaks of Joshua; 'all the children of Israel with him' is the one whom all the children of Israel are with, to go out to war after him.",
+            text: "Rabbi Abbahu reads the phrases that follow in the verse: 'he' is a king; 'and all the children of Israel with him' is the priest anointed for war; 'and all the congregation' is the Sanhedrin. Rashi: 'he' is a king because the verse speaks of Joshua; 'all the children of Israel with him' is the one whom all the children of Israel are with, to go out to war after him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210830,7 +210831,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "Line 19 quotes the opening words of the rule, 'one inquires only for a king.' Rabbi Abbahu (lines 19 to 22) reads its source verse as naming a king, the priest anointed for war and the Sanhedrin.",
+        finalRuling: "One inquires through the Urim VeTummim for a king: so opens the rule quoted on line 19. The verse that Rabbi Abbahu brings as its source (lines 20 to 22) names the priest anointed for war and the Sanhedrin as well as the king.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -210961,7 +210962,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l28",
             type: "question",
             label: "Only 'forbidden'? It is punished with karet",
-            text: "'Forbidden'? It is punished with karet!",
+            text: "'Forbidden'? It is punished with karet! The Gemara asks why the Mishnah uses only the word 'forbidden' for eating on Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210997,7 +210998,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l30",
             type: "objection",
             label: "What of the view that a half-measure is permitted?",
-            text: "That suits the one who says a half-measure is forbidden by the Torah. But for the one who says a half-measure is permitted by the Torah, what is there to say?",
+            text: "That suits the one who says a half-measure is forbidden by the Torah. But for the one who says a half-measure is permitted by the Torah, what is there to say about the Mishnah's word 'forbidden'?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -211056,7 +211057,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l34",
             type: "objection",
             label: "If so, no oath-offering should be due for it",
-            text: "If so, one should not be liable to an oath-offering for it. Rashi: one who swore not to eat a half-measure of a forbidden thing and ate it should be exempt, since one who swears to fulfill a commandment and does not fulfill it is exempt. Yet we learned: one who said 'an oath that I will not eat' and ate carcasses, tereifot, repugnant creatures or creeping things is liable, and Rabbi Shimon exempts him.",
+            text: "If a half-measure is forbidden by the Rabbis, one should not be liable to an oath-offering for it. Rashi: one who swore not to eat a half-measure of a forbidden thing and ate it should be exempt, since one who swears to fulfill a commandment and does not fulfill it is exempt. Yet we learned: one who said 'an oath that I will not eat' and ate carcasses, tereifot, repugnant creatures or creeping things is liable, and Rabbi Shimon exempts him (Rashi: from the oath-offering). This is raised against Reish Lakish because, as the last step shows, he explains the liability in this Mishnah by a half-measure.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -211079,7 +211080,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l36",
             type: "question",
             label: "Why liable? He is already under oath from Sinai",
-            text: "And we asked about it: why is he liable? He is already under oath from Mount Sinai. Rashi: so he is one who swore to fulfill the commandment.",
+            text: "And we asked about it: why is he liable? He is already under oath from Mount Sinai not to eat these foods. Rashi: so he is one who swore to fulfill the commandment, and such a person is exempt if he does not fulfill it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -211110,7 +211111,7 @@ const DAF_CONTENT = {
             id: "yoma-073b-l38",
             type: "answer",
             label: "Reish Lakish: a half-measure (cut off)",
-            text: "And Reish Lakish said: you find it only when he specifies a half-measure, and according to the Rabbis, or when he does not specify ... Rashi: he ate a half-measure, for which he is not under oath from Sinai, and it became forbidden to him by his oath. According to the Rabbis, one who swears 'I will not eat' without specifying forbids himself only a full measure. The amud ends in the middle of the sentence, which continues on the next amud.",
+            text: "And Reish Lakish said: you find this liability only when he specifies a half-measure, and according to the Rabbis, or when he does not specify ... Rashi: he ate a half-measure, for which he is not under oath from Sinai, and it became forbidden to him by his oath. According to the Rabbis, one who swears 'I will not eat' without specifying forbids himself only a full measure, so in their view he has to specify: 'I will not eat even a half-measure.' The amud ends in the middle of the sentence, which continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245705,7 +245706,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The mad dog: a thrown object, and remedies for rubbing and for a bite",
-          whats: "The amud opens mid sentence: killing it with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near to kill it by hand, but throws an arrow or a knife at it. A baraita in accordance with Shmuel: when it is killed, it is killed only with a thrown object; the Gemara adds: rubbing with it endangers, and one it bites dies. For rubbing, he takes off his clothes and runs; Rav Huna son of Rav Yehoshua did so in the market. For a bite, Abaye gives a procedure with a text on the skin of a male hyena, clothes buried for twelve months and then burned, and drinking only through a copper tube, lest he see the reflection of the demon.",
+          whats: "The amud opens mid sentence: killing the mad dog with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near to kill it by hand, but throws an arrow or a knife at it. A baraita in accordance with Shmuel: when it is killed, it is killed only with a thrown object; the Gemara adds: rubbing with it endangers, and one it bites dies. For rubbing, he takes off his clothes and runs; Rav Huna son of Rav Yehoshua did so in the market. For a bite, Abaye gives a procedure with a text on the skin of a male hyena, clothes buried for twelve months and then burned, and drinking only through a copper tube, lest he see the reflection of the demon.",
           hint: "What does the Gemara say happens to someone the mad dog rubs with, what happens to someone it bites, and what is the remedy for each?"
         },
         learning: {
@@ -245737,7 +245738,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l01",
             type: "claim",
             label: "Killing it with a thrown object",
-            text: "The amud opens mid sentence: to kill it with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near it to kill it by hand, but throws an arrow or a knife at it and kills it.",
+            text: "The amud opens mid sentence: to kill it, the mad dog, with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near it to kill it by hand, but throws an arrow or a knife at it and kills it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245750,7 +245751,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l01b",
             type: "proof",
             label: "A baraita in accordance with Shmuel",
-            text: "It was taught in accordance with Shmuel: when it is killed, it is killed only with a thrown object. The Gemara adds: rubbing with it puts a person in danger; one it bites dies.",
+            text: "It was taught in accordance with Shmuel (the background to this topic tells what he says about the mad dog): when it is killed, it is killed only with a thrown object. The Gemara adds: rubbing with it puts a person in danger; one it bites dies.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245786,7 +245787,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l05",
             type: "answer",
             label: "Clothes off, and run",
-            text: "He should take off his clothes and run. One of them rubbed with Rav Huna son of Rav Yehoshua in the market; he took off his clothes and ran, and said: I have fulfilled in myself 'Wisdom preserves the life of the one who has it'.",
+            text: "He should take off his clothes and run. One of these dogs rubbed with Rav Huna son of Rav Yehoshua in the market; he took off his clothes and ran, and said: I have fulfilled in myself 'Wisdom preserves the life of the one who has it'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245822,7 +245823,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l09",
             type: "answer",
             label: "Abaye: the text on hyena skin",
-            text: "Abaye: he should bring the skin of a male hyena and write on it: 'I, so-and-so son of [the woman] so-and-so, write about you on the skin of a male hyena: kanti kanti kelirus'. Some say: 'kandi kandi keloros, Yah Yah Lord of Hosts, amen amen Selah'.",
+            text: "Abaye: he should bring the skin of a male hyena and write on it: 'I, so-and-so son of [the woman] so-and-so, write about you on the skin of a male hyena: kanti kanti kelirus'. Some say the words are 'kandi kandi keloros'. After this come the words 'Yah Yah Lord of Hosts, amen amen Selah'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245927,7 +245928,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What did Rav Huna son of Rav Yehoshua do when one of them rubbed with him in the market, and what did he say?",
+            question: "What did Rav Huna son of Rav Yehoshua do when one of the mad dogs rubbed with him in the market, and what did he say?",
             answer: "He took off his clothes and ran, and he said that he had fulfilled in himself 'Wisdom preserves the life of the one who has it'.",
             sourceRefs: [
               {
@@ -246110,7 +246111,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l22c",
             type: "answer",
             label: "He revealed it to her at the outset",
-            text: "He revealed it to her at the outset. Rashi: from that very moment he told her, 'I did not swear to you, for this is what I said'.",
+            text: "He revealed to her at the outset how he had worded the oath. Rashi: from that very moment he told her, 'I did not swear to you, for this is what I said'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246270,7 +246271,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Tzefidna on Shabbat: do the Sages agree with Rabbi Matya about medicine in the mouth?",
-          whats: "The Gemara gives the cause of tzefidna (very hot wheat bread and leftover fried fish) and its sign (blood from the row of teeth). Rabbi Yochanan used the remedy on Shabbat and was cured; Rav Nachman bar Yitzchak explains that tzefidna begins in the mouth and ends in the intestines. Rav Chiyya bar Abba asks whether he follows Rabbi Matya ben Harash, and he answers: I say it in this one and not in another (Rashi: here the Sages agree with Rabbi Matya). The Gemara tries to support him from the Sages' words 'in these there is nothing of a remedy': do they exclude the medicine? Perhaps they exclude bloodletting for serunkhi. A baraita brought to back that up can be read either way.",
+          whats: "The Gemara gives the cause of tzefidna (very hot wheat bread and leftover fried fish) and its sign (blood from the row of teeth). Rabbi Yochanan used the remedy on Shabbat and was cured; Rav Nachman bar Yitzchak explains that tzefidna begins in the mouth and ends in the intestines. Rav Chiyya bar Abba asks whether he follows Rabbi Matya ben Harash, and he answers: I say it in this one and not in another (Rashi: here the Sages agree with Rabbi Matya). The Gemara tries to support him from the Sages' words 'in these there is nothing of a remedy' (Rashi: not a complete enough remedy to override a Torah prohibition): do they exclude the medicine? Perhaps they exclude bloodletting for serunkhi. A baraita brought to back that up can be read either way.",
           hint: "When the Sages say 'in these there is nothing of a remedy', which of Rabbi Matya's remedies are they leaving out?"
         },
         learning: {
@@ -246326,7 +246327,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l28",
             type: "claim",
             label: "Rabbi Yochanan did so on Shabbat",
-            text: "When Rabbi Yochanan had tzefidna, he did so on Shabbat and was cured.",
+            text: "When Rabbi Yochanan had tzefidna, he used the remedy on Shabbat and was cured.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246344,7 +246345,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l29",
             type: "question",
             label: "How did Rabbi Yochanan do so?",
-            text: "The Gemara asks: and how did Rabbi Yochanan do so? Rashi says of these words that they are not read here, but in tractate Avodah Zarah.",
+            text: "The Gemara asks: and how did Rabbi Yochanan do so, that is, use the remedy on Shabbat? Rashi says of these words that they are not read here, but in tractate Avodah Zarah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246357,7 +246358,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l29b",
             type: "answer",
             label: "Rav Nachman bar Yitzchak: tzefidna is different",
-            text: "Tzefidna is different, since it begins in the mouth and ends in the intestines.",
+            text: "Tzefidna is different, since it begins in the mouth and ends in the intestines. So it is not only a sickness of the mouth but a dangerous one, and that is why the remedy was allowed on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246411,7 +246412,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l32b",
             type: "proof",
             label: "Attempted support: what does 'in these' exclude?",
-            text: "Shall we say this supports him? Rabbi Matya ben Harash: one seized by yerakon is fed donkey meat, one bitten by a mad dog is fed the lobe of its liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat. The Sages: in these there is nothing of a remedy. What does 'in these' exclude? Is it not the medicine?",
+            text: "Shall we say this supports Rabbi Yochanan? Rabbi Matya ben Harash: one seized by yerakon is fed donkey meat, one bitten by a mad dog is fed the lobe of that dog's liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat. The Sages: in these there is nothing of a remedy. What does 'in these' exclude? Is it not the medicine? Rashi: on this reading the Sages say that the first two, the donkey meat and the dog's liver, are not a complete enough remedy to override a Torah prohibition for them. They leave out the medicine, because it does count as a remedy. So about the medicine they would agree with Rabbi Matya.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246439,7 +246440,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l35",
             type: "answer",
             label: "No: it excludes bloodletting for serunkhi",
-            text: "The Gemara turns the support aside: no, it excludes letting blood for serunkhi. Rashi: on this reading they in fact disagree about all of those listed, and it is about bloodletting that they agree with him.",
+            text: "The Gemara turns the support aside: no, it excludes letting blood for serunkhi. Rashi: on this reading they in fact disagree about all of those listed, and it is about bloodletting that they agree with Rabbi Matya.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246457,7 +246458,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l36",
             type: "proof",
             label: "A baraita brought to back this up",
-            text: "This too stands to reason, for it was taught: Rabbi Yishmael son of Rabbi Yosei said three things that he heard in the name of Rabbi Matya ben Harash: blood is let for serunkhi on Shabbat, one bitten by a mad dog is fed the lobe of its liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat.",
+            text: "It stands to reason that 'in these' excludes bloodletting, for it was taught: Rabbi Yishmael son of Rabbi Yosei said three things that he heard in the name of Rabbi Matya ben Harash: blood is let for serunkhi on Shabbat, one bitten by a mad dog is fed the lobe of its liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246480,7 +246481,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l39",
             type: "question",
             label: "Is 'in these' the last two?",
-            text: "The Sages say: in these there is nothing of a remedy. What does 'in these' exclude? Is it not said of the last two, to exclude the first, bloodletting?",
+            text: "The Sages say: in these there is nothing of a remedy. What does 'in these' exclude? Is it not said of the last two, to exclude the first, bloodletting? Then the Sages would agree about bloodletting and not about the medicine.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246542,7 +246543,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "How does Rav Nachman bar Yitzchak explain what Rabbi Yochanan did on Shabbat?",
-            answer: "Tzefidna is different, since it begins in the mouth and ends in the intestines.",
+            answer: "Tzefidna is different, since it begins in the mouth and ends in the intestines. It is therefore a dangerous sickness, and the remedy was allowed on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",

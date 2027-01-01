@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "84a",
- "candidateFingerprint": "eb79cbd9f51c7cea2bb8d2fb6829947c0055dccc4720b6cca4f0b1d05ab0c7ec",
+ "candidateFingerprint": "cd1717fead96158afd44c908ccba92669951cc53878546f4e5b5c8250f24c94c",
  "layerFingerprints": {
-  "writeup": "0308e521e47f5b71f5e4cd481e9fd2c09af7b9f23d8111ab73aa7af555dba014",
+  "writeup": "23b3dfa12a59b012942d029e691afb9a6ea943fe662a32841b740955024a37ac",
   "rashiEn": "5d0feb8aa544dbb96b900e1cac26de2b57451e224eb67f0bfc2c9d0bfbff66a5",
   "rashiLink": "b74df98b879cb997a3220d59b5856fb9be87513cc3576abc5833b4629e0090c0",
   "segmentEn": "a3de712ce56cc40a18f6c23074d03ceccbb8bd643bd38311905afd8aed65c693",
@@ -201,26 +201,99 @@
     "handback": "46a737db24d8538d80185211a6b1a738c6cda2518a7da384786710c84638e8bd"
    },
    "ledgerEntries": 195,
-   "ledgerClaims": 438,
+   "ledgerClaims": 438
+  },
+  {
+   "reviewId": "mc1-84a-c5",
+   "contextId": "a97354559799b0531",
+   "role": "confirmation",
+   "candidateFingerprint": "cd1717fead96158afd44c908ccba92669951cc53878546f4e5b5c8250f24c94c",
+   "reviewerModel": "opus",
+   "agentId": "a97354559799b0531",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "2b29048387c17c7fe0e270454e084ba5fe4a30b55a6e4b408396bc5af671fc63",
+    "handback": "14f2a7a47e21e6c8b8407f58222b7ebc2ed665cd5f840d40add2fa2746958c1d",
+    "key": "301137469a5e2642bb04a43574e81aa2ac0e7c059e111ed9939f30a2550c6e16"
+   }
+  },
+  {
+   "reviewId": "mc1-84a-c6",
+   "contextId": "a29e42dc5bfc63912",
+   "role": "confirmation",
+   "candidateFingerprint": "cd1717fead96158afd44c908ccba92669951cc53878546f4e5b5c8250f24c94c",
+   "reviewerModel": "sonnet",
+   "agentId": "a29e42dc5bfc63912",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "fe24f689a0c7c67adbf970cd8a1bcf5550f764245cc92f9e3725b14593c59e1e",
+    "handback": "8801f52f71d33ae9b5e244ef4e868d8250486edd92cee423e5e6e6b96a076ad1",
+    "key": "edc0470390195fe7362a24056f90280e2797fa351f823aa3a7b03dc5849c0bbe"
+   }
+  },
+  {
+   "reviewId": "mc1-84a-l3",
+   "contextId": "a7efe4845d972f490",
+   "role": "ledger",
+   "candidateFingerprint": "cd1717fead96158afd44c908ccba92669951cc53878546f4e5b5c8250f24c94c",
+   "reviewerModel": "sonnet",
+   "agentId": "a7efe4845d972f490",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "5317e1c25137ca563b210209b8ddf179882779aa06de4e36bd7ac9455506cbe0",
+    "handback": "a6366761415d31dda0a558ad2e42955128c3f8b44d3117d0ca9286bf6ce5c165"
+   },
+   "ledgerEntries": 195,
+   "ledgerClaims": 251,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "21cc4de35a2a9f06781f0b62f7bffaa2768721f9607ebbfbc8611a92e1943f47",
- "independentRulingsSha256": "e3875702e012e2df583c3f4528cdac0fcfdcf9ec3cd655934c3520246113b549",
+ "adjudicationSha256": "36a94011cac5fd52a5d9570818c41a30a10cf470880c8d16852b97010fdf4570",
+ "independentRulingsSha256": "7c5a9e43b28cf680f0220d9e7e59a17e0c6a6aed14ce2c860a89df7a41366d01",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-84a-d2 F30",
   "mc1-84a-c3 F14",
-  "mc1-84a-c4 F15"
+  "mc1-84a-c4 F15",
+  "mc1-84a-c5 F16"
  ],
  "ownerLayerFlags": [
   "mc1-84a-d2 F30: segments[yoma-084a-l39].en: The gloss sends 'the first two' to the first baraita, while the second baraita's first two items are under discussion. Outside-source research ruled this line minor; left as is.",
   "mc1-84a-c3 F14: segments[yoma-084a-l39].en: The answer reads 'in these' within the same three item baraita of Rabbi Yishmael son of Rabbi Yosei: its first two items (bloodletting and the dog's liver), excluding its last. The added word 'baraita' sends the reader to the earlier baraita, whose first two items are donkey meat and the dog's liver. The write-up has it right. Outside-source research ruled this line minor; left as is.",
-  "mc1-84a-c4 F15: segments[yoma-084a-l39].en: The Sages' words being read here are those of the second baraita (bloodletting, liver, medicine), so the gloss 'of the first baraita' appears to point to the wrong list. Outside-source research ruled this line minor; left as is."
+  "mc1-84a-c4 F15: segments[yoma-084a-l39].en: The Sages' words being read here are those of the second baraita (bloodletting, liver, medicine), so the gloss 'of the first baraita' appears to point to the wrong list. Outside-source research ruled this line minor; left as is.",
+  "mc1-84a-c5 F16 (S2), segments[yoma-084a-l39].en: Hebrew: אתרתי דרישא קמייתא ולמעוטי דסיפא. Sefaria's English sends the reader to the first baraita; the words speak of the first two items of the list just quoted. Our own text has it right. Owner's layer; the line gets the doubt label."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -232,6 +305,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 81a to 88a (222 lines, 36 placements; docs/reports/rashi-step6-batch-measured-81a-88a-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 81a to 88a was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-81a-88a-2026-12-22.md).",
-  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings."
+  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why the remedy was allowed on Shabbat, what in these leaves out on each reading, and who is meant in each step."
  ]
 }

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "17b",
- "candidateFingerprint": "cced465c7270788bc09b4b23509b185e50547a9a32758ba4954702b03529b845",
+ "candidateFingerprint": "c4b8840a2acedfd64ec892e3d7a61e2adc17417739b7a7e674cace9e423f47a2",
  "layerFingerprints": {
-  "writeup": "61f5d11947ef6bb7c4fd87fad734fe94723827454e6ae07ee69d658223885099",
+  "writeup": "34808b5f92d16bd9adec9b81bff6ca549cd8562777ed38ff3c438d39f70c0d22",
   "rashiEn": "5ce21f75cf834296819dafd5cb4fa44adcb57b2472266ff87df18fe0f46bf5df",
   "rashiLink": "62444ae209d3f535aecabe5810e98216bfb32a84607b564dfb794c1fb4632a04",
   "segmentEn": "91089e0c9fc59e48f62f8bd14bd93b6e05192b95093afbc0b68602c35d8505a0",
@@ -122,21 +122,96 @@
     "handback": "7cd8155af8e390f5ea21f5ae377ec2502d3703edc66f15750be491e9cbaea7b1"
    },
    "ledgerEntries": 99,
-   "ledgerClaims": 231,
+   "ledgerClaims": 231
+  },
+  {
+   "reviewId": "mc1-17b-c3",
+   "contextId": "a97354559799b0531",
+   "role": "confirmation",
+   "candidateFingerprint": "c4b8840a2acedfd64ec892e3d7a61e2adc17417739b7a7e674cace9e423f47a2",
+   "reviewerModel": "opus",
+   "agentId": "a97354559799b0531",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "c1048da92f828933891f9db17eb3b1299ea8585a43eb65845a0de946f12a525b",
+    "handback": "14f2a7a47e21e6c8b8407f58222b7ebc2ed665cd5f840d40add2fa2746958c1d",
+    "key": "c7f44704f22b76faaa2e77b88366ee97b223c5f5c5fe2d46dcdff9c1a19c2a0b"
+   }
+  },
+  {
+   "reviewId": "mc1-17b-c4",
+   "contextId": "a29e42dc5bfc63912",
+   "role": "confirmation",
+   "candidateFingerprint": "c4b8840a2acedfd64ec892e3d7a61e2adc17417739b7a7e674cace9e423f47a2",
+   "reviewerModel": "sonnet",
+   "agentId": "a29e42dc5bfc63912",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "da1bd40c11dbd1968a7dfc32b8f4d6d142b8448cd1870d1aa5bd15a1577c387b",
+    "handback": "8801f52f71d33ae9b5e244ef4e868d8250486edd92cee423e5e6e6b96a076ad1",
+    "key": "79005b70ebba262ed04a052ea735a7f02a41a508a44a38215a974c7f98210a56"
+   }
+  },
+  {
+   "reviewId": "mc1-17b-l2",
+   "contextId": "a7efe4845d972f490",
+   "role": "ledger",
+   "candidateFingerprint": "c4b8840a2acedfd64ec892e3d7a61e2adc17417739b7a7e674cace9e423f47a2",
+   "reviewerModel": "sonnet",
+   "agentId": "a7efe4845d972f490",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6e9c573c8e6d0170895cb91374c7552074e7d279e2d7f8b4c7df9a1c436da5c6",
+    "handback": "a6366761415d31dda0a558ad2e42955128c3f8b44d3117d0ca9286bf6ce5c165"
+   },
+   "ledgerEntries": 99,
+   "ledgerClaims": 146,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "5369da43eb960f2aea0ebcda6caf37fa73fdf8aa4e8cd9adb61593d626be3a6c",
- "independentRulingsSha256": "44d8bee036bda16b675b95ff533a1d224e62505bbd8a4d857a04597f7453c5c0",
+ "adjudicationSha256": "7ff59cec747c5acd24dea3ddc43d9b737c1689101cd49882e9a050acab2aeebc",
+ "independentRulingsSha256": "757d65117b212566c8151456a1164d4d7f0a54e62d7f0da4dd4d0434688db973",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 0
  },
+ "ownerFlaggedFindings": [
+  "mc1-17b-c3 F13"
+ ],
  "ownerLayerFlags": [
   "segments[yoma-017b-l01].en: plain-text gloss \"the Chamber of the Seals interposes between the Chamber of the Lambs and the chamber where the shewbread is prepared\" is not in the Hebrew, and Rashi 12 to 16 explains the failure differently (counting left would put the shewbread in the southwest).",
   "segments[yoma-017b-l06].en: \"no priest actually proceeded that way\" is an added gloss beyond חושבנא בעלמא.",
-  "segments[yoma-017b-l12].en: \"Since, as explained below, only ten of the loaves were actually distributed\" anticipates the next amud (owner layer; true per Rashi 23 to 24 but not stated on this page's Gemara)."
+  "segments[yoma-017b-l12].en: \"Since, as explained below, only ten of the loaves were actually distributed\" anticipates the next amud (owner layer; true per Rashi 23 to 24 but not stated on this page's Gemara).",
+  "mc1-17b-c3 F13 (S2), segments[yoma-017b-l01].en: Hebrew: סוף סוף מאי תירוצא דלחם הפנים. Sefaria's English adds that another chamber stands between; Rashi says that the count would put the shewbread chamber in the southwest. Our own text follows Rashi. Owner's layer; the line gets the doubt label."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -147,6 +222,7 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English.",
-  "The Rashi grammar sweep logged one S3: Rashi 11 and 12 split one south/east phrase across two printed lines, and the helper English follows the print. Not repaired (S3)."
+  "The Rashi grammar sweep logged one S3: Rashi 11 and 12 split one south/east phrase across two printed lines, and the helper English follows the print. Not repaired (S3).",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added how the count of the chambers gives the answer, why five is half, and the Rabbis' own view. Our own short form KG is now High Priest."
  ]
 }

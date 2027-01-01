@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-73b-c6",
+ "daf": "73b",
+ "pageReading": "Lines 1-7: David asked Keilah out of order, was answered in order, re-asked; two questions answered when needed; Urim decree not reversed. 8-13: names Urim and Tummim; Gibeah question and answer. 13-16: R. Yochanan protrude, Reish Lakish join; tzadi (Rav Shmuel bar Yitzchak), tet (Rav Acha bar Yaakov). 16-19: objection that the priest needs the Holy Spirit (Zadok, Evyatar); he assisted. 19-23: inquiry only for a king; R. Abbahu verse; chapter ends. 24-28: Mishnah of Yom Kippur prohibitions and measures. 28-34: why only forbidden; half-measure; R. Yochanan and Reish Lakish; concession rabbinically. 34-39: oath objection; Rav, Shmuel, R. Yochanan: inclusive oath; Reish Lakish: half-measure, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "problem": "The one who says the letters join is Reish Lakish, not Rav Acha bar Yaakov.",
+   "fix": "Reish Lakish: they join.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ריש לקיש אומר מצטרפות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "problem": "The one who says 'Shivtei Yeshurun' was written there is Rav Acha bar Yaakov, not Reish Lakish.",
+   "fix": "Rav Acha bar Yaakov: 'Shivtei Yeshurun' was written there.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אמר רב אחא בר יעקב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "The Gemara explains the Mishnah's 'forbidden' as referring to a half-measure",
+   "problem": "This Urim VeTummim topic (lines 1 to 19) states the half-measure discussion of lines 28 to 38.",
+   "fix": "Delete the sentences about the half-measure and the oath-offering from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "לא נצרכה אלא לחצי שיעור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three explanations of why he is liable",
+   "problem": "Only two explanations are given: that of Rav, Shmuel and Rabbi Yochanan, and that of Reish Lakish.",
+   "fix": "two explanations of why he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "וריש לקיש אמר אי אתה מוצא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Mishnah's three measures",
+   "problem": "The Mishnah gives two measures for liability: a large date with its pit for eating and a cheekful for drinking.",
+   "fix": "the Mishnah's two measures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והשותה מלא לוגמיו חייב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "such a person is obligated if he does not fulfill it",
+   "problem": "Rashi says one who swears to fulfill a commandment and does not fulfill it is exempt.",
+   "fix": "such a person is exempt if he does not fulfill it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "נשבע לקיים את המצוה ולא קיים פטור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "problem": "The page records the dispute and states no ruling between Rabbi Yochanan and Reish Lakish.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ריש לקיש אמר מותר מן התורה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the children of Israel are with, to go out to war after him.",
+   "problem": "The English belongs to another line (entry 29); this line says the Divine Presence rests on him and the letters protrude.",
+   "fix": "for the Divine Presence to rest upon him, the letters would protrude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לשרות שכינה עליו האותיות בולטות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for the Divine Presence to rest upon him, the letters would protrude",
+   "problem": "The English belongs to entry 24; this line is about the children of Israel going out to war after him.",
+   "fix": "the children of Israel are with, to go out to war after him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "בני ישראל אתו לצאת למלחמה אחריו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "since he does accept an inclusive prohibition",
+   "problem": "The Hebrew says Rabbi Shimon does not accept an inclusive prohibition.",
+   "fix": "since he does not accept an inclusive prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "דלית ליה איסור כולל"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "it becomes permitted to him.",
+   "problem": "The Hebrew says it becomes forbidden to him.",
+   "fix": "it becomes forbidden to him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "נאסר עליו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-073b-l19a].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "The Divine Spirit <b>assisted the</b>",
+   "problem": "Rashi (entry 22) says it is the priest who assisted together with the Urim VeTummim, not the Divine Spirit that assisted them.",
+   "fix": "The priest, through the Divine Spirit, assisted along with them.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-073b-l19a",
+    "quote": "סַיּוֹעֵי הֲוָה מְסַיַּיע"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Outside sources and scans; only the packet was used."
+ ]
+}

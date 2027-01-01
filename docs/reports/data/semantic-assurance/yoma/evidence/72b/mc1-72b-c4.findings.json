@@ -1,0 +1,396 @@
+{
+ "reviewId": "mc1-72b-c4",
+ "daf": "72b",
+ "pageReading": "Lines 1-2 end R. Chama b. Chanina (from 72a): without the garments no remnant. 2-5 R. Shmuel b. Nachmani, school of R. Shimon: garments cut off the loom, a bit left; Reish Lakish: needlework. 6-11 objection (weaver's work), Abaye: sleeve. 11-16 Rachava/Rav Yehuda: three arks, 10 vs 11 and a bit; zeir. 16-21 R. Yochanan: three crowns. 21-46 R. Yochanan zar/zeir and scholar's townspeople; Rava inside/outside; Abaye loathsome; R. Yonatan fear of Heaven; R. Yannai gate; Rava two Gehennas; R. Yehoshua b. Levi potion; R. Yonatan and Reish Lakish refining; purity; testimony. 46-47 embroiderer/designer, one and two faces. 47-50 Urim; Rav Dimi: anointed for war wears them; R. Adda objects about his son; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "school of Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דבי ר\"ש תנא"
+   },
+   "problem": "The teaching about garments cut from the loom is of the school of R. Shimon, not of Reish Lakish.",
+   "fix": "the school of R. Shimon"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ריש לקיש אמר אלו מעשה מחט"
+   },
+   "problem": "'This is needlework' is said by Reish Lakish, not R. Shimon; he is also the one objected to.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Gehennas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "לא תירתון תרתי גיהנם"
+   },
+   "problem": "Rava says two Gehennas, not three.",
+   "fix": "two Gehennas"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[14].label",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].quizSeeds[3].answer",
+    "sugyot[2].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three faces",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "לפיכך שני פרצופות"
+   },
+   "problem": "Designer's (weaver's) work has two faces, not three.",
+   "fix": "two faces"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "שתי קירותיה"
+   },
+   "problem": "Rashi speaks of two sides of the cloth, not three.",
+   "fix": "two sides"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Verses seem to pull three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "כתיב זר וקרינן"
+   },
+   "problem": "Each of these contrasts has two sides (written/read, gladdening/refining), not three.",
+   "fix": "pull two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "assigning its three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "זכה משמחתו לא זכה צורפתו"
+   },
+   "problem": "There are two sides, one for who merits and one for who does not.",
+   "fix": "assigning its two sides"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each describe three outcomes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "זכה נעשית לו סם חיים"
+   },
+   "problem": "Each describes two outcomes.",
+   "fix": "each describe two outcomes"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One word read three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "זכה נעשית לו זיר"
+   },
+   "problem": "The word is read two ways, zar and zeir.",
+   "fix": "One word read two ways"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "כתיב פקודי ה' ישרים"
+   },
+   "problem": "R. Yonatan contrasts two verses.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The fear of the Lord is impure, it stands forever",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "יראת ה' טהורה עומדת לעד"
+   },
+   "problem": "The verse says the fear of the Lord is pure.",
+   "fix": "The fear of the Lord is pure, it stands forever"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic lines",
+   "quote": "Rav Dimi says that the priest anointed for war serves in the garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "כי אתא רב דימי"
+   },
+   "problem": "Rav Dimi's statement belongs to the last topic; it is appended to the statements about Torah.",
+   "fix": "Delete the sentences about Rav Dimi."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the second as being forgotten by him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "משתכחת ממנו"
+   },
+   "problem": "'Forgotten by him' is Rashi's explanation, not the Gemara.",
+   "fix": "Rashi states the second as being forgotten by him."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava, and some say without a name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "כי אתא רב דימי"
+   },
+   "problem": "The derivation from 'for his sons after him' is Rav Dimi's; Rav Adda bar Ahava only objects afterwards.",
+   "fix": "Rav Dimi"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 / S1 ruling not on page",
+   "quote": "The halacha follows Rav Dimi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "מתיב רב אדא בר אהבה"
+   },
+   "problem": "An objection is raised to Rav Dimi and left unresolved; no ruling appears.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in his place. The opening of the baraita is taught this way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ויש בו עולה"
+   },
+   "problem": "The line reads 'and there is iniquity in him. Darta: courtyard...'; the English belongs to line 84.",
+   "fix": "and there is iniquity in him. 'Darta' - courtyard. 'Yet made a gate for his courtyard' - for Torah is only"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[84].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and there is iniquity in him. 'Darta' - courtyard.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     84
+    ],
+    "quote": "תחתיו רישא דברייתא"
+   },
+   "problem": "The line reads 'in his place. The opening of the baraita is taught thus'; the English belongs to line 54.",
+   "fix": "in his place. The opening of the baraita is taught this way"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[90].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "whose son does stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     90
+    ],
+    "quote": "שאין בנו"
+   },
+   "problem": "Rashi says the son of the priest anointed for war does NOT stand in his place.",
+   "fix": "whose son does not stand"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[100].en"
+   ],
+   "severity": "S3",
+   "rule": "P14 catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "problem": "The catchword is not a comment.",
+   "fix": "Delete the last clause.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 685,
+  "rashiLinesChecked": 100,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "72a material beyond the context lines shown."
+ ]
+}

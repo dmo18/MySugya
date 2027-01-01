@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-47b-c4",
+ "daf": "47b",
+ "pageReading": "Lines 1-5: end of a baraita (pan and deep-pan kometz, wiped with thumb above and little finger below, a difficult service); objection from melikah and chafinah; 'one of the difficult services'. Lines 5-26: R. Yochanan reports R. Yehoshua ben Uza'a's question on the in-between of the kometz, Rav Pappa limits it, resolved as a doubt; R. Chanina burns kometz first; objection from bal taktiru; R. Yehuda b. R. Shimon b. Pazi: burn as wood per R. Eliezer (baraita); Rabbis: Rav Mari, fat priests scoop, also for R. Eliezer at the outset. Lines 26-39: mnemonic; Rav Pappa on in-between of double handful (teiku), unusual scooping of kometz (teiku) and of double handful (teiku). Line 39: 'asked', cut off; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "a vessel for the fistful; and regarding overflow too we learned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "דפליג במס"
+   },
+   "problem": "The English is that of another line (entry 47). This line says R. Eliezer disagrees in tractate Zevachim (77b) about the limbs of.",
+   "fix": "who disagrees in tractate Zevachim (77b) regarding the limbs of"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "who disagrees in tractate Zevachim (77b) regarding the limbs of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "מדה לקומץ"
+   },
+   "problem": "The English is that of another line (entry 24). This line speaks of a vessel for the kometz and of the overflow.",
+   "fix": "a vessel for the fistful; and regarding overflow too we learned"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rabbi Eliezer forbidden offering leftover",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "התיר רבי אליעזר"
+   },
+   "problem": "התיר means permitted, not forbade.",
+   "fix": "Rabbi Eliezer permitted offering leftover"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "R. Eliezer forbidden bringing up remainder as wood only because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "התיר רבי אליעזר"
+   },
+   "problem": "Rashi says R. Eliezer permitted bringing up remainder as wood only because of the mixture; the text says he forbade it.",
+   "fix": "R. Eliezer permitted bringing up remainder as wood only because"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and he did intend it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "והוא לא נתכוון"
+   },
+   "problem": "Rashi says he did not intend it.",
+   "fix": "the in-between by itself, and he did not intend it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three services lead the Gemara to reword",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "והא איכא מליקה והא איכא חפינה"
+   },
+   "problem": "Only two services are raised (melikah and chafinah), as the answer itself says.",
+   "fix": "Which two services lead the Gemara to reword"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan, citing R. Yehoshua ben Uza'a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רבי חנינא"
+   },
+   "problem": "The order of burning is R. Chanina's.",
+   "fix": "R. Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as was taught in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "דתניא רבי אליעזר אומר"
+   },
+   "problem": "דתניא introduces a baraita, not a Mishnah.",
+   "fix": "as was taught in a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The amud ends as a new question opens; its content is on the next amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מהו תיקו בעי"
+   },
+   "problem": "This topic covers lines 5 to 26; the new question on line 39 is outside it and belongs to the last topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Pappa finds it obvious that a full kometz and a full double handful mean the way people scoop.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "פשיטא לי מלא חפניו כדחפני אינשי"
+   },
+   "problem": "These sentences about the double handful and the teiku rest on lines 30 to 39, outside this topic (lines 5 to 26).",
+   "fix": "End the field after 'so the doubt does not come up.'"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rav Pappa's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "זו אצל זו מהו תיקו"
+   },
+   "problem": "The page states no halachic ruling; the questions end in teiku.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-047b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicting the page and Rashi",
+   "quote": "and therefore the incense between his fingers is invalid",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-047b-l26",
+    "quote": "מֵהָתָם — הַיְינוּ"
+   },
+   "problem": "The Gemara only says this question would be the same as that one; the kometz's in-between was left a doubt, not invalid, and Rashi takes 'that' as the question of a vessel for the double handful.",
+   "fix": "this question is the same as that one.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-047b-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "number",
+   "quote": "the act of <b>his handfuls</b> of a meal-offering",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-047b-l32",
+    "quote": "מְלֹא קוּמְצוֹ"
+   },
+   "problem": "The Hebrew is singular, his full handful.",
+   "fix": "his full handful"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-047b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "number",
+   "quote": "between</b> the fingers <b>of his handfuls?",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-047b-l05",
+    "quote": "מְלֹא\nקוּמְצוֹ"
+   },
+   "problem": "The Hebrew is singular, his full handful.",
+   "fix": "of his handful"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Line by line letter check against a printed Vilna page"
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-72b-c3",
+ "daf": "72b",
+ "pageReading": "1-2: (R. Chama bar Chanina from 72a) without the priestly garments no remnant of Israel. 2-5: R. Shmuel bar Nachmani, school of R. Shimon: cut from the loom in finished form with a remnant; Reish Lakish: needlework. 6-11: objection, weaver's work; Abaye: only the sleeve. 11-16: Rachava in the name of Rav Yehuda: three arks, 9, 8, 10 and a bit; baraita 11 and a bit; two views on the thickness; the bit is the crown. 16-21: R. Yochanan: three crowns, altar Aaron, table David, ark still there; Through me kings reign. 21-26: R. Yochanan on zar and zeir and on the two ark verses. 26-30: Rava on inside and outside; Abaye or Rabba bar Ulla: loathsome. 30-37: R. Yonatan, R. Yannai, Rava on Torah without fear of Heaven. 37-43: R. Yehoshua ben Levi, Rava, R. Yonatan, Reish Lakish on two outcomes. 44-45: R. Chanina, R. Chiyya bar Abba. 46-47: R. Elazar, and in the name of R. Nechemya, on embroiderer and designer. 47-51: In these one is consulted; Rav Dimi: the priest anointed for war serves in the garments of the High Priest, by a verse; Rav Adda bar Ahava objects from a baraita about the son; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rachava said that R. Yochanan said: Bezalel made three arks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רחבה אמר רב יהודה שלש ארונות עשה בצלאל"
+   },
+   "problem": "Rachava cites Rav Yehuda, not R. Yochanan, for the three arks and the height of ten and a bit (Rashi 35 and 36 also name Rav Yehuda). The page summary has it right.",
+   "fix": "Rav Yehuda in all these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda said: there are three crowns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "א\"ר יוחנן שלשה זירים הן"
+   },
+   "problem": "The statement on the three crowns, and the verse 'Through me kings shall reign', are R. Yochanan's, not Rav Yehuda's. The page summary and the next topic have it right.",
+   "fix": "R. Yochanan in all these places"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In R. Yochanan's statement Aaron took the altar's crown and David took the table's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "זכה אהרן ונטלו של שלחן זכה דוד ונטלו"
+   },
+   "problem": "The three crowns stand on lines 16 to 21 and belong to the previous topic; this topic runs from line 21 to 47 and starts at the zar and zeir statement.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "On 'The fear of the Lord is impure, it stands forever'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "יראת ה' טהורה עומדת לעד"
+   },
+   "problem": "The verse says pure, not impure.",
+   "fix": "On 'The fear of the Lord is pure, it stands forever'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "He relies on the Mishnah 'And the holy garments of Aaron shall be for his sons after him'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "שנאמר ובגדי הקודש אשר לאהרן יהיו לבניו אחריו"
+   },
+   "problem": "This is a verse, introduced by שנאמר, not a Mishnah.",
+   "fix": "He relies on the verse 'And the holy garments of Aaron ...'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares the sons of the three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "כדי יכול יהא בנו של משוח מלחמה משמש תחתיו כדרך שבנו של כהן גדול משמש תחתיו"
+   },
+   "problem": "Two priests are compared: the priest anointed for war and the High Priest.",
+   "fix": "compares the sons of the two priests"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "באלו נשאלין באורים ותומים: כי אתא רב דימי אמר"
+   },
+   "problem": "The words 'in these one is consulted' are the Mishnah's, quoted by the Gemara, as the step's own text says. Rav Dimi speaks only after them.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Adda bar Ahava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "מתיב רב אדא בר אהבה"
+   },
+   "problem": "Rav Adda only raises an objection, which is cut off in the middle; the topic itself says that no resolution is reached on this amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[79].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "after him, and being anointed for war is a form of greatness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שרד: מאי היא. אותו שיור: אלו"
+   },
+   "problem": "The English of entries 7 and 79 is exchanged: 7 is on serad and the remnant, 79 is on the greatness of the priest anointed for war.",
+   "fix": "7: 'serad' (remnant). 'What is it' - that remnant. 'These are 79: after him, and being anointed for war is a form of greatness."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[72].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for war' - a priest who was anointed for war",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "ונטלו של שלחן זכה דוד ונטלו"
+   },
+   "problem": "The English of entries 43 and 72 is exchanged: 43 is on Aaron and David taking the crowns, 72 on the priest anointed for war.",
+   "fix": "43: and took it; that of the table, David merited and took it' 72: for war' - a priest who was anointed for war,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and he was discussing the crown at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ובזר לא איירי כלל"
+   },
+   "problem": "Rashi says Rav Yehuda was NOT speaking of the crown at all.",
+   "fix": "and he was not discussing the crown at all"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 683,
+  "rashiLinesChecked": 100,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Rashi's quotations from Torat Kohanim were not looked up."
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-73b-c5",
+ "daf": "73b",
+ "pageReading": "1-4 David asked about Keilah out of order, was answered in order, asked again in order. 4-7 if two are needed, two are answered (Ziklag). 7-8 a prophet's decree can be reversed, that of the Urim VeTummim not. 8-10 the names. 10-13 Gibeah: they had not examined win or lose; last time they did. 13-14 R. Yochanan protrude, Reish Lakish join. 14-16 tzadi: Rav Shmuel bar Yitzchak, the Patriarchs; tet: Rav Acha bar Yaakov, Shivtei Yeshurun. 16-19 objection from the teaching on a priest with the Holy Spirit (Zadok, Evyatar); he assisted. 19-22 only for a king: R. Abbahu's verse, king, anointed for war, Sanhedrin. 23 chapter ends. 24-28 Mishnah: prohibitions, R. Eliezer and the Sages on king, bride, new mother; measures. 28-30 'forbidden' is for a half-measure. 30-34 R. Yochanan Torah, Reish Lakish rabbinic. 34-36 then no oath-offering, yet the oath Mishnah. 36-37 Rav, Shmuel, R. Yochanan: inclusive. 37-39 Reish Lakish: half-measure, specified per the Rabbis or unspecified; cut off.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רב שמואל בר יצחק אברהם יצחק ויעקב כתיב שם"
+   },
+   "problem": "The answer about the tzadi ('Abraham, Isaac and Jacob') is Rav Shmuel bar Yitzchak's, not Rav Acha bar Yaakov's. The page summary and the shown English have it right.",
+   "fix": "Rav Shmuel bar Yitzchak: 'Abraham, Isaac and Jacob' was written there.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר רב אחא בר יעקב שבטי ישורון כתיב שם"
+   },
+   "problem": "The answer about the tet ('Shivtei Yeshurun') is Rav Acha bar Yaakov's, not Rav Shmuel bar Yitzchak's.",
+   "fix": "Rav Acha bar Yaakov: 'Shivtei Yeshurun' was written there.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov and Rav Shmuel bar Yitzchak say that more words were written there",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רב שמואל בר יצחק אברהם יצחק ויעקב"
+   },
+   "problem": "Listed against 'the letters tzadi and tet', the order assigns the tzadi to Rav Acha and the tet to Rav Shmuel; the Hebrew is the reverse.",
+   "fix": "Rav Shmuel bar Yitzchak and Rav Acha bar Yaakov say that more words were written there.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבי יוחנן אומר בולטות ריש לקיש אומר מצטרפות"
+   },
+   "problem": "The page never decides between Rabbi Yochanan and Reish Lakish, and the topic's own resolution says it is not decided.",
+   "fix": "Leave empty.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and source",
+   "quote": "Rabbi Abbahu cites the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר רבי אבהו דאמר קרא ולפני אלעזר הכהן יעמד"
+   },
+   "problem": "Rabbi Abbahu cites a verse (דאמר קרא), not a Mishnah.",
+   "fix": "Rabbi Abbahu cites the verse",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the first three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הוא זה מלך דהא ביהושע משתעי"
+   },
+   "problem": "Rashi explains only the first two phrases, 'he' and 'all the children of Israel with him'; he says nothing on the third, the Sanhedrin, and the sentence itself gives only two explanations.",
+   "fix": "Rashi explains the first two",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that one who swears to fulfill a commandment and does not fulfill it is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "נשבע לקיים את המצוה ולא קיים פטור"
+   },
+   "problem": "This rule is brought by Rashi from Shevuot 27a; the Gemara on this page does not state it.",
+   "fix": "Rashi explains: one who swears to fulfill a commandment and does not fulfill it is exempt.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "On this amud the decree of the Urim VeTummim is not reversed, though a prophet's decree can be.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "גזירת אורים ותומים אינה חוזרת"
+   },
+   "problem": "The takeaway of the Yom Kippur topic (lines 24 to 38) ends with the takeaway of the Urim VeTummim topic, which rests on lines 7 to 19 and has nothing to do with this topic.",
+   "fix": "Delete everything after 'is still open.'",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "permits himself only a full measure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דהנשבע שלא אוכל סתם אוסר עצמו בכשיעור"
+   },
+   "problem": "Rashi says the one who swears forbids himself (אוסר עצמו) at the full measure; 'permits' reverses it.",
+   "fix": "forbids himself only a full measure",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "in Seder Olam that he asked through the Urim VeTummim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לנצח אם להנצח באחרונה פירשו"
+   },
+   "problem": "The line says 'to win or to be defeated. On the last occasion - it clarified'. The English belongs to Rashi line 16 (the two are exchanged).",
+   "fix": "to win or to be defeated. 'On the last occasion' - it clarified",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "to win or to be defeated. 'On the last occasion' - it clarified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בסדר עולם ושאל באורים ותומים"
+   },
+   "problem": "The line says 'in Seder Olam: and he asked through the Urim VeTummim'. The English belongs to Rashi line 5.",
+   "fix": "in Seder Olam that he asked through the Urim VeTummim",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "it is at least permitted rabbinically",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לקיש אסור מיהא מדרבנן"
+   },
+   "problem": "The Hebrew says it is at least forbidden (אסור) rabbinically.",
+   "fix": "it is at least forbidden rabbinically",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "one who swears to fulfill a commandment and does fulfill it is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "נשבע לקיים את המצוה ולא קיים פטור"
+   },
+   "problem": "The Hebrew says ולא קיים: he did not fulfill it, and is exempt.",
+   "fix": "one who swears to fulfill a commandment and does not fulfill it is exempt",
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 507,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page; passages cited from other tractates."
+ ]
+}
