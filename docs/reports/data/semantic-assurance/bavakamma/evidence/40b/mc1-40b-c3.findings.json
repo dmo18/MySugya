@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-40b-c3",
+ "daf": "40b",
+ "pageReading": "1-3: the borrower's claims from 40a: with a tam he would have admitted and been exempt, or smuggled it to the marsh. 3-5: the court seized it first. 5-11: owner's complaint against the borrower, and replies: they would have taken it from you; they would be paid from your best property. 11-17: an owner with no property: the borrower is obligated to the injured party by Rabbi Natan. 18-20: last clause of the baraita against the first clause on custody. 20-27: Rabbi Yochanan two teachers; Rabbah custody never changes; Rav Pappa custody changes. 27-31: stadium ox for the altar, Rav fit (forced), Shmuel unfit (transgression). 31-37: baraita with Rabbi Shimon on the animal that had relations and the goring one. 37-40: is it for an offering? no, for putting to death, with support. 40-44: kofer: killed or not killed; Abaye: not killed, but the court put her to death; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "I would have admitted and been liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הוה מודינא ומפטרינא"
+   },
+   "problem": "The Hebrew says he would have been exempt, and the rest of the line gives that reason: one who admits to a fine is exempt.",
+   "fix": "\"I would have admitted and been exempt\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "does he derive this, that it is so obvious to him?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "רובע עשה בו אונס כרצון"
+   },
+   "problem": "The Hebrew is the heading about the animal that had relations, for which being forced is treated like acting willingly. The English belongs to Rashi 38.",
+   "fix": "\"For the animal that had relations with a woman, being forced is treated like acting willingly\" - for the animal with which a person had relations"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "being forced is treated like acting willingly\" - for the animal with which a person had relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "נפקא ליה דפשיטא ליה"
+   },
+   "problem": "The Hebrew only finishes the question \"from where does he derive this, that it is so obvious to him\". The English belongs to Rashi 24.",
+   "fix": "does he derive this, that it is so obvious to him?"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "for the goring animal being forced is treated like acting willingly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "נוגח לא עשה בו אונס כרצון"
+   },
+   "problem": "The negative is dropped: for the goring animal being forced is not treated like acting willingly.",
+   "fix": "it says that for the goring animal being forced is not treated like acting willingly,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic range",
+   "quote": "Rabbah and Rav Pappa hold opposite views about whether custody changes the ox's status, and each of them explains both clauses.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     25
+    ],
+    "quote": "רבה אמר מדרישא רשות אינה משנה"
+   },
+   "problem": "Rabbah and Rav Pappa speak only in the next topic (lines 21-27); nothing in lines 1-17 is about custody changing the status.",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "I would have admitted and been liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תם הוה מודינא ומפטרינא"
+   },
+   "problem": "The claim is that he would have been exempt. As written the step contradicts the Rashi it goes on to quote, and the topic overview.",
+   "fix": "I would have admitted and been exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara quotes the last clause of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הועד בבית שואל והחזירו לבעלים"
+   },
+   "problem": "This is the last clause of the baraita begun on 40a, as step 1 of the topic (\"Baraita\") and the page summary say, not a Mishnah.",
+   "fix": "The Gemara quotes the last clause of the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic range",
+   "quote": "Abaye places the statement in a case where the court, not the animal, put the woman to death. Why this had to be taught is still open at the end of the amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר אביי לעולם דרבעה ולא קטלה"
+   },
+   "problem": "Abaye explains the kofer statement in the next topic (lines 40-44). Here \"the statement\" would be the one about force and will, which Abaye does not discuss.",
+   "fix": "Delete these two sentences from this topic."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav; Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הכי נמי מסתברא דאי אמרת לקרבן"
+   },
+   "problem": "The support \"this is also reasonable\" is the Gemara's own argument for its answer, not a statement of Rav or Shmuel.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אמר רבי שמעון אם נאמר רובע"
+   },
+   "problem": "No halacha is stated here, and Rabbi Shimon is only explaining why two animals had to be mentioned. The resolution field says the dispute of Rav and Shmuel is undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara has three cases, killed or did not kill.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אילימא דרבעה וקטלה"
+   },
+   "problem": "The Gemara has two cases, it killed her or it did not kill her, as the sentence itself lists. Abaye keeps the second one.",
+   "fix": "The Gemara has two cases, killed or did not kill."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 570,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Sources outside the packet"
+ ]
+}
