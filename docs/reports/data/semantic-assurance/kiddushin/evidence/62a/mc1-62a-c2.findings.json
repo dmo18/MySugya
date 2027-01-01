@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-62a-c2",
+ "daf": "62a",
+ "pageReading": "1-4 Rava: sword = coarse salt, barley bread, onions. 4-8 hinnaki fits R. Chanina b. Gamliel; for R. Meir R. Tanchum says it is written hnky. 8-11 for R. Chanina it excludes a mere prohibition. 12-24 the third and seventh day verses and the three mistakes they prevent. 25-38 Mishnah: mistaken betrothal, betrothal after later events, unborn girl. 38-45 terumah detached/attached, Rav Asi asks, in his power. 46-52 objection from conversion, answered, cut off; 53 catchword.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Tanchum ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "בשלמא לרבי חנינא בן גמליאל"
+   },
+   "problem": "The tanna set against Rabbi Meir is Rabbi Chanina ben Gamliel; there is no Rabbi Tanchum ben Gamliel here.",
+   "fix": "Rabbi Chanina ben Gamliel",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר ר' תנחום"
+   },
+   "problem": "The answer that the word is written hnky is Rabbi Tanchum's, not Rabbi Chanina's.",
+   "fix": "Rabbi Tanchum",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah should have said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לרבי מאיר חנקי מיבעי ליה"
+   },
+   "problem": "The Gemara says the verse, not a Mishnah, should have said \"choke\".",
+   "fix": "What does the Gemara say the verse should have said according to Rabbi Meir?",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "he shall be impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "יטהר ואם לא יתחטא"
+   },
+   "problem": "The verse says that he shall be pure (יטהר).",
+   "fix": "he shall be pure",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Here the Gemara explains each repeated phrase about the third and seventh days by the mistake it prevents.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "על הטמא ביום השלישי"
+   },
+   "problem": "This sentence is about lines 12 to 24, not the sword verse (lines 1 to 4).",
+   "fix": "Delete the sentence.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rav Asi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "כל שבידו לאו כמחוסר"
+   },
+   "problem": "The page states no ruling for Rav Asi; he asks and objects.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "who does require doubling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "דלא בעי כפילה"
+   },
+   "problem": "The Hebrew says he does NOT require doubling.",
+   "fix": "who does not require doubling",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "he shall not be impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "אם לא יתחטא לא יטהר"
+   },
+   "problem": "The Hebrew says he shall not be pure.",
+   "fix": "he shall not be pure",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Yom Kippur (Yoma, folio 8b): \"Granted, the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "למעוטי ששי. שלא ריחק הזאתו"
+   },
+   "problem": "This English belongs to line 38.",
+   "fix": "\"To exclude the sixth\" - for he did not distance his sprinkling",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"To exclude the sixth\" - for he did not distance his sprinkling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "יום הכפורים (יומא דף ח:) בשלמא"
+   },
+   "problem": "This English belongs to line 29.",
+   "fix": "Yom Kippur (Yoma, folio 8b): \"Granted, the",
+   "id": "F10"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 772,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": []
+}
