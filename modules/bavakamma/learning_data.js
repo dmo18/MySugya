@@ -267174,7 +267174,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "When the theft too rests on his word",
             speaker: "Rav Ashi (continued from 75a)",
-            text: "But if he stole and slaughtered and sold by the word of one witness or by his own word, so that he obligated himself for the principal, we do not say that his own word is like one witness.",
+            text: "But if he stole and slaughtered and sold by the word of one witness or by his own word, so that he obligated himself for the principal, we do not say that his own word is like one witness. So witnesses who come later do not make him liable for the fourfold or fivefold payment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267291,7 +267291,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Five payments, not four or three",
             speaker: "Gemara",
-            text: "What is the reason? The Merciful One spoke of (four) five payments, and not of four payments and not of three payments.",
+            text: "What is the reason? The Merciful One spoke of five payments, and not of four payments and not of three payments. In the baraita he pays only the principal, so the double payment has fallen away. Without it, the payment for the slaughter would come to four instead of five, or three instead of four.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267391,21 +267391,21 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Sumakhos and the Rabbis: which case do they dispute?",
-          whats: "The Gemara suggests that the matter is a dispute between Tannaim, and quotes a baraita about two witnesses to a theft and two to the slaughter and sale. If the theft witnesses were found to be conspiring, all the testimony is void. If the slaughter witnesses were, the thief pays the double payment and they pay a threefold payment. In the name of Sumakhos it was said that they pay the double payment, and he pays three for an ox and two for a ram. This fits neither clause, so the Gemara says that they dispute another case: the thief told two witnesses \"Yes, I stole, and I slaughtered and sold, but it was not in front of you that I stole\", he had them shown to be conspiring, and the owner then brought witnesses to the theft, slaughter and sale. The Rabbis hold that his admission of the slaughter is an admission and he is exempt. Sumakhos holds that it is not, so the first witnesses pay the double payment and he pays three for an ox and two for a ram.",
+          whats: "The Gemara suggests that the matter is a dispute between Tannaim, and quotes a baraita about two witnesses to a theft and two to the slaughter and sale. If the theft witnesses were found to be conspiring, all the testimony is void. If the slaughter witnesses were, the thief pays the double payment and they pay a threefold payment. In the name of Sumakhos it was said that they pay the double payment, and he pays three for an ox and two for a ram. This fits neither clause, so the Gemara says that they dispute another case: the thief told two witnesses \"Yes, I stole, and I slaughtered and sold, but it was not in front of you that I stole\", he had them shown to be conspiring, and the owner then brought witnesses to the theft, slaughter and sale. The Rabbis hold that his admission of the slaughter is an admission, and he is exempt from the fourfold and fivefold payment. Sumakhos holds that it is not, so he pays three for an ox and two for a ram. The first witnesses pay the double payment for both: Rashi explains that for the Rabbis they pay it to the thief, and he pays it to the owner.",
           hint: "In what case could Sumakhos say that the witnesses pay the double payment while the thief still pays three for an ox?"
         },
         learning: {
           learnerQuestion: "What case is Sumakhos speaking about, and what do he and the Rabbis disagree about in it?",
           coreTension: "Sumakhos's words do not fit either clause of the baraita: in the first the whole testimony is void, and in the second what the Rabbis say is right.",
           coreMove: "The Gemara places the dispute in a different case, in which the thief admits both the theft and the slaughter, and admits the theft because of the witnesses.",
-          resolution: "On this explanation they dispute the admission of slaughter: for the Rabbis it is an admission and the thief is exempt, and for Sumakhos it is not.",
+          resolution: "On this explanation they dispute the admission of slaughter: for the Rabbis it is an admission and the thief is exempt from the fourfold and fivefold payment, and for Sumakhos it is not.",
           takeaway: {
             type: "conceptual",
             text: "In this case both sides treat the theft as admitted because of the witnesses. They differ over whether the admission of the slaughter still counts."
           },
           ahaMoment: "The thief makes both admissions in one sentence, and yet for the Rabbis the two differ: he admitted the theft because of the witnesses, while the admission of the slaughter is an admission.",
           learningBlocker: "There are two sets of witnesses to the theft in the new case. The first set was found to be conspiring and pays. The second set, brought by the owner, says that he stole and slaughtered and sold.",
-          memoryAnchor: "\"Yes, I stole, but it was not in front of you.\""
+          memoryAnchor: "\"Yes, I stole and slaughtered and sold, but it was not in front of you.\""
         },
         lines: [
           { id: "bavakamma-075b-l19", kind: "gemara", he: "לֵימָא כְּתַנָּאֵי – הָיוּ\nשְׁנַיִם מְעִידִין שֶׁגָּנַב, וְהָיוּ שְׁנַיִם מְעִידִים אוֹתוֹ שֶׁטָּבַח וּמָכַר; הוּזַּמּוּ עֵדֵי\nגְנֵיבָה – עֵדוּת שֶׁבָּטְלָה מִקְצָתָהּ בָּטְלָה כּוּלָּהּ.",
@@ -267583,7 +267583,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "The Rabbis: it is an admission",
             speaker: "Gemara, explaining the Rabbis",
-            text: "They dispute the admission of slaughter. The Rabbis hold that even though it is because of witnesses that he admits the theft, the admission of slaughter is an admission, and he is exempt. Rashi explains that he did not admit the slaughter out of fear of the witnesses, who had said only \"you stole\", and that he is exempt from the fourfold and fivefold payment.",
+            text: "They dispute the admission of slaughter. The Rabbis hold that even though it is because of witnesses that he admits the theft, the admission of slaughter is an admission, and he is exempt. Rashi explains that he did not admit the slaughter out of fear of the witnesses, who had said only \"you stole\", and that he is exempt from the fourfold and fivefold payment. Rashi adds that the first witnesses still pay the double payment to the thief, and he pays it to the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267610,7 +267610,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Sumakhos: it is not an admission",
             speaker: "Gemara, explaining Sumakhos",
-            text: "Sumakhos holds that since it is because of witnesses that he admits the theft, his admission of the slaughter is not an admission. The first witnesses, whom he had shown to be conspiring, pay the double payment, and he pays three for an ox and two for a ram.",
+            text: "Sumakhos holds that since it is because of witnesses that he admits the theft, his admission of the slaughter is not an admission. Rashi explains that with this admission he exempted himself from everything. The first witnesses, whom he had shown to be conspiring, pay the double payment, and he pays the rest of the fivefold or fourfold payment: three for an ox and two for a ram.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267661,7 +267661,7 @@ const DAF_CONTENT = {
         visualizableElements: [
           {
             type: "scene",
-            item: "The thief answering two witnesses: \"Yes, I stole, but it was not in front of you\""
+            item: "The thief answering two witnesses: \"Yes, I stole and slaughtered and sold, but it was not in front of you\""
           },
           {
             type: "contrast",
@@ -267683,7 +267683,7 @@ const DAF_CONTENT = {
           },
           {
             question: "In the new case, what do the Rabbis and Sumakhos say about the thief's admission that he slaughtered and sold?",
-            answer: "The Rabbis say that it is an admission and he is exempt. Sumakhos says that it is not an admission.",
+            answer: "The Rabbis say that it is an admission and he is exempt from the fourfold and fivefold payment. Sumakhos says that it is not an admission.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267728,7 +267728,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Testimony that cannot be shown to be conspiring",
-          whats: "Rav Acha son of Rav Ika explains the dispute differently: everyone holds that the admission of slaughter is not an admission, and they dispute testimony that you cannot show to be conspiring. In his case the thief says that he stole not in front of the first witnesses but in front of so-and-so and so-and-so, and those two then come and testify that he stole and slaughtered and sold. The Rabbis hold that this testimony cannot be shown to be conspiring, and so it is not testimony. Sumakhos holds that it is testimony. The Gemara objects that we hold that such testimony is not testimony, and answers that this is said where the witnesses do not know the day or the hour, while here there is support. It then questions the words \"they pay the double payment\", since a man who admits that he stole has to pay the principal. Rabbi Elazar's answer in the name of Rav is cut off at the foot of the amud.",
+          whats: "Rav Acha son of Rav Ika explains the dispute differently: everyone holds that the admission of slaughter is not an admission, and they dispute testimony that you cannot show to be conspiring. In his case the thief says that he stole not in front of the first witnesses but in front of so-and-so and so-and-so, and those two then come and testify that he stole and slaughtered and sold. The Rabbis hold that this testimony cannot be shown to be conspiring, and so it is not testimony. Sumakhos holds that it is testimony. The Gemara objects that we hold that such testimony is not testimony, and answers that this is said where the witnesses do not know the day or the hour, while here the two witnesses support what the thief himself said. It then questions the words \"they pay the double payment\", said of the first witnesses after they were shown to be conspiring, since a man who admits that he stole has to pay the principal. Rabbi Elazar's answer in the name of Rav is cut off at the foot of the amud.",
           hint: "If the thief himself named the witnesses who then testify against him, can their words count as testimony?"
         },
         learning: {
@@ -267738,7 +267738,7 @@ const DAF_CONTENT = {
           resolution: "The objection is answered: the accepted rule is about witnesses who do not know the day or the hour, where there is no testimony at all. The later question, about the principal, is still being answered when the amud ends.",
           takeaway: {
             type: "conceptual",
-            text: "The Gemara separates two kinds of testimony that you cannot show to be conspiring: witnesses who do not know the day or hour, and witnesses here, where there is support."
+            text: "The Gemara separates two kinds of testimony that you cannot show to be conspiring: witnesses who do not know the day or hour, and the witnesses here, who support what the thief himself said."
           },
           ahaMoment: "For the Rabbis, the thief's own words are what stand in the way of the testimony against him. Rashi explains that the two witnesses cannot be shown to be conspiring, since he first admitted that he stole in front of them.",
           learningBlocker: "The first witnesses and the two whom the thief names are different people. The first were shown to be conspiring. The dispute is about the testimony of the two he named.",
@@ -267815,7 +267815,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "The Rabbis: not testimony",
             speaker: "Rav Acha son of Rav Ika, explaining the Rabbis",
-            text: "The Rabbis hold that this is testimony that you cannot show to be conspiring, and any such testimony is not testimony. Rashi explains that the thief first admitted that he stole in front of them, and that he pays the owner the principal alone and no fine.",
+            text: "The Rabbis hold that this is testimony that you cannot show to be conspiring, and any such testimony is not testimony. Rashi explains that the thief first admitted that he stole in front of them, and that he pays the owner the principal alone and no fine. Rashi adds that without their testimony only his own word is left, and one does not pay a fine by his own word.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267836,7 +267836,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Sumakhos: it is testimony",
             speaker: "Rav Acha son of Rav Ika, explaining Sumakhos",
-            text: "Sumakhos holds that testimony that you cannot show to be conspiring is testimony. Rashi explains that the conspiring witnesses therefore pay the double payment to the owner in place of the thief, and he pays three for an ox.",
+            text: "Sumakhos holds that testimony that you cannot show to be conspiring is testimony. Rashi explains that the conspiring witnesses therefore pay the double payment to the owner in place of the thief, and he pays three for an ox. Rashi adds that these three complete the fivefold payment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267878,7 +267878,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "No day and no hour",
             speaker: "Gemara",
-            text: "That is said where they do not know on which day or at which hour, so that there is no testimony at all. But here they are supporting him. Rashi explains that here they cannot be shown to be conspiring because they testify to the truth, so all the more so their testimony is testimony.",
+            text: "That is said where they do not know on which day or at which hour, so that there is no testimony at all. Rashi explains that such witnesses may be hiding the time for fear that others will come and say \"at that hour you were with us\", and they are lying witnesses. But here the two witnesses are supporting the thief, who said that he stole in front of them. Rashi explains that here they cannot be shown to be conspiring because they testify to the truth, so all the more so their testimony is testimony.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267899,7 +267899,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What about the principal?",
             speaker: "Gemara",
-            text: "The master said: they pay the double payment. Since he admits that he stole, he has to pay the principal! Rashi explains that \"the double payment\" means the principal and the added payment, and by their testimony the witnesses did not make him lose the principal, which he already owed.",
+            text: "The master said: they pay the double payment. Rashi explains that Sumakhos said this of the first witnesses. Since he admits that he stole, he has to pay the principal! Rashi adds that \"the double payment\" implies the principal and the added payment. The added payment is understandable: he had not yet stood trial and could have admitted and been exempt, and they wanted to make him lose it. But by their testimony the witnesses did not make him lose the principal, which he already owed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -267980,7 +267980,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does the Gemara limit the rule that testimony that you cannot show to be conspiring is not testimony?",
-            answer: "It is said where the witnesses do not know on which day or at which hour, so that there is no testimony at all. Here there is support.",
+            answer: "It is said where the witnesses do not know on which day or at which hour, so that there is no testimony at all. Here the two witnesses support what the thief himself said.",
             sourceRefs: [
               {
                 sourceType: "gemara",
