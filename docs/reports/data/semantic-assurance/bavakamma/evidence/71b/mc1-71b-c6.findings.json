@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-71b-c6",
+ "daf": "71b",
+ "pageReading": "L1-2: why do the Sages exempt if the ban is rabbinic; they speak of the rest. L2-7: why does Rabbi Meir make him liable for idol worship; Rava: worships at the end. L7-17: stoned ox; Rava: with a guardian; Rabbi Yaakov and Rabbi Shimon; mishna of consecrated animals. L18-23: Rav Kahana and Rav Zevid on the inference from 'these two'. L23-40: Rava asks Rav Nachman about an ox of two partners; objection from the father; in the morning Rav Nachman retracts.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman asks Rava about a thief",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בעא מיניה רבא מרב נחמן"
+   },
+   "problem": "Rava asked Rav Nachman, not the reverse. Throughout the topic the two are swapped: Rava asks and objects; Rav Nachman answers, and retracts in the morning (the page summary has it right).",
+   "fix": "Swap Rava and Rav Nachman in this topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The Sages obligated in the rest of the cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "פטרי רבנן אשארא"
+   },
+   "problem": "The Sages exempt in the rest of the cases; they do not obligate.",
+   "fix": "The Sages exempt in the rest of the cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כיון דשחט בה פורתא אסרה"
+   },
+   "problem": "The objection is the anonymous Gemara's; Rava only speaks afterwards with the answer (אמר רבא at line 6).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "divides one slaughter into three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דשחט בה פורתא אסרה אידך"
+   },
+   "problem": "There are two parts: a bit, and the rest (אידך).",
+   "fix": "two parts"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions are about opposite sides.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ורבי מאיר אמאי מחייב"
+   },
+   "problem": "Two questions are contrasted: on the Sages and on Rabbi Meir.",
+   "fix": "The two questions are about opposite sides.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states about the ox: it is worth nothing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שאינו שוה כלום גורם לממון"
+   },
+   "problem": "This explanation is Rashi's; the Gemara does not say it.",
+   "fix": "Rashi explains about the ox: it is worth nothing ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ור\"מ סבר לה כרבי יעקב"
+   },
+   "problem": "The page states no halachic ruling; it only explains Rabbi Meir's view.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "According to Rabbi Shimon, something that causes money is like money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "דבר הגורם לממון כממון"
+   },
+   "problem": "This principle stands at lines 15 to 17 in the previous topic, outside lines 18 to 23, and is no part of Rav Zevid's answer.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "it became permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כיון דשחיט בה פורתא איתסרא"
+   },
+   "problem": "איתסרא means it became forbidden.",
+   "fix": "it became forbidden"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "he disagrees, because one does not receive lashes and also pay.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "פליג משום דאין לוקה ומשלם"
+   },
+   "problem": "The English of entries 3 and 33 is swapped.",
+   "fix": "Exchange the English of rashi 3 and rashi 33."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "is called slaughter, this slaughter as a fit one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא שמה שחיטה"
+   },
+   "problem": "The Hebrew says an unfit slaughter is NOT called slaughter.",
+   "fix": "is not called slaughter, this slaughter as a fit one"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Parts of the 71a background item that stand on lines of 71a not shown in the context"
+ ]
+}
