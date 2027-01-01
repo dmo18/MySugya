@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-96a-c4",
+ "daf": "96a",
+ "pageReading": "L1-2 conclusion of the answer begun on 95b (Rav Ashi to Ravina): debt as large as land plus gain vs only land. L2-8 Ravina: fine if a buyer with money cannot remove the creditor; if he can, let him ask for land worth his gain. L8-11 Rav Ashi: land designated as repayment. L11-13 Rava: robber who improved and sold or bequeathed passed on the gain. L13-14 buyer who improved: every right that will come to him. L14-21 non-Jew who improved: Rav Acha of Difti and Ravina; case Jew, non-Jew, Jew; teiku. L21-25 Rav Pappa: palm tree, logs, beams, boards. L25-28 Rava: frond, leaves, broom, rope. L28-30 Rav Pappa: split twin-leaf; proof from a removed twin-leaf, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker (P15)",
+   "quote": "Ravina (continued from 95b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הא דמסיק ביה כשיעור ארעא"
+   },
+   "problem": "On 95b Ravina is the questioner (אמר ליה רבינא לרב אשי), so the answer that runs on to line 1 is Rav Ashi's.",
+   "fix": "Rav Ashi (continued from 95b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi (continued from 95b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ליה הניחא למאן דאמר"
+   },
+   "problem": "The reply to the answer is Ravina's, the questioner of 95b; the shown English also says Ravina said to him.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Ravina (continued from 95b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ליה הכא במאי עסקינן"
+   },
+   "problem": "The answer 'with what are we dealing' is Rav Ashi's reply to Ravina; the shown English says Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi asked Ravina how this fits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ליה הכא במאי עסקינן"
+   },
+   "problem": "The previous amud has Ravina asking Rav Ashi (אמר ליה רבינא לרב אשי), with Rav Ashi answering; the item swaps the two throughout.",
+   "fix": "Ravina asked Rav Ashi how this fits; Rav Ashi distinguished; Ravina objected; Rav Ashi began to answer."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "stood between three Jews",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והשביחה עובד כוכבים והדר עובד כוכבים וזבנה לישראל"
+   },
+   "problem": "The case has a Jewish robber, a non-Jew, and a Jewish buyer: the non-Jew stands between two Jews.",
+   "fix": "between two Jews"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "סוף סוף הבא מחמת עובד כוכבים"
+   },
+   "problem": "This retort is part of the exchange between Rav Acha of Difti and Ravina; Rava only raised the question.",
+   "fix": "Rav Acha of Difti (or the Gemara)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "the case is explained as land about which the debtor said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא יהא לך פרעון אלא מזה"
+   },
+   "problem": "The closing sentence belongs to the first topic (lines 1-11) and has nothing to do with the stolen palm.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "For the view that a purchaser with money can remove the creditor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא יהא לך פרעון אלא מזה"
+   },
+   "problem": "The second half of the field is about the designated land of lines 1-11, not this topic.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara states that the twin-leaf is the middle, topmost palm leaf",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "התיומת כף תומר האמצעי העליון"
+   },
+   "problem": "The identification of the twin-leaf is Rashi's; the Gemara does not say it.",
+   "fix": "Rashi explains that the twin-leaf is the middle, topmost palm leaf."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Yehoshua.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ניטלה התיומת פסול"
+   },
+   "problem": "The page states no such ruling; Rabbi Yehoshua ben Levi's statement is only quoted as a proof and the discussion is cut off.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "the purchaser improved it, he takes a half or a third or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "או רביע וכן יורש אי נמי כוליה שבחא"
+   },
+   "problem": "This is the English of line 7; line 3 speaks of a quarter, the heir and all of the gain.",
+   "fix": "or a quarter [of the gain], and so does an heir; or else, even all of the gain, as in our Mishnah, because of the ordinance"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "or a quarter [of the gain], and so does an heir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אשבח לוקח שקיל מחצה או שליש"
+   },
+   "problem": "This is the English of line 3; line 7 says the purchaser who improved it takes a half or a third or.",
+   "fix": "the purchaser improved it, he takes a half or a third or"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "opposite meaning",
+   "quote": "\"He did acquire it\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא קני לשלומי דמי"
+   },
+   "problem": "The Hebrew says he did not acquire it.",
+   "fix": "\"He did not acquire it\""
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "goes back [to what it was]. \"Sharshura\" - a rope.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "קצוצייתא קרשים הוצי שנתקן"
+   },
+   "problem": "This is the English of line 16.",
+   "fix": "\"Ketzutzyata\" - boards. \"Leaves\" - which he pulled off"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "\"Ketzutzyata\" - boards. \"Leaves\" - which he pulled off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הדרא שרשרא חבל התיומת"
+   },
+   "problem": "This is the English of line 12.",
+   "fix": "goes back [to what it was]. \"Sharshura\" - a rope. \"The twin-leaf\" - the"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The shown English calls the non-Jew of line 14 a 'gentile robber' while the write-up says he bought the item; the page does not settle which.",
+  "95b beyond the context lines shown."
+ ]
+}

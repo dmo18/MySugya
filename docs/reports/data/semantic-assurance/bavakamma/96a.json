@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "96a",
- "candidateFingerprint": "8f9e2106858633f127f1e0e6bb9e6eae023e221a9c032dac95aaaefa5edff576",
+ "candidateFingerprint": "35e117a23d0056c917b2f01f23205d2e43c33d1cc348817a4d039eba46981215",
  "layerFingerprints": {
-  "writeup": "bce051487aeb577eee35a0df0ac6f64c8b83fbb1a536878aa515d3c85b85f8d8",
+  "writeup": "f3a6021b2d040cbd0d408eba6caa0cf132010cbf13c03d007d9d4f2feed8524d",
   "rashiEn": "bc5d76e7d73a0fc6da12f0f3d16f864428693bea37301c56b5f881bc7ffe8450",
   "rashiLink": "951dde3690724bb394489a3fa8a88bc7b69a3fd3592e9899d0223f7de739edf1",
   "segmentEn": "e790eb7b460adef3088e6e5741685ef96c9557d8a27507916f0b05ab12d511bf",
@@ -78,16 +78,83 @@
     "handback": "b99f5ee933ab5f148b96fad0135bb661d52196ca7205adf64d0235a6ed6b68db"
    },
    "ledgerEntries": 230,
-   "ledgerClaims": 358,
+   "ledgerClaims": 358
+  },
+  {
+   "reviewId": "mc1-96a-c3",
+   "contextId": "ad18ba1eff913309f",
+   "role": "confirmation",
+   "candidateFingerprint": "35e117a23d0056c917b2f01f23205d2e43c33d1cc348817a4d039eba46981215",
+   "reviewerModel": "opus",
+   "agentId": "ad18ba1eff913309f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "ce27c680512b9a6fd43f9ed58c3fa72506cb23a7362285ca053ddd872c0c7656",
+    "handback": "5ae656b8ebf6fa81388002a34fc96edbbe996c557d9a061cbf75cb6158a911e7",
+    "key": "34e0d072fdbf68e96291f63d673ac7b942952350d84d9c6e9cbd6eef945461bc"
+   }
+  },
+  {
+   "reviewId": "mc1-96a-c4",
+   "contextId": "a6f24225cb4b3cafa",
+   "role": "confirmation",
+   "candidateFingerprint": "35e117a23d0056c917b2f01f23205d2e43c33d1cc348817a4d039eba46981215",
+   "reviewerModel": "sonnet",
+   "agentId": "a6f24225cb4b3cafa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1955f9c71574d03aba314c375eb0a767b20fc700397263f0b26cf27f1db7e2f0",
+    "handback": "a75551924e752ff9258aacdf92afe9a70b9a13f2dcd39a01596974395cae6105",
+    "key": "e00eaec73c794c2fc958c8720a16621c8418b51f76b4dbf20f9a668e824dacb7"
+   }
+  },
+  {
+   "reviewId": "mc1-96a-l2",
+   "contextId": "ae2a1eff0b126a59c",
+   "role": "ledger",
+   "candidateFingerprint": "35e117a23d0056c917b2f01f23205d2e43c33d1cc348817a4d039eba46981215",
+   "reviewerModel": "sonnet",
+   "agentId": "ae2a1eff0b126a59c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "2533d565dee000df105467a12f3f73801f78d4caf802a963e907c23c86f75759",
+    "handback": "8bc6ecfd8207594053386ac4a5918fcfd71ebb4b187407ed7b568a84f15e83b8"
+   },
+   "ledgerEntries": 230,
+   "ledgerClaims": 298,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "2f52087cbf349f84b78d661c1a1562e64bc797fdb373cd7090e9cee00a54af6e",
- "independentRulingsSha256": "98b066d830a18d0fd62b16fe9c7791555789b111b7b677f4faacca8e36cc8a21",
+ "adjudicationSha256": "ca051586c5ac1f98de42835d97b10c0e6cc1727c38fa6a6151e21591092f47da",
+ "independentRulingsSha256": "05783a910f43a7da2dff9b80381813d6717788784391768a9920abc7ff96cca3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 3
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -101,6 +168,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of two Vilna copies before measuring.",
   "The adjudicators' own hand-backs carry the working ids a1 and a2; they are filed as i1 and i2, each with one line above it that says so.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the creditor collects in each case, why the purchaser argues as he does, that the gain is claimed because of the ordinance for penitents, what is asked about the twin-leaf, and what \"unfit\" is said of."
  ]
 }
