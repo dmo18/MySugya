@@ -17333,7 +17333,7 @@ const DAF_CONTENT = {
   "8a": {
     canonicalRef: "Yoma 8a",
     daf: "8a",
-    summary: "8a has two sections. First, the kal v'chomer from tzitz to tefillin is completed: the tzitz, with only one mention of the Name, must be 'on his forehead tamid' so that he not divert his attention from it, so tefillin, with many mentions, all the more so. The Gemara then traces the verses behind R. Yehuda's and R. Shimon's views on the tzitz: R. Shimon (who reads 'tamid' as 'it atones') first assigns 'al mitzcho v'nasa' to fixing the tzitz's place; R. Yehuda learns the place from 'al mitzcho', and the Gemara agrees R. Shimon can too, so he uses 'al mitzcho v'nasa' to teach that what is fit for the forehead atones and what is not does not, excluding a broken tzitz. R. Yehuda learns the broken-tzitz exclusion from 'metzach'/'mitzcho'; R. Shimon does not find that implied there. Second, a baraita on sprinkling (hazaah) for 'this one and that one' (Rashi: the High Priest of Yom Kippur and the priest who burns the parah): R. Meir says they sprinkle on him all seven days from all the chataot there; R. Yosei says only on the third and seventh; R. Chanina Segan HaKohanim says the priest who burns the parah all seven, the High Priest on Yom Kippur only third and seventh. The Gemara proposes that R. Meir holds tumah is dechuya (overridden) in the public setting and R. Yosei that it is hutra (permitted), but rejects this: if R. Yosei held hutra, why sprinkle at all? So all hold dechuya. It next proposes that they dispute whether immersion at its time is a mitzva, but a baraita about one who has the Name written on his flesh, where R. Yosei says he goes down and immerses normally, is established as R. Yosei holding that it is a mitzva. So all hold it is a mitzva, and they dispute whether sprinkling is compared (hekesh) to immersion: R. Meir compares, R. Yosei does not. R. Chanina Segan in fact does not compare, and the parah priest's sprinkling is merely an added stringency (maalah). The amud ends mid-sentence as the Gemara asks whose view a baraita follows that begins 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...'.",
+    summary: "8a has two sections. First, the kal v'chomer from tzitz to tefillin is completed: the tzitz, with only one mention of the Name, must be 'on his forehead tamid' so that he not divert his attention from it, so tefillin, with many mentions, all the more so. The Gemara then traces the verses behind R. Yehuda's and R. Shimon's views on the tzitz: R. Shimon (who reads 'tamid' as 'it always atones') first assigns 'al mitzcho v'nasa' to fixing the tzitz's place; R. Yehuda learns the place from 'al mitzcho', and the Gemara agrees R. Shimon can too, so he uses 'al mitzcho v'nasa' to teach that what is fit for the forehead atones and what is not does not, excluding a broken tzitz. R. Yehuda learns the broken-tzitz exclusion from 'metzach'/'mitzcho'; R. Shimon does not find that implied there. Second, a baraita on sprinkling (hazaah) for 'this one and that one' (Rashi: the High Priest of Yom Kippur and the priest who burns the parah): R. Meir says they sprinkle on him all seven days from all the chataot there (the red heifer ashes, sprinkled in water); R. Yosei says only on the third and seventh; R. Chanina Segan HaKohanim says the priest who burns the parah all seven, the High Priest on Yom Kippur only third and seventh. The Gemara proposes that R. Meir holds tumah is dechuya (overridden) in the public setting and R. Yosei that it is hutra (permitted), but rejects this: if R. Yosei held hutra, why sprinkle at all? So all hold dechuya. It next proposes that they dispute whether immersion at its time is a mitzva, but a baraita about one who has the Name written on his flesh, where R. Yosei says he goes down and immerses normally, is established as R. Yosei holding that it is a mitzva. So all hold it is a mitzva, and they dispute whether sprinkling is compared (hekesh) to immersion: R. Meir compares, R. Yosei does not. R. Chanina Segan in fact does not compare, and the parah priest's sprinkling is merely an added stringency (maalah). The amud ends mid-sentence as the Gemara asks whose view a baraita follows that begins 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...'.",
     sugyot: [
       {
         id: "yoma-008a-s01",
@@ -17349,7 +17349,7 @@ const DAF_CONTENT = {
         display: {
           title: "Kal v'chomer to tefillin; source derivations for R. Yehuda and R. Shimon",
           oneLine: "The tefillin kal v'chomer is completed; then the Gemara traces which words of the tzitz verses R. Shimon and R. Yehuda use for the forehead location and for excluding a broken tzitz.",
-          shortSummary: "The kal v'chomer: the tzitz has only one mention of the Name, and the Torah says it is 'on his forehead tamid', that he not divert his attention from it; tefillin, with many mentions, all the more so. Then: according to R. Shimon, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'? That comes to fix its place. And R. Yehuda, from where does he learn its place? From 'al mitzcho'. Let R. Shimon also learn it from 'al mitzcho'! Indeed so. Then what does he do with 'al mitzcho v'nasa'? What is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. And R. Yehuda, from where does he learn the broken-tzitz rule? From 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+          shortSummary: "The kal v'chomer: the tzitz has only one mention of the Name, and the Torah says it is 'on his forehead tamid', that he not divert his attention from it; tefillin, with many mentions, all the more so. Then: according to R. Shimon, who says 'tamid' means it always atones, is it not written 'al mitzcho v'nasa', which ties the atoning to the forehead? That comes to fix its place. And R. Yehuda, from where does he learn its place? From 'al mitzcho'. Let R. Shimon also learn it from 'al mitzcho'! Indeed so. Then what does he do with 'al mitzcho v'nasa'? What is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. And R. Yehuda, from where does he learn the broken-tzitz rule? From 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
           whats: "After the kal v'chomer to tefillin is completed, the Gemara asks how each tanna uses the words of the verse. R. Shimon's use of 'al mitzcho v'nasa' moves from fixing the tzitz's place to teaching 'ראוי למצח מרצה' (what is fit for the forehead atones), which excludes a broken tzitz. R. Yehuda reaches the broken-tzitz exclusion from 'metzach'/'mitzcho' instead.",
           hint: "If R. Shimon also learns the tzitz's place from 'al mitzcho', what does he learn from 'al mitzcho v'nasa'?"
         },
@@ -17394,7 +17394,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Kal v'chomer from tzitz to tefillin completed",
             speaker: "Rabbah bar Rav Huna (statement begun on 7b)",
-            text: "The tzitz has only one mention of the Name, and the Torah said 'on his forehead tamid', that he not divert his attention from it; tefillin, which have many mentions, all the more so.",
+            text: "This is a kal v'chomer, an argument from the lighter case to the weightier one. The tzitz (the plate on the High Priest's forehead) has only one mention of the Name, and the Torah said 'on his forehead tamid', that he not divert his attention from it; tefillin, which have many mentions, all the more so.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17409,7 +17409,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "For R. Shimon, what about 'al mitzcho v'nasa'?",
             speaker: "Gemara",
-            text: "According to R. Shimon, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'.",
+            text: "R. Shimon says 'tamid' (always) means that the tzitz always atones (the background to this topic gives his view). The Gemara challenges him: the verse says 'al mitzcho v'nasa' ('on his forehead, and he shall bear'), which ties the atoning to the forehead!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17424,7 +17424,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "That verse fixes the tzitz's place",
             speaker: "Gemara",
-            text: "That phrase comes to fix the tzitz's place.",
+            text: "That phrase comes to fix the tzitz's place. On this answer it tells where the tzitz is worn, and does not limit its atoning to the time it is worn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17439,7 +17439,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "R. Yehuda's source for the place",
             speaker: "Gemara",
-            text: "From where does R. Yehuda learn the tzitz's place? From 'al mitzcho'.",
+            text: "From where does R. Yehuda learn the tzitz's place? From the words 'al mitzcho' ('on his forehead').",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17475,7 +17475,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "R. Shimon: fit for the forehead atones",
             speaker: "Gemara (on behalf of R. Shimon)",
-            text: "He would say: what is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone.",
+            text: "He would say: what is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. So for R. Shimon the tzitz need not be on the forehead at that moment, but it must be fit to be there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17511,7 +17511,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "From 'metzach'/'mitzcho'; R. Shimon does not read it so",
             speaker: "Gemara",
-            text: "He learns it from 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+            text: "He learns it from 'metzach'/'mitzcho': the Torah says 'mitzcho' ('his forehead') and not just 'metzach' ('forehead'). R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17541,7 +17541,8 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [
           "The tzitz verse and both tanaim's positions from 7b",
           "How kal v'chomer works as a logical form",
-          "Background only (previous amud, 7b): at the end of 7b Rabbah bar Rav Huna begins a kal v'chomer from the tzitz to tefillin; 8a lines 1-4 complete his statement."
+          "Background only (previous amud, 7b): at the end of 7b Rabbah bar Rav Huna begins a kal v'chomer from the tzitz to tefillin; 8a lines 1-4 complete his statement.",
+          "Background from the previous amud (7b): R. Shimon says the tzitz atones whether or not it is on the High Priest's forehead, and R. Yehuda says it atones only while it is on his forehead. R. Yehuda relies on 'al mitzcho v'nasa', and R. Shimon on 'tamid'."
         ],
         misconceptions: [
           {
@@ -17679,7 +17680,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Baraita: three views on sprinkling days",
             speaker: "Gemara, citing a baraita",
-            text: "The Gemara asks whether these tanaim parallel other tanaim, and cites a baraita: 'this one and that one' (Rashi: the Yom Kippur High Priest and the parah priest) are sprinkled all seven days from all the chataot there - R. Meir. R. Yosei: only third and seventh. R. Chanina Segan HaKohanim: the parah priest all seven, the High Priest on Yom Kippur only third and seventh.",
+            text: "The Gemara asks whether the tanaim of a baraita disagree over the same point as two other tanaim, R. Yehuda and R. Shimon, in their dispute about the tzitz. The point is whether impurity is only overridden (dechuya) or fully permitted (hutra) in the public setting. It cites a baraita: 'this one and that one' (Rashi: the Yom Kippur High Priest and the parah priest) are sprinkled all seven days from all the chataot there (here this means the red heifer ashes, put in water and sprinkled against impurity from the dead, not sin offerings) - R. Meir. R. Yosei: only third and seventh. R. Chanina Segan HaKohanim: the parah priest all seven, the High Priest on Yom Kippur only third and seventh.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17694,7 +17695,7 @@ const DAF_CONTENT = {
             type: "hypothesis",
             label: "First proposal: dechuya vs. hutra",
             speaker: "Gemara",
-            text: "Perhaps R. Meir holds tumah is dechuya in the public setting and R. Yosei holds it is hutra. Rashi explains R. Meir: since it is only overridden, full purity is needed, and each day might be his third or seventh, so he is sprinkled every day.",
+            text: "Perhaps R. Meir holds that tumah (impurity) is dechuya, only overridden, in the public setting, and R. Yosei holds that it is hutra, fully permitted. Rashi explains R. Meir: since it is only overridden, full purity is needed, and sprinkling at its proper time. Each of the first three days might be the third day of his impurity, and each of the last three might be the seventh, so he is sprinkled every day. Rashi on R. Yosei: since it is permitted, the sprinkling is only an added stringency, learned from the inauguration days.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17709,7 +17710,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "If R. Yosei held hutra, why sprinkle at all?",
             speaker: "Gemara",
-            text: "If R. Yosei held tumah is hutra in the public setting, why is sprinkling needed at all? Rather, all these tanaim hold it is dechuya.",
+            text: "If R. Yosei held tumah is hutra in the public setting, why is sprinkling needed at all? Rashi: that is, sprinkling under the law of third and seventh. Rather, all these tanaim hold it is dechuya.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17751,7 +17752,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "R. Yosei holds immersion at its time is a mitzva",
             speaker: "Gemara",
-            text: "Does R. Yosei hold that? A baraita: one who had the Name written on his flesh may not bathe, anoint, or stand in a filthy place; if a mitzva immersion comes his way, he wraps a reed over it and immerses; R. Yosei says he goes down and immerses normally, provided he does not rub. And it is established that they dispute whether immersion at its time is a mitzva: the first tanna holds it is not, R. Yosei holds it is.",
+            text: "Does R. Yosei hold that it is not a mitzva? A baraita: one who had the Name written on his flesh may not bathe, anoint, or stand in a filthy place (Rashi: he may not bathe, so that he not erase the Name); if a mitzva immersion comes his way, he wraps a reed over it and immerses; R. Yosei says he goes down and immerses normally, provided he does not rub. And it is established that they dispute whether immersion at its time is a mitzva: the first tanna holds it is not, R. Yosei holds it is. Rashi: R. Yosei therefore does not require the reed, since he may not find one and would delay his immersion to another day.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17772,7 +17773,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "They dispute whether sprinkling is compared to immersion",
             speaker: "Gemara",
-            text: "Rather, all these tanaim hold immersion at its time is a mitzva, and they dispute whether sprinkling is compared to immersion: R. Meir compares it, R. Yosei does not.",
+            text: "Rather, all these tanaim hold immersion at its time is a mitzva, and they dispute whether sprinkling is compared to immersion: R. Meir compares it, R. Yosei does not. Rashi explains R. Yosei: sprinkling at its time is not a mitzva. 'Third and seventh' means only that he not sprinkle too early and that he wait four days between the two sprinklings; a delay does no harm.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17793,7 +17794,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "R. Chanina Segan's split",
             speaker: "Gemara",
-            text: "And R. Chanina Segan HaKohanim: if he compares sprinkling to immersion, then even the High Priest on Yom Kippur should be sprinkled all seven; if he does not, then not even the priest who burns the parah.",
+            text: "R. Chanina Segan HaKohanim gives the parah priest all seven days and the High Priest only third and seventh. How can he divide them? If he compares sprinkling to immersion, then even the High Priest on Yom Kippur should be sprinkled all seven; if he does not, then not even the priest who burns the parah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17814,7 +17815,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He does not compare; the parah priest is an added stringency",
             speaker: "Gemara",
-            text: "In fact he does not compare, and the priest who burns the parah is merely an added stringency (maalah).",
+            text: "In fact he does not compare, and sprinkling the priest who burns the parah on all seven days is merely an added stringency (maalah).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -17943,7 +17944,7 @@ const DAF_CONTENT = {
       {
         he: "הַזָּאָה",
         translit: "Hazaah",
-        en: "Sprinkling. On this amud, the sprinkling performed on the High Priest of Yom Kippur and on the priest who burns the parah, from the chataot there, either all seven days or only on the third and seventh."
+        en: "Sprinkling. On this amud, the sprinkling performed on the High Priest of Yom Kippur and on the priest who burns the parah, from the chataot there, either all seven days or only on the third and seventh. The 'chataot' here are not sin offerings but the ashes of the red heifer (parah), put in water and sprinkled on a person against possible impurity from the dead."
       },
       {
         he: "טְבִילָה בִּזְמַנָּהּ מִצְוָה",
