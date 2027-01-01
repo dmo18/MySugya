@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-38a-c3",
+ "daf": "38a",
+ "pageReading": "Line 1: the word \"in alternation\" ends the sentence of 37b; Rashi: words written out, then initials. Lines 1-13: miracles of Nicanor's doors: storm, one door thrown in, he embraces the other, sea rests, the lost door emerges at Akko or is spat out by a sea creature; berotim read as berit yam. 14-16: all gates turned to gold but Nicanor's, because of the miracles, or because the copper was bright; R. Eliezer ben Yaakov: kelonita copper. 16-18 Mishnah, four for disgrace: Garmu, Avtinas, Hugras ben Levi, ben Kamtzar; two verses. 18-27 baraita on Garmu: Alexandrians bake alike but cannot remove; return at doubled wages (12 to 24, R. Yehuda 24 to 48); fear of idol worship; praise: no refined bread with their children. 27-36 the same for Avtinas: smoke straight or scattered; no perfumed bride. 36-38 R. Yishmael to a descendant. 38-41 R. Akiva from R. Yishmael ben Loga: laughing and weeping, smoke raiser, oath. 41-44 R. Yochanan ben Nuri: old man hands over the scroll; R. Akiva: from now on forbidden to speak of their disgrace. 44 ben Azzai: by your name they call you, in your place they seat you; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan ben Nuri",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "סח לי ר' ישמעאל בן לוגא"
+   },
+   "problem": "The report of the descendant in the field, the smoke raiser and the oath was told to R. Akiva by R. Yishmael ben Loga, not by R. Yochanan ben Nuri. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "R. Yishmael ben Loga in all four places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[7].label",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yishmael ben Loga",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר ר' יוחנן בן נורי פעם אחת מצאתי זקן"
+   },
+   "problem": "It is R. Yochanan ben Nuri who found the old man, was given the scroll of spices and reported it to R. Akiva, not R. Yishmael ben Loga.",
+   "fix": "R. Yochanan ben Nuri in all these places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "it is permitted to speak of their disgrace",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "מעתה אסור לספר בגנותן"
+   },
+   "problem": "R. Akiva says it is forbidden, not permitted.",
+   "fix": "from now on it is forbidden to speak of their disgrace"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Eliezer ben Yaakov's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ר' אליעזר בן יעקב אומר נחשת קלוניתא היתה"
+   },
+   "problem": "The page states no halacha here; it is a narrative description of the copper and nothing is decided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Nicanor's gates were the exception when the Temple gates were changed to gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "This sentence belongs to the Nicanor topic (lines 14 to 15), not to the Mishnah and Garmu topic on lines 16 to 27.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Nicanor's gates were the exception when the Temple gates were changed to gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "The topic is the single word on line 1. Nicanor's gates belong to the next topic, and the field itself says the topic is one word.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah tells how the replacements from Alexandria fell short",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "גמ' ת\"ר בית גרמו היו בקיאין"
+   },
+   "problem": "The story of the Alexandrian craftsmen, the wages, the answer and the praise is the baraita in the Gemara, not the Mishnah.",
+   "fix": "The baraita tells how the replacements from Alexandria fell short"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "שנים עשר מנה והיום עשרים וארבעה ר' יהודה אומר בכל יום עשרים וארבעה"
+   },
+   "problem": "The wage is twenty-four maneh, both as the doubled wage of the first view and as the old wage of R. Yehuda. The memory anchor has 24.",
+   "fix": "twenty-four"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five does the Mishnah list for disgrace",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואלו לגנאי של בית גרמו לא רצו ללמד"
+   },
+   "problem": "The Mishnah lists four: the House of Garmu, the House of Avtinas, Hugras ben Levi and ben Kamtzar. The field's own list has four.",
+   "fix": "Which four does the Mishnah list; The Mishnah's four"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "tied five quills to his five fingers and wrote a name of five letters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ד' קולמוסין בד' אצבעותיו וכותב שם בן ארבע אותיות"
+   },
+   "problem": "Rashi says four quills, four fingers and a name of four letters.",
+   "fix": "tied four quills to his four fingers and wrote a name of four letters"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'to remove' - from the oven. That these ones - who came",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "נחשול. סערה: והטילוה לים. להקל"
+   },
+   "problem": "The English of entries 5 and 18 is exchanged: entry 5 (a storm; to lighten) shows the text about removing bread, and entry 18 (from the oven) shows the text about the storm.",
+   "fix": "5: A swell - a storm. And they threw it into the sea - to lighten. 18: 'to remove' - from the oven. That these ones - who came"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the smoke - since they did not recognize the plant that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "רץ ונועל רץ ופותח: אלא ברית ים"
+   },
+   "problem": "The English of entries 9 and 25 is exchanged: the door that runs to close and open belongs to 9, the smoke and the plant to 25.",
+   "fix": "9: runs to close and runs to open. Rather, a covenant of the sea - 25: the smoke - since they did not recognize the plant that"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "since they did know how to remove it from the oven without it breaking",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לפי שלא יודעים לרדות מן התנור"
+   },
+   "problem": "Rashi says they did NOT know how to remove it; the English says the opposite.",
+   "fix": "since they did not know how to remove it from the oven without it breaking"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "P16, placement only",
+   "quote": "The word completes a reply that the background of this topic tells.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בסירוגין"
+   },
+   "problem": "Outside the background item, the field refers to a reply that only the previous amud shows. It mostly places the text.",
+   "fix": "The word ends a sentence begun on 37b. No ruling is stated on this line.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 522,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Background statements about 37b that rest on Rashi of 37b or on lines not in the packet."
+ ]
+}
