@@ -238750,7 +238750,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A robber who does not want to own the item",
-          whats: "The amud opens in the middle of Rav Yosef's objection to Rabbah. A teaching says that the robber can tell the owner, \"Here is yours before you.\" Rav Yosef argues that once the time of the prohibition came, the owner certainly gave up hope of getting the item back. This is called ye'ush. If ye'ush makes the item the robber's, why can he hand it back? He should have to pay its full value. Rabbah answers that he spoke only of a case where the owner gives up hope and the robber wants to acquire the item. Here the owner gives up hope, but the robber does not want to acquire it.",
+          whats: "The amud opens in the middle of Rav Yosef's objection to Rabbah. A teaching (the background to this topic tells its case) says that the robber can tell the owner, \"Here is yours before you.\" Rav Yosef argues that once the time came when the stolen item was prohibited, the owner certainly gave up hope of getting the item back. This is called ye'ush. If ye'ush makes the item the robber's, why can he hand it back? He should have to pay its full value. Rabbah answers that he spoke only of a case where the owner gives up hope and the robber wants to acquire the item. Here the owner gives up hope, but the robber does not want to acquire it.",
           hint: "If the owner has given up hope, why can the robber still say, \"Here is yours before you\"?"
         },
         learning: {
@@ -238795,7 +238795,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "He should have to pay full value",
             speaker: "Rav Yosef, to Rabbah",
-            text: "Once the time of the prohibition came, the owner certainly gives up hope. If you think that ye'ush acquires, why does the robber say, \"Here is yours before you\"? He should have to pay him full value.",
+            text: "Once the time of the prohibition came and the stolen item became forbidden, the owner certainly gives up hope. If you think that ye'ush acquires, why does the robber say, \"Here is yours before you\"? He should have to pay him full value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -238822,7 +238822,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "This robber does not want it",
             speaker: "Rabbah",
-            text: "When I said it, I spoke of a case where this one gives up hope and that one wants to acquire. Here, this one gives up hope and that one does not want to acquire.",
+            text: "When I said it, I spoke of a case where the owner gives up hope and the robber wants to acquire. Here, the owner gives up hope and the robber does not want to acquire.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -238971,7 +238971,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"His offering\", and not a stolen one",
             speaker: "Abaye, to Rabbah",
-            text: "\"His offering\", and not a stolen one. Rashi explains that the verse is about a burnt offering, and that a stolen one does not come for acceptance.",
+            text: "\"His offering\", and not a stolen one. Rashi explains that the verse is about a burnt offering, and that a stolen one does not come for acceptance. He adds that for now we take it that the person stole a non-sacred animal and brought it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -239013,7 +239013,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "So ye'ush does not acquire",
             speaker: "Abaye",
-            text: "Rather, is it not after ye'ush? Learn from this that ye'ush does not acquire.",
+            text: "Rather, is it not after ye'ush? Learn from this that ye'ush does not acquire, against Rabbah, who says that it does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -239203,7 +239203,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Stolen hides: whose intention counts?",
-          whats: "Abaye raises an objection to Rav Yosef from a mishna about hides. When a homeowner intends a hide for a certain use, his intention makes it open to ritual impurity, but a leatherworker's intention does not. A thief's intention does, and a robber's does not. Rabbi Shimon says the reverse: a robber's does, and a thief's does not, because the owners have not given up hope. Abaye concludes that ye'ush acquires. Rav Yosef answers that the mishna speaks of someone who trimmed the hides. Rabbah bar Rav Chanan objects that the mishna is about an itzba, which Rashi explains is a kind of table that people eat on, and an itzba does not need trimming.",
+          whats: "Abaye raises an objection to Rav Yosef from a mishna about hides. When a homeowner intends a hide for a certain use, his intention makes it open to ritual impurity, but a leatherworker's intention does not. A thief's intention does, because, as Rashi explains, he acquired the hides through ye'ush, the owner's giving up hope, and a robber's does not. Rabbi Shimon says the reverse: a robber's does, and a thief's does not, because the owners have not given up hope. Abaye concludes that ye'ush acquires. Rav Yosef answers that the mishna speaks of someone who trimmed the hides. Rabbah bar Rav Chanan objects that the mishna is about an itzba, which Rashi explains is a kind of table that people eat on, and an itzba does not need trimming.",
           hint: "If a thief's intention can change the status of a stolen hide, does that mean the hide has become his?"
         },
         learning: {
@@ -239284,7 +239284,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "A thief's and a robber's hides",
             speaker: "The mishna, first opinion",
-            text: "Those of a thief: intention makes them open to impurity. Those of a robber: intention does not. Rashi explains that in an ordinary theft the owner gives up hope, since he does not know whom to claim from, but in an ordinary robbery he knows who took it and claims it in court.",
+            text: "Those of a thief: intention makes them open to impurity. Those of a robber: intention does not. Rashi explains that the thief's intention counts because he acquired the hides through ye'ush, the owner's giving up hope. In an ordinary theft the owner gives up hope, since he does not know whom to claim from, but in an ordinary robbery he knows who took it and claims it in court.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -239332,7 +239332,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "So ye'ush acquires",
             speaker: "Abaye",
-            text: "And learn from this that ye'ush acquires.",
+            text: "And learn from this that ye'ush acquires, against Rav Yosef, who says that it does not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -239505,7 +239505,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A change of name is like a change by an action",
-          whats: "Rava says that this matter was a difficulty that Rabbah put to Rav Yosef for twenty-two years, and it was not resolved until Rav Yosef sat at the head. His answer was that a change of name is like a change made by an action. With an action, first there was wood and now there are vessels. With a name, first people called it a hide and now they call it abrazin, which Rashi explains is the Aramaic for itzba. The Gemara objects from a beam: it too has a change of name, yet a mishna says that the owner of a stolen beam built into a building takes its value because of an enactment for those who repent. The amud ends in the middle of this point.",
+          whats: "Rava says that this matter was a difficulty that Rabbah put to Rav Yosef for twenty-two years, and it was not resolved until Rav Yosef sat at the head. His answer was that a change of name is like a change made by an action. With an action, first there was wood and now there are vessels. With a name, first people called it a hide and now they call it abrazin, which Rashi explains is the Aramaic for itzba, a hide used like a table. So in the mishna about a thief's hides there is a change of name as well as ye'ush, the owner's giving up hope, and that mishna does not show that ye'ush alone acquires. The Gemara objects from a beam: it too has a change of name, yet a mishna says that the owner of a stolen beam built into a building takes its value because of an enactment for those who repent. The amud ends in the middle of this point.",
           hint: "If a stolen item is now called by a different name, is that like changing the item itself?"
         },
         learning: {
@@ -239544,7 +239544,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "A difficulty for twenty-two years",
             speaker: "Rava",
-            text: "Rather, Rava said: this matter was a difficulty that Rabbah put to Rav Yosef for twenty-two years, and it was not resolved until Rav Yosef sat at the head and resolved it.",
+            text: "Rather, Rava said: this matter, the objection from the mishna about stolen hides, was a difficulty that Rabbah put to Rav Yosef for twenty-two years, and it was not resolved until Rav Yosef sat at the head and resolved it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -239586,7 +239586,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Wood and vessels, hide and abrazin",
             speaker: "Gemara",
-            text: "What is the reason for a change made by an action? There, at first it was wood, and now it is vessels. With a change of name too, at first they called it a hide, and now abrazin. Rashi explains that abrazin is the Aramaic for itzba, and that ye'ush alone does not acquire.",
+            text: "What is the reason for a change made by an action? There, at first it was wood, and now it is vessels. With a change of name too, at first they called it a hide, and now abrazin. Rashi explains that abrazin is the Aramaic for itzba, and that ye'ush alone does not acquire. This answers the objection from the mishna about a thief's hides: there the hide also has a change of name, so the mishna does not show that ye'ush alone acquires.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -239661,7 +239661,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "The reason is the enactment",
             speaker: "Gemara",
-            text: "The reason is the enactment for those who repent. The sentence is cut off at the foot of the amud.",
+            text: "The reason is the enactment for those who repent. This is the objection: if a change of name acquired, the mishna would not need the enactment as its reason. The sentence is cut off at the foot of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
