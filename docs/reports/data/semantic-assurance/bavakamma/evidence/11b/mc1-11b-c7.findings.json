@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-11b-c7",
+ "daf": "11b",
+ "pageReading": "1-2: end of the answer from 11a, part of an afterbirth without a child is not possible. 2-6: Ulla in the name of Rabbi Elazar: a firstborn torn within thirty days is not redeemed; Rami bar Chama derives it from \"but\". 6-9: Ulla/Rabbi Elazar: large animal by pulling; the Mishnah says handing over; he follows the Sages of a baraita; Rabbi Shimon says lifting. 9-14: brothers who divide, own clothes valued, children's not; Rav Pappa: sometimes not the oldest brother's. 14-20: guard to guard is free, for Rabbi Elazar, even when guarding is worse; 20-25 Rava: liable, even when better, because of the oath. 25-33: one collects from slaves; Rav Nachman: from orphans? no, from him; but even his cloak; so an apotiki that was sold, like Rava: slave yes, ox no, because of publicity. Catchword at 33.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and it was stolen or lost, that the unpaid guard is free",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דלשתמעון מיליה: שומר שמסר"
+   },
+   "problem": "The Hebrew says \"people should listen to him: A guard who gave\". The English belongs to Rashi 36.",
+   "fix": "people should listen to him: \"A guard who gave"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "people should listen to him: \"A guard who gave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ונגנבה או שאבדה דפטור שומר חנם"
+   },
+   "problem": "The Hebrew says it was stolen or lost, for which an unpaid guard is free. The English belongs to Rashi 30.",
+   "fix": "and it was stolen or lost, that the unpaid guard is free"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "since a paid guard is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שהרי שומר שכר חייב בגניבה ואבידה"
+   },
+   "problem": "The Hebrew says a paid guard is liable for theft and loss.",
+   "fix": "than an unpaid guard, since a paid guard is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "that he was careless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "דשומר חנם נשבע שלא פשע"
+   },
+   "problem": "The negative is dropped: he swears that he was not careless.",
+   "fix": "that he was not careless"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואמר עולא אמר רבי אלעזר"
+   },
+   "problem": "The chain is reversed: Ulla says it in the name of Rabbi Elazar, as the page summary and the later topics have it.",
+   "fix": "Ulla, in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "finds a Tanna who disagrees with him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוא דאמר כי האי תנא"
+   },
+   "problem": "The Gemara finds a Tanna who agrees with Rabbi Elazar, and that is the whole answer.",
+   "fix": "The Gemara finds a Tanna who agrees with him"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rabbi Shimon's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ר\"ש אומר זו וזו בהגבהה"
+   },
+   "problem": "The lines only quote Rabbi Shimon as one side of a dispute and never rule like him; Rabbi Elazar follows the Sages.",
+   "fix": "Leave empty, or: Ulla says in the name of Rabbi Elazar that a large animal is acquired by pulling it."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רב פפא פעמים אף מה שעליהן אין שמין"
+   },
+   "problem": "The qualification about the oldest brother is said by Rav Pappa, as the overview of the topic says.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he works with the property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "גדול האחין העוסק בנכסים"
+   },
+   "problem": "That he works with the property, and that the brothers were glad until now that he dressed from what was theirs, is Rashi, not the Gemara.",
+   "fix": "Rashi explains that he works with the property"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   },
+   "problem": "There are two views here, Rabbi Elazar and Rava, and the sentence lists only those two.",
+   "fix": "The two views look at different things"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic range",
+   "quote": "An Amora who seems to go against a Mishnah may be following another Tanna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והא אנן תנן במסירה הוא דאמר כי האי תנא"
+   },
+   "problem": "This is the lesson of the topic on acquiring a large animal. No Mishnah and no Tanna is brought in lines 14-25 about guards.",
+   "fix": "Delete the sentence from this topic."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 449,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sources outside the packet, such as the Mishnah in Kiddushin"
+ ]
+}
