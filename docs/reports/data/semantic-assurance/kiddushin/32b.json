@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "32b",
- "candidateFingerprint": "fdfa9647f5add3b8be28295a86dce2fc5b8a40518bd546650c651b896766e26f",
+ "candidateFingerprint": "e14e8d9e838ac2209eb5a172349baf929bb819237f58aa95bb37d31e92403cc9",
  "layerFingerprints": {
-  "writeup": "ad439746823ab194eecf4e5eaa22e147635f871c3c8e7992694a23bb8f22e469",
+  "writeup": "b19098cf25e37508228253709565dd2dbed8fab07b8d7a590e320bfe3314b756",
   "rashiEn": "482a9c1f0187c605007dc7b88754978092cd4713819cde1ede845289c2284985",
   "rashiLink": "b46f9eaf28f8d211d06b881c7ffc699dcb7543bf41afd4eed01016a8dfec4617",
   "segmentEn": "4728a3bbffc58955f5a93c2dc6c9a30ed78fe8335a5f3243d3afb40e2de75b32",
@@ -122,18 +122,87 @@
     "handback": "29e2a05e19a205196638f583d7022f73ca0ff3fc48e1c93586b410623de87784"
    },
    "ledgerEntries": 303,
-   "ledgerClaims": 405,
+   "ledgerClaims": 405
+  },
+  {
+   "reviewId": "mc1-32b-c3",
+   "contextId": "a4c88546a3f06e00d",
+   "role": "confirmation",
+   "candidateFingerprint": "e14e8d9e838ac2209eb5a172349baf929bb819237f58aa95bb37d31e92403cc9",
+   "reviewerModel": "opus",
+   "agentId": "a4c88546a3f06e00d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "972ff1fea8a994a7313f1855f3e1dd2422028abd1bf8ebf6db8064db48beb6e3",
+    "handback": "580534c0b3c3849a3dd7bee016f47f5fb51c92f0ca2b841ed6de94e6d0ba7305",
+    "key": "116997a679fb464bc2a1cad7e94e51ea1d6e92108564333fb68c444826dc8fbc"
+   }
+  },
+  {
+   "reviewId": "mc1-32b-c4",
+   "contextId": "aba472424ee4afdce",
+   "role": "confirmation",
+   "candidateFingerprint": "e14e8d9e838ac2209eb5a172349baf929bb819237f58aa95bb37d31e92403cc9",
+   "reviewerModel": "sonnet",
+   "agentId": "aba472424ee4afdce",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ec52265c3f190e4994cf74547a1dac30e8acc6bfa5bbc3e26f0311505ba8bc42",
+    "handback": "a2c2fada72521902a68f728b4b0eca4c21b06934dd6d3597ad86874d6f625681",
+    "key": "aae28de9dae0a00f0460faa93a259dc74da2fb40c0172ceeecb63db0879d4b8c"
+   }
+  },
+  {
+   "reviewId": "mc1-32b-l3",
+   "contextId": "ac0d3ef44af76baf0",
+   "role": "ledger",
+   "candidateFingerprint": "e14e8d9e838ac2209eb5a172349baf929bb819237f58aa95bb37d31e92403cc9",
+   "reviewerModel": "sonnet",
+   "agentId": "ac0d3ef44af76baf0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "30af28e290d4c0ed79a087bad81885fe5707f7996bda1d32c399f41a906815b9",
+    "handback": "48b54ffc9bea07588ece7538c4bbc63659595f4ac83aa0dc280f0c9be204cbf9"
+   },
+   "ledgerEntries": 303,
+   "ledgerClaims": 363,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7112c7f9ef37118c006673adf7a25e449b59db76316fbbee9d9a15fc2e562f29",
- "independentRulingsSha256": "e5ebdd7b3e6e7228b2f6936c4aad44c6a3a93ef75f88cd9c5e4b1a661916bef0",
+ "adjudicationSha256": "682a98f1f134f03d7c21575f5cd46c36db72a3214fc513668ae621fd50101ef5",
+ "independentRulingsSha256": "559c4fab1c45294f370f19acfee9d9752f2de26a977cb8e65b6bde19ddc82e33",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-32b-c3 F13 (S3), segments[kiddushin-032b-l08].en: Hebrew: לרבי יצחק. Sefaria's English has the title Rav; the person is the same. Owner's layer; logged."
+ ],
  "limitations": [
   "The Hebrew letters were compared with a scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
   "The shown Sefaria English and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -146,6 +215,7 @@
   "Every line of the Rashi English was swept by two readers on two models before the final version, and every Rashi comment with a negative was read whole by two more.",
   "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it.",
   "The claim ledger of the final version was made twice. The first auditor's closing report was too short for the rules or did not carry its id, so a new auditor did the whole ledger again; only the second is filed. Neither recorded a defect.",
-  "The independent rulings were made twice, because the first adjudicator's closing report was too short to file; the second adjudicator ruled everything afresh and only that is filed."
+  "The independent rulings were made twice, because the first adjudicator's closing report was too short to file; the second adjudicator ruled everything afresh and only that is filed.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why the elders of Israel show that an elder is wise, how the two tannaim differ, and who honors whom in each story."
  ]
 }

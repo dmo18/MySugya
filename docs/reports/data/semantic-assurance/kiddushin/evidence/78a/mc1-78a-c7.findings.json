@@ -1,0 +1,389 @@
+{
+ "reviewId": "mc1-78a-c7",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of Rav Ashi's statement: the first act makes her a zonah, a second act makes her a chalalah. 2-6: Rav Yehuda: a High Priest with a widow is lashed twice; not for his offspring, since he did not complete the act. 6-14: Rava objects from 'two names'; answer: two for each; the end of the source on divorcee and chalutzah; chalutzah is rabbinic and the verse a support. 14-19: Abaye: betrothal and relations each bring lashes; Rava: only with relations. 19-25: what each and both concede. 25-37: Rabbi Yehuda on the daughter of a male convert, argued from a chalal, then with the High Priest, then with a first Egyptian instead; last objection that they disqualify by relations, and Rabbi Yehuda holds a convert does too. 37-40: Rabbi Shimon ben Yochai on a young convert, Pinchas, and the Rabbis' reading. 40-44: four readings of one verse. 44-45: Rav Nachman begins to speak to Rava, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "on the count of divorcee he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "על שם גרושה הוא חייב"
+   },
+   "problem": "The Hebrew says he is liable on the count of divorcee.",
+   "fix": "on the count of divorcee he is liable"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "do not depend on betrothal, for \"he shall not profane,\" said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "על כל חיובים התלוים בה"
+   },
+   "problem": "The line says he is liable for all the liabilities that depend on the divorcee count. The English belongs to Rashi 46.",
+   "fix": "for all the liabilities that depend on it, but for"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "for all the liabilities that depend on it, but for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "אינה תלויה בקידושין דלא יחלל אמר"
+   },
+   "problem": "The line says that the relations do not depend on betrothal, for the Torah said 'he shall not profane'. The English belongs to Rashi 23.",
+   "fix": "do not depend on betrothal, for \"he shall not profane,\" said"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added negation",
+   "quote": "both, it is not only relations after betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דוקא ביאה אחר קידושין הוא"
+   },
+   "problem": "Rashi says it is specifically relations after betrothal that Rava requires, since betrothal alone brings no lashes. The added 'not' reverses it.",
+   "fix": "both, it is only relations after betrothal"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that a High Priest with a widow is lashed twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The ruling is Rav Yehuda's.",
+   "fix": "Rav Yehuda says that a High Priest with a widow is lashed twice"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda objects from a source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מתיב רבא אלמנה וגרושה"
+   },
+   "problem": "The objection is Rava's, raised against Rav Yehuda.",
+   "fix": "Rava objects from a source"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The speaker of this ruling is Rav Yehuda.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מתיב רבא אלמנה וגרושה"
+   },
+   "problem": "The objector is Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "That would go against Rava, who gives two sets for a widow alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "Two sets for a widow alone is Rav Yehuda's ruling; Rava is the one objecting.",
+   "fix": "That would go against Rav Yehuda, who gives two sets for a widow alone"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The two sets of lashes and the case of an act not completed belong to Rav Yehuda's ruling.",
+   "fix": "Rav Yehuda's"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava counts two sets of lashes for a widow alone, while the source Rav Yehuda brings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מתיב רבא אלמנה וגרושה"
+   },
+   "problem": "The two names are swapped: Rav Yehuda counts two sets and Rava brings the source.",
+   "fix": "Rav Yehuda counts two sets of lashes for a widow alone, while the source Rava brings"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Each difficulty raised against Rava is answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The difficulties are raised against Rav Yehuda.",
+   "fix": "Each difficulty raised against Rav Yehuda is answered"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rava, a High Priest with a widow is lashed twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The ruling is Rav Yehuda's.",
+   "fix": "According to Rav Yehuda, a High Priest with a widow is lashed twice"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מדרבנן וקרא אסמכתא בעלמא"
+   },
+   "problem": "No line of this topic states which view is the halacha; it ends with the answer about the chalutzah. Rava here is only the objector.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "He is exempt on the count of divorcee",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אינו חייב אלא על אחת ולעולם שני שמות"
+   },
+   "problem": "He is liable on the count of divorcee (Rashi 22); only the chalutzah count adds nothing.",
+   "fix": "He is liable on the count of divorcee"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "In this case the first act makes the woman a zonah only, and relations with a priest a second time make her a chalalah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "זונה משוי לה חללה לא משוי לה חזר ובא עליה"
+   },
+   "problem": "This is the conclusion of the first topic, lines 1 to 2. It has nothing to do with lashes for betrothal or taking back a divorced wife.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מה לכהן גדול באלמנה שכן ביאתו בעבירה"
+   },
+   "problem": "This is an unnamed objection against Rabbi Yehuda's argument, in the same give and take whose other steps are labelled Gemara. He does not raise it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states how each of them is not like most of the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שזה יצירתו בעבירה וזה אינו ראוי לבא בקהל"
+   },
+   "problem": "The Gemara says only that they are not like most of the congregation. How each one differs is Rashi's explanation.",
+   "fix": "Rashi explains how each of them is not like most of the congregation"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he permits even the daughter of three converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אפי' גר שנשא גיורת בתו כשרה"
+   },
+   "problem": "Rashi speaks of a male convert who married a female convert: two converts.",
+   "fix": "he permits even the daughter of two converts"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 792,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Rashi's page references to Yevamot 53b, 74b and 77a were not looked up."
+ ]
+}

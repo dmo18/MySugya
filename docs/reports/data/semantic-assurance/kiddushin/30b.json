@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "30b",
- "candidateFingerprint": "88ecd0ce122996872920e414a154cb1e4030a66bd60dc717013e60c687570ff1",
+ "candidateFingerprint": "4eb95295c2eb0f399b2b6ff155b7758dc0da59f1c0a9b244d9b156819ecab534",
  "layerFingerprints": {
-  "writeup": "425b7dc57cc2cb466d9e811597111d1afd31c92e1a3558d80340bfd7cd1a9fd1",
+  "writeup": "eee7ca931d5ec31a27a8f10f4e8cb1487559f07add99a01f4f96df76058db14b",
   "rashiEn": "f6e08ee3f67475fad698ad9427dcce4fbd5fe11aa4f85ed1df51c7b7fdec98a2",
   "rashiLink": "f23d71eb54f26c25a4fb9040afac6d5a662d10d3cce228205f64059fe62937e8",
   "segmentEn": "1414101c4e82b27f6c25ac91400de29ad1c85d46d65d7e9a3acd59c77e6ec98b",
@@ -79,18 +79,94 @@
     "handback": "dabb999bb707933176122e4904954367043ffb824a98eafdc52548bdc77ef6d6"
    },
    "ledgerEntries": 457,
-   "ledgerClaims": 648,
+   "ledgerClaims": 648
+  },
+  {
+   "reviewId": "mc1-30b-c3",
+   "contextId": "a9a892ce99f9143fe",
+   "role": "confirmation",
+   "candidateFingerprint": "4eb95295c2eb0f399b2b6ff155b7758dc0da59f1c0a9b244d9b156819ecab534",
+   "reviewerModel": "opus",
+   "agentId": "a9a892ce99f9143fe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c9d01e786d099e01167bd389f12f4b8f4f2181c01174927f102d8fecd963ff38",
+    "handback": "e6861c57456c2338aa38b880d48d96c972fbb2dabf7b94320f5af59e14862cf0",
+    "key": "8eb7ba803180df56c2f00671a2b56ae582aa8a99204f6fe249e8ef12e0506d9f"
+   }
+  },
+  {
+   "reviewId": "mc1-30b-c4",
+   "contextId": "a300471da994a72b8",
+   "role": "confirmation",
+   "candidateFingerprint": "4eb95295c2eb0f399b2b6ff155b7758dc0da59f1c0a9b244d9b156819ecab534",
+   "reviewerModel": "sonnet",
+   "agentId": "a300471da994a72b8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "cc85dccd447291bfa85708458b8c8ef22d7202ad65b635b2615a8d0e11104f74",
+    "handback": "32c9d38761d3be05d46952cfc7d07674cebf063a5c0046975811a9c07ed5b24a",
+    "key": "d65dbf9d05368bcf9fcdd94c06cc2acdf8875657dc0de538387ab324b2e7f35c"
+   }
+  },
+  {
+   "reviewId": "mc1-30b-l2",
+   "contextId": "a3338854485c44bc0",
+   "role": "ledger",
+   "candidateFingerprint": "4eb95295c2eb0f399b2b6ff155b7758dc0da59f1c0a9b244d9b156819ecab534",
+   "reviewerModel": "sonnet",
+   "agentId": "a3338854485c44bc0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5072df276dbee20a3e9a62ac7e53e9a2dcd961af1b1924530416dc54de4817e5",
+    "handback": "d62b83a2f7907a5a6da9af5e70d6839ae4e392b5caf97f500151339ac024ed3a"
+   },
+   "ledgerEntries": 457,
+   "ledgerClaims": 525,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7e23937af0839cad558843243dd7bf164cd7947968544c8af00a0a3a91d6e1b8",
- "independentRulingsSha256": "4b04f977d8eb3b48bf7086734250622f788213b69dc35e15b87c30dc25d28c6d",
+ "adjudicationSha256": "025241f107908bd0f2514d6e1f9f42b6da09a75550aaef49f65ed169d831cd62",
+ "independentRulingsSha256": "bec3311f8b5cc475f13db338ff989f0c0db33d5584d586547fd293660c6f781c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
- "ownerLayerFlags": [],
+ "ownerFlaggedFindings": [
+  "mc1-30b-c4 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-30b-c4 F13 (S2), segments[kiddushin-030b-l46].en: Hebrew: כבד את אביך ואת אמך. Sefaria's English gives Exodus 20:11; the usual number is 20:12, and editions count these verses differently. Owner's layer; the line gets the doubt label until an outside check."
+ ],
  "limitations": [
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -101,6 +177,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this range.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the opening verses prove, in the background, how the verse is read as speaking of love, and who must do what for whom."
  ]
 }

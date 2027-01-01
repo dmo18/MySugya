@@ -1,0 +1,335 @@
+{
+ "reviewId": "mc1-9b-c3",
+ "daf": "9b",
+ "pageReading": "Lines 1-5: must a betrothal document be for her sake, compared with leaving or with money; resolved by comparison with leaving. 6-15: written for her sake without her consent: Rava and Ravina, betrothed; Rav Pappa and Rav Sherevya, not; Rav Pappa explains both from one comparison. 15-18: objection from documents written with the consent of both; answer: documents of agreed sums, as Rav Giddel in the name of Rav. 19-22: source for relations: Rabbi Yochanan from be'ulat ba'al, and why not Rabbi's verse. 22-29: Rabbi Abba bar Memel's objection, the Sages' proposal, Abaye's rejection, the baraita of ten men, Rav Nachman bar Yitzchak's answer: by document. 30-39: Rabbi Yochanan uses u've'alah to exclude a maidservant; Rabbi learns two things; for Rava with Bar Ahina's lesson all are learned. 39-43: Rabbi uses be'ulat ba'al for the husband and not another man, questioned from his words in the baraita; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the witnesses are not forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שהעדים אין רשאין"
+   },
+   "problem": "Rashi says the witnesses are not permitted to write a document about these terms except with consent.",
+   "fix": "the witnesses are not permitted"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "by itself without money, and you find stoning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ביאה לא מקדשה"
+   },
+   "problem": "The line ends 'without relations she is not betrothed' and opens the next comment, on the betrothed young woman. The English belongs to Rashi 33.",
+   "fix": "relations she is not betrothed. \"A betrothed young woman"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "relations she is not betrothed. \"A betrothed young woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לעצמן בלא כסף ומשכחת סקילה"
+   },
+   "problem": "The line says 'by itself without money, and you find stoning'. The English belongs to Rashi 30 and says the opposite of this comment.",
+   "fix": "by itself without money, and you find stoning"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and that does need relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "וההיא לא בעיא ביאה"
+   },
+   "problem": "Rashi says that betrothal by document does not need relations.",
+   "fix": "and that does not need relations"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "In this discussion, the exact form of \"and has relations with her\" shows that more than one thing is learned from it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מאי ובעלה שמע מינה תרתי"
+   },
+   "problem": "This belongs to the discussion on lines 30 to 39. The topic on lines 1 to 5 never mentions that phrase.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Giddel and Ravina say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושלא מדעתה רבא ורבינא אמרי מקודשת"
+   },
+   "problem": "Those who say she is betrothed are Rava and Ravina.",
+   "fix": "Rava and Ravina say"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Giddel and Ravina; Rav Pappa and Rav Sherevya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושלא מדעתה רבא ורבינא אמרי מקודשת"
+   },
+   "problem": "The first speaker is Rava, not Rav Giddel.",
+   "fix": "Rava and Ravina; Rav Pappa and Rav Sherevya"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Giddel and Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושלא מדעתה רבא ורבינא אמרי מקודשת"
+   },
+   "problem": "The view that she is betrothed is that of Rava and Ravina.",
+   "fix": "Rava and Ravina"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "as in the statement of Rava in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "וכדרב גידל אמר רב"
+   },
+   "problem": "The statement in the name of Rav is Rav Giddel's.",
+   "fix": "as in the statement of Rav Giddel in the name of Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rava, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   },
+   "problem": "The speaker is Rav Giddel.",
+   "fix": "Rav Giddel, in the name of Rav"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "According to Rabbi Yochanan, \"be'ulat ba'al\" teaches that he becomes her husband through relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעולת בעל מלמד שנעשה לה בעל על ידי בעילה"
+   },
+   "problem": "This is the next topic's lesson, on lines 19 to 22. It has nothing to do with a document written without her consent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "א\"ל אביי עד כאן לא פליגי רבי ורבנן"
+   },
+   "problem": "The rejection is Abaye's. Rav Nachman bar Yitzchak speaks only from line 28.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ובעלה שמע מינה תרתי"
+   },
+   "problem": "The Gemara says learn two things: betrothal through relations and the exclusion of the maidservant.",
+   "fix": "two things"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "betroths one of three sisters without saying which",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מקדש אחת משתי אחיות"
+   },
+   "problem": "Rashi's case is one of two sisters.",
+   "fix": "betroths one of two sisters without saying which"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "compares what the Mishnah says with what it could have said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "א\"כ לכתוב רחמנא ובעל מאי ובעלה"
+   },
+   "problem": "The wording compared is the Torah verse's, not a Mishnah's.",
+   "fix": "compares what the verse says with what it could have said"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; contradicts learning.resolution",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ומי אית ליה לרבי האי סברא"
+   },
+   "problem": "The topic ends in an open question and no ruling is stated; no Rabbi Yehuda is named as a party, only Rabbi.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 632,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta and Bava Batra references in the shown English and Rashi's Ketubot reference were not looked up."
+ ]
+}

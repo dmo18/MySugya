@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "53a",
- "candidateFingerprint": "af5e8dfd36323e6f38800935f4adb403eb59b37264191420b015b618fc372554",
+ "candidateFingerprint": "559813adfb9007485ed54ce547e9f440dc4495534f9c524fae529fe6f13e390e",
  "layerFingerprints": {
-  "writeup": "9ef116c450c47375242dfe31eb8c2591a95625c0b54672f73dc2968be80eb073",
+  "writeup": "4ec1d0569f6c720eaef2f9cf0aa805b663f0d60313169a359c5a423a686f4a59",
   "rashiEn": "13546772affaf1ebb8156d1a364d806208068cd101432f51c41eee70ffc2c5b7",
   "rashiLink": "4e8d007d9ec83d8ccda2bbc9fb831e5d84f3724289dba41f55281cbba8363a29",
   "segmentEn": "81c7f2927bad468a8176d68c71cc77114337ff1518bf3665504c3ff326c4f98f",
@@ -145,12 +145,79 @@
     "handback": "b6772518f9813b0a0907e451801ff45e69f0067fb5fdd943fed485a94b801dff"
    },
    "ledgerEntries": 270,
-   "ledgerClaims": 391,
+   "ledgerClaims": 391
+  },
+  {
+   "reviewId": "mc1-53a-c3",
+   "contextId": "aeb4a78f5c3599f9f",
+   "role": "confirmation",
+   "candidateFingerprint": "559813adfb9007485ed54ce547e9f440dc4495534f9c524fae529fe6f13e390e",
+   "reviewerModel": "opus",
+   "agentId": "aeb4a78f5c3599f9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "43827221eb72c0ec7437d41e43dd651be40dc2a5d9b09e76475a9bfcb4fc4d82",
+    "handback": "9ee4396be7351cf8e18109de57413f8f0ede2d7b1f7e2e3fa6bce3de9eea8a44",
+    "key": "1514fdced48d4d3a0aa6cb54e49be79cab31a680efc4adda5eea4f543f231f6d"
+   }
+  },
+  {
+   "reviewId": "mc1-53a-c4",
+   "contextId": "acfa5223c900c4059",
+   "role": "confirmation",
+   "candidateFingerprint": "559813adfb9007485ed54ce547e9f440dc4495534f9c524fae529fe6f13e390e",
+   "reviewerModel": "sonnet",
+   "agentId": "acfa5223c900c4059",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3be05f852e682bcd7601b0904063d6f101fbb340ba9a67cc6fd116327a0d9750",
+    "handback": "63b8f2f96a3869f67e1f664fa42744bd70275b38789315b65c950f1dcd0c279e",
+    "key": "3a9486eeba94ca026f41d1515d353f9d2b2df302193166ef5da1e75fc461929a"
+   }
+  },
+  {
+   "reviewId": "mc1-53a-l3",
+   "contextId": "a026185e6f013867c",
+   "role": "ledger",
+   "candidateFingerprint": "559813adfb9007485ed54ce547e9f440dc4495534f9c524fae529fe6f13e390e",
+   "reviewerModel": "sonnet",
+   "agentId": "a026185e6f013867c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0065837a65dc2f6141a168c3c5da57724f4b70e9de12d34e3c76b3b52a7f3b8f",
+    "handback": "aeac947645b2c45342c76382770e4b9a7dbba60168a4dc5abaf9538c6b03fe4e"
+   },
+   "ledgerEntries": 270,
+   "ledgerClaims": 340,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "a248f87d4cfe95a31b3b0d02be5892596ae132a268bae496714db0c462789d94",
- "independentRulingsSha256": "7d001413b9a691f475ed636a0707ddbf749cd0718892157e4807220d86e07256",
+ "adjudicationSha256": "8148cdc241fdbe949985da9915827568b21d676a8a776d780159c31473fdfe21",
+ "independentRulingsSha256": "b368cc7d6a051d6d74c2aa0c99670593ab9c0d201e40ee69d85465ac0e75cd1a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -163,5 +230,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what each verse about sharing teaches, what the baraita about the modest would have shown, and why other priestly gifts are compared."
+ ]
 }

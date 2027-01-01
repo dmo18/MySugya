@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "78b",
- "candidateFingerprint": "e0fbda51bcabbeb9da7823035f062d321c7974b9b23ba5f88d531bedd8fe0255",
+ "candidateFingerprint": "2d10730195250bf038747af825ea9b752f48b27deff37bf198f832e0b87c98c7",
  "layerFingerprints": {
-  "writeup": "ef3c0f9f4e96ddeec2e8ac47f4031c1ea62a5a3ff80ca38ace7addc83702f3a4",
+  "writeup": "e20381f20ff1b82a6ce75686fd4f7441347588ee9e448fca597cb114d3f1f48b",
   "rashiEn": "a1860ffe70bcf0f1a7cc82c9d2676d804cb8106eb74223618371d519a432f025",
   "rashiLink": "071029e84fc9584b639fd2acb6974dceec6a598e199764b1564cfc44714e04a6",
   "segmentEn": "1e2af8ad45ebe07c4f0413f5616e96d12de3dce8e388e45b76819639fca9007b",
@@ -189,12 +189,79 @@
     "handback": "5f79012fb9f2bd8077426e223b759b891c7dd7250a45322dbf111920754278f3"
    },
    "ledgerEntries": 338,
-   "ledgerClaims": 479,
+   "ledgerClaims": 479
+  },
+  {
+   "reviewId": "mc1-78b-c5",
+   "contextId": "aeb4a78f5c3599f9f",
+   "role": "confirmation",
+   "candidateFingerprint": "2d10730195250bf038747af825ea9b752f48b27deff37bf198f832e0b87c98c7",
+   "reviewerModel": "opus",
+   "agentId": "aeb4a78f5c3599f9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "be9752e623fc0e5ebd2cc8a368f7a94b876d077978b99a0362e58703c7380cb0",
+    "handback": "9ee4396be7351cf8e18109de57413f8f0ede2d7b1f7e2e3fa6bce3de9eea8a44",
+    "key": "16e2566f0daa02f7060e187f3f7ea82f0414cc65df9302502278a5019ac13af3"
+   }
+  },
+  {
+   "reviewId": "mc1-78b-c6",
+   "contextId": "acfa5223c900c4059",
+   "role": "confirmation",
+   "candidateFingerprint": "2d10730195250bf038747af825ea9b752f48b27deff37bf198f832e0b87c98c7",
+   "reviewerModel": "sonnet",
+   "agentId": "acfa5223c900c4059",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c83c00eb53f24578472b8728eac7305da5d5832ff5bc5dc8930b628ec30cb41d",
+    "handback": "63b8f2f96a3869f67e1f664fa42744bd70275b38789315b65c950f1dcd0c279e",
+    "key": "6223444eb578707eba8b48a80f0401e65a93cd363c23a2d1a29b06cfb1514a0e"
+   }
+  },
+  {
+   "reviewId": "mc1-78b-l3",
+   "contextId": "a026185e6f013867c",
+   "role": "ledger",
+   "candidateFingerprint": "2d10730195250bf038747af825ea9b752f48b27deff37bf198f832e0b87c98c7",
+   "reviewerModel": "sonnet",
+   "agentId": "a026185e6f013867c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "aa1e201ff9a93d48d03de64e65d2a66004fa307d66b95ca79fb26642ed1e5646",
+    "handback": "aeac947645b2c45342c76382770e4b9a7dbba60168a4dc5abaf9538c6b03fe4e"
+   },
+   "ledgerEntries": 338,
+   "ledgerClaims": 403,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "f4ea8cdd7c10fdab24061cea3920459d8e7e3c4670a087a885ecdeb3acf4f67c",
- "independentRulingsSha256": "4e9d2a022242369882a7e8cb8890fb3f98f49e9fc6d511ea8e8e7f76f476598e",
+ "adjudicationSha256": "6fc0240e30f3f36bccbdfe9ff5cd75214e6cc81996b6f2a6be6ffa2eee6179f2",
+ "independentRulingsSha256": "be4f403238585f06cc6d078f5f27b2d4f6143b9cd8605a3a022666e136de3a39",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -209,6 +276,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what acting like Rabbi Eliezer ben Yaakov means for a priest who asks, and why the verse about recognizing the firstborn is needed."
  ]
 }

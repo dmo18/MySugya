@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-18b-c3",
+ "daf": "18b",
+ "pageReading": "Lines 1-3: in the baraita on bevigdo, begun on 18a, Rabbi Akiva says that once the master spread his garment over her the father may not sell her, and Rabbi Eliezer that once he betrayed her by a sale he may not sell her again. 3-6: the dispute is written form, read form, or both (Rabbi Shimon). 6-8: Rabba bar Avuh asks whether yiud makes marriage or betrothal, with three practical differences. 8-13: proof for betrothal from the garment teaching. 13-16: Rav Nachman bar Yitzchak: it speaks of ordinary betrothal. 16-19: baraita on selling to relatives and agreement about a widow to a High Priest. 19-23: which widow. 23-27: Rav Amram in the name of Rabbi Yitzchak: widowed from yiud, following Rabbi Yosei son of Rabbi Yehuda; proof against marriage. 27-33: betrothal is equally hard, so distinguish hers from her father's, and the same for marriage. 33-35: granted betrothal from betrothal, but marriage from marriage, cut off with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "concerning vows, that the verse removed her from his authority:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא יעדה וחזרה אצל אב"
+   },
+   "problem": "The line says the opposite case: if the master did not designate her and she went back to her father, he may sell her again. The English belongs to Rashi 45.",
+   "fix": "if he did not designate her and she went back to [her] father, he may sell her again,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "if he did not designate her and she went back to [her] father, he may sell her again,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לענין נדרים דאפקה קרא מרשותיה"
+   },
+   "problem": "The line says that we find this concerning vows, where the verse removed her from the father's authority. The English belongs to Rashi 11.",
+   "fix": "concerning vows, that the verse removed her from his authority:"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "does refer to designation but to the betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "לאו בייעוד קאי אלא בקידושי"
+   },
+   "problem": "Rashi says it does NOT refer to designation but to the betrothal of an ordinary minor.",
+   "fix": "does not refer to designation but to the betrothal"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "takes hold with those permitted by a [plain] prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "דקידושין תופסין בחייבי לאוין"
+   },
+   "problem": "Chayavei lavin are women forbidden by a prohibition, not permitted.",
+   "fix": "takes hold with those forbidden by a [plain] prohibition"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "as in the Mishnah \"she seized him by his garment\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כמו ותתפשהו בבגדו"
+   },
+   "problem": "Rashi quotes a verse, Genesis 39, not a Mishnah.",
+   "fix": "as in the verse \"she seized him by his garment\" (Genesis 39)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "Does yiud make a full marriage or a betrothal? A teaching that may be speaking of an ordinary betrothal does not prove the answer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "יעוד נישואין עושה או אירוסין עושה"
+   },
+   "problem": "This is the next topic's question and takeaway. Nothing in this topic's dispute about the word deals with what yiud makes.",
+   "fix": "Delete these two sentences."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; contradicts learning.resolution",
+   "quote": "The halacha follows Rabbi Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ר\"א סבר יש אם למסורת ור\"ע סבר"
+   },
+   "problem": "The Gemara only explains the three views and rules for none of them; the topic's own resolution says it does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "between the three scenes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שפירש טליתו עליה"
+   },
+   "problem": "Only two scenes are described and the word has two meanings here, garment and betrayal.",
+   "fix": "between the two scenes"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "three different words in the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "יש אם למסורת ור\"ע סבר יש אם למקרא"
+   },
+   "problem": "The two sages named give two explanations of one word; 'three different words' matches nothing in the dispute.",
+   "fix": "two different words in the verse",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "from what the rule seems to leave forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הא יעודי מייעד לה"
+   },
+   "problem": "The inference is from what the rule leaves permitted: he may still designate her.",
+   "fix": "from what the rule seems to leave permitted"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The answer that the teaching deals with an ordinary betrothal is Rav Nachman bar Yitzchak's. Rabba bar Avuh asked the question.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yitzchak, reported by Rabbi Yosei, explains that she was betrothed by yiud, according to Rav Amram son of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ואמר רב עמרם א\"ר יצחק"
+   },
+   "problem": "The names are swapped. Rav Amram reports Rabbi Yitzchak, and the view about the original money is that of Rabbi Yosei son of Rabbi Yehuda.",
+   "fix": "Rabbi Yitzchak, reported by Rav Amram, explains that she was betrothed by yiud, according to Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yitzchak, reported by Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואמר רב עמרם א\"ר יצחק"
+   },
+   "problem": "The reporter is Rav Amram.",
+   "fix": "Rabbi Yitzchak, reported by Rav Amram"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "it follows Rav Amram son of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואליבא דרבי יוסי ברבי יהודה"
+   },
+   "problem": "The view followed is that of Rabbi Yosei son of Rabbi Yehuda.",
+   "fix": "it follows Rabbi Yosei son of Rabbi Yehuda"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 487,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's references to Sanhedrin, Bekhorot and the Mekhilta were not looked up."
+ ]
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "53b",
- "candidateFingerprint": "511df31062a295a66b6427f94bc3e0cc9a5e78c530f3ddebcf17ec050cb5035e",
+ "candidateFingerprint": "754fa23eb0f1f35b6cd8a9b205de3428f499c569682cd5631a027e0b95f63a48",
  "layerFingerprints": {
-  "writeup": "26b89987d93b3ea34ba2c8c04a7e9ab5b2ba64b572541c409d345cd0ff405b64",
+  "writeup": "5006d0cdf8837b90394efcf03aac65a2c3c90df96222a426e88bb29b416a9d9c",
   "rashiEn": "da72492fcd96e2c7f6bf4a5e819ea5d68526f4d5c3be60744e10ac223f5b0622",
   "rashiLink": "e477e24a52905675229b21cc9f2b910229282a131beed585bf64c94c51e7ba02",
   "segmentEn": "de7c4c0e963d52223c5fd1a86141f1b89bd75de74ad2761cce0d667e683c95ee",
@@ -78,12 +78,79 @@
     "handback": "4a5f888e48213f73501dc4c68af92bac6251c4d51b225b5064a6c8d4ce680b36"
    },
    "ledgerEntries": 225,
-   "ledgerClaims": 373,
+   "ledgerClaims": 373
+  },
+  {
+   "reviewId": "mc1-53b-c1",
+   "contextId": "aeb4a78f5c3599f9f",
+   "role": "confirmation",
+   "candidateFingerprint": "754fa23eb0f1f35b6cd8a9b205de3428f499c569682cd5631a027e0b95f63a48",
+   "reviewerModel": "opus",
+   "agentId": "aeb4a78f5c3599f9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "61b48c31b2ce9aa3a8eb83d41101c8d2a200d488f605b6df221cab31c2df38d6",
+    "handback": "9ee4396be7351cf8e18109de57413f8f0ede2d7b1f7e2e3fa6bce3de9eea8a44",
+    "key": "806893bfcac22b576740d9ba0af8c70751c2a858d63793ac69c9902c8317ebaa"
+   }
+  },
+  {
+   "reviewId": "mc1-53b-c2",
+   "contextId": "acfa5223c900c4059",
+   "role": "confirmation",
+   "candidateFingerprint": "754fa23eb0f1f35b6cd8a9b205de3428f499c569682cd5631a027e0b95f63a48",
+   "reviewerModel": "sonnet",
+   "agentId": "acfa5223c900c4059",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d7e1cbf1cdfdbd256039f93faa59316ed62d0a76226168742d2e62a4fccf69e3",
+    "handback": "63b8f2f96a3869f67e1f664fa42744bd70275b38789315b65c950f1dcd0c279e",
+    "key": "2b0cd10ffbbc5fb7e1802fda05e0d1c5c6b5e83b11662680bf260ae51fb4c0e7"
+   }
+  },
+  {
+   "reviewId": "mc1-53b-l2",
+   "contextId": "a026185e6f013867c",
+   "role": "ledger",
+   "candidateFingerprint": "754fa23eb0f1f35b6cd8a9b205de3428f499c569682cd5631a027e0b95f63a48",
+   "reviewerModel": "sonnet",
+   "agentId": "a026185e6f013867c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "4e1560e0efbab04ed2a4ba8f83d8e840116b01c7315b5767fa9a41f0835480d3",
+    "handback": "aeac947645b2c45342c76382770e4b9a7dbba60168a4dc5abaf9538c6b03fe4e"
+   },
+   "ledgerEntries": 225,
+   "ledgerClaims": 301,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0c8e13ebb5d0db681fb8e0ad12886e968c63daa5b22d2cda9439c48254ce0c9f",
- "independentRulingsSha256": "3758493049f01b6ffe728928478507fd78574f2a4b2c4f302e24825bd4745594",
+ "adjudicationSha256": "a500896873c4eedaa3590c53984acd6d275f703d8b7761e265a3a68f5550bb48",
+ "independentRulingsSha256": "d5dc06050b93c80c61dc15530998bfe83fb030004b69551a8642fb1e366e4a68",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -96,5 +163,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why each side needs a reason for the two clauses, what the risk of the road is, and who committed misuse in each view of the storekeeper."
+ ]
 }

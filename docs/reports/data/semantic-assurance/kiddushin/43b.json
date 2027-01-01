@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "43b",
- "candidateFingerprint": "6941de0fbe720d4bc2a6fbc31ccd8f69d5cf616971f206c18540b3764e449bef",
+ "candidateFingerprint": "5dea0f66704205128af2c0d70db61587128520eb4a961e282459cd14ae1b6253",
  "layerFingerprints": {
-  "writeup": "33f44105ee0e3a0f9e7463bd592f217449a6b2ff60d2ace54aecfe6061c0165c",
+  "writeup": "9392054e594d4e607f7b27654dac24a98f383742822df954da3b307b2898b554",
   "rashiEn": "821a9ef8fe6688b00ce2956c45d152f53da58f949bf8978a54f7fcecd304a68e",
   "rashiLink": "f1b58f29fe4d290ae0fcb58722d9a74ce3bbc006980b0ac8e203a7d1b89304a9",
   "segmentEn": "697a9e050f94e24a70bc6e1269c86a9ad8dda59467c9a6b2b523d29aac7dd233",
@@ -138,12 +138,88 @@
     "handback": "70be894bfee904beefc467983c23233c22dfe6fe293f7b80cb1bc4540701a09c"
    },
    "ledgerEntries": 146,
-   "ledgerClaims": 246,
+   "ledgerClaims": 246
+  },
+  {
+   "reviewId": "mc1-43b-c3",
+   "contextId": "a9a892ce99f9143fe",
+   "role": "confirmation",
+   "candidateFingerprint": "5dea0f66704205128af2c0d70db61587128520eb4a961e282459cd14ae1b6253",
+   "reviewerModel": "opus",
+   "agentId": "a9a892ce99f9143fe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "edf8765644f67814fa3fff93972daa2469e5c3944aa34e4708de7b60710b7fe8",
+    "handback": "e6861c57456c2338aa38b880d48d96c972fbb2dabf7b94320f5af59e14862cf0",
+    "key": "0ef305ac3616719c8bee14869647792eb0f54ff8f5cd8160e676014482c28216"
+   }
+  },
+  {
+   "reviewId": "mc1-43b-c4",
+   "contextId": "a300471da994a72b8",
+   "role": "confirmation",
+   "candidateFingerprint": "5dea0f66704205128af2c0d70db61587128520eb4a961e282459cd14ae1b6253",
+   "reviewerModel": "sonnet",
+   "agentId": "a300471da994a72b8",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F22"
+    ]
+   },
+   "evidence": {
+    "findings": "41eeee308c82307420f7c70dea58bc4028a1cfedd22da5c16fa503b0ea4913fe",
+    "handback": "32c9d38761d3be05d46952cfc7d07674cebf063a5c0046975811a9c07ed5b24a",
+    "key": "81fbb2f33b972c0acc3a324cc1295781e40e12ecda719a4f23314ad84d8cc629"
+   }
+  },
+  {
+   "reviewId": "mc1-43b-l2",
+   "contextId": "a3338854485c44bc0",
+   "role": "ledger",
+   "candidateFingerprint": "5dea0f66704205128af2c0d70db61587128520eb4a961e282459cd14ae1b6253",
+   "reviewerModel": "sonnet",
+   "agentId": "a3338854485c44bc0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "c779bfe9fdd4776d82263766ddf75bbeb519d081973b6126d7f095dbbb0933c3",
+    "handback": "d62b83a2f7907a5a6da9af5e70d6839ae4e392b5caf97f500151339ac024ed3a"
+   },
+   "ledgerEntries": 146,
+   "ledgerClaims": 217,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "830ec958a72c8f9afb25b11de1780a8e7566a08ba85471279920db8af21f73e5",
- "independentRulingsSha256": "35fba18611c9484d527c5ac805f758797d35a27df6805acbab927bac872b4909",
+ "adjudicationSha256": "1b899011375cbdd50bfa46fb0b42031662840b3e351cf06e8c28022a0d95a051",
+ "independentRulingsSha256": "451b9cfcc54f6d1f59c76c2ef717ea0751f34c8720e66bd6acd70ffc224746b0",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -153,13 +229,19 @@
   "mc1-43b-d1 F16",
   "mc1-43b-d2 F11",
   "mc1-43b-c1 F14",
-  "mc1-43b-c2 F13"
+  "mc1-43b-c2 F13",
+  "mc1-43b-c3 F14",
+  "mc1-43b-c3 F15",
+  "mc1-43b-c4 F22"
  ],
  "ownerLayerFlags": [
   "mc1-43b-d1 F16 segments[kiddushin-043b-l26].en says \"baraita\" where the Hebrew has ותנן. Two blind outside checkers (opus, sonnet, 2026-12-22) looked at it and both kept Sefaria's word: the text quoted is a baraita, and Kollel Iyun Hadaf says ותנן should read ותניא here. Not corrected. See docs/reports/english-correction-kiddushin-44a.md.",
   "mc1-43b-d2 F11 segments[kiddushin-043b-l26].en says \"baraita\" where the Hebrew has ותנן. Two blind outside checkers (opus, sonnet, 2026-12-22) looked at it and both kept Sefaria's word: the text quoted is a baraita, and Kollel Iyun Hadaf says ותנן should read ותניא here. Not corrected. See docs/reports/english-correction-kiddushin-44a.md.",
   "mc1-43b-c1 F14 segments[kiddushin-043b-l26].en says \"baraita\" where the Hebrew has ותנן. Two blind outside checkers (opus, sonnet, 2026-12-22) looked at it and both kept Sefaria's word: the text quoted is a baraita, and Kollel Iyun Hadaf says ותנן should read ותניא here. Not corrected. See docs/reports/english-correction-kiddushin-44a.md.",
-  "mc1-43b-c2 F13 segments[kiddushin-043b-l26].en says \"baraita\" where the Hebrew has ותנן. Two blind outside checkers (opus, sonnet, 2026-12-22) looked at it and both kept Sefaria's word: the text quoted is a baraita, and Kollel Iyun Hadaf says ותנן should read ותניא here. Not corrected. See docs/reports/english-correction-kiddushin-44a.md."
+  "mc1-43b-c2 F13 segments[kiddushin-043b-l26].en says \"baraita\" where the Hebrew has ותנן. Two blind outside checkers (opus, sonnet, 2026-12-22) looked at it and both kept Sefaria's word: the text quoted is a baraita, and Kollel Iyun Hadaf says ותנן should read ותניא here. Not corrected. See docs/reports/english-correction-kiddushin-44a.md.",
+  "mc1-43b-c3 F14 (S2), segments[kiddushin-043b-l26].en: Hebrew: ותנן. Sefaria's English calls a baraita what the Gemara introduces as a Mishnah. Our own text calls it a source on the next amud and is not affected. Owner's layer; waits for an outside check.",
+  "mc1-43b-c3 F15 (S2), segments[kiddushin-043b-l14].en: Hebrew: אלא אביה מקבל את גיטה. Sefaria's English adds a rule for a young woman who can acquire on her own, which neither the Hebrew nor Rashi gives. Owner's layer; the line gets the doubt label.",
+  "mc1-43b-c4 F22 (S2), segments[kiddushin-043b-l26].en: Hebrew: ותנן. Sefaria's English calls a baraita what the Gemara introduces as a Mishnah. Our own text calls it a source on the next amud and is not affected. Owner's layer; waits for an outside check."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -169,6 +251,7 @@
   "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "No Rashi helper English of this page was changed."
+  "No Rashi helper English of this page was changed.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why two agents who make her forbidden are believed, what Rav Nachman holds about a loan, why the oath makes them affected, and what the objection from ma'amar attacks."
  ]
 }

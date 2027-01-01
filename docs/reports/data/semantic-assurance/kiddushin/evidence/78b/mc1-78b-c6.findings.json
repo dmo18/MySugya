@@ -1,0 +1,461 @@
+{
+ "reviewId": "mc1-78b-c6",
+ "daf": "78b",
+ "pageReading": "1-7: Rav Nachman and Rava (begun on 78a) on Ezekiel 44:22: beginning High Priest, end ordinary priest; Samuel parallel. 7-15: Gemara on 'widow of a priest': of the other priests (baraita); Rabbi Yehuda: of those who can marry into priesthood. 15-23: Rabbi Yosei; halacha like him; priests' stringency; Huna via Rav Nachman. 24-27: Mishnah, parents not believed, Rabbi Yehuda: believed. 27-32: Gemara on 'even both'. 32-38: baraita, Rabbi Yehuda from yakir; Sages disagree. 38-46: Rav Nachman bar Yitzchak; identification; property that comes later; Rabbi Meir and dying man. 46-50: Mishnah, agent and father; unknown order cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir says they are.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "From here Rabbi Meir said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for Rabbi Meir it is clear why",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בשלמא לרבי יהודה היינו דכתיב"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir compares saying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "which Rabbi Meir takes as making a father believed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "teach for Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יהודה אומר נאמנים"
+   },
+   "problem": "The Sage who says the parents are believed, and who expounds 'yakir', is Rabbi Yehuda, not Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "and, for Rabbi Yehuda, property that comes to him when he is dying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולרבי מאיר דאמר אדם מקנה"
+   },
+   "problem": "The Sage who says one can transfer what has not come into the world, and for whom the dying-man case is needed, is Rabbi Meir, not Rabbi Yehuda.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[13].text",
+    "sugyot[2].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rabbi Yehuda, who says that a person can transfer something",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולרבי מאיר דאמר אדם מקנה"
+   },
+   "problem": "The Sage who says one can transfer what has not come into the world, and for whom the dying-man case is needed, is Rabbi Meir, not Rabbi Yehuda.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[14].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi explains that Rabbi Yehuda agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולרבי מאיר דאמר אדם מקנה"
+   },
+   "problem": "The Sage who says one can transfer what has not come into the world, and for whom the dying-man case is needed, is Rabbi Meir, not Rabbi Yehuda.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולרבי מאיר דאמר אדם מקנה"
+   },
+   "problem": "The Sage who says one can transfer what has not come into the world, and for whom the dying-man case is needed, is Rabbi Meir, not Rabbi Yehuda.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permits / forbids)",
+   "quote": "while the end forbids a widow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והאלמנה אשר תהיה אלמנה מכהן יקחו"
+   },
+   "problem": "The end of the verse permits taking a widow; that is why it must speak of an ordinary priest.",
+   "fix": "while the end permits a widow"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three new points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "מיבעיא קאמר לא מיבעיא איהו"
+   },
+   "problem": "The Gemara gives two points (even the mother; even a fetus), and the answer lists only two.",
+   "fix": "What two new points"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "וחכמים אומרים אינו נאמן"
+   },
+   "problem": "The page states no ruling between Rabbi Yehuda and the Sages.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita goes by the order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מתני' מי שנתן רשות לשלוחו"
+   },
+   "problem": "This is the Mishnah, not a baraita.",
+   "fix": "The Mishnah goes by the order"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "In this case, asking beforehand and having already married are treated differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "נשא אין מוציאים אותה ממנו"
+   },
+   "problem": "This is the ruling of the second topic (lines 21-23), placed in the topic on the father and agent.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker the page does not name",
+   "quote": "Rav Nachman (continued from 78a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והאלמנה אשר תהיה אלמנה מכהן"
+   },
+   "problem": "The Rav Nachman and Rava exchange ends with the Samuel answer; the question on the widow of a priest is the anonymous Gemara's.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permitted / forbidden)",
+   "quote": "a widow who would be forbidden to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ואלמנה שתהא מותרת לכהן"
+   },
+   "problem": "Rashi says permitted.",
+   "fix": "And a widow who would be permitted to a priest"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else",
+   "quote": "the firstborn's right: \"Afterward\" - after he said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "אם היתה אלמנת כהן תינשא לכהן"
+   },
+   "problem": "This English belongs to entry 59.",
+   "fix": "if she was the widow of a priest, she may be married to a priest;"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else",
+   "quote": "if she was the widow of a priest, she may be married to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "לאחר מיכן. לאחר שאמר"
+   },
+   "problem": "This English belongs to entry 17.",
+   "fix": "the firstborn's right: \"Afterward\" - after he said"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "\"And if it is known\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "ואם אינו ידוע"
+   },
+   "problem": "The lemma is 'and if it is not known'.",
+   "fix": "\"And if it is not known\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 753,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "78a beyond the context lines given"
+ ]
+}

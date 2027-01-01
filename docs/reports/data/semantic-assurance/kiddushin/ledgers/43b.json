@@ -1,7 +1,7 @@
 {
  "module": "kiddushin",
  "daf": "43b",
- "candidateFingerprint": "6941de0fbe720d4bc2a6fbc31ccd8f69d5cf616971f206c18540b3764e449bef",
+ "candidateFingerprint": "5dea0f66704205128af2c0d70db61587128520eb4a961e282459cd14ae1b6253",
  "topics": [
   {
    "sugyaId": "kiddushin-043b-s01",
@@ -9,94 +9,94 @@
     "startVilnaLine": 1,
     "endVilnaLine": 14
    },
-   "dafEndState": "MID_SENTENCE",
+   "dafEndState": "MID_ARGUMENT",
    "continuity": {
     "continuesFromPreviousAmud": true,
     "previousAmud": "43a",
     "startVilnaLine": 50,
-    "endVilnaLine": 50,
-    "justification": "43b opens in the middle of Rav Nachman's statement: 43a line 50 gives it for betrothal and divorce, and line 1 here adds 'and so in monetary law' with no new speaker formula."
+    "endVilnaLine": 51,
+    "justification": "Line 1 opens mid-sentence with 'and so in monetary law', completing Rav Nachman's statement that begins at 43a line 50 and breaks off with its first word on line 51."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every field of the loan topic against lines 1 to 14; none states something these lines or Rashi 1 to 36 contradict."
+     "note": "Read every s01 field against lines 1 to 14; no slip left."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked the six step speakers: Rav Nachman for line 1 (named in Rashi 3) and the anonymous Gemara for the rest."
+     "note": "Step speakers checked: Rav Nachman carried from 43a, the rest anonymous Gemara."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "The step 1 label and the background item both credit Rav Nachman; no other field names a different speaker."
+     "note": "Only step-01 and the background name Rav Nachman, consistently."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Checked aha, blocker, anchor and misconception: each keeps the believed stage before the oath and the swearing stage after it."
+     "note": "Takeaway, aha moment and anchor all agree that heset ends the agents' credibility."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "The topic does close, on line 14 with the borrower paying, so the resolution and bottom line are not premature."
+     "note": "Closure after heset is stated on lines 12 to 14, so no false closure."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The loan topic ends mid amud on line 14 and nothing in it draws on 44a."
+     "note": "Nothing in s01 draws on 44a."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked the added explanations (debt sent through two, having to swear on 'we returned it'); they are Rashi 1 and 22 to 23 and are credited to Rashi."
+     "note": "Rashi-based points are marked as Rashi's and found in entries 1 to 35."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "The two questions, divorce against money and the oath of heset, are answered by lines 4 to 5 and 12 to 14."
+     "note": "Both quizzes compared with lines 4 to 5 and 12 to 14."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "The bottom line repeats lines 12 to 14 part by part: agents swear, lender swears, borrower pays."
+     "note": "finalRuling matches lines 12 to 14."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "The first half of the page summary matches the necessity analysis, the repayment question and the oath in their order."
+     "note": "Page summary compared with lines 1 to 28."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "The learning fields were compared with lines 6 to 14 and Rashi 8 to 29 and agree with them."
+     "note": "Six learning fields compared with lines 6 to 14."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The one misconception, that the agents' word ends the matter, is corrected by the lender's oath and payment on lines 13 to 14."
+     "note": "The misconception's correction matches the heset passage."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The 43a link says it gives the ruling for betrothal and divorce, which 43a line 50 does."
+     "note": "The 43a related reason matches its closing lines."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The sequence picture shows handing over, two oaths and payment, with no added event."
+     "note": "Sequence item matches lines 12 to 14."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each step and quiz link was read on its Vilna line (1 to 6, 8, 10 to 14) and the noted words stand there."
+     "note": "Source link lines 1 to 14 checked against their notes."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All links fall within lines 1 to 14; the 43a material is only in the background and related items and the continued-speaker label."
+     "note": "All refs fall between lines 1 and 14."
     }
    ],
    "entries": [
@@ -106,25 +106,14 @@
      "value": "Affected by their testimony: people who have a stake in what they testify.",
      "claims": [
       {
-       "claim": "the agents are called affected by their testimony",
+       "claim": "a stake in what one testifies makes one an affected witness",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         8
+         7
         ],
-        "quote": "הני נוגעים בעדות נינהו"
-       }
-      },
-      {
-       "claim": "their stake: if they do not testify the lender got it, the borrower claims it from them",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         10
-        ],
-        "quote": "שאם לא יאמרו מעידין אנו שקבלם המלוה אמר להן לוה פרעוני"
+        "quote": "הני נוגעים בעדות"
        }
       }
      ],
@@ -137,7 +126,7 @@
      "value": "נוגעים בעדות",
      "claims": [
       {
-       "claim": "the term as printed",
+       "claim": "term as printed about the agents",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -157,11 +146,14 @@
      "value": "nog'im be'edut",
      "claims": [
       {
-       "claim": "nog'im be'edut transliterates the pointed words",
+       "claim": "transliterates nog'im be'edut",
        "hebrew": {
-        "src": "s",
-        "lines": "kiddushin-043b-l06",
-        "quote": "נוֹגְעִים בְּעֵדוּת"
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נוגעים בעדות"
        }
       }
      ],
@@ -174,7 +166,7 @@
      "value": "An oath instituted by the Sages. Rashi: they imposed it even on one who does not admit part of the claim.",
      "claims": [
       {
-       "claim": "the oath of heset was instituted by the Sages",
+       "claim": "the Sages instituted this oath",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -185,14 +177,14 @@
        }
       },
       {
-       "claim": "Rashi: imposed even on one who does not admit part",
+       "claim": "Rashi: imposed even without partial admission",
        "hebrew": {
         "src": "r",
         "lines": [
-         17,
-         19
+         18,
+         18
         ],
-        "quote": "שאפילו מי שאינו מודה במקצת הטילו עליו שבועה"
+        "quote": "מי שאינו מודה במקצת הטילו עליו"
        }
       }
      ],
@@ -205,7 +197,7 @@
      "value": "שבועת היסת",
      "claims": [
       {
-       "claim": "the oath's name as printed",
+       "claim": "the oath named on the page",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -225,11 +217,14 @@
      "value": "shevuat heset",
      "claims": [
       {
-       "claim": "shevuat heset transliterates the pointed construct phrase",
+       "claim": "transliterates shevuat heset",
        "hebrew": {
-        "src": "s",
-        "lines": "kiddushin-043b-l12",
-        "quote": "שְׁבוּעַת הֶיסֵּת"
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שבועת היסת"
        }
       }
      ],
@@ -242,7 +237,7 @@
      "value": "A betrothed young woman who is not yet married.",
      "claims": [
       {
-       "claim": "she is a betrothed na'arah",
+       "claim": "a young woman who is betrothed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -253,14 +248,14 @@
        }
       },
       {
-       "claim": "Rashi: this is from betrothal only, not from marriage",
+       "claim": "before marriage, since from marriage her father has no authority",
        "hebrew": {
         "src": "r",
         "lines": [
-         41,
+         42,
          42
         ],
-        "quote": "ודוקא מן האירוסין אבל מן הנישואין היא ולא אביה"
+        "quote": "דמשנשאת אין לאביה רשות בה"
        }
       }
      ],
@@ -273,7 +268,7 @@
      "value": "נערה המאורסה",
      "claims": [
       {
-       "claim": "the printed term for a betrothed na'arah",
+       "claim": "phrase of the cited mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -293,11 +288,14 @@
      "value": "na'arah hame'orasah",
      "claims": [
       {
-       "claim": "na'arah hame'orasah transliterates the pointed words",
+       "claim": "transliterates na'arah hame'orasah",
        "hebrew": {
-        "src": "s",
-        "lines": "kiddushin-043b-l14",
-        "quote": "נַעֲרָה הַמְאוֹרָסָה"
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "נערה המאורסה"
        }
       }
      ],
@@ -310,14 +308,14 @@
      "value": "A bill of divorce.",
      "claims": [
       {
-       "claim": "a get is what a woman is divorced with: one who cannot guard it cannot be divorced",
+       "claim": "get is the document of divorce received",
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
-         19
+         16,
+         16
         ],
-        "quote": "לשמור את גיטה אין יכולה להתגרש"
+        "quote": "מקבלין את גיטה"
        }
       }
      ],
@@ -330,19 +328,19 @@
      "value": "גט",
      "claims": [
       {
-       "claim": "the word get stands on the page with a suffix, her get",
+       "claim": "the word occurs for her divorce document",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "מקבלין את גיטה"
+        "quote": "את גיטה"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "The page prints the suffixed form; the glossary gives the dictionary form."
+     "note": ""
     },
     {
      "path": "dafLevel.glossary[3].translit",
@@ -350,11 +348,14 @@
      "value": "get",
      "claims": [
       {
-       "claim": "get is the base of the pointed form gittah",
+       "claim": "transliterates get",
        "hebrew": {
-        "src": "s",
-        "lines": "kiddushin-043b-l14",
-        "quote": "מְקַבֵּל אֶת גִּיטָּהּ"
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "את גיטה"
        }
       }
      ],
@@ -367,7 +368,7 @@
      "value": "Rashi: the betrothal by which a yavam betroths his yevama.",
      "claims": [
       {
-       "claim": "Rashi defines ma'amar as a yavam's betrothal of his yevama",
+       "claim": "Rashi defines it as the yavam's betrothal of the yevama",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -387,14 +388,14 @@
      "value": "מאמר",
      "claims": [
       {
-       "claim": "the word ma'amar as printed",
+       "claim": "the word raised in the objection",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "מאמר"
+        "quote": "מאמר דמפקעת"
        }
       }
      ],
@@ -407,11 +408,14 @@
      "value": "ma'amar",
      "claims": [
       {
-       "claim": "ma'amar transliterates the pointed word",
+       "claim": "transliterates ma'amar",
        "hebrew": {
-        "src": "s",
-        "lines": "kiddushin-043b-l26",
-        "quote": "מַאֲמָר"
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מאמר דמפקעת"
        }
       }
      ],
@@ -435,18 +439,7 @@
        }
       },
       {
-       "claim": "the ruling in question is that the agents are his witnesses",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "הן הן עדיו"
-       }
-      },
-      {
-       "claim": "the agents are two people",
+       "claim": "the ruling is that the agents are also the witnesses, Rashi's case a debt sent by two",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -457,117 +450,95 @@
        }
       },
       {
-       "claim": "betrothal alone would not have been enough",
+       "claim": "each of the three had to be stated",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
-         2
+         1
         ],
-        "quote": "דאי אשמעינן בקידושין"
+        "quote": "וצריכא דאי אשמעינן"
        }
       },
       {
-       "claim": "divorce and money each had to be stated as well",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         5
-        ],
-        "quote": "ואי אשמעינן גירושין משום דאיתתא לבי תרי לא חזיא אבל ממונא אימא הני מיפלג פלגי צריכי"
-       }
-      },
-      {
-       "claim": "the Gemara asks what he holds on repaying before witnesses",
+       "claim": "asks what is held about repaying before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "מאי קסבר אי קסבר המלוה חבירו בעדים צריך לפורעו בעדים"
+        "quote": "אי קסבר המלוה חבירו בעדים"
        }
       },
       {
-       "claim": "the agents could have an interest in their testimony",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         8
-        ],
-        "quote": "הני נוגעים בעדות נינהו"
-       }
-      },
-      {
-       "claim": "now, with the oath of heset, the agents swear that they gave the money",
+       "claim": "after heset the agents swear they gave",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "והשתא דתקון רבנן שבועת היסת משתבעי הני עדים דיהיבנא ליה"
+        "quote": "שבועת היסת משתבעי"
        }
       },
       {
-       "claim": "the lender swears he did not take it and the borrower pays him",
+       "claim": "lender swears he did not take and borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          14
         ],
-        "quote": "ומשתבע מלוה דלא שקיל ליה ופרע ליה לוה למלוה"
+        "quote": "ומשתבע מלוה דלא"
        }
       },
       {
-       "claim": "the mishna: she and her father receive her bill of divorce",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         16
-        ],
-        "quote": "נערה המאורסה היא ואביה מקבלין את גיטה"
-       }
-      },
-      {
-       "claim": "Rabbi Yehuda: only her father receives it",
+       "claim": "she and her father receive the divorce",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         18
+         16
         ],
-        "quote": "אמר רבי יהודה אין שתי ידים זוכות כאחד אלא אביה מקבל את גיטה"
+        "quote": "היא ואביה מקבלין את גיטה"
        }
       },
       {
-       "claim": "Reish Lakish: the dispute applies to betrothal too",
+       "claim": "Rabbi Yehuda: only the father",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         20
+         17,
+         18
         ],
-        "quote": "אמר ר\"ל כמחלוקת לגירושין כך מחלוקת לקידושין"
+        "quote": "אלא אביה"
        }
       },
       {
-       "claim": "Rabbi Yochanan: in betrothal there is no dispute",
+       "claim": "Reish Lakish applies the dispute to betrothal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמחלוקת לגירושין כך מחלוקת לקידושין"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan limits it to divorce",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          22
         ],
-        "quote": "ורבי יוחנן אמר מחלוקת לגירושין אבל לקידושין דברי הכל"
+        "quote": "מחלוקת לגירושין אבל"
        }
       },
       {
-       "claim": "a reason is given for Rabbi Yochanan's view",
+       "claim": "a reason is given for Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -578,14 +549,14 @@
        }
       },
       {
-       "claim": "an objection from ma'amar begins at the foot of the amud",
+       "claim": "an objection from ma'amar begins at the foot",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         28
+         27,
+         27
         ],
-        "quote": "והרי מאמר דמפקעת עצמה מרשות אביה ותנן קטנה"
+        "quote": "מאמר דמפקעת עצמה מרשות אביה ותנן"
        }
       }
      ],
@@ -598,7 +569,7 @@
      "value": "Monetary law too",
      "claims": [
       {
-       "claim": "the label names monetary law as a further area",
+       "claim": "the ruling carries over to money",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -618,7 +589,7 @@
      "value": "And so in monetary law",
      "claims": [
       {
-       "claim": "the note translates the opening words of line 1",
+       "claim": "words 'and so in monetary law'",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -638,27 +609,40 @@
      "value": "Rav Nachman (continued from 43a)",
      "claims": [
       {
-       "claim": "Rashi on this amud names Rav Nachman as the one who said it",
+       "claim": "continuation of Rav Nachman's statement opened at the foot of 43a",
        "hebrew": {
-        "src": "r",
+        "src": "p",
         "lines": [
-         3,
-         4
+         50,
+         50
         ],
-        "quote": "ר\"נ דאמר וכן בדיני ממונות"
-       }
+        "quote": "אמר רבא אמר רב נחמן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "his statement runs on with 'and so'",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "הן הן עדיו וכן בגירושין"
+       },
+       "previousAmudContext": true
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "The continued-from label is what precedent P15 calls for; the name is also on this amud, in Rashi."
+     "note": ""
     },
     {
      "path": "argumentFlow[step-01].text",
      "class": "SEMANTIC",
-     "value": "The same is so in monetary law. Rashi explains: if he sent a debt to the lender through two people.",
+     "value": "The same is so in monetary law. Rashi explains: if he sent a debt to the lender through two people. The background to this topic tells which ruling \"the same\" refers to.",
      "claims": [
       {
-       "claim": "the same is so in monetary law",
+       "claim": "same in monetary law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -669,7 +653,7 @@
        }
       },
       {
-       "claim": "Rashi's case: he sent a debt to the lender through two",
+       "claim": "Rashi: a debt sent to the lender through two",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -689,7 +673,7 @@
      "value": "ruling",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The words add monetary law to a rule already given, so they state law and do not argue for it."
+     "note": "The line states a rule, that the same applies to monetary cases, so ruling fits."
     },
     {
      "path": "argumentFlow[step-02].label",
@@ -697,14 +681,14 @@
      "value": "Why divorce had to be stated",
      "claims": [
       {
-       "claim": "betrothal alone would leave a worry in divorce",
+       "claim": "why divorce needed stating beside betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         3
+         2
         ],
-        "quote": "אבל גירושין ניחוש שמא עיניו נתן בה"
+        "quote": "בקידושין משום דלמיסרה קאתי אבל גירושין"
        }
       }
      ],
@@ -717,7 +701,7 @@
      "value": "They come to make her forbidden",
      "claims": [
       {
-       "claim": "the note translates the reason given for betrothal on line 2",
+       "claim": "they come to forbid her",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -737,7 +721,7 @@
      "value": "He has set his eyes on her",
      "claims": [
       {
-       "claim": "the note translates the worry in divorce on line 3",
+       "claim": "he set his eyes on her",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -757,7 +741,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the unattributed 'it is necessary' analysis is the Gemara's own",
+       "claim": "anonymous explanation of necessity",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -774,28 +758,39 @@
     {
      "path": "argumentFlow[step-02].text",
      "class": "SEMANTIC",
-     "value": "If we had been told only about betrothal, we might say it is because they come to make her forbidden. But in divorce we might be concerned that he has set his eyes on her.",
+     "value": "If we had been told only about betrothal, we might say that the two are believed there because they come to make her forbidden. Rashi explains: why would they lie to make her forbidden to themselves and to the whole world? But in divorce we might be concerned that he, an agent, has set his eyes on her.",
      "claims": [
       {
-       "claim": "told only of betrothal, the reason would be that they come to forbid her",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         2
-        ],
-        "quote": "דאי אשמעינן בקידושין משום דלמיסרה קאתי"
-       }
-      },
-      {
-       "claim": "in divorce one might fear he set his eyes on her",
+       "claim": "if only betrothal were taught, believed because they come to forbid her",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
+         2
+        ],
+        "quote": "בקידושין משום דלמיסרה קאתי"
+       }
+      },
+      {
+       "claim": "Rashi: no reason to forbid her to themselves and all by a lie",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מה להם לאוסרה עליהם ועל כל העולם בשקר"
+       }
+      },
+      {
+       "claim": "in divorce suspect he set his eyes on her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
          3
         ],
-        "quote": "אבל גירושין ניחוש שמא עיניו נתן בה"
+        "quote": "ניחוש שמא עיניו נתן בה"
        }
       }
      ],
@@ -808,7 +803,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The step explains why the divorce case could not be learned from betrothal, which is giving a reason for the wording of the ruling."
+     "note": "It gives the reason one case would not have taught the other, so reason fits."
     },
     {
      "path": "argumentFlow[step-03].label",
@@ -816,7 +811,7 @@
      "value": "Why monetary law had to be stated",
      "claims": [
       {
-       "claim": "divorce alone would leave a worry about money",
+       "claim": "why money needed stating",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -836,7 +831,7 @@
      "value": "Not fit for two",
      "claims": [
       {
-       "claim": "the note translates 'a woman is not fit for two' on line 4",
+       "claim": "not fit for two",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -856,7 +851,7 @@
      "value": "They divide it",
      "claims": [
       {
-       "claim": "the note translates 'these divide it' on line 5",
+       "claim": "they divide it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -876,14 +871,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the second 'had we been told' clause continues the Gemara's anonymous analysis",
+       "claim": "same anonymous necessity passage",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         4
+         3
         ],
-        "quote": "ואי אשמעינן גירושין"
+        "quote": "ואי אשמעינן"
        }
       }
      ],
@@ -893,21 +888,32 @@
     {
      "path": "argumentFlow[step-03].text",
      "class": "SEMANTIC",
-     "value": "If we had been told only about divorce, we might say it is because a woman is not fit for two. But with money, say that these two divide it. So all of them are needed.",
+     "value": "If we had been told only about divorce, we might say it is because a woman is not fit for two. Rashi explains: since they are two, they do not lie. But with money, say that these two divide it between them. So all of them are needed.",
      "claims": [
       {
-       "claim": "told only of divorce, the reason would be that a woman is not fit for two",
+       "claim": "divorce alone: a woman is not fit for two",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
+         4,
          4
         ],
-        "quote": "ואי אשמעינן גירושין משום דאיתתא לבי תרי לא חזיא"
+        "quote": "גירושין משום דאיתתא לבי תרי לא חזיא"
        }
       },
       {
-       "claim": "with money, say the two divide it",
+       "claim": "Rashi: being two they do not lie",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וכיון דתרי נינהו לא משקרי"
+       }
+      },
+      {
+       "claim": "with money say they divide it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -918,14 +924,14 @@
        }
       },
       {
-       "claim": "so all are needed",
+       "claim": "all are needed",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "פלגי צריכי"
+        "quote": "צריכי"
        }
       }
      ],
@@ -938,7 +944,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 3 to 5 give the ground for stating money separately: two people can share money but not a wife."
+     "note": "It explains why the money case had to be stated, which is a reason."
     },
     {
      "path": "argumentFlow[step-04].label",
@@ -946,14 +952,14 @@
      "value": "What does he hold about repaying?",
      "claims": [
       {
-       "claim": "the question is what he holds about repaying a loan made before witnesses",
+       "claim": "asks what is held on repaying before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         7
+         6
         ],
-        "quote": "מאי קסבר אי קסבר המלוה חבירו בעדים צריך לפורעו"
+        "quote": "מאי קסבר אי קסבר המלוה"
        }
       }
      ],
@@ -966,7 +972,7 @@
      "value": "What does he hold?",
      "claims": [
       {
-       "claim": "the note translates the question that opens line 6",
+       "claim": "what does he hold",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -986,7 +992,7 @@
      "value": "\"Pay me\"",
      "claims": [
       {
-       "claim": "the note translates the borrower's demand on line 8",
+       "claim": "pay me",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1006,25 +1012,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "an anonymous question about the ruling's author, so the Gemara speaks",
+       "claim": "anonymous question",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "מאי קסבר אי קסבר"
-       }
-      },
-      {
-       "claim": "Rashi: the one asked about is Rav Nachman, not the asker",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "מאי קסבר. ר\"נ"
+        "quote": "מאי קסבר"
        }
       }
      ],
@@ -1034,32 +1029,32 @@
     {
      "path": "argumentFlow[step-04].text",
      "class": "SEMANTIC",
-     "value": "If he holds that one who lends to another before witnesses must be repaid before witnesses, these agents are affected by their testimony, for if they say \"we did not pay him\", he will say to them, \"pay me\".",
+     "value": "What does Rav Nachman hold? If he holds that one who lends to another before witnesses must be repaid before witnesses, these agents are affected by their testimony, for if they say \"we did not pay the lender\", the borrower will say to them, \"pay me\". Rashi explains: repay me what I handed to you.",
      "claims": [
       {
-       "claim": "the premise: such a lender must be repaid before witnesses",
+       "claim": "asks what Rav Nachman holds",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         6,
-         7
+         3,
+         3
         ],
-        "quote": "אי קסבר המלוה חבירו בעדים צריך לפורעו בעדים"
+        "quote": "מאי קסבר. ר\"נ"
        }
       },
       {
-       "claim": "then these agents are affected by their testimony",
+       "claim": "if repayment needs witnesses the agents are affected",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         8
+         7
         ],
-        "quote": "הני נוגעים בעדות נינהו"
+        "quote": "צריך לפורעו בעדים הני נוגעים בעדות"
        }
       },
       {
-       "claim": "if they say 'we did not pay him' he says 'pay me'",
+       "claim": "if they say they did not pay, he says pay me",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1067,6 +1062,17 @@
          8
         ],
         "quote": "דאי אמרי לא פרעניה אמר להו פרעוני"
+       }
+      },
+      {
+       "claim": "Rashi: repay what I handed you",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "פרעוני מה שמסרתי לכם"
        }
       }
      ],
@@ -1079,7 +1085,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It opens with 'what does he hold' and tests one possible answer, so question fits even though the test also raises a difficulty."
+     "note": "It opens with 'what does he hold', a question."
     },
     {
      "path": "argumentFlow[step-05].label",
@@ -1087,14 +1093,14 @@
      "value": "No witnesses are needed for repaying",
      "claims": [
       {
-       "claim": "he holds repayment does not need witnesses",
+       "claim": "the ruling holds no witnesses are needed to repay",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "המלוה את חבירו בעדים א\"צ לפורעו בעדים"
+        "quote": "א\"צ לפורעו בעדים"
        }
       }
      ],
@@ -1107,7 +1113,7 @@
      "value": "Not before witnesses",
      "claims": [
       {
-       "claim": "the note translates 'need not be repaid before witnesses' on line 10",
+       "claim": "not before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1127,7 +1133,7 @@
      "value": "\"We returned it to the borrower\"",
      "claims": [
       {
-       "claim": "the note translates the agents' available claim on line 11",
+       "claim": "we returned it to the borrower",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1147,7 +1153,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara itself answers its question with 'rather'",
+       "claim": "anonymous answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1164,28 +1170,50 @@
     {
      "path": "argumentFlow[step-05].text",
      "class": "SEMANTIC",
-     "value": "Rather, he holds that one who lends to another before witnesses need not be repaid before witnesses. Since they can say \"we returned it to the borrower\", they can say \"we paid it to the lender\".",
+     "value": "Rather, he holds that one who lends to another before witnesses need not be repaid before witnesses. Since the agents can say \"we returned it to the borrower\", they can say \"we paid it to the lender\". Rashi explains that if they said they returned it, they would not even have to swear. So they are not affected by their testimony, and their words stand.",
      "claims": [
       {
-       "claim": "he holds that such a loan need not be repaid before witnesses",
+       "claim": "rather, no need to repay before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          10
         ],
-        "quote": "אלא לעולם קסבר המלוה את חבירו בעדים א\"צ לפורעו בעדים"
+        "quote": "המלוה את חבירו"
        }
       },
       {
-       "claim": "since they can say 'we returned it', they can say 'we paid the lender'",
+       "claim": "able to say returned, able to say paid",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "ומגו דיכלי למימר אהדרינהו ללוה יכולין למימר פרעניה למלוה"
+        "quote": "ומגו דיכלי למימר"
+       }
+      },
+      {
+       "claim": "Rashi: not even an oath if they say returned",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ואין עליהם אפי'"
+       }
+      },
+      {
+       "claim": "Rashi: their words stand as testimony, not affected",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ודבריהן קיימין ובתורת עדות"
        }
       }
      ],
@@ -1198,7 +1226,7 @@
      "value": "resolution",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The word 'rather' on line 9 settles the question of line 6 by fixing which view he holds."
+     "note": "The 'rather' settles the question just asked, so resolution fits."
     },
     {
      "path": "argumentFlow[step-06].label",
@@ -1206,7 +1234,7 @@
      "value": "After the oath of heset",
      "claims": [
       {
-       "claim": "the step is about the time after the Sages instituted the oath",
+       "claim": "the position after the heset oath",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1226,7 +1254,7 @@
      "value": "The oath of heset",
      "claims": [
       {
-       "claim": "the note names the oath printed on line 12",
+       "claim": "the oath of heset",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1246,7 +1274,7 @@
      "value": "The lender swears",
      "claims": [
       {
-       "claim": "the note translates the lender's oath on line 13",
+       "claim": "the lender swears",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1266,7 +1294,7 @@
      "value": "The borrower pays",
      "claims": [
       {
-       "claim": "the note translates the payment on line 14",
+       "claim": "the borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1286,7 +1314,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the 'and now' update is anonymous, so the Gemara speaks",
+       "claim": "anonymous continuation",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1303,50 +1331,61 @@
     {
      "path": "argumentFlow[step-06].text",
      "class": "SEMANTIC",
-     "value": "Now that the Sages instituted the oath of heset, these witnesses swear \"we gave it to him\", the lender swears that he did not take it, and the borrower pays the lender.",
+     "value": "Now that the Sages instituted the oath of heset, these witnesses swear \"we gave it to him\", the lender swears that he did not take it, and the borrower pays the lender. Rashi explains that this oath is imposed even on one who does not admit part of the claim. So the agents would now have to swear if they said \"we returned it\". That makes them affected by their testimony, and they no longer count as witnesses.",
      "claims": [
       {
-       "claim": "the oath has now been instituted",
+       "claim": "agents swear they gave it",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         12
-        ],
-        "quote": "והשתא דתקון רבנן שבועת היסת"
-       }
-      },
-      {
-       "claim": "these witnesses swear 'we gave it to him'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
+         13,
          13
         ],
-        "quote": "משתבעי הני עדים דיהיבנא ליה"
+        "quote": "הני עדים דיהיבנא ליה"
        }
       },
       {
-       "claim": "the lender swears he did not take it",
+       "claim": "lender swears he did not take, borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          14
         ],
-        "quote": "ומשתבע מלוה דלא שקיל ליה"
+        "quote": "ומשתבע מלוה דלא"
        }
       },
       {
-       "claim": "the borrower pays the lender",
+       "claim": "Rashi: oath even without partial admission",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         14,
-         14
+         18,
+         18
         ],
-        "quote": "ופרע ליה לוה למלוה"
+        "quote": "מי שאינו מודה במקצת הטילו עליו"
+       }
+      },
+      {
+       "claim": "Rashi: saying returned would require an oath",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "דאי אמרי אהדרינהו ניהלך בעי"
+       }
+      },
+      {
+       "claim": "Rashi: they are not witnesses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דעדים לא הוו"
        }
       }
      ],
@@ -1359,7 +1398,7 @@
      "value": "ruling",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 12 to 14 lay down who swears and who pays, which is a statement of the law in practice."
+     "note": "It states what is now done in such a case, a ruling."
     },
     {
      "path": "difficulty",
@@ -1367,7 +1406,7 @@
      "value": "advanced",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The topic moves from a three-way necessity analysis to a since-they-could-have-said argument and then to a later oath that reverses the result, which is demanding."
+     "note": "The necessity argument plus the migo and heset reasoning make this advanced."
     },
     {
      "path": "display.hint",
@@ -1375,25 +1414,14 @@
      "value": "What could two agents gain by saying that they delivered the money when they did not?",
      "claims": [
       {
-       "claim": "a possible gain: the two might split the money",
+       "claim": "asks what interest agents have in claiming delivery",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
-         5
+         7,
+         7
         ],
-        "quote": "אימא הני מיפלג פלגי"
-       }
-      },
-      {
-       "claim": "another gain: saying the lender got it frees them of an oath",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         23,
-         24
-        ],
-        "quote": "הן מעידין שקבל מלוה מידם כדי שיפטרו מן השבועה"
+        "quote": "הני נוגעים בעדות"
        }
       }
      ],
@@ -1406,7 +1434,7 @@
      "value": "Two agents as witnesses in monetary law",
      "claims": [
       {
-       "claim": "the topic is monetary law",
+       "claim": "two agents as witnesses in money matters",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1414,28 +1442,6 @@
          1
         ],
         "quote": "וכן בדיני ממונות"
-       }
-      },
-      {
-       "claim": "those sent are two agents",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "למלוה ע\"י שנים"
-       }
-      },
-      {
-       "claim": "the issue is whether they are his witnesses",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "בממון לא אמרינן הן הן עדיו"
        }
       }
      ],
@@ -1445,10 +1451,10 @@
     {
      "path": "display.whats",
      "class": "SEMANTIC",
-     "value": "The ruling that two agents are also the witnesses is applied to monetary law. Rashi's case is a man who sent a debt to his lender through two people. The Gemara explains why betrothal, divorce and monetary law all had to be stated. In betrothal the two come to make her forbidden. In divorce one might suspect that an agent has set his eyes on her, but a woman cannot belong to two. In money, the two might divide it between them. The Gemara then asks what the ruling holds about a loan. If a loan made before witnesses must be repaid before witnesses, the agents have an interest in their testimony, so the ruling must hold that it need not be, and the agents could have said that they returned the money to the borrower. But now that the Sages instituted the oath of heset, the agents and the lender swear, and the borrower pays the lender.",
+     "value": "The ruling that two agents are also the witnesses is applied to monetary law. Rashi's case is a man who sent a debt to his lender through two people. The Gemara explains why betrothal, divorce and monetary law all had to be stated. In betrothal the two come to make her forbidden, and Rashi explains that they have no reason to lie in order to make her forbidden to themselves and to everyone. In divorce one might suspect that an agent has set his eyes on her, but a woman cannot belong to two. In money, the two might divide it between them. The Gemara then asks what the ruling holds about a loan. If a loan made before witnesses must be repaid before witnesses, the agents have an interest in their testimony, so the ruling must hold that it need not be, and the agents could have said that they returned the money to the borrower. But now that the Sages instituted the oath of heset, the agents and the lender swear, and the borrower pays the lender.",
      "claims": [
       {
-       "claim": "the ruling is applied to monetary law",
+       "claim": "ruling applied to monetary law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1459,18 +1465,7 @@
        }
       },
       {
-       "claim": "the ruling is that the agents are his witnesses",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "הן הן עדיו"
-       }
-      },
-      {
-       "claim": "Rashi's case is a debt sent to the lender through two",
+       "claim": "Rashi's case of a debt through two",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1481,40 +1476,51 @@
        }
       },
       {
-       "claim": "the Gemara explains that all the cases are needed",
+       "claim": "all three needed",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
-         5
+         1,
+         1
         ],
-        "quote": "פלגי צריכי"
+        "quote": "וצריכא דאי אשמעינן"
        }
       },
       {
-       "claim": "in betrothal they come to make her forbidden",
+       "claim": "betrothal: they come to forbid her",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "משום דלמיסרה קאתי"
+        "quote": "בקידושין משום דלמיסרה קאתי"
        }
       },
       {
-       "claim": "in divorce one might suspect he set his eyes on her",
+       "claim": "Rashi: no reason to lie",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מה להם לאוסרה עליהם ועל כל העולם בשקר"
+       }
+      },
+      {
+       "claim": "divorce: suspect he set eyes on her",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "גירושין ניחוש שמא עיניו נתן בה"
+        "quote": "ניחוש שמא עיניו נתן בה"
        }
       },
       {
-       "claim": "but a woman cannot belong to two",
+       "claim": "a woman cannot belong to two",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1525,80 +1531,69 @@
        }
       },
       {
-       "claim": "in money the two might divide it",
+       "claim": "money may be divided",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "ממונא אימא הני מיפלג פלגי"
+        "quote": "הני מיפלג פלגי"
        }
       },
       {
-       "claim": "the Gemara asks what he holds about a loan",
+       "claim": "question about a loan",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "מאי קסבר"
+        "quote": "מאי קסבר אי קסבר המלוה"
        }
       },
       {
-       "claim": "if repayment needs witnesses, the agents have an interest",
+       "claim": "if witnesses needed, agents are interested",
        "hebrew": {
         "src": "g",
         "lines": [
-         6,
-         8
+         7,
+         7
         ],
-        "quote": "המלוה חבירו בעדים צריך לפורעו בעדים הני נוגעים בעדות נינהו"
+        "quote": "צריך לפורעו בעדים הני נוגעים בעדות"
        }
       },
       {
-       "claim": "so he must hold repayment does not need witnesses",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "אלא לעולם קסבר המלוה את חבירו בעדים א\"צ לפורעו בעדים"
-       }
-      },
-      {
-       "claim": "the agents could have said they returned it to the borrower",
+       "claim": "so no need, and they could say returned",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "דיכלי למימר אהדרינהו ללוה"
+        "quote": "ומגו דיכלי למימר"
        }
       },
       {
-       "claim": "now with the oath of heset the agents swear",
+       "claim": "after heset the agents swear",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "והשתא דתקון רבנן שבועת היסת משתבעי הני עדים"
+        "quote": "משתבעי"
        }
       },
       {
-       "claim": "the lender swears too and the borrower pays",
+       "claim": "lender swears and borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          14
         ],
-        "quote": "ומשתבע מלוה דלא שקיל ליה ופרע ליה לוה למלוה"
+        "quote": "ומשתבע מלוה"
        }
       }
      ],
@@ -1611,51 +1606,18 @@
      "value": "Now that the Sages instituted the oath of heset, the agents swear that they gave the money to the lender, the lender swears that he did not take it, and the borrower pays the lender.",
      "claims": [
       {
-       "claim": "the ruling is dated to after the oath was instituted",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "והשתא דתקון רבנן שבועת היסת"
-       }
-      },
-      {
-       "claim": "the agents swear they gave the money",
+       "claim": "agents swear they gave after heset",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "משתבעי הני עדים דיהיבנא ליה"
+        "quote": "שבועת היסת משתבעי"
        }
       },
       {
-       "claim": "the recipient they swear about is the lender",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         31,
-         32
-        ],
-        "quote": "משתבעי אינהו דיהבו להו למלוה"
-       }
-      },
-      {
-       "claim": "the lender swears he did not take it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
-         14
-        ],
-        "quote": "ומשתבע מלוה דלא שקיל ליה"
-       }
-      },
-      {
-       "claim": "the borrower pays the lender",
+       "claim": "lender swears he did not take and borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1667,7 +1629,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "Stated in so many words by the topic's own lines, and the topic's resolution is not open, so P3 allows it."
+     "note": ""
     },
     {
      "path": "learning.ahaMoment",
@@ -1675,29 +1637,29 @@
      "value": "An oath that the Sages added changes the outcome. Rashi explains that the agents would now have to swear if they said that they returned the money, so they have an interest in their testimony.",
      "claims": [
       {
-       "claim": "an oath the Sages added changes the outcome",
+       "claim": "a rabbinic oath changes the result",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "והשתא דתקון רבנן שבועת היסת משתבעי"
+        "quote": "והשתא דתקון רבנן שבועת היסת"
        }
       },
       {
-       "claim": "Rashi: if they said 'we returned it' they would have to swear",
+       "claim": "Rashi: saying returned would mean swearing",
        "hebrew": {
         "src": "r",
         "lines": [
          22,
          23
         ],
-        "quote": "דאי אמרי אהדרינהו ניהלך בעי אשתבועי"
+        "quote": "דאי אמרי אהדרינהו ניהלך בעי"
        }
       },
       {
-       "claim": "Rashi: so they are affected by their testimony",
+       "claim": "hence affected witnesses",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1717,7 +1679,7 @@
      "value": "The Gemara asks what the agents could have said instead. If they could simply say \"we returned it to the borrower\", then nothing pushes them to say \"we paid the lender\", and they can be believed.",
      "claims": [
       {
-       "claim": "the Gemara looks at what else the agents could have said",
+       "claim": "asks what else they could claim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1728,7 +1690,7 @@
        }
       },
       {
-       "claim": "being able to say 'we returned it' lets them say 'we paid the lender'",
+       "claim": "they could say returned so are believed on paid",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1736,17 +1698,6 @@
          11
         ],
         "quote": "אהדרינהו ללוה יכולין למימר פרעניה למלוה"
-       }
-      },
-      {
-       "claim": "Rashi: nothing pushes them, as they are not affected, and their words stand",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         15,
-         16
-        ],
-        "quote": "ודבריהן קיימין ובתורת עדות שאינם נוגעין בעדותן"
        }
       }
      ],
@@ -1759,29 +1710,7 @@
      "value": "The agents were there and can say what happened. But they were holding someone else's money, and what they say decides whether they owe it.",
      "claims": [
       {
-       "claim": "they can speak of what they did, giving the money to the lender",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "יהיב יהבינא למלוה"
-       }
-      },
-      {
-       "claim": "they were holding money the borrower handed over",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מה שמסרתי לכם"
-       }
-      },
-      {
-       "claim": "what they say decides whether he can demand it of them",
+       "claim": "agents held the money and what they say decides liability",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1801,25 +1730,14 @@
      "value": "Can the two people sent to repay a loan be believed when they say that they gave the money to the lender?",
      "claims": [
       {
-       "claim": "the question is about two people sent with a debt",
+       "claim": "are the two believed that they paid the lender",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
-         1,
-         1
+         11,
+         11
         ],
-        "quote": "אם שלח חוב למלוה ע\"י שנים"
-       }
-      },
-      {
-       "claim": "the issue is belief when they say they gave it to the lender",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "היכי מהימני לומר נתננום למלוה"
+        "quote": "יכולין למימר פרעניה למלוה"
        }
       }
      ],
@@ -1832,25 +1750,25 @@
      "value": "When the Gemara asks about repaying, its question is whether the agents stand to lose something by giving a different answer.",
      "claims": [
       {
-       "claim": "the Gemara's question about repaying",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "אי קסבר המלוה חבירו בעדים צריך לפורעו"
-       }
-      },
-      {
-       "claim": "the point is that a different answer would cost them",
+       "claim": "the question is whether they stand to lose by a different answer",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
+         7
+        ],
+        "quote": "הני נוגעים בעדות"
+       }
+      },
+      {
+       "claim": "the different answer would expose them to a demand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
          8
         ],
-        "quote": "הני נוגעים בעדות נינהו דאי אמרי לא פרעניה אמר להו פרעוני"
+        "quote": "אמר להו פרעוני"
        }
       }
      ],
@@ -1863,29 +1781,18 @@
      "value": "\"We returned it to the borrower\": before the Sages instituted the oath of heset, because the agents could say this, they were believed when they said \"we paid the lender\".",
      "claims": [
       {
-       "claim": "because they could say 'we returned it' they could say 'we paid the lender'",
+       "claim": "before heset their ability to say returned made them believed on paid",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "ומגו דיכלי למימר אהדרינהו ללוה יכולין למימר פרעניה"
+        "quote": "ומגו דיכלי למימר"
        }
       },
       {
-       "claim": "Rashi: at that stage no oath was on them for saying so",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         12,
-         13
-        ],
-        "quote": "ואין עליהם אפי' שבועה"
-       }
-      },
-      {
-       "claim": "the change comes with the institution of the oath",
+       "claim": "heset changes this",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1905,51 +1812,29 @@
      "value": "At first the agents are believed, on the view that a loan made before witnesses need not be repaid before witnesses. Now that the Sages instituted the oath of heset, the agents swear that they gave it, the lender swears that he did not take it, and the borrower pays the lender.",
      "claims": [
       {
-       "claim": "first stage rests on repayment not needing witnesses",
+       "claim": "first believed on the view no witnesses needed",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          10
         ],
-        "quote": "קסבר המלוה את חבירו בעדים א\"צ לפורעו בעדים"
+        "quote": "אלא לעולם קסבר"
        }
       },
       {
-       "claim": "on that view the agents are believed that they paid",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "יכולין למימר פרעניה למלוה"
-       }
-      },
-      {
-       "claim": "now the agents swear that they gave it",
+       "claim": "after heset agents swear",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "שבועת היסת משתבעי הני עדים דיהיבנא ליה"
+        "quote": "שבועת היסת משתבעי"
        }
       },
       {
-       "claim": "the lender swears that he did not take it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
-         14
-        ],
-        "quote": "ומשתבע מלוה דלא שקיל"
-       }
-      },
-      {
-       "claim": "the borrower pays the lender in the end",
+       "claim": "lender swears, borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1969,36 +1854,25 @@
      "value": "People who have an interest in what they say are not ordinary witnesses. Whether the agents have such an interest depends on what else they could have said.",
      "claims": [
       {
-       "claim": "those with an interest do not count as witnesses",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         28,
-         29
-        ],
-        "quote": "וכיון דעדים לא הוו"
-       }
-      },
-      {
-       "claim": "the interest depends on the other thing they could say",
+       "claim": "interested parties are not ordinary witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         8
+         7
         ],
-        "quote": "נוגעים בעדות נינהו דאי אמרי לא פרעניה"
+        "quote": "הני נוגעים בעדות"
        }
       },
       {
-       "claim": "when they could say 'we returned it' there is no interest",
+       "claim": "interest depends on other available claim",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
-         14,
-         16
+         10,
+         11
         ],
-        "quote": "יכלי למימר. נמי יהיב יהבינא למלוה ודבריהן קיימין ובתורת עדות שאינם נוגעין בעדותן"
+        "quote": "ומגו דיכלי למימר"
        }
       }
      ],
@@ -2011,7 +1885,7 @@
      "value": "legal_principle",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway states a rule about interested testimony that the loan case on lines 7 to 11 applies, so a legal principle is the right kind."
+     "note": "The takeaway states a rule about interested testimony, a legal principle."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2019,29 +1893,18 @@
      "value": "The Gemara says that now that the Sages instituted the oath of heset, both the agents and the lender swear, and the borrower pays the lender.",
      "claims": [
       {
-       "claim": "the Gemara says this of the time after the oath was instituted",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "והשתא דתקון רבנן שבועת היסת"
-       }
-      },
-      {
-       "claim": "both sides swear",
+       "claim": "after heset both swear and borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "משתבעי הני עדים דיהיבנא ליה ומשתבע מלוה"
+        "quote": "והשתא דתקון רבנן"
        }
       },
       {
-       "claim": "the borrower still pays the lender",
+       "claim": "lender's oath and payment",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2061,30 +1924,19 @@
      "value": "Today, the two agents' word that they paid the lender ends the matter.",
      "claims": [
       {
-       "claim": "the error is refuted: after the agents' oath the lender swears and is paid",
+       "claim": "the error of ending at the agents' word, refuted by the lender's oath",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         14
+         13
         ],
-        "quote": "ומשתבע מלוה דלא שקיל ליה ופרע ליה לוה למלוה"
-       }
-      },
-      {
-       "claim": "Rashi: in money they are not treated as his witnesses",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "בממון לא אמרינן הן הן עדיו"
+        "quote": "ומשתבע מלוה דלא"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "States a learner's mistake on purpose; the quotes show why it is false."
+     "note": ""
     },
     {
      "path": "prerequisiteKnowledge[0]",
@@ -2092,19 +1944,7 @@
      "value": "Background from the previous amud (43a): Rav Nachman said that if a man tells two people to betroth a woman for him, they are his agents and they are his witnesses, and that the same is so in divorce.",
      "claims": [
       {
-       "claim": "Rav Nachman: told two to go and betroth a woman for him",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         50,
-         50
-        ],
-        "quote": "אמר רב נחמן אמר לשנים צאו וקדשו לי את האשה"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "they are his agents and they are his witnesses",
+       "claim": "Rav Nachman: two told to betroth are agents and witnesses",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -2116,7 +1956,7 @@
        "previousAmudContext": true
       },
       {
-       "claim": "the same is so in divorce",
+       "claim": "the same in divorce",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -2137,7 +1977,7 @@
      "value": "A woman is not fit for two, but two people can divide money between them.",
      "claims": [
       {
-       "claim": "a woman is not fit for two",
+       "claim": "woman not fit for two",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2148,14 +1988,14 @@
        }
       },
       {
-       "claim": "two people can divide money",
+       "claim": "two can divide money",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "ממונא אימא הני מיפלג פלגי"
+        "quote": "הני מיפלג פלגי"
        }
       }
      ],
@@ -2168,18 +2008,7 @@
      "value": "Why might one have thought that two agents are believed about divorce but not about money?",
      "claims": [
       {
-       "claim": "belief about divorce alone is the supposed case",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         4
-        ],
-        "quote": "ואי אשמעינן גירושין"
-       }
-      },
-      {
-       "claim": "money is where one might have said otherwise",
+       "claim": "contrast of divorce and money",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2187,17 +2016,6 @@
          5
         ],
         "quote": "אבל ממונא אימא"
-       }
-      },
-      {
-       "claim": "Rashi: in divorce, being two, they do not lie",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "וכיון דתרי נינהו לא משקרי"
        }
       }
      ],
@@ -2210,7 +2028,7 @@
      "value": "Not fit for two",
      "claims": [
       {
-       "claim": "quiz link on line 4 lands on 'not fit for two'",
+       "claim": "not fit for two",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2230,7 +2048,7 @@
      "value": "They divide it",
      "claims": [
       {
-       "claim": "quiz link on line 5 lands on 'they divide it'",
+       "claim": "they divide",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2250,29 +2068,18 @@
      "value": "The agents swear that they gave the money, the lender swears that he did not take it, and the borrower pays the lender.",
      "claims": [
       {
-       "claim": "the agents swear that they gave it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         13
-        ],
-        "quote": "משתבעי הני עדים דיהיבנא ליה"
-       }
-      },
-      {
-       "claim": "the lender swears that he took nothing",
+       "claim": "agents swear they gave",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         14
+         13
         ],
-        "quote": "ומשתבע מלוה דלא שקיל ליה"
+        "quote": "הני עדים דיהיבנא ליה"
        }
       },
       {
-       "claim": "then the borrower pays the lender",
+       "claim": "lender swears, borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2292,14 +2099,14 @@
      "value": "What happens now that the Sages instituted the oath of heset?",
      "claims": [
       {
-       "claim": "the question is set in the time after the oath was instituted",
+       "claim": "what follows the heset oath",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "והשתא דתקון רבנן שבועת היסת"
+        "quote": "דתקון רבנן שבועת היסת"
        }
       }
      ],
@@ -2312,14 +2119,14 @@
      "value": "The oath of heset",
      "claims": [
       {
-       "claim": "quiz link on line 12 lands on the oath",
+       "claim": "oath of heset",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "רבנן שבועת היסת"
+        "quote": "שבועת היסת"
        }
       }
      ],
@@ -2332,14 +2139,14 @@
      "value": "The borrower pays",
      "claims": [
       {
-       "claim": "quiz link on line 14 lands on the borrower's payment",
+       "claim": "borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "לוה למלוה"
+        "quote": "ופרע ליה לוה"
        }
       }
      ],
@@ -2352,19 +2159,19 @@
      "value": "It gives the ruling that two agents are also the witnesses, for betrothal and divorce.",
      "claims": [
       {
-       "claim": "43a gives the ruling for betrothal, agents are also witnesses",
+       "claim": "43a states the ruling for betrothal",
        "hebrew": {
         "src": "p",
         "lines": [
          50,
          50
         ],
-        "quote": "וקדשו לי את האשה הן הן שלוחיו הן הן עדיו"
+        "quote": "אמר לשנים צאו וקדשו לי את האשה"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "43a applies it to divorce too",
+       "claim": "and for divorce",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -2385,51 +2192,29 @@
      "value": "A borrower hands money to two agents, the agents swear that they gave it, the lender swears that he did not take it, and the borrower pays the lender",
      "claims": [
       {
-       "claim": "the borrower hands money to the agents",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "שמסר להן מעותיו"
-       }
-      },
-      {
-       "claim": "there are two of them",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "ע\"י שנים"
-       }
-      },
-      {
-       "claim": "the agents swear that they gave it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         13
-        ],
-        "quote": "משתבעי הני עדים דיהיבנא"
-       }
-      },
-      {
-       "claim": "the lender swears that he did not take it",
+       "claim": "borrower's agents swear they gave",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         14
+         13
         ],
-        "quote": "מלוה דלא שקיל ליה"
+        "quote": "הני עדים דיהיבנא ליה"
        }
       },
       {
-       "claim": "the borrower pays the lender last",
+       "claim": "lender swears",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ומשתבע מלוה"
+       }
+      },
+      {
+       "claim": "borrower pays",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2449,7 +2234,7 @@
      "value": "sequence",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The picture follows events in order: handing over, two oaths, payment, as lines 12 to 14 list them."
+     "note": "The item lists events in order, so sequence is right."
     }
    ]
   },
@@ -2459,88 +2244,88 @@
     "startVilnaLine": 14,
     "endVilnaLine": 28
    },
-   "dafEndState": "MID_SENTENCE",
+   "dafEndState": "MID_ARGUMENT",
    "continuity": null,
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every field of the divorce and betrothal topic against lines 14 to 28; none reverses who receives what."
+     "note": "Read every s02 field against lines 14 to 28; only a one-line link point on step-05."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked the eight step speakers against 'said' formulas on lines 16, 19, 21 and 22 to 23 and the 'we learned there' of line 15."
+     "note": "Speakers checked: Rabbi Yehuda, Reish Lakish, Rabbi Yochanan, Rabbi Yosei."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "The entering and leaving reason is credited to Rabbi Yosei son of Rabbi Chanina, for Rabbi Yochanan, in every field that names it."
+     "note": "Each amora's view is attributed the same way in flow, whats and quiz."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Takeaway, anchor and aha keep the distinction as the reason for one side and do not present it as settled."
+     "note": "Takeaway and anchor follow Rabbi Yosei's reason only."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "The resolution says the dispute remains and the objection has just begun, and the bottom line is empty."
+     "note": "Resolution field leaves the dispute and the objection open."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Step 8 and the 44a link say only that the quotation and objection continue; the mishna's content on 44a is not given."
+     "note": "The ma'amar source is not given; step-08 only says it follows."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Checked the father being content and 'either she or her father'; they are Rashi 50 and 38 and are credited to Rashi."
+     "note": "Rashi-based points are marked and found in entries 36 to 51."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "The questions on Rabbi Yehuda and on the distinction are answered by lines 17 to 18 and 24 to 26."
+     "note": "Quizzes compared with lines 16 to 26."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "The bottom line is empty, as it should be while Reish Lakish and Rabbi Yochanan remain in dispute."
+     "note": "finalRuling is empty, right for an open dispute."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "The second half of the page summary follows mishna, Rabbi Yehuda, the two amoraim, the reason and the objection as printed."
+     "note": "Page summary's second half compared with lines 14 to 28."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "The learning fields were compared with lines 16 to 27 and Rashi 38 to 51 and agree with them."
+     "note": "Learning fields compared with lines 16 to 27."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The misconception about her own get is corrected from lines 21 to 26 without crediting the Rabbis' view to all."
+     "note": "Misconception correction agrees with lines 21 to 26."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The 44a description claims only that the ma'amar objection goes on there, which the catchword shows."
+     "note": "The 44a reason only says the objection continues."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The contrast picture sets divorce as entering and betrothal as leaving, the direction lines 24 to 26 give."
+     "note": "Contrast item matches lines 24 to 26."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each link was read on its line; Reish Lakish's name closes line 19 while the link gives line 20, where his statement stands, in the same segment."
+     "note": "Link notes compared with lines 14 to 27."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All links fall on lines 14 to 27, inside the topic's range of 14 to 28."
+     "note": "All refs fall between lines 14 and 28."
     }
    ],
    "entries": [
@@ -2550,14 +2335,14 @@
      "value": "The words of the mishna",
      "claims": [
       {
-       "claim": "the step is the mishna's opening words about a man and his daughter",
+       "claim": "cites the mishna's words",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "האיש מקדש את בתו"
+        "quote": "מקדש את בתו"
        }
       }
      ],
@@ -2570,14 +2355,14 @@
      "value": "A man betroths his daughter",
      "claims": [
       {
-       "claim": "the note translates the heading that starts on line 14",
+       "claim": "a man betroths his daughter",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         15,
          15
         ],
-        "quote": "האיש מקדש את בתו"
+        "quote": "מקדש את בתו"
        }
       }
      ],
@@ -2590,14 +2375,14 @@
      "value": "Mishnah",
      "claims": [
       {
-       "claim": "the words are a heading quoted before 'we learned there', so the speaker is the Mishnah",
+       "claim": "the lemma is the mishna's wording",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         15,
          15
         ],
-        "quote": "האיש מקדש את בתו: תנן התם"
+        "quote": "מקדש את בתו"
        }
       }
      ],
@@ -2610,18 +2395,18 @@
      "value": "\"A man betroths his daughter.\" The Gemara cites these words and turns to a mishna taught elsewhere.",
      "claims": [
       {
-       "claim": "the quoted words: a man betroths his daughter",
+       "claim": "lemma quoted",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         15,
          15
         ],
-        "quote": "האיש מקדש את בתו"
+        "quote": "מקדש את בתו"
        }
       },
       {
-       "claim": "the Gemara turns to a mishna taught elsewhere",
+       "claim": "turns to a mishna elsewhere",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2641,7 +2426,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The step only repeats the mishna's words as a heading for the discussion, so quotation is exact."
+     "note": "It quotes the mishna's words as a heading, a quotation."
     },
     {
      "path": "argumentFlow[step-02].label",
@@ -2649,14 +2434,14 @@
      "value": "A betrothed young woman's bill of divorce",
      "claims": [
       {
-       "claim": "the subject is a betrothed na'arah and her get",
+       "claim": "the divorce of a betrothed young woman",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         16
+         15
         ],
-        "quote": "נערה המאורסה היא ואביה מקבלין את גיטה"
+        "quote": "נערה המאורסה"
        }
       }
      ],
@@ -2669,7 +2454,7 @@
      "value": "She and her father",
      "claims": [
       {
-       "claim": "the note translates the pair named at the head of line 16",
+       "claim": "she and her father",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2689,14 +2474,14 @@
      "value": "Mishnah, cited by the Gemara",
      "claims": [
       {
-       "claim": "'we learned there' marks this as a mishna the Gemara cites",
+       "claim": "introduced as a mishna taught elsewhere",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "תנן התם נערה המאורסה"
+        "quote": "תנן התם"
        }
       }
      ],
@@ -2706,17 +2491,50 @@
     {
      "path": "argumentFlow[step-02].text",
      "class": "SEMANTIC",
-     "value": "A betrothed young woman: she and her father receive her bill of divorce.",
+     "value": "A betrothed young woman: she and her father receive her bill of divorce. Rashi explains: either she or her father. She is grown and has a hand of her own to receive it. The Torah gave her father the right to receive her betrothal, and divorce is compared to betrothal.",
      "claims": [
       {
-       "claim": "she and her father receive her bill of divorce",
+       "claim": "she and her father receive the divorce",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
+         16,
          16
         ],
-        "quote": "נערה המאורסה היא ואביה מקבלין את גיטה"
+        "quote": "היא ואביה מקבלין את גיטה"
+       }
+      },
+      {
+       "claim": "Rashi: either one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "או היא או אביה"
+       }
+      },
+      {
+       "claim": "she is grown and has a hand",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שהרי גדולה היא ויש לה יד"
+       }
+      },
+      {
+       "claim": "father has the right to receive betrothal and divorce is compared",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואיתקש יציאה להוייה"
        }
       }
      ],
@@ -2729,7 +2547,7 @@
      "value": "case",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The mishna sets out the situation of a betrothed na'arah and who may take her get, which the later speakers discuss."
+     "note": "It sets out the situation of the betrothed young woman, a case."
     },
     {
      "path": "argumentFlow[step-03].label",
@@ -2737,7 +2555,7 @@
      "value": "Two hands do not acquire as one",
      "claims": [
       {
-       "claim": "the principle that two hands do not acquire as one",
+       "claim": "two hands do not acquire as one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2757,14 +2575,14 @@
      "value": "Two hands",
      "claims": [
       {
-       "claim": "the note points to the two hands on line 17",
+       "claim": "two hands",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שתי ידים"
+        "quote": "אין שתי ידים"
        }
       }
      ],
@@ -2777,7 +2595,7 @@
      "value": "Rabbi Yehuda",
      "claims": [
       {
-       "claim": "the statement is introduced in Rabbi Yehuda's name",
+       "claim": "Rabbi Yehuda is named",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2794,28 +2612,28 @@
     {
      "path": "argumentFlow[step-03].text",
      "class": "SEMANTIC",
-     "value": "Two hands do not acquire as one; rather, her father receives her bill of divorce.",
+     "value": "Two hands do not acquire as one; rather, her father receives her bill of divorce. Rashi explains that the two hands are for one body.",
      "claims": [
       {
-       "claim": "two hands do not acquire as one",
+       "claim": "two hands do not acquire as one, father receives",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "אין שתי ידים זוכות כאחד"
+        "quote": "אין שתי ידים זוכות כאחד אלא אביה"
        }
       },
       {
-       "claim": "rather her father receives her get",
+       "claim": "Rashi: in one body",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         17,
-         18
+         43,
+         43
         ],
-        "quote": "אלא אביה מקבל את גיטה"
+        "quote": "בגוף אחד"
        }
       }
      ],
@@ -2828,7 +2646,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Yehuda leaves the get with the father alone, against the first view that gave it to her as well, so it is a dispute."
+     "note": "Rabbi Yehuda's words oppose the first opinion, part of a dispute."
     },
     {
      "path": "argumentFlow[step-04].label",
@@ -2836,14 +2654,14 @@
      "value": "One who cannot guard her bill of divorce",
      "claims": [
       {
-       "claim": "the subject is one who cannot guard her get",
+       "claim": "one unable to guard her get",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         19
+         18
         ],
-        "quote": "וכל שאין יכולה לשמור את גיטה"
+        "quote": "וכל שאין יכולה לשמור"
        }
       }
      ],
@@ -2856,14 +2674,14 @@
      "value": "Guarding the bill of divorce",
      "claims": [
       {
-       "claim": "the note points to the guarding on line 18",
+       "claim": "guarding the get",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
          18
         ],
-        "quote": "לשמור את"
+        "quote": "יכולה לשמור את"
        }
       }
      ],
@@ -2876,18 +2694,7 @@
      "value": "Mishnah, cited by the Gemara",
      "claims": [
       {
-       "claim": "the clause continues the mishna cited with 'we learned there', before Reish Lakish speaks",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         19
-        ],
-        "quote": "וכל שאין יכולה לשמור את גיטה אין יכולה להתגרש אמר ר\"ל"
-       }
-      },
-      {
-       "claim": "the citation formula that opens this mishna",
+       "claim": "still within the cited mishna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2904,17 +2711,39 @@
     {
      "path": "argumentFlow[step-04].text",
      "class": "SEMANTIC",
-     "value": "Anyone who cannot guard her bill of divorce cannot be divorced.",
+     "value": "Anyone who cannot guard her bill of divorce cannot be divorced. Rashi explains that she cannot be divorced even through her father, for she lacks competence, and the Torah speaks of a woman who is sent away and does not return.",
      "claims": [
       {
-       "claim": "one who cannot guard her get cannot be divorced",
+       "claim": "cannot be divorced",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
          19
         ],
-        "quote": "וכל שאין יכולה לשמור את גיטה אין יכולה להתגרש"
+        "quote": "וכל שאין יכולה לשמור את"
+       }
+      },
+      {
+       "claim": "Rashi: even through father, she lacks competence",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אפילו על ידי אביה דהא שוטה היא"
+       }
+      },
+      {
+       "claim": "Rashi: Torah speaks of one sent who does not return",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "מי שמשלחה ואינה חוזרת"
        }
       }
      ],
@@ -2927,7 +2756,7 @@
      "value": "ruling",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The clause is a general law for anyone who cannot guard her get, stated with no opposing view."
+     "note": "It lays down who cannot be divorced, a ruling."
     },
     {
      "path": "argumentFlow[step-05].label",
@@ -2935,7 +2764,7 @@
      "value": "The same dispute in betrothal",
      "claims": [
       {
-       "claim": "the dispute carries over to betrothal",
+       "claim": "same dispute in betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2955,19 +2784,24 @@
      "value": "Reish Lakish",
      "claims": [
       {
-       "claim": "the note names the speaker, whose words fill line 20",
+       "claim": "Reish Lakish's statement",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "אמר ר\"ל כמחלוקת לגירושין"
+        "quote": "אמר ר\"ל"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "The name stands at the end of line 19 and the statement on line 20, both in the linked segment."
+     "note": "",
+     "defect": "S3: the note 'Reish Lakish' links to Vilna line 20, but the name stands on line 19 (the link is inside the right segment, P2).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Hebrew: כמחלוקת לגירושין. The link opens the right statement, one printed line after the name (P2). Logged."
+     }
     },
     {
      "path": "argumentFlow[step-05].speaker",
@@ -2975,11 +2809,14 @@
      "value": "Reish Lakish",
      "claims": [
       {
-       "claim": "the abbreviation is written out as Reish Lakish in the pointed text",
+       "claim": "Reish Lakish named",
        "hebrew": {
-        "src": "s",
-        "lines": "kiddushin-043b-l19",
-        "quote": "אָמַר רֵישׁ לָקִישׁ"
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר ר\"ל"
        }
       }
      ],
@@ -2989,10 +2826,10 @@
     {
      "path": "argumentFlow[step-05].text",
      "class": "SEMANTIC",
-     "value": "As the dispute is about divorce, so the dispute is about betrothal.",
+     "value": "As the dispute is about divorce, so the dispute is about betrothal. Rashi explains: if she betrothed herself, for the Rabbis she is betrothed, and for Rabbi Yehuda she is not.",
      "claims": [
       {
-       "claim": "as in divorce, so in betrothal",
+       "claim": "as in divorce so in betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3000,6 +2837,17 @@
          20
         ],
         "quote": "כמחלוקת לגירושין כך מחלוקת לקידושין"
+       }
+      },
+      {
+       "claim": "Rashi: for Rabbis betrothed, for Rabbi Yehuda not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "דלרבנן אם קדשה"
        }
       }
      ],
@@ -3012,7 +2860,7 @@
      "value": "position",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Reish Lakish states where he thinks the dispute reaches, without a proof, so it is a position."
+     "note": "It is one amora's stance in a dispute, a position."
     },
     {
      "path": "argumentFlow[step-06].label",
@@ -3020,14 +2868,14 @@
      "value": "In betrothal, all agree",
      "claims": [
       {
-       "claim": "in betrothal it is the view of all",
+       "claim": "all agree in betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          22
         ],
-        "quote": "לקידושין דברי הכל"
+        "quote": "לקידושין דברי הכל אביה ולא היא"
        }
       }
      ],
@@ -3040,7 +2888,7 @@
      "value": "Rabbi Yochanan",
      "claims": [
       {
-       "claim": "the note names the speaker printed on line 21",
+       "claim": "Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3060,7 +2908,7 @@
      "value": "Rabbi Yochanan",
      "claims": [
       {
-       "claim": "the statement is introduced in Rabbi Yochanan's name",
+       "claim": "Rabbi Yochanan named",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3080,25 +2928,25 @@
      "value": "The dispute is about divorce, but in betrothal all agree that it is her father and not she.",
      "claims": [
       {
-       "claim": "the dispute is about divorce",
+       "claim": "dispute is on divorce",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "מחלוקת לגירושין"
+        "quote": "מחלוקת לגירושין אבל"
        }
       },
       {
-       "claim": "in betrothal all agree on her father and not her",
+       "claim": "in betrothal father and not she",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         22,
          22
         ],
-        "quote": "אבל לקידושין דברי הכל אביה ולא היא"
+        "quote": "לקידושין דברי הכל אביה ולא היא"
        }
       }
      ],
@@ -3111,7 +2959,7 @@
      "value": "position",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Yochanan sets a competing limit on the dispute against Reish Lakish, which is a position in the argument."
+     "note": "It is the opposing amora's stance, a position."
     },
     {
      "path": "argumentFlow[step-07].label",
@@ -3119,25 +2967,14 @@
      "value": "Into his authority or out of it",
      "claims": [
       {
-       "claim": "into his authority is the divorce side",
+       "claim": "into or out of his authority",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "דמכנסת עצמה לרשות אביה"
-       }
-      },
-      {
-       "claim": "out of his authority is the betrothal side",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         26
-        ],
-        "quote": "דמפקעת עצמה מרשות אביה"
+        "quote": "גירושין דמכנסת עצמה לרשות"
        }
       }
      ],
@@ -3150,7 +2987,7 @@
      "value": "Divorce",
      "claims": [
       {
-       "claim": "the note points to the divorce half on line 24",
+       "claim": "divorce",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3170,7 +3007,7 @@
      "value": "Betrothal",
      "claims": [
       {
-       "claim": "the note points to the betrothal half on line 25",
+       "claim": "betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3190,14 +3027,14 @@
      "value": "Rabbi Yosei son of Rabbi Chanina",
      "claims": [
       {
-       "claim": "the explanation is said by Rabbi Yosei son of Rabbi Chanina",
+       "claim": "Rabbi Yosei son of Rabbi Chanina named",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
+         23,
          23
         ],
-        "quote": "ואמר ר' יוסי בר' חנינא"
+        "quote": "ר' יוסי בר' חנינא"
        }
       }
      ],
@@ -3207,39 +3044,50 @@
     {
      "path": "argumentFlow[step-07].text",
      "class": "SEMANTIC",
-     "value": "What is Rabbi Yochanan's reason according to the Rabbis? By divorce she brings herself into her father's authority, so either she or her father may receive it. By betrothal she removes herself from her father's authority, so it is her father and not she.",
+     "value": "What is Rabbi Yochanan's reason according to the Rabbis, who let either of them receive her bill of divorce? By divorce she brings herself into her father's authority, so either she or her father may receive it. Rashi explains that her father, too, is content that she receive it. By betrothal she removes herself from her father's authority, so it is her father and not she.",
      "claims": [
       {
-       "claim": "he asks Rabbi Yochanan's reason according to the Rabbis",
+       "claim": "reason of Rabbi Yochanan according to the Rabbis",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "מאי טעמיה דר' יוחנן אליבא דרבנן"
+        "quote": "מאי טעמיה דר' יוחנן"
        }
       },
       {
-       "claim": "divorce brings her into her father's authority, so either may receive it",
+       "claim": "divorce brings her in, either receives",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "גירושין דמכנסת עצמה לרשות אביה בין היא ובין אביה"
+        "quote": "אביה בין היא ובין אביה"
        }
       },
       {
-       "claim": "betrothal removes her from it, so her father and not she",
+       "claim": "Rashi: father is content",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דאביה נמי ניחא ליה שתקבל"
+       }
+      },
+      {
+       "claim": "betrothal takes her out, father not she",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
+         26,
          26
         ],
-        "quote": "קידושין דמפקעת עצמה מרשות אביה אביה ולא היא"
+        "quote": "עצמה מרשות אביה אביה ולא היא"
        }
       }
      ],
@@ -3252,7 +3100,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "It answers 'what is the reason' on line 23 with a distinction between entering and leaving the father's authority."
+     "note": "It explains why Rabbi Yochanan distinguishes, a reason."
     },
     {
      "path": "argumentFlow[step-08].label",
@@ -3260,14 +3108,14 @@
      "value": "What about ma'amar?",
      "claims": [
       {
-       "claim": "the Gemara raises ma'amar against the distinction",
+       "claim": "ma'amar raised",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          27
         ],
-        "quote": "והרי מאמר"
+        "quote": "והרי"
        }
       }
      ],
@@ -3280,14 +3128,14 @@
      "value": "Ma'amar",
      "claims": [
       {
-       "claim": "the note names ma'amar, the first word of line 27",
+       "claim": "ma'amar",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "מאמר"
+        "quote": "מאמר דמפקעת"
        }
       }
      ],
@@ -3300,14 +3148,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the objection is anonymous, opening with 'but there is'",
+       "claim": "anonymous objection",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         27
+         26
         ],
-        "quote": "והרי מאמר דמפקעת עצמה"
+        "quote": "והרי"
        }
       }
      ],
@@ -3317,10 +3165,21 @@
     {
      "path": "argumentFlow[step-08].text",
      "class": "SEMANTIC",
-     "value": "In ma'amar she removes herself from her father's authority, and we learned a source about it. The source is quoted on the next amud.",
+     "value": "This is raised against the reason just given for Rabbi Yochanan. In ma'amar, too, she removes herself from her father's authority, and we learned a source about it. Rashi explains that ma'amar is the betrothal by which a yavam betroths his yevama. The source is quoted on the next amud.",
      "claims": [
       {
-       "claim": "in ma'amar she removes herself from her father's authority",
+       "claim": "raised against the reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "והרי"
+       }
+      },
+      {
+       "claim": "in ma'amar she leaves his authority",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3331,18 +3190,29 @@
        }
       },
       {
-       "claim": "a taught source is introduced",
+       "claim": "a source was learned",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "אביה ותנן"
+        "quote": "ותנן"
        }
       },
       {
-       "claim": "only the first word of the source is printed here, so it runs on to the next amud",
+       "claim": "Rashi: ma'amar is the yavam's betrothal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "קידושי יבם ביבמתו קרויה מאמר"
+       }
+      },
+      {
+       "claim": "the source itself does not appear before the foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3354,7 +3224,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "Says only that the quotation stands on the next amud, not what it says; P1 allows this."
+     "note": ""
     },
     {
      "path": "argumentFlow[step-08].type",
@@ -3362,7 +3232,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "'But there is ma'amar' brings a counterexample to the rule about leaving the father's authority, which is an objection."
+     "note": "The words 'but is there not' open an objection."
     },
     {
      "path": "difficulty",
@@ -3370,7 +3240,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The topic follows one mishna, two amoraic positions and one clear distinction, harder than a single rule but with few steps."
+     "note": "A dispute with one stated reason and a begun objection is intermediate."
     },
     {
      "path": "display.hint",
@@ -3378,25 +3248,14 @@
      "value": "Why might a young woman be able to receive her own bill of divorce but not her own betrothal?",
      "claims": [
       {
-       "claim": "in divorce she may receive it as well as her father",
+       "claim": "asks why divorce differs from betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
+         24,
          25
         ],
-        "quote": "בין היא ובין אביה"
-       }
-      },
-      {
-       "claim": "in betrothal her father and not she",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אביה ולא היא"
+        "quote": "גירושין דמכנסת עצמה לרשות"
        }
       }
      ],
@@ -3409,18 +3268,228 @@
      "value": "Who receives a betrothed young woman's divorce and betrothal?",
      "claims": [
       {
-       "claim": "the first question is who receives her get",
+       "claim": "who receives her divorce",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
+         16,
          16
         ],
-        "quote": "נערה המאורסה היא ואביה מקבלין את גיטה"
+        "quote": "היא ואביה מקבלין את גיטה"
        }
       },
       {
-       "claim": "the second is who receives her betrothal",
+       "claim": "and her betrothal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כך מחלוקת לקידושין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A mishna teaches that a betrothed young woman and her father may receive her bill of divorce. Rabbi Yehuda says that two hands do not acquire as one, and only her father receives it. Reish Lakish says that the same dispute applies to betrothal. Rabbi Yochanan says that the dispute is only about divorce, and that in betrothal all agree that it is her father and not she. Rabbi Yosei son of Rabbi Chanina explains Rabbi Yochanan's view according to the Rabbis: by divorce she brings herself into her father's authority, so either may receive it, but by betrothal she removes herself from her father's authority, so it is her father and not she. The Gemara begins to object from ma'amar, the betrothal by which a yavam betroths his yevama (his late brother's widow), in which she also removes herself from her father's authority.",
+     "claims": [
+      {
+       "claim": "she and her father receive the divorce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היא ואביה מקבלין את גיטה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: only father",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אין שתי ידים זוכות כאחד אלא אביה"
+       }
+      },
+      {
+       "claim": "Reish Lakish extends it to betrothal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמחלוקת לגירושין כך מחלוקת לקידושין"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan limits it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לקידושין דברי הכל אביה ולא היא"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei's explanation for divorce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אביה בין היא ובין אביה"
+       }
+      },
+      {
+       "claim": "for betrothal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עצמה מרשות אביה אביה ולא היא"
+       }
+      },
+      {
+       "claim": "objection from ma'amar begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מאמר דמפקעת עצמה מרשות אביה ותנן"
+       }
+      },
+      {
+       "claim": "ma'amar is the yavam's betrothal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "קידושי יבם ביבמתו קרויה מאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rashi explains that, in divorce, her father is also content that she receive it, since it brings her back into his authority.",
+     "claims": [
+      {
+       "claim": "Rashi: father is content she receive since it brings her to him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דאביה נמי ניחא ליה שתקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yosei son of Rabbi Chanina separates the two acts by their direction: divorce brings her into her father's authority, and betrothal takes her out of it.",
+     "claims": [
+      {
+       "claim": "divorce brings her in",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דמכנסת עצמה לרשות"
+       }
+      },
+      {
+       "claim": "betrothal takes her out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "קידושין דמפקעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The mishna gives both her and her father a hand in her divorce. It is not clear whether betrothal works the same way, since the effect on her father's authority is the opposite.",
+     "claims": [
+      {
+       "claim": "both have a hand in divorce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היא ואביה מקבלין את גיטה"
+       }
+      },
+      {
+       "claim": "betrothal has the opposite effect on authority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מרשות אביה אביה ולא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "While a young woman is in her father's authority, can she act for herself in divorce and in betrothal?",
+     "claims": [
+      {
+       "claim": "can she act herself in divorce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היא ואביה מקבלין את גיטה"
+       }
+      },
+      {
+       "claim": "and in betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3435,295 +3504,19 @@
      "note": ""
     },
     {
-     "path": "display.whats",
-     "class": "SEMANTIC",
-     "value": "A mishna teaches that a betrothed young woman and her father may receive her bill of divorce. Rabbi Yehuda says that two hands do not acquire as one, and only her father receives it. Reish Lakish says that the same dispute applies to betrothal. Rabbi Yochanan says that the dispute is only about divorce, and that in betrothal all agree that it is her father and not she. Rabbi Yosei son of Rabbi Chanina explains Rabbi Yochanan's view according to the Rabbis: by divorce she brings herself into her father's authority, so either may receive it, but by betrothal she removes herself from her father's authority, so it is her father and not she. The Gemara begins to object from ma'amar, in which she also removes herself from her father's authority.",
-     "claims": [
-      {
-       "claim": "a mishna: she and her father receive her get",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         16
-        ],
-        "quote": "תנן התם נערה המאורסה היא ואביה מקבלין את גיטה"
-       }
-      },
-      {
-       "claim": "Rabbi Yehuda: two hands do not acquire as one, only her father receives",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         18
-        ],
-        "quote": "אמר רבי יהודה אין שתי ידים זוכות כאחד אלא אביה מקבל את גיטה"
-       }
-      },
-      {
-       "claim": "Reish Lakish: the same dispute in betrothal",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         20
-        ],
-        "quote": "אמר ר\"ל כמחלוקת לגירושין כך מחלוקת לקידושין"
-       }
-      },
-      {
-       "claim": "Rabbi Yochanan: dispute only in divorce, in betrothal all say her father and not she",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         22
-        ],
-        "quote": "ורבי יוחנן אמר מחלוקת לגירושין אבל לקידושין דברי הכל אביה ולא היא"
-       }
-      },
-      {
-       "claim": "Rabbi Yosei son of Rabbi Chanina explains this according to the Rabbis",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         24
-        ],
-        "quote": "ואמר ר' יוסי בר' חנינא מאי טעמיה דר' יוחנן אליבא דרבנן"
-       }
-      },
-      {
-       "claim": "divorce brings her in, so either may receive",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         25
-        ],
-        "quote": "גירושין דמכנסת עצמה לרשות אביה בין היא ובין אביה"
-       }
-      },
-      {
-       "claim": "betrothal takes her out, so her father and not she",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         26
-        ],
-        "quote": "קידושין דמפקעת עצמה מרשות אביה אביה ולא היא"
-       }
-      },
-      {
-       "claim": "the Gemara begins to object from ma'amar, where she also leaves",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         27
-        ],
-        "quote": "והרי מאמר דמפקעת עצמה מרשות אביה ותנן"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "learning.ahaMoment",
-     "class": "SEMANTIC",
-     "value": "Rashi explains that, in divorce, her father is also content that she receive it, since it brings her back into his authority.",
-     "claims": [
-      {
-       "claim": "Rashi: her father too is content that she receive it",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         50,
-         51
-        ],
-        "quote": "דאביה נמי ניחא ליה שתקבל היא"
-       }
-      },
-      {
-       "claim": "Rashi ties this to her entering his authority by receiving the get",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         49,
-         50
-        ],
-        "quote": "גירושין דמכנסת עצמה. בקבלת גיטה לרשות אביה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "learning.coreMove",
-     "class": "SEMANTIC",
-     "value": "Rabbi Yosei son of Rabbi Chanina separates the two acts by their direction: divorce brings her into her father's authority, and betrothal takes her out of it.",
-     "claims": [
-      {
-       "claim": "Rabbi Yosei son of Rabbi Chanina gives the reason",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         23
-        ],
-        "quote": "ואמר ר' יוסי בר' חנינא מאי טעמיה"
-       }
-      },
-      {
-       "claim": "divorce brings her into her father's authority",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         25
-        ],
-        "quote": "גירושין דמכנסת עצמה לרשות אביה"
-       }
-      },
-      {
-       "claim": "betrothal takes her out of it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         26
-        ],
-        "quote": "קידושין דמפקעת עצמה מרשות אביה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "learning.coreTension",
-     "class": "SEMANTIC",
-     "value": "The mishna gives both her and her father a hand in her divorce. It is not clear whether betrothal works the same way, since the effect on her father's authority is the opposite.",
-     "claims": [
-      {
-       "claim": "the mishna gives both of them a hand in her get",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "היא ואביה מקבלין את גיטה"
-       }
-      },
-      {
-       "claim": "Rashi: she too has a hand",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         39,
-         39
-        ],
-        "quote": "שהרי גדולה היא ויש לה יד"
-       }
-      },
-      {
-       "claim": "whether betrothal is the same is disputed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         22
-        ],
-        "quote": "כך מחלוקת לקידושין ורבי יוחנן אמר מחלוקת לגירושין אבל לקידושין דברי הכל"
-       }
-      },
-      {
-       "claim": "the effect on her father's authority is opposite",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         26
-        ],
-        "quote": "דמכנסת עצמה לרשות אביה בין היא ובין אביה קידושין דמפקעת עצמה מרשות אביה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": "'The mishna' here is its first view; Rabbi Yehuda's different view is given elsewhere in the topic."
-    },
-    {
-     "path": "learning.learnerQuestion",
-     "class": "SEMANTIC",
-     "value": "While a young woman is in her father's authority, can she act for herself in divorce and in betrothal?",
-     "claims": [
-      {
-       "claim": "Rashi: a betrothed na'arah's father still has authority, which ends with marriage",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         42,
-         42
-        ],
-        "quote": "דמשנשאת אין לאביה רשות בה"
-       }
-      },
-      {
-       "claim": "can she act in divorce",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "בין היא ובין אביה"
-       }
-      },
-      {
-       "claim": "can she act in betrothal",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         47,
-         48
-        ],
-        "quote": "אם קדשה עצמה מקודשת ולר' יהודה אינה מקודשת"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
      "path": "learning.learningBlocker",
      "class": "SEMANTIC",
      "value": "The mishna's words \"she and her father\" do not mean that both must receive it together. Rashi explains: either she or her father.",
      "claims": [
       {
-       "claim": "the mishna's phrase 'she and her father'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "היא ואביה מקבלין"
-       }
-      },
-      {
-       "claim": "Rashi: either she or her father",
+       "claim": "she and her father is read as either",
        "hebrew": {
         "src": "r",
         "lines": [
          38,
          38
         ],
-        "quote": "היא ואביה. או היא או אביה"
+        "quote": "או היא או אביה"
        }
       }
      ],
@@ -3736,25 +3529,14 @@
      "value": "Divorce brings her in, betrothal takes her out.",
      "claims": [
       {
-       "claim": "divorce brings her in",
+       "claim": "divorce in, betrothal out",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
+         25
         ],
-        "quote": "גירושין דמכנסת עצמה"
-       }
-      },
-      {
-       "claim": "betrothal takes her out",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         26
-        ],
-        "quote": "קידושין דמפקעת עצמה"
+        "quote": "גירושין דמכנסת עצמה לרשות"
        }
       }
      ],
@@ -3767,36 +3549,25 @@
      "value": "Reish Lakish and Rabbi Yochanan remain in dispute on this amud, and an objection to the reason given for Rabbi Yochanan has just begun.",
      "claims": [
       {
-       "claim": "one side: the dispute extends to betrothal",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         20
-        ],
-        "quote": "אמר ר\"ל כמחלוקת לגירושין כך מחלוקת לקידושין"
-       }
-      },
-      {
-       "claim": "other side: betrothal is agreed",
+       "claim": "the two amoraim remain apart",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
-         22
+         21
         ],
-        "quote": "ורבי יוחנן אמר מחלוקת לגירושין אבל לקידושין דברי הכל"
+        "quote": "ורבי יוחנן אמר מחלוקת לגירושין"
        }
       },
       {
-       "claim": "the objection has only begun when the amud ends",
+       "claim": "an objection has just begun",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         28
+         27,
+         27
         ],
-        "quote": "והרי מאמר דמפקעת עצמה מרשות אביה ותנן קטנה"
+        "quote": "אביה ותנן"
        }
       }
      ],
@@ -3809,36 +3580,25 @@
      "value": "According to the reason given for Rabbi Yochanan, an act that brings her back into her father's authority and an act that takes her out of it need not follow the same rule.",
      "claims": [
       {
-       "claim": "this is the reason given for Rabbi Yochanan",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "מאי טעמיה דר' יוחנן"
-       }
-      },
-      {
-       "claim": "the act that brings her in allows either to receive",
+       "claim": "the two directions need not share a rule",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         25
+         24
         ],
-        "quote": "דמכנסת עצמה לרשות אביה בין היא ובין אביה"
+        "quote": "גירושין דמכנסת עצמה"
        }
       },
       {
-       "claim": "the act that takes her out is for her father only",
+       "claim": "betrothal rule differs",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
+         26,
          26
         ],
-        "quote": "דמפקעת עצמה מרשות אביה אביה ולא היא"
+        "quote": "עצמה מרשות אביה אביה ולא היא"
        }
       }
      ],
@@ -3851,7 +3611,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway is an idea about the direction of an act, credited to one side of an open dispute, and not a ruling."
+     "note": "It draws the idea behind the distinction, a conceptual takeaway."
     },
     {
      "path": "misconceptions[0].correction",
@@ -3859,36 +3619,36 @@
      "value": "According to Rabbi Yochanan, the dispute about divorce remains, and according to the Rabbis either she or her father may receive it. It is in betrothal that he says all agree that it is her father and not she.",
      "claims": [
       {
-       "claim": "for Rabbi Yochanan the divorce dispute stands",
+       "claim": "dispute on divorce remains for Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "ורבי יוחנן אמר מחלוקת לגירושין"
+        "quote": "מחלוקת לגירושין אבל"
        }
       },
       {
-       "claim": "for the Rabbis either may receive the get",
+       "claim": "for Rabbis either receives",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אליבא דרבנן גירושין דמכנסת עצמה לרשות אביה בין היא ובין אביה"
+        "quote": "אביה בין היא ובין אביה"
        }
       },
       {
-       "claim": "it is in betrothal that all agree on her father and not she",
+       "claim": "all agree in betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
+         22,
          22
         ],
-        "quote": "אבל לקידושין דברי הכל אביה ולא היא"
+        "quote": "לקידושין דברי הכל אביה ולא היא"
        }
       }
      ],
@@ -3901,19 +3661,19 @@
      "value": "Rabbi Yochanan holds that a young woman cannot receive her own bill of divorce.",
      "claims": [
       {
-       "claim": "the error is refuted: by Rabbi Yochanan's account of the Rabbis she can receive her get",
+       "claim": "the error confuses betrothal with divorce, where Rabbis allow her",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
+         24,
          25
         ],
-        "quote": "דר' יוחנן אליבא דרבנן גירושין דמכנסת עצמה לרשות אביה בין היא ובין אביה"
+        "quote": "אליבא דרבנן גירושין"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "States a learner's mistake on purpose, carrying 'not she' from betrothal over to divorce."
+     "note": ""
     },
     {
      "path": "quizSeeds[0].answer",
@@ -3921,25 +3681,14 @@
      "value": "Two hands do not acquire as one; her father receives it.",
      "claims": [
       {
-       "claim": "two hands do not acquire as one",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "אין שתי ידים זוכות כאחד"
-       }
-      },
-      {
-       "claim": "her father receives it",
+       "claim": "two hands do not acquire as one, father receives",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "אביה מקבל את גיטה"
+        "quote": "אין שתי ידים זוכות כאחד אלא אביה"
        }
       }
      ],
@@ -3952,25 +3701,14 @@
      "value": "What does Rabbi Yehuda say about a betrothed young woman's bill of divorce?",
      "claims": [
       {
-       "claim": "the question asks for Rabbi Yehuda's statement",
+       "claim": "Rabbi Yehuda on her get",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         17
+         16
         ],
-        "quote": "אמר רבי יהודה אין שתי ידים"
-       }
-      },
-      {
-       "claim": "its subject is a betrothed na'arah's get",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "נערה המאורסה"
+        "quote": "אמר רבי יהודה"
        }
       }
      ],
@@ -3983,14 +3721,14 @@
      "value": "Two hands",
      "claims": [
       {
-       "claim": "quiz link on line 17 lands on the two hands",
+       "claim": "two hands",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "אין שתי ידים"
+        "quote": "שתי ידים"
        }
       }
      ],
@@ -4003,25 +3741,25 @@
      "value": "By divorce she brings herself into her father's authority, and by betrothal she removes herself from it.",
      "claims": [
       {
-       "claim": "by divorce she enters her father's authority",
+       "claim": "divorce brings in",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         25
+         24
         ],
-        "quote": "דמכנסת עצמה לרשות אביה"
+        "quote": "דמכנסת עצמה לרשות"
        }
       },
       {
-       "claim": "by betrothal she leaves it",
+       "claim": "betrothal removes",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          26
         ],
-        "quote": "דמפקעת עצמה מרשות אביה"
+        "quote": "דמפקעת"
        }
       }
      ],
@@ -4034,36 +3772,14 @@
      "value": "How does Rabbi Yosei son of Rabbi Chanina distinguish betrothal from divorce, according to the Rabbis?",
      "claims": [
       {
-       "claim": "the question names Rabbi Yosei son of Rabbi Chanina",
+       "claim": "Rabbi Yosei's distinction according to the Rabbis",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
-        ],
-        "quote": "ר' יוסי בר' חנינא"
-       }
-      },
-      {
-       "claim": "the distinction is given according to the Rabbis",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
          24
         ],
-        "quote": "אליבא דרבנן"
-       }
-      },
-      {
-       "claim": "Rashi: it separates betrothal from divorce",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         49,
-         49
-        ],
-        "quote": "דשני ליה בין קידושין לגירושין"
+        "quote": "ר' יוסי בר' חנינא"
        }
       }
      ],
@@ -4076,14 +3792,14 @@
      "value": "Divorce",
      "claims": [
       {
-       "claim": "quiz link on line 24 lands on the divorce half",
+       "claim": "divorce",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "דרבנן גירושין דמכנסת"
+        "quote": "גירושין דמכנסת"
        }
       }
      ],
@@ -4096,14 +3812,14 @@
      "value": "Betrothal",
      "claims": [
       {
-       "claim": "quiz link on line 25 lands on the betrothal half",
+       "claim": "betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "אביה קידושין דמפקעת"
+        "quote": "קידושין דמפקעת"
        }
       }
      ],
@@ -4116,30 +3832,19 @@
      "value": "The objection from ma'amar that begins at the foot of this amud continues there.",
      "claims": [
       {
-       "claim": "the objection from ma'amar begins here",
+       "claim": "the objection breaks off at the foot and so continues",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
+         27,
          27
         ],
-        "quote": "והרי מאמר דמפקעת עצמה מרשות אביה ותנן"
-       }
-      },
-      {
-       "claim": "the catchword shows the quotation runs on to the next amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "קטנה"
+        "quote": "מאמר דמפקעת עצמה מרשות אביה ותנן"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "Says only that the objection continues on 44a, not how it goes or ends."
+     "note": ""
     },
     {
      "path": "visualizableElements[0].item",
@@ -4147,25 +3852,25 @@
      "value": "A young woman coming back into her father's authority through divorce, beside a young woman leaving his authority through betrothal",
      "claims": [
       {
-       "claim": "one half: coming into her father's authority through divorce",
+       "claim": "divorce brings her into his authority",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "גירושין דמכנסת עצמה לרשות אביה"
+        "quote": "דמכנסת עצמה לרשות"
        }
       },
       {
-       "claim": "other half: leaving his authority through betrothal",
+       "claim": "betrothal takes her out",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          26
         ],
-        "quote": "קידושין דמפקעת עצמה מרשות אביה"
+        "quote": "קידושין דמפקעת"
        }
       }
      ],
@@ -4178,7 +3883,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The picture sets entering by divorce beside leaving by betrothal, the opposition that lines 24 to 26 draw."
+     "note": "The item sets two opposite movements side by side, a contrast."
     }
    ]
   }

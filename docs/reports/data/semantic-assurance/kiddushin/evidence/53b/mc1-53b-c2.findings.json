@@ -1,0 +1,215 @@
+{
+ "reviewId": "mc1-53b-c2",
+ "daf": "53b",
+ "pageReading": "1-2: question opening the amud (is terumah not understood to be holy?), Ravin the Elder answers before Rav from 'hu'. 3-20: Mishnah on consecrated property; Rabbi Yaakov heard two reasons from Rabbi Yochanan (tithe for Rabbi Yehuda, hekdesh for Rabbi Meir), unsure which; Rabbi Yirmeya: tithe only she objects, hekdesh both; Rabbi Yaakov: reverse. 20-24: Rava asks Rav Chisda about the money; Rav Chiyya bar Avin about a sale. 25-32: objection from storekeeper dispute, answered: Rabbi Meir spoke per Rabbi Yehuda. 32: Amar Rav begins; 33 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permitted / forbidden)",
+   "quote": "this is a permitted thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "הקדש על ידייהו. שהוא דבר איסור"
+   },
+   "problem": "Rashi calls it a forbidden thing, not a permitted one.",
+   "fix": "this is a forbidden thing"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, explaining Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אמר רב"
+   },
+   "problem": "The last step is the start of Rav's own statement, not the Gemara explaining Rabbi Yehuda.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rabbi Yirmeya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ור' יעקב אמר איפכא מסתברא"
+   },
+   "problem": "The page leaves Rabbi Yirmeya and Rabbi Yaakov opposed and rules for neither; the topic's resolution says so.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rabbi Meir's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ר' יהודה אומר חנוני כשולחני"
+   },
+   "problem": "Nothing on the page rules for Rabbi Meir.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Here Ravin the Elder reads the word \"hu\" in the verse to mean \"as it is, it shall be\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אמר קרא הוא בהוייתו יהא"
+   },
+   "problem": "This is the first topic's content (lines 1-2) placed in the topic on consecrated money, where Ravin does not appear.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita is quoted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ובהקדש במזיד קידש בשוגג לא קידש"
+   },
+   "problem": "The quoted words are the Mishnah, as the topic's own first step says, not a baraita.",
+   "fix": "The Mishnah is quoted"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else",
+   "quote": "a householder, either way, may not use it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "הוצאתו כשהוציאו מרשות גבוה ונתנו"
+   },
+   "problem": "This English belongs to Rashi entry 61. The line says: its spending, when he took it out of the Temple's possession and gave it.",
+   "fix": "its spending, when he took it out of the Temple's possession and gave it"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else",
+   "quote": "its spending, when he took it out of the Temple's possession and gave it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "בין כך ובין כך לא ישתמש בהן"
+   },
+   "problem": "This English belongs to Rashi entry 31. The line says a householder may not use the money either way.",
+   "fix": "a householder, either way, may not use it ... if he spent it, the householder committed misuse, and not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "We do know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "דאמר לא ידעינן"
+   },
+   "problem": "Rashi says: who said we do not know.",
+   "fix": "who said, \"We do not know"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permitted / forbidden)",
+   "quote": "in a forbidden way, with his own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "לקדשה בהיתר משלו"
+   },
+   "problem": "Rashi says in a permitted way, with his own.",
+   "fix": "in a permitted way, with his own"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 485,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Wording of the cited Mishnah in Meilah"
+ ]
+}
