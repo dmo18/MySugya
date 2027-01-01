@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "97b",
- "candidateFingerprint": "a5ec324b28584d82f74cd97332ee8fc8bcbc5ad64451a2eda39e4e9659fed5be",
+ "candidateFingerprint": "aecb2f11d519cb10cfc73ecd04e195f8b847fceb3c91ccd23af92f98e7e1991f",
  "layerFingerprints": {
-  "writeup": "855f0e7b302b0e03cd0bf94a6bb132afdd646e593bc08eade1cb7803f1a1aad6",
+  "writeup": "89bf3de862fcccb0e133f68e0a475369dd338e19ca3866122472151d6b20aab8",
   "rashiEn": "db17d47a27c8cb3804510ba540d6a45f23af2a5c0bdaf9a644e8b35faf083bc2",
   "rashiLink": "301cd49819cf8d29c24cf0bb2392cbc122a9cb2db45546c79ac62ef2c36383f7",
   "segmentEn": "1292731bab64363ac7c600184cd74ff542e314759006362b082eaf022f7a3e44",
@@ -78,18 +78,88 @@
     "handback": "d891d4ecfddeafe08369d86180fbddcc7475664d6d7d6f1dff5797f2e386f1b7"
    },
    "ledgerEntries": 274,
-   "ledgerClaims": 438,
+   "ledgerClaims": 438
+  },
+  {
+   "reviewId": "mc1-97b-c3",
+   "contextId": "ad18ba1eff913309f",
+   "role": "confirmation",
+   "candidateFingerprint": "aecb2f11d519cb10cfc73ecd04e195f8b847fceb3c91ccd23af92f98e7e1991f",
+   "reviewerModel": "opus",
+   "agentId": "ad18ba1eff913309f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "233015c13635dcb21e1ef41821674edad57360fe1d991c97e6a1260acb5257a6",
+    "handback": "5ae656b8ebf6fa81388002a34fc96edbbe996c557d9a061cbf75cb6158a911e7",
+    "key": "3841d10c47fc38b0f48353711582494488f72efa88517ee2192ebb4434815735"
+   }
+  },
+  {
+   "reviewId": "mc1-97b-c4",
+   "contextId": "a6f24225cb4b3cafa",
+   "role": "confirmation",
+   "candidateFingerprint": "aecb2f11d519cb10cfc73ecd04e195f8b847fceb3c91ccd23af92f98e7e1991f",
+   "reviewerModel": "sonnet",
+   "agentId": "a6f24225cb4b3cafa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a848a822a387b0634db58de096916b427e9f9e972ae499e4e16839cf9073c1ec",
+    "handback": "a75551924e752ff9258aacdf92afe9a70b9a13f2dcd39a01596974395cae6105",
+    "key": "1f690ad14d33e49f72f448d4aacbf7bd751abc603b89d2cc72fd3e1b2b1595d0"
+   }
+  },
+  {
+   "reviewId": "mc1-97b-l2",
+   "contextId": "ae2a1eff0b126a59c",
+   "role": "ledger",
+   "candidateFingerprint": "aecb2f11d519cb10cfc73ecd04e195f8b847fceb3c91ccd23af92f98e7e1991f",
+   "reviewerModel": "sonnet",
+   "agentId": "ae2a1eff0b126a59c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "4ebbb7ca41fb6ba6fe03b27fb474ce2a0241f9d896127dca9901ab34bbf71703",
+    "handback": "fe82fb198d0ea36b8234094bf73fb65e8b7cc15a99d5fff49d9e892d4242fddc"
+   },
+   "ledgerEntries": 274,
+   "ledgerClaims": 334,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9fbc1ae73d053c5296bfe1e9ad01901c6aebb12ef1edca44d9258ca51227c31f",
- "independentRulingsSha256": "3f9e3491cc3a190fc9d11338433b480f69c1fc29f4049340db00a6afa3f32527",
+ "adjudicationSha256": "cc4135ce6e9fc126c37187194600ee47e23428c7937478b1a686a659377c932c",
+ "independentRulingsSha256": "87f6cbf79e58240990d09d117b19aec9f1d065bd715e5b652a2ad0e72d1423c8",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 3
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-97b-c3 F12 (S3), segments[bavakamma-097b-l33].en: Hebrew: והא קא זיילין פירי. Sefaria's gloss names Rava where the Hebrew names no one; it reads the exchange as going on. Our own text says that the speaker is not named. Logged.",
+  "mc1-97b-c3 F13 (S3), segments[bavakamma-097b-l14].en: Hebrew: של בבל והן כאן. Sefaria's gloss says Eretz Yisrael where Rashi says Jerusalem. Broader, and it does not reverse the case; logged."
+ ],
  "limitations": [
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -101,6 +171,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of two Vilna copies before measuring.",
   "The adjudicators' own hand-backs carry the working ids a1 and a2; they are filed as i1 and i2, each with one line above it that says so.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that the first opinion is Rav's, who the borrower and the lender are in each line, what each teaching about the coins is an objection to, and which teaching belongs to which time."
  ]
 }

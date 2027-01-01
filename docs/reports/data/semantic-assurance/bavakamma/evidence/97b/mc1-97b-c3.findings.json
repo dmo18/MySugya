@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-97b-c3",
+ "daf": "97b",
+ "pageReading": "1-5 (from 97a) loan on a coin later invalidated: Rav, a coin circulating at that time; Shmuel, \"go spend it in Meishan\"; Rav Nachman: only if the lender has a way to go there. 5-9 Rava objects from redeeming second tithe: coins of early kings no, so later kings' coins, used elsewhere, yes. 9-11 Rav Nachman: there the kingdoms are not particular. 11-14 Shmuel's case is particular kingdoms; brought with difficulty, no search. 14-18 second teaching: coins of here in Babylonia no, although he will go up. 18-21 kingdoms very particular; Babylonian coins buy an animal. 21-25 coins instituted to circulate in Jerusalem; Rabbi Zeira: two times. 25-28 coin of Jerusalem, coin of Abraham. 29-33 Rava asks Rav Chisda: they added to the coin; the current coin, even like a sieve, even a tartiya. 33-35 produce became cheaper (unnamed); Rav Ashi: if because of the coin we deduct; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In this teaching, one may redeem onto coins of Babylonia in Babylonia, but not onto coins of one place while in the other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אין מחללין על מעות של כאן"
+   },
+   "problem": "The last sentence states the second teaching (lines 14-16), which belongs to the next topic. The teaching quoted in this topic says nothing about Babylonia.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Nachman separates three situations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "כשאין מלכיות מקפידות זו על זו אלא כי אמר שמואל כשמלכיות מקפידות"
+   },
+   "problem": "Two situations are separated: kingdoms that are not particular and kingdoms that are. The sentence itself lists only two.",
+   "fix": "Rav Nachman separates two situations"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "The inference about later kings is part of Rava's objection against Rav Nachman, whose reply comes only at \"he said to him\" on line 9.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is about second tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אין מחללין מעשר שני על מעות של כאן ירושלים והמעות והבעלים בבבל"
+   },
+   "problem": "That it is second tithe, that \"here\" is Jerusalem and that \"they\" are the coins and owners is Rashi's explanation; the Gemara's lines do not say it.",
+   "fix": "Rashi explains that this is about second tithe"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Zeira's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אר זירא לא קשיא"
+   },
+   "problem": "Rabbi Zeira only reconciles two teachings by two periods; no line gives a ruling like him.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The baraita describes two coins: that of Jerusalem, with David and Solomon and the holy city",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "איזהו מטבע של ירושלים דוד ושלמה"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 25-28); no baraita about coins stands in lines 29-35.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "and it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "נמצא שמשתכר זה בתוספת ואינה דומה לראשונים והוי רבית"
+   },
+   "problem": "The objection works only because interest is forbidden: Rashi says the lender's gain \"is interest\" as the problem, and Rav Ashi has to deduct. Calling it permitted reverses this.",
+   "fix": "and it is forbidden"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on one side, and on the second side is written \"Jerusalem the holy city\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הכא דסופו לעלות כאן ולהוציאן"
+   },
+   "problem": "This is the English of Rashi line 49. Line 43 says: here, where in the end he will come up here and spend them.",
+   "fix": "here, where in the end he will come up here and spend them,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "here, where in the end he will come up here and spend them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "מצד אחד ומצד שני כתוב ירושלים עיר הקדש"
+   },
+   "problem": "This is the English of Rashi line 43. Line 49 describes the second side of the coin of Jerusalem and opens \"a young man and a young woman\".",
+   "fix": "on one side, and on the second side is written \"Jerusalem the holy city\". \"A young man and a young woman\" - Isaac"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "even so we do call them coins in circulation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לא קרי להו מעות היוצאות"
+   },
+   "problem": "The Hebrew says that even so we do NOT call them coins in circulation.",
+   "fix": "even so we do not call them coins in circulation."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "and it is like the first ones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואינה דומה לראשונים"
+   },
+   "problem": "The Hebrew says it is NOT like the first ones.",
+   "fix": "and it is not like the first ones"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097b-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "speaker the Hebrew does not name, P10",
+   "quote": "Rava challenged: But by increasing the weight",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097b-l33",
+    "quote": "וְהָא קָא זָיְילִין פֵּירֵי"
+   },
+   "problem": "The Hebrew gives no speaker here (no \"he said to him\", unlike the lines before). The gloss names Rava, while the write-up says \"Speaker not named\".",
+   "fix": "The Gemara asks: But by increasing the weight",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi, P10",
+   "quote": "are here in Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097b-l14",
+    "quote": "וְשֶׁל בָּבֶל וְהֵן כָּאן"
+   },
+   "problem": "Rashi (34 and 38) explains \"here\" as Jerusalem; the gloss says Eretz Yisrael, while the write-up beside it says Jerusalem.",
+   "fix": "are here in Jerusalem",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 514,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; the Tosefta cited in the shown English"
+ ]
+}
