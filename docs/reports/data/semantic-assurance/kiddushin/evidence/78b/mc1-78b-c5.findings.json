@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-78b-c5",
+ "daf": "78b",
+ "pageReading": "Lines 1-2: Rav Nachman asks Rava (continued from 78a) whether one verse can begin with the High Priest and end with an ordinary priest; yes. 2-7: proof from the lamp and Samuel: only Davidic kings sit in the courtyard, so the verse is divided. 7-11: \"widow of a priest they may take\": of the other priests; baraita likewise. 11-15: Rabbi Yehuda: of those who marry into the priesthood, following his view on a male convert's daughter. 15-21: Rabbi Yosei; halacha like him (Ulla, Rabba bar bar Chana), priests practised like Rabbi Eliezer ben Yaakov. 21-23: Huna: asks first, like Rabbi Eliezer ben Yaakov; married, like Rabbi Yosei. 24-27 Mishnah: father, or both parents about a fetus, not believed on mamzer; Rabbi Yehuda: believed. 27-32 Gemara explains \"even both\". 32-38 baraita: \"he shall recognize\"; Sages disagree. 38-46: why the Sages need the verse: identification of a firstborn, later property, for Rabbi Meir property that falls when he is dying. 46-50 Mishnah: father and agent both betroth; first is valid; unknown case cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "problem": "The names of Rava and Rabbi Yehuda are exchanged in this topic. The second reading of \"of a priest they may take\", and the view about a convert's daughter, are Rabbi Yehuda's. The page summary and the related topic have it right.",
+   "fix": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבי יהודה אומר מן המשיאים לכהונה יקחו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8, P15",
+   "quote": "Rabbi Yehuda",
+   "problem": "The one who answers Rav Nachman is Rava: the last line of 78a has \"Rav Nachman said to Rava\", and the shown English names Rava. Rabbi Yehuda first speaks here on line 11.",
+   "fix": "Rava (continued from 78a); in the background item: began to speak to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר ליה אין וכתב קרא הכי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word",
+   "quote": "while the end forbids a widow",
+   "problem": "The end of the verse, about an ordinary priest, permits a widow: \"they may take\". Forbids is the reverse and destroys the question.",
+   "fix": "while the end permits a widow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "והאלמנה אשר תהיה אלמנה מכהן יקחו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "problem": "These lines state no halacha, and the topic itself says they do not decide between the two readings; the next topic gives the halacha like Rabbi Yosei.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבי יהודה אומר מן המשיאים לכהונה יקחו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three converts",
+   "problem": "The case is the daughter of a male convert and a female convert: two converts, as in the Gemara's \"a convert who married a convert\" and the page summary.",
+   "fix": "two converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "בת גר וגיורת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "These lines name the three views",
+   "problem": "Only two views are named here, Rabbi Yosei's and Rabbi Eliezer ben Yaakov's.",
+   "fix": "These lines name the two views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "כרבי אליעזר בן יעקב אמר רב נחמן אמר לי הונא בא לימלך מורים לו כרבי אליעזר בן יעקב נשא אין מוציאים אותה ממנו כרבי יוסי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "Here the verse is read with its beginning about the High Priest and its end about an ordinary priest",
+   "problem": "This sentence belongs to the previous topic (lines 1-7) and has nothing to do with the daughter of converts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רישא בכהן גדול וסיפא בכהן הדיוט"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages",
+   "problem": "The question what \"even both of them\" adds is the Gemara's. The Sages speak only on line 37.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "גמ' מאי ואפילו שניהם"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "problem": "כדתניא introduces a baraita, as the text of the same step says.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "כדתניא יכיר יכירנו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the firstborn's right his word does not help him",
+   "problem": "This English belongs to Rashi 67. Line 6 speaks of a widow who would be permitted to a priest.",
+   "fix": "into the priesthood. And a widow who would be permitted to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לכהונה ואלמנה שתהא מותרת לכהן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "into the priesthood. And a widow who would be permitted to a priest",
+   "problem": "This English belongs to Rashi 6. Line 67 says that his word does not help for the firstborn's right, since a firstborn does not take from property due to come.",
+   "fix": "the firstborn's right his word does not help him, for the firstborn does not take from what is due to come as he does from what is already held. And this is \"due to come\": when he died he was not yet holding it, but it was due to come to him, and the Torah said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "בכורה לא מהני ליה דבוריה דאין הבכור נוטל בראוי כבמוחזק"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "already, \"you may marry his widow\"",
+   "problem": "The negative is dropped: you may not marry his widow.",
+   "fix": "already, \"you may not marry his widow\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אי אתה נושא אלמנתו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word, P7",
+   "quote": "those permitted under penalty of karet",
+   "problem": "These are women forbidden under penalty of karet, not permitted.",
+   "fix": "those forbidden under penalty of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שנולד לו מחייבי כריתות"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 662,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna."
+ ]
+}
