@@ -396355,7 +396355,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "\"Before despair\"",
             speaker: "Rami bar Chama (continued from 111b)",
-            text: "Before despair. Rashi explains that a change of domain without despair does not acquire.",
+            text: "Before despair. Rashi explains that a change of domain without despair does not acquire. That is, when a stolen item passes to someone new while its owner has not yet given up hope of it, the new holder does not become its owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396397,7 +396397,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "An heir is like a purchaser",
             speaker: "Rami bar Chama",
-            text: "This shows that the domain of an heir is like the domain of a purchaser.",
+            text: "This shows that the domain of an heir is like the domain of a purchaser. That is, when something passes from a father to his heir it has come to a new owner, as it does when someone buys it. So the children acquire the money and need not return it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396460,7 +396460,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Taught about the baraita",
             speaker: "Gemara",
-            text: "The one who teaches Rami bar Chama's statement about the baraita teaches it all the more about the Mishnah. Rashi explains that in the Mishnah there is no other reason to exempt the children.",
+            text: "The one who teaches Rami bar Chama's statement about the baraita teaches it all the more about the Mishnah. Rashi explains that the Mishnah implies that the stolen item still exists, and so there is no other reason to exempt the children.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396495,7 +396495,8 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (111b): Rabbi Oshaya taught that when a robber leaves the stolen item to his children, they are liable if it still exists. The Gemara asked whether this refutes Rami bar Chama, and he begins to answer how that teaching was meant."
+          "Background from the previous amud (111b): Rabbi Oshaya taught that when a robber leaves the stolen item to his children, they are liable if it still exists. The Gemara asked whether this refutes Rami bar Chama, and he begins to answer how that teaching was meant.",
+          "Background from the previous amud (111b): the Mishnah teaches that if someone robs and feeds his children, or leaves the stolen item before them, they are exempt from paying. There too Rami bar Chama's statement about an heir and a purchaser is brought, and Rava disagrees."
         ],
         misconceptions: [
           {
@@ -396571,7 +396572,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "When a robber leaves a stolen item to his children, which of them must pay, and what claim exempts them?",
           coreTension: "As worded, each baraita has a surprising line: the first exempts adults who say \"we do not know\", and the second makes minors liable for what they ate.",
-          coreMove: "Rava and Rav Pappa each explain what the baraita means to say. Rava turns \"we do not know\" into \"we know\", and Rav Pappa turns \"they ate it\" into \"they have not yet eaten it\".",
+          coreMove: "Rava and Rav Pappa each explain what one of the two baraitot means to say. Rava turns \"we do not know\" into \"we know\", and Rav Pappa turns \"they ate it\" into \"they have not yet eaten it\".",
           resolution: "Rava explains that adults are exempt when they say that they know the calculations and nothing is left owing. Rav Pappa explains that adults and minors are liable when they have not yet eaten what was left. The two baraitot still differ about minors, and Rashi says that they follow Sumakhos and the Rabbis who disagree with him.",
           takeaway: {
             type: "conceptual",
@@ -396598,7 +396599,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "He fed his children, or left it to them",
             speaker: "Baraita",
-            text: "If someone robs and feeds his children, they are exempt from paying. If he left it before them, adults are liable to pay and minors are exempt from paying.",
+            text: "If someone robs and feeds his children, they are exempt from paying. If he left it before them, adults are liable to pay and minors are exempt from paying. Rashi explains that minors are not subject to judgment. Even though the stolen item exists, it would still have to be collected from them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396619,7 +396620,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "\"We do not know\"",
             speaker: "Baraita",
-            text: "If the adults said, \"we do not know the calculations that our father made with you\", they are exempt.",
+            text: "If the adults said to the owner, \"we do not know the calculations that our father made with you\", they are exempt. Rashi explains their claim: perhaps our father settled the money with you.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396703,7 +396704,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Are minors liable?",
             speaker: "Gemara",
-            text: "Are minors liable? Let it be no more than if they had done damage. Rashi explains that minors who injure others are exempt.",
+            text: "Are minors liable? Let their eating be no more than if they had done damage. Rashi explains that minors who injure others are exempt, and here too, since they already ate it, who would force them to pay?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396898,7 +396899,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "They ate it by mistake",
             speaker: "Rava",
-            text: "If they thought that it was their father's, and slaughtered and ate it, they pay the price of meat at a cheap rate. Rashi explains that this is two thirds of the price.",
+            text: "If they thought that it was their father's, and slaughtered and ate it, they pay the price of meat at a cheap rate. Rashi explains that this is two thirds of the price. If they had known that they would have to pay, they would not have eaten meat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396955,7 +396956,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "About the first clause",
             speaker: "Gemara",
-            text: "The one who teaches it about the first clause teaches it all the more about the latter clause, and this disagrees with Rav Pappa. Rashi explains that in this version the borrower is liable for accidents from the time of borrowing, so the father's property was already pledged in his lifetime.",
+            text: "The one who teaches it about the first clause teaches it all the more about the latter clause, and this disagrees with Rav Pappa. Rashi explains that in this version the borrower is liable for accidents from the time of borrowing, so the father's property was already pledged in his lifetime. Rav Pappa holds that this liability begins only when the accident happens.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -396991,7 +396992,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A stolen cow on Shabbat",
             speaker: "Rav Pappa",
-            text: "If someone had a stolen cow and slaughtered it on Shabbat, he is liable, for he was already liable for theft before he came to the prohibition of Shabbat.",
+            text: "If someone had a stolen cow and slaughtered it on Shabbat, he is liable, for he was already liable for theft before he came to the prohibition of Shabbat. Rashi explains that he stole it on the eve of Shabbat, so he already owed its value before Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -397012,7 +397013,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A borrowed cow on Shabbat",
             speaker: "Rav Pappa",
-            text: "If he had a borrowed cow and slaughtered it on Shabbat, he is exempt, for the prohibition of Shabbat and the prohibition of theft come as one.",
+            text: "If he had a borrowed cow and slaughtered it on Shabbat, he is exempt, for the prohibition of Shabbat and the prohibition of theft come as one. Rashi explains that only at the time of the slaughter does he rob the owner of it, and at that same moment he breaks Shabbat, which carries the death penalty. He receives the greater punishment, and so he is exempt from paying.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -397074,7 +397075,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why does Rav Pappa treat a stolen cow slaughtered on Shabbat differently from a borrowed one?",
-            answer: "With the stolen cow he was already liable for theft before the prohibition of Shabbat. With the borrowed cow the prohibitions of Shabbat and theft come as one.",
+            answer: "With the stolen cow he was already liable for theft before the prohibition of Shabbat. With the borrowed cow the prohibitions of Shabbat and theft come as one, and Rashi explains that he receives the greater punishment and so does not pay.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -397321,7 +397322,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "The door is closed",
             speaker: "Gemara",
-            text: "The son of Rabbi Yirmeya's father-in-law closed the door in Rabbi Yirmeya's face. Rashi explains that he was a minor, and that he did not let Rabbi Yirmeya in, because Rabbi Yirmeya wanted to take possession of the house.",
+            text: "The son of Rabbi Yirmeya's father-in-law closed the door in Rabbi Yirmeya's face. Rashi explains that the son was a minor, and that he did not let Rabbi Yirmeya in, because Rabbi Yirmeya wanted to take possession of the house.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -397342,7 +397343,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "He claims his own",
             speaker: "Rabbi Avin",
-            text: "Rabbi Yirmeya came before Rabbi Avin, who said: he is claiming what is his own.",
+            text: "Rabbi Yirmeya came before Rabbi Avin, who said: he, the son, is claiming what is his own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -397363,7 +397364,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Witnesses to possession",
             speaker: "Rabbi Yirmeya",
-            text: "But I can bring witnesses that I took possession of it in his father's lifetime. Rashi explains that he claimed that the father had sold it to him or given it to him.",
+            text: "But I can bring witnesses that I took possession of it in his father's lifetime. Rashi explains that Rabbi Yirmeya claimed that the boy's father had sold it to him or given it to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
