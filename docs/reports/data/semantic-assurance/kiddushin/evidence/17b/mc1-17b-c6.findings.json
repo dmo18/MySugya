@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-17b-c6",
+ "daf": "17b",
+ "pageReading": "Line 1: what each master excludes. 2-10: baraita on 'has blessed you' and R. Elazar ben Azarya. 10-29: baraita on who serves the son; 'you and not an heir'; son over brother; two against one answered by yibum refutation. 29-40: maidservant learned by R. Padda from the pierced slave; baraita on severance gift; two things learned. 40-43: pierced slave and slave sold to a gentile (Hizkiyya). 43-55: Rava on inheritance of gentiles and converts; mishnah, baraita; debt to a convert's sons, answer cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "if the son of the one who consecrated it bought it, it does not leave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "חומר שעורים בחמשים שקל כסף"
+   },
+   "problem": "The English of entries 15 and 19 is swapped: entry 15 speaks of a chomer of barley for fifty shekels.",
+   "fix": "a chomer of barley, for fifty shekels of silver,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a chomer of barley, for fifty shekels of silver,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אם לקחה בנו של מקדיש אינה יוצאה"
+   },
+   "problem": "Entry 19 says that if the consecrator's son bought the field it does not leave; the English is that of entry 15.",
+   "fix": "if the son of the one who consecrated it bought it, it does not leave"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "And if he does redeem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואם לא יגאל"
+   },
+   "problem": "The Hebrew says 'if he does not redeem'.",
+   "fix": "And if he does not redeem"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם"
+   },
+   "problem": "The Mishnah and Rashi say forbidden, not permitted.",
+   "fix": "it is forbidden"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The added words \"you shall do\" let the Gemara learn two things from the verse about the maidservant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "This sentence is about the maidservant verse on lines 31-40, outside this topic's range (lines 1-10), and has nothing to do with the severance-gift dispute.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha is in accordance with Rabbi Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר דברים"
+   },
+   "problem": "The page sets the two opinions side by side and states no ruling; the topic's own resolution says so.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things are learned from it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "The Gemara says two things are learned from the verse, not three (also 'learn three things', 'three lessons').",
+   "fix": "two things are learned from it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "כשהוא אומר ואם אמר יאמר העבד"
+   },
+   "problem": "This is the continuation of the baraita; Chizkiyah speaks only on line 42 about the slave sold to a non-Jew.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, cited as proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "לא קשיא כאן שהורתו"
+   },
+   "problem": "The resolution 'this is not difficult' is the Gemara's answer, not a Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The mishnah permits it once they have come into his possession",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "משבאו לרשות גר אסור"
+   },
+   "problem": "The Mishnah forbids it once they have come into the convert's possession.",
+   "fix": "The mishnah forbids it once they have come into his possession"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the proof is that the Mishnah needed to exclude the Hebrew slave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "מדאיצטריך למעוטי עבד עברי"
+   },
+   "problem": "Rashi says the proof is that an exclusion was needed (by the verse Rava quotes); he does not say the Mishnah needed it.",
+   "fix": "the proof is that the verse needed to exclude heirs in the case of a Hebrew slave",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Sefaria English verse citations were checked from memory only"
+ ]
+}

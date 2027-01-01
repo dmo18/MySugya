@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-17b-c5",
+ "daf": "17b",
+ "pageReading": "1: two masters exclude money or mules. 2-6: baraita, gift in any case, 'has blessed you' sets the amount. 6-10: R. Elazar ben Azarya, only if blessed; Torah speaks as people do. 10-14: baraita, who serves son and daughter. 14-20: source, 'serve you' excludes heirs, 'six years he shall serve' includes the son. 20-25: son before brother, yibum only without a son. 25-29: Gemara: two against one? The field too is learned from that refutation. 29-40: maidservant, R. Padda's comparison; objection from the severance gift baraita; two things learned. 40-43: pierced slave; sold to a non-Jew, Chizkiyah. 43-46: Rava, non-Jew inherits by Torah law, convert inherits a non-Jew by the Sages. 46-51: mishnah on idols and money, inference, decree, baraita on partners. 51-54: none inherits a convert; loan mishnah; contrary baraita; first half of the answer. 55: catchword, answer left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic range",
+   "quote": "The son is preferred here because the brother's support, yibum, applies only where there is no son. The tanna needs this refutation for the ancestral field as well.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כלום יש יבום אלא במקום שאין בן"
+   },
+   "problem": "These two sentences belong to the next topic (lines 20-29). The severance gift topic, lines 1-10, says nothing about a son, a brother or yibum.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it differently: if the house was blessed greatly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אם נתברך הבית בשבילו הרבה תוסיף על הענקו ואם לאו אל תפחות"
+   },
+   "problem": "The words about adding to the gift and not giving less than what is written are Rashi's, not the Gemara's. The baraita says only 'all in accordance with the blessing'.",
+   "fix": "Rashi explains it differently: if the house was blessed greatly..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Elazar's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר דברים ככתבן"
+   },
+   "problem": "The lines set two opinions side by side and decide nothing; the topic's own resolution says so. It also shortens the name to a different sage.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita raises this possibility and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "או אינו אלא לך ולא לבן כשהוא אומר שש שנים יעבד הרי לבן אמור"
+   },
+   "problem": "The baraita raises 'you and not a son' and rejects it: the other verse includes the son.",
+   "fix": "The baraita raises this possibility and rejects it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic range",
+   "quote": "In Rava's statement, a non-Jew inherits his father by Torah law, a convert inherits a non-Jew by the law of the Sages, and a non-Jew or a convert does not inherit a convert by either.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבא דבר תורה עובד כוכבים יורש את אביו"
+   },
+   "problem": "Rava's statement about inheritance is the next topic (lines 43-55), not part of this topic on who serves the children.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Padda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לכדתניא ואף לאמתך תעשה כן להעניק"
+   },
+   "problem": "This is the baraita quoted against Rabbi Padda; he uses the verse for the comparison with the pierced slave.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three speak of different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "והתניא רוח חכמים נוחה הימנו לא קשיא"
+   },
+   "problem": "Two sources conflict here, the mishnah and the baraita; there is no third.",
+   "fix": "the two speak of different cases"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "bought it, it does leave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אם לקחה בנו של מקדיש אינה יוצאה הימנו"
+   },
+   "problem": "אינה יוצאה: if the son bought the field it does NOT leave him in the Jubilee. The English drops the negative.",
+   "fix": "if the son of the one who consecrated it bought it, it does not leave"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "exchanging them. Rather, learn from this that his inheriting",
+   "hebrew": {
+    "src": "r",
+    "lines": 52,
+    "quote": "רציעה וכתיב בתריה ואף לאמתך"
+   },
+   "problem": "The English is that of another line (Rashi 61). This line says that piercing is written and after it 'and also to your maidservant'.",
+   "fix": "piercing is written, and after it is written \"and also to your maidservant"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "משבאו לרשות גר אסור להחליפם"
+   },
+   "problem": "אסור is forbidden, not permitted; the reason that follows (benefit from forbidden things) shows it.",
+   "fix": "it is forbidden\" - to exchange them"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "piercing is written, and after it is written \"and also to your maidservant",
+   "hebrew": {
+    "src": "r",
+    "lines": 61,
+    "quote": "מחליף להו אלא שמ הא דיורש את"
+   },
+   "problem": "The English is that of another line (Rashi 52). This line says he is now exchanging them, so learn from this that his inheriting his father is not Torah law.",
+   "fix": "exchanging them. Rather, learn from this that his inheriting"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 575,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; sources quoted from outside the packet"
+ ]
+}

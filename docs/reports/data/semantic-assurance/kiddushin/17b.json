@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "17b",
- "candidateFingerprint": "9acd56740115b74951564dd434789b38942a35695f330726e1f6bfbb336667b6",
+ "candidateFingerprint": "f1e96893aae4320da90612049fc50ccabb7098bb705607a49cea4c40eb57718f",
  "layerFingerprints": {
-  "writeup": "b67dae3d9da9d95451a124a56519e23ac601aba99da8c220236d6c17be53b7b8",
+  "writeup": "06764387068add4ce1a45bca3be415d14886dc99271a70f3abbaa34c1a8cdaec",
   "rashiEn": "6ca82e7b3edf9b48540da7165e88dab7e1bfb528503276bbc61268c828afa4be",
   "rashiLink": "feb801c501908f7400c46d58a3aab7c64acd14cf329d3d39748c880881abe6b3",
   "segmentEn": "fc3d6cd40f55c01c2ac3d40036287596aebf0d69c57b6b214c46ec9cacacf442",
@@ -189,16 +189,83 @@
     "handback": "5808cb7bdcbd2129eab1fdffab2f9970fa2b01460d10acc10e1f78177c5dd6f0"
    },
    "ledgerEntries": 357,
-   "ledgerClaims": 516,
+   "ledgerClaims": 516
+  },
+  {
+   "reviewId": "mc1-17b-c5",
+   "contextId": "afe362cb9c4435bd9",
+   "role": "confirmation",
+   "candidateFingerprint": "f1e96893aae4320da90612049fc50ccabb7098bb705607a49cea4c40eb57718f",
+   "reviewerModel": "opus",
+   "agentId": "afe362cb9c4435bd9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "95cef6cc1c71b77ce7e5b39fcfc38f39c9707b54f350c265d768931351be40a6",
+    "handback": "d403715b306a505fdc4a638190c6a457ccf3ac1511e9cf6bf6b22adfe8cd5846",
+    "key": "5c8079198561d8e5dda620b5e89555dfdcf534c5c156b33215a557808c3075a0"
+   }
+  },
+  {
+   "reviewId": "mc1-17b-c6",
+   "contextId": "adf2deb57d75587fa",
+   "role": "confirmation",
+   "candidateFingerprint": "f1e96893aae4320da90612049fc50ccabb7098bb705607a49cea4c40eb57718f",
+   "reviewerModel": "sonnet",
+   "agentId": "adf2deb57d75587fa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "74e1f7d478f657f3d2be097c4fccfa71c8dd8b649f1097b8aee87c432c314b7b",
+    "handback": "16c93dbccc296aeb7a6aaf9f0278c5ee683699fe92f7ec12c753064b89a13923",
+    "key": "0c734671b3b8f55dc3e77459a5a01ce66edc66c48f8b8c00570a50411a8a0460"
+   }
+  },
+  {
+   "reviewId": "mc1-17b-l2",
+   "contextId": "a0f7ed8d46b460d15",
+   "role": "ledger",
+   "candidateFingerprint": "f1e96893aae4320da90612049fc50ccabb7098bb705607a49cea4c40eb57718f",
+   "reviewerModel": "sonnet",
+   "agentId": "a0f7ed8d46b460d15",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9c2950a28207e3852f2dca8f887da2efa6b622a1d365ee7686443d75d17d727e",
+    "handback": "b6c3b132ffd0c8270a5ac002a05e5fc01ec7a31fd514982e6adaabe281ead1c7"
+   },
+   "ledgerEntries": 357,
+   "ledgerClaims": 437,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "23ef1d971081c81e9b119e2d700c477b896912685ddead934f39e465ba4ade00",
- "independentRulingsSha256": "fc964a5593f9dfefb1ca12dca9712437304a257755253960c3c33e3cfde15ddb",
+ "adjudicationSha256": "906a7714876bf24b6af600cc54b32dd5f19db89ec1581e24501df7b4ad04297a",
+ "independentRulingsSha256": "846e74e97cc220814251e742bb15c25f09854ccc227fb70f77b583b78b1087bd",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-17b-d1 F13",
@@ -227,6 +294,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: Rashi on designating a maidservant and on the ancestral field, why six years include the son, how the two supports are counted, why money may go to a convert only by the law of the Sages, and why the Sages give no credit to one who repays."
  ]
 }
