@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "72a",
- "candidateFingerprint": "083b7680422fe71f06382e1f597df04f2ecbd7593e8819a90156e94ac9a1413f",
+ "candidateFingerprint": "007fc350b43dbc54109997c09c4af710ff65c726904d5014a50569e36974ef04",
  "layerFingerprints": {
-  "writeup": "72df1f817c0c675f2522d900a7acec2e53ce5393e6ccd1e23cc3409f6398a06d",
+  "writeup": "edb2b242f9408dac90d2434918e5fb8af5b07758f3ad0a07abad463412ea40ed",
   "rashiEn": "e4de50a2bfe4076958adb523a90dd1f991b10571a4b1a882d5c50d263156adf7",
   "rashiLink": "6a64f6f49a4f53cf9b23eaa2e37b0be9ede22078af164ee742eadaa98653b4ea",
   "segmentEn": "6effcbe476faa524a9309420377aebdfeabfbde59d06e52e086c37e4d31f8a5e",
@@ -167,16 +167,83 @@
     "handback": "2f2b0637acdf79ef414a8ea598845092d879a1ae2e606d264f9e0c08c4476ee3"
    },
    "ledgerEntries": 415,
-   "ledgerClaims": 632,
+   "ledgerClaims": 632
+  },
+  {
+   "reviewId": "mc1-72a-c5",
+   "contextId": "a28cd58cd2c1c86eb",
+   "role": "confirmation",
+   "candidateFingerprint": "007fc350b43dbc54109997c09c4af710ff65c726904d5014a50569e36974ef04",
+   "reviewerModel": "opus",
+   "agentId": "a28cd58cd2c1c86eb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "27b80b3df9f400015f9bbbc5a45b451c723cafdefd869fdd751c6fa3376ebafd",
+    "handback": "71664828ba5ee0bf195b98d2c42909528e02403edba06a555b5484ebd349a72b",
+    "key": "82395486824f87ca57599199f3c8855c2974f03a2241e390b56da8edfcc34ad3"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-c6",
+   "contextId": "a2839f01ac68faf95",
+   "role": "confirmation",
+   "candidateFingerprint": "007fc350b43dbc54109997c09c4af710ff65c726904d5014a50569e36974ef04",
+   "reviewerModel": "sonnet",
+   "agentId": "a2839f01ac68faf95",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "936a0e7cb384ca56dcbed0ecae13cde7ac7dbb0ff0044898dcdc193af53d3ea1",
+    "handback": "fb45c547d2b603ca581d2181298e5bbfc1d902513eb3c055da1ffea229d41fdd",
+    "key": "9f88441ea5d0e0154c88608f5a1c6b65576d9b5c7d2ba1d1c74cb2be41caa418"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-l3",
+   "contextId": "adb5114b33816b63e",
+   "role": "ledger",
+   "candidateFingerprint": "007fc350b43dbc54109997c09c4af710ff65c726904d5014a50569e36974ef04",
+   "reviewerModel": "sonnet",
+   "agentId": "adb5114b33816b63e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f6ea8c5cd67dc3e770fe88a1ee69fafa78af4a4e5753001602aa6df803bb9ab0",
+    "handback": "1a7bb9cd9f905134cf0eb2b17ff98c26e2e9f4051c1c143bcdb283bd3f9709e1"
+   },
+   "ledgerEntries": 415,
+   "ledgerClaims": 538,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "cc18279c19ccb237f75294fa32d55dce049e75d38b84cfbf3d4a5a4bd62badc0",
- "independentRulingsSha256": "7121ed6b323b5f97c9fc9082c554c8a2f9c6a99fbf2d53a622983e9d30e5a712",
+ "adjudicationSha256": "e86504e1786c508628b62b920b41dc675d8037bd9bff6404a4e84d9396e7457a",
+ "independentRulingsSha256": "2b83370467442013ad5548527683d6db1a7176f1140a5df939fd9f1b536b730b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -189,6 +256,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
-  "Sefaria's north and south on the Euphrates and Tigris clashed with the page's own Rashi; changed to upstream and downstream after two outside checks, while the page was being measured."
+  "Sefaria's north and south on the Euphrates and Tigris clashed with the page's own Rashi; changed to upstream and downstream after two outside checks, while the page was being measured.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what depends on the border of Babylonia for a bill of divorce, why Abaye says not to listen to Rav Ika, why being \"like the exile\" can be praise or a flaw, and who \"it\" and \"them\" are."
  ]
 }

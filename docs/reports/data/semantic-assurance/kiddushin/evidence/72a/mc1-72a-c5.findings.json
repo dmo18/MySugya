@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-72a-c5",
+ "daf": "72a",
+ "pageReading": "L1-7: end of the bridge remark; Abaye asks Rav Yosef about the western bank, answer from Biram; Rav Pappa: the border dispute covers divorce too, Rav Yosef: for divorce all agree on the second lake. L7-17: Rami bar Abba, Ravina, baraita on Chavel Yama; Rav Pappa on Samaritans, rejected; Rav Pappa: Euphrates of Bursi; Shot Mishot between the rivers; Abaye citing Rabbi Chama bar Ukva citing Rabbi Yosei b. Rabbi Chanina; Rabbi Yochanan's two limits and the strip. L17-27: Rav Ika, Rav Chananel, Rav on Chilazon Nihavnad; Abaye's suspicion; against Rabbi Abba bar Kahana; all unfit; Mushekhei and Mushekanei differ. L27-34: Daniel 7:5, ribs, bear, Levi's comparisons. L34-40: Rabbi dying: Homanya, Masgarya, Birka (two brothers), Birta DeSatya, Akra DeAgma; cut off at \"today\".",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "Both the report that Samaritans mixed in (line 11) and the identification of Chavel Yama as the Euphrates of Bursi (line 12) are Rav Pappa's, not Rabbi Chanina's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Yosei son of Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבי יוסי בר' חנינא"
+   },
+   "problem": "The sage is Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed conclusion",
+   "quote": "The Gemara accepts the report that Samaritans mixed with the people of Chavel Yama.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ולא היא"
+   },
+   "problem": "The Gemara rejects the report: \"it is not so\". The field contradicts the topic's own steps.",
+   "fix": "The Gemara rejects the report that Samaritans mixed with the people of Chavel Yama."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is said about lineage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "של בבל ליוחסין"
+   },
+   "problem": "The Gemara line does not mention lineage here; Rashi adds that the glory is about lineage.",
+   "fix": "Rashi explains that this is said about lineage."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אבל לגיטין"
+   },
+   "problem": "No ruling is given in these lines, and Abaye only asks a question here; the dispute is between Rav Pappa and Rav Yosef and is left open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Rav Pappa and Rav Yosef differ on whether the dispute about Babylonia's borders applies to bills of divorce or only to lineage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "כך מחלוקת לענין גיטין"
+   },
+   "problem": "This belongs to the first topic (lines 4 to 7), not to lines 27 to 34.",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three brothers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "שני אחים יש"
+   },
+   "problem": "The Hebrew says two brothers.",
+   "fix": "two brothers"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דרבי אמר הומניא איכא בבבל"
+   },
+   "problem": "The words about Homanya are spoken by Rabbi as he is dying, like the other items of the list.",
+   "fix": "Rabbi"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "lake\" - a marsh of reeds and willow, which they call",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לבבל אינו צריך לומר ובבל הרי"
+   },
+   "problem": "This is the English of Rashi line 20.",
+   "fix": "to Babylonia does not need to say it; and Babylonia"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to Babylonia does not need to say it; and Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אגם של קנים וערבה שקורין"
+   },
+   "problem": "This is the English of Rashi line 17.",
+   "fix": "lake\" - a marsh of reeds and willow, which they call"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "made to float, as we translate \"and he made the iron float\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נתערבו בהם אבל הקול יצא על ידי"
+   },
+   "problem": "This is the English of Rashi line 62.",
+   "fix": "become mixed with them, but the rumor went out because"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "become mixed with them, but the rumor went out because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "הציף כדמתרגמינן ויצף הברזל"
+   },
+   "problem": "This is the English of Rashi line 29.",
+   "fix": "made to float, as we translate \"and he made the iron float\" (II Kings 6:6) ... \"Pond\" - a pool made for raising fish ... they became apostates"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and they did give [her] to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ולא יהבי ליה"
+   },
+   "problem": "The Hebrew says they did NOT give her to him; that refusal is why he spread the taint.",
+   "fix": "and they did not give [her] to him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 737,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

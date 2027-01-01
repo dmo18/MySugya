@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-72a-c6",
+ "daf": "72a",
+ "pageReading": "L1: bridge now moved up (end of 71b). L2-4: Abaye asks Rav Yosef about this side of the Euphrates; Biram. L4-7: Rav Pappa: dispute applies to gittin; Rav Yosef: not. L7-13: Chavel Yama glory; Samaritans rejected. L13-17: Shot Mishot between rivers, R. Yochanan limits, strip. L17-27: Chilazon Nihavnad; Abaye and Rav Ika; Abba bar Kahana verse; Mushekhei. L27-34: Daniel ribs and bear; Rabbi and Levi. L34-40: Rabbi dying on places; Akra DeAgma; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The question about this side of the Euphrates is asked by Abaye, not Rav Pappa.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר ליה אביי לרב יוסף"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "Rav Pappa, not Abaye, says the dispute applies to bills of divorce as to lineage (the summary has it right).",
+   "fix": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא כמחלוקת ליוחסין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Pappa.",
+   "problem": "The amud states no ruling between Rav Pappa and Rav Yosef.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ורב יוסף אמר מחלוקת ליוחסין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is said about lineage.",
+   "problem": "The Gemara's words say only that Chavel Yama is the glory of Babylonia; that this is about lineage is Rashi's.",
+   "fix": "Rashi explains that this is said about lineage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "של בבל ליוחסין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "problem": "The passage has two statements of Rabbi Yochanan to reconcile (from Ihi DeKira up; until the crossing of Gizma), not three.",
+   "fix": "two statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "והא אמר רבי יוחנן עד מעברתא דגיזמא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "The three ribs are Chilazon, Hadyav and Netzivin, the bear is the Persians, and Levi compares the Torah scholars in Babylonia to ministering angels.",
+   "problem": "The takeaway of the Chilazon Nihavnad topic appends the next topic's content, which stands outside lines 17 to 27.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הראני פרסיים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "children of certain permitted unions",
+   "problem": "Mamzerim are children of forbidden unions.",
+   "fix": "children of certain forbidden unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דממזירא היא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label, contradicts the whats",
+   "quote": "Gemara",
+   "problem": "The statement about Akra DeAgma is part of Rabbi's dying words (the topic itself says Rabbi names it), not the Gemara's own.",
+   "fix": "Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אקרא דאגמא איכא בבבל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to say so: \"Like the exile\" - Pumbedita is called",
+   "problem": "The line explains that the Persians took the bridge and built it higher; the English is another line's (swapped with 34).",
+   "fix": "\"And now it is that the Persians raised it\" - that they took it from its place and built it above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שלקחוהו ממקומו ובנאוהו למעלה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that they took it from its place and built it above",
+   "problem": "The line reads \"to say so: Like the exile - Pumbedita is called\"; the English is line 1's.",
+   "fix": "to say so: \"Like the exile\" - Pumbedita is called",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לומר כן: כגולה. פומבדיתא קרי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "tribes, whom Sancheriv exiled, that it speaks",
+   "problem": "The line is about one bringing a get from other lands who must say \"in my presence\"; the English is line 46's.",
+   "fix": "from other lands must say, \"In my presence",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "משאר ארצות צריך שיאמר בפני"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "from other lands must say",
+   "problem": "The line says the verse speaks of the tribes Sancheriv exiled; the English is line 14's.",
+   "fix": "tribes, whom Sancheriv exiled, that it speaks:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "השבטים שהגלה סנחריב משתעי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "did give [her] to him",
+   "problem": "Hebrew says they did not give her to him.",
+   "fix": "did not give [her] to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא נתנו לו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 12
+ },
+ "notChecked": []
+}
