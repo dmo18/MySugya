@@ -162696,13 +162696,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Ma'amar, consent, and the reason behind Rabbi Yochanan",
-          whats: "The source teaches that ma'amar with a minor from betrothal needs her father's consent, and with a young woman it is either with her own consent or with her father's. The Gemara restates the reason given for Rabbi Yochanan: betrothal needs consent, so it is her father and not she; divorce can be against her will, so either may receive it. But ma'amar also needs consent. The Gemara answers that the source speaks of ma'amar against her will, following Rabbi, who says that such ma'amar takes effect, while the Sages say that it does not. The closing words, \"which is not so in betrothal\", fit Rabbi Yochanan. Reish Lakish can say that the source follows Rabbi Yehuda. The Gemara explains that for Rabbi Yehuda ma'amar is different because she is already bound to the yavam. The Gemara ends by saying that this same difference would also have answered the objection to Rabbi Yochanan's first reason.",
+          whats: "Ma'amar is the betrothal by which a yavam, the late husband's brother, betroths the widow. The source teaches that with a minor who was widowed after betrothal only, it needs her father's consent, and with a young woman it is either with her own consent or with her father's. The Gemara restates the reason given for Rabbi Yochanan: betrothal needs consent, and Rashi explains that this is the consent of the one who transfers her, a right that the Torah gave to her father, so it is her father and not she; divorce can be against her will, so either may receive it. But ma'amar also needs consent. The Gemara answers that the source speaks of ma'amar against her will, following Rabbi, who says that such ma'amar takes effect, while the Sages say that it does not. The closing words, \"which is not so in betrothal\", fit Rabbi Yochanan. Reish Lakish can say that the source follows Rabbi Yehuda, for whom only her father accepts betrothal and not she. The Gemara explains that for Rabbi Yehuda ma'amar is different because she is already bound to the yavam. The Gemara ends by saying that this same difference would also have answered the objection to Rabbi Yochanan's first reason.",
           hint: "If ma'amar is also a kind of betrothal, why could a young woman accept it herself?"
         },
         learning: {
           learnerQuestion: "Does the rule for ma'amar show that a young woman can accept her own betrothal?",
           coreTension: "Rabbi Yochanan's view, according to the Rabbis, is that a young woman's betrothal is through her father and not through her. The source about ma'amar says that either her consent or her father's is enough.",
-          coreMove: "The Gemara answers that the source means ma'amar against her will, which is like divorce and not like betrothal.",
+          coreMove: "The Gemara answers that the source means ma'amar against her will, which in the matter of consent is like divorce and not like betrothal.",
           resolution: "The source fits Rabbi Yochanan, whether because it speaks of ma'amar against her will or because she is already bound to the yavam. Reish Lakish can say that the source follows Rabbi Yehuda.",
           takeaway: {
             type: "conceptual",
@@ -162744,7 +162744,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Ma'amar with a minor and with a young woman",
             speaker: "Tannaitic source (continued from 43b)",
-            text: "With a minor from betrothal, ma'amar is done only with her father's consent. With a young woman, it is either with her own consent or with her father's consent, which is not so in betrothal.",
+            text: "With a minor from betrothal, ma'amar is done only with her father's consent. With a young woman, it is either with her own consent or with her father's consent, which is not so in betrothal. Ma'amar is the betrothal by which a yavam, the late husband's brother, betroths the widow. Rashi explains that the minor here was only betrothed when she became bound to the yavam, and her father's authority is still over her as long as he has not married her off.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162771,7 +162771,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "The reason restated",
             speaker: "Rabbi Yosei son of Rabbi Chanina, as restated by the Gemara",
-            text: "Rather, if it was said, it was said like this: what is Rabbi Yochanan's reason according to the Rabbis? Betrothal, which is with her consent: her father and not she. Divorce, which is against her will: either she or her father.",
+            text: "Rather, if it was said, it was said like this: what is Rabbi Yochanan's reason according to the Rabbis? Betrothal, which is with her consent: her father and not she. Divorce, which is against her will: either she or her father. Rashi explains that the consent needed for betrothal is that of the one who transfers her, and the Torah gave this right to her father. In divorce his consent is not needed: he too receives the bill of divorce against his will.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162798,7 +162798,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Ma'amar is with her consent",
             speaker: "Gemara",
-            text: "But ma'amar is with her consent, and the source teaches: either she or her father.",
+            text: "This is an objection to that reason. But ma'amar is with her consent, and the source teaches: either she or her father.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162813,7 +162813,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Ma'amar against her will",
             speaker: "Gemara, citing a baraita",
-            text: "There it speaks of ma'amar against her will, and it follows Rabbi. For a baraita teaches: one who does ma'amar with his yevama without her consent, Rabbi says that he acquired, and the Sages say that he did not acquire.",
+            text: "There it speaks of ma'amar against her will, and it follows Rabbi. For a baraita teaches: one who does ma'amar with his yevama without her consent, Rabbi says that he acquired, and the Sages say that he did not acquire. Rashi explains that for Rabbi it takes hold like any other ma'amar, so that she needs a bill of divorce for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162876,7 +162876,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"Which is not so in betrothal\"",
             speaker: "Gemara",
-            text: "It also stands to reason as Rabbi Yochanan explains, since the last clause teaches \"which is not so in betrothal\".",
+            text: "It also stands to reason as Rabbi Yochanan explains, since the last clause teaches \"which is not so in betrothal\". Rashi explains that the source speaks of ma'amar against her will, but in other betrothal it is her father and not she.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162897,7 +162897,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Reish Lakish: it is Rabbi Yehuda",
             speaker: "Gemara, for Reish Lakish",
-            text: "Is this a refutation of Reish Lakish? Reish Lakish can say to you: whose view is this? It is Rabbi Yehuda, who says that two hands do not acquire as one.",
+            text: "Is this a refutation of Reish Lakish? Reish Lakish can say to you: whose view is this? It is Rabbi Yehuda, who says that two hands do not acquire as one. That is, a daughter and her father do not both have the right to accept, and in betrothal only her father does. So these words do not show what the Rabbis hold, and Reish Lakish's view of the Rabbis, told in the background to this topic, can stand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162918,7 +162918,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "It should have said divorce",
             speaker: "Gemara",
-            text: "If it is Rabbi Yehuda, why \"which is not so in betrothal\"? It should have said \"which is not so in divorce\". Yes, it is so; but since it taught ma'amar, which is like betrothal, it also taught \"which is not so in betrothal\".",
+            text: "If it is Rabbi Yehuda, why \"which is not so in betrothal\"? It should have said \"which is not so in divorce\", for Rashi explains that Rabbi Yehuda disagrees even about divorce, which can be against her will. Yes, it is so; but since it taught ma'amar, which is like betrothal, it also taught \"which is not so in betrothal\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162939,7 +162939,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "She is already bound",
             speaker: "Gemara",
-            text: "Why is ma'amar different, according to Rabbi Yehuda? Because she is already bound.",
+            text: "Why is ma'amar different, according to Rabbi Yehuda? Rashi explains the question: he disagrees even about divorce, which can be against her will, so why does he concede about ma'amar? Because she is already bound to the yavam. Rashi explains that ma'amar therefore takes hold of her with anything at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162954,7 +162954,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "This answers for Rabbi Yochanan too",
             speaker: "Gemara",
-            text: "Now that you have come to this, there is no difficulty for Rabbi Yochanan from the start either: ma'amar is different, because she is already bound.",
+            text: "Now that you have come to this, there is no difficulty for Rabbi Yochanan from the start either: ma'amar is different, because she is already bound. Rashi explains that this answers the objection to the first reason given for him: by divorce she brings herself into her father's authority, and by betrothal she removes herself from it. Ma'amar also removes her from it, and so it was raised as an objection.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162970,7 +162970,7 @@ const DAF_CONTENT = {
           "kiddushin-043b-s02"
         ],
         prerequisiteKnowledge: [
-          "Background from the previous amud (43b): Reish Lakish says that the dispute between Rabbi Yehuda and the Rabbis applies to betrothal as well as divorce. Rabbi Yochanan says that in betrothal all agree that it is her father and not she. A reason was given: by divorce she brings herself into her father's authority, and by betrothal she removes herself from it. The Gemara objected from ma'amar."
+          "Background from the previous amud (43b): A Mishnah says that a betrothed young woman and her father receive her bill of divorce. Rabbi Yehuda says that two hands do not acquire as one, and only her father receives it. Reish Lakish says that the dispute between Rabbi Yehuda and the Rabbis applies to betrothal as well as divorce. Rabbi Yochanan says that in betrothal all agree that it is her father and not she. A reason was given: by divorce she brings herself into her father's authority, and by betrothal she removes herself from it. The Gemara objected from ma'amar."
         ],
         misconceptions: [
           {
@@ -163011,7 +163011,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why is ma'amar different, according to Rabbi Yehuda?",
-            answer: "Because she is already bound.",
+            answer: "Because she is already bound to the yavam. Rashi explains that ma'amar therefore takes hold of her with anything at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163096,7 +163096,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "He and not she",
             speaker: "Gemara, citing the Mishnah",
-            text: "We learned: a man betroths his daughter when she is a young woman, himself or through his agent. Himself or through his agent, yes; by herself or through her agent, no. This is a refutation of Reish Lakish.",
+            text: "We learned: a man betroths his daughter when she is a young woman, himself or through his agent. Himself or through his agent, yes; by herself or through her agent, no. This is a refutation of Reish Lakish, who says that for the Rabbis she can (his view is told in the background to the first topic). Rashi explains that at this point the mishna is thought to be everyone's view.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163117,7 +163117,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "This too is Rabbi Yehuda",
             speaker: "Gemara, for Reish Lakish",
-            text: "Reish Lakish can say to you: this, too, is Rabbi Yehuda.",
+            text: "Reish Lakish can say to you: this, too, is Rabbi Yehuda. Rashi explains further on that for Rabbi Yehuda it is her father and not she.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163132,7 +163132,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The clause about the dates",
             speaker: "Gemara, citing the Mishnah",
-            text: "Can you explain it as Rabbi Yehuda? The last clause teaches: one who says to a woman, \"be betrothed to me with this date, be betrothed to me with this one\". And we say: who is the tanna who requires \"be betrothed, be betrothed\"?",
+            text: "Can you explain it as Rabbi Yehuda? The last clause teaches: one who says to a woman, \"be betrothed to me with this date, be betrothed to me with this one\". And we say: who is the tanna who requires \"be betrothed, be betrothed\"? Rashi explains the law: if one of the dates is worth a perutah, a small coin, she is betrothed. If not, they do not combine to the worth of a perutah, because he said \"be betrothed\" about each one, and each is a betrothal in its own right.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163153,7 +163153,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "It is Rabbi Shimon",
             speaker: "Rabba",
-            text: "It is Rabbi Shimon, who says: not until he says \"an oath\" to each and every one.",
+            text: "It is Rabbi Shimon, who says: not until he says \"an oath\" to each and every one. Rashi explains that this is about five people who claim a deposit from one man, and he swears that he has nothing of theirs. He is liable for only one, until he says \"an oath\" to each of them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163168,7 +163168,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Rabbi Yehuda who agrees with Rabbi Shimon",
             speaker: "Gemara",
-            text: "Perhaps the whole mishna is Rabbi Yehuda's, and about separate statements he holds like Rabbi Shimon. But does he hold this?",
+            text: "Perhaps the whole mishna is Rabbi Yehuda's, and about separate statements he holds like Rabbi Shimon. But does Rabbi Yehuda hold this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163183,7 +163183,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "A baraita shows that he does not",
             speaker: "Gemara, citing a baraita",
-            text: "This is the rule: if he spoke generally, he is liable for only one; if he spoke separately, he is liable for each and every one. This is Rabbi Meir's view. Rabbi Yehuda says: \"An oath: not yours, not yours, not yours\" makes him liable for each and every one. Rabbi Eliezer says: \"Not yours, not yours, not yours and not yours, an oath\" makes him liable for each and every one. Rabbi Shimon says: he is never liable for more until he says \"an oath\" to each and every one.",
+            text: "This is the rule: if he spoke generally, he is liable for only one; if he spoke separately, he is liable for each and every one. This is Rabbi Meir's view. Rabbi Yehuda says: \"An oath: not yours, not yours, not yours\" makes him liable for each and every one. Rabbi Eliezer says: \"Not yours, not yours, not yours and not yours, an oath\" makes him liable for each and every one. Rabbi Shimon says: he is never liable for more until he says \"an oath\" to each and every one. So for Rabbi Yehuda he is liable for each one even though he said \"an oath\" only once, which is not Rabbi Shimon's view. Rashi explains that \"liable\" means a guilt-offering for robbery.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163210,7 +163210,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "The whole mishna is Rabbi Shimon's",
             speaker: "Gemara",
-            text: "Rather, the whole mishna is Rabbi Shimon's, and about agency he holds like Rabbi Yehuda.",
+            text: "Rather, the whole mishna is Rabbi Shimon's, and about agency he holds like Rabbi Yehuda. Rashi explains this point: her father and not she.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163314,7 +163314,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The report from the study hall",
-          whats: "Rabbi Asi did not go to the study hall and asked Rabbi Zeira what was said there. Rabbi Zeira had not gone either, but he passed on what Rabbi Avin had reported: the whole group sided with Rabbi Yochanan, and Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him. Rabbi Asi asked whether Rabbi Avin can be relied on, and Rabbi Zeira answered that it was like from the sea to the frying pan. Rav Nachman bar Yitzchak said that he reports it from Rabbi Avin with no further name, and the Gemara explains why this matters. The amud ends with the opening words of a question that Rava asked Rav Nachman.",
+          whats: "Rabbi Asi did not go to the study hall and asked Rabbi Zeira what was said there. Rabbi Zeira had not gone either, but he passed on what Rabbi Avin had reported: the whole group sided with Rabbi Yochanan, which Rashi explains as the view that in betrothal it is her father and not she, and Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him. Rabbi Asi asked whether Rabbi Avin can be relied on, and Rabbi Zeira answered that it was like from the sea to the frying pan. Rav Nachman bar Yitzchak said that he reports it from Rabbi Avin with no further name, and the Gemara explains that this matters for setting one statement of his against another. The amud ends with the opening words of a question that Rava asked Rav Nachman.",
           hint: "What does a fish going from the sea to the frying pan say about how reliable a report is?"
         },
         learning: {
@@ -163371,7 +163371,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "The group sided with Rabbi Yochanan",
             speaker: "Rabbi Avin, reported by Rabbi Zeira",
-            text: "The whole group is like Rabbi Yochanan. Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him.",
+            text: "The whole group is like Rabbi Yochanan. Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him. Rashi explains that the group concluded that in betrothal it is her father and not she. Reish Lakish was arguing from the verse that becoming betrothed is like going out in divorce: just as divorce is either by her or by her father, so is betrothal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163407,7 +163407,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "From the sea to the frying pan",
             speaker: "Rabbi Zeira",
-            text: "Yes, it was like from the sea to the frying pan. Rashi explains that there was no time in between to forget.",
+            text: "Yes, it was like from the sea to the frying pan. Rashi explains that there was no time in between to forget, because Rabbi Avin told it to him as soon as he left the study hall.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163422,7 +163422,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Which Rabbi Avin?",
             speaker: "Rav Nachman bar Yitzchak",
-            text: "I report it neither from Rabbi Avin son of Rabbi Chiyya nor from Rabbi Avin bar Kahana, but from Rabbi Avin with no further name.",
+            text: "I report it neither from Rabbi Avin son of Rabbi Chiyya nor from Rabbi Avin bar Kahana, but from Rabbi Avin with no further name. Rashi explains that he did not hear which Rabbi Avin this was.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163437,7 +163437,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why the name matters",
             speaker: "Gemara",
-            text: "What difference does it make? For setting one statement of his against another statement of his.",
+            text: "What difference does it make? For setting one statement of his against another statement of his. That is, to point out that two statements of the same man contradict each other. For this one must know whether both come from the same Rabbi Avin.",
             sourceRefs: [
               {
                 sourceType: "gemara",
