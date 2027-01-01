@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-68b-c4",
+ "daf": "68b",
+ "pageReading": "Line 1-2: answer (verse 'the wife and her children') that the maidservant's child is like her. 2-4: gentile woman, no betrothal from 'you shall not marry'; her child? 4-7: R. Yochanan for R. Shimon b. Yochai from 'he will turn away your son'. 7-11: Ravina: daughter's son from gentile is your son; not a mamzer, only disqualified. 11-16: other nations: 'turn away' for R. Shimon, 'and after that' for the Rabbis. 17-23: her child like her from 'and they have borne him'; covers maidservant too; the other verse is for a baraita; 24 catchword.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "משום ר\"ש בן"
+   },
+   "problem": "The teaching is Rabbi Yochanan in the name of Rabbi Shimon ben Yochai, not Ravina ben Yochai.",
+   "fix": "Rabbi Shimon ben Yochai",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אמר רבינא ש\"מ"
+   },
+   "problem": "The inference that a daughter's son from a gentile is called \"your son\", and the view tested for mamzer, are Ravina's, not Rabbi Shimon's.",
+   "fix": "Ravina",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The law for the other nations has two sources here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לרבות כל המסירים"
+   },
+   "problem": "The sources for the other nations belong to lines 11 to 16 and a later topic; here, on the maidservant's child (lines 1 to 2), the sentence is unrelated.",
+   "fix": "Delete the sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דאמר קרא האשה וילדיה"
+   },
+   "problem": "The verse is cited by the Gemara itself, not by Rashi.",
+   "fix": "Gemara, citing a verse",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sources here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ואחר כן תבוא אליה"
+   },
+   "problem": "Only two sources for the other nations are given: \"for he will turn away\" for Rabbi Shimon and \"and after that\" for the Rabbis.",
+   "fix": "two sources here",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rabbi Shimon's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לר\"ש דדריש טעמא דקרא"
+   },
+   "problem": "The page states no ruling between Rabbi Shimon and the Rabbis.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "A line with three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מכלל דמעיקרא לא"
+   },
+   "problem": "The line names only two stages (at the outset, and after that); there is no third.",
+   "fix": "A line with two parts",
+   "doubt": true,
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "left to a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "לכדתניא"
+   },
+   "problem": "The Gemara says לכדתניא: a baraita, not a Mishnah.",
+   "fix": "left to a baraita",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "The Gemara disagrees that the verse about a man's wives also covers a maidservant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "נמי אין הכי נמי"
+   },
+   "problem": "The Gemara agrees (yes, it is indeed so).",
+   "fix": "The Gemara agrees that the verse about a man's wives also covers a maidservant",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is a disqualified Jew, like others who are born",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דלא יצא הבן חפשי עם אביו"
+   },
+   "problem": "This English belongs to another line; the Hebrew says the son does not go out free with his father, \"You shall not marry with them\", you shall not have with them the law of.",
+   "fix": "that the son does not go out free with his father. \"You shall not marry with them\" - You shall not have with them the law of",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that the son does not go out free with his father.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "הוה ליה ישראל פסול כשאר נולדים"
+   },
+   "problem": "This English belongs to another line; the Hebrew says he is a disqualified Jew, like others who are born.",
+   "fix": "he is a disqualified Jew, like others who are born",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 meaning reversed",
+   "quote": "from those who are exempt for a prohibition or a positive commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מחייבי לאוין או עשה"
+   },
+   "problem": "חייבי לאוין are those liable for violating a prohibition, not exempt.",
+   "fix": "from unions forbidden by a prohibition or a positive commandment",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "We do read about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "לא קרינן ביה וילדו לו"
+   },
+   "problem": "The Hebrew says we do NOT read about it \"and they have borne him\".",
+   "fix": "\"We do not read about it 'and they have borne him'\"",
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 534,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": []
+}

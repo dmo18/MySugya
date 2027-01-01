@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-68b-c3",
+ "daf": "68b",
+ "pageReading": "L1-2: source that a maidservant's child is like her: 'the wife and her children'. L2-4: gentile woman, no betrothal from 'lo titchaten bam'; her child? L4-7: R. Yochanan in the name of R. Shimon ben Yochai from 'ki yasir et bincha'. L7-9 Ravina: daughter's son from a gentile is 'your son'. L9-10: does he hold the child is a mamzer? L10-11: no, not fit but not a mamzer, called pasul. L11-13: that is the seven nations; others from 'ki yasir', all who turn away. L13-14: good for R. Shimon who expounds the reason; the Rabbis? L15-16: 've-achar ken', so at the outset no betrothal. L17-21: child like her from 'ki tihyena ... veyaldu lo'. L21-22: then a maidservant too? Yes. L22-24: so why 'the wife and her children'? For a baraita, cut off at 'One who says'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the verse speaks of a Canaanite maidservant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בשפחה כנענית שייחדה לעבד עברי"
+   },
+   "problem": "This is Rashi's explanation; the Gemara only quotes the verse. The step's own speaker is Rashi, so the screen contradicts itself.",
+   "fix": "Rashi explains that the verse speaks of a Canaanite maidservant ..."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the child of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ממי שאין עליו קידושין דתנן במתני"
+   },
+   "problem": "A mamzer is born of certain forbidden unions, as the glossary says; \"permitted\" reverses it.",
+   "fix": "the child of certain forbidden unions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The Gemara learns that the maidservant's child is like her from the verse that says the wife and her children belong to her master.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "האשה וילדיה תהיה לאדוניה"
+   },
+   "problem": "This sentence belongs to topic 1 (lines 1 to 2), not to this topic about the gentile woman and Ravina.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הניחא לר\"ש דדריש טעמא דקרא אלא לרבנן"
+   },
+   "problem": "The objection is the Gemara's own words, not Rashi's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "has three sources here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אלא לרבנן מ\"ט א\"ק ואחר כן"
+   },
+   "problem": "Two sources are given, and the sentence itself lists two.",
+   "fix": "has two sources here"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הניחא לר\"ש דדריש טעמא דקרא אלא לרבנן"
+   },
+   "problem": "The page rules for neither side; it supplies a source for each.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "For a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "למה לי לכדתניא"
+   },
+   "problem": "לכדתניא introduces a baraita, as the step's text and speaker say.",
+   "fix": "For a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "since the verse is concerned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מדלא קפיד קרא"
+   },
+   "problem": "The Hebrew says the verse is NOT concerned about the son born of the gentile woman; the deduction depends on it.",
+   "fix": "since the verse is not concerned"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "according to the decree of Scripture, which permitted the beautiful captive to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "כוכבים אינו קרוי בנך"
+   },
+   "problem": "This is the English of Rashi line 55. Line 19 says a gentile woman's son is not called your son, and opens the comment on Ravina.",
+   "fix": "woman is not called \"your son\". \"Learn from this\" - From the fact that it calls"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "woman is not called \"your son\". \"Learn from this\" - From the fact that it calls",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "כפי גזירת הכתוב שהתיר לך יפת תואר"
+   },
+   "problem": "This is the English of Rashi line 19. Line 55 speaks of the decree of Scripture that permitted the beautiful captive.",
+   "fix": "according to the decree of Scripture, which permitted the beautiful captive to you, \"and she shall be to you\" [Deuteronomy 21:13] is written. Expound in it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (P7)",
+   "quote": "from those who are exempt for a prohibition or a positive commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מחייבי לאוין או עשה שאינן ממזרים"
+   },
+   "problem": "חייבי means liable, not exempt.",
+   "fix": "from those who are liable for a prohibition or a positive commandment"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 459,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "References to pages outside the packet (Yevamot 45b, Bava Metzia 115a, Chullin 13b, Sanhedrin 21a) checked only against the numbers Rashi prints."
+ ]
+}
