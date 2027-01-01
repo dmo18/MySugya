@@ -71041,14 +71041,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Leniency in the price of redemption",
-          whats: "The amud opens with one who is sold to idol worship itself. Rashi explains that he chops wood and does its other work, not that he worships it. The reply is that there, the verse brought him back. The school of Rabbi Yishmael taught that one might have said to push a stone after the fallen, so the verse says that after he is sold he shall have redemption. The Gemara suggests that this verse is only so that he will not be assimilated among the non-Jews, but that the redemption itself should be strict with him. Rav Nachman bar Yitzchak answers from two verses, one about many years and one about few. If his value rose, he is redeemed from the money of his purchase, and if his value fell, he is redeemed according to his years. The Gemara proposes that the verses speak simply of how many years are left, and rejects this because the verses say \"in the years\". Rav Yosef says that Rav Nachman bar Yitzchak expounded these verses like Sinai.",
+          whats: "The amud opens with one who is sold to idol worship itself. Rashi explains that he chops wood and does its other work, not that he worships it. To a claim on the previous amud, told in the background of this topic, the reply is that there, the verse brought him back. The school of Rabbi Yishmael taught that one might have said to push a stone after the fallen, so the verse says that after he is sold he shall have redemption. The Gemara suggests that this verse is only so that he will not be assimilated among the non-Jews, but that the redemption itself should be strict with him. Rav Nachman bar Yitzchak answers from two verses, one about many years and one about few. If his value rose, he is redeemed from the money of his purchase, and if his value fell, he is redeemed according to his years. The Gemara proposes that the verses speak simply of how many years are left, and rejects this because the verses say \"in the years\". Rav Yosef says that Rav Nachman bar Yitzchak expounded these verses like Sinai.",
           hint: "If a slave is worth more or less today than on the day he was bought, which price is used to redeem him?"
         },
         learning: {
           learnerQuestion: "When a person sold to a non-Jew is redeemed, should the price be worked out strictly or leniently?",
           coreTension: "The verse says that he shall have redemption. But that might mean only that he should not be lost among the non-Jews, while the redemption itself is made strict for him.",
           coreMove: "Rav Nachman bar Yitzchak reads the two verses, about many and few \"in the years\", as speaking of his value rising or falling during those years. Rashi says of the first that it is to be lenient.",
-          resolution: "The other reading, that the verses only speak of how many years remain, is rejected. The Gemara keeps Rav Nachman bar Yitzchak's reading: a risen value goes by the money of his purchase, and a fallen value goes by his years.",
+          resolution: "The other reading, that the verses only speak of how many years remain, is rejected. The Gemara keeps Rav Nachman bar Yitzchak's reading: a risen value goes by the money of his purchase, and a fallen value goes by his years. In both cases he pays the smaller sum, so the Torah is lenient with him in the redemption price too.",
           takeaway: {
             type: "derivation_principle",
             text: "From the words \"in the years\", the verses are read as speaking of a value that rose or fell during the years, and not only of the number of years left."
@@ -71098,7 +71098,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The verse brings him back",
             speaker: "Abaye (continued from 20a)",
-            text: "There, the verse brought him back. Rashi explains: to all Israel, to have mercy on him.",
+            text: "There, the verse brought back the one who was sold. Rashi explains: to all Israel, to have mercy on him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71161,7 +71161,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Two verses",
             speaker: "Rav Nachman bar Yitzchak",
-            text: "Two verses are written, \"if there are still many in the years\" and \"if few remain in the years\". Are there many years and few years? Rather, if his money (his value) increased, it is \"from the money of his purchase\"; if it decreased, it is \"according to his years\".",
+            text: "Two verses are written, \"if there are still many in the years\" and \"if few remain in the years\". Are there many years and few years? Rashi explains the difficulty: can they be more than six? Rather, if his money (his value) increased, it is \"from the money of his purchase\"; if it decreased, it is \"according to his years\". So a risen value is not charged to him, and a fallen value is counted in his favor. Rashi says of the first that it is to be lenient.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71194,7 +71194,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Perhaps it is only the number of years",
             speaker: "Gemara",
-            text: "But say that this is the meaning: where he served two and four are left, let him give for four \"from the money of his purchase\"; where he served four and two are left, let him give for two \"according to his years\".",
+            text: "But say that this is the meaning: where he served two and four are left, let the slave give for four \"from the money of his purchase\"; where he served four and two are left, let him give for two \"according to his years\". Rashi explains that the verse would then not be speaking of a value that rose or fell.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71256,7 +71256,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (20a): Rabbi Yosei son of Rabbi Chanina describes a person who trades in produce of the seventh year and does not take notice, step after step, until he sells his fields, his house and his daughter, borrows with interest, and sells himself. The statement then explains, word by word, to whom the verse says he is sold, and the last of these words is explained at the start of this amud."
+          "Background from the previous amud (20a): Rabbi Yosei son of Rabbi Chanina describes a person who trades in produce of the seventh year and does not take notice, step after step, until he sells his fields, his house and his daughter, borrows with interest, and sells himself. The statement then explains, word by word, to whom the verse says he is sold, and the last of these words is explained at the start of this amud. The Gemara there uses this statement for a claim: perhaps in the matter of redemption we should be strict with him. Abaye's answer to that claim stands at the start of this amud."
         ],
         misconceptions: [
           {
@@ -71427,7 +71427,7 @@ const DAF_CONTENT = {
             type: "analogy",
             label: "One side: like an ancestral field",
             speaker: "Rav Huna bar Chinana",
-            text: "Do we learn \"his redemption\", \"his redemption\" from an ancestral field? As an ancestral field is not redeemed by halves, so he is not redeemed by halves.",
+            text: "Do we learn \"his redemption\", \"his redemption\" from an ancestral field? As an ancestral field is not redeemed by halves, so he is not redeemed by halves. Rashi explains that about the field it is written \"and he finds enough for his redemption\", which means not by halves, while about the slave the word \"enough\" is not written.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71448,7 +71448,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "The other side: only to be lenient",
             speaker: "Rav Huna bar Chinana",
-            text: "Or perhaps we say it to be lenient, and we do not say it to be strict. Rashi explains: where it is lenient for him we say that he is redeemed, and where it is strict we say that he is not redeemed.",
+            text: "Or perhaps we say it to be lenient, and we do not say it to be strict. Rashi explains: where it is lenient for him we say that he is redeemed by halves, and where it is strict we say that he is not redeemed by halves, just as the verse is lenient with him when his value rose or fell.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71463,7 +71463,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "All of him and not half",
             speaker: "Rav Sheshet",
-            text: "Did you not say there: \"he is sold\", all of him and not half of him? Here too: \"he is redeemed\", all of him and not half of him.",
+            text: "Did you not say there, about a thief who is sold for his theft: \"he is sold\", all of him and not half of him? Here too: \"he is redeemed\", all of him and not half of him. Rashi explains that a thief who stole five hundred and is worth a thousand is not sold, since the verse means a sale of all of him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71493,7 +71493,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The lenient case",
             speaker: "Abaye",
-            text: "He bought him for one hundred; the slave gave him fifty, half the money; then his value rose to two hundred. If he is redeemed by halves, he gives one hundred and leaves. If he is not redeemed by halves, he gives one hundred and fifty and leaves.",
+            text: "He bought him for one hundred; the slave gave him fifty, half the money; then his value rose to two hundred. If he is redeemed by halves, he gives one hundred and leaves. If he is not redeemed by halves, he gives one hundred and fifty and leaves. Rashi explains that if half of him was already redeemed, only the other half rose in value in the master's possession. If not, all of him rose there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71520,7 +71520,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But a risen value goes by the purchase price",
             speaker: "Gemara",
-            text: "But you said that if his money increased, it is \"from the money of his purchase\".",
+            text: "But you said that if his money increased, it is \"from the money of his purchase\". So he should be reckoned at the one hundred for which he was bought, and not at two hundred.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71550,7 +71550,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The strict case",
             speaker: "Abaye",
-            text: "He bought him for two hundred; the slave gave one hundred, half the money; then his value fell to one hundred. If he is redeemed by halves, he gives fifty and leaves. If he is not redeemed by halves, that hundred is a deposit with the buyer; he gives it to him and leaves.",
+            text: "He bought him for two hundred; the slave gave one hundred, half the money; then his value fell to one hundred. If he is redeemed by halves, he gives fifty and leaves. If he is not redeemed by halves, that hundred is a deposit with the buyer; the slave gives it to the buyer as his price and leaves. Rashi explains that the buyer did not acquire the coins as redemption, so all of the slave is still to be redeemed, at his fallen value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71666,7 +71666,7 @@ const DAF_CONTENT = {
           learnerQuestion: "May one who sold a house in a walled city buy it back in part, or only all at once?",
           coreTension: "The shared word \"his redemption\" would make the house like an ancestral field. But the verse that rules out halves for the field may be speaking only of the field.",
           coreMove: "Rav Sheshet takes Rabbi Shimon's reason about a consecrated field, that weakness on one side is matched by strength on the other, and applies it to the house.",
-          resolution: "Rav Sheshet answers that the seller of the house may borrow to redeem and may redeem by halves, learning it from Rabbi Shimon's exposition. His answer is challenged in the next topic.",
+          resolution: "Rav Sheshet answers that the seller of the house may borrow to redeem and may redeem by halves, learning it from Rabbi Shimon's exposition.",
           takeaway: {
             type: "derivation_principle",
             text: "In Rabbi Shimon's explanation, the seller of an ancestral field and the one who consecrates are opposites: each is strong where the other is weak. Rav Sheshet places the seller of a walled city house beside the one who consecrates."
@@ -71722,7 +71722,7 @@ const DAF_CONTENT = {
             type: "analogy",
             label: "One side: like an ancestral field",
             speaker: "Rav Huna bar Chinana",
-            text: "Do we learn \"his redemption\", \"his redemption\" from an ancestral field? As an ancestral field is not redeemed by halves, so this is not redeemed by halves.",
+            text: "Do we learn \"his redemption\", \"his redemption\" from an ancestral field? As an ancestral field is not redeemed by halves, so the house is not redeemed by halves.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71743,7 +71743,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "The other side: only where it is revealed",
             speaker: "Rav Huna bar Chinana",
-            text: "Or perhaps where the verse revealed it, it revealed it, and where it did not reveal it, it did not reveal it. Rashi explains: it is revealed in the words \"enough for his redemption\", and where \"enough\" is not written we do not apply it.",
+            text: "Or perhaps where the verse revealed it, it revealed it, and where it did not reveal it, it did not reveal it. Rashi explains: it is revealed in the words \"enough for his redemption\", which mean that all of it must be redeemed, and where \"enough\" is not written we do not apply it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71758,7 +71758,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Learn it from Rabbi Shimon",
             speaker: "Rav Sheshet",
-            text: "From the exposition of Rabbi Shimon we can learn that he borrows and redeems, and redeems by halves.",
+            text: "From the exposition of Rabbi Shimon we can learn that the seller of the house borrows and redeems, and redeems by halves.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71779,7 +71779,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "\"If he redeems, redeem\"",
             speaker: "Baraita, cited by Rav Sheshet",
-            text: "\"If he redeems, redeem\" teaches that he borrows and redeems, and redeems by halves. Rashi explains: this is about one who consecrates an ancestral field.",
+            text: "\"If he redeems, redeem\" teaches that he borrows and redeems, and redeems by halves. Rashi explains: this is about one who consecrates an ancestral field. If he does not have the money, he borrows from others and redeems.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -71827,7 +71827,7 @@ const DAF_CONTENT = {
             type: "contrast",
             label: "One who consecrates",
             speaker: "Rabbi Shimon",
-            text: "One who consecrates has weak power, for if the Jubilee year arrives and it was not redeemed, it goes out to the priests. So his power is strong, in that he borrows and redeems, and redeems by halves.",
+            text: "One who consecrates has weak power, for if the Jubilee year arrives and it was not redeemed, it goes out to the priests. So his power is strong, in that he borrows and redeems, and redeems by halves. Rashi explains the reason: the Torah was particular that an ancestral holding should not be lost to the heirs. A sold field returns in the Jubilee year, so there was no need to make redeeming it easier, but a consecrated field can be lost.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -72003,7 +72003,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The verse again",
             speaker: "Baraita, cited in an objection to Rav Sheshet",
-            text: "He objected to him: \"If he redeems, redeem\" teaches that he borrows and redeems, and redeems by halves.",
+            text: "An objection was raised to Rav Sheshet from a baraita: \"If he redeems, redeem\" teaches that one who consecrates a field borrows and redeems, and redeems by halves.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -72072,7 +72072,7 @@ const DAF_CONTENT = {
             type: "counter_objection",
             label: "The walled city house will prove it",
             speaker: "Baraita",
-            text: "One who sells a house in a walled city will prove it: his power is strong about redeeming at once, and he does not borrow and redeem, or redeem by halves. Rashi explains that the objection is from this line.",
+            text: "One who sells a house in a walled city will prove it: his power is strong about redeeming at once, and he does not borrow and redeem, or redeem by halves. Rashi explains that the objection is from this line. This goes against Rav Sheshet, who said that the seller of such a house may do both.",
             sourceRefs: [
               {
                 sourceType: "gemara",
