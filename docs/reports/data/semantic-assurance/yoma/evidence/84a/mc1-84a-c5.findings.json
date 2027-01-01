@@ -1,0 +1,341 @@
+{
+ "reviewId": "mc1-84a-c5",
+ "daf": "84a",
+ "pageReading": "1-4 killing the mad dog with a thrown object; baraita like Shmuel; rubbing endangers, a bite kills. 4-8 remedy for rubbing: clothes off and run (Rav Huna son of Rav Yehoshua). 8-17 for a bite, Abaye: hyena skin text, clothes buried twelve months and burned, copper tube. 17-21 R. Yochanan's tzefidna, the matron, the oath, the public lecture. 21-23 oath wording; desecration of the Name; told her at the outset. 23-27 remedy: Rav Acha son of Rav Ami, Rav Yeimar, Rav Ashi; Abaye and the Arab. 27-30 cause, sign; R. Yochanan did it on Shabbat; Rav Nachman bar Yitzchak. 30-32 Rav Chiyya bar Abba asks R. Yochanan; 'in this and not another'. 32-35 attempted support: 'in these' excludes the medicine? 35-38 no, bloodletting; baraita of R. Yishmael son of R. Yosei. 39-40 last two or first two; open.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah in accordance with Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תניא כוותיה דשמואל"
+   },
+   "problem": "תניא introduces a baraita, not a Mishnah; the step and the shown English say baraita.",
+   "fix": "A baraita in accordance with Shmuel",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara states three dangers, rubbing and biting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דחייף ביה מסתכן דנכית ליה מיית"
+   },
+   "problem": "There are two dangers, rubbing and biting; the sentence itself lists two.",
+   "fix": "the Gemara states two dangers, rubbing and biting",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of contact with a mad dog",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דחייף ביה מסתכן דנכית ליה מיית"
+   },
+   "problem": "There are two kinds of contact, rubbing and biting.",
+   "fix": "two kinds of contact with a mad dog",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three remedies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דנכית ליה מיית מאי תקנתיה אמר אביי"
+   },
+   "problem": "There are two remedies, one for rubbing (lines 4 to 5) and Abaye's for a bite (lines 8 to 15); the field lists only those.",
+   "fix": "the two remedies",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "Rabbi Yochanan says 'in this one and not in another', which Rashi explains as the Sages agreeing with Rabbi Matya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שאני אומר בזו ולא באחרת"
+   },
+   "problem": "The last two sentences belong to the third topic (lines 30 to 40), not to the mad dog topic (lines 1 to 17).",
+   "fix": "Delete everything after 'scattered at a crossroads.'",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "Rabbi Yochanan says 'in this one and not in another', which Rashi explains as the Sages agreeing with Rabbi Matya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שאני אומר בזו ולא באחרת"
+   },
+   "problem": "The last two sentences belong to the third topic (lines 30 to 40), not to the topic of the oath (lines 17 to 27).",
+   "fix": "End the takeaway at 'so there was no desecration of God's name.'",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Ami.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב אחא בריה דרב אמי"
+   },
+   "problem": "Nothing is ruled among the three accounts of the remedy, and Rav Ami is not even a speaker: it is his son Rav Acha who speaks.",
+   "fix": "Leave empty.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiyya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רבי יוחנן כי חש בצפידנא עבד הכי בשבתא"
+   },
+   "problem": "Throughout this topic the two men are exchanged. It is Rabbi Yochanan who had tzefidna, used the remedy on Shabbat, answers 'in this one and not in another', and whom the Gemara tries to support. Rav Chiyya bar Abba only asks the question (lines 30 to 31).",
+   "fix": "Rabbi Yochanan (in each of these places)",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר ליה רב חייא בר אבא לר יוחנן כמאן"
+   },
+   "problem": "The question 'in accordance with whom?' is asked by Rav Chiyya bar Abba of Rabbi Yochanan, not by Rabbi Yochanan.",
+   "fix": "Rav Chiyya bar Abba asks Rabbi Yochanan whether he follows Rabbi Matya ben Harash",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah of Rabbi Yishmael son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דתניא שלשה דברים"
+   },
+   "problem": "דתניא introduces a baraita, not a Mishnah.",
+   "fix": "the baraita of Rabbi Yishmael son of Rabbi Yosei",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "on Shabbat for a tooth ailment, that he says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שבועתו דמגלי לה מעיקרא"
+   },
+   "problem": "The line says 'his oath. Since he revealed to her from the start'. The English belongs to Rashi line 34 (the two are exchanged).",
+   "fix": "his oath. 'since he revealed to her from the start' -",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "his oath. 'since he revealed to her from the start' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בשבת בשביל חולי השינים דקאמר"
+   },
+   "problem": "The line says 'on Shabbat for a tooth ailment, that he says'. The English belongs to Rashi line 14.",
+   "fix": "on Shabbat for a tooth ailment, that he says",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "'that have filled a third'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "דלא מלו תילתא שלא הביאו"
+   },
+   "problem": "The Hebrew is דלא מלו: olives that have not filled a third.",
+   "fix": "'that have not filled a third'",
+   "id": "F13"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "Is it not to exclude medicine? And this is what they say to him:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הדבק בשורת השינים ממאי הוי"
+   },
+   "problem": "The line says 'stick it to the row of teeth. From what does it come'. The English belongs to Rashi line 41 (the two are exchanged).",
+   "fix": "stick it to the row of teeth. 'from what does it come' -",
+   "id": "F14"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "stick it to the row of teeth. 'from what does it come' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לאו למעוטי סם והכי קאמרי ליה"
+   },
+   "problem": "The line says 'Is it not to exclude medicine? And this is what they say to him'. The English belongs to Rashi line 23.",
+   "fix": "Is it not to exclude medicine? And this is what they say to him:",
+   "id": "F15"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l39].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against the Hebrew and Rashi",
+   "quote": "items of the <b>first</b> <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-084a-l39",
+    "quote": "אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   },
+   "problem": "The Sages' 'in these' here answers the list of Rabbi Yishmael son of Rabbi Yosei, so the first two are that list's own first two, bloodletting and the dog's liver (Rashi 54: the first two, to exclude the last). The added word 'baraita' sends the reader to the other teaching, whose first two are donkey meat and the liver.",
+   "fix": "the first two items of this baraita",
+   "doubt": true,
+   "id": "F16"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 448,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page; the Mishnah on 83a, quoted here only by its heading.",
+  "Whether the lines on rubbing and biting (line 3) are part of the baraita or the Gemara's own words: the page does not mark it."
+ ]
+}
