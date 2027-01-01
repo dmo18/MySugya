@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-4b-c3",
+ "daf": "4b",
+ "pageReading": "Lines 1-11: end of the answer from 4a (teach: a person's guarding of his body is on him). Rav Mari: mav'eh is water; rejected from the grammar (the fire boils the water). Rav Zevid: it is fire; rejected: the Mishnah lists mav'eh and fire, four would be three; if ox counts as two, fire has no spirit of life, and what is 'like the fire'. 11-28: Rabbi Oshaya's thirteen (4 guardians, 5 payments, 4 of the Mishnah); why not in our Mishnah: for Shmuel it speaks of property damage, for Rav 'person' includes all; Rabbi Oshaya has two kinds of person; not two of ox since the payment is the same; guardians are damage by itself. 28-39: Rabbi Chiya's twenty-four, eleven more; Rabbi Oshaya leaves out fines; thief and robber are in the guardians; Rabbi Chiya separates permitted and forbidden coming to hand; catchword 'witnesses'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "if the ox counts as three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שור דאית ביה תרתי"
+   },
+   "problem": "The Gemara says the ox has two in it, and Rashi names exactly two, the tooth and the foot. Counting three would also make five, not four.",
+   "fix": "two (the ox counts as two; which has two in it)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel taught thirteen primary categories",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "תני רב אושעיא שלשה עשר אבות נזיקין"
+   },
+   "problem": "The two names are exchanged all through this topic. The thirteen are Rabbi Oshaya's; the view for which the Mishnah speaks only of damage by property is Shmuel's (line 15, בשלמא לשמואל).",
+   "fix": "Exchange Shmuel and Rabbi Oshaya in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ותנא דידן מט לא תני הני"
+   },
+   "problem": "The Gemara asks why our Tanna did not teach these, and answers for Shmuel and for Rav. Rabbi Oshaya does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they are called primary categories because they are written in the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אבות קרי להנך דכתיבן בקרא"
+   },
+   "problem": "This reason is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that they are called primary categories because they are written in the Torah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P3 ruling not on the page",
+   "quote": "Shmuel's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "בשלמא לשמואל בנזקי ממון קמיירי"
+   },
+   "problem": "The page gives no halacha between Rav and Shmuel or about the lists; the topic only explains why the lists differ.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "If mav'eh were fire, the Mishnah's words would not fit: \"the mav'eh and the fire\", the number four, \"which have a spirit of life\", and \"like the fire\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אי הכי מאי המבעה וההבער"
+   },
+   "problem": "This belongs to the first topic (lines 4-11) and has nothing to do with Rabbi Chiya's list.",
+   "fix": "Delete the sentence here."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "one who makes pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ומוציא שם רע והמטמא"
+   },
+   "problem": "המטמא is one who makes impure; the same step later says he makes terumah impure.",
+   "fix": "one who makes impure"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"But for Rav\" - who says that mav'eh is a person,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מבעבעין את האש תבעה אש כתיב"
+   },
+   "problem": "This is the English of Rashi line 42, not of this line.",
+   "fix": "make the fire bubble: \"'Tiv'eh esh' is written\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "make the fire bubble: \"'Tiv'eh esh' is written\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אלא לרב דאמר מבעה זה אדם"
+   },
+   "problem": "This is the English of Rashi line 12, not of this line.",
+   "fix": "\"But for Rav\" - who says that mav'eh is a person,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "does speak of harm to a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ובור לא מיירי בנזקי אדם"
+   },
+   "problem": "Rashi says the pit does NOT speak of harm to a person, since the Torah exempted him there.",
+   "fix": "does not speak of harm to a person"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "\"That came to his hand in a forbidden way\" - an unpaid guardian",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "דאתא לידיה בהיתירא שומר חנם"
+   },
+   "problem": "בהיתירא is in a permitted way; the next line says so of the same guardian.",
+   "fix": "\"That came to his hand in a permitted way\" - an unpaid guardian"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-004b-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "enumerated by <b>Rabbi Ḥiyya and these thirteen</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-004b-l30",
+    "quote": "והני תליסר הא עשרים וארבעה"
+   },
+   "problem": "The name Rabbi Chiya stands in bold as if translated, but the Hebrew has only 'and these thirteen'. The sense is right.",
+   "fix": "enumerated by Rabbi Ḥiyya <b>and these thirteen</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Readings from outside the packet (parallel passages, manuscripts) were not consulted."
+ ]
+}
