@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "10a",
- "candidateFingerprint": "57cd51370011f6f7e52618e8d22e925e9312497709a29d2069add30f3cb67b4a",
+ "candidateFingerprint": "91ef1d95345697c768c356c0310c1d049560c31590ebd07ef6172703776c44da",
  "layerFingerprints": {
-  "writeup": "0cd08bd65b71cdc0695789ecedd09ac84b8be1cd8d171494b41c56b477e34773",
+  "writeup": "7fb441cb2f4d6590ffbbb806df09ec3a7a013bf21c14878c8c9b520d88dd2a4e",
   "rashiEn": "7c82cb2cbf836a674f6938c283b8a19ec877682d63a1fb298c5e61b748a7e12e",
   "rashiLink": "68918b4c5d43038ef198f4f29c3fe7010565cb7b935fdf22ddb77b6ce005a232",
   "segmentEn": "a3259d6f37aaa46cbc823a97d4d123455fbd2fb92b5bfa98f249cc514969b168",
@@ -166,16 +166,83 @@
     "handback": "4267f9c3f3a780d36e76808d8bb14893f0de28f9f629a34577295b6bf1bbe21e"
    },
    "ledgerEntries": 239,
-   "ledgerClaims": 381,
+   "ledgerClaims": 381
+  },
+  {
+   "reviewId": "mc1-10a-c7",
+   "contextId": "a25b1faf088b53356",
+   "role": "confirmation",
+   "candidateFingerprint": "91ef1d95345697c768c356c0310c1d049560c31590ebd07ef6172703776c44da",
+   "reviewerModel": "opus",
+   "agentId": "a25b1faf088b53356",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "258c05380dbbb8dba6b0976ca012a2235b418031ca44899fc70ce61f19fdaa74",
+    "handback": "6d3c5ccb012d1532061c3010b55ceda272b792f5f034a8d3264696aafa9c6abd",
+    "key": "901842c4bf7db0ded040c3bf2d84e86083e9d814d18221a747d99e98d57a3704"
+   }
+  },
+  {
+   "reviewId": "mc1-10a-c8",
+   "contextId": "af309df6c9f3db819",
+   "role": "confirmation",
+   "candidateFingerprint": "91ef1d95345697c768c356c0310c1d049560c31590ebd07ef6172703776c44da",
+   "reviewerModel": "sonnet",
+   "agentId": "af309df6c9f3db819",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c76b80bf07ff8bd64e42c76689eef8c27e1a27ae23fed163338431039ba5e6ee",
+    "handback": "61778d61706c057c591619a13a7c53505bb7bec73a6a28eb9aa51b5af8627818",
+    "key": "f18654b806d229b89db558091ada317f6e71f8ec56dd64ef6df9fcf4bea23aca"
+   }
+  },
+  {
+   "reviewId": "mc1-10a-l4",
+   "contextId": "a5076d38e7b22ecb1",
+   "role": "ledger",
+   "candidateFingerprint": "91ef1d95345697c768c356c0310c1d049560c31590ebd07ef6172703776c44da",
+   "reviewerModel": "sonnet",
+   "agentId": "a5076d38e7b22ecb1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "87c317a3a0c473c9b194dc25172ae2662dfa2058eb61110e2752156e7a53c7c4",
+    "handback": "f194879fd99742104645e21493f037ce88f7cf356bdf86c0f9de1c460b4f8eec"
+   },
+   "ledgerEntries": 239,
+   "ledgerClaims": 353,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "66aa45dc6a66a884fe2281ef96ad2e06169828e24b4569e926fb53f8059355eb",
- "independentRulingsSha256": "8526f5d8174ab84b1fea1cf0b1d56306bbf0caa805ca8e408d449f55cc246b00",
+ "adjudicationSha256": "0a1bdccd98d2af885ab059e720831fc00b738a65c62a9b2cde22f771d6db78ef",
+ "independentRulingsSha256": "a0590bf14fca5d7900bb6b6acc682611fd498c081f8368a508064fb3574f14d5",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 9
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -187,6 +254,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "3 versions: the findings of the earlier reviews were corrected and the page was measured again."
+  "3 versions: the findings of the earlier reviews were corrected and the page was measured again.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's reasons for each difference between ox, pit and fire, and corrected whose rule Rav Pappa explains."
  ]
 }

@@ -1,0 +1,209 @@
+{
+ "reviewId": "mc1-10a-c7",
+ "daf": "10a",
+ "pageReading": "Lines 1-12: the baraita from 9b continues: ox stricter than fire (kofer, thirty of a slave, no benefit, given to deaf-mute etc.), fire stricter than ox (mu'ad from start), pit vs fire both ways. Lines 13-34: why not list that the ox is liable for vessels; it follows Rabbi Yehudah; rejected from the end of the baraita (not fit = vessels); so the Rabbis, taught and left out (hidden things); or Rabbi Yehudah, and not fit = licked field and singed stones. Rav Ashi: let it teach disqualified offerings; fine for the Rabbis, but for Rabbi Yehudah what else was left out; trampling a field is rejected, since it is included in 'goes about and does damage'. Lines 34-43: Mishnah phrase 'I prepared part of its damage'; pit of nine completed to ten, the last is liable; not like Rabbi, who divides death and damage; Rav Pappa: about death, all agree; a second version. Lines 43-50: Rabbi Zeira: ox given to five; rejected either way. Rav Sheshet: one who adds a bundle; 'what is the case' is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "and nothing is left out here, for with vessels in a pit and hidden things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כדמפרש לקמן בפרק הכונס צאן לדיר"
+   },
+   "problem": "The English belongs to another Rashi line (36). This line gives a reference to the chapter HaKones and opens 'and what is not fit'.",
+   "fix": "as it explains further on in the chapter \"One who brings a flock into a pen\" (folio 61b): \"And what is not fit\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "as it explains further on in the chapter \"One who brings a flock into a pen\" (folio 61b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ואין כאן שיור דהא כלים בבור וטמון"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says nothing is left out for Rabbi Yehudah, since vessels in a pit and hidden things...",
+   "fix": "and nothing is left out here, for with vessels in a pit and hidden things"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Is exempt for vessels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "חייב בו את הכלים"
+   },
+   "problem": "The Hebrew says liable, the English says exempt.",
+   "fix": "\"Is liable for vessels\" - if it broke them"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita compares three at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "חומר בשור מבאש חומר באש מבשור"
+   },
+   "problem": "Each comparison is between two (ox and fire, fire and pit), not three at a time.",
+   "fix": "The baraita compares two at a time, and each time it goes both ways."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "and accepts it, since the baraita already said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דש בנירו לאו שיורא הוא"
+   },
+   "problem": "The Gemara rejects the trampled field: it is not an omission, since it was taught. It does not accept it; the reason given and step 7 show the rejection.",
+   "fix": "and rejects it, since the baraita already said"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic",
+   "quote": "When a baraita leaves something out, the Gemara asks what else it left out, because it does not leave out only one thing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ותנא ושייר מאי שייר דהאי שייר"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 23 to 32). Nothing in lines 34 to 43 concerns an omission in a baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that nine tefachim are not enough to kill.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "דט' טפחים אין בהם כדי להמית"
+   },
+   "problem": "Rashi states this, not the Gemara.",
+   "fix": "Rashi explains that nine tefachim are not enough to kill."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "only the last one is exempt when the ox died",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דאין חייב אלא אחרון במיתה"
+   },
+   "problem": "Rashi says only the last one is liable for death.",
+   "fix": "only the last one is liable when the ox died"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מתקיף לה רב ששת והא איכא מרבה בחבילה"
+   },
+   "problem": "The bundle objection is Rav Sheshet's; Rabbi Zeira brought the five guards.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Sheshet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מתקיף לה רב ששת והא איכא מרבה בחבילה היכי דמי"
+   },
+   "problem": "No ruling is given. Rav Sheshet only raises an objection, whose discussion is cut off.",
+   "fix": "Leave empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 252,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Parallel passages cited by Rashi (53b, 60a, 61b, Bechorot 15a) were not opened."
+ ]
+}
