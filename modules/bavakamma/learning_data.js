@@ -5359,7 +5359,7 @@ const DAF_CONTENT = {
             type: "derivation_principle",
             text: "The tooth is like the foot: it makes no difference whether what was damaged is destroyed completely or not."
           },
-          ahaMoment: "Rashi gives a picture of damage that is not complete: the animal ate a garden bed that will grow back.",
+          ahaMoment: "Rashi gives a picture of damage that is not complete: the animal ate a garden bed that will grow back, but not as it was at first.",
           learningBlocker: "\"Destroyed completely\" is about what was damaged, not about how much was paid.",
           memoryAnchor: "A bed eaten bare or a bed that will grow back: the tooth is liable for both."
         },
@@ -5452,7 +5452,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Both could be the tooth",
             speaker: "Gemara",
-            text: "It was needed. You might have thought that both phrases are about the tooth, one where what it eats is destroyed completely and one where it is not. So the verse tells us otherwise.",
+            text: "It was needed. You might have thought that both phrases are about the tooth, one where what it eats is destroyed completely and one where it is not. Rashi explains that \"he sends\" would be for what is not destroyed completely, and \"it consumes\" for what is. So the verse tells us otherwise.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5479,7 +5479,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Where it is not destroyed completely",
             speaker: "Gemara",
-            text: "Now that we have explained \"he sends\" as the foot, from where do we know that the tooth is liable where it did not destroy completely?",
+            text: "Now that we have explained \"he sends\" as the foot, from where do we know that the tooth is liable where it did not destroy completely? The question arises because \"it consumes\", as Rashi explains, means clearing away altogether. From those words alone one would say that the tooth is liable only for complete destruction.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5500,7 +5500,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "The tooth is like the foot",
             speaker: "Gemara",
-            text: "It is like the foot. With the foot it makes no difference whether it destroyed completely or not, and so too with the tooth.",
+            text: "It is like the foot. With the foot it makes no difference whether it destroyed completely or not, and so too with the tooth. Rashi explains that with the foot it makes no difference because \"it consumes\" is not written about it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5526,7 +5526,8 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (2b): a baraita said that \"and he sends\" is the foot and \"and it consumes\" is the tooth, and brought a verse for each."
+          "Background from the previous amud (2b): a baraita said that \"and he sends\" is the foot and \"and it consumes\" is the tooth, and brought a verse for each.",
+          "Background from the previous amud (2b): Rav Pappa said that some subcategories of damage are like their primary category and some are not. The Gemara is looking for the ones that are not. It returns to this later on this amud."
         ],
         misconceptions: [
           {
@@ -5561,7 +5562,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "An animal ate part of a garden bed, and it will grow back. How does the Gemara know that this too is included in the tooth?",
+            question: "An animal ate a garden bed that will grow back, but not as it was at first. How does the Gemara know that this too is included in the tooth?",
             answer: "The tooth is like the foot, where it makes no difference whether the damage is complete.",
             sourceRefs: [
               {
@@ -6060,7 +6061,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Are the subcategories of the tooth or the foot the ones that Rav Pappa said are unlike the primary category?",
-          coreTension: "Rav Pappa said that some subcategories are not like the primary ones, but each group the Gemara tests turns out to be alike.",
+          coreTension: "The Gemara refers back to words of Rav Pappa and looks for a subcategory that is not like its primary category. But each group the Gemara tests turns out to be alike.",
           coreMove: "For each group, the Gemara names what defines the primary category and shows that the subcategory has it too.",
           resolution: "A subcategory of the tooth is like the tooth, and a subcategory of the foot is like the foot. Rav Pappa spoke about a subcategory of the pit.",
           takeaway: {
@@ -6341,7 +6342,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is it?",
             speaker: "Gemara",
-            text: "What is a subcategory of the pit?",
+            text: "What is a subcategory of the pit? The Gemara is looking for one that is not like the pit itself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6371,7 +6372,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "No number is written",
             speaker: "Gemara",
-            text: "Neither nine nor ten is written.",
+            text: "How can one be primary and the other not? Neither nine nor ten is written in the Torah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6413,7 +6414,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Each one is primary",
             speaker: "Gemara",
-            text: "In the end, one is a primary category for death and the other is a primary category for injury.",
+            text: "In the end, one is a primary category for death and the other is a primary category for injury. Rashi explains that the liability of a pit of nine is also learned from the verse. \"The dead one shall be his\" means a pit that can kill, so for a shallower pit he is not liable for death, but he is liable for injury.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6455,7 +6456,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "If he made them ownerless",
             speaker: "Gemara",
-            text: "What is the case? If he made them ownerless, then according to both Rav and Shmuel this is the pit. The other possibility is cut off at the foot of the amud.",
+            text: "What is the case? If he made them ownerless, then according to both Rav and Shmuel this is the pit. So it is not the unlike subcategory that the Gemara is looking for. The other possibility is cut off at the foot of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
