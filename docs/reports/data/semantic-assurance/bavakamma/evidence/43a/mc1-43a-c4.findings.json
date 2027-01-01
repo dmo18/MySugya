@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-43a-c4",
+ "daf": "43a",
+ "pageReading": "L1-2 end of baraita (or a convert, he gains); Rabbah and R. Nahman: a divorced woman; she should share in offspring payment; L3-5 R. Pappa: Torah gave it to the husband even for relations outside marriage, from the verse. L6-10 why not explain by money/land collected (their dispute re firstborn); that was for the Westerners per the Rabbis, here per Rabbi. L10-16 Reish Lakish: ox killing slave unintentionally, exempt from 30 shekels; L16-21 Rabbah: free man, exempt from kofer. L21-29 Abaye objects from 'my ox killed X' paid on own admission; answer damim; sefa about slave; Rabbah: could answer damim/kenas but no forced answer, both damim; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The one who says the same as Rabbah (a divorced woman) is Rav Nachman, not Rav Pappa.",
+   "fix": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וכן אמר ר\"נ בגרושה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "problem": "The answer that the Torah gave the payment for the offspring to the husband, with its verse, is Rav Pappa's, not Rav Nachman's.",
+   "fix": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רב פפא התורה זכתה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "explain the Mishnah here",
+   "problem": "The text they explain as a divorced woman is the baraita, not a Mishnah.",
+   "fix": "explain the baraita here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "כי קאמרי הכא כרבי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Lakish",
+   "problem": "The statement about an ox that killed a free person is Rabbah's.",
+   "fix": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבה שור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the owner is obligated from kofer",
+   "problem": "The Gemara says the owner is exempt from kofer.",
+   "fix": "the owner is exempt from kofer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "פטור מכופר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "Rashi says the forced answer uses two reasons, not three.",
+   "fix": "two reasons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "בתרי טעמא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's range",
+   "quote": "The words \"the husband of the woman\" are given as the source",
+   "problem": "This belongs to the first topic (lines 1-5), outside this topic (lines 21-29) and unrelated to it.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "עליו בעל האשה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Abaye.",
+   "problem": "The page rules for no one; Abaye only objects and the discussion continues.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אידי ואידי דמים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "her, he is liable for everything, even for the payment for the offspring",
+   "problem": "This English belongs to rashi 6. The line says: since she has no heirs, whoever comes first acquires what is hers, and the one holding it comes before every.",
+   "fix": "because she has no heirs. Whoever comes first to what is hers acquires it, and this one, who has it in his hand, comes before every",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואין לה יורשין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "because she has no heirs. Whoever comes first to what is hers acquires it",
+   "problem": "This English belongs to rashi 2. The line says: her, he is liable for everything, even for the payment for the offspring, and gives it.",
+   "fix": "her, he is liable for everything, even for the payment for the offspring, and he gives it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "חייב בכל אפילו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "for it is this money that their father left",
+   "problem": "The Hebrew says it is NOT this money that their father left.",
+   "fix": "for it is not this money that their father left",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "דלאו הני מעות"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "agrees with him",
+   "problem": "The Hebrew says he disagrees with him.",
+   "fix": "disagrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "פליג עליה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": []
+}
