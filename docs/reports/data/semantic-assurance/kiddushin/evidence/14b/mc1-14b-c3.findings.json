@@ -1,0 +1,195 @@
+{
+ "reviewId": "mc1-14b-c3",
+ "daf": "14b",
+ "pageReading": "L1-2: end of the shoe discussion: the verse says \"the shoe\", learn two things. L2-7 Mishnah: Hebrew slave acquired by money and document, leaves by years, Jubilee, deduction; maidservant also by signs; pierced slave acquired by piercing, leaves by Jubilee and master's death. L7-21: source for money: sold to a non-Jew (Lev 25:51), to a Jew (maidservant, \"vehefdah\"), male slave by comparison, sold by court, sells himself by sachir sachir or by \"vechi tasig\". L21-31: baraita, first tanna separates one who sells himself from one sold by the court in four laws, Rabbi Elazar equates them. L31-33: suggestion that they dispute the gezerah shavah. L33-41: Rav Tavyumei in the name of Abaye: all accept it, they dispute the verse \"he shall serve you six years\"; heir; appeasing the master. L41-45: piercing, \"his ear\", first tanna; the reply is cut off at \"and the other\".",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rav Tavyumei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב טביומי משמיה דאביי"
+   },
+   "problem": "The transmission is reversed: Rav Tavyumei speaks in the name of Abaye. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Tavyumei, in the name of Abaye"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "רבי אלעזר אומר זה וזה אינו נמכר"
+   },
+   "problem": "No line on this amud rules like Rabbi Elazar; the dispute is left undecided, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three ways a Hebrew slave is acquired",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נקנה בכסף ובשטר"
+   },
+   "problem": "The Mishnah lists two ways of acquiring, money and a document, and the picture itself shows two.",
+   "fix": "the two ways a Hebrew slave is acquired"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "According to Rav Tavyumei in the name of Abaye, both sides derive from \"hired worker\" and differ about a verse. The amud does not decide between them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דכולי עלמא יליף שכיר שכיר"
+   },
+   "problem": "This topic covers lines 7 to 21. The statement and the two \"sides\" belong to the next topic (lines 33 to 35) and are never introduced here.",
+   "fix": "Delete these two sentences from this topic."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word",
+   "quote": "this is a stringent side to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "צד קל"
+   },
+   "problem": "Rashi calls being sold against his will a light (weak) side, which is why money alone suffices. \"Stringent\" is the opposite and makes the reasoning run backwards.",
+   "fix": "this is a lenient (weak) side to him"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite word",
+   "quote": "there is a stringent side to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "צד קל שנמכר בעל כרחו"
+   },
+   "problem": "The Hebrew says a light side, not a stringent one.",
+   "fix": "there is a lenient side to him, that he is sold against his will."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and he does serve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ואינו עובד"
+   },
+   "problem": "The Hebrew says he does NOT serve his heirs. The English reverses this and contradicts the write-up's learningBlocker.",
+   "fix": "and he does not serve"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "And piercing is written about one whom the court sold, and so too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "נערות כדילפינן לעיל"
+   },
+   "problem": "This is the English of Rashi line 49. Line 11 speaks of the signs of becoming a young woman, derived above from \"and she shall go out\".",
+   "fix": "becoming a young woman, as we derive above (daf 4a) from \"and she shall go out"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "becoming a young woman, as we derive above (daf 4a) from \"and she shall go out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ורציעה במכרוהו ב\"ד כתיבא וכן"
+   },
+   "problem": "This is the English of Rashi line 11. Line 49 says that piercing is written about one sold by the court, and so too the severance gift.",
+   "fix": "And piercing is written about one whom the court sold, and so too"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 553,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

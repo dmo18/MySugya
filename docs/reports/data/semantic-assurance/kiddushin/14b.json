@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "14b",
- "candidateFingerprint": "8cfff868423dcb18aebbfe2c82c8d9812d62805931aed28d621a99f907f27a51",
+ "candidateFingerprint": "cd0df945ec9117faeae9522440c61b3be51eef9e6916977855379bc6749028a5",
  "layerFingerprints": {
-  "writeup": "2817c46365e6476ebd190b0f44571bc9bad75185489ebe5933c64e93689730cd",
+  "writeup": "a8d1874fcb2ae7bb778fb05f17e4b2ba3eff405472ec0a1f205cdf8e158d0cec",
   "rashiEn": "5c30a29944e4e0845a68e9f3b490ebff333dd1e202c4b6c9c81d8bd96fe8188e",
   "rashiLink": "174fbfe2222425523c146ff785279554167dd9dbb32dd6b0b65c684f1b8d2d64",
   "segmentEn": "75a608f6fe4cb3be597632cb3457b2baa87f7b02cf9326e6d1f25219b7da88d4",
@@ -126,16 +126,83 @@
     "handback": "8eafbb6593ba635ec93da83a716e78989ab6cd80357d9d273b9d395ca134fa3d"
    },
    "ledgerEntries": 299,
-   "ledgerClaims": 444,
+   "ledgerClaims": 444
+  },
+  {
+   "reviewId": "mc1-14b-c3",
+   "contextId": "a28cd58cd2c1c86eb",
+   "role": "confirmation",
+   "candidateFingerprint": "cd0df945ec9117faeae9522440c61b3be51eef9e6916977855379bc6749028a5",
+   "reviewerModel": "opus",
+   "agentId": "a28cd58cd2c1c86eb",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "0b4a798b490872fb0d0f70af146b0a5b5da22c88e9feaefa5ae77aaaf2d1560a",
+    "handback": "71664828ba5ee0bf195b98d2c42909528e02403edba06a555b5484ebd349a72b",
+    "key": "f6afedfe8de51a1c2095a746c4077692a2c5dca56f85fda5e7805dc10dc9eb2e"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-c4",
+   "contextId": "a2839f01ac68faf95",
+   "role": "confirmation",
+   "candidateFingerprint": "cd0df945ec9117faeae9522440c61b3be51eef9e6916977855379bc6749028a5",
+   "reviewerModel": "sonnet",
+   "agentId": "a2839f01ac68faf95",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "60db713dae368b692920de0309a55ceb810dd9259e874db67434e1ffb7fbc61c",
+    "handback": "fb45c547d2b603ca581d2181298e5bbfc1d902513eb3c055da1ffea229d41fdd",
+    "key": "2d6cba313f52093d2157fdb82547118c674ca7b56793747ac2714a1e92afa765"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-l2",
+   "contextId": "adb5114b33816b63e",
+   "role": "ledger",
+   "candidateFingerprint": "cd0df945ec9117faeae9522440c61b3be51eef9e6916977855379bc6749028a5",
+   "reviewerModel": "sonnet",
+   "agentId": "adb5114b33816b63e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "2d2c7b61c18357d860ba8b7783f3220b7a3a46db127d08d71324a73a9ee52f62",
+    "handback": "1a7bb9cd9f905134cf0eb2b17ff98c26e2e9f4051c1c143bcdb283bd3f9709e1"
+   },
+   "ledgerEntries": 299,
+   "ledgerClaims": 421,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "835bda1700aa9ffd4a02250fb7b878433ef10cb3a97d46ce422359ada93a60b3",
- "independentRulingsSha256": "3b90a3c96422afe3ad544bc6d298dce5708bae4b523a4e9ebc3742ff51fa72a2",
+ "adjudicationSha256": "af4e8fec2a712d435014ae8c518f904c314835ed9dc8456476fbb024684b7cb3",
+ "independentRulingsSha256": "4887a55d05e21e6c49af8ca43599076e34760502da52355e0f8672b05a7fa3a3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-14b-d1 F14"
@@ -150,6 +217,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the two things about the shoe are, why the case of a non-Jew does not prove that money works for a Jew, which slave each teaching speaks of, and what Rabbi Elazar and the first tanna each do with the verses."
  ]
 }

@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-14b-c4",
+ "daf": "14b",
+ "pageReading": "L1-2: end of baraita on mesulyam; if so write \"shoe\", \"the shoe\" teaches two. L2-7: Mishnah on Hebrew slave, maidservant, pierced slave. L7-21: Gemara source for money: non-Jew buyer (Lev 25), Jew via maidservant ve-hefdah, male by hekesh, court-sold vs self-seller by sachir sachir or \"ve-chi tasig\". L21-45: baraita first tanna vs R. Elazar; suggestion about sachir; R. Tavyumei in Abaye's name: verse dispute; heir; appease; ear; catchword ואידך.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer referent",
+   "quote": "Rashi explains that the Mishnah speaks of a Hebrew slave sold to a non-Jew.",
+   "problem": "Rashi says the verse (הכתוב) speaks of one sold to a non-Jew, not the Mishnah.",
+   "fix": "Rashi explains that the verse speaks of a Hebrew slave sold to a non-Jew.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כוכבים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The gezerah shavah links two passages/cases (one who sells himself and one sold by the court), not three.",
+   "fix": "a link between two passages that share a word; the shared word links the two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "נאמר במוכר עצמו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "For one who sells himself it gives three",
+   "problem": "Only two sources are given for one who sells himself: hired worker, and \"and if\".",
+   "fix": "For one who sells himself it gives two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "יליף שכיר שכיר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "The Mishnah says that a Hebrew slave is acquired with money or a document, and goes free through years, the Jubilee year or a deduction of money.",
+   "problem": "The takeaway of the money-source topic appends the Mishnah's document and release rules, which stand outside its lines and are not its subject.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בשנים וביובל ובגרעון כסף"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "this is a stringent side to him",
+   "problem": "Rashi calls being sold against his will a lenient side (צד קל), not a stringent one.",
+   "fix": "this is a lenient side to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ויש בו צד קל שנמכר בעל כרחו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Tavyumei, in the name of Abaye",
+   "problem": "The question \"who is the tanna\" is asked and answered anonymously by the Gemara; Rav Tavyumei speaks only at line 33.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ומאן תנא דלא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye, in the name of Rav Tavyumei",
+   "problem": "The attribution is reversed: Rav Tavyumei says it in the name of Abaye (the summary has it right).",
+   "fix": "Rav Tavyumei, in the name of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב טביומי משמיה דאביי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Elazar's view is the halacha.",
+   "problem": "The amud states no ruling between Rabbi Elazar and the first tanna.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי אלעזר אומר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "But about one who sells himself six is not written",
+   "problem": "The line says only that \"when he is sold\" is written (Deuteronomy 15) and opens the next lemma; the English is another line's text.",
+   "fix": "\"is sold\" it is written (Deuteronomy 15). \"For the one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "כי ימכר כתיב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that this is written (Deuteronomy 15)",
+   "problem": "The line says that about one who sells himself six is not written, for \"when\"; the English is another line's text.",
+   "fix": "But about one who sells himself six is not written, for \"when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "אבל במוכר עצמו לא כתיב שש"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "who does derive",
+   "problem": "Hebrew says who does not derive.",
+   "fix": "who does not derive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דלא יליף"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "she is permitted to him",
+   "problem": "Rashi says she is forbidden to him.",
+   "fix": "and she is forbidden to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שפחה כנענית. ואסורה לו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}
