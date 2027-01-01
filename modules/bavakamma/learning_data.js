@@ -254534,7 +254534,7 @@ const DAF_CONTENT = {
   "71b": {
     canonicalRef: "Bava Kamma 71b",
     daf: "71b",
-    summary: "The amud opens with the question why the Sages exempt, according to the one who says it is by rabbinic law, and answers that they speak about idol worship and an ox sentenced to be stoned. The Gemara asks how Rabbi Meir can make one who slaughters for idol worship liable for the fourfold or fivefold payment (for a stolen sheep or ox that the thief slaughtered or sold), and Rava answers that he worships with it at the end of the slaughter. For the ox sentenced to be stoned, Rava explains that it was in the house of a guardian, and that Rabbi Meir holds like Rabbi Yaakov and like Rabbi Shimon, who says that something that causes money is like money. Rav Kahana asks Rav Zevid of Neharde'a how the mishna can follow Rabbi Meir and not Rabbi Shimon, and Rav Zevid answers. Rava then asks Rav Nachman about a thief who admitted to one of two partners. Rav Nachman first says that \"five oxen\" does not include five half-oxen, and in the morning he says that it does. His explanation is cut off at the foot of the amud.",
+    summary: "The amud opens with the question why the Sages exempt, according to the one who says it is by rabbinic law (the background to the first topic tells what \"it\" is), and answers that they speak about the rest, idol worship and an ox sentenced to be stoned. The Gemara asks how Rabbi Meir can make one who slaughters for idol worship liable for the fourfold or fivefold payment (for a stolen sheep or ox that the thief slaughtered or sold), and Rava answers that he worships with it at the end of the slaughter. For the ox sentenced to be stoned, Rava explains that it was in the house of a guardian, and that Rabbi Meir holds like Rabbi Yaakov and like Rabbi Shimon, who says that something that causes money is like money. Rav Kahana asks Rav Zevid of Neharde'a how the mishna can follow Rabbi Meir and not Rabbi Shimon, and Rav Zevid answers. Rava then asks Rav Nachman about a thief who admitted to one of two partners. Rav Nachman first says that \"five oxen\" does not include five half-oxen, and in the morning he says that it does. His explanation is cut off at the foot of the amud.",
     sugyot: [
       {
         id: "bavakamma-071b-s01",
@@ -254549,7 +254549,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "What the Sages exempt, and slaughter for idol worship",
-          whats: "The Gemara asks: according to the one who says it is by rabbinic law, why do the Sages exempt? It answers that the Sages speak about the rest: slaughter for idol worship and an ox sentenced to be stoned. It then turns to Rabbi Meir and asks why he makes one who slaughters for idol worship liable. Once a little of the animal has been slaughtered it is already forbidden, so with the rest he is not slaughtering its owner's animal. Rava answers that the case is one who says that he worships with it at the end of the slaughter.",
+          whats: "The Gemara asks: according to the one who says it is by rabbinic law, why do the Sages exempt? The background to this topic tells what \"it\" is. Rashi explains that they exempt because the slaughter is not fit, and the question is how a rabbinic law could be enough for that. The Gemara answers that, in this view, the Sages speak only about the rest: slaughter for idol worship and an ox sentenced to be stoned. It then turns to Rabbi Meir and asks why he makes one who slaughters for idol worship liable for the fourfold or fivefold payment (for a stolen sheep or ox that the thief slaughtered or sold). Once a little of the animal has been slaughtered it is already forbidden, so with the rest he is not slaughtering its owner's animal. Rava answers that the case is one who says that he worships with it at the end of the slaughter.",
           hint: "If an animal becomes forbidden as soon as its slaughter for idol worship begins, whose animal is being slaughtered after that?"
         },
         learning: {
@@ -254588,7 +254588,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Why do the Sages exempt?",
             speaker: "Gemara (continued from 71a)",
-            text: "That is why the Sages exempt. But according to the one who says it is by rabbinic law, why do the Sages exempt? Rashi explains the first sentence: the slaughter is one that is not fit, and this follows the words of Rabbi Shimon.",
+            text: "That is why the Sages exempt. But according to the one who says it is by rabbinic law, why do the Sages exempt? Rashi explains the first sentence: the slaughter is one that is not fit, and this follows the words of Rabbi Shimon. So the question is how a law that is only rabbinic could be enough to make the slaughter unfit. The background to this topic tells what \"it\" is.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -254609,7 +254609,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "They speak about the rest",
             speaker: "Gemara",
-            text: "The Sages exempt in the rest of the cases: idol worship and an ox sentenced to be stoned.",
+            text: "The Sages exempt in the rest of the cases: idol worship and an ox sentenced to be stoned. According to this view, they do not exempt in the case that the question was about.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -254639,7 +254639,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Already forbidden after the first bit",
             speaker: "Gemara",
-            text: "Once he slaughtered a little of it, he made it forbidden. The rest is forbidden for any benefit, and it is not its owner's animal that he slaughters, nor his own. Rashi explains that the fourfold or fivefold payment (for a stolen sheep or ox that the thief slaughtered or sold) requires \"and slaughtered it\", all of it.",
+            text: "Once the thief slaughtered a little of it, he made it forbidden. The rest is forbidden for any benefit, and it is not its owner's animal that he slaughters, nor his own. Rashi explains that the fourfold or fivefold payment (for a stolen sheep or ox that the thief slaughtered or sold) requires \"and slaughtered it\", all of it. Rashi adds that the owner had already lost the animal before the slaughter. It is as if the thief had thrown it into the fire, and for that he pays only the principal and the double payment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -254674,7 +254674,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (71a): a baraita says that one who stole and slaughtered on Shabbat, one who stole and slaughtered for idol worship, and one who stole an ox sentenced to be stoned and slaughtered it pays the fourfold or fivefold payment. These are the words of Rabbi Meir, and the Sages exempt. It was explained in Rabbi Yochanan's name that the slaughter was done through another person. The Gemara there answers that the Sages here are Rabbi Shimon, who says that a slaughter that is not fit is not called slaughter. Rav Acha and Ravina disagree whether food prepared by forbidden work on Shabbat is forbidden by Torah law or by rabbinic law."
+          "Background from the previous amud (71a): a baraita says that one who stole and slaughtered on Shabbat, one who stole and slaughtered for idol worship, and one who stole an ox sentenced to be stoned and slaughtered it pays the fourfold or fivefold payment. These are the words of Rabbi Meir, and the Sages exempt. It was explained in Rabbi Yochanan's name that the slaughter was done through another person. The Gemara there answers that the Sages here are Rabbi Shimon, who says that a slaughter that is not fit is not called slaughter. It asks that slaughter on Shabbat is a fit slaughter, and answers that they hold that food prepared by forbidden work on Shabbat may not be eaten. Rav Acha and Ravina disagree whether food prepared by forbidden work on Shabbat is forbidden by Torah law or by rabbinic law. The question that opens this amud is about slaughter on Shabbat, according to the one who says that this food is forbidden by rabbinic law."
         ],
         misconceptions: [
           {
@@ -254788,7 +254788,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Forbidden for any benefit",
             speaker: "Gemara",
-            text: "An ox sentenced to be stoned is forbidden for any benefit. It is not its owner's animal that he slaughters, nor his own.",
+            text: "An ox sentenced to be stoned is forbidden for any benefit. It is not its owner's animal that the thief slaughters, nor his own. So why does Rabbi Meir make him liable?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -254857,7 +254857,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "What causes money is like money",
             speaker: "Rava, citing Rabbi Shimon",
-            text: "Rabbi Shimon says that something that causes money is like money.",
+            text: "Rabbi Shimon says that something that causes money is like money. Rashi explains about the ox: it is worth nothing, but as long as it exists the guardian frees himself with it, and if it is lost he must pay its value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -254972,7 +254972,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can the mishna follow Rabbi Meir and not Rabbi Shimon?",
-          whats: "Rav Kahana says that he recited this teaching before Rav Zevid of Neharde'a. He asked how the mishna can be set up as following Rabbi Meir and not Rabbi Shimon. The last clause says that Rabbi Shimon exempts in these two, and that implies that he agrees with the whole of the rest of the mishna. Rav Zevid answers no: it implies that he agrees about one who slaughtered or sold for healing or for dogs. Rashi explains that on Yom Kippur Rabbi Shimon disagrees.",
+          whats: "Rav Kahana says that he recited this teaching before Rav Zevid of Neharde'a. He asked how the mishna can be set up as following Rabbi Meir and not Rabbi Shimon. The last clause says that Rabbi Shimon exempts in these two (two cases in the mishna, which are not named on this amud), and that implies that he agrees with the whole of the rest of the mishna. Rav Zevid answers no: it implies that he agrees about one who slaughtered or sold for healing or for dogs. Rashi explains that on Yom Kippur Rabbi Shimon disagrees.",
           hint: "When a mishna says that a Sage exempts \"in these two\", does that mean he agrees with everything else in it?"
         },
         learning: {
@@ -255228,7 +255228,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Two ways to read \"five oxen\"",
             speaker: "Rava",
-            text: "The Torah said \"five oxen\", and not five half-oxen. Or perhaps the Torah said \"five oxen\", and even five half-oxen.",
+            text: "The Torah said \"five oxen\", and not five half-oxen. Or perhaps the Torah said \"five oxen\", and even five half-oxen. In the first reading the thief does not pay the other partner for his half, and in the second he does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255270,7 +255270,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The father who died",
             speaker: "Rava, citing the mishna",
-            text: "One who stole from his father, slaughtered or sold, and then his father died, pays the fourfold or fivefold payment. Here, since his father died, it is as if he had already admitted to one of them, and yet it teaches that he pays.",
+            text: "One who stole from his father, slaughtered or sold, and then his father died, pays the fourfold or fivefold payment. Here, since his father died, it is as if he had already admitted to one of them. The comparison seems to be that the son is now an heir himself, so his own share is not paid and only a part of each ox is left to pay for. Yet the mishna teaches that he pays, and this goes against Rav Nachman's answer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255297,7 +255297,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The father had stood in court",
             speaker: "Rav Nachman",
-            text: "Here it is a case in which his father had stood in court.",
+            text: "Here it is a case in which his father had stood in court. So the case came to court while the father was alive and the payment was still for five whole oxen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255312,7 +255312,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The mishna should have said so",
             speaker: "Rava",
-            text: "And if he had not stood in court, does he not pay? If so, instead of teaching in the last clause that one who stole from his father, and the father died, and then he slaughtered or sold does not pay, the mishna should make the distinction in the first case itself. When is this said? When he stood in court, but if he did not stand in court he does not pay.",
+            text: "And if the father had not stood in court, does the son not pay? If so, instead of teaching in the last clause that one who stole from his father, and the father died, and then he slaughtered or sold does not pay, the mishna should make the distinction in the first case itself. When is this said? When the father stood in court, but if the father did not stand in court, the son does not pay.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255339,7 +255339,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The clauses match each other",
             speaker: "Rav Nachman",
-            text: "Indeed so. But since the first clause uses the case of one who stole from his father, slaughtered or sold, and then his father died, the last clause also uses the case of one who stole from his father, his father died, and then he slaughtered or sold.",
+            text: "Indeed so: if the father did not stand in court, the son does not pay. But since the first clause uses the case of one who stole from his father, slaughtered or sold, and then his father died, the last clause also uses the case of one who stole from his father, his father died, and then he slaughtered or sold.",
             sourceRefs: [
               {
                 sourceType: "gemara",
