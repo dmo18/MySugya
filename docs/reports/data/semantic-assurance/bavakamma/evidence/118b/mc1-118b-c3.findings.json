@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-118b-c3",
+ "daf": "118b",
+ "pageReading": "Lines 1-8: Rava's question from 118a is completed: Rav Chisda's reason is that the thief taught the lamb to step outside. Against this, Rava holds one seen lifting a lamb liable (1-6); answer: where the owner did not count. Rav said returning to a flock in the wilderness is enough; Rav Chanan bar Abba: Rav concedes about a spotted lamb (6-8). Lines 8-17: is it a dispute of tannaim? Rabbi Yishmael: return to its place; Rabbi Akiva: owner's knowledge. First a sela with knowledge (Rav and Shmuel), then no, a lamb without knowledge (Rav Chisda and Rabbi Yochanan). Rav Zevid in the name of Rava: from the owner's domain all agree with Rav Chisda; they disagree about a guardian who stole from his own domain. Lines 17-26: two baraitot on money slipped into a reckoning; three explanations (Rabbi Yitzchak's rule itself; purse or hand; other coins or none). Lines 26-29: Mishnah on buying from shepherds, fruit guards, women, calves, hidden goods, eggs. Lines 29-47: baraita: four or five sheep but not two; Rabbi Yehuda on home and wilderness animals; the rule of the owner noticing; Rav Chisda in two versions; three sheep: healthy or lean; does Rabbi Yehuda refer to the first part (strict) or the last (lenient); a baraita is brought and its conclusion is left for the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The transmission is reversed. Rav Zevid speaks in the name of Rava, not Rava in the name of Rav Zevid. The same topic elsewhere calls it \"Rav Zevid's explanation\".",
+   "fix": "Rav Zevid, in the name of Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "no one agrees: it is as Rav Chisda says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כ\"ע לא פליגי כדרב חסדא"
+   },
+   "problem": "The Hebrew says that no one disagrees: all hold like Rav Chisda.",
+   "fix": "no one disagrees: it is as Rav Chisda says"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 ruling not on the page; P3",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ובפלוגתא דרב חסדא ור' יוחנן"
+   },
+   "problem": "No line of the topic rules like Rabbi Yochanan. He is only named as one side of a dispute, and the discussion is left with two explanations.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "As Rav Zevid explains it in the name of Rava, the dispute is whether a guardian who stole from his own domain is still the guardian of the thing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בשומר שגנב מרשותו שיחזיר למקום שגנב"
+   },
+   "problem": "This sentence belongs to the previous topic (Rabbi Yishmael and Rabbi Akiva). The dispute of this topic, about money slipped into a reckoning, has no guardian in it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is the women's own work",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "זו היא מלאכת הנשים והן עצמן עושות ומוכרות ולדעת בעליהן הוא"
+   },
+   "problem": "Only Rashi says this. The Gemara on the page does not.",
+   "fix": "Rashi explains that this is the women's own work, and they sell it with their husbands' knowledge."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].argumentFlow[12].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אבל לא שתי צאן ולא שתי גיזין"
+   },
+   "problem": "The baraita forbids two sheep or two fleeces, not three, and on the second side Rabbi Yehuda permits two home animals. With \"three\" the question about three sheep makes no sense, and the summary and source notes say two.",
+   "fix": "two (two sheep, two fleeces) in each of these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Chisda's answer is given in three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "א\"ר חסדא ארבעה מתוך חמשה ואיכא דאמרי א\"ר חסדא ארבעה מעדר"
+   },
+   "problem": "There are two versions: four out of five, and four from a small flock with five from a large one.",
+   "fix": "Rav Chisda's answer is given in two versions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "where the three parts of the baraita seem to conflict",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אימא סיפא אבל לא שתי צאן"
+   },
+   "problem": "The Gemara sets two parts against each other: \"four or five\" and the last part, \"but not two\".",
+   "fix": "where two parts of the baraita seem to conflict"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לא קשיא הא בברייתא הא בכחישתא"
+   },
+   "problem": "The answer about healthy and lean sheep is the unnamed Gemara's. Rav Chisda answered the earlier question about five.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"He does not accept Rabbi Yitzchak's statement\" - and there is no counting.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מרשות בעלים דכ\"ע לא פליגי"
+   },
+   "problem": "The English does not belong to this line. It translates line 45.",
+   "fix": "from the owner's domain, no one disagrees\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "from the owner's domain, no one disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לית ליה דר' יצחק. וליכא מנין"
+   },
+   "problem": "The English does not belong to this line. It translates line 24.",
+   "fix": "\"He does not accept Rabbi Yitzchak's statement\" - and there is no counting. \"This one\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "he sells four of them, it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ומוכר מהן ארבע מותר"
+   },
+   "problem": "Rashi says it is permitted to buy, since a shepherd would not steal so much from a small number.",
+   "fix": "he sells four of them, it is permitted"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 673,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of l29 and wordings of other editions were not checked; the packet has no source for them."
+ ]
+}

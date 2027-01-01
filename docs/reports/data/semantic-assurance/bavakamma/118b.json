@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "118b",
- "candidateFingerprint": "868d6a42d2b6831da49e20825d92c41f9fe8dd19baafea57c3e54746a66cbb36",
+ "candidateFingerprint": "27ed7a903186cc811a64a7d97c1f6f86f4009484540dd6925646aa2feabcd1e7",
  "layerFingerprints": {
-  "writeup": "ef4547b3c1d32c88f585a045035de3d3088bfa4d5e4e2f948951d90148f3f3a3",
+  "writeup": "935733dcd49ee6f2f7260c74d4af372da58ec406d890de3a8335ed3f2a06c3a3",
   "rashiEn": "25ebea23a8b1b9d260f965e7ca272e78a6f199ebf77e9062e205d81dc61607e6",
   "rashiLink": "f14891b9e5cb45fd00c6df5c6ce0f57fcadd0fc7c125ae50777cff1685511a33",
   "segmentEn": "08f4b0c372ed6782ff9df3b47c46cf91a9c4a6547ac81f86cf06a6987f31194e",
@@ -78,16 +78,83 @@
     "handback": "a7c828dd0ed6a46a32b72d96e54a1d5fde163c8ee5c642416dced41783bc8754"
    },
    "ledgerEntries": 365,
-   "ledgerClaims": 568,
+   "ledgerClaims": 568
+  },
+  {
+   "reviewId": "mc1-118b-c3",
+   "contextId": "acb89ad3f106005de",
+   "role": "confirmation",
+   "candidateFingerprint": "27ed7a903186cc811a64a7d97c1f6f86f4009484540dd6925646aa2feabcd1e7",
+   "reviewerModel": "opus",
+   "agentId": "acb89ad3f106005de",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8224ebbbeb6fde34f2b8197f9084caa730e25ebd85f4c3b5b536900b9b50ea8c",
+    "handback": "a2e9080521b69e9b60d05daf6c6e91579cd22723f56f8b7095a68013fc17aa6f",
+    "key": "7cdba65a6235a6b6b10be6174c96504bac0aad3dc1070d16b5b68cbc0644de76"
+   }
+  },
+  {
+   "reviewId": "mc1-118b-c4",
+   "contextId": "a6196beec6692048a",
+   "role": "confirmation",
+   "candidateFingerprint": "27ed7a903186cc811a64a7d97c1f6f86f4009484540dd6925646aa2feabcd1e7",
+   "reviewerModel": "sonnet",
+   "agentId": "a6196beec6692048a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7864a4a763fd8bfa32585e12cbd100c94dccb9cecae9d12acd01b50f57614549",
+    "handback": "90cad286b9b829627c40aee7138e5c1f528691cd620068335d487ae55e70ba5c",
+    "key": "11c744ddf06805db01c93aa6a318eb21dcb12ad41b7e6c0cd5456c519d8ff495"
+   }
+  },
+  {
+   "reviewId": "mc1-118b-l3",
+   "contextId": "a7599018a654b7245",
+   "role": "ledger",
+   "candidateFingerprint": "27ed7a903186cc811a64a7d97c1f6f86f4009484540dd6925646aa2feabcd1e7",
+   "reviewerModel": "sonnet",
+   "agentId": "a7599018a654b7245",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5f0e561fbf3d4ed485867bd98991d5b2b38a40a1849ab269c2abd5abd9232257",
+    "handback": "200d75fb1487b1040ef7fe5a20a62b47a4272591e06b5b5bffab23ddb07c71ab"
+   },
+   "ledgerEntries": 365,
+   "ledgerClaims": 466,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "714c294c0a229e0e91b2a791e5760d6f335362736f41b779b8420f5306ff3313",
- "independentRulingsSha256": "ef314729cbd2bf0194750c472ad0bca8c6f2e0341e458eb5e7017a24993474ab",
+ "adjudicationSha256": "f84992f35801bb3d4fa28b2ff101cc51cb3fccb0f22dadda8ea1feaa13987974",
+ "independentRulingsSha256": "0b0db0c4fa374accb178e9eea1dc8daa5b4441f46b345884803cef72660cd26d",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -101,6 +168,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
-  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator."
+  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's explanations the steps were missing and who each statement is about."
  ]
 }
