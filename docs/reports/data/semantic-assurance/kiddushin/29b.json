@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "29b",
- "candidateFingerprint": "28e7982261d70dd53a8d2e201f5137dcd540dacce3d0b166dcb56f2e9cff9301",
+ "candidateFingerprint": "cdb0e0f74f0e2930fb1ca02b7e6f4ac07c8519bffc9ee765661b8e8f484b200c",
  "layerFingerprints": {
-  "writeup": "3572acf4018c700a3098da3dee02ab161fd49629227498c975748909dd22eed2",
+  "writeup": "205225652652f301fdf276349aa65e8a4f4b0610c1880a84520b90c8a484b499",
   "rashiEn": "779afc74085042cbf7041ee89a488a7ef16fe05dc1551b366e65d5a6a5188bd8",
   "rashiLink": "578bc5992f4957284ca18c2c882da3e1b31fde2eaf2ea782b01fe692d5ab41b4",
   "segmentEn": "d423be62d89290281fddc5c4eedbe5342c7303074f41698fd90edf9591b57eec",
@@ -78,16 +78,83 @@
     "handback": "570d8e14db4a9675cc5ccd7d3b4ba8629270e676a9491d85490ad61cbe87f869"
    },
    "ledgerEntries": 472,
-   "ledgerClaims": 879,
+   "ledgerClaims": 879
+  },
+  {
+   "reviewId": "mc1-29b-c3",
+   "contextId": "a9a892ce99f9143fe",
+   "role": "confirmation",
+   "candidateFingerprint": "cdb0e0f74f0e2930fb1ca02b7e6f4ac07c8519bffc9ee765661b8e8f484b200c",
+   "reviewerModel": "opus",
+   "agentId": "a9a892ce99f9143fe",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "832234e584785a690b48249536d3bb6cedd636f959a23f171cfbc03e842639d2",
+    "handback": "e6861c57456c2338aa38b880d48d96c972fbb2dabf7b94320f5af59e14862cf0",
+    "key": "77c7d31a18f9f1f88a51fc34d2b1df44fcca0055fa9b9c4eebddd9dff204b189"
+   }
+  },
+  {
+   "reviewId": "mc1-29b-c4",
+   "contextId": "a300471da994a72b8",
+   "role": "confirmation",
+   "candidateFingerprint": "cdb0e0f74f0e2930fb1ca02b7e6f4ac07c8519bffc9ee765661b8e8f484b200c",
+   "reviewerModel": "sonnet",
+   "agentId": "a300471da994a72b8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7f06ffb3b4da1fce654033b4e1b5cff5471a63269ef8ed7d426b11badadf8231",
+    "handback": "32c9d38761d3be05d46952cfc7d07674cebf063a5c0046975811a9c07ed5b24a",
+    "key": "9befe87d336da89aa7dee369d9a3f1186c746251d3628c82d9ff5f0836ba8a62"
+   }
+  },
+  {
+   "reviewId": "mc1-29b-l2",
+   "contextId": "a3338854485c44bc0",
+   "role": "ledger",
+   "candidateFingerprint": "cdb0e0f74f0e2930fb1ca02b7e6f4ac07c8519bffc9ee765661b8e8f484b200c",
+   "reviewerModel": "sonnet",
+   "agentId": "a3338854485c44bc0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6c05bd44378bb9002a2fd6e0dcc2ab3c6314d24e9a8c47cdc82215b52a8d0486",
+    "handback": "d62b83a2f7907a5a6da9af5e70d6839ae4e392b5caf97f500151339ac024ed3a"
+   },
+   "ledgerEntries": 472,
+   "ledgerClaims": 531,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "ba2a956a49b2be95912dadeb741c56a6e280e6746daef61720cb78ad2af9f592",
- "independentRulingsSha256": "3987e354019ea1b7316c09c7ecb6ea36a595dac65706297ee48ec688cf231df7",
+ "adjudicationSha256": "0b0142eed70d97214108ac4c62d29645a9cc3b852b2c2076b56f0af4ef50d302",
+ "independentRulingsSha256": "b2a1e5c0e409ff60a78ee86dae5ab26a856e2d421ce27cd7e480058cc04f277f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -100,6 +167,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this range.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which debt the Torah's loan is, why redeeming the son first is not unfair, whom us and them mean, and who is meant in each step."
  ]
 }

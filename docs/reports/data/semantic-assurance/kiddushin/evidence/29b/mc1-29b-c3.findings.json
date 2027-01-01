@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-29b-c3",
+ "daf": "29b",
+ "pageReading": "1-9: end of Rabbi Yirmeya's statement: with only five selas the father precedes his son since his own mitzvah is preferable; they differ where there are five liened and five free: Rabbi Yehuda, a loan written in the Torah is like one in a document, so the free five redeem the son and the kohen seizes the liened five for the father; the Rabbis, it is not, so his own mitzvah comes first. 9-16: baraita, redeem the son or go up for the festival; Rabbi Yehuda's reason is a passing mitzvah; the Rabbis' is the order of Exodus 34:20. 16-21: baraita, five sons from five women; obvious? lest we learn from inheritance. 21-31: sources for teaching a son, teaching oneself, and why a woman is not obligated to teach or learn. 31-39: baraita, father or son first in learning; Rabbi Yehuda; the story of Rav Yaakov, Rav Acha bar Yaakov and the demon in Abaye's study hall. 39-43: baraita, Torah or marriage first; Shmuel, Rabbi Yochanan; for us and for them. 43-52: Rav Chisda praises Rav Hamnuna to Rav Huna, who turns away from him; Rav Huna's own view of a man of twenty; Rava and the school of Rabbi Yishmael; Rav Chisda's statement is cut off; 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מאי טעמא מצוה דגופיה עדיפא"
+   },
+   "problem": "This is the reason for the agreed rule that the father comes first, given within Rabbi Yirmeya's statement (or by the Gemara). Rabbi Yehuda does not speak here, and the principle is the one the Rabbis keep against him.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ת\"ר מנין שאם היו לו חמשה בנים מחמש נשים"
+   },
+   "problem": "The source opens with \"the Sages taught\": it is a baraita, as the rest of the topic says.",
+   "fix": "The baraita teaches"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a woman is not exempt to teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "איהי מנלן דלא מיחייבא"
+   },
+   "problem": "The Gemara asks how we know that she is not obligated to teach; the text says the opposite.",
+   "fix": "a woman is not obligated to teach"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "The disagreement over whom to redeem with the free five depends on whether a loan written in the Torah is like one written in a document.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מלוה דכתיב בתורה ככתובה בשטר דמיא"
+   },
+   "problem": "This sentence is about the first topic (lines 3-9) and has nothing to do with lines 31-39.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, ruling the page does not give",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר להו לא ליתיב ליה אינש אושפיזא"
+   },
+   "problem": "Abaye gives no legal view here; he only tells people not to lodge Rav Acha. The topic states no ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].argumentFlow[0].speaker",
+    "sugyot[5].argumentFlow[0].text",
+    "sugyot[5].argumentFlow[1].speaker",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].argumentFlow[2].text",
+    "sugyot[5].argumentFlow[3].label",
+    "sugyot[5].argumentFlow[3].speaker",
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].argumentFlow[4].label",
+    "sugyot[5].argumentFlow[4].speaker",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "משתבח ליה רב חסדא לרב הונא"
+   },
+   "problem": "The sage who hears of Rav Hamnuna, questions him, turns his face away and holds that a man unmarried at twenty is in sin all his days is Rav Huna (\"Rav Huna follows his own reasoning\", lines 46-47), not Rava.",
+   "fix": "Rav Huna in each place"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].argumentFlow[7].speaker",
+    "sugyot[5].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר רבא וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The statement that God sits and waits until twenty is said by Rava, and likewise by the school of Rabbi Yishmael, not by Rav Huna. The step's own source note says \"Rava said\".",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he was exempt before he encumbered his lands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "היה מחוייב קודם ששיעבד קרקעותיו"
+   },
+   "problem": "Rashi says he was obligated in his own redemption before he encumbered his lands; that is why the kohen can seize from the buyers.",
+   "fix": "he was obligated before he encumbered his lands"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "he does collect from liened property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואינו גובה ממשועבדים"
+   },
+   "problem": "Rashi says he does not collect from liened property.",
+   "fix": "and he does not collect from liened property"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Hamnuna. \"That he had not spread a cloth\" - in the way of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לבני א\"י הלומדים במקומם אם"
+   },
+   "problem": "This is the English of Rashi line 34. Line 31 is about the people of Eretz Yisrael, who learn in their own place.",
+   "fix": "\"For them\" - for the people of Eretz Yisrael, who learn in their own place. If"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for the people of Eretz Yisrael, who learn in their own place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "המנונא: דלא פריס סודר. כדרך"
+   },
+   "problem": "This is the English of Rashi line 31. Line 34 finishes \"Rav Hamnuna\" and opens the comment on the cloth.",
+   "fix": "Hamnuna. \"That he had not spread a cloth\" - in the way of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 861,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}
