@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-113a-c7",
+ "daf": "113a",
+ "pageReading": "Lines 1-11: limits on relying on a summons left with a woman or neighbours; Rava on when a writ of ostracism is torn up, and the Gemara's correction. 12-27: Rav Chisda's three dates; Rav Asi questions Rav Kahana about a woman; Rav Yehuda's times without dates; Rav Nachman on kallah and Festival. 27-31: Rabbi teaches his son to return even a cow or donkey; Rav Kahana asks Rav about bed and table. 31-46: Mishnah on customs collectors' money; law of the kingdom in three versions. 46-53: Rav Ashi, baraita of Yishmael and Akiva, robbing a non-Jew, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped; P7",
+   "quote": "until the next day we do write",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לא כתבינן"
+   },
+   "problem": "Rashi says that until the next day we do not write the writ.",
+   "fix": "for Monday, and until the next day we do not write"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "from his own money: \"Or from the market\" - if he has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "תובעין לקמיה דרב נחמן"
+   },
+   "problem": "The English belongs to Rashi line 49; this line is about claimants coming before Rav Nachman.",
+   "fix": "\"When they came\" - claimants, before Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"When they came\" - claimants, before Rav Nachman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ממעות שלו: או מן השוק"
+   },
+   "problem": "The English belongs to Rashi line 33; this line is about the collector's own money and the market.",
+   "fix": "from his own money: \"Or from the market\" - if he has"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "Konam [permitted by vow]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "קונם כל פירות עלי"
+   },
+   "problem": "A konam vow forbids the thing to the speaker; it does not permit it.",
+   "fix": "Konam [forbidden by vow]"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "Konam (permitted by a vow)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "קונם כל פירות עלי"
+   },
+   "problem": "A konam vow forbids; the gloss says the opposite.",
+   "fix": "Konam (forbidden by a vow)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ולא היא כיון דאמר צייתנא"
+   },
+   "problem": "The page states no such ruling, and the Gemara rejects Rava's second rule.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "רב אסי איקלע בי רב כהנא"
+   },
+   "problem": "It is Rav Asi who visits Rav Kahana and questions him, not Rav Nachman.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר רב נחמן לא יהבינן"
+   },
+   "problem": "The ruling about the kallah and the Festival gathering, and the reply to those who came, are Rav Nachman's.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "mixes three questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לבתר יומי ניסן"
+   },
+   "problem": "Only two questions follow: on which days a date is given, and for which days a later date may be set.",
+   "fix": "mixes two questions",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi, to his son Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בעי מיניה רב כהנא מרב"
+   },
+   "problem": "The question about the bed and table is Rav Kahana's, asked of Rav.",
+   "fix": "Rav Kahana, asking Rav"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "For a man, the court sets three dates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "קובעים זמן שני וחמישי"
+   },
+   "problem": "Text about court dates from lines 12-19 stands in the topic about returning stolen items (lines 27-31).",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: from the collector's own money at home",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ממעות שלו: או מן השוק"
+   },
+   "problem": "This explanation is Rashi's; the Gemara says nothing of the kind.",
+   "fix": "Rashi explains: from the collector's own money at home"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 413,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

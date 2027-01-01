@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "113a",
- "candidateFingerprint": "c6dfc406eeed4ec00b81075ec82daba0efbaee079850ebd94222ca136d3265de",
+ "candidateFingerprint": "5f865e502165ad29a4c2eefd1a8e8a65657a037acbf4f08b55d0168a3eaca0a7",
  "layerFingerprints": {
-  "writeup": "8dcaab518353b7b7bf98d5d72ff9e69888be02ce913f6e3439acd12c4939d0ab",
+  "writeup": "c730aaf1eb8c60f2a6452d4881c6e83fe3011211ee9c16135cc2d70dfc760b35",
   "rashiEn": "59335e6d3f5e2efbe1128b3e80eebe1a8133ecee1f190cfe9695a45d3fd4a131",
   "rashiLink": "a94bbd35c8137cc8aea9358a821cf6287e5273caaa11eb07869cb73c981208f3",
   "segmentEn": "68764cb25a34a82de9503c848a769f7499fac059b2a242389c984480089b731a",
@@ -145,16 +145,83 @@
     "handback": "f801a8b2010856d9a775ccd38fc53070d37d599e0b3f853b903772a928c0c723"
    },
    "ledgerEntries": 375,
-   "ledgerClaims": 486,
+   "ledgerClaims": 486
+  },
+  {
+   "reviewId": "mc1-113a-c6",
+   "contextId": "ad1f16c0837a47689",
+   "role": "confirmation",
+   "candidateFingerprint": "5f865e502165ad29a4c2eefd1a8e8a65657a037acbf4f08b55d0168a3eaca0a7",
+   "reviewerModel": "opus",
+   "agentId": "ad1f16c0837a47689",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1aa5bf42f269f4428b617b971a62a740b47c569384e24b379434044eefbf2b09",
+    "handback": "8e7d3f7298b2c922b56e40893805b53cd48707ba3a055d4140706bddd5ba041a",
+    "key": "5bfd545dfceaf64818cc0e595f68bf84030da2b38d179d8a01fc9b10757066bc"
+   }
+  },
+  {
+   "reviewId": "mc1-113a-c7",
+   "contextId": "a86943ee60d7f1019",
+   "role": "confirmation",
+   "candidateFingerprint": "5f865e502165ad29a4c2eefd1a8e8a65657a037acbf4f08b55d0168a3eaca0a7",
+   "reviewerModel": "sonnet",
+   "agentId": "a86943ee60d7f1019",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5c57ab35f095645d6edfb347d86f2fe96b2f1884261ce8de469ecc08b8b5a1c4",
+    "handback": "735c85282072c800668937b6d1fe91188bf05ad6dcd8a2e2e87f9f91a31a15c9",
+    "key": "d68f6daac908115e3eb45528099f6d203b4b9007831438e782e9c8fe4d2781c0"
+   }
+  },
+  {
+   "reviewId": "mc1-113a-l4",
+   "contextId": "abf7efc8cb9ac60f0",
+   "role": "ledger",
+   "candidateFingerprint": "5f865e502165ad29a4c2eefd1a8e8a65657a037acbf4f08b55d0168a3eaca0a7",
+   "reviewerModel": "sonnet",
+   "agentId": "abf7efc8cb9ac60f0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "08b9977e2c4adcbb627e053e510656f53426f8560309d8734936deee2b073e29",
+    "handback": "dc5886c4eed5d418a185f2b64f6bd3f4ef9fd096a5d0063c57b5f82608621b67"
+   },
+   "ledgerEntries": 375,
+   "ledgerClaims": 479,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "99a9d8c49828f9965f84021f8677a9a116ea0540240cc9fb4d611aac3a3ac238",
- "independentRulingsSha256": "fb417470e93883c96e82fdb2cc4a26eda3b194a12b6aa72cca4ceba7fb0ecf9b",
+ "adjudicationSha256": "c798785aca79a54f4a73afe28265e8d8a21c36b87c1d87edf846491ed38796f9",
+ "independentRulingsSha256": "b1e68cc3899fa53022aacdb42f5339bc267f5a934de66e1daf0bc56dcd7fbb31",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -169,6 +236,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
   "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator.",
-  "Printed line 47 has כנעני אנס, a non-Jew who takes by force. The pointed text lacks אנס; the write-up follows the print."
+  "Printed line 47 has כנעני אנס, a non-Jew who takes by force. The pointed text lacks אנס; the write-up follows the print.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added who is meant in each ruling, what each objection attacks, and Rashi's explanation of the customs cases."
  ]
 }

@@ -1,0 +1,210 @@
+{
+ "reviewId": "mc1-113a-c6",
+ "daf": "113a",
+ "pageReading": "Lines 1-7: limits on Ravina's summons through a woman or neighbors (in town; passes the court's door; not home that day). 7-11: Rava on tearing up a writ; the Gemara: once he says \"I will obey\" it is torn up. 12-20: Rav Chisda's three dates; Rav Asi asks Rav Kahana about a woman; she is rebellious. 20-27: Rav Yehuda and Rav Nachman on times with no date; now there are deceivers. 27-31: Rabbi to his son: even a cow or donkey is returned for the father's honor; Rav Kahana asks Rav about a bed and table; a verse. 31-34: Mishnah on collectors' money, baraita on change. 34-46: Shmuel's rule and two answers, in three versions (Mishnah here; kilayim, with Rabbi Shimon in the name of Rabbi Akiva; vows). 46-53: Rav Ashi: a non-Jewish collector; Rabbi Yishmael and Rabbi Akiva; inference, and Rabbi Akiva's teaching that robbing a non-Jew is forbidden, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "even if he has a fixed limit: \"In order to evade",
+   "hebrew": {
+    "src": "r",
+    "lines": 18,
+    "quote": "באתא לדינא כל כמה דלא אתי"
+   },
+   "problem": "The English belongs to Rashi line 61, about the customs collector. This line speaks of coming to court, as long as he does not come.",
+   "fix": "about coming to court, as long as he does not come"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "about coming to court, as long as he does not come",
+   "hebrew": {
+    "src": "r",
+    "lines": 61,
+    "quote": "אפי' יש לו קצבה כדי להבריח"
+   },
+   "problem": "The English belongs to Rashi line 18. This line says: even if he has a fixed limit, and opens the lemma on evading customs.",
+   "fix": "even if he has a fixed limit: \"In order to evade"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P7",
+   "quote": "even though his intention is for the enjoyment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "ואע\"פ שאין כוונתו להנאת לבישה"
+   },
+   "problem": "Rashi says his intention is NOT for the enjoyment of wearing, but to evade customs; the \"not\" is missing.",
+   "fix": "even though his intention is not for the enjoyment"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong gloss, P7",
+   "quote": "Konam [permitted by vow] be all fruits",
+   "hebrew": {
+    "src": "r",
+    "lines": 66,
+    "quote": "קונם כל פירות עלי"
+   },
+   "problem": "Konam is the language of a prohibiting vow: the fruits are forbidden to him by the vow. The gloss says the reverse.",
+   "fix": "Konam [forbidden by vow] be all fruits"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     7
+    ],
+    "quote": "ולא אמרן אלא דלא חליף אבבא"
+   },
+   "problem": "This is the continuation of the limits on Ravina's summons rule from 112b, like the steps before and after it. Rava begins to speak only at line 7.",
+   "fix": "Ravina (continued from 112b)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Ravina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ולא היא כיון דאמר צייתנא"
+   },
+   "problem": "No line on the page states that the halacha follows Ravina.",
+   "fix": "Leave it empty, or state only the Gemara's own ruling on line 11."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that each further date is set only if he did not come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     24
+    ],
+    "quote": "ואם לא יבא מזמנין אותו"
+   },
+   "problem": "The Gemara has only the dates and \"on the next day we write\". That each further date follows a failure to come, and that the court waits all the last day, is Rashi's explanation.",
+   "fix": "Rashi explains that each further date is set only if he did not come"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The Gemara explains these teachings about a customs collector who has no fixed limit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "במוכס שאין לו קצבה"
+   },
+   "problem": "This topic (lines 27-31) is about heirs returning a stolen thing. The customs collector and Shmuel's rule belong to the next topic and do not explain these teachings.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the three sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     41
+    ],
+    "quote": "ולא מתחזי לעלמא כי פרה"
+   },
+   "problem": "Rashi gives two sides: no disgrace since they stand inside the house, or disgrace since people come in and see them.",
+   "fix": "Rashi explains the two sides"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva, in the name of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ר\"ש אומר משום ר\"ע מותר להבריח"
+   },
+   "problem": "The names are reversed. Rabbi Shimon says in the name of Rabbi Akiva that it is permitted, so the permitting view is Rabbi Akiva's, and line 37 says that the Mishnah is not like Rabbi Akiva.",
+   "fix": "Rabbi Shimon, in the name of Rabbi Akiva; and \"Rabbi Akiva\" as the one who permits and whom the Mishnah does not follow, in all these fields"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 598,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": []
+}
