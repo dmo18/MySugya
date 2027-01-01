@@ -240575,13 +240575,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A change of name: the beam and the duct",
-          whats: "The amud opens at the end of an objection: were it not for this, it would be returned as it is. Rav Yosef answers that a beam still carries its name, and a baraita on the words \"the tzela'ot of the house and the ubbim\" shows it, because it explains the ubbim as beams. Rabbi Zeira answers differently: where a change can go back to its original state, a change of name is not a change. The Gemara asks whether a change of name that cannot go back really counts, and brings a baraita about a duct, which was first called a cut piece of wood and is now called a duct. If it was hollowed out and then attached, it invalidates a mikveh; if it was attached and then hollowed out, it does not. If a change of name matters, the Gemara asks, the second duct should invalidate as well. The answer is that the rule about drawn water is rabbinic, and that only the first duct had the status of a vessel while it was detached.",
+          whats: "The amud opens at the end of an objection that the background to this topic tells: were it not for this, it would be returned as it is. Rav Yosef answers that a beam still carries its name, and a baraita on the words \"the tzela'ot of the house and the ubbim\" shows it, because it explains the ubbim as beams. Rabbi Zeira answers differently: where a change can go back to its original state, a change of name is not a change. The Gemara asks whether a change of name that cannot go back really counts, and brings a baraita about a duct, which was first called a cut piece of wood and is now called a duct. If it was hollowed out and then attached, it invalidates a mikveh; if it was attached and then hollowed out, it does not. If a change of name matters, the Gemara asks, the second duct should invalidate as well. The answer is that the rule about drawn water is rabbinic, and that only the first duct had the status of a vessel while it was detached.",
           hint: "When a thing is given a new name, has it really changed?"
         },
         learning: {
           learnerQuestion: "Does a new name count as a change (shinui) in a stolen item?",
           coreTension: "Rashi explains that the discussion is about why a beam is not acquired through a change of name. If a change of name counts, that has to be explained, and so does the duct that got its new name after it was attached and still does not invalidate a mikveh.",
-          coreMove: "The answers sort the cases. Rav Yosef says that the beam still has its name. Rabbi Zeira says that a change of name that can go back is not a change. The duct is set apart because the rule about drawn water is rabbinic.",
+          coreMove: "The answers sort the cases. Rav Yosef says that the beam still has its name. Rabbi Zeira says that a change of name that can go back is not a change. The duct is set apart because the rule about drawn water is rabbinic, and because only the duct that was hollowed out first was a vessel while it was detached.",
           resolution: "Both objections are answered. For the beam there are two answers, Rav Yosef's and Rabbi Zeira's. For the duct, the Gemara answers that drawn water is a rabbinic rule, and that one duct had the status of a vessel while detached and the other did not.",
           takeaway: {
             type: "conceptual",
@@ -240617,7 +240617,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "It would be returned as it is",
             speaker: "Gemara (continued from 66b)",
-            text: "Were it not for this, it would be returned as it is.",
+            text: "The Gemara ends an objection that began on the previous amud: were it not for this, it would be returned as it is. The background to this topic tells what \"this\" and \"it\" are.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240632,7 +240632,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A beam still has its name",
             speaker: "Rav Yosef",
-            text: "A beam's name is still on it.",
+            text: "A beam's name is still on it. So its name has not changed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240674,7 +240674,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "A change that can go back",
             speaker: "Rabbi Zeira",
-            text: "Where a change can go back to its original state, a change of name is not a change. Rashi explains that this is why the beam is not acquired through a change of name: if one takes the building down, it is a beam as it was at first.",
+            text: "Where a change can go back to its original state, a change of name is not a change. Rashi explains that this is why the beam is not acquired through a change of name: if one takes the building down, it is a beam as it was at first. But a hide that was made into a cover is no longer called a hide.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240758,7 +240758,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The second duct should also invalidate",
             speaker: "Gemara",
-            text: "If you say that a change of name matters, then even if he attached it and then hollowed it out, it should invalidate the mikveh.",
+            text: "If you say that a change of name matters, then even if he attached it and then hollowed it out, it should invalidate the mikveh. Yet the baraita says that it does not, and so it seems that a change of name does not matter.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240934,7 +240934,7 @@ const DAF_CONTENT = {
           learnerQuestion: "What does it show that a thief's consecration, terumah and tithes take effect?",
           coreTension: "The baraita says that the thief's act takes effect on a stolen item. Rashi explains the difficulty: it seems that he acquires it through ye'ush, when the owner gives up hope of getting it back.",
           coreMove: "The Gemara points to something else that happened in each case: the item received a new name.",
-          resolution: "The objection is answered: in the cases of the baraita there is a change of name.",
+          resolution: "The objection is answered: in the cases of the baraita there is a change of name. So the baraita is no proof that ye'ush by itself makes the stolen item his.",
           takeaway: {
             type: "conceptual",
             text: "The Gemara explains that when stolen produce becomes terumah, or a stolen item becomes consecrated, there is a change of name."
@@ -240999,7 +240999,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The same with consecration",
             speaker: "Gemara",
-            text: "With consecration, at first the item is not sacred, and now it is consecrated.",
+            text: "With consecration, at first the item is not sacred, and now it is consecrated. So the baraita does not prove that he acquires through ye'ush alone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241129,7 +241129,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "From where do we know that a change acquires?",
             speaker: "Rav Chisda, in the name of Rabbi Yonatan",
-            text: "From where do we know that a change acquires?",
+            text: "From where do we know that a change acquires? That is, from where do we know that a robber acquires the item he robbed once it has changed?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241144,7 +241144,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "As it was when he robbed it",
             speaker: "Rav Chisda, in the name of Rabbi Yonatan",
-            text: "It says, \"and he shall return the robbed item\". What do the words \"that he robbed\" teach? If it is as it was when he robbed it, he returns it, and if not, he only has to pay money.",
+            text: "It says, \"and he shall return the robbed item\". What do the words \"that he robbed\" teach? If it is as it was when he robbed it, the robber returns it, and if not, he only has to pay money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241165,7 +241165,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The words are needed for the fifth",
             speaker: "Gemara",
-            text: "These words, \"that he robbed\", are needed to exclude what his father robbed, for he does not add a fifth for what his father robbed. Rashi explains that this is so even if the father swore falsely, but that the verse does make him liable for the principal.",
+            text: "These words, \"that he robbed\", are needed to exclude what one's father robbed, for a son does not add a fifth when he repays what his father robbed. Rashi explains that this is so even if the father swore falsely, but that the verse does make the son liable for the principal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241186,7 +241186,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The verse teaches two things",
             speaker: "Gemara",
-            text: "If so, the Torah should have written \"and he shall return his robbed item\". Why write \"that he robbed\"? Learn two things from it. Rashi explains that the wording \"his robbed item\" would by itself exclude what his father robbed.",
+            text: "If the verse taught only this, the Torah should have written \"and he shall return his robbed item\". Why write \"that he robbed\"? Learn two things from it. Rashi explains that the wording \"his robbed item\" would by itself exclude what his father robbed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241228,7 +241228,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But it says \"that he robbed\"",
             speaker: "Gemara",
-            text: "But \"that he robbed\" is written.",
+            text: "But \"that he robbed\" is written. This is an objection to the second version. These words seem to say that the robber returns the item only if it is as it was when he robbed it, as the first version reads them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241243,7 +241243,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "For his own robbery he adds a fifth",
             speaker: "Gemara",
-            text: "Those words are needed to teach that he adds a fifth for what he himself robbed, and does not add a fifth for what his father robbed.",
+            text: "Those words are needed to teach that one adds a fifth for what he himself robbed, and does not add a fifth for what his father robbed. So they do not speak about a change in the item.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241361,7 +241361,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The comparison rests on the place of the robbed animal in a list, next to the lame one.",
           learningBlocker: "The verse seems to be only a list. Ulla uses the fact that the robbed and the lame stand together to compare them.",
-          memoryAnchor: "The robbed beside the lame: no remedy at all."
+          memoryAnchor: "The robbed stands beside the lame in the verse, and Ulla compares them."
         },
         lines: [
           { id: "bavakamma-067a-l25", kind: "gemara", he: "אָמַר עוּלָּא: מִנַּיִין לְיֵאוּשׁ שֶׁאֵינוֹ קוֹנֶה? שֶׁנֶּאֱמַר: ״וַהֲבֵאתֶם גָּזוּל אֶת\nהַפִּסֵּחַ וְאֶת הַחוֹלֶה״ – גָּזוּל דּוּמְיָא דְּפִסֵּחַ, מָה פִּסֵּחַ דְּלֵית לֵיהּ תַּקַּנְתָּא כְּלָל,",
@@ -241501,7 +241501,7 @@ const DAF_CONTENT = {
       {
         he: "חומש",
         translit: "chomesh",
-        en: "A fifth, which one adds for what he himself robbed and not for what his father robbed."
+        en: "A fifth, which one adds when he repays what he himself robbed, and not for what his father robbed. It belongs to a case of a false oath: Rashi says that it is not added for a father's robbery even if the father swore falsely."
       },
       {
         he: "יאוש",
