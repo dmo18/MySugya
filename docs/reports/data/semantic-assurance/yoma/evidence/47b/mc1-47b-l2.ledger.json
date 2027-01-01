@@ -1,0 +1,6297 @@
+{
+ "module": "yoma",
+ "daf": "47b",
+ "candidateFingerprint": "42752369912641348a3ff24f241434df7812c58e51469470527b792675cdaa0d",
+ "topics": [
+  {
+   "sugyaId": "yoma-047b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 5
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "47a",
+    "startVilnaLine": 48,
+    "endVilnaLine": 51,
+    "justification": "47a lines 48-51 hold the baraita on 'his full handful' that 47b line 1 continues with the pan offerings."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Baraita line, objection and rewording read against l1-5; no old error seen"
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Speaker is the continued baraita and the anonymous Gemara, fitting 47a end and l3"
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No other field credits a different speaker"
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway and memoryAnchor keep 'one of the difficult services'"
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "resolution matches the rewording at l4-5"
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing from 48a used"
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims traced to l1-5, Rashi 1-10 and 47a for background"
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Two quiz answers match l1-5"
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is the opening teaching's rule, stated on l1-2"
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "dafLevel summary compared with the whole amud"
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "aha, move, tension, blocker checked with Rashi 1-3"
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions checked against l3-5 and Rashi 3"
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-topic descriptions in this topic's entries"
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Action picture matches the wiping on l1-2"
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step ids fall on l1, l3 and l4 as described"
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Topic claims within l1-5; 47a only in background and speaker"
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The handful taken from a meal offering and burned on the altar. Rav Pappa finds it obvious that a full kometz means the way people scoop (Rashi: with the side of the fingers downward).",
+     "claims": [
+      {
+       "claim": "handful of the meal offering burned on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מקטיר קומץ לחודיה"
+       }
+      },
+      {
+       "claim": "Rav Pappa: full kometz is how people scoop",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מלא קומצו כדקמצי אינשי"
+       }
+      },
+      {
+       "claim": "Rashi: side of fingers down",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "צידו של אצבעותיו למטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "קוֹמֶץ",
+     "claims": [
+      {
+       "claim": "headword kometz, burned on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "את הקומץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kometz",
+     "claims": [
+      {
+       "claim": "transliterated word kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מקטיר קומץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The remainder, what is left of the offering outside the kometz. Once the kometz has gone to the fire, the remainder is under 'you shall not burn'.",
+     "claims": [
+      {
+       "claim": "remainder outside the kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דבראי לא תיבעי לך דודאי שירים הוא"
+       }
+      },
+      {
+       "claim": "after the kometz it is under you shall not burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "כל שממנו לאשים הרי הוא בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שִׁירַיִם",
+     "claims": [
+      {
+       "claim": "headword shirayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דילמא שירים נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "shirayim",
+     "claims": [
+      {
+       "claim": "transliterated word shirayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שירים שחסרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The in-between: what enters between the fingers (Rashi). For the kometz it is resolved to be a doubt, kometz or remainder; for the double handful Rav Pappa's question ends in teiku.",
+     "claims": [
+      {
+       "claim": "what enters between the fingers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בין הבינים. הנכנס"
+       }
+      },
+      {
+       "claim": "resolved as a doubt for the kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בין הבינים ספק נינהו"
+       }
+      },
+      {
+       "claim": "double handful question ends in teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "והא ליכא תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "בֵּין הַבֵּינַיִם",
+     "claims": [
+      {
+       "claim": "headword bein habeinayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בין הבינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "bein habeinayim",
+     "claims": [
+      {
+       "claim": "transliterated bein habeinayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "בין הבינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A pan. With an offering made in it he wipes the handful with his thumb above and his little finger below.",
+     "claims": [
+      {
+       "claim": "pan offering wiped above and below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מַחֲבַת",
+     "claims": [
+      {
+       "claim": "headword machavat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "machavat",
+     "claims": [
+      {
+       "claim": "transliterated machavat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A deep pan, named together with the machavat. Rashi: both are kinds of frying, baked first and then crumbled, so it is harder to keep their handful from being overfull.",
+     "claims": [
+      {
+       "claim": "deep pan named with the machavat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת"
+       }
+      },
+      {
+       "claim": "Rashi: fried kinds, baked then crumbled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מיני טיגון שהן אפויות תחילה"
+       }
+      },
+      {
+       "claim": "harder to keep from overfull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ופותתן וקשה קמיצתן מלהיות מבורצת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "מַרְחֶשֶׁת",
+     "claims": [
+      {
+       "claim": "headword marcheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "marcheshet",
+     "claims": [
+      {
+       "claim": "transliterated marcheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמרחשת מוחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Scooping a double handful, with both hands; the Gemara names it as another difficult service. Rav Pappa finds it obvious that 'his hands full' means the way people scoop it (Rashi: with the edge of the palm downward).",
+     "claims": [
+      {
+       "claim": "double handful named as another difficult service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והא איכא חפינה"
+       }
+      },
+      {
+       "claim": "Rav Pappa: hands full as people scoop",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פשיטא לי מלא חפניו כדחפני אינשי"
+       }
+      },
+      {
+       "claim": "Rashi: edge of palm down",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "חודה של פס היד למטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "חֲפִינָה",
+     "claims": [
+      {
+       "claim": "headword chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא חפינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "chafinah",
+     "claims": [
+      {
+       "claim": "transliterated chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא חפינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "'Let it stand': the closing word that leaves a question unresolved. It closes three groups of Rav Pappa's questions on this amud.",
+     "claims": [
+      {
+       "claim": "teiku leaves a question open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "והא ליכא תיקו"
+       }
+      },
+      {
+       "claim": "second teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מן הצדדין מהו תיקו"
+       }
+      },
+      {
+       "claim": "third teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "זו אצל זו מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "תֵּיקוּ",
+     "claims": [
+      {
+       "claim": "headword teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "teiku",
+     "claims": [
+      {
+       "claim": "transliterated teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the handful (kometz) of a pan or deep-pan offering: he wipes with his thumb above and with his little finger below, 'and this is a difficult service in the Temple'. The Gemara objects that pinching (melikah) and the double handful (chafinah) are difficult too, and settles on 'this is one of the difficult services'. R. Yochanan reports that R. Yehoshua ben Uza'a asked about what lies between the fingers of a kometz, which Rav Pappa pins to the part between the certain kometz inside and the certain remainder outside, and that he then resolved that it is a doubt. R. Chanina has the kometz burned by itself first and the in-between after it. The Gemara objects that remainder may not be burned after the kometz; R. Yehuda son of R. Shimon ben Pazi answers that it is burned as wood, following R. Eliezer; for the Rabbis, Rav Mari answers that the fat ones scoop, and the Gemara applies this at the outset to R. Eliezer too. Rav Pappa then asks about what lies between the fingers of the double handful, and about unusual ways of scooping the kometz and the double handful; each group of questions ends in teiku. The amud ends as a new question opens.",
+     "claims": [
+      {
+       "claim": "pan handful wiped above and below, a difficult service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה וזו היא עבודה קשה שבמקדש"
+       }
+      },
+      {
+       "claim": "melikah and chafinah objected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "והא איכא מליקה והא איכא חפינה"
+       }
+      },
+      {
+       "claim": "settled: one of the difficult services",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אלא זו היא מעבודות קשות שבמקדש"
+       }
+      },
+      {
+       "claim": "R. Yehoshua ben Uza'a's question via R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "א\"ר יוחנן בעי רבי יהושע בן עוזאה בין הבינים של מלא קומצו מהו"
+       }
+      },
+      {
+       "claim": "Rav Pappa pins it between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כי תיבעי לך דביני ביני"
+       }
+      },
+      {
+       "claim": "resolved as doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הדר פשטה יהושע [בן] עוזאה בין הבינים ספק נינהו"
+       }
+      },
+      {
+       "claim": "R. Chanina: kometz first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אמר רבי חנינא מקטיר קומץ לחודיה תחלה"
+       }
+      },
+      {
+       "claim": "remainder objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "איקרי כאן כל שממנו לאשים הרי הוא בבל תקטירו"
+       }
+      },
+      {
+       "claim": "burned as wood after R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "א\"ר יהודה בריה דר\"ש בן פזי דמקטיר ליה לשום עצים כרבי אליעזר"
+       }
+      },
+      {
+       "claim": "Rav Mari: fat ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב מרי דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "also for R. Eliezer at outset",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "רבי אליעזר נמי לכתחילה"
+       }
+      },
+      {
+       "claim": "Rav Pappa's double handful question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "בעי רב פפא בין הבינים של מלא חפניו מהו"
+       }
+      },
+      {
+       "claim": "other ways, teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "חפן בזו ובזו וקרבן זו אצל זו מהו תיקו"
+       }
+      },
+      {
+       "claim": "new question opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Thumb above, little finger below",
+     "claims": [
+      {
+       "claim": "wiping with thumb and little finger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l01].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita (continued from 47a)",
+     "claims": [
+      {
+       "claim": "speaker is the baraita begun on 47a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ת\"ר מלא קומצו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the opening words are on 47a's last line",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "ובמחבת"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l01].text",
+     "class": "SEMANTIC",
+     "value": "With a meal offering made in a pan or a deep pan, the one scooping the handful wipes with his thumb above and with his little finger below, 'and this is a difficult service in the Temple'. Rashi: these are baked first and then crumbled, and their handful is harder to keep from being overfull, so he wipes off the overflow above and below.",
+     "claims": [
+      {
+       "claim": "pan and deep pan handful wiped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      },
+      {
+       "claim": "called difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וזו היא עבודה קשה שבמקדש"
+       }
+      },
+      {
+       "claim": "Rashi: baked then crumbled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שהן אפויות תחילה"
+       }
+      },
+      {
+       "claim": "harder to keep from overfull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשה קמיצתן מלהיות מבורצת"
+       }
+      },
+      {
+       "claim": "wipes overflow above and below",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "צריך להיות מוחק בגודלו בירוצין של מעלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l01].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "This opening line is taught as a description of how the service is done, a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l03].label",
+     "class": "SEMANTIC",
+     "value": "This one and no other?",
+     "claims": [
+      {
+       "claim": "asks whether this is the only one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "זו היא ותו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ותו לא והא איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l03].text",
+     "class": "SEMANTIC",
+     "value": "Is this the difficult service and no other? But there is pinching (melikah), and there is the double handful (chafinah). Rashi: of each of these, too, it was taught 'and this is a difficult service'.",
+     "claims": [
+      {
+       "claim": "only this one? melikah and chafinah too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "זו היא ותו לא והא איכא מליקה והא איכא חפינה"
+       }
+      },
+      {
+       "claim": "Rashi on melikah also called difficult",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דתניא בה נמי"
+       }
+      },
+      {
+       "claim": "Rashi on chafinah too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בה נמי לקמן בפירקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It raises other services against the claim, which is an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l04].label",
+     "class": "SEMANTIC",
+     "value": "One of the difficult services",
+     "claims": [
+      {
+       "claim": "reworded to one of them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "זו היא מעבודות קשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous rewording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא זו היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l04].text",
+     "class": "SEMANTIC",
+     "value": "Rather, say: this is one of the difficult services in the Temple.",
+     "claims": [
+      {
+       "claim": "rather this is one of the difficult services",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אלא זו היא מעבודות קשות שבמקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The rewording meets the objection, so it answers."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A single line, an objection and a rewording make this an introductory passage."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the teaching calls this handful 'a difficult service in the Temple', what about pinching and the double handful?",
+     "claims": [
+      {
+       "claim": "difficult service against melikah and chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "וזו היא עבודה קשה שבמקדש זו היא ותו לא והא איכא מליקה והא איכא חפינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The pan offering's handful: one of the difficult services",
+     "claims": [
+      {
+       "claim": "title: one of the difficult services",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "זו היא מעבודות קשות שבמקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the handful of a pan or deep-pan offering: he wipes with his thumb above and with his little finger below. Rashi: these offerings are baked first and then crumbled, so it is harder to keep their handful from being overfull than that of a fine-flour offering, and he must wipe off the overflow above and below. The teaching adds, 'and this is a difficult service in the Temple'. The Gemara objects: this one and no other? There is pinching (melikah), and there is the double handful (chafinah). Rather, 'this is one of the difficult services in the Temple'.",
+     "claims": [
+      {
+       "claim": "pan handful wiped above and below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      },
+      {
+       "claim": "Rashi: baked and crumbled, harder",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יותר מקמיצת מנחת סולת"
+       }
+      },
+      {
+       "claim": "difficult service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וזו היא עבודה קשה שבמקדש"
+       }
+      },
+      {
+       "claim": "no other?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "זו היא ותו לא"
+       }
+      },
+      {
+       "claim": "melikah and chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מליקה והא איכא חפינה"
+       }
+      },
+      {
+       "claim": "one of the difficult services",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אלא זו היא מעבודות קשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The teaching that opens the amud: with a pan or deep-pan offering, he wipes with his thumb above and with his little finger below.",
+     "claims": [
+      {
+       "claim": "the opening teaching's rule as stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A pan; with an offering made in it he wipes the handful above and below. Rashi: a kind of frying, baked first and then crumbled.",
+     "claims": [
+      {
+       "claim": "offering in a pan wiped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק בגודלו"
+       }
+      },
+      {
+       "claim": "Rashi: fried kind baked then crumbled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מיני טיגון שהן אפויות תחילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מַחֲבַת",
+     "claims": [
+      {
+       "claim": "headword machavat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "machavat",
+     "claims": [
+      {
+       "claim": "transliterated machavat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A deep pan, named here together with the machavat; the same wiping is taught for both.",
+     "claims": [
+      {
+       "claim": "deep pan with same wiping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "מַרְחֶשֶׁת",
+     "claims": [
+      {
+       "claim": "headword marcheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמרחשת מוחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "marcheshet",
+     "claims": [
+      {
+       "claim": "transliterated marcheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמרחשת מוחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Pinching, a service the Gemara names as another difficult one.",
+     "claims": [
+      {
+       "claim": "pinching named as another difficult service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "והא איכא מליקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מְלִיקָה",
+     "claims": [
+      {
+       "claim": "headword melikah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "איכא מליקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "melikah",
+     "claims": [
+      {
+       "claim": "transliterated melikah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מליקה והא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Scooping a double handful, another difficult service. Rashi: the one done within the sanctuary.",
+     "claims": [
+      {
+       "claim": "double handful another difficult service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והא איכא חפינה"
+       }
+      },
+      {
+       "claim": "Rashi: the inner one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שבפנים דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "חֲפִינָה",
+     "claims": [
+      {
+       "claim": "headword chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא חפינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "chafinah",
+     "claims": [
+      {
+       "claim": "transliterated chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא חפינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rashi says what makes the pan offerings harder: they are baked and then crumbled, while the overflow of a fine-flour handful falls off by itself. Here he has to wipe it off.",
+     "claims": [
+      {
+       "claim": "pan offerings baked then crumbled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שהן אפויות תחילה"
+       }
+      },
+      {
+       "claim": "fine flour overflow falls by itself",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שבירוציה נופלין מאליהן"
+       }
+      },
+      {
+       "claim": "here he wipes it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "צריך להיות מוחק בגודלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The teaching describes the wiping, thumb above and little finger below, and calls it a difficult service. The Gemara objects from pinching and the double handful; Rashi notes that of each of them, too, it was taught 'and this is a difficult service'. The Gemara therefore rewords the line: this is one of the difficult services.",
+     "claims": [
+      {
+       "claim": "wiping and called difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה וזו היא עבודה קשה"
+       }
+      },
+      {
+       "claim": "objection from melikah and chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "והא איכא מליקה והא איכא חפינה"
+       }
+      },
+      {
+       "claim": "Rashi: each called difficult",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דתניא בה נמי"
+       }
+      },
+      {
+       "claim": "reworded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "זו היא מעבודות קשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The words 'this is a difficult service in the Temple' sound as if this were the only one, yet pinching and the double handful are difficult too.",
+     "claims": [
+      {
+       "claim": "sounds like the only one yet others exist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "זו היא ותו לא והא איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How is the handful of a pan or deep-pan offering evened off, and is it the only difficult service in the Temple?",
+     "claims": [
+      {
+       "claim": "how it is evened off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה"
+       }
+      },
+      {
+       "claim": "whether only difficult service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שבמקדש זו היא ותו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take 'this is a difficult service' to rank this handful above every other service. The Gemara drops that reading: it is one of the difficult services.",
+     "claims": [
+      {
+       "claim": "reading of sole difficulty dropped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אלא זו היא מעבודות קשות שבמקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Thumb above, little finger below: one of the difficult services, along with pinching and the double handful.",
+     "claims": [
+      {
+       "claim": "thumb above little finger below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      },
+      {
+       "claim": "with melikah and chafinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מליקה והא איכא חפינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The line is reworded: 'this is one of the difficult services in the Temple', so pinching and the double handful are no longer an objection.",
+     "claims": [
+      {
+       "claim": "line reworded to one of them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אלא זו היא מעבודות קשות שבמקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "With a pan or deep-pan offering he wipes the handful with his thumb above and his little finger below, and the Gemara reads the teaching as calling this one of the difficult services in the Temple, not the only one.",
+     "claims": [
+      {
+       "claim": "wipes above and below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      },
+      {
+       "claim": "read as one of several",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "זו היא מעבודות קשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway shows how a sweeping description is narrowed, a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects from pinching and the double handful and concludes 'this is one of the difficult services in the Temple' (מעבודות קשות שבמקדש).",
+     "claims": [
+      {
+       "claim": "objection and conclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "והא איכא מליקה והא איכא חפינה אלא זו היא מעבודות קשות שבמקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Taking the handful of a pan offering is the only difficult service in the Temple.",
+     "claims": [
+      {
+       "claim": "others exist, so not the only one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא זו היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi says that of a fine-flour offering. With the pan offerings he must wipe the overflow off, with the thumb above and the little finger below.",
+     "claims": [
+      {
+       "claim": "Rashi says falling by itself of fine flour",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מקמיצת מנחת סולת שבירוציה נופלין מאליהן"
+       }
+      },
+      {
+       "claim": "pan ones must be wiped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rashi says the overflow of a pan offering's handful falls off by itself.",
+     "claims": [
+      {
+       "claim": "fine flour, not pan, overflow falls",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שבירוציה נופלין מאליהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 47a: a baraita on the words 'his full handful' explains how the handful is taken, by covering the palm with three fingers and scooping. 47b opens in the middle of that baraita.",
+     "claims": [
+      {
+       "claim": "47a baraita on full handful",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "ת\"ר מלא קומצו יכול מבורץ ת\"ל בקומצו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "three fingers over the palm",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "חופה שלש אצבעותיו על פיסת ידו וקומץ"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "amud opens mid baraita",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "ובמחבת"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He wipes with his thumb above and with his little finger below. Rashi: he is wiping off the overflow on each side.",
+     "claims": [
+      {
+       "claim": "wipes with thumb and little finger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      },
+      {
+       "claim": "Rashi: wiping overflow",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ובאצבעו קטנה בירוצין של מטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does he do with his thumb and little finger when scooping a pan or deep-pan offering?",
+     "claims": [
+      {
+       "claim": "question about the pan handful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובמחבת ובמרחשת מוחק בגודלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Pinching (melikah) and the double handful (chafinah). The new wording is 'this is one of the difficult services in the Temple'.",
+     "claims": [
+      {
+       "claim": "the two services and the rewording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "והא איכא מליקה והא איכא חפינה אלא זו היא מעבודות קשות שבמקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which two services lead the Gemara to reword 'this is a difficult service', and what is the new wording?",
+     "claims": [
+      {
+       "claim": "question on the rewording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "וזו היא עבודה קשה שבמקדש זו היא ותו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A hand closed on the crumbled pieces of a pan offering, the thumb wiping off the overflow above and the little finger wiping off the overflow below",
+     "claims": [
+      {
+       "claim": "picture of wiping above and below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מוחק בגודלו מלמעלה ובאצבעו קטנה מלמטה"
+       }
+      },
+      {
+       "claim": "crumbled pieces",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ופותתן וקשה קמיצתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It shows a physical movement of the fingers, an action."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-047b-s02",
+   "lineRange": {
+    "startVilnaLine": 5,
+    "endVilnaLine": 26
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Question, resolution, procedure and objection read against l5-26; no old error seen"
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "R. Yochanan, Rav Pappa, R. Chanina, R. Yehuda b. R. Shimon ben Pazi and Rav Mari as on l5-24"
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Each saying kept to one speaker across steps and whats"
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway and anchor agree with the doubt and the handling"
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "resolution matches the doubt and the two handlings"
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing from 48a used"
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims traced to l5-26 and Rashi 10-40; Rashi views labelled"
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Three quiz answers match l7-9, l13-17 and l20-24"
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling field among entries"
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "dafLevel summary's account matches l5-26"
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "aha, move, tension, blocker checked with Rashi 34-35"
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Misconceptions checked against l10 and l17-24"
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-topic descriptions in this topic's entries"
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Three-zone and order items match l7-13"
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step ids fall on the lines described"
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All quotes within l5-26"
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-047b-l05].label",
+     "class": "SEMANTIC",
+     "value": "What lies between the fingers of a kometz?",
+     "claims": [
+      {
+       "claim": "question on between the fingers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בין הבינים של מלא קומצו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l05].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan, citing R. Yehoshua ben Uza'a",
+     "claims": [
+      {
+       "claim": "R. Yochanan cites R. Yehoshua ben Uza'a",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "א\"ר יוחנן בעי רבי יהושע בן עוזאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l05].text",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan said that R. Yehoshua ben Uza'a asked: the in-between of his full kometz, what is it? Rashi: what enters between the fingers, is it kometz or remainder?",
+     "claims": [
+      {
+       "claim": "he asked about the in-between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בעי רבי יהושע בן עוזאה בין הבינים של מלא קומצו מהו"
+       }
+      },
+      {
+       "claim": "Rashi: kometz or remainder",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "קומץ הן או"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l05].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It poses a question of status."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l07].label",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: only the in-between is in question",
+     "claims": [
+      {
+       "claim": "only the in-between is asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כי תיבעי לך דביני ביני מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l07].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "א\"ר פפא דגואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l07].text",
+     "class": "SEMANTIC",
+     "value": "The inside you need not ask about, for it is certainly kometz. The outside you need not ask about, for it is certainly remainder. What you should ask about is what is in between.",
+     "claims": [
+      {
+       "claim": "inside certainly kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דגואי לא תיבעי לך דודאי קומץ הוא"
+       }
+      },
+      {
+       "claim": "outside certainly remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דבראי לא תיבעי לך דודאי שירים הוא"
+       }
+      },
+      {
+       "claim": "ask about between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "תיבעי לך דביני ביני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l07].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "He narrows what the question covers, a clarification."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l10].label",
+     "class": "SEMANTIC",
+     "value": "He then resolved it: a doubt",
+     "claims": [
+      {
+       "claim": "he resolved it as a doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הדר פשטה יהושע [בן] עוזאה בין הבינים ספק נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l10].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan",
+     "claims": [
+      {
+       "claim": "R. Yochanan reports",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "א\"ר יוחנן הדר פשטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l10].text",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan: Yehoshua ben Uza'a then resolved it: the in-between is a doubt.",
+     "claims": [
+      {
+       "claim": "Yehoshua ben Uza'a resolved: a doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הדר פשטה יהושע [בן] עוזאה בין הבינים ספק נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l10].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The earlier question receives its answer."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l11].label",
+     "class": "SEMANTIC",
+     "value": "Kometz first, then the in-between",
+     "claims": [
+      {
+       "claim": "kometz first then the in-between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "מקטיר קומץ לחודיה תחלה והדר בין הבינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l11].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Chanina",
+     "claims": [
+      {
+       "claim": "R. Chanina answers what one does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "היכי עביד אמר רבי חנינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l11].text",
+     "class": "SEMANTIC",
+     "value": "What does one do? R. Chanina: he burns the kometz by itself first and then the in-between. If you said the in-between first, perhaps it is remainder, and it would be remainder that was lacking between the scooping and the burning; and the Master said that when the remainder is lacking between the scooping and the burning, one does not burn the kometz on its account.",
+     "claims": [
+      {
+       "claim": "kometz alone first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "היכי עביד אמר רבי חנינא מקטיר קומץ לחודיה תחלה והדר בין הבינים"
+       }
+      },
+      {
+       "claim": "else maybe remainder lacking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ברישא דילמא שירים נינהו והוו להו שירים שחסרו בין קמיצה"
+       }
+      },
+      {
+       "claim": "Master: no burning of kometz then",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "שירים שחסרו בין קמיצה להקטרה אין מקטירין עליהן את הקומץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l11].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets down the procedure to follow, a ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l17].label",
+     "class": "SEMANTIC",
+     "value": "Is this not under 'you shall not burn'?",
+     "claims": [
+      {
+       "claim": "objection from you shall not burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "הרי הוא בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l17].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אי הכי השתא נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l17].text",
+     "class": "SEMANTIC",
+     "value": "If so, now too apply here: whatever has had part of it given to the fires is under 'you shall not burn'. Rashi: once the fire has been given its due, the remainder is under 'you shall not burn'. The in-between may be remainder, so burning it after the kometz may break this.",
+     "claims": [
+      {
+       "claim": "what had part given to fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "איקרי כאן כל שממנו לאשים הרי הוא בבל תקטירו"
+       }
+      },
+      {
+       "claim": "Rashi: after fire got its portion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מאחר שנתת לאש כל"
+       }
+      },
+      {
+       "claim": "the in-between may be remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דילמא שירים נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l17].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It challenges R. Chanina's order."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l19].label",
+     "class": "SEMANTIC",
+     "value": "He burns it as wood, following R. Eliezer",
+     "claims": [
+      {
+       "claim": "burned as wood, R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמקטיר ליה לשום עצים כרבי אליעזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l19].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda son of R. Shimon ben Pazi",
+     "claims": [
+      {
+       "claim": "R. Yehuda son of R. Shimon ben Pazi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "א\"ר יהודה בריה דר\"ש בן פזי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l19].text",
+     "class": "SEMANTIC",
+     "value": "He burns it as wood, following R. Eliezer, as was taught in a baraita: R. Eliezer says, 'for a sweet savor' you may not bring it up, but you may bring it up as wood. Rashi: he makes a condition, saying that if it is remainder it is like any other wood. Rashi gives R. Eliezer's case: limbs of a sin offering, which are remainder once its portions for the altar have been burned, were mixed with limbs of a burnt offering, which is wholly burned. R. Eliezer says to put them all on the altar and regard the flesh of the sin offering as wood.",
+     "claims": [
+      {
+       "claim": "burns it as wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמקטיר ליה לשום עצים כרבי אליעזר"
+       }
+      },
+      {
+       "claim": "baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "דתניא רבי אליעזר אומר לריח ניחוח אי אתה מעלה אבל אתה מעלה לשום עצים"
+       }
+      },
+      {
+       "claim": "Rashi: condition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דמתנה ואומר אי שיריים נינהו"
+       }
+      },
+      {
+       "claim": "sin offering limbs as remainder",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חטאת שהן שיריים מאחר שהוקטרו"
+       }
+      },
+      {
+       "claim": "mixed with burnt offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "באיברי עולה שהן כליל"
+       }
+      },
+      {
+       "claim": "put all on altar as wood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "יתן הכל למעלה ורואה אני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l19].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It answers the objection."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l23].label",
+     "class": "SEMANTIC",
+     "value": "For the Rabbis: the fat ones scoop",
+     "claims": [
+      {
+       "claim": "for the Rabbis the fat ones scoop",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלא לרבנן מאי איכא למימר אמר רב מרי דקמצי שמיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l23].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara; Rav Mari",
+     "claims": [
+      {
+       "claim": "anonymous question then Rav Mari",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הניחא לרבי אליעזר"
+       }
+      },
+      {
+       "claim": "Rav Mari named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב מרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l23].text",
+     "class": "SEMANTIC",
+     "value": "This is fine for R. Eliezer, but what can be said for the Rabbis, who do not allow bringing up remainder as wood? Rav Mari: the fat ones scoop. Rashi: fat priests, the flesh of whose fingers bulges and presses together, so there is no in-between.",
+     "claims": [
+      {
+       "claim": "fine for R. Eliezer, what for the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "הניחא לרבי אליעזר אלא לרבנן מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Rav Mari: fat ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב מרי דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "Rashi: flesh presses together",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אצבעותיהן בולט ודוחק זה"
+       }
+      },
+      {
+       "claim": "no in-between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לתוך זה ואין שם בין הביניים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l23].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It answers the difficulty for the Rabbis."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l25].label",
+     "class": "SEMANTIC",
+     "value": "At the outset, for R. Eliezer too",
+     "claims": [
+      {
+       "claim": "for R. Eliezer too at the outset",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         26
+        ],
+        "quote": "השתא דאתית להכי רבי אליעזר נמי לכתחילה דקמצי שמיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l25].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous extension",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "השתא דאתית להכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l25].text",
+     "class": "SEMANTIC",
+     "value": "Now that you have come to this, for R. Eliezer too, at the outset, the fat ones scoop. Rashi: R. Eliezer permitted bringing up remainder as wood only because the limbs of a sin offering were mixed with the limbs of a burnt offering, so that the burnt offering's limbs would not have to go out to the place of burning, as the Rabbis say they do. Where fat priests can scoop, there is no such need.",
+     "claims": [
+      {
+       "claim": "now for R. Eliezer too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "רבי אליעזר נמי לכתחילה דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "Rashi: permitted wood only for the mixed limbs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "התיר רבי אליעזר להעלות שיריים"
+       }
+      },
+      {
+       "claim": "so burnt limbs not sent to burning place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "עולה שלא יצאו לבית השריפה"
+       }
+      },
+      {
+       "claim": "as Rabbis say",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כדקאמרי רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l25].type",
+     "class": "METADATA",
+     "value": "conclusion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It draws the outcome of the exchange, a conclusion."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A doubt, a procedure, an objection and a split by tannaim make this advanced."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If what lies between the fingers may be kometz and may be remainder, how can it be handled without burning remainder?",
+     "claims": [
+      {
+       "claim": "may be kometz or remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בין הבינים ספק נינהו"
+       }
+      },
+      {
+       "claim": "avoid burning remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Between the fingers of the kometz: a doubt, and how to handle it",
+     "claims": [
+      {
+       "claim": "title: in-between doubt and handling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ספק נינהו היכי עביד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan reports a question of R. Yehoshua ben Uza'a: what is the status of what lies between the fingers of a full kometz? Rav Pappa pins it down: the inside is certainly kometz, the outside is certainly remainder, and the question is about what is in between. R. Yochanan adds that he then resolved it: it is a doubt. What does one do? R. Chanina: burn the kometz by itself first, then the in-between, for if the in-between went first it might be remainder, and the remainder would be lacking before the kometz is burned. The Gemara objects: now too, whatever has had part of it given to the fire is under 'you shall not burn'. R. Yehuda son of R. Shimon ben Pazi: he burns it as wood, following R. Eliezer. And for the Rabbis? Rav Mari: the fat ones scoop. Rashi: the flesh of their fingers presses together, so there is no in-between. The Gemara then says that for R. Eliezer too, at the outset, the fat ones scoop.",
+     "claims": [
+      {
+       "claim": "R. Yehoshua ben Uza'a's question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בעי רבי יהושע בן עוזאה בין הבינים של מלא קומצו מהו"
+       }
+      },
+      {
+       "claim": "Rav Pappa pins it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "דגואי לא תיבעי לך"
+       }
+      },
+      {
+       "claim": "resolved as doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בין הבינים ספק נינהו"
+       }
+      },
+      {
+       "claim": "R. Chanina's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "מקטיר קומץ לחודיה תחלה והדר בין הבינים"
+       }
+      },
+      {
+       "claim": "lacking remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שירים שחסרו"
+       }
+      },
+      {
+       "claim": "objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "הרי הוא בבל תקטירו"
+       }
+      },
+      {
+       "claim": "as wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דמקטיר ליה לשום עצים"
+       }
+      },
+      {
+       "claim": "Rav Mari",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב מרי דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "Rashi: no in-between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואין שם בין הביניים"
+       }
+      },
+      {
+       "claim": "R. Eliezer too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "רבי אליעזר נמי לכתחילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Remainder that is lacking between the scooping and the burning; Rashi: some of it was scattered. The Master said that the kometz is not burned on its account.",
+     "claims": [
+      {
+       "claim": "lacking remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "שחסרו בין קמיצה להקטרה אין מקטירין עליהן את הקומץ"
+       }
+      },
+      {
+       "claim": "Rashi: scattered",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שחסרו. שנתפזרו מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שִׁירַיִם שֶׁחָסְרוּ",
+     "claims": [
+      {
+       "claim": "headword shirayim shechaseru",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שירים שחסרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "shirayim shechaseru",
+     "claims": [
+      {
+       "claim": "transliterated shirayim shechaseru",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "שירים שחסרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The prohibition 'you shall not burn'; it applies to whatever has had part of it given to the fires.",
+     "claims": [
+      {
+       "claim": "you shall not burn, whatever partly given to fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "כל שממנו לאשים הרי הוא בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "בַּל תַּקְטִירוּ",
+     "claims": [
+      {
+       "claim": "headword bal taktiru",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "bal taktiru",
+     "claims": [
+      {
+       "claim": "transliterated bal taktiru",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "As wood, not as 'a sweet savor'; R. Eliezer allows bringing it up on the altar this way.",
+     "claims": [
+      {
+       "claim": "as wood not sweet savor, R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "לריח ניחוח אי אתה מעלה אבל אתה מעלה לשום עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "לְשׁוּם עֵצִים",
+     "claims": [
+      {
+       "claim": "headword leshum etzim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לשום עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "leshum etzim",
+     "claims": [
+      {
+       "claim": "transliterated leshum etzim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשום עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Mari does not decide what the in-between is. On Rashi's explanation, when fat priests scoop, the flesh of their fingers presses together and nothing is in between, so the doubt does not come up.",
+     "claims": [
+      {
+       "claim": "Rav Mari does not settle the status",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב מרי דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "Rashi: nothing in between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואין שם בין הביניים"
+       }
+      },
+      {
+       "claim": "fingers press",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אצבעותיהן בולט ודוחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa limits the question to what is neither clearly inside nor clearly outside, and R. Yochanan reports the resolution: a doubt. R. Chanina sets an order, kometz first and the in-between after it. The objection from 'you shall not burn' is met by R. Yehuda son of R. Shimon ben Pazi: burn it as wood, as R. Eliezer allows. Since that does not help according to the Rabbis, Rav Mari answers that the fat ones scoop, and Rashi explains that then there is no in-between at all.",
+     "claims": [
+      {
+       "claim": "question limited to the middle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דביני ביני מאי"
+       }
+      },
+      {
+       "claim": "resolved doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ספק נינהו"
+       }
+      },
+      {
+       "claim": "order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מקטיר קומץ לחודיה תחלה"
+       }
+      },
+      {
+       "claim": "wood as R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשום עצים כרבי אליעזר"
+       }
+      },
+      {
+       "claim": "fails for Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אלא לרבנן מאי איכא"
+       }
+      },
+      {
+       "claim": "fat ones, no in-between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואין שם בין הביניים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The in-between may be kometz or may be remainder. If it is burned before the kometz, the remainder may be lacking and the kometz may not be burned on its account; if it is burned after the kometz, it may be remainder that is under 'you shall not burn'.",
+     "claims": [
+      {
+       "claim": "before: remainder lacking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "דאי אמרת בין הבינים ברישא דילמא שירים נינהו והוו להו שירים שחסרו"
+       }
+      },
+      {
+       "claim": "no burning then",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אין מקטירין עליהן את הקומץ"
+       }
+      },
+      {
+       "claim": "after: under you shall not burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "הרי הוא בבל תקטירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What is the status of what lies between the fingers of a kometz, and what does one do with it?",
+     "claims": [
+      {
+       "claim": "status and what to do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ספק נינהו היכי עביד"
+       }
+      },
+      {
+       "claim": "the question itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בין הבינים של מלא קומצו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think R. Yehoshua ben Uza'a's question was left open. The page says he resolved it: the in-between is a doubt, and the Gemara goes on to ask what one does.",
+     "claims": [
+      {
+       "claim": "it was resolved as a doubt and then procedure asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הדר פשטה יהושע [בן] עוזאה בין הבינים ספק נינהו היכי עביד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Inside: kometz. Outside: remainder. In between: a doubt. Kometz first, the in-between as wood, or let the fat ones scoop.",
+     "claims": [
+      {
+       "claim": "inside kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דודאי קומץ הוא"
+       }
+      },
+      {
+       "claim": "outside remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שירים הוא"
+       }
+      },
+      {
+       "claim": "doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ספק נינהו"
+       }
+      },
+      {
+       "claim": "order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "קומץ לחודיה תחלה"
+       }
+      },
+      {
+       "claim": "wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשום עצים"
+       }
+      },
+      {
+       "claim": "fat ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דקמצי שמיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The status is resolved as a doubt. According to R. Eliezer the in-between can be burned as wood after the kometz; according to the Rabbis, Rav Mari's answer is that the fat ones scoop. The Gemara ends by saying that at the outset this holds for R. Eliezer too.",
+     "claims": [
+      {
+       "claim": "doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בין הבינים ספק נינהו"
+       }
+      },
+      {
+       "claim": "wood for R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשום עצים כרבי אליעזר"
+       }
+      },
+      {
+       "claim": "Rabbis: fat ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "לרבנן מאי איכא למימר אמר רב מרי דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "R. Eliezer too at outset",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "רבי אליעזר נמי לכתחילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "What lies between the fingers of a kometz is a doubt, kometz or remainder. R. Chanina burns the kometz first and the in-between after it; burning it as wood answers for R. Eliezer, and having the fat ones scoop answers for the Rabbis and, at the outset, for R. Eliezer too.",
+     "claims": [
+      {
+       "claim": "doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בין הבינים ספק נינהו"
+       }
+      },
+      {
+       "claim": "R. Chanina's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אמר רבי חנינא מקטיר קומץ לחודיה"
+       }
+      },
+      {
+       "claim": "wood answers for R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הניחא לרבי אליעזר"
+       }
+      },
+      {
+       "claim": "fat ones for Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "and for R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "רבי אליעזר נמי לכתחילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway gives how a doubtful portion is handled in law, a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan says he then resolved it (הדר פשטה): the in-between is a doubt. The Gemara goes on to ask what one does.",
+     "claims": [
+      {
+       "claim": "he then resolved it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "הדר פשטה"
+       }
+      },
+      {
+       "claim": "doubt then what to do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ספק נינהו היכי עביד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yehoshua ben Uza'a's question about the in-between of the kometz was never resolved.",
+     "claims": [
+      {
+       "claim": "question was resolved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הדר פשטה יהושע [בן] עוזאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "It avoids remainder being lacking before the kometz is burned, but the Gemara objects that the in-between may then be remainder under 'you shall not burn'. That is answered only by burning it as wood (for R. Eliezer) or by having the fat ones scoop.",
+     "claims": [
+      {
+       "claim": "order avoids lacking remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ברישא דילמא שירים נינהו והוו להו שירים שחסרו"
+       }
+      },
+      {
+       "claim": "then the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "הרי הוא בבל תקטירו"
+       }
+      },
+      {
+       "claim": "wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשום עצים כרבי אליעזר"
+       }
+      },
+      {
+       "claim": "fat ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דקמצי שמיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Burning the kometz first removes every problem with burning the in-between.",
+     "claims": [
+      {
+       "claim": "problem remains after kometz first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אי הכי השתא נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The kometz is the handful taken from a meal offering and burned on the altar; what is left of the offering is the remainder (shirayim).",
+     "claims": [
+      {
+       "claim": "kometz burned on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מקטיר קומץ לחודיה"
+       }
+      },
+      {
+       "claim": "the rest is remainder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דבראי לא תיבעי לך דודאי שירים הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The inside is certainly kometz and the outside is certainly remainder. Only what is in between is in question.",
+     "claims": [
+      {
+       "claim": "parts not in question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "דגואי לא תיבעי לך דודאי קומץ הוא דבראי לא תיבעי לך דודאי שירים הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav Pappa, which parts are not in question, and what is each one?",
+     "claims": [
+      {
+       "claim": "question on Rav Pappa's parts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "א\"ר פפא דגואי לא תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Perhaps it is remainder. The remainder would then be lacking between the scooping and the burning, and in that case one does not burn the kometz on its account.",
+     "claims": [
+      {
+       "claim": "maybe remainder, lacking before burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         17
+        ],
+        "quote": "דילמא שירים נינהו והוו להו שירים שחסרו בין קמיצה [להקטרה] ואמר מר שירים שחסרו בין קמיצה להקטרה אין מקטירין עליהן את הקומץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does R. Chanina not burn the in-between before the kometz?",
+     "claims": [
+      {
+       "claim": "question on R. Chanina's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דאי אמרת בין הבינים ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "According to R. Eliezer it is burned as wood. For the Rabbis, Rav Mari answers that the fat ones scoop; Rashi explains that their fingers press together and there is no in-between.",
+     "claims": [
+      {
+       "claim": "wood for R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשום עצים כרבי אליעזר"
+       }
+      },
+      {
+       "claim": "Rav Mari for Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב מרי דקמצי שמיני"
+       }
+      },
+      {
+       "claim": "Rashi: fingers press, no in-between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "בולט ודוחק זה לתוך זה ואין שם בין הביניים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How can the in-between be burned according to R. Eliezer, and what is Rav Mari's answer for the Rabbis?",
+     "claims": [
+      {
+       "claim": "question on both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הניחא לרבי אליעזר אלא לרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A closed hand in three zones: the inside, certainly kometz; the outside, certainly remainder; and between the fingers, a doubt",
+     "claims": [
+      {
+       "claim": "inside, outside, between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "דגואי לא תיבעי לך דודאי קומץ הוא דבראי"
+       }
+      },
+      {
+       "claim": "middle is doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בין הבינים ספק נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three zones with differing status set against one another form a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "R. Chanina's order of burning: the kometz by itself first, then the in-between",
+     "claims": [
+      {
+       "claim": "order of burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "מקטיר קומץ לחודיה תחלה והדר בין הבינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two burnings in a set order form a sequence."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-047b-s03",
+   "lineRange": {
+    "startVilnaLine": 26,
+    "endVilnaLine": 39
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Mnemonic and Rav Pappa's questions read against l26-39; no old error seen"
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav Pappa asks and states; the explanation is the anonymous Gemara, as on l27-37"
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No question moved to another sage"
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway keeps all questions in teiku"
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "resolution counts one, three and four open cases as on l28-39"
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The new question's content on 48a not used"
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims traced to l26-39 and Rashi 40-64"
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Three quiz answers match l30-39"
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling field among entries"
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "dafLevel summary's last sentences match l27-39"
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "aha, move, tension, blocker checked with Rashi 41-57"
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Misconceptions checked against l33-36 and l31-32"
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-topic descriptions in this topic's entries"
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Hand position items match Rashi 58-64 and l38-39"
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step ids fall on the lines described"
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Quotes within l26-39; verse citation in background is Leviticus 16:12"
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-047b-l27].label",
+     "class": "SEMANTIC",
+     "value": "The in-between of a double handful",
+     "claims": [
+      {
+       "claim": "in-between of a double handful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בין הבינים של מלא חפניו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l27].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "בעי רב פפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l27].text",
+     "class": "SEMANTIC",
+     "value": "After a mnemonic in parentheses (the in-between, pashat, umachatz, ufizer, vechishev, in his fellow's double handful), Rav Pappa asks: the in-between of his full double handful, what is it?",
+     "claims": [
+      {
+       "claim": "mnemonic in parentheses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "בין הביניי\"ם פש\"ט ומח\"ץ ופז\"ר וחש\"ב בחפינ\"ת חביר\"ו סימן"
+       }
+      },
+      {
+       "claim": "Rav Pappa's question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "בעי רב פפא בין הבינים של מלא חפניו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l27].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It is a fresh question of law."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l28].label",
+     "class": "SEMANTIC",
+     "value": "What is he asking?",
+     "claims": [
+      {
+       "claim": "asks what the question is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי קא מבעיא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l28].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מאי קא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l28].text",
+     "class": "SEMANTIC",
+     "value": "What is his question? If he learns 'full' from 'full' there, this is the same as that. 'There' is the kometz, the handful of a meal offering, and its rules would then apply to the double handful too. Rashi: just as the overflow of a kometz is not burned, so the overflow of a double handful is invalid. Rashi: 'that' is the question whether one may make a vessel for the double handful, since both have one reason.",
+     "claims": [
+      {
+       "claim": "if full from full, same as that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "מאי קא מבעיא ליה אי גמר מלא מלא מהתם היינו הך"
+       }
+      },
+      {
+       "claim": "Rashi: overflow of chafinah invalid like kometz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "קומץ בירוצו אינו נקטר אף חפינה בירוציה פסולין"
+       }
+      },
+      {
+       "claim": "Rashi: that is the vessel question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "דבעינן לעיל מהו שיעשה מדה לחפינה"
+       }
+      },
+      {
+       "claim": "one reason",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דהני תרוייהו חדא טעמא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l28].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It questions whether the inquiry adds anything, a challenge."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l30].label",
+     "class": "SEMANTIC",
+     "value": "'He shall bring', or also 'he shall take'?",
+     "claims": [
+      {
+       "claim": "bring or also take",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והביא בעינן והא איכא או דילמא ולקח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l30].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, explaining Rav Pappa",
+     "claims": [
+      {
+       "claim": "the Gemara restates Rav Pappa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רב פפא הכי בעי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l30].text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa asks this: do we need 'his hands full, and he shall bring', and that is met? Or perhaps we need 'he shall take, and he shall bring', and that is not met? Rashi: it got into the in-between by itself, and he did not intend it. Teiku.",
+     "claims": [
+      {
+       "claim": "need hands full and bring, met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "מלא חפניו והביא בעינן והא איכא"
+       }
+      },
+      {
+       "claim": "or take and bring, not met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "או דילמא ולקח והביא בעינן והא ליכא"
+       }
+      },
+      {
+       "claim": "Rashi: entered by itself",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         57
+        ],
+        "quote": "שמאיליו נכנס לבין הבינים והוא לא נתכוון"
+       }
+      },
+      {
+       "claim": "teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "והא ליכא תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l30].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It spells out what the question turns on, a clarification."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l33].label",
+     "class": "SEMANTIC",
+     "value": "Obvious: a full kometz is the way people scoop",
+     "claims": [
+      {
+       "claim": "full kometz as people scoop",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "פשיטא לי מלא קומצו כדקמצי אינשי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l33].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אמר רב פפא פשיטא לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l33].text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: it is obvious to me that 'his full kometz' means the way people scoop. Rashi: with the side of the fingers downward.",
+     "claims": [
+      {
+       "claim": "obvious to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "פשיטא לי מלא קומצו כדקמצי אינשי"
+       }
+      },
+      {
+       "claim": "Rashi: side of fingers down",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "צידו של אצבעותיו למטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l33].type",
+     "class": "METADATA",
+     "value": "assertion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "He states what is certain to him, an assertion."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l34].label",
+     "class": "SEMANTIC",
+     "value": "Fingertips, from below upward, from the sides?",
+     "claims": [
+      {
+       "claim": "fingertips, below up, sides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "קמץ בראשי אצבעותיו מהו מלמטה למעלה מהו מן הצדדין מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l34].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "בעי רב פפא קמץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l34].text",
+     "class": "SEMANTIC",
+     "value": "What if he scooped the kometz with his fingertips? From below upward? From the sides? Teiku. Rashi: with the fingertips, the palm is down and the fingers are pushed into the flour; from below upward, the back of the hand is down and the fingertips lift the handful into the palm; from the side, the back of the hand is down and moved along with pressure, without pushing the fingers in, and the flour enters the palm by way of the fingers.",
+     "claims": [
+      {
+       "claim": "fingertips and other ways, teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "קמץ בראשי אצבעותיו מהו מלמטה למעלה מהו מן הצדדין מהו תיקו"
+       }
+      },
+      {
+       "claim": "Rashi: palm down, fingers into flour",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "פס ידו למטה ותחב אצבעותיו בסלת"
+       }
+      },
+      {
+       "claim": "Rashi: from below",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "שהפך גב ידו למטה והעלה"
+       }
+      },
+      {
+       "claim": "Rashi: side",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "גב ידו למטה ולא תחב אצבעותיו בסלת"
+       }
+      },
+      {
+       "claim": "flour enters by fingers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "והסלת נכנס בפס ידו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l34].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "These are open inquiries posed as questions."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l36].label",
+     "class": "SEMANTIC",
+     "value": "Obvious: 'his hands full' is the way people scoop",
+     "claims": [
+      {
+       "claim": "hands full as people scoop",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מלא חפניו כדחפני אינשי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l36].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רב פפא פשיטא לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l36].text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: it is obvious to me that 'his hands full' means the way people scoop a double handful. Rashi: with the edge of the palm downward.",
+     "claims": [
+      {
+       "claim": "obvious to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פשיטא לי מלא חפניו כדחפני אינשי"
+       }
+      },
+      {
+       "claim": "Rashi: edge of palm down",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "חודה של פס היד למטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l36].type",
+     "class": "METADATA",
+     "value": "assertion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "He states what is certain to him, an assertion."
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l37].label",
+     "class": "SEMANTIC",
+     "value": "The double handful scooped in other ways",
+     "claims": [
+      {
+       "claim": "double handful in other ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בעי רב פפא חפן בראשי אצבעותיו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l37].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בעי רב פפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l37].text",
+     "class": "SEMANTIC",
+     "value": "What if he scooped the double handful with his fingertips? From below upward? From the side? And what if he scooped with this hand and with that hand and brought them next to each other? Teiku.",
+     "claims": [
+      {
+       "claim": "fingertips",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "חפן בראשי אצבעותיו מהו"
+       }
+      },
+      {
+       "claim": "below up and side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "מלמטה למעלה מהו מן הצד מהו"
+       }
+      },
+      {
+       "claim": "two hands brought together, teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "חפן בזו ובזו וקרבן זו אצל זו מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l37].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "They are inquiries left open, questions."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two derivations of the verse and a run of open cases make this advanced."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If scooping the way people do is obviously right, what of someone who scoops with the fingertips, from below upward, or from the side?",
+     "claims": [
+      {
+       "claim": "usual way obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מלא חפניו כדחפני אינשי"
+       }
+      },
+      {
+       "claim": "other ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "בראשי אצבעותיו מהו מלמטה למעלה מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa's questions on the double handful and on how one scoops",
+     "claims": [
+      {
+       "claim": "title: double handful and how one scoops",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בין הבינים של מלא חפניו"
+       }
+      },
+      {
+       "claim": "scooping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "חפן בראשי אצבעותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "After a mnemonic in parentheses, Rav Pappa asks: what of the in-between of his full double handful? The Gemara wonders what he is asking: if 'full' is learned from 'full' there, this is the same as that question. It explains: do we need 'his hands full, and he shall bring', which is met, or 'he shall take, and he shall bring', which is not? Rashi: it got between the fingers by itself, without his intending it. Teiku. Rav Pappa then says it is obvious to him that a full kometz means the way people scoop, and asks about scooping with the fingertips, from below upward and from the sides. Teiku. It is likewise obvious to him that 'his hands full' means the way people scoop a double handful, and he asks about the fingertips, from below upward, from the side, and scooping with each hand and bringing the two together. Teiku.",
+     "claims": [
+      {
+       "claim": "mnemonic then question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ופז\"ר וחש\"ב בחפינ\"ת חביר\"ו סימן"
+       }
+      },
+      {
+       "claim": "in-between question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בין הבינים של מלא חפניו מהו"
+       }
+      },
+      {
+       "claim": "same as that?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אי גמר מלא מלא מהתם היינו הך"
+       }
+      },
+      {
+       "claim": "bring or take",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ולקח והביא בעינן והא ליכא תיקו"
+       }
+      },
+      {
+       "claim": "Rashi: unintended",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "והוא לא נתכוון"
+       }
+      },
+      {
+       "claim": "full kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מלא קומצו כדקמצי אינשי"
+       }
+      },
+      {
+       "claim": "kometz ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מן הצדדין מהו תיקו"
+       }
+      },
+      {
+       "claim": "hands full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מלא חפניו כדחפני אינשי"
+       }
+      },
+      {
+       "claim": "two hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "וקרבן זו אצל זו מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "'His hands full', the double handful. Rav Pappa finds it obvious that it means the way people scoop it.",
+     "claims": [
+      {
+       "claim": "hands full, as people scoop",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מלא חפניו כדחפני אינשי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מְלֹא חׇפְנָיו",
+     "claims": [
+      {
+       "claim": "headword melo chofnav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מלא חפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "melo chofnav",
+     "claims": [
+      {
+       "claim": "transliterated melo chofnav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלא חפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A mnemonic, a string of catchwords. The one printed here in parentheses opens with 'the in-between', the subject of the question that follows it.",
+     "claims": [
+      {
+       "claim": "printed mnemonic opening with the in-between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "בין הביניי\"ם פש\"ט ומח\"ץ ופז\"ר וחש\"ב"
+       }
+      },
+      {
+       "claim": "question follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בין הבינים של מלא חפניו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "סִימָן",
+     "claims": [
+      {
+       "claim": "headword siman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "חביר\"ו סימן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "siman",
+     "claims": [
+      {
+       "claim": "transliterated siman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "חביר\"ו סימן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "'Let it stand': the question is left unresolved.",
+     "claims": [
+      {
+       "claim": "teiku leaves it open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "והא ליכא תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תֵּיקוּ",
+     "claims": [
+      {
+       "claim": "headword teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "teiku",
+     "claims": [
+      {
+       "claim": "transliterated teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rashi explains what is lacking if 'he shall take' is required: what lies between the fingers got there by itself, and he did not intend it.",
+     "claims": [
+      {
+       "claim": "what lacks if take is needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         57
+        ],
+        "quote": "והא ליכא. שמאיליו נכנס לבין הבינים והוא לא נתכוון"
+       }
+      },
+      {
+       "claim": "Gemara says not met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בעינן והא ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara first asks what Rav Pappa's question about the in-between is, since if 'full' is learned from 'full' it is the same as that other question. Rashi identifies 'that' as the question whether one may make a vessel for the double handful, because both depend on the same derivation. It then rests his question on the verse itself: is 'his hands full, and he shall bring' enough, or is 'he shall take' needed too? Next come two pairs: for the kometz and again for the double handful, Rav Pappa states what is obvious, the way people scoop, and asks about ways that differ from it.",
+     "claims": [
+      {
+       "claim": "question what is asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "מאי קא מבעיא ליה אי גמר מלא מלא מהתם היינו הך"
+       }
+      },
+      {
+       "claim": "Rashi: the vessel question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מהו שיעשה מדה לחפינה"
+       }
+      },
+      {
+       "claim": "rests on bring or take",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והביא בעינן והא איכא או דילמא ולקח"
+       }
+      },
+      {
+       "claim": "kometz pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כדקמצי אינשי בעי רב פפא קמץ בראשי אצבעותיו"
+       }
+      },
+      {
+       "claim": "double pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "כדחפני אינשי בעי רב פפא חפן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "On the in-between, 'his hands full, and he shall bring' is met, but 'he shall take, and he shall bring' is not. On the scooping, Rav Pappa is sure of the way people do it but not of other ways.",
+     "claims": [
+      {
+       "claim": "bring met, take not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "והביא בעינן והא איכא או דילמא ולקח והביא בעינן והא ליכא"
+       }
+      },
+      {
+       "claim": "sure only of the usual way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פשיטא לי מלא חפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does what lies between the fingers of a double handful count, and what if one scoops in an unusual way?",
+     "claims": [
+      {
+       "claim": "in-between of double handful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בין הבינים של מלא חפניו מהו"
+       }
+      },
+      {
+       "claim": "unusual scooping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "מן הצד מהו חפן בזו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may assume the question about the in-between depends on learning 'full' from 'full'. The Gemara says that on that reading there would be nothing new to ask; Rav Pappa's question rests on 'he shall take' and 'he shall bring', and it ends in teiku.",
+     "claims": [
+      {
+       "claim": "if learned from full nothing new",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אי גמר מלא מלא מהתם היינו הך"
+       }
+      },
+      {
+       "claim": "rests on take and bring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "או דילמא ולקח"
+       }
+      },
+      {
+       "claim": "teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Obvious: the way people scoop. Teiku: the in-between, the fingertips, from below upward, from the side, and two hands brought together.",
+     "claims": [
+      {
+       "claim": "usual way obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "פשיטא לי מלא קומצו"
+       }
+      },
+      {
+       "claim": "open cases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מלמטה למעלה מהו מן הצד מהו חפן בזו ובזו וקרבן זו אצל זו מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Unresolved. The question about the in-between, the three about scooping the kometz and the four about scooping the double handful each end in teiku.",
+     "claims": [
+      {
+       "claim": "in-between teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "והא ליכא תיקו"
+       }
+      },
+      {
+       "claim": "kometz three teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מלמטה למעלה מהו מן הצדדין מהו תיקו"
+       }
+      },
+      {
+       "claim": "double handful four teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "וקרבן זו אצל זו מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa finds it obvious that a full kometz and a full double handful mean the way people scoop. His questions about the in-between of the double handful and about other ways of scooping are all left in teiku.",
+     "claims": [
+      {
+       "claim": "both usual ways obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כדקמצי אינשי"
+       }
+      },
+      {
+       "claim": "double",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "כדחפני אינשי"
+       }
+      },
+      {
+       "claim": "in-between teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ליכא תיקו"
+       }
+      },
+      {
+       "claim": "other ways teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway reports questions left unresolved, an open question."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He says that is obvious to him (פשיטא לי), both for the kometz and for the double handful. His questions are about other ways of scooping.",
+     "claims": [
+      {
+       "claim": "obvious to him for kometz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "פשיטא לי מלא קומצו"
+       }
+      },
+      {
+       "claim": "and double handful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פשיטא לי מלא חפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa is unsure whether scooping the way people do is right.",
+     "claims": [
+      {
+       "claim": "the usual way is not in doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רב פפא פשיטא לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that on that side it is not met (והא ליכא). Rashi: it got between the fingers by itself, and he did not intend it.",
+     "claims": [
+      {
+       "claim": "not met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בעינן והא ליכא"
+       }
+      },
+      {
+       "claim": "Rashi: by itself",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "שמאיליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "If 'he shall take, and he shall bring' is needed, what lies between the fingers of the double handful meets it.",
+     "claims": [
+      {
+       "claim": "under take it is not met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ולקח והביא בעינן והא ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The words 'his hands full', 'he shall take' and 'he shall bring' are quoted from Leviticus 16:12, which speaks of a double handful of incense.",
+     "claims": [
+      {
+       "claim": "words quoted: hands full, take, bring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "מלא חפניו והביא בעינן"
+       }
+      },
+      {
+       "claim": "take",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ולקח והביא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Either 'his hands full, and he shall bring' is what is needed, and it is met; or 'he shall take, and he shall bring' is needed, and it is not met. Rashi: it got between the fingers by itself, and he did not intend it.",
+     "claims": [
+      {
+       "claim": "two sides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         32
+        ],
+        "quote": "מלא חפניו והביא בעינן והא איכא או דילמא ולקח והביא בעינן והא ליכא"
+       }
+      },
+      {
+       "claim": "Rashi: unintended",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "והוא לא נתכוון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What are the two sides of Rav Pappa's question about the in-between of the double handful?",
+     "claims": [
+      {
+       "claim": "question on the in-between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בין הבינים של מלא חפניו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It is obvious to him that it means the way people scoop. He asks about scooping with the fingertips, from below upward and from the sides; the questions end in teiku.",
+     "claims": [
+      {
+       "claim": "obvious kometz way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מלא קומצו כדקמצי אינשי"
+       }
+      },
+      {
+       "claim": "three ways, teiku",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "בראשי אצבעותיו מהו מלמטה למעלה מהו מן הצדדין מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does Rav Pappa find obvious about a full kometz, and which three ways of scooping it does he ask about?",
+     "claims": [
+      {
+       "claim": "question on kometz ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "קמץ בראשי אצבעותיו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "What if he scooped with this hand and with that hand and brought them next to each other?",
+     "claims": [
+      {
+       "claim": "the hand by hand case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "חפן בזו ובזו וקרבן זו אצל זו מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Which question does Rav Pappa ask about the double handful that he does not ask about the kometz's way of scooping?",
+     "claims": [
+      {
+       "claim": "asked only of the double handful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "חפן בזו"
+       }
+      },
+      {
+       "claim": "kometz list ends at the sides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מן הצדדין מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The kometz as Rashi describes each way: the usual way, side of the fingers down; with the fingertips, palm down; from below upward, back of the hand down with the fingertips lifting; from the side, back of the hand down and moved along with pressure",
+     "claims": [
+      {
+       "claim": "usual way",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "צידו של אצבעותיו למטה"
+       }
+      },
+      {
+       "claim": "fingertips",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "פס ידו למטה"
+       }
+      },
+      {
+       "claim": "below upward",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         61
+        ],
+        "quote": "והעלה הקומץ בראשי אצבעותיו לתוך פס ידו"
+       }
+      },
+      {
+       "claim": "side",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "אלא מוליך א] על גב ידו בדוחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Four hand positions set side by side form a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two hands that each scooped separately being brought next to each other",
+     "claims": [
+      {
+       "claim": "two hands brought together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "חפן בזו ובזו וקרבן זו אצל זו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It is a movement of the hands, an action."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-047b-s04",
+   "lineRange": {
+    "startVilnaLine": 39,
+    "endVilnaLine": 39
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "The one word on l39 read with the teiku before it; no old error seen"
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "No speaker is named in the range and none is supplied"
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "speaker field matches the other fields, none names one"
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway says only that a question opens"
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "resolution says cut off, no closure claimed"
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No 48a content: question and outcome left unstated"
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims limited to the word asked and the teiku before it"
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz asks only what the amud shows"
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling field among entries"
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "dafLevel summary ends with a new question opening, as here"
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "aha, move, tension, blocker checked against l39"
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Misconception checked against the teiku on l39"
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-topic descriptions in this topic's entries"
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "No visualizable element in this topic"
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step id l39 is the line of the word"
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Range is l39 only; catchword l40 not cited"
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-047b-l39].label",
+     "class": "SEMANTIC",
+     "value": "A question opens and is cut off",
+     "claims": [
+      {
+       "claim": "a question opens and is cut",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l39].speaker",
+     "class": "SEMANTIC",
+     "value": "Not named in this topic's words",
+     "claims": [
+      {
+       "claim": "only the word asked stands in range, no name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובזו וקרבן זו אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l39].text",
+     "class": "SEMANTIC",
+     "value": "'Asked': a new question begins. The sentence is cut off at the end of the amud and continues on the next.",
+     "claims": [
+      {
+       "claim": "asked begins a new question, cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-047b-l39].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The single word opens an inquiry, so it is a question."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One opening word with nothing to analyse is introductory."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "After the last teiku, does the word 'asked' belong to the question just closed, or does it open a new one?",
+     "claims": [
+      {
+       "claim": "does asked belong to what closed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "A new question opens at the foot of the amud",
+     "claims": [
+      {
+       "claim": "new question at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "After the last teiku, one word opens a new question: 'asked' (בעי). The sentence is cut off here and continues on the next amud, so neither the question nor its outcome is on this amud.",
+     "claims": [
+      {
+       "claim": "after teiku one word opens a question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "זו אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same word, 'asked' (בעי), that opens the questions above stands here alone at the end of the page.",
+     "claims": [
+      {
+       "claim": "same word opened questions above, here alone at end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "With the previous question closed by teiku, 'asked' (בעי) opens a new one, and the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "previous closed by teiku, asked opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The word announces a question, but the amud ends before the question is stated.",
+     "claims": [
+      {
+       "claim": "announces a question, amud ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "זו אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does the single word 'asked' at the end of the amud do?",
+     "claims": [
+      {
+       "claim": "the word at the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may attach this last word to the questions about the double handful. Those were closed by teiku just before it.",
+     "claims": [
+      {
+       "claim": "double handful questions closed before it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וקרבן זו אצל זו מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Teiku closes; 'asked' opens; the page ends.",
+     "claims": [
+      {
+       "claim": "teiku closes, asked opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Cut off: the question is not stated on this amud.",
+     "claims": [
+      {
+       "claim": "question not stated here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וקרבן זו אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The amud ends as a new question opens; its content is on the next amud.",
+     "claims": [
+      {
+       "claim": "amud ends as new question opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וקרבן זו אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The question is opened and not answered here, an open question."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Those questions end with teiku on line 39. The word 'asked' (בעי) after it opens a new question.",
+     "claims": [
+      {
+       "claim": "questions end with teiku, then asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "זו אצל זו מהו תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The last word of the amud continues the questions about scooping the double handful.",
+     "claims": [
+      {
+       "claim": "teiku separates them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מהו תיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Only the opening word, 'asked' (בעי). The question itself continues on the next amud.",
+     "claims": [
+      {
+       "claim": "only the opening word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does the amud show of the question that opens after the last teiku?",
+     "claims": [
+      {
+       "claim": "what is shown of the new question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "תיקו בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
