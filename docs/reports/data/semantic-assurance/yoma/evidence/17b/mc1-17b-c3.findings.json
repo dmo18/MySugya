@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-17b-c3",
+ "daf": "17b",
+ "pageReading": "1-6 only if the Chamber of the Lambs was in the southwest does the answer on the two shewbread sources work, so it was there. 6-8 objection: all turns are to the right; that is for the service, here it is a mere count. 9-10 Mishnah quoted: High Priest offers and takes first. 10-15 baraita: how; one of two loaves, four or five of the shewbread. 15-17 Rabbi: always five, from the verse. 17-22 the Gemara: the baraita is difficult, first clause Rabbi, middle the Rabbis, last Rabbi? 23-24 Abaye: first and middle are the Rabbis, who concede on a piece. 25 catchword.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "Even the Rabbis, who hold that the High Priest does not take half, give him a whole loaf of the two loaves, because it is not fitting to give the High Priest a piece.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ומודו רבנן בפרוסה דלאו אורח ארעא"
+   },
+   "problem": "The takeaway of the chambers topic (lines 1 to 8) carries the takeaway of the other topic, which rests on lines 23 to 24.",
+   "fix": "End the takeaway at 'so the rule does not apply to it.'",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The objection mixes three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני מילי בעבודה אבל הכא חושבנא בעלמא הוא"
+   },
+   "problem": "The answer separates two things, the service and a mere reckoning; the sentence itself names only those two.",
+   "fix": "The objection mixes two things",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; S2 same screen contradicts itself",
+   "quote": "so the three sources agree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "לחם הפנים אלחם הפנים להיות בדרומית מזרחית כדקתני במדות דלא ליקשי אהדדי"
+   },
+   "problem": "The contradiction is between two sources on the shewbread chamber, one against the other (Tamid and Middot). The same step opens 'Two sources seem to disagree'.",
+   "fix": "so the two sources agree",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; S2 same screen contradicts itself",
+   "quote": "a contradiction between three sources on the shewbread chamber",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "היינו דמתרץ לחם הפנים אלחם הפנים"
+   },
+   "problem": "One source on the shewbread is set against another: two sources, as the summary and the first step say. The previous amud's lines likewise set one against the other and name one 'mar' and one 'mar'.",
+   "fix": "a contradiction between two sources on the shewbread chamber",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "The Gemara limits the rule 'all turns that you turn are only to the right' to the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כל פינות שאתה פונה לא יהיו אלא דרך ימין"
+   },
+   "problem": "The sentence about turning right and counting the chambers belongs to the first topic (lines 6 to 8), outside this topic's lines 9 to 25.",
+   "fix": "Delete the second sentence.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "הא גופה קשיא אמרת"
+   },
+   "problem": "The difficulty is raised by the anonymous Gemara. Abaye speaks only from line 23, where he answers it.",
+   "fix": "Gemara",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and source",
+   "quote": "half to Aaron and half to his sons from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שנאמר והיתה לאהרן ולבניו מחצה לאהרן ומחצה לבניו"
+   },
+   "problem": "Rabbi derives it from a verse (שנאמר), not from the Mishnah.",
+   "fix": "half to Aaron and half to his sons from the verse",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר אביי רישא ומציעתא רבנן"
+   },
+   "problem": "No ruling is stated. Abaye only assigns the clauses of the baraita, and the dispute of Rabbi and the Rabbis stays open, as the topic's resolution says.",
+   "fix": "Leave empty.",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "disagrees that it was more toward the southwest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מודי הוא דלצד מערבית דרומית הואי טפי"
+   },
+   "problem": "The Hebrew is מודי הוא: he agrees.",
+   "fix": "agrees that it was more toward the southwest",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "when you go by way of the left, in the west-",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ולעולם מקרן דרומית מערבית בא להתחיל למנות"
+   },
+   "problem": "The line says 'and he really does begin counting from the southwestern corner; this is what answers'. The English belongs to Rashi line 9 (the two are exchanged).",
+   "fix": "and he really does begin counting from the southwestern corner; this is what answers",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and he really does begin counting from the southwestern corner; this is what answers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כי אזלת דרך שמאל במערבית"
+   },
+   "problem": "The line says 'when you go by way of the left, in the west-'. The English belongs to Rashi line 4.",
+   "fix": "when you go by way of the left, in the west-",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "who say he does take a half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דאמרי לא שקיל פלגא"
+   },
+   "problem": "The Hebrew says לא שקיל: the Rabbis say he does not take a half.",
+   "fix": "who say he does not take a half",
+   "id": "F12"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-017b-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "the Chamber of the Seals interposes between the Chamber of the Lambs and the chamber where the shewbread is prepared",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-017b-l01",
+    "quote": "סוף מאי תירוצא דלחם הפנים"
+   },
+   "problem": "The added reason does not fit Rashi 14 to 17: counting by way of the left from the northwest puts the shewbread chamber in the southwest, next to the lambs, and the trouble is that this is not the southeast of Middot, not that another chamber stands between.",
+   "fix": "Even counting from the other direction, the chamber of the shewbread would come out in the southwest and not in the southeast.",
+   "doubt": true,
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 149,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page; Tamid and Middot themselves."
+ ]
+}
