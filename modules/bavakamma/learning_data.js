@@ -187520,7 +187520,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Rabbi and the Rabbis",
             speaker: "Gemara (continued from 51a)",
-            text: "Shall we say that this one is Rabbi and this one is the Rabbis? Rashi explains that the baraita that teaches \"liable\" about them all is Rabbi, and the one that teaches that the last is liable and the first is exempt is the Rabbis, who infer \"one man and not two\".",
+            text: "Two baraitot seem to disagree. Shall we say that one is Rabbi and the other is the Rabbis? Rashi explains that the baraita that teaches \"liable\" about them all is Rabbi, and the one that teaches that the last is liable and the first is exempt is the Rabbis, who infer \"one man and not two\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -187535,7 +187535,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Both follow the Rabbis",
             speaker: "Rav Zevid",
-            text: "Both this and this are the Rabbis. The Rabbis say that the last is liable only where the first did not make the measure for death. Where the first did make the measure for death, even the Rabbis concede that all of them are liable.",
+            text: "Both baraitot are the Rabbis. The Rabbis say that the last is liable only where the first did not make the measure for death. Where the first did make the measure for death, even the Rabbis concede that all of them are liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -187562,7 +187562,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Plastered and cemented",
             speaker: "Gemara",
-            text: "But in the case where he plastered and cemented, the first had made the measure for death, and yet it teaches that the last is liable.",
+            text: "But there is the case of one who plastered and cemented the pit. There the first had made the measure for death, and yet the baraita teaches that the last is liable. This goes against Rav Zevid's words that in such a case all are liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -187583,7 +187583,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The last one added the fumes",
             speaker: "Gemara",
-            text: "They said: there, the pit did not have fumes for death, and another came and added to it fumes for death. Rashi explains that the pit was very wide.",
+            text: "They said: there, the pit did not have fumes for death, and another came and added to it fumes for death. Rashi explains that the pit was very wide, and so the first is exempt even for injuries. He is like one who dug a pit of nine, which another then completed to ten.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -187604,7 +187604,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Another version: both follow Rabbi",
             speaker: "Rav Zevid, in another version",
-            text: "Both this and this are Rabbi. The one that teaches that all are liable is fine. The one that teaches that the last is liable is a case where the pit did not have fumes for death or for injuries, and another came and added fumes both for death and for injuries. Rashi explains why it had to lack fumes even for injuries: otherwise the first one would be a partner for injuries.",
+            text: "Both baraitot are Rabbi. The one that teaches that all are liable is fine. The one that teaches that the last is liable is a case where the pit did not have fumes for death or for injuries, and another came and added fumes both for death and for injuries. Rashi explains, for Rav's view, why it had to lack fumes even for injuries: otherwise the first one would be a partner for injuries.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -187956,7 +187956,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "When does a pit have fumes? Water, widening, depth and width",
-          whats: "Rabbah bar bar Chana says in the name of Shmuel bar Marta that for a pit of eight handbreadths, two of them water, one is liable. The Gemara gives the reason: each handbreadth of water is like two of dry ground. Two questions are asked: a pit of nine with one handbreadth of water, and a pit of seven with three. They end with teiku. Rav Sheizvi asks Rabbah about someone who widened a pit. Rabbah says that he reduced its fumes, and Rav Sheizvi replies that he brought the damage closer. Rav Ashi says that it depends on how the animal died, or, in another version, on the side from which it fell. Last comes a pit whose depth equals its width: Rabbah and Rav Yosef both report in the name of Rabbah bar bar Chana, who said it in the name of Rabbi Mani, but one report gives it fumes and the other does not.",
+          whats: "Rabbah bar bar Chana says in the name of Shmuel bar Marta that for a pit of eight handbreadths, two of them water, one is liable. The Gemara gives the reason: each handbreadth of water is like two of dry ground, so this pit counts as ten. Two questions are asked: a pit of nine with one handbreadth of water, and a pit of seven with three. They end with teiku. Rav Sheizvi asks Rabbah about someone who widened a pit. Rabbah says that he reduced its fumes, and Rav Sheizvi replies that he brought the damage closer. Rav Ashi says that it depends on how the animal died, or, in another version, on the side from which it fell. Last comes a pit whose depth equals its width: Rabbah and Rav Yosef both report in the name of Rabbah bar bar Chana, who said it in the name of Rabbi Mani, but one report gives it fumes and the other does not.",
           hint: "Does widening a pit make it less dangerous or more dangerous?"
         },
         learning: {
@@ -188019,7 +188019,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Water counts double",
             speaker: "Gemara",
-            text: "What is the reason? Each handbreadth of water is like two of dry ground. Rashi explains that water adds to the fumes.",
+            text: "What is the reason? Each handbreadth of water is like two of dry ground. So six dry handbreadths and two of water count as ten, the depth at which a pit has the measure for death. Rashi explains that water adds to the fumes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188034,7 +188034,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Nine, one of them water",
             speaker: "Gemara",
-            text: "What about a pit of nine, one handbreadth of which is water? Do we say that since there is not much water it has no fumes, or perhaps, since it is deeper, it does have fumes?",
+            text: "What about a pit of nine, one handbreadth of which is water? If water counts double, this pit too comes to ten. Do we say that since there is not much water it has no fumes, or perhaps, since it is deeper, it does have fumes?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188061,7 +188061,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Seven, three of them water",
             speaker: "Gemara",
-            text: "What about a pit of seven, three handbreadths of which are water? Do we say that since there is more water it has fumes, or perhaps, since it is not deep, it has no fumes? Teiku: the question is left standing.",
+            text: "What about a pit of seven, three handbreadths of which are water? If water counts double, this pit also comes to ten. Do we say that since there is more water it has fumes, or perhaps, since it is not deep, it has no fumes? Teiku: the question is left standing.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188154,7 +188154,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Another version: from which side?",
             speaker: "Rav Ashi, in another version",
-            text: "Let us see. If it fell from that side, he brought the damage closer. If it fell from the other side, he reduced the fumes.",
+            text: "Let us see. If it fell from the side that he widened, he brought the damage closer. If it fell from the other side, he reduced the fumes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188322,7 +188322,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "From when is the first exempt?",
             speaker: "Gemara",
-            text: "\"The first passed by it and did not cover it.\" From when is the first exempt? Rashi explains that \"passed\" in the Mishnah means \"used\", and that the question is when the guarding is placed on the second.",
+            text: "\"The first passed by it and did not cover it.\" From when is the first exempt? Two people used the same pit, one after the other. Rashi explains that \"passed\" in the Mishnah means \"used\", and that the question is when the guarding is placed on the second.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188343,7 +188343,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Two reports",
             speaker: "Rabbah and Rav Yosef, both reporting Rabbah bar bar Chana in the name of Rabbi Mani",
-            text: "One said: from when he leaves him using it. The other said: from when he hands him his bucket. Rashi explains this as the cover of the pit, which the first hands to the second.",
+            text: "One said: from when the first leaves the second using the pit. The other said: from when the first hands the second his bucket. Rashi explains this as the cover of the pit, which the first hands to the second.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188364,7 +188364,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "A dispute of Tannaim",
             speaker: "Baraita, first opinion",
-            text: "If one is drawing water from the pit, and another comes and says to him, \"Leave it to me and I will draw water\", once he leaves him using it, he is exempt.",
+            text: "If one is drawing water from the pit, and another comes and says to him, \"Leave it to me and I will draw water\", once the first leaves the other using it, the first is exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188385,7 +188385,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "When he hands over his bucket",
             speaker: "Rabbi Eliezer ben Yaakov, in the baraita",
-            text: "From when he hands him his bucket.",
+            text: "The first is exempt from when he hands the other his bucket.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188400,7 +188400,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "There is bereirah",
             speaker: "Gemara, for Rabbi Eliezer ben Yaakov",
-            text: "What do they disagree about? He holds that there is bereirah: this one draws from his own, and this one draws from his own. Rashi explains that the second is not a borrower of the first one's part, so if the pit did damage, both are liable. But if the first handed it over to him, the second became a guardian who accepted to cover the pit.",
+            text: "What do they disagree about? Rabbi Eliezer ben Yaakov holds that there is bereirah (the part a person picks out counts as his own part): this one draws from his own, and this one draws from his own. Rashi explains that the second is not a borrower of the first one's part, so if the pit did damage, both are liable. But if the first handed him the cover, the second became a guardian who accepted to cover the pit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188421,7 +188421,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "There is no bereirah",
             speaker: "Gemara, for the Rabbis",
-            text: "The Rabbis hold that there is no bereirah.",
+            text: "The Rabbis hold that there is no bereirah. So the first is exempt once he leaves the other using the pit. Rashi's words about the other view show the reason: without bereirah, the second is a borrower of the first one's part, and guarding the whole pit falls on him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188436,7 +188436,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "They follow their own reasoning",
             speaker: "Ravina, quoting a Mishnah",
-            text: "They follow their own reasoning, as we learned: partners who vowed not to benefit from each other are forbidden to enter the courtyard. Rabbi Eliezer ben Yaakov says: this one enters into his own, and this one enters into his own.",
+            text: "The Rabbis and Rabbi Eliezer ben Yaakov follow their own reasoning, as we learned in a Mishnah: partners who vowed not to benefit from each other are forbidden to enter the courtyard. Rabbi Eliezer ben Yaakov says: this one enters into his own, and this one enters into his own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188457,7 +188457,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The same disagreement",
             speaker: "Gemara",
-            text: "What do they disagree about? Rabbi Eliezer ben Yaakov holds that there is bereirah: this one enters into his own and this one enters into his own. The Rabbis hold that there is no bereirah. Rashi explains bereirah here: wherever he enters, he can say, \"This is my part that I am choosing\".",
+            text: "What do they disagree about? Rabbi Eliezer ben Yaakov holds that there is bereirah: this one enters into his own and this one enters into his own. The Rabbis hold that there is no bereirah. Rashi explains bereirah here: wherever he enters, he can say, \"This is my part that I am choosing\". According to the Rabbis he cannot say this, so he would be benefiting from the other partner's part, and they vowed not to benefit from each other.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188602,7 +188602,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "He handed over his bucket",
             speaker: "Rabbi Elazar",
-            text: "If one sells a pit to another, once he hands him his bucket, he has acquired it.",
+            text: "If one sells a pit to another, once the seller hands the buyer his bucket, the buyer has acquired it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -188644,7 +188644,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "It takes the place of the words",
             speaker: "Gemara",
-            text: "It is in fact by chazakah, and he needs to say to him, \"Go, take possession and acquire\". Once he hands him his bucket, he is like one who said to him, \"Go, take possession and acquire\".",
+            text: "It is in fact by chazakah, and the seller needs to say to the buyer, \"Go, take possession and acquire\". Once the seller hands him his bucket, it is as if he said to him, \"Go, take possession and acquire\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
