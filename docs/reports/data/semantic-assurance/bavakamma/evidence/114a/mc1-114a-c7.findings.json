@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-114a-c7",
+ "daf": "114a",
+ "pageReading": "L1-3 end of the excommunication for testifying in a non-Jewish court: only one witness, only in the magista court. L4-8 important person, teiku. L9-16 Rav Ashi: selling a non-Jew land on a Jew's border, lion on my border. L16-26 Mishnah. L26-29 baraita in two versions on despair alone. L29-35 Rav Ashi/Rav Yosef on Jewish vs non-Jewish bandit. L35-43 hides; Ulla vs Rabbah, Abaye. L43-52 whose view is the Mishnah and baraita: fine for Ulla; for Rabbah an armed bandit and Rabbi Shimon; alternative: Rabbi; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "דסמכי עליה כבי תרי"
+   },
+   "problem": "The Hebrew speaks of two witnesses (בתרי, כבי תרי), not three, in both the limitation and the question about an important person.",
+   "fix": "two witnesses / like two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "three courts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בדיני דמגיסתא אבל בי דוואר"
+   },
+   "problem": "There are two courts (magista and government) and the question has two sides, not three.",
+   "fix": "One witness, two courts: ... / What are the two sides of the question?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In the Mishnah, the donkey or garment that a person is given is his",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ונתנו לו חמור אחר"
+   },
+   "problem": "Two sentences about the Mishnah and baraita of lines 16-29 are appended to the testimony topic (lines 1-8).",
+   "fix": "End after the sentence about Torah law."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב אשי האי בר ישראל"
+   },
+   "problem": "The ruling is stated by Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (accepts/rejects)",
+   "quote": "The Gemara accepts that reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ליכא משום דינא דבר מצרא"
+   },
+   "problem": "The Gemara rejects the bordering-neighbor law as the reason.",
+   "fix": "The Gemara rejects that reason."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says that if he did damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואם הזיק משלם מה שהזיק"
+   },
+   "problem": "The damage rule is in the Mishnah, not in a baraita.",
+   "fix": "The Mishnah says that if he did damage..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].argumentFlow[2].label",
+    "sugyot[5].argumentFlow[2].text",
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].argumentFlow[7].text",
+    "sugyot[5].argumentFlow[8].label",
+    "sugyot[5].argumentFlow[8].text",
+    "sugyot[5].argumentFlow[9].text",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names swapped)",
+   "quote": "It is fine for Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "בשלמא לעולא דאמר בידוע קני"
+   },
+   "problem": "Ulla and Rabbi Shimon are swapped throughout: the difficulty from the thief is against Rabbi Shimon (אי ר\"ש קשיא גנב), 'fine' is for Ulla, the pairing is Rabbis and Rabbi Shimon, and the armed-bandit answer is ור\"ש היא.",
+   "fix": "Exchange the two names: difficult for Rabbi Shimon because of the thief; fine for Ulla; neither the Rabbis nor Rabbi Shimon; it is Rabbi Shimon."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "Rabbi Shimon's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "דתניא רבי אמר גנב כגזלן"
+   },
+   "problem": "No ruling is stated on the amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the customs collector did acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ביד מוכס לא קנה"
+   },
+   "problem": "Rashi says the customs collector did not acquire it.",
+   "fix": "the customs collector did not acquire it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "at once. \"And those of a tanner\" - whose trade is in this:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ממך: מחשבתו מטמאתן"
+   },
+   "problem": "The English is that of line 37.",
+   "fix": "from you.\" \"His thought makes them able to become impure\" - he decided"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from you.\" \"His thought makes them able to become impure\" - he decided",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מיד: ושל עבדן"
+   },
+   "problem": "The English is that of line 34.",
+   "fix": "at once. \"And those of a tanner\" - whose trade is in this:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (pure/impure)",
+   "quote": "does not make them able to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אין מחשבתו מטמאתן"
+   },
+   "problem": "The Hebrew speaks of becoming impure.",
+   "fix": "does not make them able to become impure"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "The word giyura on Rashi 18 and the Megillah 28a and Bava Metzia citations were not verified outside the page"
+ ]
+}
