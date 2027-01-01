@@ -3304,7 +3304,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The list ends",
             speaker: "Mishnah (continued from 2a)",
-            text: "The last item quoted is a person who is impure from a corpse. Rashi explains that this is someone who touched a corpse.",
+            text: "The last item quoted is a person who is impure from a corpse. Rashi explains that this is someone who touched a corpse. The corpse itself is one level above, the most primary source of impurity, so the one who touched it is still a primary category.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3474,7 +3474,7 @@ const DAF_CONTENT = {
             text: "The two verses do different work. The first shows that goring is with a horn, and the second shows that this includes a horn attached to the animal, so that tam and mu'ad apply there too."
           },
           ahaMoment: "Rashi pictures the detached horn as one that the animal holds between its teeth and gores with.",
-          learningBlocker: "\"Tam\" is an ox that has not become mu'ad, and Rashi explains that it pays half the damage. A \"mu'ad\" pays the full damage.",
+          learningBlocker: "A \"mu'ad\" is an ox about which warning was given in court three times, and a \"tam\" is an ox that has not reached this. Rashi explains that a tam pays half the damage and a mu'ad pays the full damage.",
           memoryAnchor: "Iron horns are detached; a bull's horns are attached."
         },
         lines: [
@@ -3581,7 +3581,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "To have a verse from the Torah",
             speaker: "Gemara",
-            text: "Perhaps you would say that we do not derive words of Torah from words of tradition, so come and hear the verse about the firstborn bull. Rashi explains that words of tradition are the Prophets and Writings.",
+            text: "Perhaps you would say that we do not derive words of Torah from words of tradition, as the verse about Tzidkiyah is, so come and hear the verse about the firstborn bull. Rashi explains that words of tradition are the Prophets and Writings.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3623,7 +3623,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Detached and attached",
             speaker: "Gemara",
-            text: "Rather, you might say that when the Torah distinguished between tam and mu'ad, it was only for a detached horn, but an attached horn is always mu'ad. Rashi explains that this would mean paying the full damage even the first time.",
+            text: "Rather, you might say that when the Torah distinguished between tam and mu'ad, it was only for a detached horn, but an attached horn is always mu'ad. Rashi explains the thought: to gore with a detached horn is not the animal's usual way, so the owner did not have to guard against it, but to gore with an attached horn is its usual way, so it would pay the full damage even the first time.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3801,7 +3801,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Four of them",
             speaker: "Gemara",
-            text: "Pushing, biting, crouching and kicking. Rashi explains that pushing means shoving with its body on purpose to do damage, and crouching means that it saw vessels on the way and went and lay down on them to break them.",
+            text: "Pushing, biting, crouching and kicking. Rashi explains that pushing means shoving with its body on purpose to do damage, crouching means that it saw vessels on the way and went and lay down on them to break them, and kicking means that it broke vessels with its feet. Rashi adds that they belong to the horn because they are meant to do damage, give no pleasure and are not common.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3837,7 +3837,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "That pushing is goring",
             speaker: "Gemara, quoting a baraita",
-            text: "This pushing is goring. A baraita teaches that the verse began with pushing and ended with goring, to tell you that the pushing is the goring.",
+            text: "This pushing is goring. A baraita teaches that the verse began with pushing and ended with goring, to tell you that the pushing is the goring. Rashi quotes it: it begins \"if a man's ox pushes the ox of his fellow\" and ends \"that it is a goring ox\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3879,7 +3879,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "A person has mazal",
             speaker: "Gemara",
-            text: "For a person, who has mazal, it writes \"if it gores\". For an animal, which has no mazal, it writes \"if it pushes\". Rashi explains mazal here as the understanding to guard one's body.",
+            text: "For a person, who has mazal, it writes \"if it gores\". For an animal, which has no mazal, it writes \"if it pushes\". Rashi explains mazal as the understanding to guard one's body, so an ox that hurt a person surely meant harm and came at him with force, which is goring. Pushing implies that it found its victim standing and shoved it with its horns. Rashi also brings another version: because of his mazal, a person is not easily killed by a slight shove, but by goring with force.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3900,7 +3900,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Learned in passing",
             speaker: "Gemara",
-            text: "In passing it teaches that a mu'ad for a person is a mu'ad for an animal, but a mu'ad for an animal is not a mu'ad for a person.",
+            text: "In passing it teaches that a mu'ad for a person is a mu'ad for an animal, but a mu'ad for an animal is not a mu'ad for a person. A mu'ad is an ox about which warning was given in court three times. Rashi explains that the verse's wording implies that an animal dies more easily than a person, so an ox that is mu'ad for killing animals is not considered warned about a person. An ox that killed a person is stoned, and Rashi explains that it can still become mu'ad for a person if it was not brought to trial until it had gored three times.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3936,7 +3936,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "No pleasure in it",
             speaker: "Gemara",
-            text: "No. With the tooth there is pleasure from its damage, and with this there is no pleasure from its damage.",
+            text: "No. With the tooth there is pleasure from its damage, and with biting there is no pleasure from its damage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3972,7 +3972,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "It is not common",
             speaker: "Gemara",
-            text: "No. With the foot its damage is common, and with these their damage is not common. Rashi explains that an animal walks all the time and tramples whatever is under its feet.",
+            text: "No. With the foot its damage is common, and with crouching and kicking the damage is not common. Rashi explains that an animal walks all the time and tramples whatever is under its feet. Rashi adds that crouching and kicking are therefore subcategories of the horn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -4125,7 +4125,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Which ones did he mean?",
             speaker: "Gemara",
-            text: "About which ones did Rav Pappa say that their subcategories are not like them?",
+            text: "Rav Pappa said that some subcategories of damage are not like their primary categories. About which ones did he say this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -4146,7 +4146,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Perhaps these",
             speaker: "Gemara",
-            text: "If you say he meant these, how is the horn different? It intends to do damage, it is your property and guarding it is on you. These too intend to do damage, are your property, and guarding them is on you.",
+            text: "If you say he meant the subcategories of the horn just listed (pushing, biting, crouching and kicking), how is the horn itself different from them? It intends to do damage, it is your property and guarding it is on you. These too intend to do damage, are your property, and guarding them is on you.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -4341,12 +4341,12 @@ const DAF_CONTENT = {
       {
         he: "תם",
         translit: "tam",
-        en: "An ox that is not yet mu'ad. Rashi: it pays half the damage."
+        en: "An ox about which warning has not been given in court three times. Rashi: it pays half the damage."
       },
       {
         he: "מועד",
         translit: "mu'ad",
-        en: "An ox whose owner has been warned. Rashi: it pays the full damage."
+        en: "An ox about which warning has been given in court three times. Rashi: it pays the full damage."
       },
       {
         he: "נגיפה",
