@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-84b-c5",
+ "daf": "84b",
+ "pageReading": "Lines 1-9: baraita of Rabba bar Shmuel in the words of R. Elazar b. R. Yosei for R. Matya: pregnant woman, mad dog, pain in the mouth; the Rabbis: in this and not in another; it means the medicine. 9-14: Rav Ashi: the Mishnah's wording shows the same. 14-17: why add 'any doubt'? Rav Yehuda in the name of Rav: even a doubt about another Shabbat. 17-19: eight days starting on Shabbat, two Shabbatot. 19-24: baraita, heat water at once; done by the great of Israel; women and Samaritans combine with another opinion. 24-32: baraita, saving life without asking a court: sea, pit, door, fire. 32-35: why each is needed. 35-41: Shmuel: the majority is not followed; the case is separation to another courtyard. 41-43: R. Yochanan contradiction; all separated or some. 43-45: the abandoned child Mishnah with Rav's limit, against Shmuel; cut off, 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "These are the words of Rav Ashi b. R. Yosei, who said it in the name of R. Matya ben Charash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דברי ר\"א בר' יוסי שאמר משום ר' מתיא בן חרש"
+   },
+   "problem": "The baraita gives the words of R. Elazar b. R. Yosei (pointed text: רבי אלעזר ברבי יוסי). Rav Ashi is the amora who speaks later, on line 9.",
+   "fix": "These are the words of R. Elazar b. R. Yosei, who said it in the name of R. Matya ben Charash"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Elazar finds the same in the way the Mishnah is worded",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב אשי אמר מתני' נמי דיקא"
+   },
+   "problem": "The proof from the Mishnah's wording is Rav Ashi's, not R. Elazar's. The page summary and the shown English say Rav Ashi.",
+   "fix": "Rav Ashi finds the same in the way the Mishnah is worded (Rav Ashi in all listed fields)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversing word accepts / rejects",
+   "quote": "The Gemara accepts this because it would be obvious",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אילימא אעוברה פשיטא עוברה מי איכא למאן דאמר דלא"
+   },
+   "problem": "The Gemara rejects the reading that 'this one' is the pregnant woman, because that would be obvious.",
+   "fix": "The Gemara rejects this because it would be obvious"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which of the Mishnah's cases do they mean",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     7
+    ],
+    "quote": "תא שמע דתני רבה בר שמואל עוברה"
+   },
+   "problem": "The Rabbis' words 'in this one and not in another' stand in the baraita of Rabba bar Shmuel and refer to that baraita's cases, as the topic's own coreTension says. The Mishnah does not have these words.",
+   "fix": "which of the baraita's cases do they mean"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Shabbatot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כי היכי דלא ניחול עליה תרי שבתא"
+   },
+   "problem": "Eight days that begin on Shabbat hold two Shabbatot, and the Gemara says two (תרי), not three.",
+   "fix": "two Shabbatot"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three say it is needed, three say it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כגון שנים אומרים צריך ושלשה אומרים אין צריך"
+   },
+   "problem": "In Rashi's example two say it is needed and three say it is not; the woman or Samaritan is the third who makes it half and half. With three against three the addition would not make it even.",
+   "fix": "two say it is needed, three say it is not"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2, claim resting on lines outside the topic range",
+   "quote": "The Gemara reads 'in this one and not in another' as the Rabbis' agreement about medicine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "לאו אסם שמע מינה"
+   },
+   "problem": "This sentence belongs to the first topic (lines 1 to 14). It has nothing to do with the cases of saving a life on lines 24 to 35.",
+   "fix": "Delete the sentence about the medicine and the wording of the Mishnah."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel (reported by Rav Yosef in the name of Rav Yehuda)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "איני והאמר ר' אסי א\"ר יוחנן תשעה כותיים וישראל אחד"
+   },
+   "problem": "The Gemara raises this objection against Shmuel from R. Asi's report of R. Yochanan. Shmuel does not speak here.",
+   "fix": "Gemara, citing R. Asi in the name of R. Yochanan"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": 43,
+    "quote": "ומי אמר שמואל הכי והתנן"
+   },
+   "problem": "No line says that the halacha follows Shmuel, and the topic's own resolution says that the challenge to him is still open when the amud breaks off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a Samaritan says it is necessary, they combine to make",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "דאמדוה. רופאים לעשות לו הרפואה"
+   },
+   "problem": "This is the English of Rashi line 18. The line says: where they estimated, that is doctors, to perform the remedy for him.",
+   "fix": "where they estimated - doctors, to perform the remedy for him,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "where they estimated - doctors, to perform the remedy for him,",
+   "hebrew": {
+    "src": "r",
+    "lines": 18,
+    "quote": "כותי אומרים צריך מצטרפין למהוי"
+   },
+   "problem": "This is the English of Rashi line 11. The line says: a Samaritan says it is necessary, they combine to make [half and half].",
+   "fix": "a Samaritan says it is necessary, they combine to make"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and here we do say",
+   "hebrew": {
+    "src": "r",
+    "lines": 57,
+    "quote": "והכא לא אמרי'"
+   },
+   "problem": "The Hebrew says that here we do not say so (that whatever separates comes from the majority). The English says the opposite, against Shmuel's rule.",
+   "fix": "and here we do not say"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversing word permitted / forbidden",
+   "quote": "a convert is permitted to the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": 63,
+    "quote": "כותית היא וגיורת אסורה לכהונה"
+   },
+   "problem": "The Hebrew says a convert is forbidden to the priesthood; that is why the girl may not marry a kohen.",
+   "fix": "a convert is forbidden to the priesthood"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss that does not fit Rashi",
+   "quote": "Consequently, the principle of being in a fixed location still applies",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-084b-l41",
+    "quote": "הָא דִּפְרוּשׁ כּוּלְּהוּ"
+   },
+   "problem": "The gloss explains 'all of them separated' by the rule of a fixed group. Rashi 59 gives another reason: a Jew is established in the courtyard where the collapse fell, so one clears even though they moved (ואע\"ג דניידי) and the majority is not followed.",
+   "fix": "Consequently, a Jew is known to be in that courtyard, and one does not follow the majority even though they moved.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 557,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's references to Sanhedrin, Ketubot 15a and Kiddushin 73b were not looked up."
+ ]
+}

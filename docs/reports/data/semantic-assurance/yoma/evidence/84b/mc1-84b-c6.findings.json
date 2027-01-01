@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-84b-c6",
+ "daf": "84b",
+ "pageReading": "Lines 1-14: baraita (pregnant woman, mad dog, mouth pain); Rabbis 'in this and not other' = medicine; Rav Ashi from the Mishnah. 14-24: doubt about another Shabbat (Rav Yehuda in Rav's name), eight-day case (two Shabbatot), baraita: heat water at once, done by great ones, combine opinions. 24-35: baraita on saving without court: sea, pit, door, fire; why each needed. 35-43: Rav Yosef/Rav Yehuda/Shmuel: not follow majority; case of separating to another courtyard; R. Asi/R. Yochanan contradiction: all vs some separated. 43-45: Mishnah of abandoned child challenges Shmuel; 46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Shabbatot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כי היכי דלא ניחול עליה תרי"
+   },
+   "problem": "The Gemara says waiting would avoid desecrating two Shabbatot for him, not three.",
+   "fix": "two Shabbatot"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three say it is needed, three say it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כגון שנים אומרים צריך"
+   },
+   "problem": "Rashi's example is two who say needed and three who say not; with three and three, the added voice would not make half and half.",
+   "fix": "two say it is needed, three say it is not"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of R. Yochanan in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יוסף אמר רב יהודה אמר"
+   },
+   "problem": "Shmuel's rule is reported by Rav Yosef in the name of Rav Yehuda, not R. Yochanan.",
+   "fix": "Rav Yosef in the name of Rav Yehuda in the name of Shmuel"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Asi in the name of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "ר' אסי א\"ר יוחנן"
+   },
+   "problem": "R. Asi's statement is in the name of R. Yochanan, not Rav Yehuda.",
+   "fix": "R. Asi in the name of R. Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (accepts/rejects)",
+   "quote": "The Gemara accepts this because it would be obvious",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אילימא אעוברה פשיטא"
+   },
+   "problem": "The Gemara rejects the pregnant-woman reading because it would be obvious.",
+   "fix": "The Gemara rejects this because it would be obvious"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows R. Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דברי ר\"א בר' יוסי"
+   },
+   "problem": "No ruling for R. Yosei is stated on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why does the Mishnah teach the sea, the pit, the locked door and the fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ת\"ר מפקחין פקוח"
+   },
+   "problem": "These cases are a baraita (Tanu Rabbanan), not a Mishnah.",
+   "fix": "Why does the baraita teach..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ראה שננעלה דלת בפני תינוק"
+   },
+   "problem": "The door case is part of the baraita, like the other three cases.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "a doubt of danger to life overrides Shabbat even when the doubt is about another Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אלא אפילו ספק שבת אחרת"
+   },
+   "problem": "This belongs to lines 14 to 24, not to the court-permission topic (24 to 35).",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a Samaritan says it is necessary, they combine to make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "על פיהן: אבל מצטרפין לדעת"
+   },
+   "problem": "This English belongs to line 18; this line says 'on their word. But they combine with another'.",
+   "fix": "on their word. 'but they combine with another view' -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "on their word [alone]. 'but they combine with another view'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "כותי אומרים צריך מצטרפין למהוי"
+   },
+   "problem": "This English belongs to line 15; this line says a Samaritan says it is necessary, they combine to make.",
+   "fix": "a Samaritan says it is necessary, they combine to make"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "and three say it is necessary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ושלשה אומרים אין צריך"
+   },
+   "problem": "The Hebrew says three say it is not necessary.",
+   "fix": "and three say it is not necessary, and a woman or"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "that a kohen would be forbidden to marry her - no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "שיהא כהן מותר בה לא"
+   },
+   "problem": "Rashi says she is not treated so that a kohen would be permitted to marry her.",
+   "fix": "that a kohen would be permitted to marry her - no"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 460,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}
