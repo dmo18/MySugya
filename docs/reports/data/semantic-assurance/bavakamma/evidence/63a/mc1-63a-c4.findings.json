@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-63a-c4",
+ "daf": "63a",
+ "pageReading": "L1-2 each general-and-specific expounded alone, birds excluded; L2-8 then one detail would do; ox alone (altar) or donkey alone (firstborn) insufficient, so sheep is extra and includes birds; L9-12 perhaps only kosher birds: 'kol' is an amplification. L13-20 objection from tithe (bekhol) and baraita of general-specific-general; L20-22 two answers (bakol vs kol; or this kol differs); L22-29 the passage already has klal-prat-klal, so 'al kol' is an amplification. L29-34 why the details: land, slaves, documents, unmarked item; 'al kol aveidah' for R. Hiyya bar Abba in R. Yohanan's name, cut off; L35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "they make garments pure when they are swallowed",
+   "problem": "The Gemara says they make garments impure, not pure.",
+   "fix": "they make garments impure when they are swallowed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "דמטמא בגדים אבית הבליעה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"But say kosher ones\" - which resemble the specific term somewhat,",
+   "problem": "The English belongs to another line (rashi 23); this line says all together, so that 'garment' would include living creatures.",
+   "fix": "all of them together with one another to be \"like the specific term\", so that \"garment\" would include living creatures",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כולהו בהדי הדדי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "all of them together with one another to be \"like the specific term\"",
+   "problem": "The English belongs to another line (rashi 3); this line says 'But say kosher ones, which resemble the specific term somewhat'.",
+   "fix": "\"But say kosher ones\" - which resemble the specific term somewhat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ואימא טהורין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "whose carcass does not make pure",
+   "problem": "The Hebrew says the carcass does not make impure.",
+   "fix": "whose carcass does not make impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שאין נבילתן מטמאה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "so that if it is needed for its own subject",
+   "problem": "The Hebrew says if it is NOT needed for its own subject.",
+   "fix": "so that if it is not needed for its own subject",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דאם אינו ענין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's range",
+   "quote": "Even with \"every\" as an including word, the Gemara uses the specific words of this verse to exclude land",
+   "problem": "The exclusions of land, slaves and documents stand on lines 30-32, outside this topic (lines 1-12).",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "חד למעוטי קרקע וחד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers.",
+   "problem": "The Gemara gives two answers (bakol/kol, or this kol is different).",
+   "fix": "The Gemara gives two answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ואיבעית אימא כל כללא הוא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that kefel (double payment) is written in the first verse too",
+   "problem": "The Gemara says nothing of this; it is Rashi's explanation.",
+   "fix": "Rashi explains that kefel is written in the first verse too, so the specific words could have been written there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דהא בקרא קמא נמי כפילא כתיב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three features does the baraita find",
+   "problem": "The baraita names two features: produce from produce and grown from the ground.",
+   "fix": "What two features does the baraita find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "פרי מפרי וגידולי קרקע"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "problem": "The names are garbled: the teaching is Rabbi Chiya bar Abba's in the name of Rabbi Yochanan; there is no Rabbi Yochanan bar Abba here.",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "בר אבא אמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "problem": "No line of the page rules like Rabbi Yochanan; his statement is cut off and no one disputes it here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר ר' יוחנן הטוען טענת גנב"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 12
+ },
+ "notChecked": []
+}
