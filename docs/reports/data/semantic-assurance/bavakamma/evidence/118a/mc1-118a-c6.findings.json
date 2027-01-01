@@ -1,0 +1,320 @@
+{
+ "reviewId": "mc1-118a-c6",
+ "daf": "118a",
+ "pageReading": "Lines 1-2: end of the previous amud's case (a robbed field with a cow lying in it, swept away): Rabbi Elazar follows his reasoning and the Rabbis theirs. 2-5 Mishnah: what was robbed, borrowed or deposited in a settled area may not be returned in the wilderness unless on condition of going out. 5-14 Gemara: contradiction from \"a loan is repaid anywhere\"; Abaye: it speaks of claiming; \"obvious\" answered by a conversation that is not a full condition (Rashi). 14-18 Mishnah: unsure whether he returned, liable; unsure whether it happened, exempt. 18-31: maneh claim against \"I do not know\": Rav Huna and Rav Yehuda liable, Rav Nachman and Rabbi Yochanan exempt; the Mishnah is raised and answered (no claim; duty to Heaven); Rabbi Chiyya bar Abba reports Rabbi Yochanan: liable when he comes to fulfill his duty to Heaven. 32-35 Mishnah: stolen lamb returned. 35-44: Rav, Shmuel, Rabbi Yochanan and Rav Chisda on knowledge and count. 44-45 Rava begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats",
+    "sugyot[0].authored.learning.coreMove",
+    "sugyot[0].authored.learning.resolution",
+    "sugyot[0].authored.learning.takeaway.text",
+    "sugyot[0].authored.argumentFlow[1].label",
+    "sugyot[0].authored.argumentFlow[1].text",
+    "sugyot[0].authored.prerequisiteKnowledge[0]",
+    "sugyot[0].authored.quizSeeds[0].question",
+    "sugyot[0].authored.quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דר' אלעזר לטעמיה ורבנן לטעמייהו"
+   },
+   "problem": "The one who follows his own reasoning against the Rabbis, and who holds that a field can be taken by robbery, is Rabbi Elazar (Rashi 1-2 also names him), not Rav Pappa. Rav Pappa is the one who explained the case on 117b.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[0].speaker",
+    "sugyot[0].authored.argumentFlow[1].speaker",
+    "sugyot[0].authored.argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rabbi Elazar (continued from 117b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דר' אלעזר לטעמיה ורבנן לטעמייהו"
+   },
+   "problem": "Rabbi Elazar is spoken about here, not speaking. The statement is the continuation of Rav Pappa's explanation named on 117b.",
+   "fix": "Rav Pappa (continued from 117b)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9",
+   "quote": "Rabbi Elazar explains that the case of the cow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דר' אלעזר לטעמיה ורבנן לטעמייהו"
+   },
+   "problem": "On 117b it is Rav Pappa who explains the case; Rabbi Elazar is the disputant. The two names are exchanged.",
+   "fix": "Rav Pappa explains that the case of the cow"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the robber did not acquire the field, and he did not acquire the cow in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ולרבנן לא קנה שדה ולא פרה שבה"
+   },
+   "problem": "This is Rashi's explanation; the Gemara says only that the Rabbis follow their reasoning.",
+   "fix": "Rashi explains: the robber did not acquire the field..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "For one who answers \"I do not know\" to a claim, the page speaks of two questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "והלה אומר איני יודע חייב בבא לצאת ידי שמים"
+   },
+   "problem": "This sentence belongs to the next topic (lines 14-31), not to the topic on lines 2-14.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the page speaks of three questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "חייב בבא לצאת ידי שמים"
+   },
+   "problem": "There are two questions, liability to pay and duty to Heaven, and the sentence itself lists two.",
+   "fix": "the page speaks of two questions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three pairs of Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "רב הונא ורב יהודה אמרי חייב ור\"נ ור' יוחנן אמרי פטור"
+   },
+   "problem": "Only two pairs of Sages disagree.",
+   "fix": "two pairs of Sages"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.learningBlocker",
+    "sugyot[2].authored.misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אבל אם אמר לו איני יודע אם גזלתיך"
+   },
+   "problem": "The Mishnah has two cases: unsure whether he returned, and unsure whether it happened. The fields themselves describe only two.",
+   "fix": "two cases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "disagrees to this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אפילו מאן דפטר ליה מדיני אדם מודה דחייב"
+   },
+   "problem": "Rashi says that even the one who exempts him in human law agrees.",
+   "fix": "agrees to this"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Rav Nachman and Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "א\"ר חייא בר אבא א\"ר יוחנן האומר לחבירו"
+   },
+   "problem": "The statement is reported by Rabbi Chiyya bar Abba in the name of Rabbi Yochanan. Rav Nachman is not named here.",
+   "fix": "Rabbi Chiyya bar Abba, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Huna's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "רב הונא ורב יהודה אמרי חייב ור\"נ ור' יוחנן אמרי פטור"
+   },
+   "problem": "The page does not decide this dispute, as the resolution field says.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "to accept it in the wilderness. Gemara: \"May be claimed\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "פרה רבוצה כו'. וגזלן לא משכה והוי כקרקעות"
+   },
+   "problem": "The English belongs to Rashi line 10.",
+   "fix": "\"A cow lying etc.\" - and the robber did not pull it, and it is like land. And according to Rabbi Elazar, who says"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "\"A cow lying etc.\" - and the robber did not pull it, and it is like land. And according to Rabbi Elazar, who says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לקבלו במדבר: גמ' ניתנה ליתבע"
+   },
+   "problem": "The English belongs to Rashi line 1.",
+   "fix": "to accept it in the wilderness. Gemara: \"May be claimed\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "it is a full condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דאע\"ג דלא תנאי גמור הוא"
+   },
+   "problem": "The negation is missing: it is not a full condition.",
+   "fix": "it is not a full condition"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "he is exempt when he comes to fulfill his duty to Heaven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "חייב בבא לצאת ידי שמים"
+   },
+   "problem": "Rashi says he is liable.",
+   "fix": "he is liable when he comes to fulfill his duty to Heaven"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 545,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}
