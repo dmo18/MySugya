@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "58a",
- "candidateFingerprint": "88c1aad989fe7ef98fa6b7b86ba4db25da5c06ffae74146cbd6d1301aa98c4cd",
+ "candidateFingerprint": "4aca559f96f141687105d98139648126541d3384104ac463693820833f866bf0",
  "layerFingerprints": {
-  "writeup": "0e595ce02154c33a608d2f0015cdcc8bf90037644f83360963b904ed9440d237",
+  "writeup": "5da1dd1b5b616f3dceda5f8685541f01951d59a62be828aebb8f1b386071e5aa",
   "rashiEn": "57c176871ca87236a7969f0f4e23e236d32ba466a4d6ac71739f7077e494fa18",
   "rashiLink": "3914662a8af405da280e8758c2557b9ff9f99a5cda553bbb6b31a2d39117578f",
   "segmentEn": "aed49e204318ba06e5d80138627c61687c45193773192e0055208628ea45d039",
@@ -134,27 +134,106 @@
     "handback": "1758de6e4fe0bf15a85ad5003af42950599376c13bf7862ccf3d8be8d7c8c4e7"
    },
    "ledgerEntries": 198,
-   "ledgerClaims": 445,
+   "ledgerClaims": 445
+  },
+  {
+   "reviewId": "mc1-58a-c3",
+   "contextId": "a8d85179243b29063",
+   "role": "confirmation",
+   "candidateFingerprint": "4aca559f96f141687105d98139648126541d3384104ac463693820833f866bf0",
+   "reviewerModel": "opus",
+   "agentId": "a8d85179243b29063",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "82abf86de0eca91554de56749059bce12d6eccc09a9b644324da0781d1cde1bf",
+    "handback": "7c7b2d6e6f447ae969a0de58e7d00b684a4bc1047ac965b7dad53a38414aeb23",
+    "key": "c861bd957ffc8fdbfb06b5c42e50491e6c00ee6c9cdd699898c0e04cdd785f0f"
+   }
+  },
+  {
+   "reviewId": "mc1-58a-c4",
+   "contextId": "a882d04d790544bde",
+   "role": "confirmation",
+   "candidateFingerprint": "4aca559f96f141687105d98139648126541d3384104ac463693820833f866bf0",
+   "reviewerModel": "sonnet",
+   "agentId": "a882d04d790544bde",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F34"
+    ]
+   },
+   "evidence": {
+    "findings": "8eddf2c1aa5db57dd9519b83bc38005d11de70b2df13f6180403e85f585074df",
+    "handback": "6c89a56de19e299b83dc826fd422e11f43307735b1a57ab44ddb366b5b695dbe",
+    "key": "4a20a498ba992e55cbb93195eeaf230694cf4e7457eba0d8141c366dd5e8ac88"
+   }
+  },
+  {
+   "reviewId": "mc1-58a-l2",
+   "contextId": "af50330687728a39a",
+   "role": "ledger",
+   "candidateFingerprint": "4aca559f96f141687105d98139648126541d3384104ac463693820833f866bf0",
+   "reviewerModel": "sonnet",
+   "agentId": "af50330687728a39a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "2d43d25db1bcbb4ff3394c2c437cf2efb510cd4ff81975f218f76a480e8c87b5",
+    "handback": "5d41e82e7ed53b902db07d80d33976ea12649868ee818b7ca8c887e37fc73b0c"
+   },
+   "ledgerEntries": 198,
+   "ledgerClaims": 377,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "49ffd04cd71b0cbcabae8cc41c414c1baf2ee6b12dcb3f546471aee2deca7ee5",
- "independentRulingsSha256": "b309585342c66452506d3d3f5d99d80950d8df672a632f6e6a56875cdb5ca6ed",
+ "adjudicationSha256": "96875cdccc7269f4982dd0b5cd5342c3ceb4585d716e5e1f350e9b35775472e9",
+ "independentRulingsSha256": "8bcc88e5198e70e70964efe003a5eb992838bd449dc340184fd9a093fd463994",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-58a-d1 F125",
   "mc1-58a-c1 F17",
-  "mc1-58a-c2 F14"
+  "mc1-58a-c2 F14",
+  "mc1-58a-c3 F15",
+  "mc1-58a-c4 F34"
  ],
  "ownerLayerFlags": [
   "mc1-58a-d1 F125 segments[yoma-058a-l28].en: Rashi explains זולף as pouring or draining the water out of the trough into a flask, not sprinkling.",
   "mc1-58a-d2 F34 segments[yoma-058a-l28].en: זולף here is pouring off the water (Rashi: draining), not sprinkling.",
   "mc1-58a-c1 F17 segments[yoma-058a-l28].en: Rashi explains זולף as drawing off and emptying the trough's water into a flask, not sprinkling. The write-up's 'pours off gradually' is right, and the shown English differs from it.",
-  "mc1-58a-c2 F14 segments[yoma-058a-l28].en: Here the word means pouring or drawing off the water from the trough (Rashi lines 33 to 36), not sprinkling; the write-up says 'pours off'."
+  "mc1-58a-c2 F14 segments[yoma-058a-l28].en: Here the word means pouring or drawing off the water from the trough (Rashi lines 33 to 36), not sprinkling; the write-up says 'pours off'.",
+  "mc1-58a-c3 F15 (S2), segments[yoma-058a-l28].en: Hebrew: זולף והולך. The English says that he sprinkles; Rashi explains that he pours the water off. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi.",
+  "mc1-58a-c4 F34 (S2), segments[yoma-058a-l28].en: Hebrew: זולף והולך. The English says that he sprinkles; Rashi explains that he pours the water off. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page by these reviewers; a separate scan check of the printed pages covers them.",
@@ -164,6 +243,7 @@
   "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it."
+  "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what each side holds about mixing the bloods, how the proof about the basins works and why it is turned aside, what a foot has to do with it, and which offering the handful belongs to."
  ]
 }

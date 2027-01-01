@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-37b-c3",
+ "daf": "37b",
+ "pageReading": "L1-4: Abaye: golden handles are of knives; objection from a list with both vessels' and knives' handles; Abaye: axes and hatchets. L4-11: Helene's chandelier sparks at sunrise mark Shema time; objection: watch early, ma'amad late; Abaye: for the rest of the people in Jerusalem. L12-19: her tablet: infer a scroll may be written for a child; Reish Lakish in the name of R. Yannai: alef-bet; objection \"what is written\" read as \"like what is written\"; second objection quotes the words; answer begins \"there\" and is cut off (catchword L20).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye's three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "תרגומא אביי בקתתא דנרגי וחציני"
+   },
+   "problem": "Abaye gives two explanations: handles of knives (line 1), then handles of axes and hatchets (line 4). No third is on the page.",
+   "fix": "Abaye's two explanations"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states these as the handles of axes and sickles.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ידות הקרדומות ומגלות"
+   },
+   "problem": "It is Rashi who explains the words as handles of axes and sickles; the Gemara says נרגי וחציני.",
+   "fix": "Rashi explains these as the handles of axes and sickles."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "handles of vessels and handles of knives as three items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וידות כלים וידות סכינין של יום הכפורים"
+   },
+   "problem": "Handles of vessels and handles of knives are two items.",
+   "fix": "as two items"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The Gemara tries to prove from the tablet that one may write a scroll for a child to learn from.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "לשאר עמא דבירושלים"
+   },
+   "problem": "From this sentence on the takeaway is about the tablet (lines 12 to 19), another topic. This topic ends at line 11 with the chandelier and Shema.",
+   "fix": "Delete everything after the first sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three groups did not recite at the time the sparks showed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מפני שאנשי משמר משכימין ואנשי מעמד מאחרים"
+   },
+   "problem": "Only two groups are named: the watch and the ma'amad.",
+   "fix": "these two groups"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yannai in the name of Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר ר\"ל משום רבי ינאי באלף בית"
+   },
+   "problem": "The names are swapped throughout: Reish Lakish speaks in the name of Rabbi Yannai. The summary and glossary have it right.",
+   "fix": "Reish Lakish in the name of R. Yannai (and \"Reish Lakish\" where the topic says R. Yannai alone)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The teaching lists handles of vessels and handles of knives as two items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אימא רואה וכותב כמה שכתוב בטבלא"
+   },
+   "problem": "The second sentence belongs to the topic of the golden handles (lines 1 to 4), not to the tablet.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 invented ruling",
+   "quote": "Reish Lakish's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "מיתיבי כשהוא כותב רואה וכותב מה שכתוב בטבלא ומה כתוב בטבלא"
+   },
+   "problem": "No ruling is stated, and the topic is unresolved on this amud: the second objection to Reish Lakish is still being answered at its foot.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "that they should watch and stand over their offering;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ומגלות ניצוצות זהרורית שהחמה זורחת מן המזרח"
+   },
+   "problem": "The English of Rashi 4 and Rashi 14 is exchanged.",
+   "fix": "Rashi 4: and sickles. Sparks - a glow, when the sun rises from the east and slants toward the entrance. Rashi 14: that they should watch and stand over their offering;"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "that begin the words. When he writes - the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ההיכל שהוא לצד מערבי שהגיע"
+   },
+   "problem": "The English of Rashi 5 and Rashi 22 is exchanged.",
+   "fix": "Rashi 5: of the Sanctuary, which is on the western side. That the time had arrived. Rashi 22: that begin the words. When he writes - the priest"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P1",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בסירוגין"
+   },
+   "problem": "The entry is only the catchword, the first word of the next amud, and is not a comment of its own; the \"not\" is missing.",
+   "fix": "it is not a comment of its own"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 53,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed page"
+ ]
+}

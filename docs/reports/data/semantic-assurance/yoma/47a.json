@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "47a",
- "candidateFingerprint": "9945efadcc1da7d98d183a4e42e12f065af7aebc95e87735e844de15f857a8ec",
+ "candidateFingerprint": "59292372bacc8f58dcd97c430d4cb09f298ca4359a25d31b7a1071ceb902dba6",
  "layerFingerprints": {
-  "writeup": "b95b7ac2fdddab7cf8a949f2e70ace4b15beb68ad3d301a59305711936d03f01",
+  "writeup": "68cf4065a7d95d58ffd362981cc21f6041a35a5be73e3342f00a1e803af99ba3",
   "rashiEn": "9fd612a86ccae1beb09313d5d38f94123ad796c53ad57d4d132e67724a0a83e1",
   "rashiLink": "554c0b7205dbe4da456f3b6e904bc5cd8ba4a834312c190247af6046a1be384c",
   "segmentEn": "ac603e3d3cbbbcd83f7ec0b2a26ee9defcae459059ed3799f2084516d67370b8",
@@ -211,16 +211,83 @@
     "handback": "231ba401d0249c77c49a83f1b372ceb251d572f564fdcbf78c4ac1a8e7c6b47d"
    },
    "ledgerEntries": 302,
-   "ledgerClaims": 692,
+   "ledgerClaims": 692
+  },
+  {
+   "reviewId": "mc1-47a-c6",
+   "contextId": "af9ab6a101ef60866",
+   "role": "confirmation",
+   "candidateFingerprint": "59292372bacc8f58dcd97c430d4cb09f298ca4359a25d31b7a1071ceb902dba6",
+   "reviewerModel": "opus",
+   "agentId": "af9ab6a101ef60866",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "84e1b14f37ab7cd318620c84a98348b050a5f4209e0d2efbe5d63e40c1b776eb",
+    "handback": "401e7d7ccd9275a4cfe708dc2f89bdedaa18191391379c6631cf39f57928e9da",
+    "key": "3a87bd1862b0ae4a083c031064fcdd33249a8c70faa537b57a92c6abf8dfbd05"
+   }
+  },
+  {
+   "reviewId": "mc1-47a-c7",
+   "contextId": "aed9ec943235a971f",
+   "role": "confirmation",
+   "candidateFingerprint": "59292372bacc8f58dcd97c430d4cb09f298ca4359a25d31b7a1071ceb902dba6",
+   "reviewerModel": "sonnet",
+   "agentId": "aed9ec943235a971f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7e15a411f5cc0c6709ae171708dad9bb7041a8d769805646c1a860276963a79a",
+    "handback": "c8f9ef1bccc36236ebc0771854ef98cc1db51d43d6505d416198679058a14bd5",
+    "key": "107e2ea95f829db3ca822267234bc438fad0e24d8526a3d1248550b88a61f0a1"
+   }
+  },
+  {
+   "reviewId": "mc1-47a-l3",
+   "contextId": "a52cade7d2d88c16b",
+   "role": "ledger",
+   "candidateFingerprint": "59292372bacc8f58dcd97c430d4cb09f298ca4359a25d31b7a1071ceb902dba6",
+   "reviewerModel": "sonnet",
+   "agentId": "a52cade7d2d88c16b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "bb7124faac2e9228337c257082741cb0169c9575dbe0f0bb2cf070b1665310f3",
+    "handback": "b406dc641c959bb665cd5777d95362cdae4799d4004020fccc3ba61c9da0c4b4"
+   },
+   "ledgerEntries": 302,
+   "ledgerClaims": 512,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "2f6e6153101a96153e0da699e2dbf32a8bfa135c8af0dd47ca5bf92b86b0e5eb",
- "independentRulingsSha256": "441a94a31c9eda0940b24f61ea63b0f484e4c1d44f001e138408d9c16b800990",
+ "adjudicationSha256": "09179063ba75e5ed602c04abcb4c754a1ee6ec441c0ba40a925d2adc84cb8abc",
+ "independentRulingsSha256": "22a339103ee7c4c6a2c731f1283729cdf043a83fbd91d9debe9feb541ce63b6b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -235,6 +302,7 @@
   "The Rashi helper English of 41a to 50b was corrected in one batch pull request (docs/reports/rashi-step6-batch-measured-41a-50b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md).",
   "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text.",
-  "Adjudicator mc1-47a-i3 ruled only on reviewer S3 findings of an earlier version, in one session that did the same for four other pages."
+  "Adjudicator mc1-47a-i3 ruled only on reviewer S3 findings of an earlier version, in one session that did the same for four other pages.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that the incense is the \"native\" and the coals the \"stranger\", what zeritani and zeraztani mean and how the two verses differ, why the brother served, and Rashi's verse about modesty."
  ]
 }

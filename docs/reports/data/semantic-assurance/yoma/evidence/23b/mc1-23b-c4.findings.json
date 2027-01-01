@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-23b-c4",
+ "daf": "23b",
+ "pageReading": "L1-3 end of the baraita: Jerusalem brings no egla arufa; striker known; said to increase weeping. L3-12 father's words; purity of vessels over blood; dilemma; Manasseh verse: bloodshed cheapened. L12-24 baraita: other garments, sacred but lesser; R. Eliezer: blemished priests; school of R. Yishmael. L24-36 Reish Lakish vs R. Yochanan on lifting; two garments. L36-45 tannaitic parallel: R. Yehuda, R. Dosa, Rebbi's two refutations; Rebbi's reading cut off; L46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[11].label",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[12].label",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yishmael",
+   "problem": "The names are swapped: it is Rabbi Dosa who includes the High Priest's garments and whom Rebbi refutes; the cooking-clothes teaching is of the school of Rabbi Yishmael (דתנא דבי רבי ישמעאל, line 23).",
+   "fix": "Rabbi Dosa for the tannaitic reading and the refutations; the school of Rabbi Yishmael for the cooking clothes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבי דוסא אומר לרבות בגדי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah the teaching chose to cite",
+   "problem": "What is cited is a verse (II Kings 21:16), not a Mishnah.",
+   "fix": "from the verse the teaching chose to cite",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "וגם דם נקי שפך מנשה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah (continued from 23a)",
+   "problem": "The words complete a baraita quoted at the foot of 23a (והתניא עשרה דברים נאמרו בירושלים), not a Mishnah.",
+   "fix": "The baraita (continued from 23a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אינה מביאה עגלה ערופה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "is there any service invalid in two garments",
+   "problem": "The Hebrew asks whether any service is VALID in two garments.",
+   "fix": "is there any service valid in two garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "עבודה שכשירה בשני כלים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita accepts that",
+   "problem": "The baraita rejects the reading of ordinary clothes.",
+   "fix": "The baraita rejects that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "מה להלן בגדי קודש אף כאן בגדי קודש"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "The Gemara reads the lesson that purity of vessels weighed on them more than bloodshed",
+   "problem": "This conclusion is of lines 1-12, outside this topic (lines 12-46).",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "וגם דם נקי שפך מנשה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "problem": "No line rules like Rabbi Yehuda, and the amud decides nothing.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "להביא מצנפת ואבנט להרמה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that the priests' tunics should be to the measure of his own height",
+   "problem": "This English belongs to Rashi 51.",
+   "fix": "the ash. The verse teaches: 'his garments, garments'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "תלמוד לומר בגדיו בגדים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the ash. The verse teaches: 'his garments, garments'",
+   "problem": "This English belongs to Rashi 25.",
+   "fix": "that the priests' tunics should be to the measure of his own height,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שיהא כתונת כהנים למדת קומתו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "that it does require four",
+   "problem": "The Hebrew says it does NOT require four.",
+   "fix": "that it does not require four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאינה צריכה ארבעה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "which are invalid for an ordinary priest all year",
+   "problem": "The Hebrew says they are VALID for an ordinary priest all year.",
+   "fix": "which are valid for an ordinary priest all year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שכשרין להדיוט כל השנה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 291,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "24a topic id in relatedSugyot",
+  "23a father narrative beyond the context lines"
+ ]
+}

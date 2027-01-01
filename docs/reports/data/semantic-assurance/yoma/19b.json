@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "19b",
- "candidateFingerprint": "0aa280c27953a77230dadfd0e1097aa400f6efe8075faaf6381c76041f3c9f69",
+ "candidateFingerprint": "1b55b63df8a7f66f961b6b4d2fa58706a990bfb5d16679f270e9d6f7c5b8b560",
  "layerFingerprints": {
-  "writeup": "47f3ebe832b1087cfc037d6b67cc8422b079831b380b773967b35735f978e1f6",
+  "writeup": "9b57e3267fcee84cc34966fe7aec674150c147f3549aa6a67365d042b9a975bf",
   "rashiEn": "96233b04f9e2c094ffa45df42154eb256cf0b2c57f2e894563d95bdf9172a04e",
   "rashiLink": "a6c04a21b881146db31c6bd6024ae7fa13be2f4860547c7be4df3cfeef30dd6b",
   "segmentEn": "4dace9e5a0afdb729974a490c0a64bcfc5c63b601d808e5c57edfe106da2dcca",
@@ -122,23 +122,111 @@
     "handback": "abbed494ee221aaf2d42ee2295e436e75bf136a58faa2604210cd9bb4c9ce24e"
    },
    "ledgerEntries": 207,
-   "ledgerClaims": 536,
+   "ledgerClaims": 536
+  },
+  {
+   "reviewId": "mc1-19b-c3",
+   "contextId": "a8d85179243b29063",
+   "role": "confirmation",
+   "candidateFingerprint": "1b55b63df8a7f66f961b6b4d2fa58706a990bfb5d16679f270e9d6f7c5b8b560",
+   "reviewerModel": "opus",
+   "agentId": "a8d85179243b29063",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 3,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15",
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "228774e50af89b0a4410ca6f845ea11abad8f65e44253d046651c39fef4da43c",
+    "handback": "7c7b2d6e6f447ae969a0de58e7d00b684a4bc1047ac965b7dad53a38414aeb23",
+    "key": "0295041cf7eb761beb184447d93ff8f2543628b5ed3207d8b5d5f62313798f6a"
+   }
+  },
+  {
+   "reviewId": "mc1-19b-c4",
+   "contextId": "a882d04d790544bde",
+   "role": "confirmation",
+   "candidateFingerprint": "1b55b63df8a7f66f961b6b4d2fa58706a990bfb5d16679f270e9d6f7c5b8b560",
+   "reviewerModel": "sonnet",
+   "agentId": "a882d04d790544bde",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F22"
+    ]
+   },
+   "evidence": {
+    "findings": "fac480d2245cf62d86198421d04bb6e0aaeb6c7e6285a4e1b263eca31f7b3e62",
+    "handback": "6c89a56de19e299b83dc826fd422e11f43307735b1a57ab44ddb366b5b695dbe",
+    "key": "ce8c2fba3566f3311e143e067f9b590fe7b58386073f69aa1a8a9acc90eb9cb6"
+   }
+  },
+  {
+   "reviewId": "mc1-19b-l2",
+   "contextId": "af50330687728a39a",
+   "role": "ledger",
+   "candidateFingerprint": "1b55b63df8a7f66f961b6b4d2fa58706a990bfb5d16679f270e9d6f7c5b8b560",
+   "reviewerModel": "sonnet",
+   "agentId": "af50330687728a39a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "142fdac9953ed7341ea2dba9ddb2be7413a230b54aac9ab4e02f1be71dbd6814",
+    "handback": "5d41e82e7ed53b902db07d80d33976ea12649868ee818b7ca8c887e37fc73b0c"
+   },
+   "ledgerEntries": 207,
+   "ledgerClaims": 475,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "d0e1b1461055ba7cb8dc6f0c9ed7c97182d8ada13ba75c6ad237b7bb01dd7b52",
- "independentRulingsSha256": "8077756cccc3f355dc1c671f7469d1263c51dc83c606e54db90519268c88823a",
+ "adjudicationSha256": "38b1b62c0b4f411efa00b6ad832f17e0ccf43dd3550959c8f2d8e6ac439f2188",
+ "independentRulingsSha256": "907a5444b771b2038fc5d5acbcbf5c4a980586f8d96211cc6881018a80261f51",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 6
+  "S3": 1
  },
+ "ownerFlaggedFindings": [
+  "mc1-19b-c3 F14",
+  "mc1-19b-c3 F15",
+  "mc1-19b-c3 F16",
+  "mc1-19b-c4 F22"
+ ],
  "ownerLayerFlags": [
   "segments[yoma-019b-l40].en and [l42].en: Sefaria's plain-text gloss says the tzerada is the middle finger; Rashi 54-55 on the page says the finger next to the thumb (\"באצבע הסמוכה לגודל\").",
   "segments[yoma-019b-l22].en: \"Rabbi Zekharya bar Kefutal\" where the Hebrew (line 24-25) reads \"בן קפוטל\".",
   "segments[yoma-019b-l34].en: reads \"bam and not in prayer\" as a rule on interrupting; Rashi 36-40 (She'iltot) reads it as Shema said audibly, prayer in a whisper. A different reading, not necessarily an error; the write-up gives Rashi's reading as Rashi's.",
   "segments[yoma-019b-l47].en: plain-text gloss \"but instead engaged in Torah study\" is not on the page (line 47-48 says only they did not sleep so the High Priest would hear noise).",
-  "segments[yoma-019b-l45].en: plain-text gloss \"which may not be played on a Festival\" is not on the page."
+  "segments[yoma-019b-l45].en: plain-text gloss \"which may not be played on a Festival\" is not on the page.",
+  "mc1-19b-c3 F14 (S1), segments[yoma-019b-l42].en: Hebrew: צרתה דדא מאי היא גודל. The gloss says the middle finger; Rashi says that it is the finger next to the thumb. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi.",
+  "mc1-19b-c3 F15 (S1), segments[yoma-019b-l40].en: Hebrew: באצבע צרדא. The gloss says the middle finger; Rashi says that it is the finger next to the thumb. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi.",
+  "mc1-19b-c3 F16 (S2), segments[yoma-019b-l34].en: Hebrew: בם ולא בתפלה. The gloss reads this as leave to interrupt; Rashi reads it as saying Shema aloud, while prayer is whispered. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi.",
+  "mc1-19b-c3 F17 (S3), segments[yoma-019b-l22].en: Hebrew: רבי זכריה בן קפוטל. Sefaria's English has \"bar\" for \"ben\"; the same man and the same sense. Logged.",
+  "mc1-19b-c4 F22 (S2), segments[yoma-019b-l34].en: Hebrew: בם ולא בתפלה. The gloss reads this as leave to interrupt; Rashi reads it as saying Shema aloud, while prayer is whispered. Sefaria's English, owner layer; flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -148,6 +236,7 @@
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
  ],
  "notes": [
-  "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English."
+  "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: who speaks to whom in the oath, how the Sadducees read the verses about the incense, which paragraph of Shema each teaching speaks of, which finger the tzerada is, and why Nehardea is named."
  ]
 }

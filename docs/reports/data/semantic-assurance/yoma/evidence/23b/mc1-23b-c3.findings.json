@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-23b-c3",
+ "daf": "23b",
+ "pageReading": "L1-3: Jerusalem brings no egla arufa, and the striker was known; it was said to increase weeping. L3-12: the boy's father; purity of vessels weighed more than bloodshed; dilemma, resolved from Manasseh's verse: bloodshed had become light. L12-24: baraita on other garments: sacred but lesser; R. Eliezer: blemished priests may carry out; school of R. Yishmael on cooking clothes. L24-36: Reish Lakish: dispute also in lifting, no service in two garments; R. Yochanan: lifting is a service by all, mitre and belt implied; middo and \"upon his flesh\". L36-45: proposed tannaitic parallel: R. Yehuda, R. Dosa, Rebbi's two refutations; his own reading cut off. L46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different faults",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "שפיכות דמים הוא דזל אבל טהרת כלים כדקיימא קיימא או דילמא"
+   },
+   "problem": "The dilemma has two sides: bloodshed had become light, or purity of vessels had become severe. The text says three and lists two.",
+   "fix": "two different faults"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ועוד לא נודע מי הכהו כתיב והא נודע מי הכהו"
+   },
+   "problem": "Two reasons are given: Jerusalem does not bring one, and here the striker was known. The step on line 2 itself calls the latter the second reason.",
+   "fix": "two reasons"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The baraita reads 'other garments' as sacred but lesser garments for carrying out the ash.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "וגם דם נקי שפך מנשה שמע מינה שפיכות דמים הוא דזל"
+   },
+   "problem": "From this sentence on the takeaway is about the garments and lifting the ash (line 12 on), the next topic, not this one.",
+   "fix": "Delete everything after the first sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, contradicts the previous amud",
+   "quote": "a baraita tells of three priests racing up the ramp",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בא אביו של תינוק ומצאו כשהוא מפרפר"
+   },
+   "problem": "The context lines of 23a (line 37) say מעשה בשני כהנים, two priests, of whom one stabbed the other.",
+   "fix": "two priests racing up the ramp"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The Gemara reads the lesson that purity of vessels weighed on them more than bloodshed as a decline in regard for bloodshed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אלא מה תלמוד לומר ילבש"
+   },
+   "problem": "The last sentence belongs to the first topic (lines 5 to 12). Nothing in lines 12 to 45 speaks of bloodshed or Manasseh.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "on how to read the Mishnah's naming of only the tunic and the trousers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "גלי רחמנא בכתונת ומכנסים"
+   },
+   "problem": "The garments are named by the verse (the Torah), not by a Mishnah.",
+   "fix": "on how to read the verse's naming of only the tunic and the trousers"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "(Reish Lakish, as The Gemara states)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "ולרשב\"ל דאמר דווקא כתבינהו ולמימרא דאינה צריכה ארבעה"
+   },
+   "problem": "That the two garments are written precisely, so that four are not required, is Rashi's explanation, not the Gemara's words.",
+   "fix": "(Reish Lakish, as Rashi explains)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "this teaches that lifting is not invalid in his own non-sacred clothes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולימדך שאינה כשירה בבגדי חול שלו"
+   },
+   "problem": "Rashi says lifting is NOT valid in his own ordinary clothes; the step says the opposite.",
+   "fix": "this teaches that lifting is not valid in his own non-sacred clothes"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 invented ruling",
+   "quote": "Rabbi Eliezer's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "רבי אליעזר אומר אחרים והוציא לימד על הכהנים בעלי מומין"
+   },
+   "problem": "No ruling is given between Rabbi Eliezer and the first view, and the topic's own resolution says nothing is decided about lifting on this amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed negative",
+   "quote": "and Jerusalem is an inheritance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואין ירושלים ירושה"
+   },
+   "problem": "The negative is dropped: Jerusalem is NOT an inheritance.",
+   "fix": "and Jerusalem is not an inheritance"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed ruling",
+   "quote": "which are invalid for an ordinary priest all year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שכשרין להדיוט כל השנה"
+   },
+   "problem": "The Hebrew says they are valid (כשרין) for an ordinary priest all year.",
+   "fix": "which are valid for an ordinary priest all year"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "Catchword: 'To include' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "הנך תרתי דרשות מלשון המקרא ששינה בלשונו"
+   },
+   "problem": "The English of Rashi 59 and Rashi 65 is exchanged: 59 is a full line of comment, and 65 is the catchword לרבות.",
+   "fix": "Exchange the two English texts back."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-023b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn loose gloss",
+   "quote": "so that one would not think that taking out the ashes may be performed",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-023b-l29",
+    "quote": "גלי רחמנא בכתונת ומכנסים"
+   },
+   "problem": "The verse and Rabbi Yochanan's answer are about lifting (removing) the ash from the altar, which this page keeps apart from carrying it out; \"taking out\" blurs the two.",
+   "fix": "so that one would not think that the removal of the ashes may be performed",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 edge",
+   "quote": "46",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "לרבות"
+   },
+   "problem": "Line 46 holds only the catchword; the last words of the topic stand on line 45.",
+   "fix": "endVilnaLine 45",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 38,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed page"
+ ]
+}

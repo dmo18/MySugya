@@ -1,20 +1,22 @@
 {
   "schemaVersion": "1.0",
   "type": "measured-batch",
-  "module": "bavakamma",
+  "module": "yoma",
   "pages": [
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "10b",
+      "module": "yoma",
+      "daf": "70a",
       "sugyaIds": [
-        "bavakamma-010b-s01",
-        "bavakamma-010b-s02",
-        "bavakamma-010b-s03",
-        "bavakamma-010b-s04"
+        "yoma-070a-s01",
+        "yoma-070a-s02",
+        "yoma-070a-s03",
+        "yoma-070a-s04",
+        "yoma-070a-s05",
+        "yoma-070a-s06"
       ],
-      "firstReviewId": "mc1-10b-c1",
+      "firstReviewId": "mc1-70a-c3",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -26,16 +28,17 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "109b",
+      "module": "yoma",
+      "daf": "47a",
       "sugyaIds": [
-        "bavakamma-109b-s01",
-        "bavakamma-109b-s02",
-        "bavakamma-109b-s03",
-        "bavakamma-109b-s04",
-        "bavakamma-109b-s05"
+        "yoma-047a-s01",
+        "yoma-047a-s02",
+        "yoma-047a-s03",
+        "yoma-047a-s04",
+        "yoma-047a-s05",
+        "yoma-047a-s06"
       ],
-      "firstReviewId": "mc1-109b-c1",
+      "firstReviewId": "mc1-47a-c3",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -47,16 +50,14 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "93a",
+      "module": "yoma",
+      "daf": "37b",
       "sugyaIds": [
-        "bavakamma-093a-s01",
-        "bavakamma-093a-s02",
-        "bavakamma-093a-s03",
-        "bavakamma-093a-s04",
-        "bavakamma-093a-s05"
+        "yoma-037b-s01",
+        "yoma-037b-s02",
+        "yoma-037b-s03"
       ],
-      "firstReviewId": "mc1-93a-c3",
+      "firstReviewId": "mc1-37b-c1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -68,14 +69,13 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "73a",
+      "module": "yoma",
+      "daf": "23b",
       "sugyaIds": [
-        "bavakamma-073a-s01",
-        "bavakamma-073a-s02",
-        "bavakamma-073a-s03"
+        "yoma-023b-s01",
+        "yoma-023b-s02"
       ],
-      "firstReviewId": "mc1-73a-c1",
+      "firstReviewId": "mc1-23b-c1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -87,16 +87,13 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "18b",
+      "module": "yoma",
+      "daf": "22a",
       "sugyaIds": [
-        "bavakamma-018b-s01",
-        "bavakamma-018b-s02",
-        "bavakamma-018b-s03",
-        "bavakamma-018b-s04",
-        "bavakamma-018b-s05"
+        "yoma-022a-s01",
+        "yoma-022a-s02"
       ],
-      "firstReviewId": "mc1-18b-c3",
+      "firstReviewId": "mc1-22a-c3",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -108,16 +105,12 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "114b",
+      "module": "yoma",
+      "daf": "29b",
       "sugyaIds": [
-        "bavakamma-114b-s01",
-        "bavakamma-114b-s02",
-        "bavakamma-114b-s03",
-        "bavakamma-114b-s04",
-        "bavakamma-114b-s05"
+        "yoma-029b-s01"
       ],
-      "firstReviewId": "mc1-114b-c1",
+      "firstReviewId": "mc1-29b-c1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -129,14 +122,33 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "bavakamma",
-      "daf": "103a",
+      "module": "yoma",
+      "daf": "19b",
       "sugyaIds": [
-        "bavakamma-103a-s01",
-        "bavakamma-103a-s02",
-        "bavakamma-103a-s03"
+        "yoma-19b-s01",
+        "yoma-19b-s02",
+        "yoma-19b-s03"
       ],
-      "firstReviewId": "mc1-103a-c1",
+      "firstReviewId": "mc1-19b-c1",
+      "policy": {
+        "sourceFirst": true,
+        "independentSecondPassRequired": true,
+        "rawSourceImmutable": true,
+        "rashiTranslationsImmutable": true,
+        "certificationRegistryRequired": true
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "type": "semantic-daf-repair",
+      "module": "yoma",
+      "daf": "58a",
+      "sugyaIds": [
+        "yoma-058a-s01",
+        "yoma-058a-s02",
+        "yoma-058a-s03"
+      ],
+      "firstReviewId": "mc1-58a-c1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,

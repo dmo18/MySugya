@@ -1,0 +1,3129 @@
+{
+ "module": "yoma",
+ "daf": "29b",
+ "candidateFingerprint": "f7122e6c1cdeeb2ce22f7f9a5d3b402292438a602deef23e5aaacbde9b2feb53",
+ "topics": [
+  {
+   "sugyaId": "yoma-029b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 22
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "29a",
+    "startVilnaLine": 29,
+    "endVilnaLine": 32,
+    "justification": "Line 1 opens mid-discussion (נהדרה), answering 29a lines 29-32 on the handful taken at night; only the background item rests on them."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Flow, whats and learning fields read against lines 1-22; no wrong leftover."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbi Zeira, Rava, Ravina, Mar Zutra/Rav Ashi and Rabbi Abba against lines 8, 13, 17, 18, 22."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Every field names the same speaker for each move."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway and anchor match the two-level answer and night/day rule."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Rabbi Abba's answer is said to be cut off; no result claimed for it."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for 30a matter in the last step and summary; none is stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Background on 29a is confined to prerequisite 0; Rashi material is marked."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Three quiz pairs checked against lines 1-3, 13-16 and 17-20."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "This topic has no bottom line field to check."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary follows the order of lines 1-23."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Learner question, tension, move, blocker and resolution checked against lines 1-22."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three corrections checked at lines 1-3, 7-8 and 13-16."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-topic entry exists."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Contrast and sequence items match Rava's rule and the two replies."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step ids correspond to lines 1-20 of this amud."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara claims rest on lines 1-22; catchword cited only in page summary or the cut-off note."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The handful taken from a meal-offering. Rashi: it requires placement in a service vessel, and once consecrated there as the handful it does not revert, so the rest of the meal-offering becomes the remainder (shirayim).",
+     "claims": [
+      {
+       "claim": "placement in a vessel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקומץ טעון מתן כלי"
+       }
+      },
+      {
+       "claim": "does not revert",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אינו חוזר להיות טבל כמנחה שלא נקמצה"
+       }
+      },
+      {
+       "claim": "rest becomes remainder",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אינך הוו שירים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "קֹמֶץ",
+     "claims": [
+      {
+       "claim": "the handful",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לשם קומץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kometz",
+     "claims": [
+      {
+       "claim": "kometz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקומץ טעון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Service vessels of the Temple. The answer on lines 2 to 3: they consecrate what is placed in them even not at its time.",
+     "claims": [
+      {
+       "claim": "consecrate even not at their time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין אפילו שלא"
+       }
+      },
+      {
+       "claim": "time (continued)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בזמנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "כְּלֵי שָׁרֵת",
+     "claims": [
+      {
+       "claim": "service vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "kelei sharet",
+     "claims": [
+      {
+       "claim": "kelei sharet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Consecrated to be disqualified: the Gemara's answer on lines 7 to 8, that something not consecrated to be offered may still be consecrated enough to become disqualified. Rashi lists contact with a tevul yom (one who immersed that day) or a mechusar kippurim (one who still lacks atonement), going out, and remaining overnight.",
+     "claims": [
+      {
+       "claim": "not to be offered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "tevul yom and lacking atonement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ליפסל בטבול יום ובמחוסר"
+       }
+      },
+      {
+       "claim": "going out",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וביוצא אם יצא"
+       }
+      },
+      {
+       "claim": "remaining overnight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ובלינה אם לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "קָדוֹשׁ לִיפָּסֵל",
+     "claims": [
+      {
+       "claim": "consecrated to be disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל קדוש ליפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "kadosh lipasel",
+     "claims": [
+      {
+       "claim": "kadosh lipasel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "קדוש ליפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Lacking time: not yet at its time. Rava's explanation (lines 15 to 16): night is not lacking time, a day is.",
+     "claims": [
+      {
+       "claim": "night is not lacking time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וקסבר לילה אין מחוסר זמן"
+       }
+      },
+      {
+       "claim": "a day is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מחוסר זמן"
+       }
+      },
+      {
+       "claim": "not yet at its time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "דבר שאין זמנו היום עד מחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מְחוּסַּר זְמַן",
+     "claims": [
+      {
+       "claim": "lacking time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "mechusar zeman",
+     "claims": [
+      {
+       "claim": "mechusar zeman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מחוסר זמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "The bowls of frankincense set with the bread on the table; in Rabbi Zeira's objection they were arranged after Shabbat and burned on Shabbat.",
+     "claims": [
+      {
+       "claim": "arranged after Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "סידר את הלחם ואת הבזיכין אחר השבת"
+       }
+      },
+      {
+       "claim": "burned on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והקטיר את הבזיכין בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "בָּזִיכִין",
+     "claims": [
+      {
+       "claim": "bowls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ואת הבזיכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "bazichin",
+     "claims": [
+      {
+       "claim": "bazichin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "את הבזיכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Drops; the Gemara's reason on line 21 for the feet, before it asks about the hands.",
+     "claims": [
+      {
+       "claim": "reason for feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בשלמא רגלים משום ניצוצות"
+       }
+      },
+      {
+       "claim": "then asks about hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא ידים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "נִיצוֹצוֹת",
+     "claims": [
+      {
+       "claim": "drops",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "משום ניצוצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "nitzotzot",
+     "claims": [
+      {
+       "claim": "nitzotzot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניצוצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the Gemara's question: why not return the handful taken at night and take a handful again by day? The answer: the one who taught it also gave its reason, that service vessels consecrate even not at their time. An anonymous objection cites a baraita, 'whatever is offered by day is consecrated by day', implying not at night; the Gemara answers that perhaps it is not consecrated to be offered, but is consecrated to be disqualified. Rabbi Zeira objects from a teaching on the bread and frankincense bowls arranged after Shabbat: they are to be left on the table until the next Shabbat, so why is the bread not consecrated and disqualified? Rava says the objector objects well, but the father of Rabbi Avin also states a tannaitic teaching, whose tanna holds that night is not lacking time while a day is. To the challenge that the bread should then be consecrated and disqualified when Friday evening comes, Ravina answers that he removed it beforehand, and Mar Zutra, some say Rav Ashi, that bread arranged not according to its mitzva is as if a monkey arranged it. The amud ends with the Gemara on the quoted words 'this was the rule in the Temple': the feet are explained by drops, but why the hands? Rabbi Abba's answer begins and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "return the handful and take by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      },
+      {
+       "claim": "taught it and gave reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והוא אמר לה כלי שרת מקדשין"
+       }
+      },
+      {
+       "claim": "baraita objection by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "קתני מיהת כל הקרב ביום קדוש"
+       }
+      },
+      {
+       "claim": "consecrated to be disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "Rabbi Zeira's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "סידר את הלחם ואת הבזיכין אחר השבת"
+       }
+      },
+      {
+       "claim": "left to next Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יניחנו לשבת הבאה"
+       }
+      },
+      {
+       "claim": "why not consecrated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקדוש ותיפסל"
+       }
+      },
+      {
+       "claim": "Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שפיר קא מותיב ואבוה דר' אבין נמי מתניתא"
+       }
+      },
+      {
+       "claim": "night vs day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן"
+       }
+      },
+      {
+       "claim": "Friday evening",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כי מטי בי שמשי תקדוש ותפסול"
+       }
+      },
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר רבינא שקדם וסלקו"
+       }
+      },
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כיון שסדרו שלא כמצותו נעשה"
+       }
+      },
+      {
+       "claim": "rule in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זה הכלל היה במקדש"
+       }
+      },
+      {
+       "claim": "why hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא ידים"
+       }
+      },
+      {
+       "claim": "Rabbi Abba begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רבי אבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Return the handful and take it again by day?",
+     "claims": [
+      {
+       "claim": "return and retake by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l01].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks about the handful of a meal-offering that was taken at night: let us return it, and take a handful again by day?",
+     "claims": [
+      {
+       "claim": "question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      },
+      {
+       "claim": "handful taken at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ונפסלת קמיצת"
+       }
+      },
+      {
+       "claim": "night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לילה שאין חוזרת עוד לטבלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 puts a challenge-like query, why not retake it by day, so question."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l02].label",
+     "class": "SEMANTIC",
+     "value": "Service vessels consecrate even not at their time",
+     "claims": [
+      {
+       "claim": "vessels consecrate even not at their time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין אפילו שלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l02].text",
+     "class": "SEMANTIC",
+     "value": "The one who taught the ruling about the handful also gave this answer: service vessels consecrate even not at their time. Rava names him on line 14 as the father of Rabbi Avin. Rashi: the answer is his own reasoning. The handful must be placed in a service vessel, and once it is consecrated there as the handful, it does not go back to being like a meal-offering from which no handful was taken; the rest is now the remainder.",
+     "claims": [
+      {
+       "claim": "taught it also answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הוא תני לה"
+       }
+      },
+      {
+       "claim": "he said it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והוא אמר לה כלי שרת מקדשין"
+       }
+      },
+      {
+       "claim": "Rava names him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ואבוה דר' אבין"
+       }
+      },
+      {
+       "claim": "own reasoning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי תירוצא מדעתו"
+       }
+      },
+      {
+       "claim": "must be placed in vessel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקומץ טעון מתן כלי"
+       }
+      },
+      {
+       "claim": "does not revert",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אינו חוזר להיות טבל כמנחה שלא נקמצה"
+       }
+      },
+      {
+       "claim": "rest is remainder",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אינך הוו שירים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line supplies the reason why the handful cannot be returned, answering the query."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l03].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: what is offered by day is consecrated by day",
+     "claims": [
+      {
+       "claim": "by day consecrated by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "זה הכלל כל הקרב ביום קדוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l03].text",
+     "class": "SEMANTIC",
+     "value": "An objection (מיתיבי) from a baraita to the claim that service vessels consecrate even not at their time: whatever is offered by day is consecrated by day, whatever is offered at night is consecrated at night, and whatever is offered by day and at night is consecrated by day and at night. So what is offered by day is consecrated by day, yes, and at night, no. Rashi: consecrated means in a service vessel. He gives examples: meal-offerings, frankincense, blood and incense by day; the libation meal-offering at night.",
+     "claims": [
+      {
+       "claim": "objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מיתיבי"
+       }
+      },
+      {
+       "claim": "day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ביום וכל הקרב בלילה קדוש בלילה"
+       }
+      },
+      {
+       "claim": "both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "הקרב בין ביום ובין בלילה קדוש בין ביום"
+       }
+      },
+      {
+       "claim": "day yes night no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ביום אין בלילה לא"
+       }
+      },
+      {
+       "claim": "in a service vessel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "בכלי שרת ביום"
+       }
+      },
+      {
+       "claim": "day examples",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "המנחות והלבונה והדם והקטורת"
+       }
+      },
+      {
+       "claim": "night example",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מנחת נסכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Opens with מיתיבי, the formula for an objection from a taught source."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l07].label",
+     "class": "SEMANTIC",
+     "value": "Not consecrated to be offered, but to be disqualified",
+     "claims": [
+      {
+       "claim": "not to offer but to disqualify",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l07].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers: perhaps it is not consecrated to be offered, but it is consecrated to be disqualified. Rashi: disqualified by the touch of a tevul yom (one who immersed that day) or a mechusar kippurim (one who still lacks atonement), by going out and by remaining overnight; dawn makes it remain overnight, so the handful taken at night is disqualified, since it no longer reverts.",
+     "claims": [
+      {
+       "claim": "perhaps not to be offered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דילמא אינו קדוש"
+       }
+      },
+      {
+       "claim": "but to be disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "tevul yom, lacking atonement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ליפסל בטבול יום ובמחוסר"
+       }
+      },
+      {
+       "claim": "atonement touch",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כפורים אם נגע בו וביוצא אם יצא"
+       }
+      },
+      {
+       "claim": "overnight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ובלינה אם לן"
+       }
+      },
+      {
+       "claim": "dawn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השחר עושה לינה ונפסלת קמיצת"
+       }
+      },
+      {
+       "claim": "no reverting",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לילה שאין חוזרת עוד לטבלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l07].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "דילמא offers a reading of the baraita that removes the difficulty, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l08].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira: bread and bowls arranged after Shabbat",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira, bread after Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מתיב רבי זירא"
+       }
+      },
+      {
+       "claim": "bread and bowls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "סידר את הלחם ואת הבזיכין אחר השבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l08].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira objects from a teaching: if someone arranged the bread and the bowls of frankincense on the table after Shabbat and burned the bowls on Shabbat, it is disqualified. Rashi: it was not arranged on Shabbat to stand there seven days as prescribed, so it lacks time. A bracketed passage in Rashi prefers a text without the word 'disqualified': bread arranged on the wrong day is as if a monkey arranged it, and the teaching goes on to say how to put the matter right: even though he burned the bowls, he brings other bowls and arranges them with the bread.",
+     "claims": [
+      {
+       "claim": "arranged after Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "סידר את הלחם ואת הבזיכין אחר השבת"
+       }
+      },
+      {
+       "claim": "burned, disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והקטיר את הבזיכין בשבת פסולה"
+       }
+      },
+      {
+       "claim": "not arranged to stand seven days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא נסדרה בשבת לעמוד"
+       }
+      },
+      {
+       "claim": "lacking time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מחוסרת זמן"
+       }
+      },
+      {
+       "claim": "text without the word",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ול\"נ דל\"ג פסולה"
+       }
+      },
+      {
+       "claim": "as if a monkey arranged it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "יום ראשון סידור אלא כסידרו הקוף"
+       }
+      },
+      {
+       "claim": "there is a remedy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "יש תקנה לדבר"
+       }
+      },
+      {
+       "claim": "other bowls",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יביא בזיכין אחרים ויסדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l08].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "מתיב brings a taught case against the principle, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l10].label",
+     "class": "SEMANTIC",
+     "value": "Leave it to the next Shabbat; why not consecrated?",
+     "claims": [
+      {
+       "claim": "leave to next Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יניחנו לשבת הבאה"
+       }
+      },
+      {
+       "claim": "why not consecrated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקדוש ותיפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l10].text",
+     "class": "SEMANTIC",
+     "value": "The teaching continues: how shall he act? He leaves it for the next Shabbat, for even if it stood on the table many days, it does not matter. Rabbi Zeira's objection is: why? Let the bread be consecrated and disqualified! Rashi: if service vessels consecrate even not at their time, the table should consecrate the bread from the first day of the week and disqualify it.",
+     "claims": [
+      {
+       "claim": "how shall he act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כיצד"
+       }
+      },
+      {
+       "claim": "leaves it, many days fine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יניחנו לשבת הבאה שאפילו עמדה"
+       }
+      },
+      {
+       "claim": "no matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ימים רבים אין בכך כלום ואמאי"
+       }
+      },
+      {
+       "claim": "should be consecrated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקדוש ותיפסל"
+       }
+      },
+      {
+       "claim": "vessels consecrate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "כיון דכלי שרת מקדשין שלא בזמנו"
+       }
+      },
+      {
+       "claim": "from Sunday",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "הלחם מאחד בשבת ליפסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l10].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "ואמאי completes Rabbi Zeira's difficulty from the teaching, still an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l13].label",
+     "class": "SEMANTIC",
+     "value": "Rava: night is not lacking time, a day is",
+     "claims": [
+      {
+       "claim": "night not, day is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן יום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l13].text",
+     "class": "SEMANTIC",
+     "value": "Rava: the one who objects objects well, and the father of Rabbi Avin also states a tannaitic teaching (Rashi: not an amora's statement that could simply be refuted, so we must settle the matter so that the baraitot do not contradict each other). The tanna he cites holds that night is not lacking time, while a day is lacking time. Rashi: a thing lacks time when its time is not today but only tomorrow. The handful at night was fit to be consecrated in the morning, so the vessel consecrates it at night; bread whose time is not until the Shabbat day lacks time all the more.",
+     "claims": [
+      {
+       "claim": "objects well",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שפיר קא מותיב"
+       }
+      },
+      {
+       "claim": "father of R. Avin also a teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ואבוה דר' אבין נמי מתניתא"
+       }
+      },
+      {
+       "claim": "not an amoraic statement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לאו שמעתתא דאמוראי אמר"
+       }
+      },
+      {
+       "claim": "reconcile",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "וצריכין אנו ליישב דלא ליקשו מתניתא אהדדי"
+       }
+      },
+      {
+       "claim": "night not lacking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וקסבר לילה אין מחוסר זמן יום"
+       }
+      },
+      {
+       "claim": "today vs tomorrow",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "דבר שאין זמנו היום עד מחר"
+       }
+      },
+      {
+       "claim": "handful fit next morning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לילה לא הוי חסרון זמן הואיל והיתה ראויה"
+       }
+      },
+      {
+       "claim": "consecrates at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "כלי שרת מקדשין הקומץ בלילה"
+       }
+      },
+      {
+       "claim": "bread all the more",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכ\"ש זה שאינו זמנו לקדש עד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l13].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava resolves Rabbi Zeira's clash by distinguishing night from day, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l16].label",
+     "class": "SEMANTIC",
+     "value": "When Friday evening comes, let it be consecrated",
+     "claims": [
+      {
+       "claim": "Friday evening",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כי מטי בי שמשי תקדוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l16].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara challenges Rava's explanation, since night is not lacking time: when Friday evening comes, let the bread be consecrated and disqualified! Rashi: on Friday night, which is not lacking time, the table should consecrate the bread, and by morning it would be disqualified by remaining overnight.",
+     "claims": [
+      {
+       "claim": "challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כי מטי בי שמשי תקדוש ותפסול"
+       }
+      },
+      {
+       "claim": "Friday night not lacking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "דלילי שבת שהיא ראויה לקדש מחר"
+       }
+      },
+      {
+       "claim": "by morning disqualified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "לילה ולשחרית נפסל בלינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l16].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It tests Rava's rule against Friday evening, a challenge."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l17].label",
+     "class": "SEMANTIC",
+     "value": "Ravina: he removed it beforehand",
+     "claims": [
+      {
+       "claim": "Ravina removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר רבינא שקדם וסלקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l17].text",
+     "class": "SEMANTIC",
+     "value": "Ravina: the case is where he removed the bread from the table beforehand. Rashi: close to dark on Friday.",
+     "claims": [
+      {
+       "claim": "removed beforehand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "רבינא שקדם וסלקו"
+       }
+      },
+      {
+       "claim": "near dark Friday",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "סמוך לחשיכה ערב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l17].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ravina meets the challenge by limiting the case, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l18].label",
+     "class": "SEMANTIC",
+     "value": "Mar Zutra or Rav Ashi: as if a monkey arranged it",
+     "claims": [
+      {
+       "claim": "Mar Zutra or Rav Ashi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מר זוטרא ואיתימא"
+       }
+      },
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמו שסדרו הקוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l18].text",
+     "class": "SEMANTIC",
+     "value": "Mar Zutra, and some say Rav Ashi: even if he did not remove the bread beforehand, since he arranged it not according to its mitzva, it is as if a monkey arranged it. Rashi: it was arranged while lacking time, unlike a handful taken at night or bread arranged on Friday night, and when its time comes the table does not consecrate it until he removes it and arranges it again.",
+     "claims": [
+      {
+       "claim": "names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רב אשי אמר אפילו תימא בשלא קדם"
+       }
+      },
+      {
+       "claim": "not according to mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כיון שסדרו שלא כמצותו נעשה"
+       }
+      },
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמו שסדרו הקוף"
+       }
+      },
+      {
+       "claim": "lacking time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שלא כמצותו. בחסרון זמן"
+       }
+      },
+      {
+       "claim": "unlike handful and Friday bread",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דלא דמי לקומץ שנקמץ בלילה ולחם שנסדר בליל שבת"
+       }
+      },
+      {
+       "claim": "not consecrated until removed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "זמנו אין השלחן מקדשו עד שיסלקנו ממנו ויחזור ויסדרנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l18].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A second reply to the same challenge, so answer."
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l20].label",
+     "class": "SEMANTIC",
+     "value": "Feet because of drops, but why the hands?",
+     "claims": [
+      {
+       "claim": "feet drops",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "רגלים משום ניצוצות"
+       }
+      },
+      {
+       "claim": "hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא ידים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l20].text",
+     "class": "SEMANTIC",
+     "value": "On the quoted words 'this was the rule in the Temple', the Gemara asks: granted the feet, because of drops; but the hands, what is the reason? This amud quotes only these opening words of the rule and does not say what the drops are. Rabbi Abba begins: 'this says...', and his answer continues on the next amud.",
+     "claims": [
+      {
+       "claim": "rule quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זה הכלל היה במקדש"
+       }
+      },
+      {
+       "claim": "granted feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בשלמא רגלים משום ניצוצות"
+       }
+      },
+      {
+       "claim": "hands why",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מאי טעמא"
+       }
+      },
+      {
+       "claim": "Rabbi Abba begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רבי אבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "answer left open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "זאת אומרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-029b-l20].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara's query about the hands is what the closing lines pose, a question."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two levels of consecration and a night-versus-day distinction across two teachings make it advanced."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the handful cannot be offered at night, why can it not simply be returned and taken again by day?",
+     "claims": [
+      {
+       "claim": "return and retake by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      },
+      {
+       "claim": "not offered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "A handful taken at night: consecrated to be disqualified, and the showbread objection",
+     "claims": [
+      {
+       "claim": "disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "showbread objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "סידר את הלחם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Why not return a handful taken at night and take a handful again by day? Because service vessels consecrate even not at their time. An anonymous baraita objection ('by day yes, at night no') is answered: not consecrated to be offered, but consecrated to be disqualified. Rabbi Zeira objects from bread arranged after Shabbat, which is left until the next Shabbat: why is it not consecrated and disqualified? Rava: the objection is good, but the father of Rabbi Avin states a tannaitic teaching, whose tanna holds night is not lacking time while a day is. The Friday evening challenge is answered by Ravina and by Mar Zutra, some say Rav Ashi. The amud closes with the Gemara asking why the hands, and Rabbi Abba's answer, which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      },
+      {
+       "claim": "vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין"
+       }
+      },
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מיתיבי זה הכלל"
+       }
+      },
+      {
+       "claim": "answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "Rabbi Zeira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מתיב רבי זירא"
+       }
+      },
+      {
+       "claim": "why not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקדוש ותיפסל אמר רבא"
+       }
+      },
+      {
+       "claim": "Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וקסבר לילה אין מחוסר זמן"
+       }
+      },
+      {
+       "claim": "Friday",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כי מטי בי שמשי"
+       }
+      },
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר רבינא"
+       }
+      },
+      {
+       "claim": "Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מר זוטרא ואיתימא"
+       }
+      },
+      {
+       "claim": "hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מאי טעמא אמר רבי אבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same night that cannot be used for offering the handful is still close enough to its time for the vessel to consecrate it; a whole day early is lacking time, which is why the bread arranged after Shabbat is untouched.",
+     "claims": [
+      {
+       "claim": "not offered at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "night not lacking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן"
+       }
+      },
+      {
+       "claim": "day lacking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מחוסר זמן יום שלם הוי חסרון זמן"
+       }
+      },
+      {
+       "claim": "bread all the more",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכ\"ש זה שאינו זמנו לקדש עד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers the baraita: perhaps what is placed at night is not consecrated to be offered, but it is consecrated to be disqualified (Rashi: by the touch of a tevul yom, one who immersed that day, or a mechusar kippurim, one who still lacks atonement, by going out or remaining overnight, and dawn makes it remain overnight). Rava grants that Rabbi Zeira's objection is good, but says the father of Rabbi Avin also states a tannaitic teaching, and Rashi says the matter must be settled so that the baraitot do not contradict each other: his tanna holds that night is not lacking time, while a day is. The handful taken at night is not lacking time; bread arranged a day or more before Shabbat is. When the Gemara asks why the bread is not consecrated and disqualified once Friday evening comes, Ravina answers that he removed it beforehand, and Mar Zutra, some say Rav Ashi, that bread arranged not according to its mitzva is as if a monkey arranged it.",
+     "claims": [
+      {
+       "claim": "to be disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "Rashi list",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ליפסל בטבול יום ובמחוסר"
+       }
+      },
+      {
+       "claim": "dawn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השחר עושה לינה"
+       }
+      },
+      {
+       "claim": "Rava grants",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שפיר קא מותיב"
+       }
+      },
+      {
+       "claim": "reconcile",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דלא ליקשו מתניתא אהדדי"
+       }
+      },
+      {
+       "claim": "night vs day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן יום"
+       }
+      },
+      {
+       "claim": "Friday evening",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כי מטי בי שמשי"
+       }
+      },
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שקדם וסלקו"
+       }
+      },
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמו שסדרו הקוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The answer given is that service vessels consecrate even not at their time. But a baraita says whatever is offered by day is consecrated by day, implying not at night, and Rabbi Zeira cites a teaching in which bread arranged on the table after Shabbat is simply left until the next Shabbat, so the table did not consecrate and disqualify it.",
+     "claims": [
+      {
+       "claim": "answer given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין אפילו שלא"
+       }
+      },
+      {
+       "claim": "baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ביום אין בלילה לא"
+       }
+      },
+      {
+       "claim": "bread left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יניחנו לשבת הבאה"
+       }
+      },
+      {
+       "claim": "not consecrated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקדוש ותיפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why can a handful taken at night not be returned to the meal-offering and taken again by day?",
+     "claims": [
+      {
+       "claim": "return and retake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners expect 'by day yes, at night no' to mean that nothing placed in a vessel at night is consecrated. The Gemara separates two levels: not consecrated to be offered, but consecrated to be disqualified.",
+     "claims": [
+      {
+       "claim": "by day yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ביום אין בלילה לא"
+       }
+      },
+      {
+       "claim": "two levels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Night handful: in the vessel, consecrated to be disqualified. Bread a day early: lacking time, as if a monkey arranged it.",
+     "claims": [
+      {
+       "claim": "disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "vessel at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "כלי שרת מקדשין הקומץ בלילה"
+       }
+      },
+      {
+       "claim": "day lacking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "יום שלם הוי חסרון זמן"
+       }
+      },
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמו שסדרו הקוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The father of Rabbi Avin's reason stands: on Rava's explanation his tanna holds night is not lacking time while a day is, so the handful in the vessel at night is consecrated to be disqualified, and the bread arranged after Shabbat is not consecrated by the table. The Friday evening challenge is answered twice. The Gemara then asks, on the quoted words 'this was the rule in the Temple', why the hands are included, and Rabbi Abba's answer is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "father of R. Avin teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ואבוה דר' אבין נמי מתניתא"
+       }
+      },
+      {
+       "claim": "night vs day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן יום"
+       }
+      },
+      {
+       "claim": "consecrates at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "כלי שרת מקדשין הקומץ בלילה"
+       }
+      },
+      {
+       "claim": "Friday answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר רבינא שקדם וסלקו"
+       }
+      },
+      {
+       "claim": "second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אפילו תימא בשלא קדם"
+       }
+      },
+      {
+       "claim": "hands asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא ידים"
+       }
+      },
+      {
+       "claim": "answer left open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "זאת אומרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud, a service vessel consecrates what is placed in it even not at its time, enough to be disqualified though not to be offered; Rava's tanna treats night as not lacking time and a day as lacking time.",
+     "claims": [
+      {
+       "claim": "consecrates even not at time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין אפילו שלא"
+       }
+      },
+      {
+       "claim": "disqualified not offered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      },
+      {
+       "claim": "night day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן יום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The point drawn is a rule about what service vessels consecrate, a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The answer on lines 1 to 3 is that service vessels consecrate even not at their time. Rashi: once consecrated in the vessel as the handful it does not revert, and at dawn it is disqualified by remaining overnight.",
+     "claims": [
+      {
+       "claim": "vessels answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין אפילו שלא"
+       }
+      },
+      {
+       "claim": "does not revert",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אינו חוזר להיות טבל"
+       }
+      },
+      {
+       "claim": "dawn overnight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השחר עושה לינה ונפסלת קמיצת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "A handful taken at night can simply be returned to the meal-offering and a new handful taken by day.",
+     "claims": [
+      {
+       "claim": "return and retake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that perhaps it is not consecrated to be offered, but it is consecrated to be disqualified (lines 7 to 8).",
+     "claims": [
+      {
+       "claim": "perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דילמא אינו קדוש"
+       }
+      },
+      {
+       "claim": "disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ליקרב אבל קדוש ליפסל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita's 'by day yes, at night no' shows that nothing placed in a service vessel at night is consecrated at all.",
+     "claims": [
+      {
+       "claim": "by day yes night no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ביום אין בלילה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Rava says the one who objects objects well; he keeps the father of Rabbi Avin's view because it is a tannaitic teaching, and explains that its tanna holds night is not lacking time while a day is.",
+     "claims": [
+      {
+       "claim": "objects well",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאן דקא מותיב"
+       }
+      },
+      {
+       "claim": "teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ואבוה דר' אבין נמי מתניתא"
+       }
+      },
+      {
+       "claim": "night vs day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן יום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava rejects Rabbi Zeira's objection as weak.",
+     "claims": [
+      {
+       "claim": "Rava calls it good",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שפיר קא מותיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud: the father of Rabbi Avin taught that a bird offering whose pinching (melika) was done at night, and a meal-offering's handful taken at night, are to be burned. The Gemara granted this for the bird burnt-offering, since what was done was done, and then asked about the handful.",
+     "claims": [
+      {
+       "claim": "father of R. Avin taught",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דרבי אבין לא זו בלבד אמרו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "melika and handful at night burned",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מליקת העוף וקמיצת מנחה בלילה תשרף"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "granted for bird, asks about handful",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא עולת העוף מאי דהוה הוה אלא קומץ"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Rashi on this amud: the handful (kometz) taken from a meal-offering requires placement in a service vessel, and the bread is arranged on the table on Shabbat to stand there seven days.",
+     "claims": [
+      {
+       "claim": "handful needs vessel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקומץ טעון מתן כלי"
+       }
+      },
+      {
+       "claim": "seven days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שם שבעת ימים כמשפטם"
+       }
+      },
+      {
+       "claim": "on Shabbat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא נסדרה בשבת לעמוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Service vessels consecrate even not at their time (lines 2 to 3). Rashi: once the handful is consecrated in the vessel, it does not revert.",
+     "claims": [
+      {
+       "claim": "vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כלי שרת מקדשין אפילו שלא"
+       }
+      },
+      {
+       "claim": "no revert",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אינו חוזר להיות טבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What answer does the amud give to 'let us return it and take a handful again by day'?",
+     "claims": [
+      {
+       "claim": "return and retake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "נהדרה ונהדר ונקמצה ביממא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He says the father of Rabbi Avin also states a tannaitic teaching, whose tanna holds that night is not lacking time while a day is lacking time; so the handful at night is consecrated, but bread arranged after Shabbat is not.",
+     "claims": [
+      {
+       "claim": "teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "נמי מתניתא"
+       }
+      },
+      {
+       "claim": "night day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן יום"
+       }
+      },
+      {
+       "claim": "handful consecrated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "כלי שרת מקדשין הקומץ בלילה"
+       }
+      },
+      {
+       "claim": "bread not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכ\"ש זה שאינו זמנו לקדש עד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rava keep the father of Rabbi Avin's view after granting that Rabbi Zeira's objection is good?",
+     "claims": [
+      {
+       "claim": "objection good",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שפיר קא מותיב ואבוה דר' אבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Mar Zutra, and some say Rav Ashi. Ravina answers differently: he removed it before Friday evening.",
+     "claims": [
+      {
+       "claim": "Mar Zutra or Rav Ashi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מר זוטרא ואיתימא"
+       }
+      },
+      {
+       "claim": "Rav Ashi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רב אשי אמר"
+       }
+      },
+      {
+       "claim": "Ravina removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר רבינא שקדם וסלקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Who says that bread arranged not according to its mitzva is as if a monkey arranged it?",
+     "claims": [
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמו שסדרו הקוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Night before the time (not lacking time): a handful in a service vessel is consecrated to be disqualified. A day or more before the time (lacking time): bread arranged after Shabbat is not consecrated by the table.",
+     "claims": [
+      {
+       "claim": "night not lacking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לילה אין מחוסר זמן"
+       }
+      },
+      {
+       "claim": "handful consecrated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "כלי שרת מקדשין הקומץ בלילה"
+       }
+      },
+      {
+       "claim": "day lacking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "יום שלם הוי חסרון זמן"
+       }
+      },
+      {
+       "claim": "bread after Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אחר השבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets night before the time against a day before, a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Bread arranged after Shabbat: left until the next Shabbat; challenge at Friday evening; Ravina: removed before dark; Mar Zutra or Rav Ashi: as if a monkey arranged it",
+     "claims": [
+      {
+       "claim": "left till next Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יניחנו לשבת הבאה"
+       }
+      },
+      {
+       "claim": "Friday evening",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כי מטי בי שמשי"
+       }
+      },
+      {
+       "claim": "removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שקדם וסלקו"
+       }
+      },
+      {
+       "claim": "monkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כמו שסדרו הקוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item runs through case, challenge and replies in order, a sequence."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-47a-c6",
+ "daf": "47a",
+ "pageReading": "L1-4 Mishnah: spoon and pan, two handfuls, pan right, spoon left. L5-10: this pan is of incense, not coals (baraita). L10-22: why a spoon: one bringing, no fitting way otherwise, so as with the princes. L22-26: native and stranger objection; pan is heavier, and hot when equal. L27-42: R. Yishmael ben Kimchit, four kav; zered is arsan (Rabba bar Yonatan in the name of R. Yechiel) or semen (R. Abbahu); Yeshevav and Yosef replace him; seven sons, many did so. L43-48: no measure for kometz; may one for chafina? two sides, proof from \"such was its measure\" deflected, second inference deflected, unresolved. L48-50: kometz not overflowing, not fingertips, three fingers over palm. L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yechiel bar Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וכדרבה בר יונתן דאמר רבה בר יונתן אמר רבי יחיאל"
+   },
+   "problem": "The names are swapped: Rabba bar Yonatan speaks in the name of Rabbi Yechiel. No \"R. Yechiel bar Yonatan\" is on the page.",
+   "fix": "Rabba bar Yonatan, who said in the name of R. Yechiel"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 invented ruling",
+   "quote": "The halacha is in accordance with R. Yechiel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רבי יחיאל ערסן יפה לחולה"
+   },
+   "problem": "No halachic ruling is stated; R. Yechiel only says that arsan is good for the sick, and the topic is narrative.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi adds from the Jerusalem Talmud the Mishnah 'all glorious is the king's daughter within",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "ירושלמי כל כבודה בת מלך פנימה ממשבצות זהב לבושה"
+   },
+   "problem": "The words quoted are a verse (Psalms 45:14) that Rashi brings from the Jerusalem Talmud, not a Mishnah.",
+   "fix": "Rashi adds from the Jerusalem Talmud the verse 'all glorious...'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הבאה אחת אמר רחמנא ולא שתי הבאות"
+   },
+   "problem": "The Gemara rejects entering twice; the correction says it accepts it.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's arrangement is the wrong way round",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "נטל את המחתה בימין ואת הכף בשמאל יציבא בארעא וגיורא בשמי שמיא"
+   },
+   "problem": "The arrangement objected to is the Mishnah's (line 4), quoted here; no baraita states it.",
+   "fix": "the Mishnah's arrangement is the wrong way round"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Deflected again: three other readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "דילמא שאם רצה לעשות מדה עושה אי נמי שלא יחסר ושלא יותיר"
+   },
+   "problem": "The Gemara gives two other readings here (he may make a measure; neither less nor more), as the step text itself shows.",
+   "fix": "Deflected again: two other readings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "התם הוא דכתיב בקומצו אבל הכא דלא כתיב בחפניו"
+   },
+   "problem": "The question has two sides, and the answer gives two.",
+   "fix": "What are the two sides of the question"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are brought as evidence on three different questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "שמעת מינה חופן וחוזר וחופן"
+   },
+   "problem": "The words are brought as evidence on two questions only: whether a measure may be made, and whether he scoops a second time. \"Neither less nor more\" is a reading that blocks a proof, not a third question (Rashi 56 to 58: \"not this and not that\").",
+   "fix": "are brought as evidence on two different questions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The baraita records both Kimchit's own explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "מלא קומצו יכול מבורץ"
+   },
+   "problem": "The second sentence belongs to the Kimchit topic (lines 40 to 42). The baraita of this topic says nothing about her.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "and he shall bring' as applying to it. 'We derive \"full\"' - as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מחתה דקטורת לחפון מתוכה לעייל מחתה"
+   },
+   "problem": "The English of Rashi 2 and Rashi 45 is exchanged.",
+   "fix": "Rashi 2: Gemara: 'a coal pan' of incense - to scoop from within it. 'Let him bring in' the coal pan. Rashi 45: and he shall bring' as applying to it. 'We derive full' - as"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "in wrought gold. This is our reading: 'our Rabbis taught:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ובקטורת ולא שתי הבאות דכתיב"
+   },
+   "problem": "The English of Rashi 4 and Rashi 39 is exchanged.",
+   "fix": "Rashi 4: and the incense, not two bringings, as it is written (Leviticus 16), and the priest shall take a fill. Rashi 39: in wrought gold. This is our reading: our Rabbis taught:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed negative",
+   "quote": "They did see",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "לא ראו קורות ביתי"
+   },
+   "problem": "The negative is dropped: Kimchit says the beams did NOT see.",
+   "fix": "'They did not see"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 102,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed page"
+ ]
+}

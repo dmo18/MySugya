@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "70a",
- "candidateFingerprint": "9ded594c64eb7cbfa6482b4fc0b1359b37d31f9593ee227e79e3d11d411ea60d",
+ "candidateFingerprint": "9c60d14070c2f9f4b235dd116d5781318cf9c47b72b1955c903d834ff92c4708",
  "layerFingerprints": {
-  "writeup": "a09f02f4f9f536892e89e0d09f6075eb81b1f99a7287c03bd81f2204b095df69",
+  "writeup": "6a43f272367121624d8d4635e351929109df1555a22bbe2b15593d2503f4e64f",
   "rashiEn": "207619ed1b8cfb9de8aa8387a5b664b73e631f74a31ccd958f3a9e7fd1ce9cff",
   "rashiLink": "7428c67ad7ad773838754a42ea991e56552e0fd06d94ea11cd187c542e0953d7",
   "segmentEn": "17be47980fb79c91ec0ef0730cfd15eab28e3ef83869f79abef6f8764c33585d",
@@ -189,21 +189,89 @@
     "handback": "d9bc0d62a199d227487575949c0beb9bf8e080c851555b3d1c3f8a34c4b37bda"
    },
    "ledgerEntries": 296,
-   "ledgerClaims": 665,
+   "ledgerClaims": 665
+  },
+  {
+   "reviewId": "mc1-70a-c5",
+   "contextId": "af9ab6a101ef60866",
+   "role": "confirmation",
+   "candidateFingerprint": "9c60d14070c2f9f4b235dd116d5781318cf9c47b72b1955c903d834ff92c4708",
+   "reviewerModel": "opus",
+   "agentId": "af9ab6a101ef60866",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "c332c58d20203f36b2302812f46bba0e8ff8a5c0f244cbdef32168e0b5bd04d6",
+    "handback": "401e7d7ccd9275a4cfe708dc2f89bdedaa18191391379c6631cf39f57928e9da",
+    "key": "3a7118db51133cb6d0668834972c96e74943861f6ac79bafef4277268ba46cc5"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-c6",
+   "contextId": "aed9ec943235a971f",
+   "role": "confirmation",
+   "candidateFingerprint": "9c60d14070c2f9f4b235dd116d5781318cf9c47b72b1955c903d834ff92c4708",
+   "reviewerModel": "sonnet",
+   "agentId": "aed9ec943235a971f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ec711fa1371053d8cf4818e500b85eefcec4dfa415224c588fa546567cea8ab2",
+    "handback": "c8f9ef1bccc36236ebc0771854ef98cc1db51d43d6505d416198679058a14bd5",
+    "key": "d127401e880788e8cf8661a5ecb1eae572b7c62d9dcfb26c0819ddbb234ffb5a"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-l3",
+   "contextId": "a52cade7d2d88c16b",
+   "role": "ledger",
+   "candidateFingerprint": "9c60d14070c2f9f4b235dd116d5781318cf9c47b72b1955c903d834ff92c4708",
+   "reviewerModel": "sonnet",
+   "agentId": "a52cade7d2d88c16b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "b7bc43c401bd403dde8106b9eae4a0387f1b1fe12eb80bb333f0a051483ff4db",
+    "handback": "b406dc641c959bb665cd5777d95362cdae4799d4004020fccc3ba61c9da0c4b4"
+   },
+   "ledgerEntries": 296,
+   "ledgerClaims": 544,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "3b49848a08859538ae717827bc0fe588e4226e5a251bd481d230c3d0286bdeb0",
- "independentRulingsSha256": "ef744a85a801e6b4892bfb741e8a3a3e06044774850ca34951104dcc16da9dc6",
+ "adjudicationSha256": "f8e61b6a12c3378bab29813331c2a3cb8636428a29d8e13d9586ac85227c8b07",
+ "independentRulingsSha256": "ffc3721ef4b77ccb4bb58aa03dcdbd94ecff42bbec9f9710fad521060b9ed211",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 1
  },
  "ownerLayerFlags": [
   "mc1-70a-c1 F14 (S3): segments[yoma-070a-l28].en: Minor; left as is after outside sources: The closest call in this set. In substance only the seven lambs (with the bull, on one reading) go with the morning offering, and the rams come after the day's service, so 'Those offerings', following a list with the two rams, is too broad. But the Mishnah itself names no subject, Soncino and Goldschmidt keep the same open 'these', Steinsaltz's Hebrew reads the rams in, and the same English says 'the seven lambs' a few lines on when it quotes this mishna. Loose rather than false. If the line is opened for another reason, 'The seven lambs were not sacrificed at this point' is better.",
   "mc1-70a-c1 F15 (S3): segments[yoma-070a-l07].en: Minor; left as is after outside sources: Typing slip: 'doing do' for 'doing so'. The meaning is right.",
-  "mc1-70a-c2 F12 (S3): segments[yoma-070a-l07].en: Minor; left as is after outside sources: Typing slip: 'doing do' for 'doing so'. The meaning is right."
+  "mc1-70a-c2 F12 (S3): segments[yoma-070a-l07].en: Minor; left as is after outside sources: Typing slip: 'doing do' for 'doing so'. The meaning is right.",
+  "mc1-70a-c5 F12 (S3), segments[yoma-070a-l26].en: Hebrew: ומאי מצוה. Sefaria's gloss places the mitzvah in hearing the reading, Rashi in seeing the people (יש בראייתן). The mitzvah itself, the glory of the king in a multitude, is the same. Loose gloss; logged."
  ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
@@ -218,6 +286,7 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
   "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
-  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that \"they\" in Rabbi Akiva's words are the seven lambs, which portion is \"the third\", what the flaw is that people may suspect, where the last gold-garment stage belongs, and who \"he\" is."
  ]
 }

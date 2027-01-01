@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "23b",
- "candidateFingerprint": "257dc00f315e4aebd93eb4a860841ef9abb802bb7dab1327be27c01c6cc586df",
+ "candidateFingerprint": "6f7ab73dc0c2cc64e065d4b2e28ae8029574f3dd1e1d98a6a84104bcaa2a3afb",
  "layerFingerprints": {
-  "writeup": "82017e49f898f8e19ff188635610a2ca22b316eca7a95de6f645f62118078162",
+  "writeup": "825e460f615592e05d5e4b3723a185372043f64f763e27142ac863048c43f962",
   "rashiEn": "2400007e559746118fb2ed4a62fd6304c2da1e333bc1fe8a4d829a1b11185227",
   "rashiLink": "000e2e55c750bd1792284058bb908a50a4bcd58d4d95f8ba3f1cd4e0e004d9cd",
   "segmentEn": "ef46751143c8f0cf9790f22cf978ffc53d462d1e01df2bf5b686b20ad94ef5ed",
@@ -122,19 +122,87 @@
     "handback": "68ffe07ddb5e800af030d49a6a4cd8ebc892ec09f0b9e2562f493bd7d7621aa0"
    },
    "ledgerEntries": 157,
-   "ledgerClaims": 507,
+   "ledgerClaims": 507
+  },
+  {
+   "reviewId": "mc1-23b-c3",
+   "contextId": "af9ab6a101ef60866",
+   "role": "confirmation",
+   "candidateFingerprint": "6f7ab73dc0c2cc64e065d4b2e28ae8029574f3dd1e1d98a6a84104bcaa2a3afb",
+   "reviewerModel": "opus",
+   "agentId": "af9ab6a101ef60866",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "c98139ac35667cf5c3305e00437effdaa003e3ee72bbec2681337c6161c582ef",
+    "handback": "401e7d7ccd9275a4cfe708dc2f89bdedaa18191391379c6631cf39f57928e9da",
+    "key": "d7e3dde3e411c29d63e5141bcc3176503e0c08d518cdd06897c5dd6f1ac6fb34"
+   }
+  },
+  {
+   "reviewId": "mc1-23b-c4",
+   "contextId": "aed9ec943235a971f",
+   "role": "confirmation",
+   "candidateFingerprint": "6f7ab73dc0c2cc64e065d4b2e28ae8029574f3dd1e1d98a6a84104bcaa2a3afb",
+   "reviewerModel": "sonnet",
+   "agentId": "aed9ec943235a971f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "88fb7e4edb9c197744b2ab6e04947bda301dfa599fc494e48ba82eb7a07a1ffd",
+    "handback": "c8f9ef1bccc36236ebc0771854ef98cc1db51d43d6505d416198679058a14bd5",
+    "key": "63da3b9ca68ecc179f9acac2b6ecfafc7dd23c367ef1512c9adc5e4328ef85cb"
+   }
+  },
+  {
+   "reviewId": "mc1-23b-l2",
+   "contextId": "a52cade7d2d88c16b",
+   "role": "ledger",
+   "candidateFingerprint": "6f7ab73dc0c2cc64e065d4b2e28ae8029574f3dd1e1d98a6a84104bcaa2a3afb",
+   "reviewerModel": "sonnet",
+   "agentId": "a52cade7d2d88c16b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "2d5cf824670efd1af241f3494a814992ecd2c529bc64b84f351f50050c9af5d8",
+    "handback": "5bb2df3e95e3e8a733e25dc17a1206149051bf1572b44af20bfbd13b4f5e6216"
+   },
+   "ledgerEntries": 157,
+   "ledgerClaims": 323,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "1dfcadeeb7db1a35e51cada4c20cd3fe0482a1dbbb67b8316db8b3c634388254",
- "independentRulingsSha256": "29caded0f70776a47ca0d43c81caab05bd3124b52d73ce191e78b8dc719c614d",
+ "adjudicationSha256": "0c81134bd0fee0bd3c2a4611743e7d6410eddb1ed47c1c1b94f0741065b30368",
+ "independentRulingsSha256": "916788035052aaf2f5be56a9f094ee57d21779e525fbd0155595f65aca6a5ef6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 3
  },
  "ownerLayerFlags": [
-  "segments[yoma-023b-l03].en: The Gemara quotes this as the continuation of the baraita opened on 23a (ת\"ר). The same incident, with the father's words and the 'to teach you' comment, is in Tosefta Kippurim (Yoma) 1:12, and Steinsaltz's own Hebrew says 'נאמר בתוספתא'. So the attribution is an editorial source identification that is true of the ... Ruled minor after five outside sources; left as is."
+  "segments[yoma-023b-l03].en: The Gemara quotes this as the continuation of the baraita opened on 23a (ת\"ר). The same incident, with the father's words and the 'to teach you' comment, is in Tosefta Kippurim (Yoma) 1:12, and Steinsaltz's own Hebrew says 'נאמר בתוספתא'. So the attribution is an editorial source identification that is true of the ... Ruled minor after five outside sources; left as is.",
+  "mc1-23b-c3 F13 (S3), segments[yoma-023b-l29].en: Hebrew: גלי רחמנא בכתונת ומכנסים. Sefaria's gloss says \"taking out the ashes\" where lifting the ash is meant; the sentence still points to the lifting. Loose wording; logged."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -145,6 +213,7 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md)."
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what is and is not like Yom Kippur in the change of garments, which tanna matches which amora, that the Gemara itself gives Jerusalem as the first reason, and what follows for blemished priests."
  ]
 }

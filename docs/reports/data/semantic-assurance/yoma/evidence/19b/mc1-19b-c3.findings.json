@@ -1,0 +1,342 @@
+{
+ "reviewId": "mc1-19b-c3",
+ "daf": "19b",
+ "pageReading": "Lines 1-3: end of the question whether agents can do what we cannot; answer: we adjure you by our understanding and the court's. 4-7: he wept because suspected of being a Sadducee, they because one who suspects the innocent is stricken (R. Yehoshua b. Levi). 7-9: the oath prevents preparing the incense outside. 9-22: baraita of the Sadducee and his father; died in a few days, or struck on leaving (R. Chiya). 22-33: Kevutal, Rav's hand sign during Shema; R. Yitzchak b. Shmuel and R. Elazar Chisma forbid; first paragraph versus second. 34-40: ve-dibarta bam; R. Acha; Rava, positive command; Rav Acha b. Yaakov, negative. 40-42 Mishnah on keeping him awake. 42-45: tzerada, Rav Yehuda, Rav Huna demonstrates; Rav Yitzchak, kidda. 45-49: by mouth; notables of Jerusalem; Abba Shaul. 49-52: Abaye or Rav Nachman b. Yitzchak: Nehardea; Elijah to Rav Yehuda, brother of Rav Sala; cut off (53 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three accounts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ויש אומרים ביציאתו ניגף"
+   },
+   "problem": "The baraita gives two accounts of his end: dead within a few days, or (some say) struck as he came out. The step title itself says two.",
+   "fix": "two accounts"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's report that he turned aside and wept",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "הוא פורש ובוכה והן פורשין ובוכין וכו"
+   },
+   "problem": "The quoted words are the Mishnah's, cited with 'etc.' as a heading (the first topic's own step 2 says 'The Mishnah says'), not a baraita's.",
+   "fix": "The Mishnah's report that he turned aside and wept"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "The practice the oath permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וכל כך למה שלא יתקן מבחוץ ויכניס"
+   },
+   "problem": "The oath is there to prevent this practice, not to permit it.",
+   "fix": "The practice the oath forbids"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yehoshua.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דא\"ר יהושע בן לוי כל החושד בכשרים לוקה בגופו"
+   },
+   "problem": "No line states a halacha. Rabbi Yehoshua ben Levi says a non-legal saying, and no one disputes him here. The field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "On this amud the elders' words are an oath tied to their understanding and the court's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משביעין אנו עליך על דעתינו ועל דעת בית דין"
+   },
+   "problem": "This sentence is about the oath on lines 1 to 9, the first topic; nothing in lines 22 to 40 states it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sala",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מחוי רב הונא ואזל קלא בכולי בי רב"
+   },
+   "problem": "The one who demonstrated the snap is Rav Huna.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "brother of Rav Huna Chasida",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "לרב יהודה אחוה דרב סלא חסידא"
+   },
+   "problem": "Rav Yehuda here is the brother of Rav Sala Chasida, not Rav Huna.",
+   "fix": "brother of Rav Sala Chasida"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara; Abba Shaul (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מאי צרדא אמר רב יהודה צרתה דדא"
+   },
+   "problem": "The explanation of tzerada is by Rav Yehuda (and Rav Huna demonstrates). Abba Shaul speaks only on lines 48 to 49, about the outlying towns.",
+   "fix": "Rav Yehuda; Rav Huna demonstrates"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "they will believe me",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הן לא יאמינו לי"
+   },
+   "problem": "Exodus 4:1: 'they will not believe me'. The negative is what makes Moses one who suspects the innocent.",
+   "fix": "they will not believe me"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the study hall. 'Something new' - by way of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הקדש ומשמע כי בענן עשן הקטרת"
+   },
+   "problem": "The English is that of line 58, not of this line.",
+   "fix": "the sanctuary,' and it implies that in the cloud of the incense smoke"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the sanctuary,' and it implies that in the cloud of the incense smoke",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בית המדרש: על חדת. דרך"
+   },
+   "problem": "The English is that of line 19, not of this line.",
+   "fix": "the study hall. 'Something new' - by way of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "meaning, be careful in your service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מחוטמו טהור אלמא הבא דרך"
+   },
+   "problem": "The English is that of line 64, not of this line.",
+   "fix": "his nose, he remains pure - from which it follows that one who comes"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his nose, he remains pure - from which it follows that one who comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "בית וגו'. כלומר הזהר בעבודתך"
+   },
+   "problem": "The English is that of line 25, not of this line.",
+   "fix": "the house,' etc. - meaning, be careful in your service"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-019b-l42].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against Rashi",
+   "quote": "it is the middle finger. The middle finger would be strongly positioned",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-019b-l42",
+    "quote": "צָרָתַהּ דְּדָא, מַאי הִיא — גּוּדָל"
+   },
+   "problem": "Rashi 54 to 56 on this line says the tzerada is the finger next to the thumb (באצבע הסמוכה לגודל), the index finger, and the write-up follows him. The gloss names the middle finger, which the Hebrew does not say.",
+   "fix": "it is the finger next to the thumb",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-019b-l40].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against Rashi",
+   "quote": "snap the middle [<i>tzerada</i>] finger",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-019b-l40",
+    "quote": "מַכִּין לְפָנָיו בְּאֶצְבַּע צְרָדָא"
+   },
+   "problem": "The Hebrew says only \"tzerada finger\". Rashi 54 to 55 explains it as the finger next to the thumb, not the middle one, and the bold marks \"middle\" as translated words.",
+   "fix": "snap the tzerada finger",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-019b-l34].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against Rashi",
+   "quote": "it is permitted to interrupt to state a significant matter",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-019b-l34",
+    "quote": "בָּם — וְלֹא בִּתְפִלָּה"
+   },
+   "problem": "Rashi 36 to 39 explains this clause as saying Shema audibly while prayer is whispered (שיש לך להשמיע מה שאתה מוציא מפיך), not as leave to interrupt. The gloss gives another meaning, and the write-up beside it follows Rashi.",
+   "fix": "one must make these words audible",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-019b-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P8",
+   "quote": "Rabbi Zekharya bar Kefutal said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-019b-l22",
+    "quote": "אָמַר רַבִּי זְכַרְיָה בֶּן"
+   },
+   "problem": "The Hebrew has ben, as the same English has a line earlier; \"bar\" is a variant with the same sense.",
+   "fix": "Rabbi Zekharya ben Kefutal said"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 320,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}
