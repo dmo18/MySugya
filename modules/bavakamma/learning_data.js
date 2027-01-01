@@ -37097,10 +37097,10 @@ const DAF_CONTENT = {
         display: {
           title: "A firstborn within thirty days",
           whats: "The amud opens with the end of the answer. One might have thought that there can be part of an afterbirth without a child, and that part is forbidden only as a decree because of all of it. So Ulla teaches us otherwise. Then comes another law of Ulla in the name of Rabbi Elazar: if a firstborn was torn within thirty days, one does not redeem him. And so taught Rami bar Chama: since it is said \"you shall surely redeem\", one might think, even if he was torn within thirty days. The verse says \"but\", which divides.",
-          hint: "Must parents redeem a firstborn son who was killed before he was thirty days old?"
+          hint: "Is a firstborn son redeemed if he was killed before he was thirty days old?"
         },
         learning: {
-          learnerQuestion: "What does the law about a firstborn teach?",
+          learnerQuestion: "Why is a firstborn who was torn within thirty days not redeemed?",
           coreTension: "The words \"you shall surely redeem\" sound as if they include every firstborn, even one who did not live thirty days.",
           coreMove: "One small word, \"but\", limits the strong words that follow it.",
           resolution: "One does not redeem a firstborn who was torn within thirty days of his birth.",
@@ -37129,7 +37129,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The new point",
             speaker: "Gemara (continued from 11a)",
-            text: "One might have thought that there can be part of an afterbirth without a child, and that part of it is forbidden only as a decree because of all of it. Rashi explains that with a woman we would then not be concerned about the first day, when only part came out. He teaches us that this is not so.",
+            text: "One might have thought that there can be part of an afterbirth without a child, and that part of it is forbidden to be eaten only as a decree because of all of it. Rashi explains that with a woman, when only part came out on the first day, we would then not be concerned that the pure things of that first day became impure. Ulla teaches us that this is not so.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37150,7 +37150,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "One does not redeem him",
             speaker: "Ulla, in the name of Rabbi Elazar",
-            text: "If a firstborn was torn within thirty days, one does not redeem him. Rashi brings the verse that one redeems from a month old.",
+            text: "If a firstborn was torn within thirty days, one does not redeem him. Rashi explains that this is a child who was killed. For a child who died by himself nothing had to be said, since the verse says that one redeems from a month old. But of a child who was killed we might have said that he would have lived, and so should be redeemed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37165,7 +37165,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "\"But\" divides",
             speaker: "Rami bar Chama",
-            text: "Since it is said \"you shall surely redeem\", one might think, even if he was torn within thirty days. The verse says \"but\": it divides.",
+            text: "Since it is said \"you shall surely redeem\", one might think, even if he was torn within thirty days. The verse says \"but\": it divides, leaving this case out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37332,7 +37332,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He follows this Tanna",
             speaker: "Gemara",
-            text: "He says as this Tanna does, for it was taught: the Sages say, this and that by pulling. Rabbi Shimon says: this and that by lifting.",
+            text: "Rabbi Elazar says as this Tanna does, for it was taught: the Sages say, this and that by pulling. Rabbi Shimon says: this and that by lifting. Rashi explains that \"this and that\" are a large animal and a small one. A large animal is lifted by putting bundles of vine branches under its feet, and it goes up on them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37435,7 +37435,7 @@ const DAF_CONTENT = {
           resolution: "The brothers' own clothes are valued, but not the children's clothes, and sometimes not the clothes of the oldest brother.",
           takeaway: {
             type: "conceptual",
-            text: "What the brothers wear is counted in the division. What their children wear is not."
+            text: "What the brothers wear is counted in the division, except sometimes what the oldest brother wears. What their children wear is not counted."
           },
           ahaMoment: "Rav Pappa's reason is that it is good for all the brothers when people listen to the oldest one.",
           learningBlocker: "Rashi explains the oldest brother as the one who handles the property for the others. That is why his good clothes help them all.",
@@ -37482,7 +37482,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "The oldest brother",
             speaker: "Rav Pappa",
-            text: "Sometimes even what they are wearing one does not value. You find this with the oldest of the brothers, for it is good for them that people should listen to him.",
+            text: "Sometimes even what they are wearing one does not value. You find this with the oldest of the brothers, for it is good for them that people should listen to him. Rashi explains that he works with the property, and until now the brothers were glad that he dressed in fine clothes from what was theirs, so that people should listen to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37594,7 +37594,7 @@ const DAF_CONTENT = {
           learnerQuestion: "Is a guard liable if he gave what he was guarding to another guard?",
           coreTension: "The second guard may be a better guard than the first one, but the owner may not trust him.",
           coreMove: "The two views look at different things: Rabbi Elazar at whether the second guard has understanding, and Rava at the owner's trust.",
-          resolution: "Rabbi Elazar says that the first guard is free, and Rava says that he is liable.",
+          resolution: "Rabbi Elazar says that the first guard is free, and Rava says that he is liable, which Rashi explains as even when it was not his fault.",
           takeaway: {
             type: "conceptual",
             text: "For Rabbi Elazar it is enough that the thing is with a person who has understanding. For Rava the owner can say that he does not trust the second guard with an oath."
@@ -37620,7 +37620,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "He is free",
             speaker: "Ulla, in the name of Rabbi Elazar",
-            text: "A guard who gave to another guard is free. This is so not only for an unpaid guard who gave to a paid guard, and so made the guarding better.",
+            text: "A guard who gave to another guard is free. Rashi explains that the first guard is free in the cases in which he would have been free had it stayed with him, and giving it to another is not called careless. This is so not only for an unpaid guard who gave to a paid guard, and so made the guarding better.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37674,7 +37674,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "He is liable",
             speaker: "Rava",
-            text: "A guard who gave to another guard is liable. Not only a paid guard who gave to an unpaid guard, but even an unpaid guard who gave to a paid guard.",
+            text: "A guard who gave to another guard is liable. Rashi explains that the first guard is liable even for mishaps that were not his fault. Not only a paid guard who gave to an unpaid guard, but even an unpaid guard who gave to a paid guard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37701,7 +37701,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "The oath",
             speaker: "Rava",
-            text: "For he says to him, \"You I trust with an oath. This one I do not trust with an oath.\" Rashi explains that an unpaid guard swears that he was not careless.",
+            text: "For the owner says to the first guard, \"You I trust with an oath. This one I do not trust with an oath.\" Rashi explains that an unpaid guard swears that he was not careless. The owner does not have to rely on the second guard's oath, so that oath does not free the first guard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37731,7 +37731,7 @@ const DAF_CONTENT = {
         visualizableElements: [
           {
             type: "concrete",
-            item: "A guard handing a chest to a second guard while its owner looks on"
+            item: "A guard handing a chest to a second guard"
           }
         ],
         quizSeeds: [
@@ -37800,7 +37800,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Collecting from slaves",
-          whats: "Ulla says in the name of Rabbi Elazar: the law is that one collects from slaves. Rav Nachman asks Ulla whether Rabbi Elazar said this even about orphans. No, about the person himself. From him himself? One collects even from the cloak on his shoulders! So the case is one who made a slave an apotiki (something set aside to pay a debt). This is like Rava, who says: if someone made his slave an apotiki and sold him, a creditor collects from him. If he made his ox an apotiki and sold it, a creditor does not collect from it. Why? The one has a voice, and the other has no voice. The next words are cut off at the foot of the amud.",
+          whats: "Ulla says in the name of Rabbi Elazar: the law is that one collects from slaves. Rav Nachman asks Ulla whether Rabbi Elazar said this even about orphans. No, about the person himself. From him himself? One collects even from the cloak on his shoulders! So the case is one who made a slave an apotiki (something set aside to pay a debt). This is like Rava, who says: if someone made his slave an apotiki and sold him, a creditor collects from him. If he made his ox an apotiki and sold it, a creditor does not collect from it. Why? The slave has a voice, and the ox has no voice. The next words are cut off at the foot of the amud.",
           hint: "If something was set aside to pay a debt and was then sold, can it still be taken from the buyer?"
         },
         learning: {
@@ -37854,7 +37854,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Even from orphans?",
             speaker: "Rav Nachman and Ulla",
-            text: "Did Rabbi Elazar say this even about orphans? Rashi explains: if the borrower died and the slaves came to his orphans, does a creditor collect from them, since slaves are like land? No, from the borrower himself. From him himself? Even from the cloak on his shoulders!",
+            text: "Rav Nachman asks: did Rabbi Elazar say this even about orphans? Rashi explains: if the borrower died and the slaves came to his orphans, does a creditor collect from them, since slaves are like land? Ulla answers: no, from the borrower himself. The objection is: from him himself? One collects even from the cloak on his shoulders, so what is new about slaves?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37875,7 +37875,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "An apotiki",
             speaker: "Gemara",
-            text: "The case here is that he made him an apotiki. It is like Rava, who said: if he made his slave an apotiki and sold him, a creditor collects from him. If he made his ox an apotiki and sold it, a creditor does not collect from it.",
+            text: "The case here is that the borrower made the slave an apotiki (something set aside to pay a debt). It is like Rava, who said: if someone made his slave an apotiki and sold him, a creditor collects from him. If he made his ox an apotiki and sold it, a creditor does not collect from it. Rashi explains that Rabbi Elazar teaches us the case of a slave who was sold.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37902,7 +37902,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "It has a voice",
             speaker: "Gemara",
-            text: "What is the reason? This one has a voice, and that one has no voice.",
+            text: "What is the reason? The slave has a voice, meaning that the matter becomes known, and the ox has no voice.",
             sourceRefs: [
               {
                 sourceType: "gemara",
