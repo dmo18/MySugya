@@ -269051,7 +269051,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "Why is a thief not liable for the act of consecrating the animal he stole, as he would be for selling it?",
           coreTension: "Consecrating the animal looks like a sale: \"What is it to me if he sold it to an ordinary person, what is it to me if he sold it to Heaven?\" Yet the Mishnah does not make him liable for it.",
-          coreMove: "The Gemara first looks for a view by which the consecrated animal is still in its owner's possession. When both attempts fail, it compares whose ox it is before and after: a sale changes this, and consecrating does not.",
+          coreMove: "The Gemara first looks for a view by which the consecrated animal is still in the possession of the thief who consecrated it. When both attempts fail, it compares whose ox it is before and after: a sale changes this, and consecrating does not.",
           resolution: "The Mishnah speaks of offerings of the most sacred order and of lesser sanctity alike. Selling to Heaven is not like selling to an ordinary person, since the ox was Reuven's and is still Reuven's. Rashi explains that it is still called by the name of the one who consecrated it.",
           takeaway: {
             type: "conceptual",
@@ -269096,7 +269096,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "\"The payment of the double\"",
             speaker: "Rabbi Elazar, in the name of Rav (continued from 75b)",
-            text: "The wording is \"the payment of the double\". Rashi explains: they pay the double, and he pays three besides the principal.",
+            text: "The wording is \"the payment of the double\". Rashi explains: they, the witnesses, pay the double, and he, the thief, pays three besides the principal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269126,7 +269126,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "The slaughter is understood",
             speaker: "Gemara",
-            text: "It is understood that he is not liable for the slaughter: when he slaughters, he slaughters what belongs to hekdesh, and he does not slaughter what belongs to the owner. Rashi explains that this is after the owner gave up hope of getting the animal back, for before that it would not become consecrated.",
+            text: "It is understood that the thief is not liable for the slaughter: when he slaughters, he slaughters what belongs to hekdesh, and he does not slaughter what belongs to the owner, the man it was stolen from. Rashi explains that this is after the owner gave up hope of getting the animal back, for before that it would not become consecrated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269147,7 +269147,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Let him be liable for consecrating",
             speaker: "Gemara",
-            text: "But let him be liable for consecrating it. What is it to me if he sold it to an ordinary person, and what is it to me if he sold it to Heaven?",
+            text: "But let the thief be liable for consecrating it. What is it to me if he sold it to an ordinary person, and what is it to me if he sold it to Heaven?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269168,7 +269168,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "The Mishnah follows Rabbi Shimon",
             speaker: "Gemara",
-            text: "Whose view is this? It is Rabbi Shimon's, who said that offerings for which one bears responsibility are in the possession of their owner. Rashi explains the case: the thief said, \"I take it upon myself to bring a burnt offering\", and set aside this stolen animal for his vow. Since he must replace it, consecrating it is not a sale.",
+            text: "Whose view is this? It is Rabbi Shimon's, who said that offerings for which one bears responsibility are in the possession of their owner. Rashi explains the case: the thief said, \"I take it upon myself to bring a burnt offering\", and set aside this stolen animal for his vow. Since he must replace it, consecrating it is not a sale. So \"their owner\" here means the thief who consecrated the animal, not the man it was stolen from. For the slaughter he is still exempt, Rashi says, since the name of hekdesh took the animal out of the first owner's possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269204,7 +269204,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Offerings of lesser sanctity",
             speaker: "Gemara",
-            text: "Rather, the case here is offerings of lesser sanctity, following Rabbi Yosei HaGelili, who said that offerings of lesser sanctity are the owner's property and are in his possession. Rashi explains that the thief consecrated the animal as a peace offering, so this is not a sale.",
+            text: "Rather, the case here is offerings of lesser sanctity, following Rabbi Yosei HaGelili, who said that offerings of lesser sanctity are the owner's property and are in his possession. Rashi explains that the thief consecrated the animal as a peace offering, so this is not a sale. Here too \"the owner\" is the thief who consecrated it, for Rashi says that the name of hekdesh took the animal out of the first owner's possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269231,7 +269231,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Then distinguish within the case itself",
             speaker: "Gemara",
-            text: "But then what about offerings of the most sacred order: would he pay four or five times? Instead of teaching in the first clause that if he stole and slaughtered, and afterward consecrated, he pays four or five times, let the Mishnah distinguish and teach within this case itself.",
+            text: "But then what about offerings of the most sacred order: would the thief pay four or five times for consecrating them? Instead of teaching in the first clause that if he stole and slaughtered, and afterward consecrated, he pays four or five times, let the Mishnah distinguish and teach within this case itself. Rashi explains: let it teach us liability even where he consecrated the animal before the slaughter.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269294,7 +269294,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Reuven's ox and Shimon's ox",
             speaker: "Gemara",
-            text: "As for the difficulty about selling to an ordinary person and selling to Heaven: if he sold it to an ordinary person, at first it was Reuven's ox and now it is Shimon's ox. If he sold it to Heaven, at first it was Reuven's ox and now it is Reuven's ox. Rashi explains that the name of the one who consecrated it is still on it, for it is called so-and-so's burnt offering.",
+            text: "As for the difficulty about selling to an ordinary person and selling to Heaven: if he sold it to an ordinary person, at first it was Reuven's ox and now it is Shimon's ox. If he sold it to Heaven, at first it was Reuven's ox and now it is Reuven's ox. Rashi explains that before the sale the ox is called by the name of the thief, so Reuven here is the thief. After he consecrates it, the name of the one who consecrated it is still on it, for it is called so-and-so's burnt offering.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269465,7 +269465,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "He should say the opposite",
             speaker: "Gemara",
-            text: "Granted that Rabbi Shimon holds that it makes no difference whether he sold it to an ordinary person or sold it to Heaven, he should have said the opposite. Rashi explains the assumption: Rabbi Shimon holds the thief liable for the moment of consecrating, which is a sale.",
+            text: "Granted that Rabbi Shimon holds that it makes no difference whether the thief sold it to an ordinary person or sold it to Heaven, Rabbi Shimon should have said the opposite. Rashi explains the assumption: Rabbi Shimon holds the thief liable for the moment of consecrating, which is a sale.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269486,7 +269486,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "With responsibility: exempt",
             speaker: "Gemara",
-            text: "For offerings that he bears responsibility for, he should be exempt, since the animal has not yet left his possession. Rashi explains that this makes it not a sale.",
+            text: "For offerings that the thief bears responsibility for, he should be exempt, since the animal has not yet left the thief's possession. Rashi explains that this makes it not a sale.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269501,7 +269501,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Without responsibility: liable",
             speaker: "Gemara",
-            text: "For offerings that he does not bear responsibility for, he should be liable, since he takes the animal out of his possession.",
+            text: "For offerings that the thief does not bear responsibility for, he should be liable, since he takes the animal out of his possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269567,7 +269567,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Rabbi Shimon: liable",
             speaker: "Rabbi Shimon, with the reason given by the Gemara",
-            text: "For offerings that responsibility is borne for, he is liable. What is the reason? We apply to it the words \"and it was stolen from the house of the man\".",
+            text: "For offerings that responsibility is borne for, he is liable. What is the reason? We apply to it the words \"and it was stolen from the house of the man\". Rashi explains that the owner, who consecrated the animal, bears the responsibility for it. A thing that causes a gain or loss of money is like money, so the thief slaughters what is the owner's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269653,7 +269653,7 @@ const DAF_CONTENT = {
           },
           {
             question: "In the Gemara's answer, why does Rabbi Shimon hold a thief liable for an offering that responsibility is borne for?",
-            answer: "The words \"and it was stolen from the house of the man\" apply to it.",
+            answer: "The words \"and it was stolen from the house of the man\" apply to it. Rashi explains that since the owner bears the responsibility for it, it counts as the owner's animal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269692,7 +269692,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Is slaughtering a stolen offering a fit slaughter?",
-          whats: "The Gemara recalls that Rabbi Shimon says a slaughter that is not fit is not called a slaughter, and the slaughter of offerings is also one that is not fit. Rav Dimi reports an answer from Rabbi Yochanan: the thief slaughters unblemished animals inside, for the sake of the owner. The Gemara objects that the principal has then been returned to the owner. Rabbi Yitzchak bar Avin answers that the blood was spilled. Ravin reports Rabbi Yochanan's answer differently: the thief slaughters unblemished animals inside, not for the sake of the owner.",
+          whats: "The Gemara recalls that Rabbi Shimon says a slaughter that is not fit is not called a slaughter, and the slaughter of offerings is also one that is not fit. Rav Dimi reports an answer from Rabbi Yochanan: the thief slaughters unblemished animals inside the Temple, for the sake of the owner. The Gemara objects that the principal has then been returned to the owner. Rabbi Yitzchak bar Avin answers that the blood was spilled. Ravin reports Rabbi Yochanan's answer differently: the thief slaughters unblemished animals inside, not for the sake of the owner.",
           hint: "How can Rabbi Shimon hold a thief liable for slaughtering an offering, if he does not count an unfit slaughter as a slaughter?"
         },
         learning: {
@@ -269731,7 +269731,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "An unfit slaughter",
             speaker: "Gemara",
-            text: "We have heard that Rabbi Shimon says a slaughter that is not fit is not called a slaughter. With offerings too, it is a slaughter that is not fit. Rashi explains that offerings slaughtered outside are disqualified, so why does Rabbi Shimon hold the thief liable?",
+            text: "We have heard that Rabbi Shimon says a slaughter that is not fit is not called a slaughter. With offerings too, it is a slaughter that is not fit. Rashi explains that offerings slaughtered outside the Temple are disqualified. So why does Rabbi Shimon say \"liable\" about offerings that one bears responsibility for, which implies that a thief who slaughtered them pays four or five times?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269752,7 +269752,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Inside, for the sake of the owner",
             speaker: "Rav Dimi, in the name of Rabbi Yochanan",
-            text: "When Rav Dimi came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside, for the sake of the owner.",
+            text: "When Rav Dimi came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside the Temple, for the sake of the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269773,7 +269773,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The principal was returned",
             speaker: "Gemara",
-            text: "But the principal has been returned to the owner! Rashi explains: since they were slaughtered for the sake of the owner.",
+            text: "This is asked against Rav Dimi's report: but the principal has been returned to the owner! Rashi explains: since they were slaughtered for the sake of the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269788,7 +269788,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The blood was spilled",
             speaker: "Rabbi Yitzchak bar Avin",
-            text: "It is a case where the blood was spilled. Rashi adds that at the time of the slaughter it was still fit.",
+            text: "It is a case where the blood was spilled, and so the principal was not returned to the owner. Rashi adds that at the time of the slaughter it was still fit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269803,7 +269803,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Inside, not for the sake of the owner",
             speaker: "Ravin, in the name of Rabbi Yochanan",
-            text: "When Ravin came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside, not for the sake of the owner. Rashi explains that this slaughter is fit, and that the principal has not been returned to the owner, since the offerings did not count toward the owner's obligation.",
+            text: "When Ravin came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside the Temple, not for the sake of the owner. Rashi explains that this slaughter is fit, and that the principal has not been returned to the owner, since the offerings did not count toward the owner's obligation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
