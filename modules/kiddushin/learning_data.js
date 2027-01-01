@@ -63163,7 +63163,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Once he has spread his garment",
             speaker: "Rabbi Akiva",
-            text: "Once he has spread his garment over her, he may no longer sell her. Rashi explains that the master spread his garment over her for yiud, and her father may no longer sell her.",
+            text: "Once he has spread his garment over her, he may no longer sell her. Rashi explains that the master spread his garment over her for yiud, designating her as his wife. If the master then divorced her and she went back to her father, her father may no longer sell her into slavery. But if the master did not designate her and she went back to her father, the father may sell her again.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63184,7 +63184,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Once he has betrayed her",
             speaker: "Rabbi Eliezer",
-            text: "\"Bevigdo vah\" means that once he has betrayed her, he may no longer sell her. Rashi explains that the father betrayed her by selling her into slavery.",
+            text: "\"Bevigdo vah\" means that once he has betrayed her, he may no longer sell her. Rashi explains that the father betrayed her by selling her into slavery. Rashi adds that, on this view, he may still sell her into slavery after a betrothal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63419,7 +63419,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "What difference does it make?",
             speaker: "Gemara",
-            text: "The difference matters for inheriting her, for becoming impure for her when she dies, and for nullifying her vows. What is the law?",
+            text: "The difference matters for inheriting her, for becoming impure for her when she dies, and for nullifying her vows. What is the law? The question is whether these apply to the master who designated her, and each depends on whether she is now fully married to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63440,7 +63440,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The teaching about the garment",
             speaker: "Baraita, cited by the Gemara",
-            text: "Come and hear: \"Bevigdo vah\" means that once he has spread his garment over her, he may no longer sell her.",
+            text: "Come and hear: \"Bevigdo vah\" means that once he has spread his garment over her, he may no longer sell her. At this stage the Gemara takes this to be about yiud: the master spread the garment, and her father may no longer sell her.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63467,7 +63467,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Not sell, but designate",
             speaker: "Gemara",
-            text: "It is selling her that he may not do, but he may designate her. Rashi explains: he may sell her for betrothal, not for slavery.",
+            text: "Selling her is what her father may not do, but he may designate her. Rashi explains: her father may sell her for betrothal, not for slavery.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63488,7 +63488,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "So yiud would make betrothal",
             speaker: "Gemara",
-            text: "If you say that yiud makes a marriage, once she is married her father no longer has authority over her. Rather, should we not learn from this that yiud makes a betrothal? This is a proposed proof, and it is answered in the next step.",
+            text: "If you say that yiud makes a marriage, once she is married her father no longer has authority over her. Rashi explains that we find this with her vows, which the verse takes out of her father's authority, and with inheritance, since a husband inherits his wife. But the teaching seems to leave her father the authority to give her in betrothal. Rather, should we not learn from this that yiud makes a betrothal? This is a proposed proof, and it is answered in the next step.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63515,7 +63515,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The case is an ordinary betrothal",
             speaker: "Rav Nachman bar Yitzchak",
-            text: "Here the teaching deals with an ordinary betrothal, and this is what it says: once her father has handed her over to one who became obligated in her food, her clothing and her conjugal rights, he can no longer sell her.",
+            text: "Here the teaching deals with an ordinary betrothal, which Rashi explains as the betrothal of a minor girl who was not sold, and this is what it says: once her father has handed her over to one who became obligated in her food, her clothing and her conjugal rights, he can no longer sell her. So the teaching does not show what yiud makes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63630,7 +63630,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Selling a widowed daughter to a High Priest",
-          whats: "The Gemara brings another source. One view is that a father may not sell his daughter to relatives, and in the name of Rabbi Eliezer they said that he may. They agree that he may sell her as a widow to a High Priest, and as a divorcee or a chalutza (a woman released by chalitza from marrying her late husband's brother) to an ordinary priest. The Gemara asks how there can be such a widow. If she betrothed herself, she would not be called a widow. If her father betrothed her, a man may not sell his daughter into slavery after marriage. Rabbi Yitzchak, reported by Rav Amram, explains that she was betrothed by yiud, according to Rabbi Yosei son of Rabbi Yehuda, who says that the original money was not given for betrothal. From here the Gemara argues that yiud does not make a marriage, because then her father would have no authority over her. It answers that the source is hard even if yiud makes a betrothal, so one must separate her betrothal from her father's betrothal, and one could separate marriage from marriage in the same way. The Gemara questions this comparison: betrothal is granted to be different from betrothal, \"but marriage from marriage\". The sentence is not finished on this amud.",
+          whats: "The Gemara brings another source. One view is that a father may not sell his daughter to relatives, and in the name of Rabbi Eliezer they said that he may. They agree that he may sell her as a widow to a High Priest, and as a divorcee or a chalutza (a woman released by chalitza from marrying her late husband's brother) to an ordinary priest. The Gemara asks how there can be such a widow. If she betrothed herself, she would not be called a widow. If her father betrothed her, a man may not sell his daughter into slavery after marriage. Rabbi Yitzchak, reported by Rav Amram, explains that she was betrothed by yiud, according to Rabbi Yosei son of Rabbi Yehuda, who says that the original money, which was paid to buy her, was not given for betrothal. From here the Gemara argues that yiud does not make a marriage, because then her father would have no authority over her. It answers that the source is hard even if yiud makes a betrothal, so one must separate her betrothal from her father's betrothal, and one could separate marriage from marriage in the same way. The Gemara questions this comparison: betrothal is granted to be different from betrothal, \"but marriage from marriage\". The sentence is not finished on this amud.",
           hint: "Who made the betrothal that left this daughter a widow?"
         },
         learning: {
@@ -63672,7 +63672,7 @@ const DAF_CONTENT = {
             type: "citation",
             label: "Selling to relatives",
             speaker: "Baraita, cited by the Gemara",
-            text: "Come and hear: he may not sell her to relatives. Rashi explains that these are relatives to whom she is forbidden, so that they may not designate her.",
+            text: "Come and hear: he may not sell her to relatives. Rashi explains that these are relatives to whom she is forbidden, so that they may not designate her, and on this view the sale requires that designation be possible.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63714,7 +63714,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "What both sides agree on",
             speaker: "Baraita, cited by the Gemara",
-            text: "They agree that he may sell her as a widow to a High Priest, and as a divorcee or a chalutza to an ordinary priest.",
+            text: "They agree that he may sell her as a widow to a High Priest, and as a divorcee or a chalutza to an ordinary priest. Rashi explains that the High Priest's betrothal of a widow takes hold, because betrothal takes hold even where an ordinary prohibition of the Torah forbids the woman. So designation is possible here, and even the view that forbids a sale to relatives can agree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63735,7 +63735,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What kind of widow is this?",
             speaker: "Gemara",
-            text: "What is the case of this widow? If we say that she betrothed herself, would he call her a widow? Rashi explains that the act of a minor counts for nothing.",
+            text: "What is the case of this widow? If we say that she betrothed herself, would the teaching call her a widow? Rashi explains that the act of a minor girl, done without her father, counts for nothing.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63756,7 +63756,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "If her father betrothed her",
             speaker: "Gemara",
-            text: "Rather, her father betrothed her. But can he sell her? A man may not sell his daughter into slavery after marriage.",
+            text: "Rather, her father betrothed her. But can he then sell her? A man may not sell his daughter into slavery after marriage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63783,7 +63783,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A betrothal of yiud",
             speaker: "Rabbi Yitzchak, reported by Rav Amram",
-            text: "Here the case is a betrothal of yiud, and it follows Rabbi Yosei son of Rabbi Yehuda, who says that the original money was not given for betrothal. Rashi explains that this betrothal is not made by her father, so he may sell her again.",
+            text: "Here the case is a widow from a betrothal of yiud, and it follows Rabbi Yosei son of Rabbi Yehuda, who says that the original money was not given for betrothal. Rashi explains that the original money is the money of her purchase. When the master designates her, he does it with the service she owes him, so this betrothal is not made by her father, and her father may sell her again.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63810,7 +63810,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "The proof against marriage",
             speaker: "Gemara",
-            text: "If you say that yiud makes a marriage, once she is married her father no longer has authority over her. This is a proposed proof, and the next steps challenge it.",
+            text: "If you say that yiud makes a marriage, once she is married her father no longer has authority over her. Yet the teaching says that he may sell this widow. This is a proposed proof, and the next steps challenge it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63831,7 +63831,7 @@ const DAF_CONTENT = {
             type: "counter_objection",
             label: "Betrothal is hard too",
             speaker: "Gemara",
-            text: "What then, that it makes a betrothal? Would they then \"agree that he may sell her\"? But a man may not sell his daughter into slavery after marriage. Rashi explains: even after betrothal.",
+            text: "What then, that yiud makes a betrothal? Would they then \"agree that he may sell her\"? But a man may not sell his daughter into slavery after marriage. Rashi explains: even after betrothal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63852,7 +63852,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Separate one kind from the other",
             speaker: "Gemara",
-            text: "What do you have to say? That her betrothal is different from her father's betrothal. Then even if you say that yiud makes a marriage, her marriage is different from her father's marriage.",
+            text: "What do you have to say? That her betrothal is different from her father's betrothal. Rashi explains that since her father did not betroth her, he may sell her. Then even if you say that yiud makes a marriage, her marriage is different from her father's marriage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -63879,7 +63879,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Is that comparison right?",
             speaker: "Gemara",
-            text: "What is this? Granted that betrothal is different from betrothal, but marriage from marriage... The sentence is not finished on this amud.",
+            text: "What is this? Granted that betrothal is different from betrothal, but marriage from marriage... Rashi explains the part about betrothal: one can say that the verse is strict with the father, that he not sell her after he himself betrothed her, and he did not make this betrothal. The sentence is not finished on this amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
