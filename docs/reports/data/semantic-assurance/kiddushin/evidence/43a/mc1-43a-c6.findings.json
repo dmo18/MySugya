@@ -1,0 +1,353 @@
+{
+ "reviewId": "mc1-43a-c6",
+ "daf": "43a",
+ "pageReading": "Lines 1-21: the question from 42b why not learn agency for transgression from misuse; answer: misuse and slaughter/sale are two verses that come as one and do not teach; slaughter/sale source (1-8: comparison to sale, school of R. Yishmael 'or', school of Chizkiyah 'in place of'). For the view that they teach: 'that man' of slaughtering outside (8-12), extended to the whole Torah by the second 'that man' (12-16); the other view uses the two for two holding a knife and for compelled/unwitting/mistaken (16-21). Lines 21-41: baraita, agent sent to kill; Shammai in the name of Haggai; three explanations; first tanna's reading of the verse (Uriah a rebel); Rava: Shammai concedes where the agent benefits. Lines 41-51: Rav vs school of R. Sheila on agent as witness; baraita objection; R. Natan's version; reversal; Rav Acha's inverted version; halakha an agent becomes a witness; Rav Nachman's two agents as witnesses and in divorce; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "problem": "The page speaks of two verses that come as one (שני כתובים), never three.",
+   "fix": "two verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כתובים הבאים כאחד"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three mentions of",
+   "problem": "There are two mentions of 'that' (ההוא ההוא), not three.",
+   "fix": "the two mentions of \"that\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "הני ההוא ההוא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "excludes three people who hold a knife",
+   "problem": "The Gemara excludes two people who hold a knife, not three.",
+   "fix": "excludes two people who hold a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שנים שאוחזים בסכין ושוחטים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views disagree",
+   "problem": "There are two views (they teach / they do not teach).",
+   "fix": "The two views disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שני כתובים הבאים כאחד אין מלמדים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the three is extra",
+   "problem": "Rashi speaks of two expressions (in place of the ox, in place of the sheep), one of which is extra.",
+   "fix": "one of the two is extra",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דחד מינייהו יתירה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rabbi Yishmael.",
+   "problem": "The page states no ruling following Rabbi Yishmael.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דבי ר' ישמעאל תנא או לרבות את השליח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the sender should be liable",
+   "problem": "If there is no agency for transgression the sender should be exempt, not liable.",
+   "fix": "the sender should be exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "הוא חייב ושולחיו פטור"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "This alternative is the anonymous Gemara's; Rava speaks only at line 37.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "ואיבעית אימא לעולם דריש"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for Shammai the sender receives a great punishment",
+   "problem": "The explanation of great and small punishment is Rashi's; the Gemara only says a great and a small judgment.",
+   "fix": "Rashi explains that for Shammai...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     26
+    ],
+    "quote": "בדינא רבה בעונש גדול"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "school of Rabbi Natan",
+   "problem": "The opinion that an agent does not become a witness is that of the school of Rabbi Sheila, not Rabbi Natan.",
+   "fix": "the school of Rabbi Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דבי רבי שילא אמרי אין שליח נעשה עד"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Sheila",
+   "problem": "The baraita's tanna is Rabbi Natan, not Rabbi Sheila.",
+   "fix": "Rabbi Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "דתניא רבי נתן אומר בית שמאי אומרים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah.",
+   "problem": "This principle belongs to the first topic (lines 14-16), not to the agent-as-witness discussion.",
+   "fix": "delete the second sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "תנהו ענין לכל התורה כולה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "does take effect except through another person",
+   "problem": "The negative is lost: a sale does not take effect except through another person.",
+   "fix": "does not take effect except through another person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אינה מתקיימת אלא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "his witnesses\" - for an agent becomes a witness. \"And so in divorce\"",
+   "problem": "The English belongs to line 52 and does not translate this line.",
+   "fix": "and these mentions of \"that\" he expounds, one to exclude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "והני ההוא דריש להו חד למעוטי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and these mentions of \"that\" he expounds, one to exclude",
+   "problem": "The English belongs to line 19 and does not translate this line.",
+   "fix": "his witnesses\" - for an agent becomes a witness. \"And so in divorce\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "דשליח נעשה עד"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he is exempt to a great judgment",
+   "problem": "מיחייב means he is liable, not exempt.",
+   "fix": "he is liable in a great judgment, to a great punishment,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "מיחייב בדינא רבה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 436,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": []
+}

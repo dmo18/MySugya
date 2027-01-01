@@ -1,0 +1,208 @@
+{
+ "reviewId": "mc1-46b-c6",
+ "daf": "46b",
+ "pageReading": "L1-2: money in general returned (end of Rava's three inferences). L2-9: betrothing a sister: Rav deposit, Shmuel gift, why not said. L10-25: Ravina's objection from challah as flour; answer: priest may eat tevel; knows and does not know; why not terumah as perforated vessel; two vessels vs one. L25-34: second answer: householder; same; non-perforated for perforated; answered. L34-42: cucumber and melon; proper terumah by Torah law, Rabbi Ilai. L42: Rava begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "and that if the betrothal is completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואי לא גמיר קידושין"
+   },
+   "problem": "The Hebrew says if the betrothal is NOT completed.",
+   "fix": "and that if the betrothal is not completed"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for it again\", he does not listen to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ולא תאכל עד שיפרוש עליה"
+   },
+   "problem": "The English belongs to another line; this line is 'terumah, and let it not be eaten until he separates for it'.",
+   "fix": "terumah, and let it not be eaten until he separates for it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "terumah, and let it not be eaten until he separates for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לא ציית לך לפיכך הצריכוהו להחזירה"
+   },
+   "problem": "The English belongs to another line; this line says he does not listen to you, therefore they required him to return it.",
+   "fix": "for it again\", he does not listen to you; therefore they required him to return it. \"The priest does"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "The Hebrew says from what is obligated for what is exempt.",
+   "fix": "for what is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's range",
+   "quote": "Rabbi Ilai learns that when one separates from the bad for the good",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אלעאי מנין לתורם"
+   },
+   "problem": "Rabbi Ilai's teaching is on lines 37-42, outside this topic (lines 1-9).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav; Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "סבר כסיפא לה מילתא"
+   },
+   "problem": "This answer is the Gemara's explanation of Shmuel's view; Rav and Shmuel do not jointly say it.",
+   "fix": "Gemara, explaining Shmuel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The first three are that one who betroths with a loan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ושמע מינה מעות בעלמא"
+   },
+   "problem": "Only the first two are listed; the third is this amud's 'money in general is returned'.",
+   "fix": "The first two are"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated",
+   "quote": "Shmuel's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רב אמר מעות חוזרים"
+   },
+   "problem": "The page leaves the dispute standing and states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "because the Mishnah says \"the first of your doughs\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דכתיב ראשית"
+   },
+   "problem": "Rashi cites a Torah verse (written), not the Mishnah.",
+   "fix": "because the Torah says \"the first of your doughs\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "reversed word",
+   "quote": "the terumah is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "שתרומתו תרומה"
+   },
+   "problem": "Rabbi Ilai learns that the terumah is valid.",
+   "fix": "the terumah is valid"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's volume arithmetic was checked only for internal consistency"
+ ]
+}

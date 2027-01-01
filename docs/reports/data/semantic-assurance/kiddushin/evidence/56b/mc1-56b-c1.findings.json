@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-56b-c1",
+ "daf": "56b",
+ "pageReading": "1-5: the rule is where the seller fled; if not, penalize the seller? Why not the buyer? Not the mouse but the hole; without the mouse what does the hole do; penalize where the forbidden thing is. 5-9 Mishnah: nine things forbidden for benefit, not betrothed; with their sale money, betrothed. 9-13 orla: baraita, verse includes benefit, dye, lamp. 14-18 vineyard mixture: Chizkiyah 'burned in fire', Rav Ashi 'holy', objection from its money, Chizkiyah preferred. 18-26 stoned ox: baraita, slaughtered after verdict not eaten; benefit from 'the owner is clear', Shimon ben Zoma. 26-34 perhaps it speaks of a stoned ox, as Rabbi Abbahu in the name of Rabbi Elazar. 35-39 two answers. 40-44 Mar Zutra: only with a stone; no knife is written, and slaughter is with anything. 44-48 'the owner is clear' for the hide. 48-51 those who use it for half ransom and unborn children: et besaro. 51-52 'and the other?', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "the Gemara looks at where the permitted thing is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מסתברא כל היכא דאיכא איסורא התם קנסינן"
+   },
+   "problem": "The penalty follows the forbidden thing. The field says permitted.",
+   "fix": "the Gemara looks at where the forbidden thing is"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same item gives three different results",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אינה מקודשת מכרן וקידש בדמיהן מקודשת"
+   },
+   "problem": "There are two results: not betrothed with the thing itself, betrothed with the money.",
+   "fix": "The same item gives two different results"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah's three rulings are about the same nine things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אינה מקודשת מכרן וקידש בדמיהן מקודשת"
+   },
+   "problem": "The Mishnah gives two rulings about these things, not three.",
+   "fix": "The Mishnah's two rulings are about the same nine things"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "For the nine things in this Mishnah, betrothal with the thing itself does not work, and betrothal with the money from its sale does.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אינה מקודשת מכרן וקידש בדמיהן מקודשת"
+   },
+   "problem": "This sentence is the takeaway of the Mishnah topic (lines 5 to 9), not of this topic on the sources for orla and mixed planting.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, direction of the tradition",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דא\"ר אבהו א\"ר אלעזר כל מקום"
+   },
+   "problem": "Rabbi Abbahu says it in the name of Rabbi Elazar (so the pointed text). The topic has it the other way round, while the next topic calls it Rabbi Abbahu's rule.",
+   "fix": "Rabbi Abbahu in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "until the Mishnah specifies for you as it did for a neveilah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "עד שיפרט לך הכתוב"
+   },
+   "problem": "הכתוב is the verse of the Torah, not the Mishnah; the next sentence itself quotes the Torah's verse.",
+   "fix": "until the verse specifies for you as it did for a neveilah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Abbahu.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ואידך"
+   },
+   "problem": "No line of the topic rules the halacha, and the discussion is cut off with the question 'And the other?'.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "when he slaughtered it with a stone too, it is not stoning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אתא דלא יאכל משמע איסורי הנאה"
+   },
+   "problem": "This is the English of Rashi line 61. Line 22 says that 'it shall not be eaten' implies a prohibition of benefit.",
+   "fix": "that it comes, for \"it shall not be eaten\" implies a prohibition of benefit,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that it comes, for \"it shall not be eaten\" implies a prohibition of benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "הוא כי שחטה נמי בצור לאו סקילה"
+   },
+   "problem": "This is the English of Rashi line 22. Line 61 says that slaughter with a stone too is not stoning.",
+   "fix": "when he slaughtered it with a stone too, it is not stoning"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "permission was specified it should be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "דהיכא דלא פרט היתר ליתסר"
+   },
+   "problem": "Rashi says that where permission was NOT specified it should be forbidden. Without the negative the sentence is reversed.",
+   "fix": "permission was not specified it should be forbidden"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "if he slaughtered it, it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "דאפילו שחטו אסור היכא דבדק צור"
+   },
+   "problem": "The Hebrew says it is forbidden even if he slaughtered it with a checked stone.",
+   "fix": "if he slaughtered it, it is forbidden"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 718,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "The Tosefta reference given in the shown English (not on the page)"
+ ]
+}

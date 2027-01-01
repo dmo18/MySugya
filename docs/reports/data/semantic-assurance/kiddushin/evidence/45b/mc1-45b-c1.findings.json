@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-45b-c1",
+ "daf": "45b",
+ "pageReading": "1-6: Ravina (from 45a): we do not say perhaps the son consented; the Sages suggest he made his father an agent (not so brazen) or let him know (Rabba bar Shimi: the Master does not hold like Rav and Shmuel). 6-13: betrothal with vegetables in the market; Ravina: no concern in a degrading way; Rav Acha of Difti asks which detail; both. 13-20: his relative or her relative; Abaye's verse and Rava's presumption; the difference is where he took no trouble. 20-27: betrothed with consent, father overseas, married: Rav eats, Rav Asi does not; Rav was concerned for it; R. Shmuel bar R. Yitzchak on inheritance. 28-36: father here: Rav Huna may not (anger), Rav Yirmeyah bar Abba may (content). 37-39: betrothed without consent: the reverse. 40-41: Ulla objects to Rav Huna. 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla said that she may eat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     39
+    ],
+    "quote": "רב ירמיה בר אבא אמר אוכלת"
+   },
+   "problem": "The sage who disputes Rav Huna in both cases is Rav Yirmeyah bar Abba. The topic gives his view, his reason and his speaker label to Ulla everywhere.",
+   "fix": "Rav Yirmeyah bar Abba in every place where the disputant is meant"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yirmeyah bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "אמר עולא הא דרב הונא כחומץ לשנים"
+   },
+   "problem": "The objection \"like vinegar to the teeth\" is said by Ulla, not by Rav Yirmeyah bar Abba, who is the disputant.",
+   "fix": "Ulla"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Sages suggest three ways the son may have been behind his father's act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "ודילמא שליח שויה לא חציף איניש לשויי לאבוה שליח ודילמא ארצויי"
+   },
+   "problem": "The Sages suggest two ways (two times ודילמא), and the field itself lists only two.",
+   "fix": "The Sages suggest two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of three men who were drinking wine",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "הנהו בי תרי"
+   },
+   "problem": "The Hebrew on 45a says two (הנהו בי תרי), and the sentence goes on to speak of \"the other\".",
+   "fix": "one of two men who were drinking wine"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P8, speaker not named as the Hebrew names him",
+   "quote": "The answer to the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר ליה רבה בר שימי"
+   },
+   "problem": "The Hebrew names the speaker of this answer, Rabbah bar Shimi. The label gives the same unnamed answerer as the step about the brazen son, so the two answers read as one speaker's, against the what's and the quiz of the topic.",
+   "fix": "Rabbah bar Shimi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "The topic separates a son who appoints his father as his agent from a son who only lets his father know what he wants",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "לא חציף איניש לשויי לאבוה שליח"
+   },
+   "problem": "This sentence belongs to the first topic (lines 1 to 6). Nothing in lines 6 to 13 speaks of a son and his father's agency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that she was a minor and that it was without her father's knowledge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וקטנה שלא לדעת אביה הואי"
+   },
+   "problem": "Only Rashi says this; the Gemara says just that a certain man betrothed with a bundle of vegetables in the marketplace.",
+   "fix": "Rashi explains that she was a minor and that it was without her father's knowledge."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, ruling not on the page",
+   "quote": "Ravina's view is the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אמר רבינא אפילו למאן דאמר חוששין שמא נתרצה האב"
+   },
+   "problem": "The page never says that the halacha follows Ravina; he only states what one view would hold, and answers a question.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "what she ate was forbidden by Torah law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "נימא לא נתרצה אכלה מדאורייתא דארוסה אוכלת בתרומה דבר תורה"
+   },
+   "problem": "Rashi says that even then she ate permissibly by Torah law, since a betrothed woman may eat terumah by Torah law. The field says so itself two sentences earlier.",
+   "fix": "what she ate was permitted by Torah law"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to be presumed to have consented to the chuppah, that is there, because if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דאב בקידושי בתו בכל דהו ניחא ליה"
+   },
+   "problem": "The line says that a father is content with anything at all in his daughter's betrothal, for it is better to live as two, but a man. The English shown is that of entry 39.",
+   "fix": "for a father, in his daughter's betrothal, is content with anything at all, for it is better to live as two [than to live alone], but a man"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for a father, in his daughter's betrothal, is content with anything at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "בחזקה שנתרצה בחופה התם הוא דאי"
+   },
+   "problem": "The line says \"to be presumed to have consented to the chuppah, that is there, because if\". The English shown is that of entry 2.",
+   "fix": "to be presumed to have consented to the chuppah, that is there, because if"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "but with regard to inheritance, where we need [her to be] \"his flesh\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "שתכנס לחופה זו הואיל וקידושיה"
+   },
+   "problem": "The line says \"she enters the chuppah, this one, since her betrothal was\". The English shown is that of entry 42 and brings inheritance into the terumah comment.",
+   "fix": "she enters the chuppah, [in the case of] this one, since her betrothal was"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "she enters the chuppah, [in the case of] this one, since her betrothal was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אבל לענין ירושה דבעינן שארו"
+   },
+   "problem": "The line says \"but with regard to inheritance, where we need [her to be] his flesh\". The English shown is that of entry 35.",
+   "fix": "but with regard to inheritance, where we need [her to be] \"his flesh\","
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P1 catchword",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "נראין"
+   },
+   "problem": "The entry is only the catchword of the next amud, so it is not a comment of its own.",
+   "fix": "it is not a comment of its own."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-045b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss",
+   "quote": "Ravina: This is not a concern",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-045b-l01",
+    "quote": "אמר ליה רבה בר שימי"
+   },
+   "problem": "The gloss has Rabba bar Shimi speak to Ravina about Ravina in the third person. Rashi 7 (\"I heard from him that he does not hold\") reads as said to the questioner about Ravina.",
+   "fix": "Rabba bar Shimi said to him",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 553,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Ketubot reference and verse wording outside the page",
+  "letters of the print against a scan"
+ ]
+}

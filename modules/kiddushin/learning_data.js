@@ -36069,8 +36069,8 @@ const DAF_CONTENT = {
             id: "s01-step-01",
             type: "comparison",
             label: "Deduction is like designation",
-            speaker: "Gemara",
-            text: "That cannot enter your mind, because deduction is similar to designation. With designation, if he wishes he designates her, and if he wishes he does not. Even so, wherever he cannot designate her, her sale is not a sale.",
+            speaker: "Gemara (continued from 11b)",
+            text: "That cannot enter your mind. Rashi explains \"that\": that she could be acquired with something from which nothing can be deducted. Deduction (reducing the price of her redemption) is similar to designation (her master taking her as a wife). With designation, if he wishes he designates her, and if he wishes he does not. Even so, wherever he cannot designate her, her sale is not a sale. Rashi gives a case where he cannot: her father may not sell her to relatives who are forbidden to her as close family.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36429,7 +36429,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "More than two thousand?",
             speaker: "Rav Yosef",
-            text: "If so, this is what we learned: \"Go and calculate how many perutot are in two sela: more than two thousand.\" Now, there are not even two thousand, and it calls them more than two thousand?",
+            text: "If so, this is what we learned: \"Go and calculate how many perutot are in two sela: more than two thousand.\" Now, there are not even two thousand, and it calls them more than two thousand? Rashi explains \"if so\": if no peruta is smaller than one eighth of an issar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36471,7 +36471,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "It is only 1,536",
             speaker: "Gemara",
-            text: "In the end, there are 1,536.",
+            text: "In the end, there are 1,536. Rashi gives the count: a sela is four dinars, a dinar is 24 issars, and an issar is eight perutot. That makes 192 perutot in a dinar, and 1,536 in the eight dinars of two sela.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36593,7 +36593,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "One eighth or one sixth of an issar?",
-          whats: "The Gemara returns to the two reports. Rav Dimi said that Rabbi Simai estimated a peruta as one eighth of an Italian issar. Ravin said that Rabbi Dostai, Rabbi Yannai and Rabbi Oshaya estimated it as one sixth. Abaye asks Rav Dimi whether the two of them disagree about a dispute of tannaim (sages of the Mishnah's time). In a baraita (a teaching from that time that is not in the Mishnah), the first tanna lists the coins and reaches one eighth, and Rabban Shimon ben Gamliel lists other coins and reaches one sixth. Rav Dimi answers that he and Ravin both follow the first tanna. One figure is for when the issar was expensive, twenty-four to a zuz, and the other is for when it was cheap, thirty-two to a zuz.",
+          whats: "The Gemara returns to the two reports. Rav Dimi said that Rabbi Simai estimated a peruta as one eighth of an Italian issar. Ravin said that Rabbi Dostai, Rabbi Yannai and Rabbi Oshaya estimated it as one sixth. Abaye asks Rav Dimi whether he and Ravin disagree in the same way as two tannaim (sages of the Mishnah's time). In a baraita (a teaching from that time that is not in the Mishnah), the first tanna lists the coins and reaches one eighth, and Rabban Shimon ben Gamliel lists other coins and reaches one sixth. Rav Dimi answers that he and Ravin both follow the first tanna. One figure is for when the issar was expensive, twenty-four to a zuz, and the other is for when it was cheap, thirty-two to a zuz.",
           hint: "What could make two people give different figures for the same coin without disagreeing?"
         },
         learning: {
@@ -36725,7 +36725,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Rabban Shimon ben Gamliel's list of coins",
             speaker: "Rabban Shimon ben Gamliel, in the baraita",
-            text: "Three hadres are a ma'ah, two hanetz are a hadres, two shamin are a hanetz, and two perutot are a shamin. So a peruta is one sixth of an Italian issar.",
+            text: "Three hadres are a ma'ah, two hanetz are a hadres, two shamin are a hanetz, and two perutot are a shamin. So a peruta is one sixth of an Italian issar. Rashi explains how this comes to one sixth: with six ma'ah to a dinar, this list gives 144 perutot in a dinar. An issar is one twenty-fourth of a dinar, and 144 divided by 24 is six perutot to an issar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36773,7 +36773,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Both follow the first tanna",
             speaker: "Rav Dimi",
-            text: "Both mine and Ravin's follow the first tanna, and there is no difficulty. This one is when issars were expensive, and that one is when issars were cheap.",
+            text: "Both mine and Ravin's follow the first tanna, and there is no difficulty. Rav Dimi's figure, one eighth, is for when issars were expensive, and Ravin's figure, one sixth, is for when issars were cheap.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36794,7 +36794,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Twenty-four or thirty-two",
             speaker: "Rav Dimi",
-            text: "When issars were expensive, they stood at twenty-four to a zuz. When they were cheap, they stood at thirty-two to a zuz.",
+            text: "When issars were expensive, they stood at twenty-four to a zuz (a dinar). When they were cheap, they stood at thirty-two to a zuz.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36903,7 +36903,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Betrothal with something worth less than a peruta",
-          whats: "Shmuel says that if a man betrothed a woman with a date, she is betrothed, even if a kor (a large measure) of dates costs a dinar. We are concerned that the date might be worth a peruta in Media. The Gemara objects from Beit Hillel's words, a peruta or something worth a peruta, and answers that one is about certain betrothal and the other about doubtful betrothal. A man betrothed with a bundle of rags, and Rav Shimi bar Chiya checked before Rav whether it was worth a peruta; the same objection from Shmuel gets the same answer. Another man betrothed with a stone of kuchla, which Rashi explains as black marble. Rav Chisda estimated its value: if it was worth a peruta, yes, and if not, no. Here the Gemara answers that Rav Chisda does not hold as Shmuel does. Rashi explains that another man had afterwards betrothed her with a peruta. \"His mother\" says to Rav Chisda that on the day of the first betrothal the stone was worth a peruta, and he answers that it is not in her power to forbid the woman to the later man.",
+          whats: "Shmuel says that if a man betrothed a woman with a date, she is betrothed, even if a kor (a large measure) of dates costs a dinar. We are concerned that the date might be worth a peruta in Media. The Gemara objects from Beit Hillel's words, a peruta or something worth a peruta, and answers that one is about certain betrothal and the other about doubtful betrothal. A man betrothed with a bundle of rags, and Rav Shimi bar Chiya checked before Rav whether it was worth a peruta; the same objection from Shmuel gets the same answer. Another man betrothed with a stone of kuchla, which Rashi explains as black marble. Rav Chisda estimated its value: if it was worth a peruta, yes, and if not, no. Here the Gemara answers that Rav Chisda does not hold as Shmuel does. Rashi explains that another man had afterwards betrothed her with a peruta. \"His mother\" says to Rav Chisda that on the day of the first betrothal the stone was worth a peruta, and he answers that it is not in her power to forbid the woman to the later man. Rashi explains that it is not in her power to testify that the first was a betrothal.",
           hint: "How much does it matter what an object might sell for in a faraway country?"
         },
         learning: {
@@ -36945,7 +36945,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Betrothal with a date",
             speaker: "Shmuel",
-            text: "If he betrothed her with a date, even if a kor of dates stands at a dinar, she is betrothed. We are concerned that it might be worth a peruta in Media.",
+            text: "If he betrothed her with a date, even if a kor of dates stands at a dinar, she is betrothed. We are concerned that it might be worth a peruta in Media. Rashi explains that this means a place where dates are not common.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -36987,7 +36987,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Certain and doubtful betrothal",
             speaker: "Gemara",
-            text: "There is no difficulty: this is about certain betrothal, and that is about doubtful betrothal. Rashi explains that if it is worth a peruta in its place the betrothal is certain, and if not, it is doubtful.",
+            text: "There is no difficulty: Beit Hillel's words are about certain betrothal, and Shmuel's are about doubtful betrothal. Rashi explains that if it is worth a peruta in its place the betrothal is certain, and if not, it is doubtful.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37044,7 +37044,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The same distinction",
             speaker: "Gemara",
-            text: "There is no difficulty: this is about certain betrothal, and that is about doubtful betrothal.",
+            text: "There is no difficulty: the check for the value of a peruta is about certain betrothal, and Shmuel's words are about doubtful betrothal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37137,7 +37137,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Not in your power",
             speaker: "Rav Chisda",
-            text: "It is not in your power to forbid her to the later man.",
+            text: "It is not in your power to forbid the woman to the later man. Rashi explains that it is not in her power to testify that the first was a betrothal, and so forbid the woman to the later man. What he refuses is her testimony.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -39914,7 +39914,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Silence after the money is given",
-          whats: "The topic opens with a question about a woman who said no: would that also be a betrothal? Why should it be, when she said no? So \"she wanted\" must mean that she said yes, and \"she did not want\" must mean that she was silent. From this it is learned that silence after the money is given is nothing. In Pum Nahara they raised a difficulty in the name of Rav Huna son of Rav Yehoshua. There, he gave it to her as a deposit, and she thinks that she will be liable if she throws it and it breaks. Here, he gave it to her as betrothal, so if she did not want it she should throw it away. Rav Achai refutes this: do all women know the law? Here too she may think that she would be liable. Rav Acha bar Rav sent the question to Ravina, who answered that those who heard the statement of Rav Huna son of Rav Yehoshua should be concerned about it.",
+          whats: "The topic opens with a question about a woman who said no: would that also be a betrothal? Why should it be, when she said no? So \"she wanted\" must mean that she said yes, and \"she did not want\" must mean that she was silent. From this it is learned that silence after the money is given is nothing. In Pum Nahara they raised a difficulty in the name of Rav Huna son of Rav Yehoshua. There, in the case of a deposit, he gave it to her to guard, and she thinks that she will be liable if she throws it and it breaks. Here, in the case of a mat, he gave it to her as betrothal, so if she did not want it she should throw it away. Rav Achai refutes this: do all women know the law? Here too she may think that she would be liable. Rav Acha bar Rav sent the question to Ravina, who answered that those who heard the statement of Rav Huna son of Rav Yehoshua should be concerned about it.",
           hint: "If a woman does not want the betrothal, what might stop her from throwing the money away?"
         },
         learning: {
@@ -39947,7 +39947,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Would \"no\" also be a betrothal?",
             speaker: "Rava (continued from 12b)",
-            text: "When she said \"no\", would that also be a betrothal? Why? She said \"no\"!",
+            text: "When she said \"no\", would that also be a betrothal? Why? She said \"no\"! This is asked against reading \"she did not want\" as meaning that she said no. The background to this topic tells where these words come from.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40004,7 +40004,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The deposit case is different",
             speaker: "Rav Huna son of Rav Yehoshua, cited in Pum Nahara",
-            text: "Is it comparable? There, he gave it to her as a deposit. She thought: if I throw it and it breaks, I will be liable for it.",
+            text: "Is her silence here comparable to her silence there? There, in the case of the deposit, the man gave it to her as a deposit. She thought: if I throw it and it breaks, I will be liable for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40031,7 +40031,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Here it was given as betrothal",
             speaker: "Rav Huna son of Rav Yehoshua, cited in Pum Nahara",
-            text: "Here, he gave it to her as betrothal. If it is so that she does not want it, let her throw it away. Rashi explains: since she did not throw it away, learn from this that she consented to the betrothal.",
+            text: "Here, in the case of the mat, the man gave it to her as betrothal. If it is so that she does not want it, let her throw it away. Rashi explains: she never became obligated to guard it, so she could throw it away. Since she did not, learn from this that she consented to the betrothal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40425,7 +40425,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Then it should just say \"betrothed\"",
             speaker: "Gemara",
-            text: "If so, let it teach \"she is betrothed\" without qualification, as it does there. Rashi explains: even children know that if she said no she is not betrothed.",
+            text: "If so, let it teach \"she is betrothed\" without qualification, as it does there. Rashi explains that \"there\" is the baraita taught above, the one about the deposit, which says only \"when the money was given, she is betrothed\". He adds that even children know that if she said no she is not betrothed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40503,7 +40503,7 @@ const DAF_CONTENT = {
             type: "conclusion",
             label: "Arranged beforehand or not",
             speaker: "Gemara",
-            text: "Rather, learn from this: this one is where he had arranged the match, and that one is where he had not arranged it.",
+            text: "Rather, learn from this: the teaching that she is betrothed is where he had arranged the match beforehand, and the teaching that she is not betrothed is where he had not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40624,7 +40624,7 @@ const DAF_CONTENT = {
             type: "legal_principle",
             text: "According to Rabbi Asi in the name of Rabbi Mani, land is not acquired for less than the value of a peruta. Rabbi Yaakov explains that the baraita that says it is speaks of exchange."
           },
-          ahaMoment: "The baraita agrees with the report about a woman and disagrees only about land.",
+          ahaMoment: "The baraita agrees with the report about a woman and seems to disagree only about land, until Rabbi Yaakov explains that it speaks of exchange.",
           learningBlocker: "Rabbi Yaakov's answer does not mean that the baraita is wrong. It means that the baraita speaks of one way of acquiring, exchange.",
           memoryAnchor: "Less than a peruta: not for land, except by exchange with a vessel."
         },
@@ -40720,7 +40720,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "Acquiring with a vessel",
             speaker: "Baraita, cited by Rabbi Yaakov",
-            text: "One acquires with a vessel, even though it is not worth a peruta.",
+            text: "One acquires with a vessel, even though it is not worth a peruta. Rashi explains that this is by exchange, and cites the verse \"a man drew off his shoe\" (Ruth 4).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40818,13 +40818,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Dealing with divorce and betrothal without knowing them",
-          whats: "The Sages sat again and discussed a statement of Rav Yehuda in the name of Shmuel: anyone who does not know the nature of bills of divorce and betrothals should have no dealings with them. Rabbi Asi said in the name of Rabbi Yochanan that such people are harder on the world than the generation of the flood. He brings a verse that lists swearing, lying, killing, stealing and adultery. The Gemara asks how the verse shows this, and cites Rav Yosef's translation, which speaks of having children with other men's wives. The next verse says that the land will mourn and that even the fish of the sea will be taken away. In the generation of the flood nothing was decreed on the fish of the sea. The Gemara suggests that the punishment comes only when all of the sins are done, and rejects this from the verse \"because of swearing the land mourns\". It then asks whether swearing might be separate from the others, and that question has no answer on this amud.",
+          whats: "The Sages sat again and discussed a statement of Rav Yehuda in the name of Shmuel: anyone who does not know the nature of bills of divorce and betrothals should have no dealings with them. Rabbi Asi said in the name of Rabbi Yochanan that such people are harder on the world than the generation of the flood. He brings a verse that lists swearing, lying, killing, stealing and adultery. The Gemara asks how the verse shows this, and cites Rav Yosef's translation, which speaks of having children with other men's wives. The next verse says that the land will mourn and that even the fish of the sea will be taken away. In the generation of the flood nothing was decreed on the fish of the sea. The Gemara suggests that the punishment comes only when all of the sins are done, and rejects this from the verse \"because of swearing the land mourns\". It then asks whether perhaps swearing alone brings the punishment, but the others only when all of them are done. That question has no answer on this amud.",
           hint: "What does the verse in this topic say about the fish of the sea that was not so in the flood?"
         },
         learning: {
           learnerQuestion: "Why are people who deal with divorce and betrothal without knowing them called harder on the world than the generation of the flood?",
           coreTension: "The verse speaks of swearing, lying, killing, stealing and adultery. It does not mention bills of divorce or betrothals, so its link to these people has to be shown.",
-          coreMove: "Rav Yosef's translation ties the verse to children born from other men's wives. The next verse brings a punishment that reaches even the fish, which did not die in the flood.",
+          coreMove: "Rashi explains that these people are judges who rule on forbidden relations and are not expert. Rav Yosef's translation ties the verse to children born from other men's wives. That is the link: a wrong ruling about divorce or betrothal is a mistake about whether a woman is another man's wife. The next verse brings a punishment that reaches even the fish, which did not die in the flood.",
           resolution: "The suggestion that the punishment comes only for all of the sins together is rejected. The further question, that swearing may be separate from the others, is not answered on this amud.",
           takeaway: {
             type: "legal_principle",
@@ -40932,7 +40932,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Rav Yosef's translation",
             speaker: "Rav Yosef, cited by the Gemara",
-            text: "As Rav Yosef translated: they have children with their fellows' wives; they add sins upon sins.",
+            text: "As Rav Yosef translated: they have children with their fellows' wives; they add sins upon sins. Rashi explains that \"they burst out\" is the word translated as having children, and that the verse speaks of a married woman.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -40989,7 +40989,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps only for all of them",
             speaker: "Gemara",
-            text: "But say that it is not so until one does all of them.",
+            text: "But say that this punishment does not come until one does all of the sins in the verse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41025,7 +41025,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps swearing is separate",
             speaker: "Gemara",
-            text: "But say that swearing is by itself and these others are by themselves. The question has no answer on this amud.",
+            text: "But say that swearing is by itself and these others are by themselves. That is, perhaps swearing alone brings this punishment, but the others bring it only when all of them are done. The question has no answer on this amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -41142,7 +41142,7 @@ const DAF_CONTENT = {
       {
         he: "חליפין",
         translit: "chalifin",
-        en: "Exchange: a way of acquiring by means of a vessel, even one that is not worth a peruta."
+        en: "Exchange: a way of acquiring in which a vessel is handed over in exchange for what is acquired. It works even if the vessel is not worth a peruta."
       },
       {
         he: "דור המבול",
@@ -80352,7 +80352,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "The mistake restated",
             speaker: "Gemara, restating the baraita",
-            text: "Rather, I would say that he should pierce the ear on the outside, then place it on the door, and pierce the door opposite his ear. Rashi explains \"on the outside\" as far from the door.",
+            text: "Rather, I would say that he should pierce the ear on the outside, then place it on the door, and pierce the door opposite his ear. Rashi explains \"on the outside\" as far from the door. He adds that the door is then pierced opposite the ear to fulfill the verse \"and you shall take the awl and put it in his ear in the door\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80373,7 +80373,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "\"In his ear and in the door\"",
             speaker: "Baraita",
-            text: "The verse says \"in his ear and in the door\". How is this done? He goes on piercing until he reaches the door.",
+            text: "The verse says \"in his ear and in the door\". How is this done? He goes on piercing until he reaches the door. Rashi explains that he pierces the ear, when he puts it on the door, until he reaches the door.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80606,7 +80606,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "How he acquires himself: Rabbi Meir",
             speaker: "Rabbi Meir",
-            text: "He acquires himself with money through others, and with a document through himself. Rashi explains that the others give the money to the master on condition that the slave be free, and that the slave himself receives the document.",
+            text: "He acquires himself with money through others, and with a document through himself. Rashi explains that the others give the money to the master on condition that the slave be free, and that the slave himself receives the document. Rashi adds that the slave may not receive the money himself, even on condition that his master has no rights in it, because Rabbi Meir holds that a slave can acquire nothing without his master.",
             sourceRefs: [
               {
                 sourceType: "mishnah",
@@ -80863,7 +80863,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why our Mishnah leaves it out",
             speaker: "Gemara",
-            text: "And our tanna? He teaches what does not work for movable goods, and does not teach what does work for movable goods.",
+            text: "And why does our tanna, the tanna of the Mishnah, not teach exchange? He teaches what does not work for movable goods, and does not teach what does work for movable goods. Rashi explains that exchange works for other movable goods too, so he did not need to teach it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80884,7 +80884,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "A slave is acquired by pulling",
             speaker: "Shmuel",
-            text: "A Canaanite slave is acquired by pulling. How? If he took hold of him by force and he came to him, he acquired him. If he called him and he came to him, he did not acquire him.",
+            text: "A Canaanite slave is acquired by pulling. How? If the buyer took hold of the slave by force and the slave came to him, the buyer acquired him. If the buyer called the slave and the slave came to him, the buyer did not acquire him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80920,7 +80920,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He lists what works for land too",
             speaker: "Gemara",
-            text: "He teaches what works for both land and movable goods. Pulling works for movable goods but not for land, so he did not teach it.",
+            text: "He teaches what works for both land and movable goods. Pulling works for movable goods but not for land, so he did not teach it. Rashi explains that exchange does apply to land, so he taught it with the rest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80977,7 +80977,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Calling an animal is pulling",
             speaker: "Baraita",
-            text: "How is it done by pulling? He calls it and it comes, or he hit it with a stick and it ran before him. Once it has lifted a foreleg and a hind leg, he acquired it.",
+            text: "How is it done by pulling? He calls it and it comes, or he hit it with a stick and it ran before him. Once it has lifted a foreleg and a hind leg, he acquired it. This is brought against Shmuel, who said that calling a slave does not acquire him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81132,7 +81132,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Chazaka of a slave: acts of service, and lifting",
-          whats: "A baraita explains how chazaka of a slave is done. If the slave untied the buyer's shoe, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, the buyer acquired him. Rashi explains that it is the slave who does these acts for the buyer. Rabbi Shimon says that chazaka should not be greater than lifting, since lifting acquires in every place. Rav Ashi explains the dispute: the first opinion means that when the slave lifts his master he is acquired, but when the master lifts the slave he is not, and Rabbi Shimon replies to this. The Gemara then asks whether a maidservant should be acquired through relations. It answers that the rule was said where one benefits and the other suffers, and here both benefit. A further question about relations in an atypical manner is answered by Rav Achai bar Adda of Acha.",
+          whats: "A baraita explains how chazaka of a slave is done. If the slave untied the buyer's shoe, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, the buyer acquired him. Rashi explains that it is the slave who does these acts for the buyer. Rabbi Shimon says that chazaka should not be greater than lifting, since lifting acquires in every place. Rav Ashi explains the dispute: the first opinion means that when the slave lifts his master he is acquired, but when the master lifts the slave he is not, and Rabbi Shimon replies that lifting acquires in every place, so a master who lifts the slave does acquire him. The Gemara then asks whether a maidservant should be acquired through relations. It answers that the rule was said where one benefits and the other suffers, and here both benefit. A further question about relations in an atypical manner is answered by Rav Achai bar Adda of Acha.",
           hint: "If a slave lifts his new master, who has acquired whom?"
         },
         learning: {
@@ -81168,7 +81168,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "How is chazaka done?",
             speaker: "Baraita",
-            text: "If he untied his shoe for him, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, he acquired him. Rashi explains that the slave does these acts for the buyer.",
+            text: "If the slave untied the buyer's shoe for him, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, the buyer acquired him. Rashi explains that the slave does these acts for the buyer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81231,7 +81231,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Two kinds of lifting",
             speaker: "Rav Ashi",
-            text: "If the slave lifted his master, the master acquired him. If his master lifted the slave, he did not acquire him. To this Rabbi Shimon said: Chazaka should not be greater than lifting, for lifting acquires in every place.",
+            text: "If the slave lifted his master, the master acquired him. If the master lifted the slave, the master did not acquire him. To this Rabbi Shimon said: Chazaka should not be greater than lifting, for lifting acquires in every place. So Rabbi Shimon disagrees with the first opinion: since lifting acquires in every place, a master who lifts the slave does acquire him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81279,7 +81279,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Both benefit",
             speaker: "Gemara",
-            text: "When we said it, this one benefits and that one suffers. Here, this one benefits and that one benefits.",
+            text: "We said this where one benefits and the other suffers. Here, in relations, both benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81300,7 +81300,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Relations in an atypical manner",
             speaker: "Gemara",
-            text: "If it was in an atypical manner, what is there to say?",
+            text: "If it was in an atypical manner, what is there to say? The question assumes that here the two do not both benefit, so the answer just given would not apply and she should be acquired.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81330,7 +81330,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "The verse compares the two",
             speaker: "Rav Achai bar Adda of Acha",
-            text: "Furthermore, it is written \"lyings with a woman\": the verse compared the typical manner with the atypical manner.",
+            text: "Furthermore, it is written \"lyings with a woman\": the verse compared the typical manner with the atypical manner. So here too both are taken to benefit, and she is not acquired through relations.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81453,7 +81453,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "What was Mar Zutra doing when he told the sick man's slave to take off his shoes?",
-          coreTension: "The convert has no heirs and is about to die. Rashi explains that once his property is ownerless, the slave could acquire himself.",
+          coreTension: "The convert has no heirs and is about to die. Rashi explains that once his property is ownerless, a slave who is an adult could acquire himself.",
           coreMove: "Mar Zutra tells the slave to do two acts of service, taking off his shoes and bringing them to the house, while his master is still alive.",
           resolution: "Some say that the slave was an adult. Rashi explains that Mar Zutra acted before the death so that the slave would not be without a master even for one moment.",
           takeaway: {
@@ -81478,7 +81478,7 @@ const DAF_CONTENT = {
             type: "incident",
             label: "A convert without heirs falls ill",
             speaker: "Gemara",
-            text: "Rabbi Yehuda of India was a convert who had no heirs. He fell ill, and Mar Zutra came in to ask about him.",
+            text: "Rabbi Yehuda of India was a convert who had no heirs. He fell ill, and Mar Zutra came in to ask about him. The lack of heirs matters because his property would become ownerless at his death. Rashi speaks of the slave acquiring himself \"from ownerless property\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81499,7 +81499,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "\"Take off my shoes\"",
             speaker: "Mar Zutra",
-            text: "He saw that the sick man's condition was very grave, and said to his slave, \"Take off my shoes and bring them to the house.\" Rashi explains that he spoke to the convert's slave and meant to acquire him through chazaka, so that he would be in his service when his master died.",
+            text: "Mar Zutra saw that the sick man's condition was very grave, and said to the slave, \"Take off my shoes and bring them to the house.\" Rashi explains that he spoke to the convert's slave and meant to acquire him through chazaka, so that he would be in his service when his master died.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -128478,7 +128478,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Why did the Torah have to exempt women from sukkah and from appearing?",
-          whats: "The amud opens with an answer about sukkah that was begun on the previous amud. The verse was needed, because one might have linked the word \"fifteenth\" to \"fifteenth\" in the festival of matzot (Pesach): women are obligated there, so they would be obligated here too. The Gemara then raises the mitzvah to appear, \"all your males shall appear\". It is a time-bound positive mitzvah, a mitzvah to do something that applies at a set time, and the reason women are exempt is that the Torah wrote \"your males\". Without that word, it seems, women would be obligated. The Gemara answers that this verse was needed too, because one might have linked \"appearing\" to \"appearing\" in hakhel, the assembly of all Israel.",
+          whats: "The amud opens with an answer about women and the mitzvah of sukkah. The verse was needed, because one might have linked the word \"fifteenth\" to \"fifteenth\" in the festival of matzot (Pesach): women are obligated there, so they would be obligated here too. The Gemara then raises the mitzvah to appear, \"all your males shall appear\". It is a time-bound positive mitzvah, a mitzvah to do something that applies at a set time, and the reason women are exempt is that the Torah wrote \"your males\". Without that word, it seems, women would be obligated. The Gemara answers that this verse was needed too, because one might have linked \"appearing\" to \"appearing\" in hakhel, the assembly of all Israel.",
           hint: "If women are exempt from time-bound positive mitzvot, why would the Torah need a separate verse to exempt them from one of these?"
         },
         learning: {
@@ -128511,7 +128511,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "\"Fifteenth\" and \"fifteenth\"",
             speaker: "Rava (continued from 34a)",
-            text: "It was necessary. You might have thought to say: let us derive \"fifteenth\" \"fifteenth\" from the festival of matzot. Just as there women are obligated, so here women are obligated. Therefore it was needed. Rashi explains that women are obligated there in eating matzah on the first night, and that the verse here was needed to exclude her explicitly.",
+            text: "It was necessary. You might have thought to say: let us derive \"fifteenth\" \"fifteenth\" from the festival of matzot. Just as there women are obligated, so here, in sukkah, women are obligated. Therefore it was needed. Rashi explains that women are obligated there in eating matzah on the first night, and that the verse here was needed to exclude her explicitly.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -128606,7 +128606,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (34a): the Gemara asked about sukkah, a time-bound positive mitzvah. It said that the word \"the citizen\" was written to exclude women, which implies that otherwise they would be obligated. Abaye gave one answer, and Rava's answer began with the last word of the amud."
+          "Background from the previous amud (34a): the Gemara asked about sukkah, a time-bound positive mitzvah. It said that the word \"the citizen\" was written to exclude women, which implies that otherwise they would be obligated. Abaye gave one answer, and Rava's answer is the one that opens this amud."
         ],
         misconceptions: [
           {
@@ -128939,7 +128939,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Derive from hakhel",
             speaker: "Gemara",
-            text: "Let us derive from hakhel.",
+            text: "Let us derive from hakhel, the assembly of all Israel, that women are obligated in other time-bound positive mitzvot too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -128954,7 +128954,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two verses that come as one",
             speaker: "Gemara",
-            text: "This is because matzah and hakhel are two verses that come as one, and any two verses that come as one do not teach.",
+            text: "This is because matzah and hakhel are two verses that come as one, and any two verses that come as one do not teach about other cases.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -128981,7 +128981,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Tefillin and appearing too",
             speaker: "Gemara",
-            text: "If so, tefillin and appearing are also two verses that come as one, and they do not teach. Rashi explains: then how do you derive from tefillin to exempt?",
+            text: "If so, tefillin and appearing are also two verses that come as one, and they do not teach. Rashi explains: then how do you derive from tefillin to exempt? The exemption is written in both: in tefillin, which is compared to Torah study, and in appearing, where it says \"your males\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -129035,7 +129035,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Tefillin needed its verse",
             speaker: "Gemara",
-            text: "And if the Torah had written appearing and had not written tefillin, I would have said: compare tefillin to mezuzah. So it is needed.",
+            text: "And if the Torah had written appearing and had not written tefillin, I would have said: compare tefillin to mezuzah. Then women would have been obligated in tefillin, as in mezuzah. So the exemption in tefillin is needed too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -129104,7 +129104,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Hakhel would not need its verse",
             speaker: "Gemara",
-            text: "But let the Torah write matzah, and hakhel is not needed, and I would say: children are obligated; are women not all the more so?",
+            text: "But let the Torah write matzah, and hakhel is not needed, and I would say: children are obligated in hakhel; are women not all the more so? Rashi cites the words \"and the children\", written about hakhel.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -129231,7 +129231,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why are tefillin and appearing not called two verses that come as one?",
-            answer: "Both are needed. Without a verse for appearing we might derive it from hakhel, and without a verse for tefillin we might compare it to mezuzah.",
+            answer: "Both are needed. Without a verse for appearing we might derive it from hakhel, and without a verse for tefillin we might compare it to mezuzah. Either way, we would have said that women are obligated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -129334,7 +129334,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "From fear",
             speaker: "Gemara",
-            text: "It is derived from fear: just as women are obligated in fear, so women are obligated in every positive mitzvah that is not time-bound. Rashi cites the verse \"each man, his mother and his father you shall fear\", and explains that \"you shall fear\" speaks of two.",
+            text: "It is derived from fear: just as women are obligated in fear, so women are obligated in every positive mitzvah that is not time-bound. Rashi cites the verse \"each man, his mother and his father you shall fear\", from which we learn that women are obligated. He explains that \"you shall fear\" is in the plural, so two are commanded: a man and a woman.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -129382,7 +129382,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Torah study and procreation",
             speaker: "Gemara",
-            text: "This is because Torah study and procreation are two verses that come as one, and any two verses that come as one do not teach.",
+            text: "This is because Torah study and procreation are two verses that come as one: both teach that women are exempt. And any two verses that come as one do not teach.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159689,7 +159689,7 @@ const DAF_CONTENT = {
             type: "derivation_principle",
             text: "When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah."
           },
-          ahaMoment: "The two views disagree about how verses teach and still reach the same rule, each with its own source.",
+          ahaMoment: "The two views disagree about how verses teach and still reach the same rule, one from verses and the other from reasoning.",
           learningBlocker: "The questions \"and the other?\" at the end switch sides. First the Gemara asks about the view that two verses do teach, and then about the view that they do not.",
           memoryAnchor: "\"That man\": he, and not his agent."
         },
@@ -159722,7 +159722,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Learn from misuse",
             speaker: "Gemara (continued from 42b)",
-            text: "Let us derive from it. Rashi explains: from misuse.",
+            text: "Let us derive from it. Rashi explains: from misuse of consecrated property. The question is why we do not learn from there that there is an agent for other transgressions too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159752,7 +159752,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "\"And slaughters it or sells it\"",
             speaker: "Gemara",
-            text: "What is the source for slaughter and sale? \"And slaughters it or sells it\": just as a sale is through another person, so slaughter can be through another person. Rashi explains that in a sale the thief sells and the buyer buys.",
+            text: "What is the source for slaughter and sale? \"And slaughters it or sells it\": just as a sale is through another person, so slaughter can be through another person. Rashi explains that in a sale the thief sells and the buyer buys. He adds that even if an agent slaughtered the animal, the thief is liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159788,7 +159788,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "\"In place of\"",
             speaker: "The school of Chizkiyah",
-            text: "\"In place of\" comes to include the agent.",
+            text: "\"In place of\" comes to include the agent. Rashi explains that the verse says \"in place of the ox\" and \"in place of the sheep\", and one of the two is extra. It teaches that if the thief appointed an agent to slaughter in his place, the thief is liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159803,7 +159803,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "What if two verses do teach?",
             speaker: "Gemara",
-            text: "This works for the one who says that two verses that come as one do not teach. What is there to say for the one who says that they do teach?",
+            text: "This works for the one who says that two verses that come as one do not teach. What is there to say for the one who says that they do teach? Rashi explains the question: on that view, let us learn from there that there is an agent for a matter of transgression.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159854,7 +159854,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Learn from the other verses instead",
             speaker: "Gemara",
-            text: "Instead of learning from offerings slaughtered outside, let us learn from those others.",
+            text: "Instead of learning from offerings slaughtered outside, let us learn from those others, misuse and the slaughter or sale of a stolen animal, where there is an agent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159890,7 +159890,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What does the other view learn from \"that\"?",
             speaker: "Gemara",
-            text: "The one who says that two verses that come as one do not teach: what does he learn from the two mentions of \"that\"? One excludes two people who hold a knife and slaughter together. The other teaches: he, and not one who was forced; he, and not one who acted in error; he, and not one who was mistaken.",
+            text: "The one who says that two verses that come as one do not teach: what does he learn from the two mentions of \"that\"? Rashi explains why this is asked: this view does not learn from misuse and slaughter, and by reasoning there is no agent for a transgression, since one can say that he should have listened to the words of the Master (God). The Gemara answers: One excludes two people who hold a knife and slaughter together. Rashi explains that they are exempt from the sin-offering for offerings slaughtered outside. The other teaches: he, and not one who was forced; he, and not one who acted in error; he, and not one who was mistaken.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -159917,7 +159917,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "\"He\" and \"that\"",
             speaker: "Gemara",
-            text: "And the other view? It learns these from the difference between \"he\" and \"that\". And the other? He does not learn anything from that difference.",
+            text: "And the view that two such verses do teach, from where does it learn these exclusions? From the difference between \"he\" and \"that\". And the view that they do not teach? It does not learn anything from that difference.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160102,7 +160102,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "He learns from two verses",
             speaker: "Gemara",
-            text: "What is Shammai the Elder's reason? He holds that two verses that come as one do teach, and he does not learn from the difference between \"he\" and \"that\".",
+            text: "What is Shammai the Elder's reason? He holds that two verses that come as one do teach, and he does not learn from the difference between \"he\" and \"that\". Rashi explains that Shammai learns from misuse of consecrated property and from the slaughter of a stolen animal that there is an agent for a transgression. He uses the two mentions of \"that\", in the passage on offerings slaughtered outside, for two other exclusions: two people who hold the knife together, and one who was forced. So neither mention is left to teach \"he and not his agent\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160123,7 +160123,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Liable in the law of Heaven",
             speaker: "Gemara",
-            text: "If you wish, say that he does learn from it, and \"liable\" means liable in the law of Heaven.",
+            text: "If you wish, say that Shammai does learn from the difference between \"he\" and \"that\", and \"liable\" means liable in the law of Heaven.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160174,7 +160174,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "The other reading of the verse",
             speaker: "Gemara, for the other opinion",
-            text: "It is for you like the sword of the children of Ammon: just as you are not punished for the sword of the children of Ammon, so you are not punished for Uriah the Hittite. Why? He was a rebel against the kingship, for he said to him, \"and my lord Yoav, and the servants of my lord, are camped on the open field\". Rashi explains that the rebellion was calling Yoav \"lord\" before the king.",
+            text: "The first opinion reads the verse this way: It is for you like the sword of the children of Ammon: just as you are not punished for the sword of the children of Ammon, so you are not punished for Uriah the Hittite. Why? He was a rebel against the kingship, for Uriah said to the king, \"and my lord Yoav, and the servants of my lord, are camped on the open field\". Rashi explains that the rebellion was calling Yoav \"lord\" before the king.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160201,7 +160201,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Where the agent benefits",
             speaker: "Rava",
-            text: "If you say that Shammai holds that two verses that come as one do teach, and does not learn from \"he\" and \"that\", he concedes that when one tells his agent \"go, have forbidden relations\" or \"eat the forbidden fat\", the agent is liable and the sender is exempt, for we do not find in the whole Torah that one person benefits and another becomes liable.",
+            text: "If you say that Shammai holds that two verses that come as one do teach, and does not learn from \"he\" and \"that\", he concedes that when one tells his agent \"go, have forbidden relations\" or \"eat the forbidden fat\", the agent is liable and the sender is exempt, for we do not find in the whole Torah that one person benefits and another becomes liable. Rashi explains that this is said if Shammai's \"liable\" means liable in human law. Even so, Shammai concedes here, since the agent had the benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160348,7 +160348,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Rav and the school of Rabbi Sheila",
             speaker: "Rav; the school of Rabbi Sheila",
-            text: "Rav said that an agent becomes a witness. The school of Rabbi Sheila say that an agent does not become a witness.",
+            text: "Rav said that an agent becomes a witness. The school of Rabbi Sheila say that an agent does not become a witness. Rashi explains the first view: the agent joins with another witness to make two, or two agents testify together, whether about a betrothal or about money sent to a creditor.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160369,7 +160369,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "He was not appointed as a witness",
             speaker: "Gemara",
-            text: "What is the reason of the school of Rabbi Sheila? Perhaps it is because he did not say to him, \"be a witness for me\".",
+            text: "What is the reason of the school of Rabbi Sheila? Perhaps it is because the sender did not say to the agent, \"be a witness for me\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160384,7 +160384,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Betrothal before two people",
             speaker: "Gemara",
-            text: "If so, when a man betrothed a woman before two people and did not say to them \"you are my witnesses\", would that also not be a betrothal?",
+            text: "If so, when a man betrothed a woman before two people and did not say to them \"you are my witnesses\", would that also not be a betrothal? Rashi explains: after all, they saw it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160399,7 +160399,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "What the dispute is about",
             speaker: "Gemara",
-            text: "Rather, Rav says that an agent becomes a witness because this strengthens the matter. The school of Rabbi Sheila say that he does not, because the master said that a person's agent is like himself, so he is like his own person.",
+            text: "Rather, Rav says that an agent becomes a witness because this strengthens the matter. Rashi explains: it strengthens the testimony, when he did the thing through the agent. The school of Rabbi Sheila say that he does not, because the master said that a person's agent is like himself, so the agent is like the sender's own person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160420,7 +160420,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A baraita about three people",
             speaker: "Gemara, citing a baraita",
-            text: "If he said to three people, \"go and betroth the woman for me\", Beit Shammai say that one is the agent and two are witnesses, and Beit Hillel say that they are all agents, and an agent does not become a witness. They disagree only about three people, but with two, all agree that he does not.",
+            text: "This is raised against Rav. If he said to three people, \"go and betroth the woman for me\", Beit Shammai say that one is the agent and two are witnesses, and Beit Hillel say that they are all agents, and an agent does not become a witness. They disagree only about three people, but with two, all agree that an agent does not become a witness.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160447,7 +160447,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Rav follows another tanna",
             speaker: "Gemara, citing Rabbi Natan",
-            text: "He says it like this tanna: Rabbi Natan says that Beit Shammai say an agent and one witness, and Beit Hillel say an agent and two witnesses.",
+            text: "Rav says it like this tanna: Rabbi Natan says that Beit Shammai say an agent and one witness, and Beit Hillel say an agent and two witnesses. Rashi explains that the agent and the one witness can testify to the matter. So in this version Beit Shammai count the agent as a witness, as Rav does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160468,7 +160468,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Reverse the opinions",
             speaker: "Gemara",
-            text: "Would Rav follow Beit Shammai? Reverse the opinions. Rashi explains: give Beit Hillel's opinion to Beit Shammai.",
+            text: "Would Rav follow Beit Shammai? Reverse the opinions. Rashi explains: give Beit Hillel's opinion to Beit Shammai. Then it is Beit Hillel who say \"an agent and one witness\", and Rav follows them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160483,7 +160483,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "The dispute taught the other way",
             speaker: "Rav Acha son of Rava",
-            text: "He teaches the opposite: Rav said that an agent does not become a witness, and the school of Rabbi Sheila say that he does.",
+            text: "Rav Acha teaches the opposite: Rav said that an agent does not become a witness, and the school of Rabbi Sheila say that he does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -160513,7 +160513,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "Two people sent to betroth",
             speaker: "Rava, in the name of Rav Nachman",
-            text: "If he said to two people, \"go and betroth the woman for me\", they are his agents and they are his witnesses. The same is so in divorce.",
+            text: "If he said to two people, \"go and betroth the woman for me\", they are his agents and they are his witnesses. The same is so in divorce. Rashi explains: if he sent a bill of divorce to his wife through two people.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162696,13 +162696,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Ma'amar, consent, and the reason behind Rabbi Yochanan",
-          whats: "The source teaches that ma'amar with a minor from betrothal needs her father's consent, and with a young woman it is either with her own consent or with her father's. The Gemara restates the reason given for Rabbi Yochanan: betrothal needs consent, so it is her father and not she; divorce can be against her will, so either may receive it. But ma'amar also needs consent. The Gemara answers that the source speaks of ma'amar against her will, following Rabbi, who says that such ma'amar takes effect, while the Sages say that it does not. The closing words, \"which is not so in betrothal\", fit Rabbi Yochanan. Reish Lakish can say that the source follows Rabbi Yehuda. The Gemara explains that for Rabbi Yehuda ma'amar is different because she is already bound to the yavam. The Gemara ends by saying that this same difference would also have answered the objection to Rabbi Yochanan's first reason.",
+          whats: "Ma'amar is the betrothal by which a yavam, the late husband's brother, betroths the widow. The source teaches that with a minor who was widowed after betrothal only, it needs her father's consent, and with a young woman it is either with her own consent or with her father's. The Gemara restates the reason given for Rabbi Yochanan: betrothal needs consent, and Rashi explains that this is the consent of the one who transfers her, a right that the Torah gave to her father, so it is her father and not she; divorce can be against her will, so either may receive it. But ma'amar also needs consent. The Gemara answers that the source speaks of ma'amar against her will, following Rabbi, who says that such ma'amar takes effect, while the Sages say that it does not. The closing words, \"which is not so in betrothal\", fit Rabbi Yochanan. Reish Lakish can say that the source follows Rabbi Yehuda, for whom only her father accepts betrothal and not she. The Gemara explains that for Rabbi Yehuda ma'amar is different because she is already bound to the yavam. The Gemara ends by saying that this same difference would also have answered the objection to Rabbi Yochanan's first reason.",
           hint: "If ma'amar is also a kind of betrothal, why could a young woman accept it herself?"
         },
         learning: {
           learnerQuestion: "Does the rule for ma'amar show that a young woman can accept her own betrothal?",
           coreTension: "Rabbi Yochanan's view, according to the Rabbis, is that a young woman's betrothal is through her father and not through her. The source about ma'amar says that either her consent or her father's is enough.",
-          coreMove: "The Gemara answers that the source means ma'amar against her will, which is like divorce and not like betrothal.",
+          coreMove: "The Gemara answers that the source means ma'amar against her will, which in the matter of consent is like divorce and not like betrothal.",
           resolution: "The source fits Rabbi Yochanan, whether because it speaks of ma'amar against her will or because she is already bound to the yavam. Reish Lakish can say that the source follows Rabbi Yehuda.",
           takeaway: {
             type: "conceptual",
@@ -162744,7 +162744,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Ma'amar with a minor and with a young woman",
             speaker: "Tannaitic source (continued from 43b)",
-            text: "With a minor from betrothal, ma'amar is done only with her father's consent. With a young woman, it is either with her own consent or with her father's consent, which is not so in betrothal.",
+            text: "With a minor from betrothal, ma'amar is done only with her father's consent. With a young woman, it is either with her own consent or with her father's consent, which is not so in betrothal. Ma'amar is the betrothal by which a yavam, the late husband's brother, betroths the widow. Rashi explains that the minor here was only betrothed when she became bound to the yavam, and her father's authority is still over her as long as he has not married her off.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162771,7 +162771,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "The reason restated",
             speaker: "Rabbi Yosei son of Rabbi Chanina, as restated by the Gemara",
-            text: "Rather, if it was said, it was said like this: what is Rabbi Yochanan's reason according to the Rabbis? Betrothal, which is with her consent: her father and not she. Divorce, which is against her will: either she or her father.",
+            text: "Rather, if it was said, it was said like this: what is Rabbi Yochanan's reason according to the Rabbis? Betrothal, which is with her consent: her father and not she. Divorce, which is against her will: either she or her father. Rashi explains that the consent needed for betrothal is that of the one who transfers her, and the Torah gave this right to her father. In divorce his consent is not needed: he too receives the bill of divorce against his will.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162798,7 +162798,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Ma'amar is with her consent",
             speaker: "Gemara",
-            text: "But ma'amar is with her consent, and the source teaches: either she or her father.",
+            text: "This is an objection to that reason. But ma'amar is with her consent, and the source teaches: either she or her father.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162813,7 +162813,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Ma'amar against her will",
             speaker: "Gemara, citing a baraita",
-            text: "There it speaks of ma'amar against her will, and it follows Rabbi. For a baraita teaches: one who does ma'amar with his yevama without her consent, Rabbi says that he acquired, and the Sages say that he did not acquire.",
+            text: "There it speaks of ma'amar against her will, and it follows Rabbi. For a baraita teaches: one who does ma'amar with his yevama without her consent, Rabbi says that he acquired, and the Sages say that he did not acquire. Rashi explains that for Rabbi it takes hold like any other ma'amar, so that she needs a bill of divorce for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162876,7 +162876,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"Which is not so in betrothal\"",
             speaker: "Gemara",
-            text: "It also stands to reason as Rabbi Yochanan explains, since the last clause teaches \"which is not so in betrothal\".",
+            text: "It also stands to reason as Rabbi Yochanan explains, since the last clause teaches \"which is not so in betrothal\". Rashi explains that the source speaks of ma'amar against her will, but in other betrothal it is her father and not she.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162897,7 +162897,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Reish Lakish: it is Rabbi Yehuda",
             speaker: "Gemara, for Reish Lakish",
-            text: "Is this a refutation of Reish Lakish? Reish Lakish can say to you: whose view is this? It is Rabbi Yehuda, who says that two hands do not acquire as one.",
+            text: "Is this a refutation of Reish Lakish? Reish Lakish can say to you: whose view is this? It is Rabbi Yehuda, who says that two hands do not acquire as one. That is, a daughter and her father do not both have the right to accept, and in betrothal only her father does. So these words do not show what the Rabbis hold, and Reish Lakish's view of the Rabbis, told in the background to this topic, can stand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162918,7 +162918,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "It should have said divorce",
             speaker: "Gemara",
-            text: "If it is Rabbi Yehuda, why \"which is not so in betrothal\"? It should have said \"which is not so in divorce\". Yes, it is so; but since it taught ma'amar, which is like betrothal, it also taught \"which is not so in betrothal\".",
+            text: "If it is Rabbi Yehuda, why \"which is not so in betrothal\"? It should have said \"which is not so in divorce\", for Rashi explains that Rabbi Yehuda disagrees even about divorce, which can be against her will. Yes, it is so; but since it taught ma'amar, which is like betrothal, it also taught \"which is not so in betrothal\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162939,7 +162939,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "She is already bound",
             speaker: "Gemara",
-            text: "Why is ma'amar different, according to Rabbi Yehuda? Because she is already bound.",
+            text: "Why is ma'amar different, according to Rabbi Yehuda? Rashi explains the question: he disagrees even about divorce, which can be against her will, so why does he concede about ma'amar? Because she is already bound to the yavam. Rashi explains that ma'amar therefore takes hold of her with anything at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162954,7 +162954,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "This answers for Rabbi Yochanan too",
             speaker: "Gemara",
-            text: "Now that you have come to this, there is no difficulty for Rabbi Yochanan from the start either: ma'amar is different, because she is already bound.",
+            text: "Now that you have come to this, there is no difficulty for Rabbi Yochanan from the start either: ma'amar is different, because she is already bound. Rashi explains that this answers the objection to the first reason given for him: by divorce she brings herself into her father's authority, and by betrothal she removes herself from it. Ma'amar also removes her from it, and so it was raised as an objection.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -162970,7 +162970,7 @@ const DAF_CONTENT = {
           "kiddushin-043b-s02"
         ],
         prerequisiteKnowledge: [
-          "Background from the previous amud (43b): Reish Lakish says that the dispute between Rabbi Yehuda and the Rabbis applies to betrothal as well as divorce. Rabbi Yochanan says that in betrothal all agree that it is her father and not she. A reason was given: by divorce she brings herself into her father's authority, and by betrothal she removes herself from it. The Gemara objected from ma'amar."
+          "Background from the previous amud (43b): A Mishnah says that a betrothed young woman and her father receive her bill of divorce. Rabbi Yehuda says that two hands do not acquire as one, and only her father receives it. Reish Lakish says that the dispute between Rabbi Yehuda and the Rabbis applies to betrothal as well as divorce. Rabbi Yochanan says that in betrothal all agree that it is her father and not she. A reason was given: by divorce she brings herself into her father's authority, and by betrothal she removes herself from it. The Gemara objected from ma'amar."
         ],
         misconceptions: [
           {
@@ -163011,7 +163011,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why is ma'amar different, according to Rabbi Yehuda?",
-            answer: "Because she is already bound.",
+            answer: "Because she is already bound to the yavam. Rashi explains that ma'amar therefore takes hold of her with anything at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163096,7 +163096,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "He and not she",
             speaker: "Gemara, citing the Mishnah",
-            text: "We learned: a man betroths his daughter when she is a young woman, himself or through his agent. Himself or through his agent, yes; by herself or through her agent, no. This is a refutation of Reish Lakish.",
+            text: "We learned: a man betroths his daughter when she is a young woman, himself or through his agent. Himself or through his agent, yes; by herself or through her agent, no. This is a refutation of Reish Lakish, who says that for the Rabbis she can (his view is told in the background to the first topic). Rashi explains that at this point the mishna is thought to be everyone's view.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163117,7 +163117,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "This too is Rabbi Yehuda",
             speaker: "Gemara, for Reish Lakish",
-            text: "Reish Lakish can say to you: this, too, is Rabbi Yehuda.",
+            text: "Reish Lakish can say to you: this, too, is Rabbi Yehuda. Rashi explains further on that for Rabbi Yehuda it is her father and not she.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163132,7 +163132,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The clause about the dates",
             speaker: "Gemara, citing the Mishnah",
-            text: "Can you explain it as Rabbi Yehuda? The last clause teaches: one who says to a woman, \"be betrothed to me with this date, be betrothed to me with this one\". And we say: who is the tanna who requires \"be betrothed, be betrothed\"?",
+            text: "Can you explain it as Rabbi Yehuda? The last clause teaches: one who says to a woman, \"be betrothed to me with this date, be betrothed to me with this one\". And we say: who is the tanna who requires \"be betrothed, be betrothed\"? Rashi explains the law: if one of the dates is worth a perutah, a small coin, she is betrothed. If not, they do not combine to the worth of a perutah, because he said \"be betrothed\" about each one, and each is a betrothal in its own right.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163153,7 +163153,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "It is Rabbi Shimon",
             speaker: "Rabba",
-            text: "It is Rabbi Shimon, who says: not until he says \"an oath\" to each and every one.",
+            text: "It is Rabbi Shimon, who says: not until he says \"an oath\" to each and every one. Rashi explains that this is about five people who claim a deposit from one man, and he swears that he has nothing of theirs. He is liable for only one, until he says \"an oath\" to each of them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163168,7 +163168,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Rabbi Yehuda who agrees with Rabbi Shimon",
             speaker: "Gemara",
-            text: "Perhaps the whole mishna is Rabbi Yehuda's, and about separate statements he holds like Rabbi Shimon. But does he hold this?",
+            text: "Perhaps the whole mishna is Rabbi Yehuda's, and about separate statements he holds like Rabbi Shimon. But does Rabbi Yehuda hold this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163183,7 +163183,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "A baraita shows that he does not",
             speaker: "Gemara, citing a baraita",
-            text: "This is the rule: if he spoke generally, he is liable for only one; if he spoke separately, he is liable for each and every one. This is Rabbi Meir's view. Rabbi Yehuda says: \"An oath: not yours, not yours, not yours\" makes him liable for each and every one. Rabbi Eliezer says: \"Not yours, not yours, not yours and not yours, an oath\" makes him liable for each and every one. Rabbi Shimon says: he is never liable for more until he says \"an oath\" to each and every one.",
+            text: "This is the rule: if he spoke generally, he is liable for only one; if he spoke separately, he is liable for each and every one. This is Rabbi Meir's view. Rabbi Yehuda says: \"An oath: not yours, not yours, not yours\" makes him liable for each and every one. Rabbi Eliezer says: \"Not yours, not yours, not yours and not yours, an oath\" makes him liable for each and every one. Rabbi Shimon says: he is never liable for more until he says \"an oath\" to each and every one. So for Rabbi Yehuda he is liable for each one even though he said \"an oath\" only once, which is not Rabbi Shimon's view. Rashi explains that \"liable\" means a guilt-offering for robbery.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163210,7 +163210,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "The whole mishna is Rabbi Shimon's",
             speaker: "Gemara",
-            text: "Rather, the whole mishna is Rabbi Shimon's, and about agency he holds like Rabbi Yehuda.",
+            text: "Rather, the whole mishna is Rabbi Shimon's, and about agency he holds like Rabbi Yehuda. Rashi explains this point: her father and not she.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163314,7 +163314,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The report from the study hall",
-          whats: "Rabbi Asi did not go to the study hall and asked Rabbi Zeira what was said there. Rabbi Zeira had not gone either, but he passed on what Rabbi Avin had reported: the whole group sided with Rabbi Yochanan, and Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him. Rabbi Asi asked whether Rabbi Avin can be relied on, and Rabbi Zeira answered that it was like from the sea to the frying pan. Rav Nachman bar Yitzchak said that he reports it from Rabbi Avin with no further name, and the Gemara explains why this matters. The amud ends with the opening words of a question that Rava asked Rav Nachman.",
+          whats: "Rabbi Asi did not go to the study hall and asked Rabbi Zeira what was said there. Rabbi Zeira had not gone either, but he passed on what Rabbi Avin had reported: the whole group sided with Rabbi Yochanan, which Rashi explains as the view that in betrothal it is her father and not she, and Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him. Rabbi Asi asked whether Rabbi Avin can be relied on, and Rabbi Zeira answered that it was like from the sea to the frying pan. Rav Nachman bar Yitzchak said that he reports it from Rabbi Avin with no further name, and the Gemara explains that this matters for setting one statement of his against another. The amud ends with the opening words of a question that Rava asked Rav Nachman.",
           hint: "What does a fish going from the sea to the frying pan say about how reliable a report is?"
         },
         learning: {
@@ -163371,7 +163371,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "The group sided with Rabbi Yochanan",
             speaker: "Rabbi Avin, reported by Rabbi Zeira",
-            text: "The whole group is like Rabbi Yochanan. Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him.",
+            text: "The whole group is like Rabbi Yochanan. Reish Lakish cried out like a crane, \"and she goes out, and she becomes\", and no one paid attention to him. Rashi explains that the group concluded that in betrothal it is her father and not she. Reish Lakish was arguing from the verse that becoming betrothed is like going out in divorce: just as divorce is either by her or by her father, so is betrothal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163407,7 +163407,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "From the sea to the frying pan",
             speaker: "Rabbi Zeira",
-            text: "Yes, it was like from the sea to the frying pan. Rashi explains that there was no time in between to forget.",
+            text: "Yes, it was like from the sea to the frying pan. Rashi explains that there was no time in between to forget, because Rabbi Avin told it to him as soon as he left the study hall.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163422,7 +163422,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Which Rabbi Avin?",
             speaker: "Rav Nachman bar Yitzchak",
-            text: "I report it neither from Rabbi Avin son of Rabbi Chiyya nor from Rabbi Avin bar Kahana, but from Rabbi Avin with no further name.",
+            text: "I report it neither from Rabbi Avin son of Rabbi Chiyya nor from Rabbi Avin bar Kahana, but from Rabbi Avin with no further name. Rashi explains that he did not hear which Rabbi Avin this was.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -163437,7 +163437,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why the name matters",
             speaker: "Gemara",
-            text: "What difference does it make? For setting one statement of his against another statement of his.",
+            text: "What difference does it make? For setting one statement of his against another statement of his. That is, to point out that two statements of the same man contradict each other. For this one must know whether both come from the same Rabbi Avin.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166384,7 +166384,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A father sells his widowed daughter: which betrothal made her a widow?",
-          whats: "The amud opens with an agreed rule: a father may sell his daughter to a High Priest when she is a widow, and to an ordinary kohen when she is a divorcee or a chalutzah (a woman released from yibum by chalitzah). Rashi explains that such a buyer can betroth her, even though it involves a transgression. The next question is how this daughter became a widow. If her father had betrothed her, he could not sell her, since a man does not sell his daughter into servitude after betrothing her. So it seems that she betrothed herself, and she is still called a widow. Rav Amram answers in the name of Rabbi Yitzchak that the case is betrothal by designation (yiud), following Rabbi Yosei son of Rabbi Yehuda, who says that the first money was not given for betrothal. Rashi explains that the money was given for servitude, and that the designation did not come to her through her father.",
+          whats: "The amud opens with an agreed rule: a father may sell his daughter to a High Priest when she is a widow, and to an ordinary kohen when she is a divorcee or a chalutzah (a woman released from yibum by chalitzah). Rashi explains that such a buyer can betroth her, even though it involves a transgression. The next question is how this daughter became a widow. If her father had betrothed her, he could not sell her, since a man does not sell his daughter into servitude after betrothing her. So it seems that she betrothed herself, and she is still called a widow. That would show that a betrothal she made herself counts, and this is the objection. Rav Amram answers in the name of Rabbi Yitzchak that the case is betrothal by designation (yiud), following Rabbi Yosei son of Rabbi Yehuda, who says that the first money was not given for betrothal. Rashi explains that the money was given for servitude, and that the designation did not come to her through her father.",
           hint: "If a man may not sell his daughter into servitude after betrothing her, how can he sell a daughter who is a widow?"
         },
         learning: {
@@ -166414,7 +166414,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The agreed rule",
             speaker: "Rav Hamnuna (continued from 44b)",
-            text: "They agree that he may sell her, as a widow, to a High Priest, and as a divorcee or a chalutzah, to an ordinary kohen. Rashi explains that the buyer can betroth her even though it involves a transgression.",
+            text: "They agree that a father may sell his daughter, as a widow, to a High Priest, and as a divorcee or a chalutzah, to an ordinary kohen. Rashi explains that the buyer can betroth her even though it involves a transgression.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166471,7 +166471,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "She betrothed herself",
             speaker: "The objection continues",
-            text: "Rather, is it not that she betrothed herself, and it calls her a widow?",
+            text: "Rather, is it not that she betrothed herself, and the rule still calls her a widow? That would show that a betrothal she made herself counts, and this is the objection.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166513,7 +166513,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Whose view this follows",
             speaker: "Rav Amram, in the name of Rabbi Yitzchak",
-            text: "It follows Rabbi Yosei son of Rabbi Yehuda, who says that the first money was not given for betrothal. Rashi explains that the money was given for servitude, and that the designation did not come to her through her father.",
+            text: "It follows Rabbi Yosei son of Rabbi Yehuda, who says that the first money was not given for betrothal. Rashi explains that the money was given for servitude, and that the designation comes later, when the master takes hold of her by deducting the small coins of labor she owes him. So it did not come to her through her father, and her father may still sell her again.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166533,7 +166533,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (44b): in one version, Ulla said that a minor who was betrothed without her father's knowledge does not need even refusal. Rav Hamnuna raised an objection from a source that begins: he may not sell her to relatives, and in the name of Rabbi Elazar they said that he may sell her to relatives."
+          "Background from the previous amud (44b): Ulla said that a minor who was betrothed without her father's knowledge does not need even refusal. Rav Hamnuna raised an objection from a source that begins: he may not sell her to relatives, and in the name of Rabbi Elazar they said that he may sell her to relatives."
         ],
         misconceptions: [
           {
@@ -166612,7 +166612,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Yibum after a doubtful betrothal: get, chalitzah and refusal",
-          whats: "A man died, and the woman came before his brother for yibum. Rashi explains that the man who died had betrothed her without her father's knowledge. Rav Huna says in the name of Rav that she makes a refusal for the brother's ma'amar (his betrothal of her), but not for his bond to her. If he performed ma'amar, she needs a get, chalitzah and refusal: a get in case the father consented to the second betrothal, chalitzah in case he consented to the first, and refusal in case he consented to neither and people will say that betrothal does not take effect with her sister. If he did not perform ma'amar, she needs only chalitzah. There is no worry about her sister then, because everyone knows that the sister of a chalutzah is forbidden by rabbinic law, as Reish Lakish said.",
+          whats: "A man died, and the woman came before his brother for yibum. Rashi explains that the man who died had betrothed her without her father's knowledge. Rav Huna says in the name of Rav that she makes a refusal for the brother's ma'amar (his betrothal of her), but not for his bond to her. If he performed ma'amar, she needs a get, chalitzah and refusal: a get in case the father consented to the second betrothal, the brother's ma'amar, chalitzah in case he consented to the first, by the man who died, and refusal in case he consented to neither and people will say, by mistake, that betrothal does not take effect with her sister. If he did not perform ma'amar, she needs only chalitzah. There is no worry about her sister then, because everyone knows that the sister of a chalutzah is forbidden by rabbinic law, as Reish Lakish said.",
           hint: "Why does she need refusal when the brother performed ma'amar, but not when he did not?"
         },
         learning: {
@@ -166660,7 +166660,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Refusal for ma'amar, not for the bond",
             speaker: "Rav Huna, in the name of Rav",
-            text: "She makes a refusal for his ma'amar, and she does not make a refusal for his bond.",
+            text: "She makes a refusal for the brother's ma'amar (his betrothal of her), and she does not make a refusal for his bond (the bond of yibum between them).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166681,7 +166681,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "With ma'amar: three requirements",
             speaker: "Gemara",
-            text: "How so? If he performed ma'amar with her, she needs a get, she needs chalitzah and she needs refusal.",
+            text: "How so? If the brother performed ma'amar with her, she needs a get, she needs chalitzah and she needs refusal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166702,7 +166702,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Why a get",
             speaker: "Gemara",
-            text: "She needs a get: perhaps the father consented to the second betrothal.",
+            text: "She needs a get: perhaps the father consented to the second betrothal, the brother's ma'amar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166717,7 +166717,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Why chalitzah",
             speaker: "Gemara",
-            text: "She needs chalitzah: perhaps the father consented to the first betrothal.",
+            text: "She needs chalitzah: perhaps the father consented to the first betrothal, by the man who died.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166738,7 +166738,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Why refusal",
             speaker: "Gemara",
-            text: "She needs refusal: perhaps the father consented neither to the first betrothal nor to the second, and people will say that betrothal does not take effect with her sister. Rashi explains that one who sees that a get was required will say that the betrothal was a complete one.",
+            text: "She needs refusal: perhaps the father consented neither to the first betrothal nor to the second, and people will say that betrothal does not take effect with her sister. Rashi explains why this is a mistake: if the father consented to neither, she needed no get and no chalitzah, and betrothal does take effect with her sister. But one who sees that a get was required will say that the betrothal was a complete one. The refusal guards against this.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166765,7 +166765,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Without ma'amar: only chalitzah",
             speaker: "Gemara",
-            text: "If he did not perform ma'amar with her, she needs only chalitzah.",
+            text: "If the brother did not perform ma'amar with her, she needs only chalitzah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -166822,7 +166822,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"Here Rabbi taught\"",
             speaker: "Reish Lakish",
-            text: "Here Rabbi taught that the sister of a divorcee is forbidden by Torah law, and the sister of a chalutzah by the words of the Sages. Rashi explains that he said this about a mishnah in Yevamot.",
+            text: "Here Rabbi taught that the sister of a divorcee is forbidden by Torah law, and the sister of a chalutzah by the words of the Sages. Rashi explains that Reish Lakish learned this from a mishnah in Yevamot about two brothers. One brother had parted from a woman, by divorce or by chalitzah. The other married her sister and died, and the sister came before the first brother. If he had divorced the woman, her sister is exempt, because she is the sister of his divorcee, a forbidden relation. If he had released the woman by chalitzah, her sister needs chalitzah and is not taken in yibum.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -167022,7 +167022,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Even according to that view",
             speaker: "Ravina",
-            text: "Even according to the one who says that we are concerned that perhaps the father consented... The sentence is cut off here at the foot of the amud.",
+            text: "Even according to the one who says that we are concerned that perhaps the father consented... The sentence is cut off here at the foot of the amud. Rashi explains that this view is about a daughter who was betrothed without her father's knowledge.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -167115,7 +167115,7 @@ const DAF_CONTENT = {
       {
         he: "מיאון",
         translit: "mi'un",
-        en: "Refusal. Here it is needed along with a get and chalitzah when the brother performed ma'amar."
+        en: "Refusal: the girl declares that she does not want the betrothal. Here it is needed along with a get and chalitzah when the brother performed ma'amar, in case her father consented to neither betrothal."
       },
       {
         he: "חלוצה",
@@ -167910,7 +167910,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "We do not say that the son consented",
             speaker: "Ravina (continued from 45a)",
-            text: "We do not say, perhaps the son consented. Rashi explains: in a betrothal that the father made for him without his knowledge.",
+            text: "We do not say, perhaps the son consented. Rashi explains: in a betrothal that the father made for him without his knowledge. A man looks carefully before he marries, and a son is not in his father's power, so the father cannot betroth a woman to him without being his agent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -167982,7 +167982,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The Master does not hold that view",
             speaker: "Rabbah bar Shimi",
-            text: "The Master said explicitly that he does not hold the view of Rav and Shmuel. Rashi explains that the Master is Ravina, and that he is not concerned that perhaps the father consented, and all the more so not that perhaps the son made his father an agent, unless we heard so.",
+            text: "The Master said explicitly that he does not hold the view of Rav and Shmuel. Rashi explains that the Master is Ravina, and that he is not concerned that perhaps the father consented, and all the more so not that perhaps the son made his father an agent, unless we heard so. Ravina said \"even according to the one who says\" that there is such a concern only to widen the point, so that his words would be accepted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168203,7 +168203,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Both are degrading",
             speaker: "Ravina",
-            text: "This one and that one are a degrading way. Rashi explains that with one of them there is degradation.",
+            text: "This one and that one are a degrading way. Rashi explains that either one of them alone is degrading.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168294,7 +168294,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "His relative or her relative: a betrothal during the meal",
-          whats: "A man said \"to my relative\", and she said \"to her relative\". Rashi explains that a husband and wife each wanted to give the man's minor daughter to a relative of their own. She forced him until he told her, \"Let her be for her relative.\" While they were eating and drinking, his relative came to the roof and betrothed the girl. Rashi explains that it was in an upper room and in secret. Abaye quotes the verse \"The remnant of Israel shall not do iniquity, nor speak lies.\" Rava says that there is a presumption that a person does not take trouble over a meal and cause it to be lost. Rashi explains that for both reasons there is no concern that perhaps the father consented. The difference between the two reasons is a case where he did not take trouble.",
+          whats: "A man said \"to my relative\", and she said \"to her relative\". Rashi explains that a husband and wife each wanted to give the man's minor daughter to a relative of their own. She forced him until he told her, \"Let her be for her relative.\" Rashi explains that they made a meal out of affection for this match and invited their relatives. While they were eating and drinking, his relative came to the roof and betrothed the girl. Rashi explains that it was in an upper room and in secret. Abaye quotes the verse \"The remnant of Israel shall not do iniquity, nor speak lies.\" Rava says that there is a presumption that a person does not take trouble over a meal and cause it to be lost. Rashi explains that for both reasons there is no concern that perhaps the father consented. The difference between the two reasons is a case where he did not take trouble to make a meal: there Rava's reason does not apply, but Abaye's still does.",
           hint: "After agreeing to his wife's relative, would the father have consented to his own relative's betrothal?"
         },
         learning: {
@@ -168348,7 +168348,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "He gives in",
             speaker: "Gemara",
-            text: "She forced him until he told her, \"Let her be for her relative.\"",
+            text: "She forced him until he told her, \"Let her be for her relative.\" Rashi explains that he agreed to give the girl to his wife's relative, and they made a meal out of affection for the match and invited their relatives.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168417,7 +168417,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "A person does not waste his meal",
             speaker: "Rava",
-            text: "There is a presumption that a person does not take trouble over a meal and cause it to be lost. Rashi explains that this is another reason that the father certainly did not consent.",
+            text: "There is a presumption that a person does not take trouble over a meal and cause it to be lost. Rashi explains that this is another reason that the father certainly did not consent: since he took the trouble to make a meal, he does not cause it to be lost.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168453,7 +168453,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Where he did not take trouble",
             speaker: "Gemara",
-            text: "The difference between them is where he did not take trouble. Rashi explains that this means making a meal, and that according to Abaye, since he agreed with her, he does not go back, and we are not concerned that perhaps he consented.",
+            text: "The difference between them is where he did not take trouble. Rashi explains that this means making a meal, and that according to Abaye, since he agreed with her, he does not go back, and we are not concerned that perhaps he consented. Rava's reason, the trouble over the meal, does not apply there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168511,7 +168511,7 @@ const DAF_CONTENT = {
           },
           {
             question: "In what case is there a difference between Abaye's reason and Rava's reason?",
-            answer: "Where the father did not take trouble. Rashi explains that this means making a meal.",
+            answer: "Where the father did not take trouble. Rashi explains that this means making a meal. For Abaye there is still no concern that he consented, since he does not go back on his word. Rava's reason, the trouble over the meal, does not apply there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168564,7 +168564,7 @@ const DAF_CONTENT = {
             text: "For Rav, as Rav Shmuel bar Rav Yitzchak explains him, terumah and inheritance are not treated alike: she may eat terumah until her father protests, but if she died her husband does not inherit from her."
           },
           ahaMoment: "Rav said that she may eat, and yet when a case came up he was concerned for the view of Rav Asi.",
-          learningBlocker: "It can seem that if she may eat terumah, her husband should inherit from her too. Rashi explains that even if the father did not consent to the chuppah, a betrothed woman eats terumah by Torah law, but for inheritance the husband is only like a betrothed man.",
+          learningBlocker: "It can seem that if she may eat terumah, her husband should inherit from her too. Rashi explains that by Torah law a betrothed woman may eat terumah, and it was the Sages who said that she may not eat until she enters the chuppah, the wedding canopy. So even if the father did not consent to the chuppah, what she ate was permitted by Torah law. But for inheritance the husband is then only like a betrothed man, who does not inherit.",
           memoryAnchor: "She may eat \"until her father comes and protests\"."
         },
         lines: [
@@ -168602,7 +168602,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "She may eat until he protests",
             speaker: "Rav",
-            text: "She may eat terumah until her father comes and protests. Rashi explains that this is where the husband is a priest, and that since her betrothal was with her father's consent, the chuppah too is agreeable to him until we hear that he comes and protests.",
+            text: "She may eat terumah until her father comes and protests. Rashi explains that this is where the husband is a priest. The Sages said that a woman may not eat terumah until she enters the chuppah, the wedding canopy. Here, since her betrothal was with her father's consent, the chuppah too is agreeable to him until we hear that he comes and protests.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168680,7 +168680,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "The money stays with its owner",
             speaker: "Rav Shmuel bar Rav Yitzchak",
-            text: "Leave the money in the possession of its owner. Rashi explains that we are in doubt whether the father consents to the chuppah or not.",
+            text: "Leave the money in the possession of its owner. Rashi explains that we are in doubt whether the father consents to the chuppah or not. If he does not, the husband is only like a betrothed man, who does not inherit. Because of the doubt the money does not pass to the husband.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168866,7 +168866,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Silent out of anger",
             speaker: "Gemara, explaining Rav Huna",
-            text: "She may not eat, even according to Rav, who said that she may eat. That is there, where the father is not present. But here, where the father is present, he is silent because he is very angry.",
+            text: "She may not eat, even according to Rav, who said that she may eat. Rav said so there, where the father went overseas and is not present. But here, where the father is present, he is silent because he is very angry.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168893,7 +168893,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Silent because he is content",
             speaker: "Gemara, explaining Rav Yirmeyah bar Abba",
-            text: "She may eat, even according to Rav Asi, who said that she may not eat. That is there, where perhaps her father will come and protest. But here, since he was silent, it is agreeable to him.",
+            text: "She may eat, even according to Rav Asi, who said that she may not eat. Rav Asi said so there, where the father went overseas and perhaps he will come and protest. But here, since he was silent, it is agreeable to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168941,7 +168941,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "The answers are the other way around",
             speaker: "Rav Huna; Rav Yirmeyah bar Abba",
-            text: "Rav Huna said that she may eat. Rav Yirmeyah bar Abba said that she may not eat.",
+            text: "Rav Huna said that she may eat. Rav Yirmeyah bar Abba said that she may not eat. Rav Huna's reason is not given on this amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -168962,7 +168962,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Like vinegar to the teeth",
             speaker: "Ulla",
-            text: "This statement of Rav Huna is \"like vinegar to the teeth and like smoke to the eyes\". Now, if there, where the betrothal is by Torah law, you said that she does not eat, is it not all the more so here? Rashi explains that there she was betrothed with consent.",
+            text: "This statement of Rav Huna is \"like vinegar to the teeth and like smoke to the eyes\". Now, if there, where the betrothal is by Torah law, you said that she does not eat, is it not all the more so here? Rashi explains that there she was betrothed with consent. Here she was betrothed without her father's consent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -169030,7 +169030,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What is Ulla's objection to Rav Huna?",
-            answer: "If she does not eat there, where the betrothal is by Torah law, then all the more so she should not eat here.",
+            answer: "Rav Huna says that she may not eat where she was betrothed with her father's consent and the betrothal is by Torah law. All the more so, then, she should not eat where she was betrothed without his consent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171707,7 +171707,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "One who betroths his sister: is the money returned or a gift?",
-          whats: "The amud opens with the inference that money in general is returned. Rashi explains that when a betrothal is not a betrothal, the money is not a gift but a deposit, and it is returned. The Gemara then records a dispute about one who betroths his sister: Rav says the money is returned, and Shmuel says the money is a gift. Both say that a person knows that betrothal does not take effect with his sister. For Rav he decided to give the money as a deposit, and for Shmuel he decided to give it as a gift. The Gemara asks each side why he did not say so openly. For Rav, he thought she would not accept it; for Shmuel, he thought the matter would embarrass her.",
+          whats: "The amud opens with the inference that money in general is returned. Rashi explains that when a betrothal is not a betrothal, the money is not a gift but a deposit, and it is returned. The proof is that the first ones she ate, in the case told in the background to this topic, are called a loan. The Gemara then records a dispute about one who betroths his sister: Rav says the money is returned, and Shmuel says the money is a gift. Both say that a person knows that betrothal does not take effect with his sister. For Rav he decided to give the money as a deposit, and for Shmuel he decided to give it as a gift. The Gemara asks each side why he did not say so openly. For Rav, he thought she would not accept it; for Shmuel, he thought the matter would embarrass her.",
           hint: "If a man knows that he cannot betroth his sister, what did he mean when he gave her the money?"
         },
         learning: {
@@ -171740,7 +171740,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Money in general is returned",
             speaker: "Rava (continued from 46a)",
-            text: "And conclude from it: money in general is returned. Rashi explains: in any betrothal that is not a betrothal, we do not say that the money is a gift, but a deposit, and it is returned.",
+            text: "And conclude from it: money in general is returned. Rashi explains: in any betrothal that is not a betrothal, we do not say that the money is a gift, but a deposit, and it is returned. He explains the proof: in the case told in the background to this topic, what she ate first is called a loan. It was like a deposit, and it became a loan when she ate it. If such money were a gift that she need not return, this would not be betrothing with a loan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171877,7 +171877,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (46a): Rava said that three things can be learned from Rabbi Ami's view. The first two are that one who betroths with a loan has not betrothed her, and that when one betroths with a loan and a perutah (a small coin), her mind is on the perutah."
+          "Background from the previous amud (46a): A man betroths a woman with dates, saying \"with this one and with this one and with this one\", and she eats them one after another. Rabbi Ami says that she is betrothed only if the last one is worth a perutah (a small coin). Rava said that three things can be learned from Rabbi Ami's view. The first two are that one who betroths with a loan has not betrothed her, and that when one betroths with a loan and a perutah, her mind is on the perutah."
         ],
         misconceptions: [
           {
@@ -171952,7 +171952,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Challah separated as flour: why must the priest give it back?",
-          whats: "Ravina raises an objection from a teaching: if one separates his challah, the portion given to a priest, as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift. The Gemara answers that a ruin can come from it: the priest may knead this flour with a small amount of his own, think that his dough is in order, and eat it as tevel, food from which the required portion was not separated. The Gemara explains that he knows the rule but not its reason. It then asks why the flour should not count as terumah that may not be eaten until challah is separated for it from another place, as in a Mishnah about a perforated vessel and one that is not perforated. The answer is that with two vessels he listens, and with one vessel he does not listen.",
+          whats: "Ravina raises an objection to Shmuel's reasoning, that a person knows the law and gives a gift, from a teaching: if one separates his challah, the portion given to a priest, as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift. The Gemara answers that a ruin can come from it: the priest may knead this flour with a small amount of his own, think that his dough is in order, and eat it as tevel, food from which the required portion was not separated. The Gemara explains that he knows the rule but not its reason. It then asks why the flour should not count as terumah that may not be eaten until challah is separated for it from another place, as in a Mishnah about a perforated vessel and one that is not perforated. The answer is that with two vessels the priest listens when he is told to separate again, and with one vessel he does not listen.",
           hint: "Why is the flour stolen property in the priest's hand, and not a gift from someone who knew the rule?"
         },
         learning: {
@@ -171991,7 +171991,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Challah separated as flour",
             speaker: "Ravina, citing a teaching",
-            text: "If one separates his challah as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen property in the priest's hand? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift.",
+            text: "If one separates his challah as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen property in the priest's hand? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift. This questions Shmuel, who reasoned in the same way that one who betroths his sister knows the law and gives the money as a gift. Rashi explains that flour is not challah because the verse says \"the first of your doughs\", and that it is stolen property if the priest does not return it to the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172018,7 +172018,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A ruin comes from it",
             speaker: "Gemara",
-            text: "It is different there, because a ruin comes from it. Sometimes the priest has less than five fourths of flour (Rashi explains five fourths as five lugin, a measure of volume), and he kneads this flour together with it. He thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that he thinks this flour has the name of challah and does not join his own flour to complete the amount that requires challah.",
+            text: "It is different there, because a ruin comes from it. Sometimes the priest has less than five fourths of flour (Rashi explains five fourths as five lugin, a measure of volume), and he kneads this flour together with it. He thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that he thinks this flour has the name of challah and does not join his own flour to complete the amount that requires challah. This is why the Sages required it to be returned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172060,7 +172060,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He knows and does not know",
             speaker: "Gemara",
-            text: "He knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest's trouble I have waived.",
+            text: "The priest knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest's trouble I have waived.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172087,7 +172087,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Let it be terumah",
             speaker: "Gemara",
-            text: "Let it be terumah, and let it not be eaten until he separates challah for it from another place. Rashi explains the question: why did they require the priest to return it because of this ruin?",
+            text: "Let it be terumah, and let it not be eaten until the priest separates challah for it from another place. Rashi explains the question: why did they require the priest to return it because of this ruin? Let them say that it is challah, but that he may not eat it until he separates challah for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172108,7 +172108,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "From a perforated vessel",
             speaker: "Gemara, citing a Mishnah",
-            text: "Did we not learn: if one separates from a perforated vessel for one that is not perforated, it is terumah, and it may not be eaten until he separates terumah and tithe for it from another place? Rashi explains that this is separating from what is obligated for what is exempt, and that the priest does not have to return it.",
+            text: "Did we not learn: if one separates from a perforated vessel for one that is not perforated, it is terumah, and it may not be eaten until he separates terumah and tithe for it from another place? Rashi explains that this is separating from what is obligated for what is exempt. \"It is terumah\" means that the priest does not have to return it. But he may not eat it, because the name of terumah did not take effect on it: it is complete tevel, and tevel is forbidden even to a priest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172135,7 +172135,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Two vessels and one vessel",
             speaker: "Gemara",
-            text: "With two vessels he listens; with one vessel he does not listen. Rashi explains that the perforated and the unperforated are two vessels, while the challah flour was taken for flour that remains there, and so they required the priest to return it.",
+            text: "With two vessels the priest listens when he is told to separate again; with one vessel he does not listen. Rashi explains that the perforated and the unperforated are two vessels, while the challah flour was taken for flour that remains there, and so they required the priest to return it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172207,7 +172207,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What is the difference between the case of the perforated vessel and the case of the flour?",
-            answer: "The first is a case of two vessels, where he listens. The second is a case of one vessel, where he does not listen.",
+            answer: "The first is a case of two vessels, where the priest listens when he is told to separate again. The second is a case of one vessel, where he does not listen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172286,7 +172286,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "The priest does listen",
             speaker: "Gemara",
-            text: "If you wish, say: in truth the priest does listen, but the householder thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that the householder thinks so if the priest keeps the flour.",
+            text: "If you wish, say: in truth the priest does listen, but the householder thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that the householder thinks so if the priest keeps the flour. He also explains why the priest listens: priests are careful and upright.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172328,7 +172328,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He knows and does not know",
             speaker: "Gemara",
-            text: "He knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest has accepted that trouble on himself.",
+            text: "The householder knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest has accepted that trouble on himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172355,7 +172355,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Let him separate again",
             speaker: "Gemara, citing a Mishnah",
-            text: "Let it be terumah, and let him separate again. Did we not learn: if one separates from a vessel that is not perforated for a perforated one, it is terumah, and he separates again? Rashi explains that there we do not say that the priest must return it out of concern that the householder will say his produce is in order.",
+            text: "Let it be terumah, and let the householder separate again. Did we not learn: if one separates from a vessel that is not perforated for a perforated one, it is terumah, and he separates again? Rashi explains that he separates again from the perforated one, which was not exempted the first time, and that there we do not say that the priest must return it out of concern that the householder will say his produce is in order.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172382,7 +172382,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two vessels and one vessel",
             speaker: "Gemara",
-            text: "We have already explained this: with two vessels he listens; with one vessel he does not listen.",
+            text: "We have already explained this: with two vessels, one who is told to separate again listens; with one vessel, he does not listen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172530,7 +172530,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The cucumber and the melon",
             speaker: "Gemara, citing a Mishnah",
-            text: "Does he not listen? But we learned: if one separated a cucumber as terumah and it was found bitter, or a melon and it was found spoiled, it is terumah, and he separates again.",
+            text: "This questions the statement that with one vessel, one who is told to separate again does not listen. Does he not listen? But we learned: if one separated a cucumber as terumah and it was found bitter, or a melon and it was found spoiled, it is terumah, and he separates again.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172557,7 +172557,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Proper terumah by Torah law",
             speaker: "Gemara",
-            text: "It is different there, because by Torah law it is proper terumah. Rashi explains that even if he does not listen and eats the rest, there is no Torah prohibition, since the rest has been exempted.",
+            text: "It is different there, because by Torah law it is proper terumah. Rashi explains that even if the owner does not listen when told to separate again, and eats the rest, there is no Torah prohibition, since the rest has been exempted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185652,7 +185652,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Looking for the source that words in the heart are not words",
-          whats: "The Gemara looks for a source that words in the heart are not words. A person is forced to bring his offering until he says \"I want to\", but perhaps that is because we can testify that he is content to have atonement. The same is done with a get and with freeing slaves, but perhaps that is because it is a mitzvah to listen to the words of the Sages. Rav Yosef brings the case of a man who says he was mistaken about the woman he betrothed, and Abaye answers that perhaps it is a stringency. Abaye brings the case of a woman who says \"it was in my heart\", and the Gemara answers that perhaps she cannot uproot the man's condition. Rav Chiyya bar Avin brings the case of a sender who says that he had a different place in his heart, and has still committed misuse of consecrated property. The Gemara asks whether he is refused because he wants to escape an offering, and answers that he had another claim he could have made.",
+          whats: "The Gemara looks for a source that words in the heart are not words. A person is forced to bring his offering until he says \"I want to\", but perhaps that is because we can testify that he is content to have atonement. The same is done with a get and with freeing slaves, but perhaps that is because it is a mitzvah to listen to the words of the Sages. Rav Yosef brings the case of a man who says he was mistaken about the woman he betrothed, and Abaye answers that perhaps it is a stringency. Abaye brings the case of a woman who says \"it was in my heart\", and the Gemara answers that perhaps she cannot uproot the man's condition. Rav Chiyya bar Avin brings the case of a sender who says that he had a different one in his heart, and has still committed misuse of consecrated property. The Gemara asks whether he is refused because he wants to escape an offering, and answers that he had another claim he could have made.",
           hint: "If a person says one thing and later tells us that something else was in their heart, which one counts?"
         },
         learning: {
@@ -185702,8 +185702,8 @@ const DAF_CONTENT = {
             id: "s01-step-01",
             type: "quotation",
             label: "\"He shall offer it\"",
-            speaker: "Gemara (continued from 49b)",
-            text: "\"He shall offer it\" teaches that he is forced. Could it be against his will? The verse says \"by his will\". Rashi explains that he is forced to fulfill his vow.",
+            speaker: "Mishnah, quoted by the Gemara (continued from 49b)",
+            text: "\"He shall offer it\" teaches that a person who vowed an offering is forced to bring it. Could it be against his will? The verse says \"by his will\". Rashi explains that he is forced to fulfill his vow.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185766,7 +185766,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "A get and freeing slaves",
             speaker: "Gemara",
-            text: "Rather, the proof is from the last part: \"And so you find with a get for women and with freeing slaves: he is forced until he says 'I want to'.\" But in his heart he is not content. Is it not because words in the heart are not words?",
+            text: "Rather, the proof is from the last part: \"And so you find with a get for women and with freeing slaves: he is forced until he says 'I want to'.\" Here the one who is forced is the husband, or the slave's owner. But in his heart he is not content. Is it not because words in the heart are not words?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185850,7 +185850,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "\"It was in my heart\"",
             speaker: "Abaye",
-            text: "The proof is from here: in all of them, even though she said \"it was in my heart to become betrothed to him\", even so she is not betrothed. But why? She says \"it was in my heart\"!",
+            text: "The proof is from here: in all of them (the background to this topic tells which cases), even though she said \"it was in my heart to become betrothed to him\", even so she is not betrothed. But why? She says \"it was in my heart\"! Rashi notes that \"not betrothed\" is a leniency. So the answer \"as a stringency\" cannot be given here.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185892,7 +185892,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "From the window or from the box",
             speaker: "Rav Chiyya bar Avin",
-            text: "A case came up in Rav Chisda's study hall, and Rav Chisda was in Rav Huna's study hall, and they resolved it from this: one says to his agent, \"Bring me from the window or from the box\", and he brings it. Even though the owner says \"I had only this [other] one in my heart\", once he brought it to him from this [first] one, the owner has committed misuse. Is it not because words in the heart are not words?",
+            text: "A case came up in Rav Chisda's study hall, and Rav Chisda was in Rav Huna's study hall, and they resolved it from this: one says to his agent, \"Bring me from the window or from the box\", and he brings it. Rashi explains that there was consecrated money there, and the owner mistakenly thought that it was ordinary money. Even though the owner says \"I had only this [other] one in my heart\", once he brought it to him from this [first] one, the owner has committed misuse. Is it not because words in the heart are not words? Rashi explains that when an agent carries out his mission, the misuse is the owner's. If what the owner had in his heart counted, the agent would not have carried out his mission.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185919,7 +185919,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "To escape an offering",
             speaker: "Gemara",
-            text: "Perhaps it is different there, because he comes to exempt himself from an offering. Rashi explains that he is lying.",
+            text: "Perhaps it is different there, because the owner comes to exempt himself from an offering. Rashi explains that he is lying. Rashi contrasts him with the man who sold his property: we see that the seller took the trouble to go up to Eretz Yisrael and was prevented.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185934,7 +185934,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"It was deliberate\"",
             speaker: "Gemara",
-            text: "But he could have said that it was deliberate!",
+            text: "But the owner could have said that it was deliberate! Rashi explains that this was another way to exempt himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185964,7 +185964,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"I remembered\"",
             speaker: "Gemara",
-            text: "He could have said \"I remembered\", as we learned: if the owner remembered and the agent did not remember, the agent has committed misuse. Rashi explains that he remembered that the money was consecrated before the agent spent it, and that the owner is then exempt.",
+            text: "The owner could have said \"I remembered\", as we learned: if the owner remembered and the agent did not remember, the agent has committed misuse. Rashi explains that he remembered that the money was consecrated before the agent spent it, and that the owner is then exempt. So if he only wanted to escape the offering, he had this claim to use. This answers the suggestion that he is refused because he is lying, and the proof that words in the heart are not words is left standing here.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -186134,7 +186134,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "He intended to go up",
             speaker: "Gemara, another version",
-            text: "Some say: his intention was to go up, and he did go up.",
+            text: "Some say: his intention was to go up, and he did go up. So in this version, what he intended did happen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -186376,7 +186376,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The same about a get",
             speaker: "Gemara",
-            text: "We also learned this about a get: if one says \"Give this get to my wife in such and such a place\", and they gave it to her in a different place, it is invalid. If he said \"she is in such and such a place\", and they gave it to her in a different place, it is valid.",
+            text: "We also learned this about a get: if one says \"Give this get to my wife in such and such a place\", and it was given to her in a different place, it is invalid. If he said \"she is in such and such a place\", and it was given to her in a different place, it is valid.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209027,7 +209027,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The mouse and the hole: penalize the seller or the buyer?",
-          whats: "The amud opens with the words \"where he fled\". Rashi explains that this is the seller, and that the money is in his hand. The Gemara draws an inference: the reason is that he fled, so if he had not fled, would we penalize the seller? Rashi explains that this is said in wonder. The Gemara says: let us penalize the buyer! The answer is a saying: \"It is not the mouse that stole, but the hole that stole.\" The Gemara turns the saying around: if not for the mouse, what does the hole do? It then answers that it stands to reason that wherever the forbidden thing is, there we penalize.",
+          whats: "The amud opens with the words \"where he fled\". Rashi explains that this is the seller, and that the money is in his hand. The Gemara draws an inference: the reason is that he fled, so if he had not fled, would we penalize the seller? Rashi explains that this is said in wonder. The Gemara says: let us penalize the buyer! The answer is a saying: \"It is not the mouse that stole, but the hole that stole.\" The Gemara turns the saying around: if not for the mouse, what does the hole do? It then answers that it stands to reason that wherever the forbidden thing is, there we penalize. Here that is the money, which is in the seller's hand.",
           hint: "When a seller and a buyer both have a part, which of them should be penalized?"
         },
         learning: {
@@ -209057,7 +209057,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "\"Where he fled\"",
             speaker: "Shmuel (continued from 56a)",
-            text: "The case is one where he fled. Rashi explains that this is the seller, and that the money is in his hand.",
+            text: "The case is one where the seller fled. Rashi explains that it is the seller, for the money is in the seller's hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209072,7 +209072,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "And if he did not flee?",
             speaker: "Gemara",
-            text: "The reason is that he fled. If he had not fled, would we penalize the seller? Rashi explains that this is said in wonder.",
+            text: "The reason is that the seller fled. If the seller had not fled, would we penalize the seller? Rashi explains that this is said in wonder.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209108,7 +209108,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The hole is the thief",
             speaker: "Gemara",
-            text: "\"It is not the mouse that stole, but the hole that stole.\" Rashi explains: were it not for the hole where the mouse hides what it stole, it would not have stolen.",
+            text: "\"It is not the mouse that stole, but the hole that stole.\" The buyer is compared to the mouse and the seller to the hole. Rashi explains: were it not for the hole where the mouse hides what it stole, it would not have stolen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209150,7 +209150,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Where the forbidden thing is",
             speaker: "Gemara",
-            text: "It stands to reason that wherever the forbidden thing is, there we penalize.",
+            text: "It stands to reason that wherever the forbidden thing is, there we penalize. Here the forbidden thing is the money, and Rashi said that it is in the seller's hand. So the seller is penalized, and not the buyer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209192,7 +209192,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What does the Gemara answer when it asks why the buyer is not penalized?",
-            answer: "It says that it is not the mouse that stole, but the hole that stole. After that is challenged, it says that wherever the forbidden thing is, there we penalize.",
+            answer: "It says that it is not the mouse that stole, but the hole that stole. After that is challenged, it says that wherever the forbidden thing is, there we penalize. Here that is the money in the seller's hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209357,7 +209357,7 @@ const DAF_CONTENT = {
           },
           {
             type: "object",
-            item: "The nine items of the Mishnah side by side: tree fruit, a mixed vineyard, an ox, a heifer, birds, hair, a young donkey, meat in milk, and an animal slaughtered in the Temple courtyard"
+            item: "The nine items of the Mishnah side by side: tree fruit, a mixed vineyard, an ox, a heifer, birds, hair, a firstborn donkey, meat in milk, and an animal slaughtered in the Temple courtyard"
           }
         ],
         quizSeeds: [
@@ -209508,7 +209508,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Source for mixed planting",
             speaker: "Gemara",
-            text: "With mixed planting in a vineyard, from where do we derive it?",
+            text: "With mixed planting in a vineyard, from where do we derive that benefit from it is forbidden?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209756,7 +209756,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Forbidden even if slaughtered",
             speaker: "Baraita",
-            text: "\"The ox shall surely be stoned\" already tells me that it is a neveilah, and a neveilah may not be eaten. So \"its flesh shall not be eaten\" tells you that if he slaughtered it after its verdict was completed, it may not be eaten.",
+            text: "\"The ox shall surely be stoned\" already tells me that it is a neveilah, an animal that died without kosher slaughter, and a neveilah may not be eaten. So \"its flesh shall not be eaten\" tells you that if he slaughtered it after its verdict was completed, it may not be eaten.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209789,7 +209789,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Benefit",
             speaker: "Baraita",
-            text: "From where do we know that benefit is forbidden? The verse says \"and the owner of the ox is clear\". What shows this?",
+            text: "From where do we know that benefit is forbidden? The verse says \"and the owner of the ox is clear\". The Gemara asks: what in these words shows this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209837,7 +209837,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps it speaks of a stoned ox",
             speaker: "Gemara",
-            text: "How do we know that \"its flesh shall not be eaten\" is about one who slaughtered it after its verdict? Perhaps that is permitted, and the verse is about an ox that was stoned, following Rabbi Abbahu in the name of Rabbi Elazar. Rashi explains: to forbid benefit from it.",
+            text: "How do we know that \"its flesh shall not be eaten\" is about one who slaughtered it after its verdict? Perhaps an ox slaughtered then is permitted, and the verse is about an ox that was stoned, following Rabbi Abbahu in the name of Rabbi Elazar. Rashi explains: the verse would come to forbid benefit from the stoned ox. \"The owner of the ox is clear\" would then teach something else, that the owner does not pay half of the ransom or the value of unborn children.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209864,7 +209864,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Eating and benefit together",
             speaker: "Rabbi Abbahu in the name of Rabbi Elazar",
-            text: "Wherever it says \"he shall not eat\" or \"you shall not eat\", in the singular or the plural, both eating and benefit are forbidden, until the verse specifies for you as it did for a neveilah. Rashi explains that there the Torah says \"to the stranger who is in your gates you shall give it, and he shall eat it\", to permit benefit.",
+            text: "Wherever it says \"he shall not eat\" or \"you shall not eat\", in the singular or the plural, both eating and benefit are forbidden, until the verse specifies for you as it did for a neveilah. Rashi explains that there the Torah says \"to the stranger who is in your gates you shall give it, and he shall eat it\", to permit benefit. Since the Torah had to permit benefit there, where it had written only \"you shall not eat\", Rashi learns that \"you shall not eat\" otherwise forbids benefit as well.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -209897,7 +209897,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "It would say \"he shall not benefit\"",
             speaker: "Gemara",
-            text: "That applies where the prohibition of eating is derived from \"he shall not eat\". Here it is derived from \"shall surely be stoned\". If this verse were written for the prohibition of benefit, it should have said \"he shall not benefit\".",
+            text: "That applies where the prohibition of eating is derived from \"he shall not eat\". Here it is derived from \"shall surely be stoned\". If this verse were written for the prohibition of benefit, it should have said \"he shall not benefit\". Rashi explains that a verse needed to forbid eating can include benefit in the language of eating, but a verse needed only for benefit would say so. So this verse is needed for eating, where he slaughtered the ox.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210112,7 +210112,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The hide of the ox and \"the owner of the ox is clear\"",
-          whats: "The Gemara now takes both prohibitions, eating and benefit, as derived from \"it shall not be eaten\". So it asks what \"the owner of the ox is clear\" comes to teach. The answer is benefit from the hide. Since the verse says \"its flesh\", you might have thought that the flesh is forbidden and the hide is permitted. The Gemara then asks about the tanna'im (sages of the time of the Mishnah) who use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. Rashi explains that the owner is clear of paying these. From where do they know about the hide? They learn it from the words \"et besaro\": the word et adds what is secondary to its flesh. The Gemara asks \"And the other?\", and the discussion continues on the next amud.",
+          whats: "The Gemara now takes both prohibitions, eating and benefit, as derived from \"it shall not be eaten\", since those words are needed for eating and so, by Rabbi Abbahu's rule, forbid benefit too. So it asks what \"the owner of the ox is clear\" comes to teach. The answer is benefit from the hide. Since the verse says \"its flesh\", you might have thought that the flesh is forbidden and the hide is permitted. The Gemara then asks about the tanna'im (sages of the time of the Mishnah) who use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. Rashi explains that the owner is clear of paying these. From where do they know about the hide? They learn it from the words \"et besaro\": the word et adds what is secondary to its flesh. The Gemara asks \"And the other?\", and the discussion continues on the next amud.",
           hint: "If a verse says that the flesh is forbidden, what do you do with the hide?"
         },
         learning: {
@@ -210148,7 +210148,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is \"clear\" for?",
             speaker: "Gemara",
-            text: "Now that both the prohibition of eating and the prohibition of benefit are derived from \"it shall not be eaten\", what does \"the owner of the ox is clear\" come to teach?",
+            text: "The Gemara now takes \"it shall not be eaten\" as needed to forbid eating the ox that was slaughtered. So Rabbi Abbahu's rule, quoted earlier on this amud, applies to it: such words forbid both eating and benefit. Benefit no longer needs \"the owner of the ox is clear\" as its source, so what do those words come to teach?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210175,7 +210175,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Benefit from the hide",
             speaker: "Gemara",
-            text: "It comes for benefit from the hide. You might have said that since \"its flesh shall not be eaten\" is written, its flesh is forbidden and its hide is permitted.",
+            text: "It comes to forbid benefit from the hide. You might have said that since \"its flesh shall not be eaten\" is written, its flesh is forbidden and its hide is permitted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210202,7 +210202,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What of the other tanna'im?",
             speaker: "Gemara",
-            text: "Some tanna'im use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. From where do they know about benefit from the hide? Rashi explains that the owner is clear of paying these.",
+            text: "Some tanna'im use \"the owner of the ox is clear\" for half of the ransom and for the value of the unborn children. From where do they know about benefit from the hide? Rashi explains the two payments. If an ox that was not forewarned killed a person, its owner is clear of half of the ransom, although the owner of a forewarned ox pays a full ransom. If an ox struck a pregnant woman and her children came out, its owner does not pay the husband their value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -210244,7 +210244,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "\"And the other?\"",
             speaker: "Gemara",
-            text: "The Gemara asks: \"And the other?\" The discussion continues on the next amud.",
+            text: "The Gemara asks: \"And the other?\", meaning the one who learns the hide from \"the owner of the ox is clear\". The discussion continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213594,7 +213594,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Set aside and worshipped",
             speaker: "Rav Shmuel bar Rav Yitzchak (continued from 57a)",
-            text: "An animal set aside and an animal that was worshipped are living creatures, and they are forbidden. Rashi explains that \"set aside\" means set aside as an offering for idol worship, and \"worshipped\" means that someone bowed to it.",
+            text: "An animal set aside and an animal that was worshipped are living creatures, and they are forbidden. This objects to the statement that we have not found living creatures that are forbidden. Rashi explains that \"set aside\" means set aside as an offering for idol worship, and \"worshipped\" means that someone bowed to it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213666,7 +213666,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Like a field",
             speaker: "The school of Rabbi Yishmael",
-            text: "The verse says, \"and he shall send away upon the face of the field\": like a field. Just as a field is permitted, this too is permitted.",
+            text: "The verse says, \"and he shall send away upon the face of the field\": like a field. Just as a field is permitted, the bird that is sent away is permitted too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213708,7 +213708,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Where the bird is thrown",
             speaker: "Baraita",
-            text: "\"Field\" teaches that he should not stand in Jaffa and throw it to the sea, or in Gevat and throw it to the desert, or outside the city and throw it into the city. Rather, he stands in the city and throws it outside the wall.",
+            text: "\"Field\" teaches that he should not stand in Jaffa and throw it to the sea, or in Gevat and throw it to the desert, or outside the city and throw it into the city. Rather, he stands in the city and throws it outside the wall. Rashi explains that Jaffa's wall is on the sea and Gevat's wall is on the desert, while the Torah said \"field\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213762,7 +213762,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Not to cause a mishap",
             speaker: "Rava",
-            text: "The Torah did not say \"send away\" to cause a mishap. Rashi explains that a person could trap the bird and eat it.",
+            text: "The Torah did not say \"send away\" to cause a mishap. If the bird were forbidden, it would be a stumbling block: Rashi explains that a person could trap it and eat it. Rashi adds that for Rava this reasoning is the source, and the verse brought earlier to include the bird that is sent away is merely a support.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -213936,7 +213936,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Like holy property?",
             speaker: "Gemara",
-            text: "If so, just as kodesh passes its holiness to its money and becomes ordinary, the hair of a nazir should also pass its holiness to its money and become ordinary.",
+            text: "If so, just as kodesh, holy property, passes its holiness to its money and becomes ordinary, the hair of a nazir should also pass its holiness to its money and become ordinary.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214060,7 +214060,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A firstborn donkey: does the Mishnah fit Rabbi Shimon?",
-          whats: "The Gemara takes up the Mishnah's words \"with a firstborn donkey\" and suggests that the Mishnah does not follow Rabbi Shimon. A baraita is quoted: it is forbidden to benefit from a firstborn donkey, these are the words of Rabbi Yehuda, and Rabbi Shimon permits it. Rav Nachman answers in the name of Rabba bar Avuh that the Mishnah speaks of the donkey after its neck has been broken, and it is according to everyone. Rashi explains that Rabbi Shimon concedes that after the neck is broken it is forbidden.",
+          whats: "The Gemara takes up the Mishnah's words \"with a firstborn donkey\" and suggests that the Mishnah, which counts it among the things forbidden for benefit, does not follow Rabbi Shimon. A baraita is quoted: it is forbidden to benefit from a firstborn donkey, these are the words of Rabbi Yehuda, and Rabbi Shimon permits it. Rav Nachman answers in the name of Rabba bar Avuh that the Mishnah speaks of the donkey after its neck has been broken, and it is according to everyone. Rashi explains that Rabbi Shimon concedes that after the neck is broken it is forbidden.",
           hint: "Can a Mishnah fit both sides of a dispute if it speaks of a later stage?"
         },
         learning: {
@@ -214087,7 +214087,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Not like Rabbi Shimon?",
             speaker: "Gemara",
-            text: "\"With a firstborn donkey\": shall we say that the Mishnah is not like Rabbi Shimon?",
+            text: "\"With a firstborn donkey\": the Mishnah takes it as forbidden for benefit. Shall we say that the Mishnah is not like Rabbi Shimon, who permits benefit from it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214308,7 +214308,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "The Mishnah differs from this tanna",
             speaker: "Gemara",
-            text: "The Mishnah is not like the following tanna.",
+            text: "The Mishnah is not like the following tanna, who permits benefit from meat in milk.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214356,7 +214356,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Two verses about a holy people",
             speaker: "Rabbi Shimon ben Yehuda, in a baraita",
-            text: "One verse says, \"for you are a holy people to the Lord your God; you shall not cook a kid in its mother's milk\". Another says, \"and people of holiness shall you be to Me\". Just as there it is forbidden to eat and permitted for benefit, so it is here. Rashi explains that benefit is permitted there because it is written, \"to the dog you shall throw it\".",
+            text: "One verse says, \"for you are a holy people to the Lord your God; you shall not cook a kid in its mother's milk\". Another says, \"and people of holiness shall you be to Me\". Just as what that second verse speaks of is forbidden to eat and permitted for benefit, so is meat in milk. Rashi explains that benefit is permitted there because it is written there, \"to the dog you shall throw it\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214547,7 +214547,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Mine and yours",
             speaker: "Rabbi Yochanan in the name of Rabbi Meir",
-            text: "The Torah said: slaughter for Me in My place, and yours in your place. Just as Mine in your place is forbidden, so yours in My place is forbidden. Rashi explains that \"Mine\" is offerings and that \"forbidden\" means for benefit.",
+            text: "The Torah said: slaughter for Me in My place, and yours in your place. Just as Mine in your place is forbidden, so yours in My place is forbidden. Rashi explains that \"Mine\" is offerings, that My place is the Temple courtyard, and that \"forbidden\" means for benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214622,7 +214622,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The comparison can be refuted",
             speaker: "Gemara",
-            text: "One can refute it: what is special about Mine in your place is that it is punished with karet.",
+            text: "One can refute it: what is special about Mine in your place is that it is punished with karet. Ordinary animals in the courtyard do not carry karet, so their prohibition cannot be learned from offerings slaughtered outside.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214643,7 +214643,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Three extra verses",
             speaker: "Abaye",
-            text: "Rather, learn it from here: \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\", three extra verses. What do they teach? Rashi explains that they stand in three neighboring passages about peace offerings.",
+            text: "Rather, learn it from here: \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\", three extra verses. What do they teach? Rashi explains that they stand in three neighboring passages about peace offerings, and that each one excludes: this one is slaughtered in the courtyard, and not another.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214663,8 +214663,8 @@ const DAF_CONTENT = {
             id: "s05-step-07",
             type: "derivation",
             label: "Far, and not near",
-            speaker: "Abaye",
-            text: "Since it says, \"when the place is far from you\", \"and you shall slaughter\", you slaughter at a distance from the place and not in a near place. This excludes ordinary animals, which may not be slaughtered in the courtyard.",
+            speaker: "The teaching that Abaye cites",
+            text: "Since it says, \"when the place is far from you\", \"and you shall slaughter\", you slaughter at a distance from the place and not in a near place. This excludes ordinary animals, which may not be slaughtered in the courtyard. Rashi explains that the verse speaks of permitting meat that is not from an offering, once the people are in the land and far from the Tabernacle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214696,8 +214696,8 @@ const DAF_CONTENT = {
             id: "s05-step-08",
             type: "derivation",
             label: "Blemished animals",
-            speaker: "Abaye",
-            text: "From this I know only about unblemished animals, which are fit to be offered. From where are blemished animals included? I include them because they are of a kind that is fit.",
+            speaker: "The teaching that Abaye cites",
+            text: "From this I know only about unblemished animals, which are fit to be offered. From where are blemished animals included? I include them because they are of a kind that is fit, which Rashi explains as fit to be offered.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214723,7 +214723,7 @@ const DAF_CONTENT = {
             id: "s05-step-09",
             type: "analogy",
             label: "Wild animals",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "From where are wild animals included? I include them because in slaughter they are like domestic animals.",
             sourceRefs: [
               {
@@ -214750,8 +214750,8 @@ const DAF_CONTENT = {
             id: "s05-step-10",
             type: "derivation",
             label: "Birds",
-            speaker: "Abaye",
-            text: "From where are birds included? The Torah says, \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\". Rashi explains that one of the three is for wild animals, one is for birds, and one is to forbid eating after the fact.",
+            speaker: "The teaching that Abaye cites",
+            text: "From where are birds included? The Torah says, \"and he shall slaughter it\", \"and he shall slaughter it\", \"and he shall slaughter it\". Rashi explains that one of the three is for wild animals, one is for birds, and one is to forbid eating after the fact. Wild animals were already included by reasoning. Rashi answers that without a verse one could have said that they are included only with difficulty.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -214771,7 +214771,7 @@ const DAF_CONTENT = {
             id: "s05-step-11",
             type: "question",
             label: "And if it was already slaughtered?",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "One might think that he should not slaughter, but if he did, it would be permitted.",
             sourceRefs: [
               {
@@ -214792,7 +214792,7 @@ const DAF_CONTENT = {
             id: "s05-step-12",
             type: "answer",
             label: "What is slaughtered near may not be eaten",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "The verse says, \"when the place is far from you\", \"and you shall slaughter\", \"and you shall eat\". What you slaughter at a distance you eat, and you do not eat what you slaughter in a near place. This excludes ordinary animals that were slaughtered in the courtyard.",
             sourceRefs: [
               {
@@ -214819,7 +214819,7 @@ const DAF_CONTENT = {
             id: "s05-step-13",
             type: "unresolved",
             label: "The sentence is cut off",
-            speaker: "Abaye",
+            speaker: "The teaching that Abaye cites",
             text: "From this I know only about unblemished animals. The amud ends in the middle of this sentence.",
             sourceRefs: [
               {
@@ -242193,7 +242193,7 @@ const DAF_CONTENT = {
   "64a": {
     canonicalRef: "Kiddushin 64a",
     daf: "64a",
-    summary: "The amud opens with the end of a baraita: the man it speaks of is believed for vows, dedications, consecrated property and valuations, but not for lashes or punishments. In the Mishnah, a father is believed that he betrothed his daughter, or betrothed and divorced her as a minor, if she is a minor now. If she is grown now, he is not believed about the betrothal and divorce. He is not believed that she was taken captive. The Gemara first explains that the believed case is in his power, and tests this with marriages that could disqualify her. Rav Ashi rejects this reason: the Torah believed a father about marriage, but not about a captive. The next Mishnah says that a dying man is believed when he says \"I have children\" but not \"I have brothers\". The Gemara asks whether this disagrees with Rabbi Natan, who believes a man even to forbid his wife. Rava and Abaye offer different explanations, and Abaye's words are cut off at the end of the amud.",
+    summary: "The amud opens with the end of a baraita: the man it speaks of is believed about the children's vows, dedications, consecrated property and valuations, but not for lashes or punishments. In the Mishnah, a father is believed that he betrothed his daughter, or betrothed and divorced her as a minor, if she is a minor now. If she is grown now, he is not believed about the betrothal and divorce. He is not believed that she was taken captive. The Gemara first explains that the believed case is in his power, and tests this with marriages that could disqualify her. Rav Ashi rejects this reason: the Torah believed a father about marriage, but not about a captive. The next Mishnah says that a dying man is believed when he says \"I have children\" but not \"I have brothers\". The Gemara asks whether this disagrees with Rabbi Natan, who believes a man even to forbid his wife. Rava and Abaye offer different explanations, and Abaye's words are cut off at the end of the amud.",
     sugyot: [
       {
         id: "kiddushin-064a-s01",
@@ -242208,20 +242208,20 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Believed for vows, but not for lashes",
-          whats: "The baraita gives two lists. He is believed for vows, for dedications (charamim), for consecrated property and for valuations. He is not believed for lashes or for punishments. Rashi explains some of the items. Dedications: if they dedicated some of their property, the dedication takes effect. Valuations: one who said \"my valuation is upon me\" is valued. Not for lashes: he is not believed to have their hairs presumed to be a sign of maturity, so that they would be lashed and punished.",
+          whats: "The baraita gives two lists. The background to this topic tells who is speaking and about whom. The vows and dedications are not his own: they are made by the children he speaks about, and his word is enough for them. He is believed for vows, for dedications (charamim), for consecrated property and for valuations. He is not believed for lashes or for punishments. Rashi explains some of the items. Dedications: if the children dedicated some of their property, the dedication takes effect. Valuations: a child who said \"my valuation is upon me\" is valued. Not for lashes: he is not believed to have the children's hairs presumed to be a sign of maturity, so that they would be lashed and punished.",
           hint: "Which matters are on the believed list, and which two are not?"
         },
         learning: {
           learnerQuestion: "For which matters is he believed, and for which is he not?",
           coreTension: "The same person's word is accepted for one group of matters and not accepted for another.",
           coreMove: "The baraita divides the matters into two lists: vows, dedications, consecrated property and valuations on one side, lashes and punishments on the other.",
-          resolution: "He is believed for vows, dedications, consecrated property and valuations, but not for lashes or punishments.",
+          resolution: "He is believed about the children's vows, dedications, consecrated property and valuations, but not for lashes or punishments.",
           ahaMoment: "One statement can be accepted for vows and not accepted for lashes.",
           learningBlocker: "The baraita gives the two lists and does not state a reason for the difference.",
           memoryAnchor: "Vows, yes. Lashes, no.",
           takeaway: {
             type: "legal_principle",
-            text: "In this baraita he is believed for vows, dedications, consecrated property and valuations, and he is not believed for lashes and punishments."
+            text: "In this baraita he is believed about the children's vows, dedications, consecrated property and valuations, and he is not believed for lashes and punishments."
           }
         },
         lines: [
@@ -242235,7 +242235,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Where he is believed",
             speaker: "Baraita (continued from 63b)",
-            text: "He is believed for vows, for dedications, for consecrated property and for valuations. Rashi explains that if they dedicated some of their property the dedication takes effect, and that one who said \"my valuation is upon me\" is valued.",
+            text: "He is believed for vows, dedications, consecrated property and valuations. The background to this topic tells who he is. The vows and dedications are made by the children he speaks about, and not by him. Rashi explains that if the children dedicated some of their property the dedication takes effect, and that one who said \"my valuation is upon me\" is valued.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242250,7 +242250,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Where he is not believed",
             speaker: "Baraita (continued from 63b)",
-            text: "But he is not believed for lashes or for punishments. Rashi explains: he is not believed to have their hairs presumed to be a sign of maturity, so that they are lashed and punished.",
+            text: "But he is not believed for lashes or for punishments. Rashi explains: he is not believed to have the children's hairs presumed to be a sign of maturity, so that they are lashed and punished.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242298,7 +242298,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does Rashi explain \"but not for lashes\"?",
-            answer: "He is not believed to have their hairs presumed to be a sign of maturity, so that they would be lashed and punished.",
+            answer: "He is not believed to have the children's hairs presumed to be a sign of maturity, so that they would be lashed and punished.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242517,7 +242517,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Is the father believed because it is in his power?",
-          whats: "The Gemara asks what is different between the Mishnah's first clause and its last clause. It answers that the first is in his power and the last is not. Rashi explains: while she is a minor he can betroth her and accept her get, but he cannot betroth her once she is grown, and he can never hand her over to a gentile. The Gemara objects that he does have ways to disqualify her. Rashi explains that this is while she is a minor. He could marry her to a chalal, a man whose own status is disqualified. The answer: the Mishnah follows Rabbi Dostai ben Yehuda, and Rashi explains that in his view such a marriage does not disqualify her. Next objection: he could marry her to a mamzer, a child born of certain forbidden relations. The answer: it follows Rabbi Akiva, for whom such a betrothal does not take hold. Next objection: he could marry her, if she is a widow, to a High Priest, since Rabbi Simai says that there even Rabbi Akiva does not make the child a mamzer. The answer: it follows Rabbi Yeshevav's report of Rabbi Akiva, that whoever has no permitted relations in Israel, the child is a mamzer. The Gemara then says that this works only if Rabbi Yeshevav gives a reasoning of his own. If he only comes to exclude Rabbi Simai's view, the father could marry her to someone forbidden by a positive commandment.",
+          whats: "The Gemara asks what is different between the Mishnah's first clause and its last clause. It answers that the first is in his power and the last is not. Rashi explains: while she is a minor he can betroth her and accept her get, but he cannot betroth her once she is grown, and he can never hand her over to a gentile. The Gemara objects that he does have ways to disqualify her, so he should be believed about captivity too. Rashi explains that this is while she is a minor. He could marry her to a chalal, a man whose own status is disqualified. The answer: the Mishnah follows Rabbi Dostai ben Yehuda, and Rashi explains that in his view such a marriage does not disqualify her. Next objection: he could marry her to a mamzer, a child born of certain forbidden relations. The answer: it follows Rabbi Akiva, for whom such a betrothal does not take hold. Next objection: he could marry her, if she is a widow, to a High Priest, since Rabbi Simai says that there even Rabbi Akiva does not make the child a mamzer. The answer: it follows Rabbi Yeshevav's report of Rabbi Akiva, that whoever has no permitted relations in Israel, the child is a mamzer. On that view betrothal does not take hold with the High Priest either, so the father cannot marry her to him. The Gemara then says that this works only if Rabbi Yeshevav gives a reasoning of his own. If he only comes to exclude Rabbi Simai's view, the father could marry her to someone forbidden by a positive commandment.",
           hint: "How many ways does the Gemara find in which a father might be able to disqualify his minor daughter?"
         },
         learning: {
@@ -242562,7 +242562,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is different?",
             speaker: "Gemara",
-            text: "What is different in the first clause, and what is different in the last clause?",
+            text: "In the Mishnah's first clause a father is believed that he betrothed and divorced his minor daughter. In its last clause he is not believed, once she is grown or about captivity. What is the difference between them?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242583,7 +242583,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "In his power or not",
             speaker: "Gemara",
-            text: "The first clause is in his power; the last clause is not in his power. Rashi explains: while she is a minor he can betroth her and accept her get. He cannot betroth her once she is grown, and he cannot hand her over to a gentile at any age.",
+            text: "The first clause is in his power; the last clause is not in his power. Rashi explains: while she is a minor he can betroth her and accept her get. So he is believed, for why should he lie? If he wants, he can disqualify her himself. He cannot betroth her once she is grown, and he cannot hand her over to a gentile at any age.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242598,7 +242598,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "He could marry her to a chalal",
             speaker: "Gemara",
-            text: "Is it not in his power? He can marry her to a chalal, which disqualifies her from the priesthood. Rashi explains that this is when she is a minor, and that a chalal here is one born from a widow to a High Priest.",
+            text: "This objects to the claim that she was taken captive, which would also disqualify her from the priesthood. Is it really not in his power to disqualify her? He can marry her to a chalal, which disqualifies her from the priesthood. Rashi explains that this is when she is a minor, and that a chalal here is one born from a widow to a High Priest. If so, he should be believed about captivity while she is a minor.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242619,7 +242619,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Like Rabbi Dostai ben Yehuda",
             speaker: "Gemara",
-            text: "This is not difficult. The Mishnah is like Rabbi Dostai ben Yehuda, who says: The daughters of Israel are a mikveh of purity for chalalim. Rashi explains that a chalal's daughter is fit to marry a priest, and so his widow is fit too; therefore the father cannot disqualify his daughter this way.",
+            text: "This is not difficult. The Mishnah is like Rabbi Dostai ben Yehuda, who says: The daughters of Israel are a mikveh of purity for chalalim. Rashi explains that a chalal's wife purifies his offspring, so his daughter is fit to marry a priest. And wherever one may marry a man's daughter, one may marry his widow. So a chalal's widow is fit too, and the father cannot disqualify his daughter this way.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242646,7 +242646,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "He could marry her to a mamzer",
             speaker: "Gemara",
-            text: "But it is in his power to marry her to a mamzer.",
+            text: "But it is in his power to marry her to a mamzer. Rashi explains that we hold that betrothal takes hold even where a prohibition forbids the marriage, and that this marriage would disqualify her from terumah, the priests' portion.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242661,7 +242661,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Like Rabbi Akiva",
             speaker: "Gemara",
-            text: "It is like Rabbi Akiva, who says: Betrothal does not take hold with those who are liable for violating a prohibition. Rashi explains that a father can marry her only to someone whose betrothal of her takes hold.",
+            text: "The Mishnah is like Rabbi Akiva, who says: Betrothal does not take hold with those who are liable for violating a prohibition. Rashi explains that a father can marry her only to someone whose betrothal of her takes hold. So he cannot marry her to a mamzer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242703,7 +242703,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Rabbi Simai's exception",
             speaker: "Rabbi Simai, in a baraita",
-            text: "From all of them Rabbi Akiva makes a mamzer, except for a widow to a High Priest, since the Torah said \"he shall not take\" and \"he shall not profane\": he makes profaned children (chalalim), and he does not make mamzerim. Rashi explains that since the child is not a mamzer, betrothal takes hold there.",
+            text: "From all of them, which Rashi explains as all who are forbidden by a prohibition, Rabbi Akiva makes the child a mamzer, except for a widow to a High Priest, since the Torah said \"he shall not take\" and \"he shall not profane\": the High Priest makes profaned children (chalalim), and does not make mamzerim. Rashi explains that since the child is not a mamzer, betrothal takes hold there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242730,7 +242730,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Like Rabbi Yeshevav",
             speaker: "Gemara",
-            text: "It is like Rabbi Yeshevav, who says: Come, let us cry out about Akiva ben Yosef, who would say: Whoever has no permitted relations in Israel, the child is a mamzer. Rashi explains that the Mishnah holds like Rabbi Yeshevav's version of Rabbi Akiva's view, and that this covers any man whose relations with the woman are not permitted.",
+            text: "The Mishnah is like Rabbi Yeshevav, who says: Come, let us cry out about Akiva ben Yosef, who would say: Whoever has no permitted relations in Israel, the child is a mamzer. Rashi explains that the Mishnah holds like Rabbi Yeshevav's version of Rabbi Akiva's view, and that this covers any man whose relations with the woman are not permitted. This answers the objection because, as Rashi explains, Rabbi Akiva makes the child a mamzer where he holds that betrothal does not take hold. So the father cannot marry her, as a widow, to a High Priest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242757,7 +242757,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "If it is his own reasoning",
             speaker: "Gemara",
-            text: "This is fine for Rabbi Yeshevav if he states a reasoning of his own. Rashi explains: he would then be giving a general rule that the child of any relations in transgression is a mamzer.",
+            text: "This is fine for Rabbi Yeshevav if he states a reasoning of his own. Rashi explains: he would then be giving a general rule that the child of any relations in transgression is a mamzer. Betrothal in transgression is then no betrothal, and the father cannot marry her to a man who would profane her.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242772,7 +242772,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Those forbidden by a positive commandment",
             speaker: "Gemara",
-            text: "But if he comes to exclude Rabbi Simai's reasoning, it is in the father's power to marry her to those liable for a positive commandment. Rashi gives an Egyptian or an Edomite within three generations: betrothal takes hold with them, and they disqualify her.",
+            text: "But if Rabbi Yeshevav comes only to exclude Rabbi Simai's reasoning about a widow to a High Priest, it is in the father's power to marry her to those liable for a positive commandment. Rashi gives an Egyptian or an Edomite within three generations: betrothal takes hold with them, and they disqualify her from terumah and from the priesthood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242926,7 +242926,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Can he divorce her?",
             speaker: "Rav Ashi",
-            text: "Do you think the first clause is because it is in his power? Granted that it is in his power to betroth her, is it in his power to divorce her?",
+            text: "Do you think the Mishnah's first clause, where the father is believed that he betrothed and divorced his minor daughter, is because it is in his power? Granted that it is in his power to betroth her, is it in his power to divorce her?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242947,7 +242947,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "What if the man does not want her?",
             speaker: "Rav Ashi",
-            text: "And further, if this man says that he does not want her, can the father betroth her to him against his will?",
+            text: "And further, if the man who would betroth her says that he does not want her, can the father betroth her to him against his will?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -242968,7 +242968,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The Torah believed him",
             speaker: "Rav Ashi",
-            text: "Rather, in the first clause the Torah believed him, like the statement of Rav Huna.",
+            text: "Rather, in the first clause the Torah believed the father, like the statement of Rav Huna.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243016,7 +243016,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Marriage and captivity",
             speaker: "Rav Ashi",
-            text: "For marriage the Torah believed the father; for a captive it did not believe him. Rashi explains that the trust covers a minor and a young woman (naarah), but not a grown woman (bogeret), since the verse says \"young woman\".",
+            text: "For marriage the Torah believed the father; when he says that she was taken captive, it did not believe him. Rashi explains that the trust covers a minor and a young woman (naarah), but not a grown woman (bogeret), since the verse says \"young woman\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243293,7 +243293,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "To permit, not to forbid",
             speaker: "Gemara",
-            text: "So he is believed to permit and is not believed to forbid.",
+            text: "The Gemara infers from the Mishnah: a dying man is believed to permit his wife, by saying \"I have children\", and is not believed to forbid her, by saying \"I have brothers\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243314,7 +243314,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Not like Rabbi Natan?",
             speaker: "Gemara",
-            text: "Shall we say that our Mishnah is not like Rabbi Natan?",
+            text: "Shall we say that our Mishnah is not like Rabbi Natan, who believes a man even to forbid his wife?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243329,7 +243329,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "He said one thing, then the opposite",
             speaker: "Baraita",
-            text: "At betrothal he said that he has children, and at death he said that he has no children. Or at betrothal he said that he has no brothers, and at death he said that he has brothers.",
+            text: "At betrothal a man said that he has children, and at death he said that he has no children. Or at betrothal he said that he has no brothers, and at death he said that he has brothers. Rashi explains why he spoke of this at betrothal: so that she should not worry about yibum, marriage to a late husband's brother, and should agree to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243350,7 +243350,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "Only to permit",
             speaker: "Rabbi Yehuda HaNasi, in the baraita",
-            text: "He is believed to permit and is not believed to forbid. Rashi explains: he is believed in what he said at betrothal and not in what he said at death.",
+            text: "The man is believed to permit his wife and is not believed to forbid her. Rashi explains: he is believed in what he said at betrothal and not in what he said at death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243371,7 +243371,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "Even to forbid",
             speaker: "Rabbi Natan, in the baraita",
-            text: "He is believed even to forbid.",
+            text: "The man is believed even to forbid his wife.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243386,7 +243386,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "He went back on his words",
             speaker: "Rava",
-            text: "There it is different. Since he goes back on his words at the time of death, say that he is telling the truth. Rashi explains: so that no sin should hang over him. Rashi adds that in the Mishnah, where he made no such statement at betrothal, he is not believed, because he means to cause her pain.",
+            text: "There, in the baraita, it is different. Since the man goes back on his words at the time of death, say that he is telling the truth. Rashi explains: so that no sin should hang over him. Rashi adds that in the Mishnah, where he made no such statement at betrothal, he is not believed, because he means to cause her pain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -243407,7 +243407,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "All the more so!",
             speaker: "Abaye",
-            text: "Is it not all the more so? There he weakens his own statement and you say that he is telling the truth. In our Mishnah, where he does not weaken his statement, is it not all the more so that he is telling the truth?",
+            text: "Is it not all the more so? In the baraita the man weakens his own earlier statement and you say that he is telling the truth. In our Mishnah, where he does not weaken his statement, is it not all the more so that he is telling the truth?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285608,7 +285608,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "When is a judge believed about his own verdict?",
-          whats: "The Gemara asks about a seller: let us see from whom he took the money. It answers that he took money from both people. He says that he took one payment willingly and one against his will, and it is not known which was which. Next comes a teaching about a judge. He is believed to say, \"I found this one in the right and this one liable\", but only while the litigants are standing before him. If they are not standing before him, he is not believed. The Gemara asks: let us see who is holding the verdict in his favor. It answers that the documents were torn. Then let the case be judged again! The Gemara answers that the case was one of shuda dedayanei, the judges' discretion. Rashi explains that such a judgment does not depend on a reason, but is entirely up to the judge.",
+          whats: "The Gemara asks about a seller: let us see from whom he took the money. It answers that he took money from both people. He says that he took one payment willingly and one against his will, and it is not known which was which. Next comes a teaching about a judge. He is believed to say, \"I found this one in the right and this one liable\", but only while the litigants are standing before him. If they are not standing before him, he is not believed. The Gemara asks: let us see who is holding the verdict in his favor. It answers that the documents were torn. Then let the case be judged again! The Gemara answers that the case was one of shuda dedayanei, the judges' discretion. Rashi explains that such a judgment does not depend on a reason, but is entirely up to the judge. So they do not want to judge it again, in case his heart now inclines to the other side.",
           hint: "What other ways are there to find out the facts, besides asking the seller or the judge?"
         },
         learning: {
@@ -285641,7 +285641,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Look at the money",
             speaker: "Gemara",
-            text: "Let us see from whom he took the money. Rashi explains that the question assumes he received money from only one of them, and he surely remembers whose money he received.",
+            text: "Let us see from whom the seller took the money. The background to this topic tells who he is. Rashi explains that the question assumes he received money from only one of them, and he surely remembers whose money he received.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285713,7 +285713,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Look at the document",
             speaker: "Gemara",
-            text: "Let us see who is holding the favorable verdict.",
+            text: "The Gemara asks about the teaching on the judge: let us see which of the two litigants is holding the verdict that says he is in the right.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285728,7 +285728,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The documents were torn",
             speaker: "Gemara",
-            text: "The teaching is needed where their documents were torn.",
+            text: "The teaching is needed where the litigants' documents were torn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285758,7 +285758,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Judges' discretion",
             speaker: "Gemara",
-            text: "The case was decided by shuda dedayanei, the judges' discretion. Rashi explains that this is a judgment that does not depend on a reason, but is entirely up to the judge.",
+            text: "The case was decided by shuda dedayanei, the judges' discretion. Rashi explains that this is a judgment that does not depend on a reason, but is entirely up to the judge. Once he has ruled, he may not go back on it. So they do not want to judge the case again, in case his heart now inclines to the other side.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285827,7 +285827,7 @@ const DAF_CONTENT = {
           },
           {
             question: "The documents were torn. Why can the case not simply be judged again?",
-            answer: "The Gemara answers that it was a case of shuda dedayanei, the judges' discretion. Rashi explains that such a judgment does not depend on a reason, but is entirely up to the judge.",
+            answer: "The Gemara answers that it was a case of shuda dedayanei, the judges' discretion. Rashi explains that such a judgment does not depend on a reason, but is entirely up to the judge. Once he has ruled, he may not go back on it, and they do not want a new judgment in case his heart now inclines to the other side.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285933,7 +285933,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "He shall recognize",
             speaker: "Gemara, citing a baraita",
-            text: "The word \"yakir\", \"he shall recognize\" [Deuteronomy 21:17], means that he makes him recognized to others.",
+            text: "The word \"yakir\", \"he shall recognize\" [Deuteronomy 21:17], means that the father makes his son recognized to others.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -285969,7 +285969,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "The Sages disagree",
             speaker: "The Sages",
-            text: "He is not believed. Rashi explains that they disagree about the son of a divorced woman and of a chalutza.",
+            text: "The Sages say that the father is not believed. Rashi explains that they disagree about the son of a divorced woman and of a chalutza.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -286077,7 +286077,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "What did Abba Shaul mean by \"beduki\"?",
-          whats: "Abba Shaul called a shetuki, a person whose father is not known, by the name \"beduki\". The Gemara suggests that this means his mother is examined, and she is believed if she says, \"I had relations with a fit man.\" That matches Rabban Gamliel, but his view was already taught. A Mishnah says that a pregnant woman who names a priest as the father is believed according to Rabban Gamliel and Rabbi Eliezer. Rabbi Yehoshua disagrees, and Shmuel rules like Rabban Gamliel. The Gemara answers that one teaching makes her fit and the other makes her daughter fit. This works only for the opinion that Rabban Gamliel's side does not make the daughter fit. For the opinion that it does, the Gemara answers that Abba Shaul goes further: he believes her even where most men are unfit in relation to her. Rava says that the halacha follows Abba Shaul.",
+          whats: "Abba Shaul called a shetuki, a person whose father is not known, by the name \"beduki\". The Gemara suggests that this means his mother is examined, and she is believed if she says, \"I had relations with a fit man.\" That matches Rabban Gamliel, but his view was already taught. A Mishnah says that a pregnant woman who names a priest as the father is believed according to Rabban Gamliel and Rabbi Eliezer. Rabbi Yehoshua disagrees, and Shmuel rules like Rabban Gamliel. The Gemara answers that one teaching makes her fit and the other makes her daughter fit. Rashi explains that the mother is not disqualified from terumah, the produce given to priests, and that the question about a daughter is whether she may marry a priest. This works only for the opinion that Rabban Gamliel's side does not make the daughter fit. For the opinion that it does, the Gemara answers that Abba Shaul goes further: he believes her even where most men are unfit in relation to her. Rava says that the halacha follows Abba Shaul.",
           hint: "Does believing the mother about herself also settle the status of her child?"
         },
         learning: {
@@ -286113,7 +286113,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "A different name",
             speaker: "Abba Shaul",
-            text: "Abba Shaul would call a shetuki \"beduki\".",
+            text: "Abba Shaul would call a shetuki, a person whose father is not known, \"beduki\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -286179,7 +286179,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The pregnant woman",
             speaker: "Gemara, citing a Mishnah",
-            text: "A woman was pregnant, and they said to her, \"What is the nature of this fetus?\" She said to them, \"It is from so-and-so, and he is a priest.\" Rabban Gamliel and Rabbi Eliezer say that she is believed. Rabbi Yehoshua says, \"We do not live from her mouth.\" Rashi explains that \"he is a priest\" means he is of good lineage.",
+            text: "A woman was pregnant, and they said to her, \"What is the nature of this fetus?\" She said to them, \"It is from so-and-so, and he is a priest.\" Rabban Gamliel and Rabbi Eliezer say that she is believed. Rabbi Yehoshua says, \"We do not live from her mouth\", that is, she is not believed. Rashi explains that \"he is a priest\" means he is of good lineage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -286215,7 +286215,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Mother and daughter",
             speaker: "Gemara",
-            text: "One teaching is to make her fit, and one is to make her daughter fit. Rashi explains that Rabban Gamliel believed her only about herself, and Abba Shaul makes even her daughter fit.",
+            text: "One teaching is to make her fit, and one is to make her daughter fit. Rashi explains that \"fit\" is about terumah, the produce given to priests, and about marrying a priest. Rabban Gamliel believed the mother only about herself, that she was not disqualified from terumah. But if the child is a daughter, she may not marry a priest. Abba Shaul makes even the daughter fit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -286428,7 +286428,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Permitted to one another",
             speaker: "Mishnah",
-            text: "All who are forbidden to enter the congregation are permitted to enter into marriage with one another. Rashi's example is mamzerim with shetukim, even though one is definite and the other is doubtful and perhaps fit.",
+            text: "All who are forbidden to enter the congregation are permitted to enter into marriage with one another. Rashi's example is mamzerim with shetukim, even though one is definite and the other is doubtful and perhaps fit. Rashi gives the reason: a mamzer may not enter a definite congregation, but he may enter a doubtful one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -286449,7 +286449,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Rabbi Yehuda forbids",
             speaker: "Rabbi Yehuda",
-            text: "He forbids it.",
+            text: "Rabbi Yehuda forbids it. Rashi notes that the Gemara explains what he means.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -287891,7 +287891,7 @@ const DAF_CONTENT = {
   "74b": {
     canonicalRef: "Kiddushin 74b",
     daf: "74b",
-    summary: "The page explains a statement that all those forbidden to enter the congregation may marry one another. Rav Yehuda says it means people forbidden to the congregation of the priesthood, meaning a convert girl less than three years and one day old. The Gemara questions this from a widow, a divorced woman, a chalala and a zona, and from a male convert. Rav Natan bar Hoshaya says it means people whose daughter a priest may not marry, meaning a convert who married a convert woman. This too is questioned. Rav Nachman, citing Rabba bar Avuh, says the first tanna and Rabbi Yehuda disagree about whether the child of a man and his sister is a mamzer, and the Gemara asks what that adds to a Mishnah already taught. Rava says the statement means Ammonite and Moabite converts, and the Gemara explains that Rabbi Yehuda prohibits a mamzeret only to a convert who is fit to enter the congregation. The page ends with a baraita about males, from the age of nine years and one day, whose relations with a woman disqualify her, with Rabbi Yosei's view that it depends on the man's offspring. Rabban Shimon ben Gamliel's words are cut off at the end.",
+    summary: "The page explains a statement that all those forbidden to enter the congregation may marry one another. Rav Yehuda says it means people forbidden to the congregation of the priesthood, even a convert girl less than three years and one day old. The Gemara questions this from a widow with a High Priest, a divorced woman, a chalala and a zona, and from a male convert. Rav Natan bar Hoshaya says it means people whose daughter a priest may not marry, meaning a convert who married a convert woman. This too is questioned. Rav Nachman, citing Rabba bar Avuh, says the first tanna and Rabbi Yehuda disagree about whether the child of a man and his sister is a mamzer, and the Gemara asks what that adds to a Mishnah already taught. Rava says the statement means Ammonite and Moabite converts, and the Gemara explains that Rabbi Yehuda prohibits a mamzeret only to a convert who is fit to enter the congregation. The page ends with a baraita about males, from the age of nine years and one day, whose relations with a woman disqualify her, with Rabbi Yosei's view that it depends on the man's offspring. Rabban Shimon ben Gamliel's words are cut off at the end.",
     sugyot: [
       {
         id: "kiddushin-074b-s01",
@@ -287906,7 +287906,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rav Yehuda: those forbidden to the priesthood",
-          whats: "Rav Yehuda explains that \"all those forbidden to enter the congregation\" means the congregation of the priesthood. The case is a convert girl less than three years and one day old, and they are permitted to marry one another. This does not follow Rabbi Shimon ben Yochai. The Gemara asks why not speak of a girl of three years and one day, which would fit Rabbi Shimon ben Yochai too. It answers that the wording would then defeat itself: it would imply that a younger girl, who may marry into the priesthood, may not marry such people, yet for Rabbi Shimon ben Yochai she may do both. The Gemara then questions the rule itself. A widow, a divorced woman, a chalala (a woman disqualified from the priesthood) and a zona (a woman who had certain forbidden relations) are forbidden to the priesthood and also forbidden here. And a convert may marry both a priest's daughter and a mamzeret (a woman of forbidden birth).",
+          whats: "Rav Yehuda explains that \"all those forbidden to enter the congregation\" means the congregation of the priesthood. The case is even a convert girl less than three years and one day old, and they are permitted to marry one another. Rashi explains that an older convert is included all the more so, and that they may also marry a mamzer (a person of forbidden birth). This does not follow Rabbi Shimon ben Yochai. The Gemara asks why not speak of a girl of three years and one day, which would fit Rabbi Shimon ben Yochai too. It answers that the wording would then defeat itself: it would imply that a younger girl, who may marry into the priesthood, may not marry a mamzer, yet for Rabbi Shimon ben Yochai she may do both. The Gemara then questions the rule itself. A widow (with a High Priest, as Rashi notes in the next topic), a divorced woman, a chalala (a woman disqualified from the priesthood) and a zona (a woman who had certain forbidden relations) are forbidden to the priesthood and also forbidden to a mamzer. And a convert may marry both a priest's daughter and a mamzeret (a woman of forbidden birth).",
           hint: "If a rule permits people because they are forbidden to the priesthood, what does it imply about people who are permitted to the priesthood?"
         },
         learning: {
@@ -287916,7 +287916,7 @@ const DAF_CONTENT = {
           resolution: "The Gemara explains why the case cannot be limited to a girl of three years and one day. Its two later questions, from the widow and the other women and from the male convert, receive no answer in these lines.",
           takeaway: {
             type: "logical_principle",
-            text: "Rav Yehuda's rule is questioned from both sides: some who are forbidden to the priesthood are also forbidden here, and a convert who may marry a priest's daughter may also marry a mamzeret."
+            text: "Rav Yehuda's rule is questioned from both sides: some who are forbidden to the priesthood are also forbidden to a mamzer, and a convert who may marry a priest's daughter may also marry a mamzeret."
           },
           ahaMoment: "Choosing the older girl looks like a way to satisfy Rabbi Shimon ben Yochai as well, but it would imply something about the younger girl that does not fit his view.",
           learningBlocker: "\"Permitted to marry one another\" does not mean only converts with converts. Rashi explains that it covers convert women, mamzerim, netinim (descendants of the Gibeonites) and shetukim (people whose father is unknown) marrying each other.",
@@ -287963,7 +287963,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "Who they are",
             speaker: "Rav Yehuda (continued from 74a)",
-            text: "Who are they? A convert girl less than three years and one day old. This is not in accordance with Rabbi Shimon ben Yochai. Rashi explains that he holds that a convert of that age is fit for the priesthood.",
+            text: "Who are they? Even a convert girl less than three years and one day old. Rashi explains that there is no concern of illicit relations at that age, yet a priest is forbidden to her because of the verse \"but only virgins of the seed of the house of Israel\". An older convert is included all the more so. This is not in accordance with Rabbi Shimon ben Yochai. Rashi explains that Rabbi Shimon holds that a convert of that younger age is fit for the priesthood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288005,7 +288005,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The wording would defeat itself",
             speaker: "Gemara",
-            text: "If so, its refutation comes from its own side. The reason would be that she is three years and one day old, which implies that a girl younger than that, who is permitted to enter the congregation of the priesthood, is forbidden to marry such people.",
+            text: "If so, its refutation comes from its own side. The reason would be that she is three years and one day old, which implies that a girl younger than that, who is permitted to enter the congregation of the priesthood, is forbidden to marry such people. Rashi explains that this means a mamzer, a person of forbidden birth.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288041,7 +288041,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Four women forbidden to both",
             speaker: "Gemara",
-            text: "Is it a rule that all who are forbidden to enter the congregation of the priesthood are permitted to marry such people? There are the widow, the divorced woman, the chalala and the zona, who are forbidden to enter the congregation of the priesthood and are also forbidden here.",
+            text: "Is it a rule that all who are forbidden to enter the congregation of the priesthood are permitted to marry such people? Rashi explains that this means a mamzer. There are the widow, the divorced woman, the chalala and the zona, who are forbidden to enter the congregation of the priesthood and are also forbidden to a mamzer. The case of the widow is with a High Priest, as Rashi notes in the next topic.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288062,7 +288062,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A convert permitted to both",
             speaker: "Gemara",
-            text: "And furthermore, does it follow that one who is permitted there is forbidden here? There is the convert, who is permitted to marry a priest's daughter and is permitted to marry a mamzeret.",
+            text: "And furthermore, does it follow that one who is permitted there is forbidden here? There is the convert, who is permitted to marry a priest's daughter and is permitted to marry a mamzeret. Rashi explains that the congregation of converts is not called a congregation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288111,13 +288111,13 @@ const DAF_CONTENT = {
         visualizableElements: [
           {
             type: "comparison",
-            item: "A two-column chart. Columns: may enter the congregation of the priesthood, may marry a mamzer or mamzeret. Rows: widow, divorced woman, chalala and zona marked no in both columns; a male convert marked yes in both columns."
+            item: "A two-column chart. Columns: may enter the congregation of the priesthood, may marry a mamzer or mamzeret. Rows: widow (with a High Priest), divorced woman, chalala and zona marked no in both columns; a male convert marked yes in both columns."
           }
         ],
         quizSeeds: [
           {
             question: "Why does the Gemara refuse to set the case with a girl of three years and one day?",
-            answer: "Because it would imply that a younger girl, who is permitted to the priesthood, may not marry such people. But for Rabbi Shimon ben Yochai the younger girl is permitted to the priesthood and also permitted to marry them.",
+            answer: "Because it would imply that a younger girl, who is permitted to the priesthood, may not marry a mamzer. But for Rabbi Shimon ben Yochai the younger girl is permitted to the priesthood and also permitted to marry a mamzer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288129,7 +288129,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What does the case of the male convert challenge?",
-            answer: "The inference that one who is permitted to the priesthood is forbidden to these people. A convert may marry a priest's daughter and may also marry a mamzeret.",
+            answer: "The inference that one who is permitted to the priesthood is forbidden to a mamzeret. A convert may marry a priest's daughter and may also marry a mamzeret.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288203,7 +288203,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "The daughter is the test",
             speaker: "Rav Natan bar Hoshaya",
-            text: "This is what is being said: all those whose daughter a priest is forbidden to marry are permitted to marry one another.",
+            text: "This is what is being said: all those whose daughter a priest is forbidden to marry are permitted to marry one another. Rashi explains that he does not say \"all those who are forbidden\", because a widow with a High Priest, and the convert, would then be difficult.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288224,7 +288224,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "Two converts",
             speaker: "Rav Natan bar Hoshaya",
-            text: "And who is this? A convert who married a convert woman, in accordance with Rabbi Eliezer ben Ya'akov. Rashi explains that he holds that the daughter of such a couple is disqualified from the priesthood.",
+            text: "And who is this? A convert who married a convert woman, in accordance with Rabbi Eliezer ben Ya'akov. Rashi explains that he holds that the daughter of such a couple is disqualified from the priesthood. He also explains that \"permitted to marry one another\" means that the convert may marry a mamzeret, a woman of forbidden birth.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288245,7 +288245,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A chalal with a Jewish wife",
             speaker: "Gemara",
-            text: "Is it a rule that all those whose daughter a priest may not marry are permitted to marry such people? There is a chalal who married a Jewish woman: a priest is forbidden to marry his daughter, and they too are forbidden here.",
+            text: "Is it a rule that all those whose daughter a priest may not marry are permitted to marry one another, mamzerim included? There is a chalal who married a Jewish woman: a priest is forbidden to marry his daughter, and they too are forbidden to marry mamzerim.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288281,7 +288281,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A chalal with a chalala",
             speaker: "Gemara",
-            text: "But there is a chalal who married a chalala: a priest is forbidden to marry his daughter, and he too is forbidden here.",
+            text: "But there is a chalal who married a chalala: a priest is forbidden to marry his daughter, and he too is forbidden to marry such people.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288302,7 +288302,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A convert with a Jewish wife",
             speaker: "Gemara",
-            text: "And furthermore, does it follow that one who is permitted there is forbidden here? There is a convert who married a Jewish woman: a priest is permitted to marry his daughter, and they are permitted to marry such people.",
+            text: "And furthermore, does it follow that one who is permitted there is forbidden here? There is a convert who married a Jewish woman: a priest is permitted to marry his daughter, and they are permitted to marry such people. Rashi explains that he may marry mamzerim, because the congregation of converts is not a congregation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288495,7 +288495,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "What does this teach us?",
             speaker: "Gemara",
-            text: "What is this teaching us? We already learned it. Rashi explains that this dispute appears in another Mishnah between other sages, so why would Rabbi need to teach it in two places?",
+            text: "What is this teaching us? We already learned it. Rashi explains that this dispute appears in another Mishnah between other sages, so why would Rabbi, who set out the Mishnah, need to teach it in two places? He could have taught there, next to Rabbi Yehoshua's view, that Rabbi Yehuda says the same as he does.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -288650,7 +288650,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rava: Ammonite and Moabite converts",
-          whats: "Rava gives another explanation. The difference between them is an Ammonite or Moabite convert. The statement means that all those forbidden to enter the congregation, namely an Ammonite or Moabite convert, are permitted to marry one another. Rashi explains that they may marry mamzerim, people of forbidden birth, and mamzerim may marry them. The Gemara asks: if so, what is the meaning of \"Rabbi Yehuda prohibits\"? It answers that this is what is being said: although Rabbi Yehuda prohibits a convert from marrying a mamzeret, that applies to a convert who is fit to enter the congregation. It does not apply to Ammonite and Moabite converts, who are not fit to enter the congregation. Rashi adds that the whole statement is by one tanna.",
+          whats: "Rava gives another explanation. The difference between the first tanna and Rabbi Yehuda is an Ammonite or Moabite convert. The statement means that all those forbidden to enter the congregation, namely an Ammonite or Moabite convert, are permitted to marry one another. Rashi explains that they may marry mamzerim, people of forbidden birth, and mamzerim may marry them. The Gemara asks: if so, what is the meaning of \"Rabbi Yehuda prohibits\"? It answers that this is what is being said: although Rabbi Yehuda prohibits a convert from marrying a mamzeret, that applies to a convert who is fit to enter the congregation. It does not apply to Ammonite and Moabite converts, who are not fit to enter the congregation. Rashi adds that the whole statement is by one tanna.",
           hint: "Which converts are themselves forbidden to enter the congregation?"
         },
         learning: {
@@ -288680,7 +288680,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "The converts who are meant",
             speaker: "Rava",
-            text: "The difference between them is an Ammonite or Moabite convert. This is what is being said: all those forbidden to enter the congregation, and who are they? An Ammonite or Moabite convert. They are permitted to marry one another. Rashi explains that this means they with mamzerim and mamzerim with them.",
+            text: "The difference between the first tanna and Rabbi Yehuda is an Ammonite or Moabite convert. This is what is being said: all those forbidden to enter the congregation, and who are they? An Ammonite or Moabite convert. They are permitted to marry one another. Rashi explains that this means they with mamzerim and mamzerim with them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -318653,7 +318653,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "The cup",
             speaker: "Gemara",
-            text: "He asks for a cup and is given one. He coughs, throws his phlegm into it, and they scold him.",
+            text: "Satan asks for a cup and is given one. He coughs, throws his phlegm into it, and they scold him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -318674,7 +318674,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "As if dead",
             speaker: "Gemara",
-            text: "He sinks down and dies. Rashi explains that he made himself look dead.",
+            text: "Satan sinks down and dies. Rashi explains that he made himself look dead.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319080,7 +319080,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "The verse about the vow",
             speaker: "Gemara, citing a baraita",
-            text: "The baraita asks which case is meant by \"Her husband has cancelled them, and God will forgive her.\" It is a woman who vowed to be a nazir. Her husband heard and cancelled the vow, but she did not know, and she drank wine and made herself impure through the dead.",
+            text: "The baraita asks which case is meant by \"Her husband has cancelled them, and God will forgive her.\" It is a woman who vowed to be a nazir. Her husband heard and cancelled the vow, but she did not know, and she drank wine and made herself impure through the dead. This supports Rabbi Chiya bar Ashi's answer. Rashi explains that she acted in a permitted way, but since she meant to do something forbidden, she needs forgiveness.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319313,7 +319313,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Sister, mother, daughter",
             speaker: "Rav Yehuda in the name of Rav Asi",
-            text: "On the Mishnah's words that a man may be alone with his mother, he says: a man may be alone with his sister, and may live with his mother and with his daughter. Rashi explains that he may be alone with his sister from time to time but not live alone with her permanently.",
+            text: "On the Mishnah's words that a man may be alone with his mother, he says: a man may be alone with his sister, and may live with his mother and with his daughter. Rashi explains that he may be alone with his sister from time to time but not live alone with her permanently. With his mother or daughter he may live, Rashi explains, because his inclination is not strong toward them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319376,7 +319376,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Shmuel points to a baraita",
             speaker: "Gemara, answering for Shmuel",
-            text: "By your reasoning, what about the baraita that says a man may be alone with his sister, his mother-in-law and all the others the Torah forbids only with witnesses? With witnesses, yes; without witnesses, no.",
+            text: "By your reasoning, what about the baraita that says a man may be alone with his sister, his mother-in-law and all the others the Torah forbids only with witnesses? With witnesses, yes; without witnesses, no. This baraita supports Shmuel and does not agree with the Mishnah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319412,7 +319412,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Two careful sages",
             speaker: "Gemara, citing a baraita",
-            text: "Rabbi Meir said: \"Be careful about me because of my daughter.\" Rabbi Tarfon said: \"Be careful about me because of my daughter-in-law.\" Rashi explains that Rabbi Tarfon told the people of his house to see that he was not left alone with her.",
+            text: "Rabbi Meir said: \"Be careful about me because of my daughter.\" Rabbi Tarfon said: \"Be careful about me because of my daughter-in-law.\" Rashi explains that Rabbi Tarfon told the people of his house to see that he was not left alone with her. This shows that tannaim disagree: the Mishnah lets a man be alone with his daughter, but Rabbi Meir was careful not to be alone even with his own daughter.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319623,7 +319623,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "When do children count as grown?",
-          whats: "The Mishnah says that once the children have grown, each sleeps in their own garment. The Gemara asks what age that is. Rav Adda bar Rav Azza says in the name of Rav Asi: a girl of nine years and one day, a boy of twelve years and one day. Others give his words as a girl of twelve years and one day and a boy of thirteen years and one day. By both versions the signs named in the verse, \"breasts formed and your hair grown,\" are also needed. Rashi explains that this is said about the girl. Rafram bar Pappa then says in the name of Rav Chisda that this was taught only when the girl is not ashamed to stand undressed before him. If she is ashamed, it is forbidden, because the inclination has already come upon her.",
+          whats: "The Mishnah says that once the children have grown, each sleeps in their own garment. The Gemara asks what age that is. Rav Adda bar Rav Azza says in the name of Rav Asi: a girl of nine years and one day, a boy of twelve years and one day. Others give his words as a girl of twelve years and one day and a boy of thirteen years and one day. By both versions the signs named in the verse, \"breasts formed and your hair grown,\" are also needed. Rashi explains that this is said about the girl. Rafram bar Pappa then says in the name of Rav Chisda that a daughter's permission to sleep in bodily contact with her father was taught only when she is not ashamed to stand undressed before him. If she is ashamed, sleeping this way is forbidden, because the inclination has already come upon her.",
           hint: "Is age enough to call a child grown, or is something more needed?"
         },
         learning: {
@@ -319633,7 +319633,7 @@ const DAF_CONTENT = {
           resolution: "Both versions of the ages are left standing, and both require the signs in the verse, which Rashi applies to the girl. Rav Chisda's limit is not disputed here.",
           takeaway: {
             type: "legal_principle",
-            text: "Three things are weighed here: age, the signs named in the verse, and whether the girl is ashamed to stand undressed before him."
+            text: "Three things are weighed here: age, the signs named in the verse, and whether the girl is ashamed to stand undressed before her father."
           },
           ahaMoment: "Rav Chisda looks at how the girl herself feels. Rashi explains that her shame shows that she already has a sense of intimate matters.",
           learningBlocker: "The two versions seem to differ only in numbers. Rashi explains that they differ about hair that grows on a girl from the age of nine: by the first version it is a full sign, by the second it counts only as hair that grows from a mole, not as a sign, until she is twelve years and one day old.",
@@ -319653,7 +319653,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "How old?",
             speaker: "Gemara",
-            text: "On the Mishnah's words \"once they have grown, this one sleeps in his garment,\" the Gemara asks: and how old is that?",
+            text: "On the Mishnah's words \"once they have grown, this one sleeps in his garment,\" the Gemara asks: and how old is that? Rashi explains what changes: a boy who has grown may no longer sleep with his mother in bodily contact.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319731,7 +319731,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "If she is ashamed",
             speaker: "Rafram bar Pappa in the name of Rav Chisda",
-            text: "This was taught only when she is not ashamed to stand undressed before him. If she is ashamed to stand undressed before him, it is forbidden.",
+            text: "The permission for a daughter to sleep in bodily contact with her father was taught only when she is not ashamed to stand undressed before him. If she is ashamed to stand undressed before him, it is forbidden for them to sleep this way.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319805,8 +319805,8 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "According to Rav Chisda, when is it forbidden?",
-            answer: "When the girl is ashamed to stand undressed before him, because the inclination has come upon her.",
+            question: "According to Rav Chisda, when is it forbidden for a daughter to sleep in bodily contact with her father?",
+            answer: "When she is ashamed to stand undressed before him, because the inclination has come upon her.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -319969,7 +319969,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Another statement of Shmuel",
             speaker: "Rav Acha bar Abba",
-            text: "I hold like another statement of Shmuel, for Shmuel said: here the amud ends, and the statement is cut off.",
+            text: "I hold like another statement of Shmuel, for Shmuel said... (The amud ends here, before Shmuel's statement. It continues on the next amud.)",
             sourceRefs: [
               {
                 sourceType: "gemara",

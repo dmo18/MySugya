@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-44a-c5",
+ "daf": "44a",
+ "pageReading": "1-3: end of the source on ma'amar (minor with her father's consent, naarah with either). 4-7: R. Yosei b. R. Chanina's reason for R. Yochanan restated: consent versus against her will. 7-17: objection from ma'amar; answer: against her will, Rabbi versus the Sages and what each derives from. 17-25: 'not so in betrothal' supports R. Yochanan; Reish Lakish: it is R. Yehuda; why betrothal and not divorce. 25-28: ma'amar differs as she is bound; the same answers for R. Yochanan. 28-31: the mishna of a man betrothing his daughter against Reish Lakish; he says R. Yehuda. 31-39: the two dates clause, Rabba says it is R. Shimon; baraita on oaths shows R. Yehuda disagrees. 39-40: all R. Shimon, who holds like R. Yehuda on agency. 40-46: R. Asi and R. Zeira, report of R. Avin, Reish Lakish's verse, Rav Nachman bar Yitzchak on the name. 46-47: Rava's question to Rav Nachman begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "the whole mishna is Rabba's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     40
+    ],
+    "quote": "כולה ר שמעון היא"
+   },
+   "problem": "The tanna of the oaths rule, and of the whole mishna by the Gemara's conclusion, is Rabbi Shimon. Rabba is only the amora who identifies him. The topic names Rabba as the tanna in every one of these fields (and, in the what's, Rabbi Shimon as the one who identifies).",
+   "fix": "Rabbi Shimon in every place; \"was identified by Rabba as Rabbi Shimon's view\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואמר רבה רש היא"
+   },
+   "problem": "The words \"it is Rabbi Shimon\" are said by Rabba, not by Rabbi Shimon.",
+   "fix": "Rabba"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "was identified by Rabbi Shimon as Rabba's view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואמר רבה רש היא"
+   },
+   "problem": "Reversed: Rabba identified the clause as Rabbi Shimon's view.",
+   "fix": "was identified by Rabba as Rabbi Shimon's view"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he agrees even about divorce, which can be against her will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "דבגירושין פליג דאיתנייהו בעל כרחה"
+   },
+   "problem": "Rashi says Rabbi Yehuda disagrees (פליג) about divorce; that is why his concession about ma'amar needs a reason.",
+   "fix": "he disagrees even about divorce, which can be against her will"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "An act that needs consent and an act that can be done without it need not follow the same rule, even when both concern the same woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "קידושין דמדעתה אביה ולא היא"
+   },
+   "problem": "This is the lesson of the first topic (lines 4 to 9). Nothing in lines 28 to 40 speaks of acts with and without consent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A clause about three dates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "התקדשי לי בתמרה זו התקדשי לי בזו"
+   },
+   "problem": "The clause quoted has two dates: \"with this date\" and \"with this one\".",
+   "fix": "A clause about two dates"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah shows that he does not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והתניא זה הכלל"
+   },
+   "problem": "והתניא introduces a baraita, as the step's own speaker field says.",
+   "fix": "A baraita shows that he does not"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ר אסי לא על לבי מדרשא"
+   },
+   "problem": "The story is told by the anonymous Gemara. Rava appears only at line 46, asking Rav Nachman.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ר אסי לא על לבי מדרשא"
+   },
+   "problem": "No ruling is stated in this story, and Rabbi Asi holds no legal view in it; he only asks questions.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "her father\", refers to ma'amar against her will, but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "בעל כרחה דנפקא לן מויבמה"
+   },
+   "problem": "The line says \"against her will, as we learn from 'and he performs levirate marriage with her', in the first chapter\". The English shown is that of entry 17.",
+   "fix": "against her will, as we learn from \"and he performs levirate marriage with her\" [Deuteronomy 25:5], in the first chapter"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "against her will, as we learn from \"and he performs levirate marriage with her\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "אביה במאמר על כרחה קאי אבל"
+   },
+   "problem": "The line says \"her father\", refers to ma'amar against her will, but. The English shown is that of entry 14 and brings a verse this line does not have.",
+   "fix": "her father\", refers to ma'amar against her will, but"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "כלל אינו חייב אלא אחת"
+   },
+   "problem": "The Hebrew says he is liable for only one.",
+   "fix": "he is liable for only one"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "I too was in the study hall, but Rabbi Avin was in the study hall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "אנא נמי לא הואי בי מדרשא"
+   },
+   "problem": "The Hebrew has לא: Rabbi Zeira says he too was NOT in the study hall.",
+   "fix": "I too was not in the study hall, but Rabbi Avin was in the study hall"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 400,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Mishnah and baraita references outside the page",
+  "letters of the print against a scan"
+ ]
+}

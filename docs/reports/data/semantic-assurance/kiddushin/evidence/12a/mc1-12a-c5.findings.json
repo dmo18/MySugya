@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-12a-c5",
+ "daf": "12a",
+ "pageReading": "Lines 1-4: the suggestion from 11b is rejected: deduction is like designation; where it is impossible the sale is no sale. 4-9: Beit Shammai learn betrothal from the maidservant; why not half a dinar or two perutot; set at a dinar. 9-10: Rava: not like ownerless property. 10-12: Beit Hillel, a peruta: Rav Yosef thought any amount; Abaye: one eighth of an issar. 12-15: not only in the time of Moses: Rav Dimi and Ravin. 15-19: Rav Yosef objects from two sela, more than 2,000; an old man: close to 2,000; 1,536 has passed the half. 19-29: Abaye asks Rav Dimi if he and Ravin follow the first tanna (one eighth) and Rabban Shimon ben Gamliel (one sixth). 29-31: both follow the first tanna; issars at 24 or 32 to a zuz. 31-33: Shmuel: a date, perhaps worth a peruta in Media; doubtful against certain betrothal. 34-36: the rags before Rav. 36-39: the black stone; Rav Chisda does not hold as Shmuel. 39-40: his mother says it was worth a peruta that day; not in your power. 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Reish Lakish, as The Gemara states",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מסקנא דמילתא דר\"ל היא"
+   },
+   "problem": "The Gemara on this page does not name Reish Lakish; only Rashi says that this is the conclusion of his words, as the step text itself says.",
+   "fix": "Reish Lakish, as Rashi explains"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Reish Lakish's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבא אמר היינו טעמא דב\"ש"
+   },
+   "problem": "No line of the topic states a ruling. These lines only give two explanations of Beit Shammai, and the resolution says they do not choose between them.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye thought to say that a peruta means any amount ... Abaye thought to say that a peruta is any amount ... Rav Yosef objects that it is taught about this ... Abaye then objects from a teaching ... The teaching that Rav Yosef cites gives the peruta a value ... Abaye brings it only for its count of perutot ... Why does Rav Yosef cite the estimate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "סבר רב יוסף למימר פרוטה כל דהו א\"ל אביי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Yosef thought that a peruta is any amount; Abaye objected with the fixed figure and with the reports of Rav Dimi and Ravin; Rav Yosef then objected from the two sela (line 15). The page summary has it right.",
+   "fix": "Exchange Abaye and Rav Yosef in each of these places."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara returns to the three reports ... three tannaim ... thirty-three to a zuz ... three people give different figures ... a dispute with the same three figures ... the three figures follow one opinion ... a ma'ah is three pundeyon ... three hanetz are a hadres ... Twenty-four or thirty-three ... When the issar was cheap, thirty-three stood at a zuz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     31
+    ],
+    "quote": "תלתין ותרין בזוזא"
+   },
+   "problem": "The number two is given as three: two reports, two tannaim, two figures; a ma'ah is two pundeyon, a pundeyon two issar, an issar two mesames, a mesames two kuntronk, a kuntronk two perutot; two hanetz, two shamin, two perutot; and thirty-two issars to a zuz. With these numbers the sums do not come to one eighth or one sixth. Only \"three hadres are a ma'ah\" is right.",
+   "fix": "Two in each of these places, and thirty-two to a zuz."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "The teaching that Abaye cites gives the peruta a value: one eighth of an Italian issar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אחד משמנה באיסר האיטלקי"
+   },
+   "problem": "This sentence belongs to the earlier topic (lines 11 and 12). Lines 31 to 41 do not give the value of a peruta, and Abaye does not speak in them.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "והא אמר שמואל חיישינן רב חסדא לא סבר ליה דשמואל"
+   },
+   "problem": "The anonymous Gemara raises Shmuel's statement against Rav Chisda's conduct; Rav Chisda is the one being questioned.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "Rav Chisda agrees with Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל"
+   },
+   "problem": "The Gemara says that Rav Chisda does not hold as Shmuel does; the label contradicts its own step.",
+   "fix": "Rav Chisda does not agree with Shmuel"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "relatives to whom she is permitted as a close relative",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שהיא אסורה להם משום ערוה"
+   },
+   "problem": "Rashi says she is forbidden to them.",
+   "fix": "relatives to whom she is forbidden as a close relative"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "go and calculate, so as to keep far from the transgression, for even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "השתא. אם הוא אחד משמנה באיסר"
+   },
+   "problem": "This is the English of Rashi line 29. Line 23 reads \"Now\" - if it is one eighth of an [Italian].",
+   "fix": "\"Now\" - if it is one eighth of an Italian"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "\"Now\" - if it is one eighth of an Italian",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "צא וחשוב להתרחק מן העבירה שאף"
+   },
+   "problem": "This is the English of Rashi line 23. Line 29 reads \"go and calculate, so as to keep far from the transgression, for even\".",
+   "fix": "go and calculate, so as to keep far from the transgression, for even"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "in a place where dates are common",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "במקום שאין תמרים מצויין"
+   },
+   "problem": "The negative is dropped. A date may be worth a peruta in Media only because dates are not common there, as the write-up says.",
+   "fix": "in a place where dates are not common"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 656,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

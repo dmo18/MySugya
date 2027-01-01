@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "50a",
- "candidateFingerprint": "d97e782f0eea5687a36d4edb1add2e292f8a89f9f0e194a46b59604e5af7356b",
+ "candidateFingerprint": "258b5da70cab388fc084a667da0f7aaa3a89ec317a16901b0260374758bbbfe0",
  "layerFingerprints": {
-  "writeup": "329015070e4954af6877d319852626650db6ac3ef871c82df758c497a8433c0d",
+  "writeup": "4c6d340724cb7ced8555fc6e63083ee39e894aa8b805ec59c66b0dbcabbddfa3",
   "rashiEn": "dbeee8fa9c16d3f744ee27d6b84113ce76c2b71c68a849de0428f01583a847c9",
   "rashiLink": "2f83ceccaa01fb8867c89bc4d6fb9c7d204ca575ecf829ba7a4b7927182d28c7",
   "segmentEn": "8ffdfbecdd3c1c4b7ff400fb372c982e99c4752a3b7dd38ffe1f0d6291dce5cc",
@@ -126,22 +126,95 @@
     "handback": "1908d744c79bc48baa9b79d8d47607be2f9274d4ccfe2df708f14200f7819ad6"
    },
    "ledgerEntries": 349,
-   "ledgerClaims": 530,
+   "ledgerClaims": 530
+  },
+  {
+   "reviewId": "mc1-50a-c3",
+   "contextId": "adc5b77b2c5b854af",
+   "role": "confirmation",
+   "candidateFingerprint": "258b5da70cab388fc084a667da0f7aaa3a89ec317a16901b0260374758bbbfe0",
+   "reviewerModel": "opus",
+   "agentId": "adc5b77b2c5b854af",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "b7788d084c4bda3f3af41651b8195942784500307975475c6fd96e13748bbba6",
+    "handback": "bf9edfc1167a0bf138b229d4c74e3fcbee04b474f29635424235b54d95b2af33",
+    "key": "2eb5bd29a3f1de9144c86b08c792d66bcf0f8974c01116e28315d861aa6c09a7"
+   }
+  },
+  {
+   "reviewId": "mc1-50a-c4",
+   "contextId": "a75d31b8eadd952c2",
+   "role": "confirmation",
+   "candidateFingerprint": "258b5da70cab388fc084a667da0f7aaa3a89ec317a16901b0260374758bbbfe0",
+   "reviewerModel": "sonnet",
+   "agentId": "a75d31b8eadd952c2",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a71357cde4e1f43d46a486334db85919e61f2814e71e30a4d49ca2ae45d47a0c",
+    "handback": "6a51e921a8a141fabc53aa03b8a0d1ca6cf6e22d75a7444e97806c73c3b3dcad",
+    "key": "3a0ec93561503caac8d7eecc9672e960843b1ee7896c56bbf60908ea1f789568"
+   }
+  },
+  {
+   "reviewId": "mc1-50a-l2",
+   "contextId": "a2526972279e50124",
+   "role": "ledger",
+   "candidateFingerprint": "258b5da70cab388fc084a667da0f7aaa3a89ec317a16901b0260374758bbbfe0",
+   "reviewerModel": "sonnet",
+   "agentId": "a2526972279e50124",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "175b6bc072064f26670f38157861e44a67a77aa4466bd2d98153a5adc5aaf389",
+    "handback": "d6870da579ca726677670babdb65de551ee657eb729c841945d59ebd99b43cab"
+   },
+   "ledgerEntries": 349,
+   "ledgerClaims": 407,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6d334b98b18a92172cf31e714d2d48dba554b3ae961e000fb6e6312982e223b6",
- "independentRulingsSha256": "303c38d43f7f77c8a6bdc2b4c251f2bcd8b47797790c17ae2a3c33bcbd1543a9",
+ "adjudicationSha256": "7c72e6cc745ae24a642503517a3539a5eb6ff2af49dbe70b963ed19e00e48c6b",
+ "independentRulingsSha256": "cd879a212169638eca989041fe2fea02bdc9475408631a6b6dd2292ccde98fc2",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerFlaggedFindings": [
-  "mc1-50a-c2 F11"
+  "mc1-50a-c2 F11",
+  "mc1-50a-c3 F14"
  ],
  "ownerLayerFlags": [
-  "mc1-50a-c2 F11: segments[kiddushin-050a-l07].en: The source being quoted is introduced on 49b (context line) with the Mishnah formula dtnan, so it is a mishna, not a baraita. Not corrected: the passage quoted is a baraita on the verse, so the English is right about the source."
+  "mc1-50a-c2 F11: segments[kiddushin-050a-l07].en: The source being quoted is introduced on 49b (context line) with the Mishnah formula dtnan, so it is a mishna, not a baraita. Not corrected: the passage quoted is a baraita on the verse, so the English is right about the source.",
+  "mc1-50a-c3 F14 (S2), segments[kiddushin-050a-l07].en: Hebrew: וכן אתה מוצא בגיטי נשים. Sefaria's English calls a baraita what 49b introduces as a Mishnah; our own text calls it a Mishnah. Owner's layer; the line gets the doubt label and waits for an outside check."
  ],
  "limitations": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
@@ -149,5 +222,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added who is forced in each case, why the man with the consecrated money could have made another claim, and what the proof shows."
+ ]
 }

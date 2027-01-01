@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "56b",
- "candidateFingerprint": "8d6acd156fd230925dbe8da215254ae506ef7838268b145b5858554c9f399010",
+ "candidateFingerprint": "6cb2ea04716219d86e69a1bcc54b949a8aee97607241fc7b720fa2cb7cda6cc3",
  "layerFingerprints": {
-  "writeup": "4b2f73af92a2f3a57c47672328a3e7804b3217d1453d7ff11ff648c5dadbae14",
+  "writeup": "f9b09e76680e373d158bddd20b139a3d1869e912b03feb4b4e891c83429728b0",
   "rashiEn": "e28220a7cdd5a5da854c34181f3a982a60e535b55e7c8dc29b91aa2e8ad73c94",
   "rashiLink": "02b1bd6feb01638e5b1565c1ff5b98f5e4d3864058dab0b2064ab64dd4b84e18",
   "segmentEn": "04ddf7366af6d8fa20776c596a625be53ff1a6cf94145293de0d1053ebfcf819",
@@ -78,16 +78,83 @@
     "handback": "3f34d792eb8955e6153820cc9651c5fa2884ff01ec05c2b5092d685ffa999c12"
    },
    "ledgerEntries": 362,
-   "ledgerClaims": 520,
+   "ledgerClaims": 520
+  },
+  {
+   "reviewId": "mc1-56b-c1",
+   "contextId": "a497f2b3c1a7104ce",
+   "role": "confirmation",
+   "candidateFingerprint": "6cb2ea04716219d86e69a1bcc54b949a8aee97607241fc7b720fa2cb7cda6cc3",
+   "reviewerModel": "opus",
+   "agentId": "a497f2b3c1a7104ce",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "33899e22fbbfba201948cd0c435d425e05c11bd7adb98c7416e7a3352e4096a9",
+    "handback": "219bbd1cc4af8e0db85d67f1bf0f0f02d2147bd39f29837650e0e94de22611e4",
+    "key": "ed94e6bbac376156068485f3724b1bb12355e737d2b2e66fff31854069fada23"
+   }
+  },
+  {
+   "reviewId": "mc1-56b-c2",
+   "contextId": "abd9641793bbd4054",
+   "role": "confirmation",
+   "candidateFingerprint": "6cb2ea04716219d86e69a1bcc54b949a8aee97607241fc7b720fa2cb7cda6cc3",
+   "reviewerModel": "sonnet",
+   "agentId": "abd9641793bbd4054",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b3cc2ec3cf6fdc319e93a8f6f729a7351a6d81f6ccf127cf74c23e2c4af9f63e",
+    "handback": "8d20ae8646e998892ae036934ecb4cd07d194136a83320ca63ac4970f1a31a19",
+    "key": "773dabf6e50f35875ad7970afe4d49c66ddc113e3674d11ec563ca511e04ed47"
+   }
+  },
+  {
+   "reviewId": "mc1-56b-l2",
+   "contextId": "ab62a1bf59ee5dc09",
+   "role": "ledger",
+   "candidateFingerprint": "6cb2ea04716219d86e69a1bcc54b949a8aee97607241fc7b720fa2cb7cda6cc3",
+   "reviewerModel": "sonnet",
+   "agentId": "ab62a1bf59ee5dc09",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6b57038d0fe02d8e0449498ee258026dd8c982ed35f0d5b12b283696741f2d80",
+    "handback": "33a8699fa0c2b32682f74603bf3315e3d28cb982a76a8290b026e3574c043042"
+   },
+   "ledgerEntries": 362,
+   "ledgerClaims": 492,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "121b0c49aa9defe6bd1e92994308262a23c456665bcd45702173cc166f727d17",
- "independentRulingsSha256": "388efcfe074ba1aeea6ef886b6c958a59ea9eebe136681d9163c7ca60cbdfc60",
+ "adjudicationSha256": "14f8264e1f3a067529dfb8248d1a56653c6c8e830380409e673eb3de5118bf77",
+ "independentRulingsSha256": "16902e613401151de72b43c428c8d37360d95a607081fc184da456abb59462a4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -96,5 +163,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added where the forbidden money is, what the verse about the stoned ox forbids, and the payments its owner is clear of."
+ ]
 }

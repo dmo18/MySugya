@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "74b",
- "candidateFingerprint": "4ec2a64b98e1fd3c10e3be0fc87d778ba5987519e9ab27c76932eabf7ea66f9d",
+ "candidateFingerprint": "f00a31aaed0640ae9faafb4dcbdf23cc2f819235cafe42d006cdb22cdefb3175",
  "layerFingerprints": {
-  "writeup": "87cfe232a4f92aac4ab7e51e7a1a63287b8df32bd05a4fdde2af0be6818fb7ae",
+  "writeup": "9437cfdc680894adf8057f439dc1e69cbced5a4d55bb43478e85a9f92376a64c",
   "rashiEn": "bbbb8c19403b9f0feca2e5debc10d233159a1efa378c4d98be6aa463e6d9ad38",
   "rashiLink": "80c6543968de047f855047458a43398396a3afe165c39ef51bcb6503417814a1",
   "segmentEn": "99742b9e52ce611d6e477bfa748d04d271290c589a75fa805b61325c23777ce9",
@@ -100,12 +100,79 @@
     "handback": "7b310f469e2c1b83dd394b5afa4f64e45a809b3c3ec1f957f9f32d452a45b453"
    },
    "ledgerEntries": 313,
-   "ledgerClaims": 485,
+   "ledgerClaims": 485
+  },
+  {
+   "reviewId": "mc1-74b-c3",
+   "contextId": "a03921cfd5653e979",
+   "role": "confirmation",
+   "candidateFingerprint": "f00a31aaed0640ae9faafb4dcbdf23cc2f819235cafe42d006cdb22cdefb3175",
+   "reviewerModel": "opus",
+   "agentId": "a03921cfd5653e979",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "dd1038ae84915968f0209aef61af373235b1a23c422545aea5400bf179c3aecf",
+    "handback": "2a7ca2b676fdc8dc289b3937b4e61f31a043811d0bea81466ff4a73441c76cde",
+    "key": "c4a3b74b4da310ee972a9f7033798675064025b20986c67935c3fa07d046bb9b"
+   }
+  },
+  {
+   "reviewId": "mc1-74b-c4",
+   "contextId": "a55291cfb884cde56",
+   "role": "confirmation",
+   "candidateFingerprint": "f00a31aaed0640ae9faafb4dcbdf23cc2f819235cafe42d006cdb22cdefb3175",
+   "reviewerModel": "sonnet",
+   "agentId": "a55291cfb884cde56",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ba3320adcb81d8af316ff4f87dee1f937f6ab0ae116b28616346e1c44c07d389",
+    "handback": "d9437619a922434a0e3ecc742c66eea205881a4fa4bf73c580e17a7cca98cecc",
+    "key": "db680d3c96acdec2700943f69a624af59be3689068c6e6f63d0d754bd3cd0da3"
+   }
+  },
+  {
+   "reviewId": "mc1-74b-l2",
+   "contextId": "a67d6082c8c8a011d",
+   "role": "ledger",
+   "candidateFingerprint": "f00a31aaed0640ae9faafb4dcbdf23cc2f819235cafe42d006cdb22cdefb3175",
+   "reviewerModel": "sonnet",
+   "agentId": "a67d6082c8c8a011d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "9ad6d5341461c193a83c390a1457d4f3eaa33ccf8bd6792d012244d4bb95a9b4",
+    "handback": "e4d6fcdffe542e185d7144f68e983c303c65b65ca89671d6d030a4fc2bb338b9"
+   },
+   "ledgerEntries": 313,
+   "ledgerClaims": 455,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "f81c2a7aa113918fffbbed3945a51f64b3bd712eb523272f678348677398350f",
- "independentRulingsSha256": "805e1b501a0a9a3e782c30bb894d595aaa88522bab8a9cad56628b5bfb56cc05",
+ "adjudicationSha256": "464bcdd3cf755442f22425585464857b42afd096ebc77c139cf0bb913b34cd62",
+ "independentRulingsSha256": "f13ee498556ef4be517f0923324185fa607f02fa71c772aba97f9f2082db0a49",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -123,6 +190,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added that the question is about marrying a mamzer, Rashi's reasons about converts, and who disagrees with whom in Rava's explanation."
  ]
 }

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "46b",
- "candidateFingerprint": "71066c480fb655495e75c5437bc8ad55ad1b86c58ec7464a56c66e26a444d90f",
+ "candidateFingerprint": "1e7f0e5d0cd46c6126dd1d5018ee8068b8c4476afd77f2b346955e5b09f35b36",
  "layerFingerprints": {
-  "writeup": "ffcec517f9a5aa88e954480fbe887ed12060045e7faf68e2c231f6a2a71fd913",
+  "writeup": "8661bf60686d95938e6794210672bb37484781d36839add7cf272cccc6c9412f",
   "rashiEn": "174a3641e868455a7c83984d84d7dcd992471b61a851bae58d67a8d68ce3f2c9",
   "rashiLink": "64311034f68dc17e1561471c84f1a36b4d12f3ec6f7793dfdb35de6351adbc10",
   "segmentEn": "055342be56b81294533434ded5ca05913d4226210e307b9ec4b7178aca51a464",
@@ -189,16 +189,84 @@
     "handback": "a45d5d002d88ebca29f7ac73e71bf8d3e8bffa0ac02ae3808ba733ea09396ca5"
    },
    "ledgerEntries": 285,
-   "ledgerClaims": 402,
+   "ledgerClaims": 402
+  },
+  {
+   "reviewId": "mc1-46b-c5",
+   "contextId": "a03921cfd5653e979",
+   "role": "confirmation",
+   "candidateFingerprint": "1e7f0e5d0cd46c6126dd1d5018ee8068b8c4476afd77f2b346955e5b09f35b36",
+   "reviewerModel": "opus",
+   "agentId": "a03921cfd5653e979",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "234f6ca477f3ac1d200a88519e6820d2792936fa44bf0e78f4bfc689ad306055",
+    "handback": "2a7ca2b676fdc8dc289b3937b4e61f31a043811d0bea81466ff4a73441c76cde",
+    "key": "f896fe1ebb80774779a2fd86a3dc89e1bb23a1e1f4e7f6fc8914ac5d0df14b1a"
+   }
+  },
+  {
+   "reviewId": "mc1-46b-c6",
+   "contextId": "a55291cfb884cde56",
+   "role": "confirmation",
+   "candidateFingerprint": "1e7f0e5d0cd46c6126dd1d5018ee8068b8c4476afd77f2b346955e5b09f35b36",
+   "reviewerModel": "sonnet",
+   "agentId": "a55291cfb884cde56",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "35459a4922d70f13e62ba7c5c3494f9cd69d77491a37917ea5d56423d31853f3",
+    "handback": "d9437619a922434a0e3ecc742c66eea205881a4fa4bf73c580e17a7cca98cecc",
+    "key": "f7b6e1af249a38afdbec7d7000ae7ae7d130931ce2015156992200aaa6a8c6fd"
+   }
+  },
+  {
+   "reviewId": "mc1-46b-l3",
+   "contextId": "a67d6082c8c8a011d",
+   "role": "ledger",
+   "candidateFingerprint": "1e7f0e5d0cd46c6126dd1d5018ee8068b8c4476afd77f2b346955e5b09f35b36",
+   "reviewerModel": "sonnet",
+   "agentId": "a67d6082c8c8a011d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "d30da58e1f31f5fc1313707d8f4a8bdfdd1f03827d220f526e1337a2500888f6",
+    "handback": "e4d6fcdffe542e185d7144f68e983c303c65b65ca89671d6d030a4fc2bb338b9"
+   },
+   "ledgerEntries": 285,
+   "ledgerClaims": 365,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "97f26a271a945382147adb6fa5f4cfa05190454755ca967ad5e9866745ea521e",
- "independentRulingsSha256": "3ac3836be44f584e2958d5440f85eda6eff8e5654007dee333a77a6fd44d9226",
+ "adjudicationSha256": "ce41fd4509e81d84de546f11dae4df9d36bd914c8f78e7eb62621b73aa1bcfe0",
+ "independentRulingsSha256": "92dfeb99c5845e7e446e964b4114432eb9ab71aedfac4538a89e6ed436c8504c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -207,5 +275,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added the proof that the money is a deposit, who each \"he\" is in the cases of challah and terumah, and what each objection is about."
+ ]
 }

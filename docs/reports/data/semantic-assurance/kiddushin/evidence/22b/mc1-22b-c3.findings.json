@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-22b-c3",
+ "daf": "22b",
+ "pageReading": "Lines 1-9: baraita from 22a: \"his ear in the door\" alone would mean piercing the door only; objection from \"and his master shall pierce his ear\"; restated; \"in his ear and in the door\": he pierces until he reaches the door; \"doorpost\": the door upright. 9-14: Rabban Yochanan ben Zakkai on the ear at Sinai. 14-19: R. Shimon son of Rabbi on door and doorpost in Egypt. 19-22 Mishnah: Canaanite slave acquired by money, document, chazaka; R. Meir and the Sages on how he acquires himself. 22-26: source, compared to an ancestral field; \"forever\" blocks the Jubilee. 26-27: a tanna adds exchange; why our tanna omits it. 27-29: Shmuel: pulling, by force and not by calling. 29-32: why the outside tanna omits pulling. 32-37: baraita on animals, calling counts; an animal goes by its owner's will, a slave by his own. 37-38: Rav Ashi: a minor is like an animal. 38-43: baraita on chazaka; R. Shimon on lifting; Rav Ashi explains. 43-47: maidservant through relations; both benefit; Rav Achai. 47-49: R. Yehuda of India and Mar Zutra; some say the slave was an adult. 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara accepts it from a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "ואזן לא והכתיב ורצע אדוניו את אזנו במרצע אלא"
+   },
+   "problem": "The Gemara rejects the suggestion that the ear is not pierced, from the verse \"and his master shall pierce his ear\", and restates it with \"rather\". \"Accepts\" reverses this and contradicts the sentence around it.",
+   "fix": "The Gemara rejects it from a verse"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תלמוד לומר לעולם בהם תעבודו"
+   },
+   "problem": "The anonymous Gemara answers its own challenge with this verse. Rabbi Meir speaks only in the Mishnah, about how the slave acquires himself.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi says that a slave can also be acquired by pulling ... It then challenges Rav Ashi from a baraita ... Shmuel adds that a slave who is a minor is like an animal ... Pulling works for a slave according to Rav Ashi ... Shmuel says that a slave who is a minor is like an animal ... this is a difficulty for Rav Ashi ... Rav Ashi's words are repeated ... This is brought against Rav Ashi ... According to Rav Ashi, what is the difference ... Rav Ashi rules that a Canaanite slave is acquired by pulling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר שמואל עבד כנעני נקנה במשיכה"
+   },
+   "problem": "The two amoraim are exchanged through the whole topic. Shmuel says that a slave is acquired by pulling, by force and not by calling (lines 27 to 29; Rashi 36 and 40 also name Shmuel); Rav Ashi says that a minor slave is like an animal (lines 37 to 38, אמר רב אשי).",
+   "fix": "Exchange Shmuel and Rav Ashi in each of these places."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three tannaim leave pulling out for different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "בשלמא לתנא דידן"
+   },
+   "problem": "There are two tannaim: our tanna (the Mishnah) and the outside tanna (the baraita, אלא לתנא ברא). The field itself goes on to list only two.",
+   "fix": "The two tannaim leave pulling out for different reasons"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "Rashi explains that a simple request, \"take off my shoes\", was meant as an act of chazaka on the slave.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "שלוף לי מסנאי. לקנותו בחזקה היה מתכוון"
+   },
+   "problem": "This is Rashi on the Mar Zutra story, the next topic (line 49). Nobody says \"take off my shoes\" in lines 38 to 47.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the question: elsewhere the buyer lifts the object, but here the slave lifts the buyer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     61
+    ],
+    "quote": "לוקח מגביה החפץ והכא אמרינן שהעבד מגביהו"
+   },
+   "problem": "The Gemara only asks \"what is he saying?\". The contrast of the two kinds of lifting is Rashi's explanation of that question.",
+   "fix": "Rashi explains the question: elsewhere the buyer lifts the object, but here the slave lifts the buyer."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ר' יהודה הנדואה גר שאין לו יורשין הוה"
+   },
+   "problem": "The topic is a story with no ruling. Rabbi Yehuda is the sick convert; he states no view here.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "but he himself may receive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "אבל הוא עצמו לא יקבל"
+   },
+   "problem": "The negative is dropped. Rashi says that for Rabbi Meir the slave himself may not receive the money, even on condition that his master has no rights in it.",
+   "fix": "but he himself may not receive it"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "that applies to a slave and does apply to other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "דאיתיה בעבד וליתא בשאר"
+   },
+   "problem": "The negative is dropped. The Mishnah teaches ways that apply to a slave and do not apply to other movable goods.",
+   "fix": "that applies to a slave and does not apply to other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "is he saying?\" - what does lifting in general have to do",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "במטלטלי. כגון חליפין צירף ושנה"
+   },
+   "problem": "This is the English of Rashi line 58. Line 43 gives exchange as the example of what applies to both land and movable goods.",
+   "fix": "to movable goods\" - such as exchange, he joined and taught"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "to movable goods\" - such as exchange, he joined and taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "קאמר. מה ענין הגבהה דעלמא"
+   },
+   "problem": "This is the English of Rashi line 43. Line 58 asks what lifting in general has to do with the lifting here.",
+   "fix": "is he saying?\" - what does lifting in general have to do"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 701,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

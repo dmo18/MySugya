@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-34b-c4",
+ "daf": "34b",
+ "pageReading": "L1-3: Rava's answer continued: without 'ha'ezrach' we might derive 15/15 from matzot and obligate women in sukkah. L3-7: objection: appearing is time-bound, needs 'zechurcha'; needed because of re'iya-re'iya from hakhel. L7-10: why not derive obligation from rejoicing; Abaye: husband makes her rejoice; widow: the one she stays with. L10-26: derive from hakhel? matzah and hakhel are two verses; tefillin and appearing both needed; matzah needed but hakhel not; view that two verses teach: open. L26-29: non-time-bound positive: from mora. L29-32: why not talmud torah: with procreation two verses. L33: catchword-like start 'and for Rabbi'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava (continued from 34a)",
+   "problem": "This inference is part of the anonymous objection that begins 'But there is appearing', not Rava's answer.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "והרי ראיה דמצות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "Women's obligation in positive mitzvot that are not time-bound is derived here from the mitzvah to fear one's parents.",
+   "problem": "This rests on lines 26-29, outside this topic (lines 1-7).",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "נשים חייבות מנלן דיליף"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "are three different places",
+   "problem": "There are two: 'there' (matzot) and 'here' (sukkah).",
+   "fix": "are two different places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מה להלן נשים חייבות אף"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rava's view is the halacha.",
+   "problem": "No ruling for Rava stands on this amud.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "איצטריך סד\"א נילף ראיה ראיה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "Rashi explains that the question is about the baraita",
+   "problem": "Rashi says the question is on the Mishnah (29a), not on a baraita.",
+   "fix": "Rashi explains that the question is about the Mishnah (29a)...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אמתני' (לעיל דף כט.) פריך"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "from where do we know that women are exempt in positive mitzvot that are not time-bound",
+   "problem": "The question is how we know women are obligated.",
+   "fix": "from where do we know that women are obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "נשים חייבות מנלן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "Rashi explains: to liable her.",
+   "problem": "Rashi says to exempt her.",
+   "fix": "Rashi explains: to exempt her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ונילף מתלמוד תורה. לפטורה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "mitzvot from them, to obligate. \"For what are they needed\"",
+   "problem": "This is line 34's English; line 7 says from tefillin, to exempt the women, by a binyan av.",
+   "fix": "from tefillin, to exempt the women, by a binyan av:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מתפילין לפטור את הנשים בבנין אב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "from tefillin, to exempt the women, by a binyan av",
+   "problem": "This is line 7's English; line 34 says 'positive mitzvot from them, to obligate. For what are they needed'.",
+   "fix": "mitzvot from them, to obligate. \"For what are they needed\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "עשה מינייהו לחיובא: למאי צריכי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed negation",
+   "quote": "the duty of rejoicing does depend",
+   "problem": "The 'not' is missing.",
+   "fix": "the duty of rejoicing does not depend",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אין חובת השמחה תלויה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "to obligated her",
+   "problem": "לפטורה means to exempt her.",
+   "fix": "to exempt her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ונילף מתלמוד תורה. לפטורה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse numbers checked from memory only."
+ ]
+}

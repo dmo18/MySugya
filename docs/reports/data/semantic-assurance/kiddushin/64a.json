@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "64a",
- "candidateFingerprint": "2ca588d4350a986545e9edf587abf12e1b47d57ef102097a5a82813fddc80044",
+ "candidateFingerprint": "fc84ebcd3461b3665e91c3c1d6c5fee4fc240f4c893f3c2c835ba8304343674a",
  "layerFingerprints": {
-  "writeup": "73326e69c50a5f7815267a5997080dddf96da7eb2364e0a1764a8f5ab4156659",
+  "writeup": "7475d522a5c98071b4d59374b09674bf2dcdfbc7635f6909c75f1049d1891da1",
   "rashiEn": "60b35787f7289aab912a2a4967ef1f2c6304edf9a407fa98b5c51f90acd43760",
   "rashiLink": "3b18141995f10e484cc5426192e558c55759e030544e79bac2d4fab937e9db87",
   "segmentEn": "4e0409b47aa5c3b097c8cca731c465e0180b487793426ed2b9632e46e94be6f8",
@@ -100,12 +100,79 @@
     "handback": "3710503bddb8631de57e776a641fbc4dd01b243aa810a82499bb4f7412e174ce"
    },
    "ledgerEntries": 382,
-   "ledgerClaims": 554,
+   "ledgerClaims": 554
+  },
+  {
+   "reviewId": "mc1-64a-c3",
+   "contextId": "a497f2b3c1a7104ce",
+   "role": "confirmation",
+   "candidateFingerprint": "fc84ebcd3461b3665e91c3c1d6c5fee4fc240f4c893f3c2c835ba8304343674a",
+   "reviewerModel": "opus",
+   "agentId": "a497f2b3c1a7104ce",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "24b67385e1bcd5ba1eadbabb5346e0a758da6787125cafb7c6e6d18b177fa3f3",
+    "handback": "219bbd1cc4af8e0db85d67f1bf0f0f02d2147bd39f29837650e0e94de22611e4",
+    "key": "313e010c76d34d7c28e82c5f68c92ae486315a11ee4d45de2d619ff5e921ad9a"
+   }
+  },
+  {
+   "reviewId": "mc1-64a-c4",
+   "contextId": "abd9641793bbd4054",
+   "role": "confirmation",
+   "candidateFingerprint": "fc84ebcd3461b3665e91c3c1d6c5fee4fc240f4c893f3c2c835ba8304343674a",
+   "reviewerModel": "sonnet",
+   "agentId": "abd9641793bbd4054",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1f6a0400f5df1df73458b3838914eebf8107b5da3bc8e26a809fc5499f4830e1",
+    "handback": "8d20ae8646e998892ae036934ecb4cd07d194136a83320ca63ac4970f1a31a19",
+    "key": "b31663114f302284b95bbec37f14d5adac65cfcb2f5e65874ae714f6c417f94c"
+   }
+  },
+  {
+   "reviewId": "mc1-64a-l2",
+   "contextId": "ab62a1bf59ee5dc09",
+   "role": "ledger",
+   "candidateFingerprint": "fc84ebcd3461b3665e91c3c1d6c5fee4fc240f4c893f3c2c835ba8304343674a",
+   "reviewerModel": "sonnet",
+   "agentId": "ab62a1bf59ee5dc09",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6c70f9b0eccb66395bc0f2b4f44323153cdc58ccdb11ad6eee4844323323f903",
+    "handback": "33a8699fa0c2b32682f74603bf3315e3d28cb982a76a8290b026e3574c043042"
+   },
+   "ledgerEntries": 382,
+   "ledgerClaims": 572,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "61fa45261ad30c5bbc6ab09936d80942fdca35eb5f7f71b9f71cb3bb3b667ec7",
- "independentRulingsSha256": "94842babc9f9ec077738b426f8334d87c8815a568c0c08320fed32acfe103735",
+ "adjudicationSha256": "7d54d83f4110ba41134f7e8d931d2ee34d8b1b41f772670e5fd1a6d1d41ebea5",
+ "independentRulingsSha256": "c186cc98948610b9019dc892fdc7d026a48c10ff4883cdcd4c27c536cf3a3219",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -119,6 +186,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Rashi line 52 reads לקמן סו: here; the print and Sefaria read לעיל סו:. Left as is; it is in the one Hebrew question for the owner."
+  "Rashi line 52 reads לקמן סו: here; the print and Sefaria read לעיל סו:. Left as is; it is in the one Hebrew question for the owner.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added whose vows the baraita is about, why a mamzer's status answers the objection, and the rules behind the father's power over his daughter's marriage."
  ]
 }

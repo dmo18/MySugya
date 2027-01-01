@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-43a-c5",
+ "daf": "43a",
+ "pageReading": "Lines 1-3: the question carried from 42b, learn from misuse; answer: misuse and slaughter/sale are two verses that come as one and do not teach. 3-8: sources for an agent in slaughter and sale: the comparison to sale, \"or\" (school of R. Yishmael), \"tachat\" (Chizkiyah). 8-16: for the view that they do teach: \"that man\" in offerings slaughtered outside, he and not his agent, and the second \"that man\" is applied to the whole Torah. 16-21: what each view does with the two mentions. 21-25: baraita, one who sends his agent to kill: sender exempt; Shammai in the name of Haggai: liable. 25-32: three explanations of Shammai, with the great and small judgment inside the second. 32-37: the other opinion on the verse: Uriah was a rebel. 37-41: Rava: Shammai concedes where the agent benefits. 41-45: Rav and the school of R. Sheila on an agent as witness, and the reason. 45-49: baraita against Rav, R. Natan version, reversed; Rav Acha teaches the opposite; halakha: an agent becomes a witness. 50: Rava in the name of Rav Nachman: two sent are agents and witnesses, and so in divorce. 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: from misuse of consecrated property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ניליף מיניה. ממעילה"
+   },
+   "problem": "The Gemara says only \"let us derive from it\"; it is Rashi who explains that \"it\" is misuse. The write-up credits Rashi's words to the Gemara.",
+   "fix": "Rashi explains: from misuse of consecrated property."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "killing is different because the Mishnah revealed it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דגלי רחמנא"
+   },
+   "problem": "The Hebrew says the Merciful One (the Torah/Scripture) revealed it in a verse; no Mishnah is involved, and step 6 itself says the Torah.",
+   "fix": "killing is different because the Torah revealed it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The sender is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "שולחיו חייב"
+   },
+   "problem": "This step is Shammai the Elder, who holds the sender liable. The label gives him the opposite view and contradicts the step text.",
+   "fix": "The sender is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואיבעית אימא שאני התם דגלי"
+   },
+   "problem": "The third explanation is the anonymous Gemara's \"if you wish, say\". Rava speaks only from line 37.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר רבא את\"ל סבר שמאי"
+   },
+   "problem": "No line of the topic states a ruling. Rava only limits Shammai's view conditionally, and the resolution says the Gemara does not choose between explanations.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a betrothal before three people ... sends three people to betroth a woman for him ... to make three, or three agents testify together ... three are witnesses ... but with three, all agree ... an agent and three witnesses ... If he said to three people, \"go and betroth the woman for me\", they are his agents ... through three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     50
+    ],
+    "quote": "אחד שליח ושנים עדים"
+   },
+   "problem": "The number two is given as three throughout the topic: betrothal before two (line 43), one agent and two witnesses (46), with two all agree (47), an agent and two witnesses (48), Rav Nachman's two people (50), Rashi's two agents (35 to 37, 53), and the two opinions of Rav and the school of Rabbi Sheila. Only the baraita's opening \"he said to three\" is right. The argument against Rav (three people against two) collapses.",
+   "fix": "Use \"two\" in each of these places; keep \"He said to three people\" only for the baraita of line 45."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "The Gemara measures the sender's responsibility in more than one way: in human law, in the law of Heaven, and as a great or a small judgment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "דינא רבה ודינא זוטא איכא בינייהו"
+   },
+   "problem": "This sentence belongs to the previous topic about one who sends an agent to kill (lines 28 to 31). Nothing in lines 41 to 51 speaks of it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "does take effect except through another person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אינה מתקיימת אלא ע\"י אחר"
+   },
+   "problem": "The negative is dropped: Rashi says a sale does not take effect except through another.",
+   "fix": "does not take effect except through another person"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "they are obligated from a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שפטורין מחטאת"
+   },
+   "problem": "Rashi says two who hold the knife are exempt from the sin-offering.",
+   "fix": "that they are exempt from a sin-offering"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "to the matter. \"So too that it is not a betrothal\" - after all, they",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אפ\"ה מודה הוא באומר"
+   },
+   "problem": "This is the English of Rashi line 37. Line 31 ends \"as one, etc.: even so he concedes about one who says\", the heart of Rava's concession.",
+   "fix": "as one\", etc.: even so he concedes about one who says,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "as one, etc.: even so he concedes about one who says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "ה\"נ דלא הוו קידושי"
+   },
+   "problem": "This is the English of Rashi line 31. Line 37 ends the comment on testifying and opens the comment on the betrothal before two.",
+   "fix": "to the matter. \"So too that it is not a betrothal\" - after all, they"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 480,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": []
+}

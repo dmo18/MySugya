@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "74a",
- "candidateFingerprint": "1ae2444775978d17fee3502385ba099f9cda39d2c4fc8eef55467c4c00c92a77",
+ "candidateFingerprint": "ca15852d3295d635e7e54bb0f2ae09846e89d41ab95d413ce5b88a3aab92f23a",
  "layerFingerprints": {
-  "writeup": "49ddcb844f0d45bb07b4b23b220c36b23a2797cd6a5e2e852c24399846c370d4",
+  "writeup": "071c97d24abb0ea5abf1941d155dc387f04af9ca3cf6da7c2ad3e06bda79e3c7",
   "rashiEn": "87783fff09c76f7b23051b566034168cf108dab8ac78e8f617279cce22ecc67c",
   "rashiLink": "140e723a70f894d6f8d0e2f99c5a02d0ff55dc7b2e145c0741b5190ee2923851",
   "segmentEn": "c505f74c3c6688f772351b24ee2fb6d1bfc08c0a2739fdf620b5d2998f3b36ea",
@@ -100,12 +100,79 @@
     "handback": "635643e8d22efbddf844dc7df061fcd9beb2b730143c31dd783229121c73f9ef"
    },
    "ledgerEntries": 369,
-   "ledgerClaims": 500,
+   "ledgerClaims": 500
+  },
+  {
+   "reviewId": "mc1-74a-c3",
+   "contextId": "adc5b77b2c5b854af",
+   "role": "confirmation",
+   "candidateFingerprint": "ca15852d3295d635e7e54bb0f2ae09846e89d41ab95d413ce5b88a3aab92f23a",
+   "reviewerModel": "opus",
+   "agentId": "adc5b77b2c5b854af",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "540e0c801b8688ee7c17af950db628c527b58f63a7eb0c561f36fb4699769c1a",
+    "handback": "bf9edfc1167a0bf138b229d4c74e3fcbee04b474f29635424235b54d95b2af33",
+    "key": "c33dd63451534b07100a54429f2b9a9303e26a318f49e6daf979873ef38179ca"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-c4",
+   "contextId": "a75d31b8eadd952c2",
+   "role": "confirmation",
+   "candidateFingerprint": "ca15852d3295d635e7e54bb0f2ae09846e89d41ab95d413ce5b88a3aab92f23a",
+   "reviewerModel": "sonnet",
+   "agentId": "a75d31b8eadd952c2",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "949c82590c88b82297e60d245152c5c0efd7089b921fceb50a9ff228d7b7cbb9",
+    "handback": "6a51e921a8a141fabc53aa03b8a0d1ca6cf6e22d75a7444e97806c73c3b3dcad",
+    "key": "6640d2e994b90ddeb55c34c253aced7e7b17b4eb352d37abad112cfd6bd826ef"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-l2",
+   "contextId": "a2526972279e50124",
+   "role": "ledger",
+   "candidateFingerprint": "ca15852d3295d635e7e54bb0f2ae09846e89d41ab95d413ce5b88a3aab92f23a",
+   "reviewerModel": "sonnet",
+   "agentId": "a2526972279e50124",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "599ea0c4cddf68708e2b6bbe71619a047fd22e8fd39e2648f88bfc95e3c96237",
+    "handback": "d6870da579ca726677670babdb65de551ee657eb729c841945d59ebd99b43cab"
+   },
+   "ledgerEntries": 369,
+   "ledgerClaims": 452,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "4ad4ba9e6cb931137fc5c01d35c22f817a2cc323e7124eeabc488a93d9dd472e",
- "independentRulingsSha256": "7b652f53d281e97b9fa5250984f07303e564403de930bfe0f116c1ded1f0342a",
+ "adjudicationSha256": "72e21c44cd3851adc1ba9dfd25c97c5eab78b0e7b107019c11a63009b1dc0dfc",
+ "independentRulingsSha256": "2232e6ee2ac42c4b555e0cbc9dd5b6a122fb7957d1a2be187a78269c43c5e126",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -113,7 +180,8 @@
  },
  "ownerLayerFlags": [
   "mc1-74a-d1 F13 (S3), segments[kiddushin-074a-l40].en: In this requotation of the Mishnah the Hebrew has only definite with doubtful and doubtful with doubtful. The shown English also has, in bold as translated text, doubtful with definite (וספיקן בודאן), which stands in the Mishnah at line 35 but not in this segment. The law stated is correct, so the meaning is not changed.",
-  "mc1-74a-c1 F13 (S3), segments[kiddushin-074a-l40].en: The English gives in bold, as translated words, a case of doubtful with definite that this segment's Hebrew does not have: the quotation here has only definite with doubtful and doubtful with doubtful. The case does stand in the Mishnah itself (line 35), so the content is not false."
+  "mc1-74a-c1 F13 (S3), segments[kiddushin-074a-l40].en: The English gives in bold, as translated words, a case of doubtful with definite that this segment's Hebrew does not have: the quotation here has only definite with doubtful and doubtful with doubtful. The case does stand in the Mishnah itself (line 35), so the content is not false.",
+  "mc1-74a-c3 F14 (S3), segments[kiddushin-074a-l40].en: Hebrew: ודאן בספיקן. Sefaria's English sets in bold a clause that the Gemara's quotation leaves out; the rule itself stands in the Mishnah. Owner's layer; logged."
  ],
  "limitations": [
   "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
@@ -124,6 +192,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why the judge's ruling is not reopened, what fit means for a mother and for her daughter, and who is speaking about whom."
  ]
 }

@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-22b-c4",
+ "daf": "22b",
+ "pageReading": "1-10: baraita on piercing through ear into door, upright door. 9-19: Rabban Yochanan b. Zakkai on the ear, Rabbi Shimon b. Rabbi on door and doorpost. 19-22: Mishnah, Canaanite slave acquired by money, document, chazaka; self-acquisition dispute. 22-26: source from ancestral field, not Jubilee. 26-38: exchange; Shmuel's pulling; why each tanna omits it; animal by calling vs slave; Rav Ashi: minor slave. 38-47: baraita on chazaka acts; Rabbi Shimon on lifting; Rav Ashi's explanation; maidservant; Rav Achai on atypical relations. 47-50: Mar Zutra and the convert's slave; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara accepts it from a verse",
+   "problem": "The Gemara rejects the idea that the ear is not pierced, from the verse.",
+   "fix": "The Gemara rejects it from a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ואזן לא והכתיב ורצע אדוניו את אזנו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts contradict",
+   "quote": "neither the baraita nor the tanna of the baraita mentions pulling",
+   "problem": "The two sources explained are our Mishnah and the baraita; the sentence names the baraita twice and drops the Mishnah.",
+   "fix": "neither our Mishnah nor the tanna of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "בשלמא לתנא דידן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three tannaim leave pulling out",
+   "problem": "Only two tannaim are discussed: our tanna and the outside tanna.",
+   "fix": "The two tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא לתנא ברא ניתני משיכה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "problem": "The statement that chazaka should not be greater than lifting is Rabbi Shimon's, in the baraita, not Rav Ashi's; the question 'what is he saying' is about Rabbi Shimon.",
+   "fix": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר ר' שמעון לא תהא חזקה גדולה מהגבהה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "problem": "It is Rav Ashi who explains the first opinion by the two kinds of lifting, not Rabbi Shimon.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר רב אשי הגביהו הוא לרבו קנאו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Achai bar Adda of Acha",
+   "problem": "The question about a maidservant is the anonymous Gemara's; Rav Achai answers only the atypical-manner question.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "אלא מעתה שפחה כנענית תקנה בביאה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "The slave is like an ancestral field in how he is acquired, but not in the return at the Jubilee year",
+   "problem": "This belongs to the topic on lines 19-26, outside lines 38-47.",
+   "fix": "delete the last sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "חוזרת לבעלים ביובל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rabbi Shimon.",
+   "problem": "The page states no halachic ruling in favor of Rabbi Shimon.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא תהא חזקה גדולה מהגבהה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"But if so\" - that if he [the slave] lifted his master",
+   "problem": "The English belongs to line 63.",
+   "fix": "from them, even on condition that his master has no rights",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "מהם ואפילו ע\"מ שאין לרבו רשות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "from them, even on condition that his master has no rights",
+   "problem": "The English belongs to line 14.",
+   "fix": "\"But if so\" - that if he lifted his master, he acquired him; \"a Canaanite maidservant should be acquired through relations\" - for she lifts him. \"Hindua'ah\" - from the land of Cush;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "אלא מעתה דהגביהו הוא לרבו קנאו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "are called by the name of Canaan because it is written",
+   "problem": "The English belongs to line 27.",
+   "fix": "he found a lost object or received a gift, everything belongs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מצא מציאה או קבל מתנה הכל"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he found a lost object or received a gift, everything belongs",
+   "problem": "The English belongs to line 20.",
+   "fix": "are called by the name of Canaan because it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "נקראין על שם כנען משום דכתיב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "too are acquired by exchange, he did need",
+   "problem": "Rashi says he did not need to teach it.",
+   "fix": "too are acquired by exchange, he did not need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "נקנין בחליפין לא איצטריך"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 629,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

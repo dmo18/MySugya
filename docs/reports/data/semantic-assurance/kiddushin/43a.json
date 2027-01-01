@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "43a",
- "candidateFingerprint": "95878e2a73635cc5170e832b1895d391bf394acf7f599174cbeb3be8f6acb4a1",
+ "candidateFingerprint": "95f666d9ab62318ab699581f8ba2fb0660dcceb3dcb155dde44d3f1240fa596a",
  "layerFingerprints": {
-  "writeup": "888ca336b794424cb044ca38f1562272e21d76f97bff452167fc69657292691e",
+  "writeup": "1786d551ac8cf1fdda8ba967611d03bcf00ecb10420a44077801e90b65c0c90c",
   "rashiEn": "d6f4d5027de5131431e021a973005e14d901141d52537d36e11845b9e083238b",
   "rashiLink": "c52966aa3543bc399fdeaf70ace3e9f8f9175aa0394a7c8dfa6215cf43afcab8",
   "segmentEn": "f03fef0e91eef56b55f8533477c1cc82aef948c65cf7ee45b4820d5cca06e29c",
@@ -189,16 +189,83 @@
     "handback": "64cceb49675fefa3ff0f5a329d2f963b71dbc7a8652e62d1709cd53f0686ea40"
    },
    "ledgerEntries": 260,
-   "ledgerClaims": 369,
+   "ledgerClaims": 369
+  },
+  {
+   "reviewId": "mc1-43a-c5",
+   "contextId": "aa8347a2bae6668b0",
+   "role": "confirmation",
+   "candidateFingerprint": "95f666d9ab62318ab699581f8ba2fb0660dcceb3dcb155dde44d3f1240fa596a",
+   "reviewerModel": "opus",
+   "agentId": "aa8347a2bae6668b0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d411faac2043b475cd4bf2d94bbf5d0fdb6e93075f81eff9da0ed5dd69614582",
+    "handback": "f47f5e3c17bd066123be458e7b0647956720bc8590a6ed4dfabe183fedc8ccfc",
+    "key": "8acbe00e3dec6c124783ae07eba72675a1d5e45e8761a0b32d63667cb0ac7e1c"
+   }
+  },
+  {
+   "reviewId": "mc1-43a-c6",
+   "contextId": "aab83efef02228337",
+   "role": "confirmation",
+   "candidateFingerprint": "95f666d9ab62318ab699581f8ba2fb0660dcceb3dcb155dde44d3f1240fa596a",
+   "reviewerModel": "sonnet",
+   "agentId": "aab83efef02228337",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c0e6bc9dac7ebfbf5cf3d464e4a9b04aa529ead401624f4aefd309fc27835e21",
+    "handback": "fbcaaf62ed3a45c006eb880f1411cdbf7333a27d118af1810c0273a8bb757e75",
+    "key": "d77729d9a93f95279faf3e8b5eb852e7262685d5ba2860fc1accf684587105de"
+   }
+  },
+  {
+   "reviewId": "mc1-43a-l3",
+   "contextId": "a916210c0c61ca111",
+   "role": "ledger",
+   "candidateFingerprint": "95f666d9ab62318ab699581f8ba2fb0660dcceb3dcb155dde44d3f1240fa596a",
+   "reviewerModel": "sonnet",
+   "agentId": "a916210c0c61ca111",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "dca82aaaf1be221259536098b54d2e57eddf0c7ea106f6602a70f6aedc5116c4",
+    "handback": "d9b93fd9e7618560b6f5a99e4b70bd03b46529b0b7500324a50c770c607951b7"
+   },
+   "ledgerEntries": 260,
+   "ledgerClaims": 346,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "981dcdf024e6bf3f932648825c734759a55f4ccde4d6624623f409fe5ea19c18",
- "independentRulingsSha256": "0dd42073a5875932aa2c36b2be4af992cceb55241db38ebd111c7ed934cc8870",
+ "adjudicationSha256": "78646875fb5d19549c28c2d419d775ec5c21c2670073b583b88a5dd202cfaaff",
+ "independentRulingsSha256": "11b34c727678516559ecb12f0ab269003bcb103c67f6dcfdc8ac4facad74a091",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -209,6 +276,7 @@
   "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "Rashi helper English changes of 43a and 44b landed first in their own pull request."
+  "Rashi helper English changes of 43a and 44b landed first in their own pull request.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's explanations the steps were missing and who each statement is about."
  ]
 }

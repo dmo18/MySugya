@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-45b-c2",
+ "daf": "45b",
+ "pageReading": "L1-6: Ravina (from 45a): we do not say the son consented; Sages ask Ravina about agency and prior wish; Rabba bar Shimi: you said you do not hold Rav and Shmuel. L6-13: betrothal with vegetables in market; degrading way. L13-20: relative case; Abaye verse, Rava presumption; difference: no trouble. L20-27: betrothed with consent, married when father overseas: Rav vs Rav Asi; Rav concedes no inheritance. L28-41: father here: Rav Huna vs Rav Yirmeya bar Abba in two cases; Ulla objects. L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מר. רבינא"
+   },
+   "problem": "The speaker, the one the Sages question and the 'Master' here is Ravina (45a foot, Rashi on 'Mar'), not Shmuel.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rav and Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דלא סבר להא דרב ושמואל"
+   },
+   "problem": "The view Ravina rejects is that of Rav and Shmuel, not of Rav and Ravina.",
+   "fix": "Rav and Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "we do say this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא אמרינן"
+   },
+   "problem": "The Hebrew says we do NOT say it.",
+   "fix": "we do not say this"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the view of Rav and Shmuel, that we are concerned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דאב בקידושי בתו"
+   },
+   "problem": "The English belongs to another line; this line says a father is content with any betrothal for his daughter, for it is better to live as two, but a man...",
+   "fix": "for a father, in his daughter's betrothal, is content with anything at all, for it is better to live as two, but a man"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for a father, in his daughter's betrothal, is content with anything at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ליה לדרב ושמואל"
+   },
+   "problem": "The English belongs to another line; this line says 'of Rav and Shmuel, that we are concerned'.",
+   "fix": "the view of Rav and Shmuel, that we are concerned"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "a son is in his father's power",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ובן אינו ברשות אביו"
+   },
+   "problem": "The Hebrew says a son is NOT in his father's power.",
+   "fix": "a son is not in his father's power"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's range",
+   "quote": "In the case of a betrothal with the father's consent, the same silence is read in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "האי דאישתיק מירתח רתח"
+   },
+   "problem": "The two readings of the father's silence are on lines 28-36, outside this topic (lines 6-13).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "between the three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "There are two reasons, Abaye's and Rava's.",
+   "fix": "between the two reasons"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "what the Mishnah and the presumption",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שארית ישראל לא יעשו עולה"
+   },
+   "problem": "Abaye cites a verse (Zephaniah 3:13), not a Mishnah.",
+   "fix": "what the verse and the presumption"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "reversed word",
+   "quote": "what she ate was forbidden by Torah law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אכלה מדאורייתא"
+   },
+   "problem": "Rashi says that even without the father's consent to the chuppah she ate permissibly by Torah law.",
+   "fix": "what she ate was permitted by Torah law"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב ירמיה בר אבא אמר אוכלת"
+   },
+   "problem": "This explanation is the Gemara's, for Rav Yirmeya bar Abba; Ulla speaks only from line 40.",
+   "fix": "Gemara, explaining Rav Yirmeyah bar Abba"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated",
+   "quote": "The halacha is in accordance with Rav Yirmeyah bar Abba.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "רב הונא אמר אוכלת"
+   },
+   "problem": "The page states no ruling between Rav Huna and Rav Yirmeya bar Abba.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 553,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's reference to Ketubot 57b was not looked up"
+ ]
+}

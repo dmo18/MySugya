@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-56b-c2",
+ "daf": "56b",
+ "pageReading": "1-5: seller fled; penalize seller, not buyer; mouse and hole; penalty where the forbidden thing is. 5-9 Mishnah: nine forbidden things; money betroths. 9-18 orla baraita; kilei hakerem: Chizkiyah preferred over Rav Ashi. 18-44 stoned ox baraita, Shimon ben Zoma, challenge from Rabbi Abbahu, two answers, Mar Zutra objection answered. 44-52 hide: owner is clear, or et; the other? cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "the penalty goes to the place where the permitted thing is",
+   "problem": "The penalty goes where the forbidden thing is.",
+   "fix": "the penalty goes to the place where the forbidden thing is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כל היכא דאיכא איסורא התם קנסינן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "In this discussion, the penalty goes to the place where the forbidden thing is.",
+   "problem": "This sentence belongs to the first topic (lines 1-5), not to the ox hide (lines 44-52).",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "היכא דאיכא איסורא התם קנסינן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "The halacha is in accordance with Rav Ashi.",
+   "problem": "The Gemara sets Rav Ashi's reading aside and says the clear one is Chizkiyah's; no ruling for Rav Ashi exists.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אלא מחוורתא כדחזקיה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "Something holy does three things at once",
+   "problem": "Only two effects are named: it passes its status to the money and becomes ordinary.",
+   "fix": "Something holy does two things at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "תופס את דמיו ויוצא לחולין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 number",
+   "quote": "One word, tikdash, with three paths",
+   "problem": "Only two paths are described.",
+   "fix": "with two paths"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "permits benefit from an ox that was stoned",
+   "problem": "In the challenge the verse comes to forbid benefit from the stoned ox (through Rabbi Abbahu's rule), not to permit it.",
+   "fix": "forbids benefit from an ox that was stoned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "היכא דסקליה מיסקל הוא דאתא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "what the Mishnah did not need to say",
+   "problem": "The discussion is about what the verse did not need to say; no Mishnah is examined.",
+   "fix": "what the verse did not need to say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לא יאכל את בשרו למה לי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mar Zutra",
+   "problem": "This derivation is the baraita's; Mar Zutra only objects later, at line 40.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "דתניא ממשמע שנאמר סקול"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "they do not make their money permitted",
+   "problem": "The Hebrew says they do not make their money forbidden.",
+   "fix": "they do not make their money forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אין אוסרין את דמיהם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "just as with damages he pays half of the damage.",
+   "problem": "This English belongs to rashi[67]; the two are exchanged.",
+   "fix": "eat any neveilah\" (Deuteronomy 14) [14:21] that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "תאכלו כל נבלה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "eat any neveilah\" (Deuteronomy 14) [14:21] that it is forbidden",
+   "problem": "This English belongs to rashi[17].",
+   "fix": "just as with damages he pays half of the damage. \"And for the value of the unborn children\" - If it struck a woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "כי היכי דגבי נזקין משלם"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "does pay the value of the unborn children to the husband",
+   "problem": "The Hebrew says he does not pay.",
+   "fix": "does not pay the value of the unborn children to the husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "הרה ויצאו ילדיה אינו משלם"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 240,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

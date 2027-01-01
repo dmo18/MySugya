@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-45a-c5",
+ "daf": "45a",
+ "pageReading": "1-2: end of the source in Rav Hamnuna's objection: they agree he may sell her as a widow to a High Priest, as a divorcee or chalutzah to an ordinary kohen. 2-6: what widow? Not betrothed by her father, for none sells into servitude after betrothal; so she betrothed herself and is called a widow. 6-9 Rav Amram for Rabbi Yitzchak: yiud, following Rabbi Yosei son of Rabbi Yehuda. 9-12 he died and she fell to yibum: Rav Huna for Rav, refusal for ma'amar, not for the bond; get, chalitzah, refusal. 13-17 reasons for each. 17-21 no ma'amar, only chalitzah; everyone knows a chalutzah's sister is rabbinic. 21-23 Reish Lakish. 23-26 two people drinking wine under tzifei, cup given, your daughter to my son. 26-28 Ravina: even for the one who is concerned that the father consented, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yosei son of Rav Hamnuna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ואליבא דר' יוסי בר' יהודה"
+   },
+   "problem": "The view that the first money was not given for betrothal is that of Rabbi Yosei son of Rabbi Yehuda. Rav Hamnuna is an amora named only on the previous amud, as the one who objects.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P15, wrong speaker of a continued statement",
+   "quote": "Rabbi Yehuda (continued from 44b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ושוין שמוכרה אלמנה לכהן גדול"
+   },
+   "problem": "The line continues the source that Rav Hamnuna is quoting; 44b lines 42 to 43 say מתיב רב המנונא. No Rabbi Yehuda speaks there, and the topic's third step itself names Rav Hamnuna.",
+   "fix": "Rav Hamnuna (continued from 44b)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda raised an objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אלא לאו דקדיש איהי נפשה וקא קרי לה אלמנה"
+   },
+   "problem": "The objection that ends on these lines was raised by Rav Hamnuna (44b lines 42 to 43 in the context: מתיב רב המנונא), not by Rabbi Yehuda.",
+   "fix": "Rav Hamnuna raised an objection"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ואליבא דר' יוסי בר' יהודה"
+   },
+   "problem": "The page gives no ruling. Rav Amram only says whose view the quoted rule follows.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The Gemara states that betrothal therefore takes effect with her sister even if this chalitzah is a complete one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שאפילו אם חליצה זו חליצה גמורה קידושין תופסין באחותה"
+   },
+   "problem": "This sentence is Rashi's explanation. The Gemara says only that everyone knows that a chalutzah's sister is forbidden by rabbinic law.",
+   "fix": "Rashi explains that betrothal therefore takes effect with her sister even if this chalitzah is a complete one."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "her sister is obligated, because she is the sister of his divorcee",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הרי זו פטורה דהויא לה אחות גרושתו"
+   },
+   "problem": "Rashi quotes the mishnah that she is exempt, since she is a forbidden relation to him. The step says obligated.",
+   "fix": "her sister is exempt, because she is the sister of his divorcee"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "Rav Huna says in the name of Rav that she makes a refusal for the brother's ma'amar and does not make a refusal for his bond.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רב הונא אמר רב ממאנת למאמרו ואינה ממאנת לזיקתו"
+   },
+   "problem": "This sentence is the takeaway of the previous topic (lines 9 to 23). It has nothing to do with the cup of wine, and 'she' would be read as the friend's daughter.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הנהו בי תרי דהוו קא שתו"
+   },
+   "problem": "The story is about two people. The steps say 'three people' and 'One of the three', against the topic's own overview.",
+   "fix": "two people; One of the two"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "but if he did perform ma'amar with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אבל אם לא עשה בה מאמר"
+   },
+   "problem": "Rashi speaks of the case where he did NOT perform ma'amar, so that there is no get.",
+   "fix": "but if he did not perform ma'amar with her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Even if he consented to that of the first, and to that of the second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "קידושין גמורים הן ואין קידושין"
+   },
+   "problem": "This is the English of Rashi line 34. Line 31 says that the betrothal is a complete one and that betrothal does not [take effect with her sister].",
+   "fix": "is a complete betrothal, and that betrothal does not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is a complete betrothal, and that betrothal does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אפילו נתרצה בשל ראשון ובשל שני"
+   },
+   "problem": "This is the English of Rashi line 31. Line 34 says: even if he consented to the first and to the second [he did not consent].",
+   "fix": "Even if he consented to that of the first, and to that of the second"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "the sister of a divorcee is a permitted relation by Torah law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דאחות גרושה הויא ערוה מן התורה"
+   },
+   "problem": "Ervah is a forbidden relation. The English says permitted.",
+   "fix": "the sister of a divorcee is a forbidden relation by Torah law"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 400,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "The folio given in the shown English for the mishnah in Yevamot (41a; not on the page)"
+ ]
+}

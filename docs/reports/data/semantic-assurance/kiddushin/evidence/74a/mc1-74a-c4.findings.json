@@ -1,0 +1,451 @@
+{
+ "reviewId": "mc1-74a-c4",
+ "daf": "74a",
+ "pageReading": "L1-3: Gemara on the seller (continued baraita): why not check whose money he took; he took from both, one willingly one not, unknown which. L3-6: baraita: a judge is believed to say whom he found for and against while litigants stand before him, not otherwise. L7-8: check who holds the verdict; documents torn; judge again; shuda dedayanei. L9-11: Rav Nachman: midwife (immediately), mother (7 days), father (always) believed on firstborn; baraita yakir = makes him known. L12-15: Rabbi Yehuda: father believed on firstborn and on son of divorcee/chalutza; Sages: not. L15-32: Abba Shaul's beduki; Mishnah of pregnant woman (R. Gamliel, R. Eliezer believe, R. Yehoshua not; Shmuel rules R. Gamliel); daughter; Abba Shaul stronger where most unfit; Rava rules like him. L32-37: Mishnah: those barred may marry each other; R. Yehuda forbids; R. Eliezer definite with definite only; doubtful = shetuki, asufi, Kuti. L37-46: Gemara asks who and what R. Yehuda forbids; rejects options; L46 Rav Yehuda begins; L47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Yehuda says that three people are believed about a firstborn",
+   "problem": "The list of three is Rav Nachman's, and 'From here...' is Rabbi Yehuda's statement in the baraita; the two names are swapped.",
+   "fix": "Rav Nachman says three are believed... From here Rabbi Yehuda said...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "problem": "Steps 1 and 2 are said by Rav Nachman.",
+   "fix": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Nachman",
+   "problem": "The inference 'from here' is Rabbi Yehuda's.",
+   "fix": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Nachman compares a father's word about the firstborn",
+   "problem": "The comparison is Rabbi Yehuda's.",
+   "fix": "Rabbi Yehuda compares...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Nachman extends the father's credibility",
+   "problem": "Rabbi Yehuda extends it.",
+   "fix": "Rabbi Yehuda extends the father's credibility from there.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Yehuda's list is explained with a time for each person. The dispute between Rav Nachman and the Sages",
+   "problem": "The list is Rav Nachman's and the dispute is between Rabbi Yehuda and the Sages.",
+   "fix": "Rav Nachman's list... The dispute between Rabbi Yehuda and the Sages is not decided here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Nachman learns from here that a man is believed to say",
+   "problem": "Rabbi Yehuda learns this.",
+   "fix": "Rabbi Yehuda learns from here...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "the Sages disagree with Rav Nachman",
+   "problem": "The Sages disagree with Rabbi Yehuda.",
+   "fix": "the Sages disagree with Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Yehuda gives each a different time",
+   "problem": "The times are Rav Nachman's.",
+   "fix": "Rav Nachman gives each a different time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Yehuda says that the midwife is believed right away",
+   "problem": "This is Rav Nachman.",
+   "fix": "Rav Nachman says...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Nachman says he is believed, and the Sages say he is not",
+   "problem": "The one who says he is believed is Rabbi Yehuda.",
+   "fix": "What do Rabbi Yehuda and the Sages disagree about... Rabbi Yehuda says he is believed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "A baraita says that a pregnant woman",
+   "problem": "The source is introduced by דתנן and is a Mishnah, not a baraita; the step on the same screen calls it a Mishnah.",
+   "fix": "A Mishnah says that a pregnant woman...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "חדא זימנא דתנן היתה מעוברת"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "why should the dispute be taught in three places",
+   "problem": "Rashi says two places.",
+   "fix": "why should the dispute be taught in two places?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "למיתנייה לפלוגתא בתרי דוכתי"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "one of the three teachings seems unnecessary",
+   "problem": "The redundancy is between two teachings (Rabban Gamliel's and Abba Shaul's), not three.",
+   "fix": "so one of the two teachings seems unnecessary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "למיתנייה לפלוגתא בתרי דוכתי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "There are three different answers to what Abba Shaul adds",
+   "problem": "The Gemara gives two answers: the daughter, and the case where most are unfit.",
+   "fix": "There are two different answers to what Abba Shaul adds.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "חדא להכשיר בה וחדא להכשיר בבתה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The Gemara mentions three opinions",
+   "problem": "Only two opinions are mentioned (פוסל בבתה and מכשיר בבתה).",
+   "fix": "The Gemara mentions two opinions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הניחא למאן דאמר לדברי המכשיר בה פוסל בבתה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "P6 transliteration",
+   "quote": "they examine (bodkin) his mother",
+   "problem": "'bodkin' is an English word; the Hebrew is bodekin.",
+   "fix": "(bodekin)"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "A judge is believed to say whom he found in the right while the litigants are standing before him",
+   "problem": "The Mishnah topic's takeaway carries a rule about a judge from lines 4 to 6, which has nothing to do with this topic.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ודאן בספיקן וספיקן בודאן"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "Rabbi Eliezer is the one who permits definite with doubtful",
+   "problem": "Rabbi Eliezer forbids definite with doubtful.",
+   "fix": "Rabbi Eliezer is the one who forbids definite with doubtful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ודאן בספיקן וספיקן בספיקן אסור"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Yehuda.",
+   "problem": "The page only opens Rav Yehuda's statement; no ruling follows him, and the topic is unresolved.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רב יהודה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "What do we care about believing him? Let him himself go back",
+   "problem": "This English belongs to line 11; line 8 says 'who is holding the verdict - in the hand of which of them'.",
+   "fix": "\"Who is holding the favorable verdict\" - in the hand of which of them is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ביד איזהו מהם"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "who is holding the favorable verdict",
+   "problem": "This English belongs to line 8; line 11 says what do we care about his credibility, let him himself go back.",
+   "fix": "What do we care about believing him? Let him himself go back,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מה לנו ולאמונתו נהדר הוא עצמו"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed meaning",
+   "quote": "All who are permitted to enter the congregation",
+   "problem": "האסורין means forbidden.",
+   "fix": "Mishnah: \"All who are forbidden to enter the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "כל האסורין לבא בקהל"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 260,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse wording of II Kings 17 was checked from memory only."
+ ]
+}
