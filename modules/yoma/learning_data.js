@@ -181409,7 +181409,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Which goat grazes and which one dies: testing Rav and R. Yochanan",
-          whats: "All agree that if he gained atonement with the animal that was not lost, the lost one dies. But for Rav, the Gemara objects, the case is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes. The answer: Rava said Rav holds like R. Yosei, that the mitzvah is with the first, so the second is from the outset like one set aside for loss. Next, R. Yehuda's 'it shall die' is tested. By R. Yochanan's account of the two pairs, the goat that R. Yehuda says dies is the second of the first pair, and the second of the second pair atones. For Rav, who says the second of the second pair grazes, what is left to atone if R. Yehuda says that one dies? The answer: R. Yehuda speaks of the second of the first pair. Some raise the point differently, from R. Yehuda's 'and furthermore': for Rav the two clauses hold two disputes, but for R. Yochanan what does 'and furthermore' mean? It is difficult.",
+          whats: "All agree that if someone gained atonement with the animal that was not lost, the lost one dies. But for Rav, the Gemara objects, why should an individual's animal in such a case die (Rashi)? It is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes and does not die. The answer: Rava said Rav holds like R. Yosei, that the mitzvah is with the first, so the second is from the outset like one set aside for loss, and an individual's animal would indeed die. Next, R. Yehuda's 'it shall die' is tested. By R. Yochanan's account of the two pairs, the goat that R. Yehuda says dies is the second of the first pair, and the second of the second pair atones. For Rav, who says the second of the second pair grazes, what is left to atone if R. Yehuda says that one dies? The answer: R. Yehuda speaks of the second of the first pair. Some raise the point differently, from R. Yehuda's 'and furthermore': for Rav the two clauses hold two disputes, but for R. Yochanan what does 'and furthermore' mean? It is difficult.",
           hint: "When R. Yehuda says 'it shall die', which goat of which pair does he mean, and does that leave a goat to atone with according to Rav and according to R. Yochanan?"
         },
         learning: {
@@ -181451,7 +181451,7 @@ const DAF_CONTENT = {
           {
             type: "premise",
             speaker: "R. Abba in the name of Rav (continued from 64b)",
-            text: "All agree that if he gained atonement with the one that was not lost, the lost one dies.",
+            text: "All agree that if someone gained atonement with the animal that was not lost, the lost one dies.",
             id: "yoma-065a-l01",
             label: "The agreed rule about a lost animal",
             sourceRefs: [
@@ -181470,7 +181470,7 @@ const DAF_CONTENT = {
           {
             type: "challenge",
             speaker: "Gemara",
-            text: "But according to Rav, it is like setting aside two sin-offerings as a guarantee, and R. Oshaya said: if he set aside two sin-offerings as a guarantee, he gains atonement with one of them and the second shall graze. Rashi: why, then, should an individual's animal in such a case die, when the second was not set aside to replace a lost one?",
+            text: "But according to Rav, it is like setting aside two sin-offerings as a guarantee, and R. Oshaya said: if he set aside two sin-offerings as a guarantee, he gains atonement with one of them and the second shall graze. Rashi: for Rav, atonement comes through the surviving goat of the first pair, and the goat left over is the second of the second pair. Why, then, should an individual's animal in such a case die, when the second was not set aside to replace a lost one?",
             id: "yoma-065a-l02",
             label: "But for Rav this is a guarantee case",
             sourceRefs: [
@@ -181489,7 +181489,7 @@ const DAF_CONTENT = {
           {
             type: "answer",
             speaker: "Gemara, citing Rava",
-            text: "Since Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first, the second is from the outset like one set aside for loss. Rashi: when the second one is set aside, it is set aside with loss in mind, and it is no worse than one set aside for a lost animal.",
+            text: "Since Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first, the second is from the outset like one set aside for loss. Rashi: when the second one is set aside, it is set aside with loss in mind, and it is no worse than one set aside for a lost animal. So an individual's animal in such a case does die, and the objection to Rav is answered.",
             id: "yoma-065a-l05",
             label: "Rav holds like R. Yosei: the mitzvah is with the first",
             sourceRefs: [
@@ -181527,7 +181527,7 @@ const DAF_CONTENT = {
           {
             type: "challenge",
             speaker: "Gemara",
-            text: "But for Rav, who said the second of the second pair shall graze, for R. Yehuda that one dies. With what, then, does he gain atonement according to R. Yehuda? Rashi: he cannot do so with the first, since R. Yehuda says living animals are rejected.",
+            text: "But for Rav, who said the second of the second pair shall graze, for R. Yehuda that one dies. With what, then, does he gain atonement according to R. Yehuda? Rashi: he cannot do so with the first, since R. Yehuda says living animals are rejected. 'The first' is the goat of the first pair that was still alive when the scapegoat died, the same goat that is called 'the second of the first pair'. 'Rejected' means that it can no longer be offered, even though it is alive.",
             id: "yoma-065a-l10",
             label: "For Rav, what is left to atone?",
             sourceRefs: [
@@ -181546,7 +181546,7 @@ const DAF_CONTENT = {
           {
             type: "answer",
             speaker: "Gemara",
-            text: "Do you think R. Yehuda refers to the second of the second pair? R. Yehuda refers to the second of the first pair.",
+            text: "Do you think R. Yehuda refers to the second of the second pair? R. Yehuda refers to the second of the first pair. That one dies, and a goat of the second pair is left to atone.",
             id: "yoma-065a-l12",
             label: "R. Yehuda means the second of the first pair",
             sourceRefs: [
@@ -181603,7 +181603,7 @@ const DAF_CONTENT = {
           {
             type: "challenge",
             speaker: "Gemara",
-            text: "But for R. Yochanan, what is 'and furthermore'? Rashi: on his reading the Rabbis too say the first is rejected. The Gemara ends: it is difficult.",
+            text: "But for R. Yochanan, what is 'and furthermore'? Rashi: on his reading the Rabbis too say the first is rejected, so these words add no further dispute. The Gemara ends: it is difficult.",
             id: "yoma-065a-l18",
             label: "For R. Yochanan, 'and furthermore' is difficult",
             sourceRefs: [
@@ -181845,7 +181845,7 @@ const DAF_CONTENT = {
           {
             type: "teaching",
             speaker: "Mishnah, cited by the Gemara",
-            text: "We learned there: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected, an oath is taken to the treasurers. Rashi: the messengers swear the oath of bailees, and the loss falls on the Temple treasury, since the owners need not give shekels again.",
+            text: "We learned there: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected (Rashi: the three baskets of shekels, before it was known that these were lost), an oath is taken to the treasurers. Rashi: the messengers swear the oath of bailees, and the loss falls on the Temple treasury, since the owners need not give shekels again: the terumah is collected also on behalf of what was lost and is not yet known to be lost.",
             id: "yoma-065a-l26",
             label: "Shekels stolen or lost after the terumah was collected",
             sourceRefs: [
@@ -181883,7 +181883,7 @@ const DAF_CONTENT = {
           {
             type: "dispute",
             speaker: "Mishnah, cited by the Gemara: first opinion and R. Yehuda",
-            text: "If the shekels were found or the thieves returned them, both these and those are shekels, and they do not count for them for the next year. R. Yehuda says: they do count for them for the next year.",
+            text: "If the shekels were found or the thieves returned them, both these and those are shekels, and they do not count for them for the next year. R. Yehuda says: they do count for them for the next year. Rashi: 'for them' means for the owners; in the first opinion they must give shekels again the next year.",
             id: "yoma-065a-l30",
             label: "Do recovered shekels count for next year?",
             sourceRefs: [
@@ -181921,7 +181921,7 @@ const DAF_CONTENT = {
           {
             type: "objection",
             speaker: "Abaye",
-            text: "Abaye objected to him: if the bull and goat of Yom Kippur were lost and he set aside others in their place, and likewise if the goats for idol worship were lost and he set aside others in their place, they shall all die; these are the words of R. Yehuda. Rashi: this is when the first ones were then found, and we do not say they should be offered next year.",
+            text: "Abaye objected to Rava: if the bull and goat of Yom Kippur were lost and he set aside others in their place, and likewise if the goats for idol worship were lost and he set aside others in their place, they shall all die; these are the words of R. Yehuda. Rashi: this is when the first ones were then found, and we do not say they should be offered next year. This goes against Rava's explanation that for R. Yehuda this year's obligations are offered next year.",
             id: "yoma-065a-l35",
             label: "The lost bull and goat of Yom Kippur",
             sourceRefs: [
