@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "66b",
- "candidateFingerprint": "f010978a8e9e8fd49fabfde118d0e0c000e5d5941a5a0d72566010b5810a3761",
+ "candidateFingerprint": "f8bfc9dc153da9c1679b54668601b3c2f5a97543f2e90df2bd02800de8a79b15",
  "layerFingerprints": {
-  "writeup": "b1905e8c5ed5e92ec669227dd8e66a737c81d9572c59de37fd795602775dcdaa",
+  "writeup": "5b3a89adef4a73770797672dd4c2c14963606d6574a417999aeb9d4bffed553b",
   "rashiEn": "8d4191b912ac79cacd0d32453146ce25536bc6e104491978e696af34b9cbaa43",
   "rashiLink": "33df8485f60a37bf4d589d969c207d93cd7690282a59d4d1d74c0a979132163a",
   "segmentEn": "de0f7723f6684f42a5443b9e25acdba41aa80544f0a812fa3785c5c6459ab285",
@@ -78,16 +78,83 @@
     "handback": "2fba3690430a3211cacf7ce3a7e0f621652d708d2490e48a10c69bf37758ebb3"
    },
    "ledgerEntries": 278,
-   "ledgerClaims": 435,
+   "ledgerClaims": 435
+  },
+  {
+   "reviewId": "mc1-66b-c3",
+   "contextId": "aedbf09db4c150353",
+   "role": "confirmation",
+   "candidateFingerprint": "f8bfc9dc153da9c1679b54668601b3c2f5a97543f2e90df2bd02800de8a79b15",
+   "reviewerModel": "opus",
+   "agentId": "aedbf09db4c150353",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "017f22aa6b73310e29c8e9de2dd634112ce7471b5e6aba016a88d4759d2e4f30",
+    "handback": "90a617c35b0644a2aef459e7d71c6b90eb2cd37eed651faf45e39303f78d60e3",
+    "key": "528a3b58e0fddd72da4506b7bf9edfad628fbe15314e86114f92f4ce2ae094fa"
+   }
+  },
+  {
+   "reviewId": "mc1-66b-c4",
+   "contextId": "a182f9e9723ff97d7",
+   "role": "confirmation",
+   "candidateFingerprint": "f8bfc9dc153da9c1679b54668601b3c2f5a97543f2e90df2bd02800de8a79b15",
+   "reviewerModel": "sonnet",
+   "agentId": "a182f9e9723ff97d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "8bb7fcff966f26319859c3e8b3ff1a9f998bc26db0ab7379a2416a2817691e3b",
+    "handback": "f8f526312c1be866e8dd76910eae37e9763d1234ebb8bec63a636f33dc0bb5a2",
+    "key": "6b2a6cc78fa14e89383c5aa987eab7e8adbde74d91ee30e3b383d5f3b05d9874"
+   }
+  },
+  {
+   "reviewId": "mc1-66b-l2",
+   "contextId": "a44aafbf59e62562c",
+   "role": "ledger",
+   "candidateFingerprint": "f8bfc9dc153da9c1679b54668601b3c2f5a97543f2e90df2bd02800de8a79b15",
+   "reviewerModel": "sonnet",
+   "agentId": "a44aafbf59e62562c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "3be9ee8096fa79277f11d151d9f7a0e3f2359bc27f1739fabfeb6a732ab1b16d",
+    "handback": "63f0c54944005e4661cb65836396ccdfc79903f68912573fe3900058ed94698f"
+   },
+   "ledgerEntries": 278,
+   "ledgerClaims": 385,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "56058f8db625b530488833c8c7ae9a098aaa563b3e0163071bb743b1918db27e",
- "independentRulingsSha256": "8776fb88cea5a841c3ffd41dd976d4185b1e415557d5b6ce15cdadb9d3d14b29",
+ "adjudicationSha256": "935adc188f58192f0426eec924e7bf09d87ddc168e5a48329b13aed089a74f2d",
+ "independentRulingsSha256": "5124f821e33cc2ee01eda78f077922c77dfd0c1dd5ec55aa3ae547f3e3994970",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 3
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -100,6 +167,7 @@
   "New page: written from the Hebrew, then read in full a second time before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added who gives up hope and who acquires, against whom each conclusion is, and what a change of name answers."
  ]
 }
