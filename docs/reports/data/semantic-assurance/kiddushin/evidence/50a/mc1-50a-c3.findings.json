@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-50a-c3",
+ "daf": "50a",
+ "pageReading": "Lines 1-6: source for Rava's rule that words in the heart are not words: an offerer is forced until he says I want; rejected, he is content with atonement. 7-11: get and freeing slaves; rejected, a mitzvah to heed the Sages. 11-15: Rav Yosef: \"I thought she was a kohenet\", betrothed; Abaye: a stringency. 15-18: Abaye: \"it was in my heart\", not betrothed; rejected, she cannot uproot his condition. 18-25: Rav Chiyya bar Avin: the sender of an agent commits misuse; perhaps he wants to escape an offering; he could have said deliberate; no one makes himself wicked; he could have said I remembered. 25-28: seller who went up and could not settle, Rava, two versions. 28-30: seller who did not go up, Rav Ashi, two versions, differing where something beyond his control arose. 30-33: Mishnah on the agent and the place. 33-39: same for a get, and why both are needed. 39-43: Mishnah on vows and blemishes, condition or not. 44-46: same in Ketubot, each needed its own half. 46-48: Mishnah of one peruta for two women or less for one, gifts afterward; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אלא אמר רב יוסף מהכא"
+   },
+   "problem": "The proof from \"I thought she was from a kohen's family\" is brought by Rav Yosef, and Abaye answers him. Rava does not bring it.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, contradicts the previous amud's lines",
+   "quote": "Rav Yosef said that these are words in the heart, and words in the heart are not words. The Gemara asked where Rav Yosef knows this from",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אלא אמר רב יוסף מהכא"
+   },
+   "problem": "The last lines of 49b say \"amar Rava\" and \"where does Rava know this from\". Rav Yosef only appears on this amud, line 11, offering one of the proofs.",
+   "fix": "Rava said that these are words in the heart, and words in the heart are not words. The Gemara asked where Rava knows this from"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "another way to obligated himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "היה לו לפטור עצמו בענין אחר"
+   },
+   "problem": "Rashi says he could have EXEMPTED himself in another way, by saying it was deliberate. \"Obligated\" reverses it.",
+   "fix": "another way to exempt himself"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Chiyya bar Avin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלא אמר רב חייא בר אבין עובדא הוה"
+   },
+   "problem": "No line rules like Rav Chiyya bar Avin. He brings a proof in an analytical discussion.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content from outside the topic's range",
+   "quote": "The Mishnah presents two cases, one perutah's worth for two women and less than a perutah's worth for one, with gifts sent afterward. The ruling is not on this amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   },
+   "problem": "These two sentences belong to the last topic (lines 46 to 48). Here they say the ruling is not on the amud, while this Mishnah's ruling is stated on lines 32 and 33.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he meant that place exactly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "דדוקא קאמר ליה מקום פלוני שיש לי שם אוהבים"
+   },
+   "problem": "This is Rashi's explanation of the Mishnah, not a statement of the Gemara.",
+   "fix": "Rashi explains that he meant that place exactly"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "וצריכא דאי אשמעינן גבי קידושין"
+   },
+   "problem": "The explanation why both teachings are needed is the Gemara's, after the heading \"Gemara\" on line 33, as the next step is labelled.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אינה מקודשת כנסה סתם"
+   },
+   "problem": "The Mishnah sets two cases side by side: betrothal with a condition, and marriage without specifying.",
+   "fix": "two cases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "appears in three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הכא קידושין איצטריכא ליה תנא כתובות אטו קידושין התם כתובות"
+   },
+   "problem": "The Gemara speaks of two places, here (betrothal) and there (ketubot). The ahaMoment itself speaks of halves.",
+   "fix": "appears in two places"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "it is in her power to uproot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לאו כל כמינה למיעקר"
+   },
+   "problem": "Rashi says it is NOT in her power to uproot his condition.",
+   "fix": "his condition aloud, it is not in her power to uproot"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "To obligated himself from an offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "למיפטר נפשיה מקרבן"
+   },
+   "problem": "למיפטר is to exempt. The owner is suspected of wanting to escape the offering.",
+   "fix": "his mission. \"To exempt himself from an offering"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another Rashi line",
+   "quote": "on the agent, as in the whole Torah, where there is no agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "בשוק בשליחותי נזכרתי שהם של"
+   },
+   "problem": "The line says \"in the market on my mission, I remembered that it was\". The English is that of Rashi 45.",
+   "fix": "in the market on my mission, I remembered that it was"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another Rashi line",
+   "quote": "in the market on my mission, I remembered that it was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אשליח ככל התורה כולה דאין שליח"
+   },
+   "problem": "The line says the misuse falls on the agent, as in the whole Torah, where there is no agent for a transgression. The English is that of Rashi 36.",
+   "fix": "on the agent, as in the whole Torah, where there is no agent"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-050a-l07].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P19",
+   "quote": "of that same <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-050a-l07",
+    "quote": "אֶלָּא מִסֵּיפָא: וְכֵן אַתָּה מוֹצֵא בְּגִיטֵּי נָשִׁים"
+   },
+   "problem": "The source quoted here is introduced at the foot of 49b with \"mi-ha di-tenan\", the formula for a Mishnah, and the write-up labels it a Mishnah. The shown English calls it a baraita. By P19 the page alone cannot settle it, so the line needs the outside check.",
+   "fix": "of that same mishna",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 655,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

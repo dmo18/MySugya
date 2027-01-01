@@ -1,0 +1,436 @@
+{
+ "reviewId": "mc1-50a-c4",
+ "daf": "50a",
+ "pageReading": "L1-3: 'yakriv oto': coerce until he says 'I want'; words in heart proof, rejected (atonement). L7-11: get and manumission; rejected (mitzvah to heed sages). L11-15: Rav Yosef mistaken-identity case; Abaye: stringency. L15-18: Abaye 'in my heart'; his stipulation. L18-25: Rav Chiyya bar Avin: agent from window/box, owner's me'ila; maybe exempting himself; could say deliberate; not wicked; could say 'I remembered'. L25-28: Rava's case, sold to go up, did not settle, two versions. L28-30: Rav Ashi case, did not go up, two versions; difference: mishap on road. L30-33: Mishnah agent and place. L33-39: same for get; why both. L39-43: vows/blemishes. L44-46: Ketubot duplicate. L46-48: perutah for two women / less for one with gifts; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "perhaps the reason he is not obligated is that he is not believed",
+   "problem": "Rashi says perhaps the reason he is not exempt is that he is not believed.",
+   "fix": "perhaps the reason he is not exempt is that he is not believed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דילמא האי דלא מיפטר משום דלא מהימן הוא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "In one version Rav Ashi says that whoever goes up intends to live there",
+   "problem": "The first case is Rava's; the second case (Rav Ashi) is then wrongly credited to Rava in the same field.",
+   "fix": "Rava says whoever goes up...; Rav Ashi's words are passed down in two versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רבא כל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi",
+   "problem": "The speaker of line 26 is Rava.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רבא כל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava",
+   "problem": "The speaker of this statement is Rav Ashi.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "the two versions of Rava's words differ",
+   "problem": "The two versions in the second case are of Rav Ashi's words.",
+   "fix": "Rav Ashi's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava's two versions use nearly the same words",
+   "problem": "These are Rav Ashi's versions.",
+   "fix": "Rav Ashi's two versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "In the first version of Rav Ashi's words",
+   "problem": "This is Rava's statement.",
+   "fix": "In the first version of Rava's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רבא כל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "the two versions of Rava's words differ",
+   "problem": "These are Rav Ashi's words.",
+   "fix": "Rav Ashi's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "The two versions of Rava's words mean the same thing.",
+   "problem": "These are Rav Ashi's words.",
+   "fix": "Rav Ashi's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Ashi.",
+   "problem": "No ruling for Rav Ashi is on the page, and the resolution says the Gemara does not choose.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "The Mishnah presents two cases, one perutah's worth for two women and less than a perutah's worth for one, with gifts sent afterward.",
+   "problem": "This is the Mishnah of lines 46-48, pasted into the topic on lines 30-39, where it reads as part of the agent topic.",
+   "fix": "Delete the last two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "a man who betroths three women with something worth one perutah",
+   "problem": "The Mishnah says two women.",
+   "fix": "two women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "A man betroths three women",
+   "problem": "Two women.",
+   "fix": "A man betroths two women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The Mishnah presents three cases, one perutah's worth for three women",
+   "problem": "There are two cases, and the first is two women.",
+   "fix": "two cases, one perutah's worth for two women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "one perutah's worth for three women",
+   "problem": "Two women.",
+   "fix": "two women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The Mishnah puts three cases together",
+   "problem": "There are two cases.",
+   "fix": "two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three things given at three times",
+   "problem": "The Mishnah mentions two givings: the betrothal item and the later gifts.",
+   "fix": "two things given at two times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "given for three women",
+   "problem": "Two women.",
+   "fix": "given for two women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "and as for what you said, that he could have exempted himself in another",
+   "problem": "This is line 32's English; line 13 says she did not protest to say 'even so I want'.",
+   "fix": "and did not object, saying, \"Even so I want",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ולא מיחתה לומר"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "mistranslation",
+   "quote": "and did not object, saying, \"Even so I want",
+   "problem": "This is line 13's English.",
+   "fix": "and as for what you said, that he could have exempted himself in another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ודקאמרת היה לו לפטור עצמו בענין"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed direction",
+   "quote": "and the owner is obligated",
+   "problem": "פטור means exempt.",
+   "fix": "and the owner is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ובעל הבית פטור"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S2",
+   "rule": "false statement about the catchword",
+   "quote": "it is a comment of its own",
+   "problem": "The catchword is not a comment of its own; 'not' is missing.",
+   "fix": "it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "אינה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 280,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tractate page references in the shown English (Me'ila 21a, Kiddushin 62a, Gittin 65a, Ketubot 72b) checked from memory only."
+ ]
+}
