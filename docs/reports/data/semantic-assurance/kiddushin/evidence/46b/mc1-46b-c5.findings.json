@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-46b-c5",
+ "daf": "46b",
+ "pageReading": "1: third inference of Rava from R. Ami (begun on 46a): money in general is returned. 1-9: one who betroths his sister, Rav (returned, deposit) and Shmuel (gift), and why he did not say so. 10-13: Ravina's objection from challah separated as flour. 13-17: a ruin may come from the priest's small amount of flour. 17-20: he knows the rule and not the reason. 20-25: let it be terumah, from the perforated vessel; two vessels he listens, one he does not. 25-31: second answer, the householder may eat tevel. 31-34: let him separate again; same answer. 34-37: the bitter cucumber and spoiled melon; proper terumah by Torah law. 37-42: R. Ilai's derivation. 42-43: Rava begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rabbi Ami (continued from 46a)",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבא שמע מינה מדרבי אמי תלת"
+   },
+   "problem": "The three inferences, this one included, are said by Rava, who draws them from Rabbi Ami's words (last lines of 46a).",
+   "fix": "Rava (continued from 46a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 names reversed, P8",
+   "quote": "Rabbi Ami said that three things can be learned from Rava's view",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבא שמע מינה מדרבי אמי תלת"
+   },
+   "problem": "The two names are exchanged: Rabbi Ami says the last one must be worth a perutah, and Rava learns three things from Rabbi Ami. The sentence before it (\"Rava says that she is betrothed only if the last one is worth a perutah\") has the same error.",
+   "fix": "Rabbi Ami says that she is betrothed only if the last one is worth a perutah. Rava said that three things can be learned from Rabbi Ami's view."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, dispute left open given as decided",
+   "quote": "Rava's view is the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רב אמר מעות חוזרים ושמואל אמר מעות מתנה"
+   },
+   "problem": "The page gives no ruling between Rav and Shmuel, and Rava has no stated view in that dispute. The topic's own resolution says it is left standing.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three vessels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בתרי מני צאית בחד מנא לא צאית"
+   },
+   "problem": "The Gemara says two vessels (תרי מני), and Rashi says the perforated and the unperforated are two vessels (שני כלים הם).",
+   "fix": "two vessels"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "From the verse about bearing sin, Rabbi Ilai learns that when one separates from the bad for the good, his terumah is terumah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     42
+    ],
+    "quote": "אלעאי מנין לתורם מן הרעה על היפה"
+   },
+   "problem": "Rabbi Ilai's teaching stands on lines 37 to 42, in the last topic. Nothing in lines 10 to 25 mentions it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מתיב רבינא המפריש חלתו קמח"
+   },
+   "problem": "The objection is raised by Ravina by name, as the what's of the same topic says.",
+   "fix": "Ravina, citing a Mishnah (or: Ravina)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "this is separating from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "דהוה ליה מן החיוב על הפטור"
+   },
+   "problem": "Rashi says from what is obligated for what is exempt (הפטור). As written the contrast that makes the separation fail is gone.",
+   "fix": "separating from what is obligated for what is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the householder thinks so if the priest keeps the flour",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "דאי מעכב לה כהן סבור נתקנה עיסתו"
+   },
+   "problem": "\"If the priest keeps it\" is Rashi's explanation. The Gemara says only that the householder thinks his dough is in order. The next sentence, \"He also explains\", has lost its subject.",
+   "fix": "Rashi explains that the householder thinks so if the priest keeps the flour."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "challah from another place\" - why did they require him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מעות מתנה אלא פקדון וחוזרין"
+   },
+   "problem": "The line says \"that the money is a gift, but a deposit, and it is returned. And this is why he calls the first ones ...\". The English shown is that of entry 46.",
+   "fix": "that the money is a gift, but a deposit, and it is returned. And this is why he calls the first ones, in the case where she eats,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that the money is a gift, but a deposit, and it is returned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "חלה ממקום אחר למה הזקיקוהו"
+   },
+   "problem": "The line says \"challah from another place - why did they require him\". The English shown is that of entry 2.",
+   "fix": "challah from another place\" - why did they require him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "tevel is permitted even to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "וטבל אסור אף לכהן"
+   },
+   "problem": "The Hebrew says tevel is forbidden even to a priest.",
+   "fix": "tevel is forbidden even to a priest"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "since the name of terumah did take effect on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "שטבל הוא שלא חל שם תרומה עליה"
+   },
+   "problem": "The Hebrew says the name of terumah did NOT take effect on it; that is why it is tevel.",
+   "fix": "since the name of terumah did not take effect on it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Mishnah references outside the page",
+  "letters of the print against a scan"
+ ]
+}
