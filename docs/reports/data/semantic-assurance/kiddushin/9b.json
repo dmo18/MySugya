@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "9b",
- "candidateFingerprint": "0c19e23b8a82b5e4cfeea902601b4c5ee4cf647a78e346bdda73df4ac1266f60",
+ "candidateFingerprint": "6bec59663270da404f9b3381563e62097b0aaeec1f29d8faaba317fbcef75d45",
  "layerFingerprints": {
-  "writeup": "000abd07a5c1fc0b8c2f5c8722c00ca260bb6c0b0c458104aa5907fbdca1ffc2",
+  "writeup": "c1b5d86562d11d4a5ee4274bf48ce5d92e5b6a3cfbc639a69b8673a0bcf4f50a",
   "rashiEn": "63b969752a4bb59079205a6a69831c5422b426421e1e027ca10d351420bc7b6f",
   "rashiLink": "7e10bb82f8c3dc39fadb2fc924a305b535e8f97cc2d7a44a3d1a996ef45ee811",
   "segmentEn": "ef318d576454d9aa13d627fcf96a2134df467ca9a6bdb50f463be896c4b3810c",
@@ -126,16 +126,83 @@
     "handback": "1b24a150e29bbb4c4b2ebf07098cdfeb7620c49e48f19e10b9b4da4a36ffff20"
    },
    "ledgerEntries": 336,
-   "ledgerClaims": 490,
+   "ledgerClaims": 490
+  },
+  {
+   "reviewId": "mc1-9b-c3",
+   "contextId": "a4c88546a3f06e00d",
+   "role": "confirmation",
+   "candidateFingerprint": "6bec59663270da404f9b3381563e62097b0aaeec1f29d8faaba317fbcef75d45",
+   "reviewerModel": "opus",
+   "agentId": "a4c88546a3f06e00d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b25ba4f7b2a3a70be1bece2d5dcb5e0d9c10a68902a852d291564aa484ae8cb0",
+    "handback": "580534c0b3c3849a3dd7bee016f47f5fb51c92f0ca2b841ed6de94e6d0ba7305",
+    "key": "52c75b7e74bd6e324b83b6b28e7c8af175324268535d918fbba258289761935d"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c4",
+   "contextId": "aba472424ee4afdce",
+   "role": "confirmation",
+   "candidateFingerprint": "6bec59663270da404f9b3381563e62097b0aaeec1f29d8faaba317fbcef75d45",
+   "reviewerModel": "sonnet",
+   "agentId": "aba472424ee4afdce",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "101a75f5b2ecfec191d5752cd1ced152eee6678156c09bd0c2d9b1d96bc80c7e",
+    "handback": "a2c2fada72521902a68f728b4b0eca4c21b06934dd6d3597ad86874d6f625681",
+    "key": "994687fd370852c5df98650652b3b353a11c7dc4a534d0c2a16ca022c5f20826"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-l2",
+   "contextId": "ac0d3ef44af76baf0",
+   "role": "ledger",
+   "candidateFingerprint": "6bec59663270da404f9b3381563e62097b0aaeec1f29d8faaba317fbcef75d45",
+   "reviewerModel": "sonnet",
+   "agentId": "ac0d3ef44af76baf0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "f935350deccafe76db50f3df591a2ffb651fafb25be0c9532145596c570af35e",
+    "handback": "48b54ffc9bea07588ece7538c4bbc63659595f4ac83aa0dc280f0c9be204cbf9"
+   },
+   "ledgerEntries": 336,
+   "ledgerClaims": 371,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "3fa4a264261c68415cb008ff6ac5cbad674588f9a1021795b98024985107f482",
- "independentRulingsSha256": "71768256883aa7a9c408a6c41321d69f271310b80e3f565952360a62b56b3a63",
+ "adjudicationSha256": "f3705baf1aa338fcd61f4869f2611df6a6a127a43595986980b6b36d8a0b26b7",
+ "independentRulingsSha256": "3ce4d967def0a01a9f14ea40cec36865aeb749cb29467e9a451b0ee46e186a37",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-9b-d1 F12"
@@ -149,5 +216,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what makes the baraita of the ten men an objection to Rabbi, whom each objection attacks, and who is acquired in each case."
+ ]
 }

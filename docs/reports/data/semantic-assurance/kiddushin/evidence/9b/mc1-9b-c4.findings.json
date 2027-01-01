@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-9b-c4",
+ "daf": "9b",
+ "pageReading": "Lines 1-5 whether a betrothal document needs to be for her sake; resolved from 'and she leaves and becomes'. 6-15 Rava and Ravina against Rav Pappa and Rav Sherevya on a document without her consent; Rav Pappa gives both reasons. 15-18 objection, agreed sums, Rav Giddel. 19-22 betrothal by relations: Rabbi Abbahu citing Rabbi Yochanan; Rabbi's verse. 22-29 Rabbi Abba bar Memel, Abaye, Rav Nachman bar Yitzchak. 30-39 what 'and has relations with her' teaches. 39-43 Rabbi's use of 'be'ulat ba'al' and the objection from the baraita.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (transmission reversed)",
+   "quote": "in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "אמר ר' אבהו א\"ר יוחנן"
+   },
+   "problem": "The Hebrew has Rabbi Abbahu saying it in the name of Rabbi Yochanan, not the reverse.",
+   "fix": "Rabbi Abbahu, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong source credited",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "אמר ר' אבהו א\"ר יוחנן"
+   },
+   "problem": "The derivation from 'be'ulat ba'al' is Rabbi Yochanan's (Rashi 55 names him); Rabbi Abbahu only reports it.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira to Rabbi Yochanan; some say Reish Lakish to Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "א\"ל ר' זירא לר' אבהו ואמרי לה ר\"ל לרבי"
+   },
+   "problem": "The two addressees are exchanged.",
+   "fix": "Rabbi Zeira to Rabbi Abbahu; some say Reish Lakish to Rabbi Yochanan"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Giddel, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "אמר רב פפא אימא"
+   },
+   "problem": "'My reason' is Rav Pappa speaking; Rav Giddel is cited only later.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he did not ask her before the writing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "קודם הכתיבה לא נמלך בה"
+   },
+   "problem": "This explanation of the case is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that he did not ask her before the writing"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "According to Rabbi Yochanan, \"be'ulat ba'al\" teaches that he becomes her husband through relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "מלמד שנעשה לה בעל על ידי בעילה"
+   },
+   "problem": "This belongs to the third topic (lines 19 to 22), outside lines 1 to 5.",
+   "fix": "Delete that sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In this discussion, the exact form of \"and has relations with her\" shows that more than one thing is learned from it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     39
+    ],
+    "quote": "שמע מינה תרתי"
+   },
+   "problem": "This is the lesson of the next topic (lines 30 to 39), not of lines 19 to 29.",
+   "fix": "Delete that sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שמע מינה תרתי"
+   },
+   "problem": "The Gemara says two things are learned for Rabbi, not three.",
+   "fix": "two things"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of three sisters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "אחת משתי אחיות"
+   },
+   "problem": "Rashi's case is one of two sisters.",
+   "fix": "one of two sisters"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ור' יוחנן האי ובעלה מאי עביד ליה"
+   },
+   "problem": "No line of the page rules for Rabbi Yochanan.",
+   "fix": ""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "not acceptable to you, that you go looking",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "יציאה בעינן לשמה"
+   },
+   "problem": "The English belongs to line 25. This line says: for leaving we require that it be for her sake, as it is written.",
+   "fix": "'For leaving we require that it be for her sake' - as it is written (Deuteronomy 24), 'and he writes for her': for her sake. 'Becoming betrothed with money"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "For leaving we require that it be for her sake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "אינה מקובלת עליך שאתה מחזר"
+   },
+   "problem": "The English belongs to line 1. This line says: not acceptable to you, that you go looking.",
+   "fix": "not acceptable to you, that you go looking"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "we do require that it be for her sake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לא בעינן שתהא לשמה"
+   },
+   "problem": "Rashi says we do not require it.",
+   "fix": "we do not require that it be for her sake"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "the witnesses are not forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "שהעדים אין רשאין"
+   },
+   "problem": "אין רשאין means the witnesses are not permitted.",
+   "fix": "the witnesses are not permitted"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 380,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Vilna letters against a printed edition"
+ ]
+}
