@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "41a",
- "candidateFingerprint": "8611dc3fea88f06fff4f59a33af5fcb162e2b4ea80e7d981296c408d24da0169",
+ "candidateFingerprint": "f7609dd095178fcabbbf4d2e2ed1c2e5c11f493e69973412943ec9002304af2b",
  "layerFingerprints": {
-  "writeup": "c1451c8dc4397a6f9c7fd68fd8ad6e9dc9cf6947745d9bc6f9fe578c1e65d88e",
+  "writeup": "e454e8d3fc2db6bcc1cc7ee26cda1d579fbf15cead21972cfed37dffe5ae29da",
   "rashiEn": "ee00e81e4dc77fe59322efa2aa9c2527a24a01a1e1ae29bb8b60edaf70ac24fe",
   "rashiLink": "a666c455b579e26db2ac466c9c68a356f296e9df37a6fc1a59ee0336f7bcc88c",
   "segmentEn": "140e8df81ed3324dce275cc3682175e5281529cc4c38a8413acbc426de995ee7",
@@ -145,18 +145,87 @@
     "handback": "68f93faf75171531612a7f47597484a509bbbbcf958cc32c68744e2abac86c49"
    },
    "ledgerEntries": 332,
-   "ledgerClaims": 510,
+   "ledgerClaims": 510
+  },
+  {
+   "reviewId": "mc1-41a-c5",
+   "contextId": "ade9b5b90cd325d84",
+   "role": "confirmation",
+   "candidateFingerprint": "f7609dd095178fcabbbf4d2e2ed1c2e5c11f493e69973412943ec9002304af2b",
+   "reviewerModel": "opus",
+   "agentId": "ade9b5b90cd325d84",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "264d092f555304dc381c2f08e1ada0e255ccd6b70cf8b31393897257dd17954e",
+    "handback": "1da514b8bc0f5d79f131981011112b723121a4d6a0922edbbdab5223c95017d2",
+    "key": "d974697cff03156f1c3ee2f54e1060ef71ee5d9f9452b6fdde9315e6dca34061"
+   }
+  },
+  {
+   "reviewId": "mc1-41a-c6",
+   "contextId": "a5cfa8f7991837039",
+   "role": "confirmation",
+   "candidateFingerprint": "f7609dd095178fcabbbf4d2e2ed1c2e5c11f493e69973412943ec9002304af2b",
+   "reviewerModel": "sonnet",
+   "agentId": "a5cfa8f7991837039",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "394ba7644dab77ab15b3fd80741b414b21b06607e028d31f170c2a6cf3dc8226",
+    "handback": "0df71b1a2e6b6b4c11c34078575f60133f2f92ccc753aeea6e76a19b5558d1ff",
+    "key": "3a0882503cd39041250e9aa5bb10a3a78a38e7e1e2f924b9f1b4479fb5cdecdd"
+   }
+  },
+  {
+   "reviewId": "mc1-41a-l3",
+   "contextId": "ad31cc2e5f26499b4",
+   "role": "ledger",
+   "candidateFingerprint": "f7609dd095178fcabbbf4d2e2ed1c2e5c11f493e69973412943ec9002304af2b",
+   "reviewerModel": "sonnet",
+   "agentId": "ad31cc2e5f26499b4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f49409f538338954bda67bf3b8acf5cb0bcf8effbcab67334d0d645a74ec8a47",
+    "handback": "8fea0da84f2bc8642f8e3e02cffd2856bf4fbb5fc75027636544ef00befdbbe5"
+   },
+   "ledgerEntries": 332,
+   "ledgerClaims": 382,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "721729ec9bbc76417955976b86638c8f5762457f869e61817249733dc366f361",
- "independentRulingsSha256": "8ecbca3225417b078ba6da32630b7108462c6fccd908fc895b39dfeb10e96e54",
+ "adjudicationSha256": "308a96e5050af62b004fb08bc22db1d7923aaa2d4402961f3121c1fc5c4b1ef8",
+ "independentRulingsSha256": "8e5ef700b2c5cd62888fe8a484c6cc749bb96cd2ea9e7a27c7c0f186f80146da",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-41a-c5 F13 (S3), segments[bavakamma-041a-l48].en: Hebrew: עד שיפרט לך הכתוב. Sefaria's English of this line ends with words that belong to the next line, where they stand again. A repetition that changes no meaning; owner layer, logged."
+ ],
  "limitations": [
   "The Sefaria English shown and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "The Hebrew letters were compared with one scan by program and by eye at the flagged spots, not letter by letter by a person.",
@@ -167,6 +236,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found.",
-  "Second version: a note that spoke of two verses now speaks of two parts of one verse."
+  "Second version: a note that spoke of two verses now speaks of two parts of one verse.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: that Abaye speaks of an ox that did not kill, that both the tam and the mu'ad are put to death, what the refuting witnesses testify, why the owner of a herd is liable, and what the question on the verse asks."
  ]
 }
