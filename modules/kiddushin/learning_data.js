@@ -80352,7 +80352,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "The mistake restated",
             speaker: "Gemara, restating the baraita",
-            text: "Rather, I would say that he should pierce the ear on the outside, then place it on the door, and pierce the door opposite his ear. Rashi explains \"on the outside\" as far from the door.",
+            text: "Rather, I would say that he should pierce the ear on the outside, then place it on the door, and pierce the door opposite his ear. Rashi explains \"on the outside\" as far from the door. He adds that the door is then pierced opposite the ear to fulfill the verse \"and you shall take the awl and put it in his ear in the door\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80373,7 +80373,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "\"In his ear and in the door\"",
             speaker: "Baraita",
-            text: "The verse says \"in his ear and in the door\". How is this done? He goes on piercing until he reaches the door.",
+            text: "The verse says \"in his ear and in the door\". How is this done? He goes on piercing until he reaches the door. Rashi explains that he pierces the ear, when he puts it on the door, until he reaches the door.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80606,7 +80606,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "How he acquires himself: Rabbi Meir",
             speaker: "Rabbi Meir",
-            text: "He acquires himself with money through others, and with a document through himself. Rashi explains that the others give the money to the master on condition that the slave be free, and that the slave himself receives the document.",
+            text: "He acquires himself with money through others, and with a document through himself. Rashi explains that the others give the money to the master on condition that the slave be free, and that the slave himself receives the document. Rashi adds that the slave may not receive the money himself, even on condition that his master has no rights in it, because Rabbi Meir holds that a slave can acquire nothing without his master.",
             sourceRefs: [
               {
                 sourceType: "mishnah",
@@ -80863,7 +80863,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why our Mishnah leaves it out",
             speaker: "Gemara",
-            text: "And our tanna? He teaches what does not work for movable goods, and does not teach what does work for movable goods.",
+            text: "And why does our tanna, the tanna of the Mishnah, not teach exchange? He teaches what does not work for movable goods, and does not teach what does work for movable goods. Rashi explains that exchange works for other movable goods too, so he did not need to teach it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80884,7 +80884,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "A slave is acquired by pulling",
             speaker: "Shmuel",
-            text: "A Canaanite slave is acquired by pulling. How? If he took hold of him by force and he came to him, he acquired him. If he called him and he came to him, he did not acquire him.",
+            text: "A Canaanite slave is acquired by pulling. How? If the buyer took hold of the slave by force and the slave came to him, the buyer acquired him. If the buyer called the slave and the slave came to him, the buyer did not acquire him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80920,7 +80920,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He lists what works for land too",
             speaker: "Gemara",
-            text: "He teaches what works for both land and movable goods. Pulling works for movable goods but not for land, so he did not teach it.",
+            text: "He teaches what works for both land and movable goods. Pulling works for movable goods but not for land, so he did not teach it. Rashi explains that exchange does apply to land, so he taught it with the rest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80977,7 +80977,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Calling an animal is pulling",
             speaker: "Baraita",
-            text: "How is it done by pulling? He calls it and it comes, or he hit it with a stick and it ran before him. Once it has lifted a foreleg and a hind leg, he acquired it.",
+            text: "How is it done by pulling? He calls it and it comes, or he hit it with a stick and it ran before him. Once it has lifted a foreleg and a hind leg, he acquired it. This is brought against Shmuel, who said that calling a slave does not acquire him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81132,7 +81132,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Chazaka of a slave: acts of service, and lifting",
-          whats: "A baraita explains how chazaka of a slave is done. If the slave untied the buyer's shoe, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, the buyer acquired him. Rashi explains that it is the slave who does these acts for the buyer. Rabbi Shimon says that chazaka should not be greater than lifting, since lifting acquires in every place. Rav Ashi explains the dispute: the first opinion means that when the slave lifts his master he is acquired, but when the master lifts the slave he is not, and Rabbi Shimon replies to this. The Gemara then asks whether a maidservant should be acquired through relations. It answers that the rule was said where one benefits and the other suffers, and here both benefit. A further question about relations in an atypical manner is answered by Rav Achai bar Adda of Acha.",
+          whats: "A baraita explains how chazaka of a slave is done. If the slave untied the buyer's shoe, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, the buyer acquired him. Rashi explains that it is the slave who does these acts for the buyer. Rabbi Shimon says that chazaka should not be greater than lifting, since lifting acquires in every place. Rav Ashi explains the dispute: the first opinion means that when the slave lifts his master he is acquired, but when the master lifts the slave he is not, and Rabbi Shimon replies that lifting acquires in every place, so a master who lifts the slave does acquire him. The Gemara then asks whether a maidservant should be acquired through relations. It answers that the rule was said where one benefits and the other suffers, and here both benefit. A further question about relations in an atypical manner is answered by Rav Achai bar Adda of Acha.",
           hint: "If a slave lifts his new master, who has acquired whom?"
         },
         learning: {
@@ -81168,7 +81168,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "How is chazaka done?",
             speaker: "Baraita",
-            text: "If he untied his shoe for him, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, he acquired him. Rashi explains that the slave does these acts for the buyer.",
+            text: "If the slave untied the buyer's shoe for him, carried his things after him to the bathhouse, undressed him, washed him, rubbed him with oil, scraped him, dressed him, put on his shoes or lifted him, the buyer acquired him. Rashi explains that the slave does these acts for the buyer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81231,7 +81231,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Two kinds of lifting",
             speaker: "Rav Ashi",
-            text: "If the slave lifted his master, the master acquired him. If his master lifted the slave, he did not acquire him. To this Rabbi Shimon said: Chazaka should not be greater than lifting, for lifting acquires in every place.",
+            text: "If the slave lifted his master, the master acquired him. If the master lifted the slave, the master did not acquire him. To this Rabbi Shimon said: Chazaka should not be greater than lifting, for lifting acquires in every place. So Rabbi Shimon disagrees with the first opinion: since lifting acquires in every place, a master who lifts the slave does acquire him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81279,7 +81279,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Both benefit",
             speaker: "Gemara",
-            text: "When we said it, this one benefits and that one suffers. Here, this one benefits and that one benefits.",
+            text: "We said this where one benefits and the other suffers. Here, in relations, both benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81300,7 +81300,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Relations in an atypical manner",
             speaker: "Gemara",
-            text: "If it was in an atypical manner, what is there to say?",
+            text: "If it was in an atypical manner, what is there to say? The question assumes that here the two do not both benefit, so the answer just given would not apply and she should be acquired.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81330,7 +81330,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "The verse compares the two",
             speaker: "Rav Achai bar Adda of Acha",
-            text: "Furthermore, it is written \"lyings with a woman\": the verse compared the typical manner with the atypical manner.",
+            text: "Furthermore, it is written \"lyings with a woman\": the verse compared the typical manner with the atypical manner. So here too both are taken to benefit, and she is not acquired through relations.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81453,7 +81453,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "What was Mar Zutra doing when he told the sick man's slave to take off his shoes?",
-          coreTension: "The convert has no heirs and is about to die. Rashi explains that once his property is ownerless, the slave could acquire himself.",
+          coreTension: "The convert has no heirs and is about to die. Rashi explains that once his property is ownerless, a slave who is an adult could acquire himself.",
           coreMove: "Mar Zutra tells the slave to do two acts of service, taking off his shoes and bringing them to the house, while his master is still alive.",
           resolution: "Some say that the slave was an adult. Rashi explains that Mar Zutra acted before the death so that the slave would not be without a master even for one moment.",
           takeaway: {
@@ -81478,7 +81478,7 @@ const DAF_CONTENT = {
             type: "incident",
             label: "A convert without heirs falls ill",
             speaker: "Gemara",
-            text: "Rabbi Yehuda of India was a convert who had no heirs. He fell ill, and Mar Zutra came in to ask about him.",
+            text: "Rabbi Yehuda of India was a convert who had no heirs. He fell ill, and Mar Zutra came in to ask about him. The lack of heirs matters because his property would become ownerless at his death. Rashi speaks of the slave acquiring himself \"from ownerless property\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -81499,7 +81499,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "\"Take off my shoes\"",
             speaker: "Mar Zutra",
-            text: "He saw that the sick man's condition was very grave, and said to his slave, \"Take off my shoes and bring them to the house.\" Rashi explains that he spoke to the convert's slave and meant to acquire him through chazaka, so that he would be in his service when his master died.",
+            text: "Mar Zutra saw that the sick man's condition was very grave, and said to the slave, \"Take off my shoes and bring them to the house.\" Rashi explains that he spoke to the convert's slave and meant to acquire him through chazaka, so that he would be in his service when his master died.",
             sourceRefs: [
               {
                 sourceType: "gemara",
