@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-76a-c3",
+ "daf": "76a",
+ "pageReading": "Line 1 ends a statement begun on 75b (payment of the double). 1-4 Mishnah quoted: stole, consecrated, then slaughtered or sold; Gemara: granted no liability for slaughter, but 4-5 let him be liable for consecrating, as a sale to Heaven. 5-7 suggestion: Rabbi Shimon; 7-8 rejected. 8-10 suggestion by the Gemara: lesser sanctity, Rabbi Yosei HaGelili; 10-15 rejected. 15-20 no difference between offerings; Reuven's ox stays Reuven's. 21-26 Rabbi Shimon should have said the opposite; 26-33 he speaks of one who steals hekdesh from the owner's house, by the verse. 33-36 unfit slaughter question; 36-37 Rav Dimi: inside, for the owner; 37-39 principal returned, Rabbi Yitzchak bar Avin: blood spilled; 39-40 Ravin: not for the owner. 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "It rejects that he is not liable for the slaughter",
+   "problem": "The Gemara grants (bishlama) that he is not liable for the slaughter and gives the reason; it does not reject it. Step 3 says it is understood.",
+   "fix": "It accepts that he is not liable for the slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשלמא אטביחה לא מחייב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: they, the witnesses, pay the double",
+   "problem": "This explanation is Rashi's comment. The Gemara on this amud has only the words \"the payment of the double\".",
+   "fix": "Rashi explains: they, the witnesses, pay the double, and he, the thief, pays three besides the principal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "משלמין את הכפל והוא משלם שלשה לבד הקרן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, in the name of Rav (continued from 75b)",
+   "problem": "This is the Gemara's own second suggestion. The statement continued from 75b ended with the first words of line 1.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא הכא במאי עסקינן בקדשים קלים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3 ruling not on the page",
+   "quote": "The halacha follows Rabbi Shimon.",
+   "problem": "No line of this topic rules like Rabbi Shimon; the attempt to explain the Mishnah by his view is rejected.",
+   "fix": "Leave the field empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוי רישא לאו ר\"ש"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "explained by the Mishnah \"and it was stolen from the house of the man\"",
+   "problem": "The quoted words are a verse, which the Gemara applies; they are not a Mishnah.",
+   "fix": "explained by the verse \"and it was stolen from the house of the man\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "קרינא ביה וגונב מבית האיש"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three reports differ on whether it was done for the sake of the owner.",
+   "problem": "There are two reports, Rav Dimi's and Ravin's, as the sentence before says (\"both reports\").",
+   "fix": "The two reports differ on whether it was done for the sake of the owner.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     40
+    ],
+    "quote": "כי אתא רבין אמר רבי יוחנן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The case has to pass three tests at once",
+   "problem": "Only two requirements are raised on the page and in this very sentence: a fit slaughter, and a principal not returned.",
+   "fix": "The case has to pass two tests at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "והרי חזרה קרן לבעלים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rabbi Shimon applies the words \"and it was stolen from the house of the man\" to stolen offerings",
+   "problem": "The application of the verse stands on lines 29-33 in the previous topic and is not part of the discussion on lines 33-40.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "קרינא ביה וגונב מבית האיש"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "But this does seem right to me",
+   "problem": "Rashi says the explanation does not seem right to him, and then argues against it.",
+   "fix": "acquire it. But this does not seem right to me, for about a slaughter like this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ולא נהירא לי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "by the owner. For since the owner bears the responsibility, when he slaughters, it is the owner's animal that he",
+   "problem": "The English belongs to entry 55. This line says that he could not teach liability after the consecration.",
+   "fix": "teach a case of liability after he consecrated it. \"Let him distinguish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "למיתני חיובא בתר דאקדיש"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "teach a case of liability after he consecrated it. \"Let him distinguish",
+   "problem": "The English belongs to entry 29. This line gives the reason: the owner bears the responsibility, so the thief slaughters the owner's animal.",
+   "fix": "by the owner. For since the owner bears the responsibility, when he slaughters, it is the owner's animal that he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "דכיון דחייב בעלים באחריות כי קא טבח דמריה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "Rabbi Shimon does not hold him exempt, not",
+   "problem": "The Hebrew says that Rabbi Shimon does not hold him liable.",
+   "fix": "or for a donation, Rabbi Shimon does not hold him liable, not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "לא מחייב ליה ר\"ש"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 445,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; readings of other editions"
+ ]
+}
