@@ -1,0 +1,158 @@
+{
+ "reviewId": "mc1-76b-c4",
+ "daf": "76b",
+ "pageReading": "L1: Reish Lakish (continued from 76a) blemished outside. L2-4: R. Elazar asks: for R. Yochanan sprinkling permits, for Reish Lakish redemption. L4-6: a statement of R. Shimon escaped him. L6-11: baraita on notar and food impurity, before and after sprinkling. L12-13: means fit for sprinkling. L13-19: time in day or not; so standing to be sprinkled is as sprinkled. L19-20: source for redemption begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וריש לקיש אמר"
+   },
+   "problem": "The blemished-animals answer is Reish Lakish's. Rav Dimi and Reish Lakish are interchanged, and the background item likewise credits Reish Lakish with the report of Rabbi Yochanan (for the sake of the owner) that is Rav Dimi's.",
+   "fix": "Reish Lakish for the blemished-animals case; in the background item, Rav Dimi and Ravin reported Rabbi Yochanan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אישתמיטתיה הא"
+   },
+   "problem": "The page states no ruling; it only answers Rabbi Elazar's questions.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לפני זריקה קודם שנראה לזריקה לאחר"
+   },
+   "problem": "There are two cases, before and after it was fit for sprinkling.",
+   "fix": "the two cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the meat was not forbidden for eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ולא ניתר באכילה"
+   },
+   "problem": "Rashi says the meat was not permitted for eating; the text says the opposite.",
+   "fix": "the meat was not permitted for eating"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "their blood was sprinkled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא נזרק דמן"
+   },
+   "problem": "The Hebrew says their blood was not sprinkled.",
+   "fix": "their blood was not sprinkled and [the meat] was not permitted for eating, it cannot"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "even if it became permitted afterward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ואפילו נאסר לאחר כן"
+   },
+   "problem": "Rashi says 'even if it became forbidden afterward'.",
+   "fix": "and even if it became forbidden afterward, it receives"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "in the last discussion of tractate Temurah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שחיטתן היתר בחוץ"
+   },
+   "problem": "The English of Rashi lines 1 and 12 is swapped.",
+   "fix": "Swap the two English lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 127,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Menahot 101b reference in the shown English (not on this page)"
+ ]
+}

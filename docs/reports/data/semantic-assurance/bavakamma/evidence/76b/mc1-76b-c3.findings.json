@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-76b-c3",
+ "daf": "76b",
+ "pageReading": "1: Reish Lakish: the case is blemished animals slaughtered outside. 2-4: Rabbi Elazar wonders: for Rabbi Yochanan the sprinkling permits, for Reish Lakish the redemption. 4-6: the Gemara: Rabbi Shimon's rule escaped him, what stands to be sprinkled or redeemed is as if it was. 6-11: source for sprinkling: baraita of Rabbi Shimon on leftover before and after sprinkling. 11-18: Gemara: before or after it was fit for sprinkling, no time or time in the day. 18-19: conclusion. 19-21: source for redemption begins, cut off at \"heifer\".",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "is it the slaughter that forbids?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לר' יוחנן שחיטה מתרת"
+   },
+   "problem": "Rabbi Elazar asks whether the slaughter permits, not forbids.",
+   "fix": "is it the slaughter that permits?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "תהי בה רבי אלעזר לר' יוחנן שחיטה מתרת והלא זריקה מתרת לריש לקיש שחיטה מתרת והלא פדייה מתרת"
+   },
+   "problem": "This is Rabbi Elazar's second challenge, raised against Reish Lakish; Reish Lakish does not say it.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אישתמיטתיה הא דרבי שמעון"
+   },
+   "problem": "No halacha is ruled on this page, and nothing prefers Rabbi Yochanan over Reish Lakish; both are defended.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "יש נותר שהוא מטמא טומאת אוכלין ויש נותר שאינו מטמא"
+   },
+   "problem": "There are two cases: leftover that can receive food impurity and leftover that cannot.",
+   "fix": "the two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that for Rabbi Shimon food means what you can give others to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "איסורי הנאה אין מטמאין טומאת אוכלין"
+   },
+   "problem": "The Gemara says nothing of this; it is Rashi who explains Rabbi Shimon's reason.",
+   "fix": "Rashi explains that for Rabbi Shimon food means what you can give others to eat"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "קודם שנראה לזריקה לן מאי היא דלא הויא שהות ביום"
+   },
+   "problem": "The question \"what is it?\" and the answer about sunset are the Gemara's explanation of the baraita, in Aramaic, not part of Rabbi Shimon's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 misplaced sentence",
+   "quote": "Rabbi Shimon considers whatever stands to be sprinkled as sprinkled, and whatever stands to be redeemed as redeemed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "וכל העומד לפדות כפדוי דמי"
+   },
+   "problem": "This is the takeaway of the first topic. It is true of lines 18 to 20, but it is not part of this insight about \"after sprinkling\", and the proof for redemption is cut off here.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "their slaughter outside is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שחיטתן היתר בחוץ"
+   },
+   "problem": "היתר means permitted; the English says the opposite.",
+   "fix": "their slaughter outside is permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that may be eaten\" - food that you can give to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לפדיון משנשחטו דשמעינן ליה לרבי"
+   },
+   "problem": "The English belongs to entry 19. This line says: for redemption once they have been slaughtered, for we have heard that Rabbi [Shimon ben Lakish].",
+   "fix": "for redemption once they have been slaughtered, for we have heard that Rabbi"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for redemption once they have been slaughtered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אשר יאכל אוכל שאתה יכול להאכילו"
+   },
+   "problem": "The English belongs to entry 10. This line says: \"that may be eaten\", food that you can give to eat.",
+   "fix": "that may be eaten\" - food that you can give to eat"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so that it was standing to be sprinkled that day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דלאו עומד לזרוק ביום הוה"
+   },
+   "problem": "The negative is missing: it was not standing to be sprinkled that day.",
+   "fix": "so that it was not standing to be sprinkled that day"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-076b-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold gloss",
+   "quote": "after the time allotted for its consumption",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-076b-l06",
+    "quote": "נותר שהוא מטמא"
+   },
+   "problem": "The Hebrew has only the one word notar; the words that define it are printed bold as if translated. The meaning is right.",
+   "fix": "Set the definition in plain type.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 261,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 11
+ },
+ "notChecked": []
+}
