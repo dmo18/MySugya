@@ -24,7 +24,7 @@ from the baseline.
 
 <!-- rashi-status-summary:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit) -->
 - Current VERSION: 15.1022
-- Generated from commit: b4b91ed9 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
+- Generated from commit: 6c884427 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
 - Total scaffold-debt entries (all rules, current inventory): 0
 - Unique affected daf: 0
 - Tracked daf in status table: 93 (93 resolved, 0 open)
@@ -64,99 +64,99 @@ Context on the two rule families tracked in the table:
 <!-- scaffold-status-table:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit rows) -->
 | daf | contaminated | total | severity | task recommendation | status | last verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | b4b91ed9 |
-| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | b4b91ed9 |
-| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | b4b91ed9 |
-| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | b4b91ed9 |
-| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | b4b91ed9 |
-| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | b4b91ed9 |
-| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
-| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | b4b91ed9 |
+| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 6c884427 |
+| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 6c884427 |
+| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 6c884427 |
+| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 6c884427 |
+| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 6c884427 |
+| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 6c884427 |
+| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 6c884427 |
+| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 6c884427 |
 <!-- scaffold-status-table:end -->
 
 The remediation campaign runs one daf per PR (order and per-batch bounds in
