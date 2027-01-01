@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-78a-c5",
+ "daf": "78a",
+ "pageReading": "Lines 1-4: objection (from 77b): offerings too have \"ox or sheep\", so include kilayim; the latter part excludes, so the first too; on the contrary. 4-9: two exclusions are needed (kilayim, nidmeh), two inclusions are not. 9-16: what is Rava's \"seh\" rule for? Not offerings (explicit), not the tithe (\"under\" from offerings), not the firstborn (\"passing\" from the tithe; or \"firstborn of an ox\" excludes even nidmeh). 16-19: for redeeming a firstborn donkey, with a Mishnah. 19-26: for Rabbi Elazar, who permits kilayim there, it is for a non-kosher animal born of a kosher mother and non-kosher father, not like Rabbi Yehoshua, who learns it from \"seh of sheep and seh of goats\". 26-27: can such a pregnancy happen? Yes, for we hold; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P7",
+   "quote": "kilayim do come from the two of them",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "אין כלאים באים משניהם"
+   },
+   "problem": "Rashi says that kilayim do NOT come from these two (an ox and a sheep); the \"not\" is missing.",
+   "fix": "kilayim do not come from the two of them"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "which teaches \"one may not redeem with kilayim\" is from here",
+   "hebrew": {
+    "src": "r",
+    "lines": 12,
+    "quote": "אלא צאן קאמר רבא דפסול"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says: but rather \"flock\"; Rava says that it is disqualified. But.",
+   "fix": "but rather \"flock\", Rava says [on this suggestion] that it is disqualified. But"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "but rather \"flock\", Rava says [on this suggestion] that it is disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "דקתני אין פודין בכלאים מהכא הוא"
+   },
+   "problem": "The English belongs to Rashi line 12. This line says that the Mishnah's ruling not to redeem with kilayim is from here.",
+   "fix": "which teaches \"one may not redeem with kilayim\" is from here."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "which is permitted to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "דאסור באכילה דכתיב"
+   },
+   "problem": "Rashi says the offspring is forbidden to eat.",
+   "fix": "which is forbidden to eat"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The Gemara finds two uses for Rava's rule: redeeming a firstborn donkey",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     23
+    ],
+    "quote": "איתמר דרבא לענין פטר חמור"
+   },
+   "problem": "The uses of Rava's rule stand on lines 16-23, in the third topic. This topic (lines 1-9) never mentions the rule.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "None of the four suggestions is accepted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "אי לקדשים בהדיא כתיב בהו"
+   },
+   "problem": "The Gemara tries three laws: offerings, the tithe and the firstborn. The other fields also name three.",
+   "fix": "None of the three suggestions is accepted."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אלא כי איתמר דרבא לענין פטר חמור"
+   },
+   "problem": "It is the Gemara that says where Rava's rule was said. The Mishnah is quoted only in the next step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua permits kilayim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     25
+    ],
+    "quote": "ולרבי אלעזר דמתיר בכלאים"
+   },
+   "problem": "The two names are exchanged throughout the topic. Rabbi Elazar permits kilayim for the donkey and applies Rava's rule to the non-kosher offspring; \"not like Rabbi Yehoshua\", who learns it from \"seh of sheep and seh of goats\" (lines 23-25). The page summary has it right.",
+   "fix": "Exchange the names back in all these fields: Rabbi Elazar permits kilayim; Rabbi Yehoshua learns from \"seh of sheep and seh of goats\"."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the question: was there a need to exclude such a case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "דאיצטריך למעוטי והא קיימא לן"
+   },
+   "problem": "The Gemara asks only whether a kosher animal can become pregnant from a non-kosher one. That there would then be no need to exclude it, since we hold that it never happens, is Rashi's explanation.",
+   "fix": "Rashi explains the question: was there a need to exclude such a case"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     24
+    ],
+    "quote": "איתמר דרבא לענין פטר חמור"
+   },
+   "problem": "No line states a halacha like Rava; the topic only asks where his rule applies and is cut off.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 322,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": []
+}
