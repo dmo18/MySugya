@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-80a-c3",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: end of the baraita from 79b: a butcher may buy and slaughter or buy and keep, but not keep the last one thirty days. Lines 2-7: Rabban Gamliel is asked about raising and says permitted; the Gemara objects from the Mishnah and corrects the question to keeping for a while, tied to the bed and not in the herd. Lines 7-18: baraita of the pious man, the goat and his friends; his one sin. Lines 18-23: Rabbi Yishmael gives two reasons for the fall of his father's house: grazing in forests (with a small field crossed) and judging money cases alone. Lines 23-34: baraita: shepherd who repented, convert with dogs and pigs, one who vowed; the woman's oath, which the Sages read as meant for a suitable man. Lines 34-39: the baraita adds small wild animals; Rabbi Yishmael permits animals that clean the house; what chuldot sena'im are. Lines 39-43: Rav on Babylonia, Rav Adda bar Ahava and Rav Huna, Chova, second version. Lines 43-45: Rav, Shmuel and Rav Asi at a celebration; Rav does not enter before Shmuel; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The passage places three accounts side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ת\"ר מעשה בחסיד אחד"
+   },
+   "problem": "There are two accounts here, the pious man and Rabbi Yishmael's family, as the sentence itself goes on to list.",
+   "fix": "The passage places two accounts side by side"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yishmael gives three reasons for the destruction of his father's household",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שהיו מרעין בחורשין ודנין דיני ממונות ביחיד"
+   },
+   "problem": "He gives two reasons: grazing in the forests and judging money cases with a single judge.",
+   "fix": "Rabbi Yishmael gives two reasons"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three things does Rabbi Yishmael name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שהיו מרעין בחורשין ודנין דיני ממונות ביחיד"
+   },
+   "problem": "He names two things, and the quiz answer itself lists two.",
+   "fix": "Which two things does Rabbi Yishmael name"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "Rabbi Yishmael permits raising the animals on his list because they clean the house.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מגדלין כלבים כופרין וחתולים וקופין וחולדות"
+   },
+   "problem": "This is the content of lines 36-37, a later topic. This topic (lines 7-23) has no list of permitted animals.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The man's friends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "והביאו לו עז וקשרו לו בכרעי המטה"
+   },
+   "problem": "The baraita tells this. The friends come in only later (lines 11-12) and are shocked to see the goat.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabban Gamliel forbids keeping one tied to the bed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר להן מותר ובלבד שלא תצא ותרעה בעדר אלא קושרה"
+   },
+   "problem": "Rabban Gamliel permits keeping an animal tied to the bed. The reversal also destroys the point of the following \"but\".",
+   "fix": "Rabban Gamliel permits keeping one tied to the bed"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that just as one may not raise small domestic animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כשם שאמרו אין מגדלין בהמה דקה כך אמרו אין מגדלין חיה דקה"
+   },
+   "problem": "This is the baraita that began with \"the Sages taught\", not a Mishnah. The topic's own first step and misconception call it a baraita.",
+   "fix": "The baraita says that just as"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 ruling not on the page; P3",
+   "quote": "Rabbi Yishmael's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ר' ישמעאל אומר מגדלין כלבים כופרין"
+   },
+   "problem": "The page states no ruling between the first statement and Rabbi Yishmael, and the topic's resolution says that the Gemara does not state one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "In these cases one is not made to act at once: the sellers sell little by little, and the one who vowed waits for what suits him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אלא מוכר על יד על יד"
+   },
+   "problem": "This sentence describes the topic of lines 23-34. Nothing in lines 39-45 speaks of sellers or of a vow.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "he was able",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "לא היה יכול"
+   },
+   "problem": "The negative is dropped. Rashi says he was not able to catch his breath.",
+   "fix": "he was not able"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "that it is permitted to raise them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דאסור לגדלן"
+   },
+   "problem": "Rashi says the Mishnah forbids raising dogs and pigs.",
+   "fix": "that it is forbidden to raise them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "we translate [into Aramaic] as \"purkan\", which is like \"redemption\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "אחרינא הוא בא ולמדנו להזהר בכך"
+   },
+   "problem": "The English belongs to line 42. This line gives the other explanation of \"since Rav came\": he taught us to be careful about this.",
+   "fix": "explanation: he came and taught us to be careful about this,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he came and taught us to be careful about this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מתרגמינן פורקן כמו פדיון: רב לא עייל"
+   },
+   "problem": "The English belongs to line 37. This line explains the word yeshua through its Aramaic translation and opens the next comment.",
+   "fix": "we translate [into Aramaic] as \"purkan\", which is like \"redemption\". \"Rav did not enter"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 600,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Old French word in Rashi 7 and the cross reference to 83a in the shown English of l23 cannot be checked from the packet."
+ ]
+}
