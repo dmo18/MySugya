@@ -73040,7 +73040,7 @@ const DAF_CONTENT = {
   "20b": {
     canonicalRef: "Bava Kamma 20b",
     daf: "20b",
-    summary: "The amud opens with the claim \"But you had benefit!\", and Rami bar Chama answers the question from a mishna. Rava objects that in the mishna one person benefits and the other loses, while here one benefits and the other does not lose. The Gemara then tries four sources: two about fencing around another person's field, and two about a house and an upper story that fell. Two of them seem to show that one who benefits without causing a loss is liable, and two that he is exempt, but the Gemara answers that each case is different. The question is sent to Rabbi Ami and to Rabbi Chiyya bar Abba, and Rabbi Chiyya bar Abba says that he has not found a reason to send back. Rav Kahana and Rabbi Abbahu report opposite rulings from Rabbi Yochanan. Rav Pappa explains that Rabbi Abbahu's report was only an inference from Rabbi Yochanan's silence, and the amud ends in the middle of a statement of Rabbah about consecrated property.",
+    summary: "The amud opens with the claim \"But you had benefit!\", and Rami bar Chama answers the question from a mishna. Rava objects that in the mishna one person benefits and the other loses, while here one benefits and the other does not lose. The Gemara then tries four sources: two about fencing around another person's field, and two about a house and an upper story that fell. Two of them seem to show that one who benefits without causing a loss is liable, and two that he is exempt, but the Gemara answers that each case is different. The question is sent to Rabbi Ami, who answers that no loss was caused, and to Rabbi Chiyya bar Abba, who says that he has not found a reason to send back. Rav Kahana and Rabbi Abbahu report opposite rulings from Rabbi Yochanan. Rav Pappa explains that Rabbi Abbahu's report was only an inference from Rabbi Yochanan's silence, and the amud ends in the middle of a statement of Rabbah about consecrated property.",
     sugyot: [
       {
         id: "bavakamma-020b-s01",
@@ -73055,7 +73055,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"It is our mishna\": does the mishna answer the question?",
-          whats: "The amud opens with the claim \"But you had benefit!\" Rashi explains: were it not for my courtyard, you would have rented another. Rami bar Chama says that the answer is in the mishna, but he will say which mishna only after he is served. Rav Chisda takes Rami bar Chama's scarf and folds it for him. Rami bar Chama then quotes: \"If it benefited, it pays for what it benefited.\" Rava remarks that the question is not like the mishna, and yet the answer was accepted from him: in the mishna one benefits and the other loses, and here one benefits and the other does not lose. The Gemara explains Rami bar Chama: produce in the public domain is ordinarily made ownerless by its owner.",
+          whats: "The amud opens with the claim \"But you had benefit!\" Rashi explains: were it not for my courtyard, you would have rented another. Rami bar Chama says that the answer is in the mishna, but he will say which mishna only after he is served. Rav Chisda takes Rami bar Chama's scarf and folds it for him. Rami bar Chama then quotes: \"If it benefited, it pays for what it benefited.\" Rava remarks that the question is not like the mishna, and yet Rav Chisda accepted the answer from him: in the mishna one benefits and the other loses, and here one benefits and the other does not lose. The Gemara explains Rami bar Chama: produce in the public domain is ordinarily made ownerless by its owner.",
           hint: "Is the case in the mishna, where someone pays for a benefit, really like the case that was asked about?"
         },
         learning: {
@@ -73091,7 +73091,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "\"But you had benefit!\"",
             speaker: "Rav Chisda (continued from 20a)",
-            text: "This is the claim made to the one who lived in the courtyard: \"But you had benefit!\" Rashi explains: were it not for my courtyard, you would have rented another.",
+            text: "This is what the owner may be able to claim from the one who lived in his courtyard: \"But you had benefit!\" Rashi explains: were it not for my courtyard, you would have rented another.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73157,7 +73157,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The cases are not alike",
             speaker: "Rava",
-            text: "How little a man is troubled when his Master helps him! Although it is not like the mishna, he accepted it from him. In the one case this one benefits and that one loses, and in the other this one benefits and that one does not lose.",
+            text: "How little a man is troubled when his Master helps him! Although the question is not like the mishna, Rav Chisda accepted the answer from him. In the mishna one benefits and the other loses, and in the question one benefits and the other does not lose. Rashi explains that the man who was helped is Rami bar Chama, and that Rav Chisda raised no objection to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73184,7 +73184,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Produce in the public domain",
             speaker: "Gemara, explaining Rami bar Chama",
-            text: "And Rami bar Chama? The mishna's case is one who benefited from another person's produce in the public domain. Ordinarily, produce in the public domain is made ownerless by its owner. Rashi explains that the owner was not made to lose anything, since the produce was going to be lost in the end.",
+            text: "And Rami bar Chama? The mishna's case is a benefit from another person's produce in the public domain (the background to this topic tells who benefited). Ordinarily, produce in the public domain is made ownerless by its owner. Rashi explains that the owner was not made to lose anything, since the produce was going to be lost in the end.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73204,7 +73204,8 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (20a): Rav Chisda told Rami bar Chama of a question. If one lives in another person's courtyard without his knowledge, must he pay him rent? The case is a courtyard that is not up for rent and a man who usually rents. He may say, \"What loss did I cause you?\", or perhaps the other may answer him."
+          "Background from the previous amud (20a): Rav Chisda told Rami bar Chama of a question. If one lives in another person's courtyard without his knowledge, must he pay him rent? The case is a courtyard that is not up for rent and a man who usually rents. He may say, \"What loss did I cause you?\", or perhaps the other may answer him.",
+          "Background from the previous amud (20a): the mishna that Rami bar Chama quotes speaks of an animal that ate another person's produce in the public domain. If the animal benefited, its owner pays for what it benefited."
         ],
         misconceptions: [
           {
@@ -73319,7 +73320,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Three sides",
             speaker: "Mishna",
-            text: "If one surrounds another person on three sides, and fenced the first, the second and the third, he is not made to pay. Rashi explains: what use is it to Shimon, when his field is open on the fourth side?",
+            text: "If one surrounds another person on three sides, and fenced the first, the second and the third, the surrounded person is not made to pay. Rashi calls the one who surrounds Reuven and the surrounded person Shimon, and explains: what use is it to Shimon, when his field is open on the fourth side?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73346,7 +73347,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "The fourth side",
             speaker: "Gemara",
-            text: "But with the fourth he is made to pay. Conclude from this that when this one benefits and that one does not lose, he is liable. Rashi explains that Shimon benefits and Reuven does not lose, since he has to fence his field.",
+            text: "But with the fourth, the surrounded person is made to pay. Conclude from this that when this one benefits and that one does not lose, he is liable. Rashi explains that Shimon benefits and Reuven does not lose, since he has to fence his field.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73544,7 +73545,7 @@ const DAF_CONTENT = {
           resolution: "Neither inference settles the question. Each time the Gemara answers, \"It is different there.\"",
           ahaMoment: "The inference that he is exempt rests on what the mishna leaves out: it mentions his expenses and does not mention rent.",
           learningBlocker: "The owner of the house owes the expenses, but the rent would be owed by the other man, the one who lives there. Rashi explains that he is given all his expenses, with no rent taken off.",
-          memoryAnchor: "Expenses, yes; rent, no; and black walls.",
+          memoryAnchor: "Expenses only, or rent too? Look at the black walls.",
           takeaway: {
             type: "conceptual",
             text: "The Gemara sets both inferences aside: in one the house is bound to the upper story, and in the other the walls are blackened."
@@ -73567,7 +73568,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The house and the upper story",
             speaker: "Mishna",
-            text: "A house and an upper story belonging to two people fell. The owner of the upper story told the owner of the house to build, and he does not want to. The owner of the upper story builds the house and lives in it until the owner of the house gives him his expenses.",
+            text: "A house and an upper story belonging to two people fell. The owner of the upper story told the owner of the house to build, and the owner of the house does not want to. The owner of the upper story builds the house and lives in it until the owner of the house gives him his expenses.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73594,7 +73595,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Expenses but no rent",
             speaker: "Gemara",
-            text: "The mishna makes the owner of the house pay him his expenses, but rent for living there is not charged. Conclude from this that when this one benefits and that one does not lose, he is exempt. Rashi explains that no rent is taken off his expenses, that he would have had to rent another place, and that the owner of the house did not want to build it anyway.",
+            text: "The mishna makes the owner of the house pay the owner of the upper story his expenses, but rent for living there is not charged. Conclude from this that when this one benefits and that one does not lose, he is exempt. Rashi explains that no rent is taken off his expenses, that he would have had to rent another place, and that the owner of the house did not want to build it anyway.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73615,7 +73616,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The house is bound to the upper story",
             speaker: "Gemara",
-            text: "It is different there, because the house is bound to the upper story. Rashi explains that the house must bear the upper story, and so this man is within his rights to live in it.",
+            text: "It is different there, because the house is bound to the upper story. Rashi explains that the house must bear the upper story, and so the owner of the upper story is within his rights to live in it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73678,7 +73679,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The walls are blackened",
             speaker: "Gemara",
-            text: "It is different there, because of the blackening of the walls. Rashi explains that he blackens the walls of the other, who therefore does lose; but with an old house it is not so.",
+            text: "It is different there, because of the blackening of the walls. Rashi explains that the one who lives there blackens the walls of the owner, who therefore does lose; but with an old house it is not so.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73777,7 +73778,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Two reports of Rabbi Yochanan, and a beam over a skylight",
-          whats: "The question is sent to Rabbi Ami, who asks what the one did to the other, and what loss or harm he caused him. Rabbi Chiyya bar Abba says, \"Let us think it over\", and when it is sent to him again he says that he would have answered if he had found a reason. Rav Kahana reports from Rabbi Yochanan that the one who lives there need not pay rent, and Rabbi Abbahu reports from him that he must. Rav Pappa says that Rabbi Abbahu's report was not stated outright but came from an inference. Rabbi Abbahu sat before Rabbi Yochanan and said in the name of Shmuel that a mishna about a consecrated beam shows that rent must be paid. Rabbi Yochanan was silent, and Rabbi Abbahu took this as agreement. Rav Pappa says that this is not so: Rabbi Yochanan paid no attention to him. Rav Pappa then points to a statement of Rabbah about consecrated property, which is cut off at the end of the amud.",
+          whats: "The question is sent to Rabbi Ami, who answers with a question: what did the one do to the other, and what loss or harm did he cause him? He means that nothing was lost, so he need not pay. Rabbi Chiyya bar Abba says, \"Let us think it over\", and when it is sent to him again he says that he would have answered if he had found a reason. Rav Kahana reports from Rabbi Yochanan that the one who lives there need not pay rent, and Rabbi Abbahu reports from him that he must. Rav Pappa says that Rabbi Abbahu's report was not stated outright but came from an inference. Rabbi Abbahu sat before Rabbi Yochanan and said in the name of Shmuel that a mishna about a consecrated beam shows that rent must be paid. Rabbi Yochanan was silent, and Rabbi Abbahu took this as agreement. Rav Pappa says that this is not so: Rabbi Yochanan paid no attention to him. Rav Pappa then points to a statement of Rabbah about consecrated property, which is cut off at the end of the amud.",
           hint: "When someone hears a statement and stays silent, does that mean that he agrees?"
         },
         learning: {
@@ -73828,7 +73829,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Rabbi Ami's reply",
             speaker: "Rabbi Ami",
-            text: "They sent the question to Rabbi Ami's study hall: if one lives in another person's courtyard without his knowledge, must he pay him rent? Rashi explains that this is the question from above, when this one benefits and that one does not lose. He said, \"And what did he do to him, what loss did he cause him, and what harm did he do him?\" Rashi explains that the man stayed in a house that is not up for rent.",
+            text: "They sent the question to Rabbi Ami's study hall: if one lives in another person's courtyard without his knowledge, must he pay him rent? Rashi explains that this is the question from above, when this one benefits and that one does not lose. Rabbi Ami said, \"And what did he do to him, what loss did he cause him, and what harm did he do him?\" Rashi explains that the man stayed in a house that is not up for rent. So the question is Rabbi Ami's answer: the owner lost nothing, and the man need not pay.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73849,7 +73850,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "No answer yet",
             speaker: "Rabbi Chiyya bar Abba",
-            text: "He said, \"Let us think it over.\" They sent it to him again, and he said, \"They keep on sending me all this! If I had found a reason for it, would I not have sent it to them?\"",
+            text: "Rabbi Chiyya bar Abba said, \"Let us think it over.\" They sent it to him again, and he said, \"They keep on sending me all this! If I had found a reason for it, would I not have sent it to them?\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -73966,7 +73967,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "So he must pay rent",
             speaker: "Rabbi Abbahu, in the name of Shmuel",
-            text: "He sat before Rabbi Yochanan and said: this shows that one who lives in another person's courtyard without his knowledge must pay him rent. Rashi explains that the man in the mishna is liable when he lives under it, although he acted without the knowledge of the consecrated property.",
+            text: "Rabbi Abbahu sat before Rabbi Yochanan and said: this shows that one who lives in another person's courtyard without his knowledge must pay him rent. Rashi explains that the man in the mishna is liable when he lives under it, although he acted without the knowledge of the consecrated property. The beam was only placed over a skylight, so there was no change in it, and still he is liable once he lives under it. The question about the courtyard is likewise about one who benefits when the owner does not lose.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -74014,7 +74015,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "A statement of Rabbah begins",
             speaker: "Rav Pappa, citing Rabbah",
-            text: "This is like Rabbah, for Rabbah said: \"Consecrated property without knowledge\". The sentence is cut off at the end of the amud. Rashi explains that with consecrated property one cannot say \"without knowledge\", since the knowledge of the Divine Presence is there. It is therefore like using an ordinary person's property with his knowledge, which is not the case of one who lives in a courtyard without the owner's knowledge.",
+            text: "This is like Rabbah, for Rabbah said: \"Consecrated property without knowledge\". The sentence is cut off at the end of the amud. Rashi explains that with consecrated property one cannot say \"without knowledge\", since the knowledge of the Divine Presence is there. It is therefore like using an ordinary person's property with his knowledge. Rav Pappa brings this as the reason that Rabbi Yochanan paid no attention to Rabbi Abbahu, who had compared the beam to a courtyard used without its owner's knowledge.",
             sourceRefs: [
               {
                 sourceType: "gemara",
