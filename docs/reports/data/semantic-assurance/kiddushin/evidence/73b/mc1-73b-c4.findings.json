@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-73b-c4",
+ "daf": "73b",
+ "pageReading": "1-9 signs and places that remove or give foundling status (Rabbah bar Rav Huna continued); 10-14 Ameimar: date pit, river, melt water, public domain. 14-19 Rava on famine years; both places rejected; attached to Rav's ruling (19-25) that parents are believed in market only, except famine years. 25-27 Rav Chisda's three believed immediately; 27-32 midwife baraita and Rabbi Eliezer; 33-37 Mishnah of three women, Rav Chisda's veset. 37-46 midwife and lineage challenge, two answers. 47-50 seller believed while the item is in his hand; catchword.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר רב חסדא שלשה"
+   },
+   "problem": "The list of three who are believed immediately is Rav Chisda's, not Rabbi Eliezer's.",
+   "fix": "Rav Chisda",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "חסדא שבדקה עצמה כשיעור ווסת"
+   },
+   "problem": "The condition that she checked within shiur veset is Rav Chisda's.",
+   "fix": "Rav Chisda",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי אליעזר אומר הוחזקה"
+   },
+   "problem": "The view that she is believed only if known to have stayed in her place is Rabbi Eliezer's in the baraita, not Rav Chisda's.",
+   "fix": "Rabbi Eliezer",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "There are only two opinions about the midwife: the first tanna and Rabbi Eliezer.",
+   "fix": "two opinions",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "citing the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "דתנן שלש נשים"
+   },
+   "problem": "The three women are from a Mishnah (דתנן), not the baraita.",
+   "fix": "Gemara, citing a Mishnah",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When are three of them pure?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "טמאה היא טמאה וכולן טהורות"
+   },
+   "problem": "Of three women, the one found impure is impure; only the other two are pure.",
+   "fix": "When are the other two pure?",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "three newborn babies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "זה יצא ראשון וזה יצא שני"
+   },
+   "problem": "The case is about two babies, one first and one second.",
+   "fix": "two newborn babies",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "A seller is believed about which person he sold to when the purchase is in his hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "נאמן בעל מקח לומר"
+   },
+   "problem": "The seller ruling is on lines 47 to 50, unrelated to this topic of foundlings (lines 1 to 14).",
+   "fix": "Delete the second sentence.",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "The Gemara accepts both places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "אילימא ארשות הרבים"
+   },
+   "problem": "The Gemara rejects both places (public domain and its sides).",
+   "fix": "The Gemara rejects both places",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואיבעית אימא לעולם"
+   },
+   "problem": "The page states no ruling; two answers are left standing.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "במה דברים אמורים בזמן"
+   },
+   "problem": "The qualification is part of the baraita (Rashi: סיפא דברייתא), not the Gemara speaking.",
+   "fix": "Baraita",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "He does have the status of a foundling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אין בו משום אסופי"
+   },
+   "problem": "The Hebrew says he does NOT have the status of a foundling.",
+   "fix": "\"He does not have the status of a foundling\"",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in her place\" - as it goes on to explain, that she did not turn away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "אסופי. דהא חסה על חייו"
+   },
+   "problem": "This English belongs to line 56; line 19 says \"of a foundling\" - for she cared about his life, and it was shown.",
+   "fix": "of a foundling\" - for she cared about his life, and it was shown",
+   "id": "F13"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of a foundling\" - for she cared about his life, and it was shown",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "על עומדה. כדמפרש דלא אהדרא"
+   },
+   "problem": "This English belongs to line 19; line 56 says \"in her place\" - as explained, that she did not turn away.",
+   "fix": "in her place\" - as it goes on to explain, that she did not turn away",
+   "id": "F14"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "But when his purchase is in his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     70
+    ],
+    "quote": "אבל בזמן שאין מקחו בידו"
+   },
+   "problem": "The Hebrew says the purchase is NOT in his hand.",
+   "fix": "\"But when his purchase is not in his hand\"",
+   "id": "F15"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 748,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}
