@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "34b",
- "candidateFingerprint": "9426652f93c63a99741959fff90a8029f4fa23c11e13debaa2feac375a6251df",
+ "candidateFingerprint": "a2e6f87558f610ef6bb7cefc5e2c8018fe3c91217f1d6b10f3cae6a0e9eb07e1",
  "layerFingerprints": {
-  "writeup": "b6a58bafaecfbf9ba3f2e20ecebc1fcb0f32bf0ff69da435148ff4bc8bde3de1",
+  "writeup": "70101c48af9835ccab4cb275a1407ecf388721958bf0f04aeec9757131e9c88c",
   "rashiEn": "5629593bf8ee230f603c23eb4c7d989982f93bf003a50425a929ea4b30da1131",
   "rashiLink": "77d5c03c7371388d77baa2ee1e24cdbd69e991ab3ddd2cc8109d90e59db151b9",
   "segmentEn": "4665bd934dfea5978086db28b6edf2a91fcc1414f22031310d9f1523eff73ca2",
@@ -122,16 +122,83 @@
     "handback": "73a895f710ebc14e1f628dadf37c3a0e492552fd024b6cd338b1ecdc4f7d3225"
    },
    "ledgerEntries": 279,
-   "ledgerClaims": 369,
+   "ledgerClaims": 369
+  },
+  {
+   "reviewId": "mc1-34b-c3",
+   "contextId": "adc5b77b2c5b854af",
+   "role": "confirmation",
+   "candidateFingerprint": "a2e6f87558f610ef6bb7cefc5e2c8018fe3c91217f1d6b10f3cae6a0e9eb07e1",
+   "reviewerModel": "opus",
+   "agentId": "adc5b77b2c5b854af",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1dd8b30dd63082bc985f75ec58616d372fa790d17f1e0a5a30f05bd590dad380",
+    "handback": "bf9edfc1167a0bf138b229d4c74e3fcbee04b474f29635424235b54d95b2af33",
+    "key": "19086ae0e22ed68597da616a4be809291063727781bae068982068f1f7d74077"
+   }
+  },
+  {
+   "reviewId": "mc1-34b-c4",
+   "contextId": "a75d31b8eadd952c2",
+   "role": "confirmation",
+   "candidateFingerprint": "a2e6f87558f610ef6bb7cefc5e2c8018fe3c91217f1d6b10f3cae6a0e9eb07e1",
+   "reviewerModel": "sonnet",
+   "agentId": "a75d31b8eadd952c2",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "782d1312878962e5506fe69435e8bd448957839dfbb2790ed06572e76580d6d0",
+    "handback": "6a51e921a8a141fabc53aa03b8a0d1ca6cf6e22d75a7444e97806c73c3b3dcad",
+    "key": "2eae89d0d4c7858bb2474615dee2d344826965a72584f60405caa6d6341dc5b3"
+   }
+  },
+  {
+   "reviewId": "mc1-34b-l2",
+   "contextId": "a2526972279e50124",
+   "role": "ledger",
+   "candidateFingerprint": "a2e6f87558f610ef6bb7cefc5e2c8018fe3c91217f1d6b10f3cae6a0e9eb07e1",
+   "reviewerModel": "sonnet",
+   "agentId": "a2526972279e50124",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "be005b1ed2727369c76837b3e5a9440f73efa0b0bfb16d17b6a7db2dcda892c3",
+    "handback": "d6870da579ca726677670babdb65de551ee657eb729c841945d59ebd99b43cab"
+   },
+   "ledgerEntries": 279,
+   "ledgerClaims": 323,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "73f23665c162979f6f520ea96f811373c374a6723849021591c192d95cf4a914",
- "independentRulingsSha256": "e1c953be1c49388177d69720065b500a466b76d316e1d45dc9c8790b922a6869",
+ "adjudicationSha256": "2e9802b78209033531359e4650acb2f2875811b0027c02b2a226a7ed42eb34ac",
+ "independentRulingsSha256": "98f8831c8dca0cbaae7ab84b13cd982ff4977afffe13074914c9c86fd07f82ea",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -145,6 +212,7 @@
   "The first round of two blind reviews was used to repair the page; every later version was reviewed by fresh readers.",
   "Every line of the Rashi English was swept by two readers on two models before the final version, and every Rashi comment with a negative was read whole by two more.",
   "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it.",
-  "The independent rulings were made twice, because the first adjudicator's closing report was too short to file; the second adjudicator ruled everything afresh and only that is filed."
+  "The independent rulings were made twice, because the first adjudicator's closing report was too short to file; the second adjudicator ruled everything afresh and only that is filed.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what each comparison would have taught about women, and that the command to fear one's parents is in the plural."
  ]
 }
