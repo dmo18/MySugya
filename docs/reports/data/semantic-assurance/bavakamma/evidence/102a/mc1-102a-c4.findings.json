@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-102a-c4",
+ "daf": "102a",
+ "pageReading": "1-10: ordinary wood is for fuel; Rav Kahana: a tannaitic dispute (Rabbis vs R. Yosei on soaking and laundering with Sheviit produce); derivations from 'for food' and 'for you'. 10-23: R. Yosei uses 'for food' to exclude a poultice; baraita; whose baraita excludes poultice, sprinkling, emetic: R. Yosei. 23-50: Rav Huna's rulings like R. Yehoshua ben Korcha and R. Yehuda; Rav Yosef objects; order of Mishnah, one tractate or two; decided laws. 50-51: baraita on an agent begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב כהנא ועצים להסקה תנאי היא"
+   },
+   "problem": "Rav Kahana says that wood for fuel is a dispute of tannaim; Rabbi Yosei is a party to the baraita.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ור' יוסי אומר נותנין פירות שביעית"
+   },
+   "problem": "The one who permits soaking and laundering and learns from 'for you' is Rabbi Yosei, not Rav Kahana.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "Rabbi Yosei forbids \"all your needs\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לכם לכל צרכיכם"
+   },
+   "problem": "Rabbi Yosei permits use for all your needs.",
+   "fix": "Rabbi Yosei permits \"all your needs\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The four uses excluded",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ולא לעשות ממנה אפיקטויזין"
+   },
+   "problem": "The baraita excludes three uses: a poultice, sprinkling and an emetic.",
+   "fix": "The three uses excluded"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כמאן כר' יוסי"
+   },
+   "problem": "The Gemara only says that a baraita follows Rabbi Yosei; no halacha is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "For the Rabbis, \"for you\" is read as similar to \"for food\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לכם דומיא דלאכלה"
+   },
+   "problem": "This belongs to the first topic (lines 8 to 9), not to Rav Huna's ruling.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the baraita has no fixed order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אין סדר למשנה"
+   },
+   "problem": "The claim is that the Mishnah has no fixed order, not a baraita.",
+   "fix": "the Mishnah has no fixed order"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אהדרינהו רב יוסף לאפיה"
+   },
+   "problem": "The objection 'why do I need the ruling like Rabbi Yehuda' is Rav Yosef's; Rav Huna made the ruling.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "likewise one may not launder clothes [in it]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואסירי לאחר הביעור"
+   },
+   "problem": "This English belongs to line 10; line 3 says sanctity takes effect on them and they are forbidden after the time of removal, even for fuel.",
+   "fix": "sanctity takes effect on them, and they are forbidden after the time of removal even for fuel. And leaves of reeds and of vines,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "sanctity takes effect on them, and they are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "וכן אין מכבסין"
+   },
+   "problem": "This English belongs to line 3; line 10 says one may not launder clothes in Sabbatical wine.",
+   "fix": "of the Sabbatical Year, and likewise one may not launder clothes [in it],"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "the Sabbatical Year did take effect on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ולא חל עלייהו שביעית"
+   },
+   "problem": "Rashi says the Sabbatical sanctity did not take effect.",
+   "fix": "the Sabbatical Year did not take effect on it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversing word",
+   "quote": "it is permitted to repay them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אסור לפורען"
+   },
+   "problem": "Rashi says the Rabbis hold it is forbidden to repay them.",
+   "fix": "the Rabbis hold that it is forbidden to repay them"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-102a-l01a].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "<b>Unspecified wood exists for fuel,</b> i.e., charcoal",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-102a-l01a",
+    "quote": "לְהַסָּקָה הֵן"
+   },
+   "problem": "The Hebrew says fuel, not charcoal; the gloss adds a restriction.",
+   "fix": "for fuel, to be burned",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 18
+ },
+ "notChecked": []
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "4b",
- "candidateFingerprint": "e40804c01af50c62e56ed795867a4902210f81fa70b3e19c9b4440b04bb7ffae",
+ "candidateFingerprint": "16122485594830d81d2a19e4e0606a7f09cc263f0085670aa8526e7362dacc04",
  "layerFingerprints": {
-  "writeup": "2660d322f1f279c196777b67720c1202dc247db22cc1026167e90eb706516c79",
+  "writeup": "2e6db431b803870ce41212b5846968ae48a07cee32122c2ea4d2a600dae1dc6f",
   "rashiEn": "d75c8e1fdf90b9b820565a5c62ae7713cb2aef4c723c603ffe7f032ffa3ac35e",
   "rashiLink": "a33b911bd4d956c699903e1fcd58ac703b4061726859df9e53c57e8191f02250",
   "segmentEn": "7c05fd28565819ea10704c42ead640eaad31334aabde7b18e11d73c027b43508",
@@ -78,18 +78,87 @@
     "handback": "70c878fcf3a1c258503953dcbedab0db477685ebc62f862d7afaee3bca93b3c3"
    },
    "ledgerEntries": 215,
-   "ledgerClaims": 355,
+   "ledgerClaims": 355
+  },
+  {
+   "reviewId": "mc1-4b-c3",
+   "contextId": "ae506e56a55ddba9f",
+   "role": "confirmation",
+   "candidateFingerprint": "16122485594830d81d2a19e4e0606a7f09cc263f0085670aa8526e7362dacc04",
+   "reviewerModel": "opus",
+   "agentId": "ae506e56a55ddba9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "b40037c0d90c743a16b818546b204a9a38ccb400d76694f4f0a87c8e210318d7",
+    "handback": "4f3718672bdf3cd9d9054286dc1f52b456cf8a4a0fe728a02e04870944024069",
+    "key": "d700639c719b5a115a156672a6ae888d03a200445871d6e1ce2ab1e7c9406cd0"
+   }
+  },
+  {
+   "reviewId": "mc1-4b-c4",
+   "contextId": "adc4aa30dcfc11fba",
+   "role": "confirmation",
+   "candidateFingerprint": "16122485594830d81d2a19e4e0606a7f09cc263f0085670aa8526e7362dacc04",
+   "reviewerModel": "sonnet",
+   "agentId": "adc4aa30dcfc11fba",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2293aca2778a7943e9729067e292e4167cc9a63d7dac592ba822e075e2453810",
+    "handback": "25425cf511ecfee19ffbd9f6abbfb750f13962d3f7a48e4bc3d5417d2d949f90",
+    "key": "d3715cfc3cf863ca66fb3dd4180399403fee3f10796d09c2cdc40b1cb25e96ca"
+   }
+  },
+  {
+   "reviewId": "mc1-4b-l2",
+   "contextId": "af169456b131b7d93",
+   "role": "ledger",
+   "candidateFingerprint": "16122485594830d81d2a19e4e0606a7f09cc263f0085670aa8526e7362dacc04",
+   "reviewerModel": "sonnet",
+   "agentId": "af169456b131b7d93",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "b282288d749d0c8acc6320d9a884cbfef56c61c6ec466062121007ccb28930bf",
+    "handback": "b1f6ca4123a23827950337791b150d95e03469437c7a0257183eb1ad8dcac035"
+   },
+   "ledgerEntries": 215,
+   "ledgerClaims": 300,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "765f04ee5efa14db79c5e755ae0c7f71b393ee96fdf46cdb4b0d41ff1f617efa",
- "independentRulingsSha256": "da0dafefca722b5d8e2bd8d9675d68a0501ae2f0045c24628fa63d5a26afe51a",
+ "adjudicationSha256": "8c71c1e8fca3e4cce4c45df375065c60ebb70de3dd84d06ba643c2b628801323",
+ "independentRulingsSha256": "ba12f2303ad1fd6b794c9303ef47b754a3eba38c3cc01636b1bde025ae1b1f31",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-4b-c3 F12 (S3), segments[bavakamma-004b-l30].en: Hebrew: והני תליסר. Bold type on a true added name in Sefaria's English. Owner's layer; logged."
+ ],
  "limitations": [
   "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
   "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
@@ -98,6 +167,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added the damage Rashi pictures for water, what the guardians' damage shares with a person's, and which thief Rabbi Oshaya and Rabbi Chiya mean."
  ]
 }

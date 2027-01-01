@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "112a",
- "candidateFingerprint": "625379f5a981dc3aa310dab6a803a9cfcb744a5ad13c99c8092fc103a8def427",
+ "candidateFingerprint": "248cd5c36eacfe041080477c16a888af4cd8782c4ef80824c3032bd75cf40efb",
  "layerFingerprints": {
-  "writeup": "d7d63c095c5e2910f5d83a5f5844db50be0f64ba26f4a461d242370302da1915",
+  "writeup": "b6dc493400f810aa9c352b2a2b96b3ee9786be57f9fd403fe57f1f56b3f9fa3a",
   "rashiEn": "7cc4cb7b76283238765816503e550f58acb658d21e2b3ba635f4913b431c396c",
   "rashiLink": "21c16d8198f26c1b84cc0380e825a779006e5d0b40945673adbd5f710716035e",
   "segmentEn": "9844ca353c301fe80c4d1ea60cbe5234be432579b358d510c1bc875e5c750540",
@@ -79,12 +79,79 @@
     "handback": "1ec9d2a96e33761b38761cb4fa707514c9156f28f4121ff3f57945d2be47f9ca"
    },
    "ledgerEntries": 325,
-   "ledgerClaims": 462,
+   "ledgerClaims": 462
+  },
+  {
+   "reviewId": "mc1-112a-c4",
+   "contextId": "a0487ca51282821f5",
+   "role": "confirmation",
+   "candidateFingerprint": "248cd5c36eacfe041080477c16a888af4cd8782c4ef80824c3032bd75cf40efb",
+   "reviewerModel": "opus",
+   "agentId": "a0487ca51282821f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ba13de1f5b0c5a1cf1d11e4572533d3ba314ad8f988e7dae06047401cdd4e906",
+    "handback": "37c821b1623762b3586d83dbdac2d423fd5694bf25db1fd58c7d9deeccd4b6c3",
+    "key": "8de7c0c35c6f972c0e6d63c433dbb831534bfa1decb8f370808750c0dea9f106"
+   }
+  },
+  {
+   "reviewId": "mc1-112a-c5",
+   "contextId": "a13ada71248722223",
+   "role": "confirmation",
+   "candidateFingerprint": "248cd5c36eacfe041080477c16a888af4cd8782c4ef80824c3032bd75cf40efb",
+   "reviewerModel": "sonnet",
+   "agentId": "a13ada71248722223",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8e61eff32b593f2906e7d99d53cc8f022395f96b120f5e0e4c741578941d0a38",
+    "handback": "0e0f88e47627ac7d2f920058619a8d12ffc1bb79357cdee26f17e71f23a955bd",
+    "key": "b5b4758c2bcfd485442461729d5de2c52aef87e72f6d518edb06a0531fa1d577"
+   }
+  },
+  {
+   "reviewId": "mc1-112a-l3",
+   "contextId": "af6dbc47c40a71e85",
+   "role": "ledger",
+   "candidateFingerprint": "248cd5c36eacfe041080477c16a888af4cd8782c4ef80824c3032bd75cf40efb",
+   "reviewerModel": "sonnet",
+   "agentId": "af6dbc47c40a71e85",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "b8fa799d01ec1490f4a1641fe2735fd17598d68d7487934706c257c764245d4d",
+    "handback": "eaf220dc53e5b6098002c8c194ce936b8feb91d669b37de2ebb4d12de37ac551"
+   },
+   "ledgerEntries": 326,
+   "ledgerClaims": 428,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9a1a64d71e1adcd0a07f57b26a45091e2e029eafef1c020e42a272a9afc66334",
- "independentRulingsSha256": "7b49fb4ae8822d486e894ad433e5fe1da2018f21d23b0ff3ebb076b464d62a80",
+ "adjudicationSha256": "f61d181b13f13171debcb08ec6188b8f90a2ddf845ef739842e2d420639963e0",
+ "independentRulingsSha256": "86916f8f58e4e2d75ca75c58b739d39fe8b946b90ab0e2a63d2575a38f383591",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -104,6 +171,7 @@
   "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
   "A second review (c2) was cut off by a usage limit before it finished. It was not used, and a new one (c3) with fresh planted errors took its place.",
   "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator.",
-  "A first independent adjudicator (i1) ruled every finding the same way, with nothing confirmed. Its closing message was shorter than the record accepts, so a second adjudicator (i2) ruled again without seeing the first."
+  "A first independent adjudicator (i1) ruled every finding the same way, with nothing confirmed. Its closing message was shorter than the record accepts, so a second adjudicator (i2) ruled again without seeing the first.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what a change of owner before despair means, why minors are exempt, and why the man who slaughtered a borrowed cow on Shabbat does not pay."
  ]
 }

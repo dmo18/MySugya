@@ -423,6 +423,124 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a5c580610c5ebf895",
+   "rulings": {
+    "mc1-11b-c7": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi line 30 reads 'people should listen to him: A guard who gave', matching דלשתמעון מיליה: שומר שמסר; only a planted swap is described."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi line 36 reads 'and it was stolen or lost, that the unpaid guard is free', as ונגנבה או שאבדה דפטור שומר חנם; swap was planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi lines 40-41 say 'a paid guard is liable for theft and loss', as שהרי שומר שכר חייב בגניבה ואבידה; 'exempt' was planted."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi line 46 reads 'that he was not careless', keeping the negative of נשבע שלא פשע; the dropped 'not' is only planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean overview, step speaker and finalRuling all say Ulla in the name of Rabbi Elazar, as ואמר עולא אמר רבי אלעזר; reversal was planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean coreMove says the Gemara finds a Tanna who agrees with him, fitting הוא דאמר כי האי תנא; 'disagrees' is only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean finalRuling of the large-animal topic is empty, right for the dispute of וחכמים אומרים and רבי שמעון אומר; the ruling was planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean step for אמר רב פפא פעמים אף מה שעליהן is attributed to Rav Pappa; the Ulla speaker label is only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean step already says 'Rashi explains that he works with the property', which is גדול האחין העוסק בנכסים; 'Gemara states' was planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean coreMove says 'The two views look at different things', Rabbi Elazar and רבא אמר; the word 'three' is only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean takeaway of the guard topic speaks only of בן דעת and the oath (שבועה); the sentence about another Tanna is not there."
+     }
+    },
+    "mc1-11b-c8": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Every clean field reads Ulla in the name of Rabbi Elazar, matching ואמר עולא אמר רבי אלעזר; the reversed chain was only planted."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean coreMove says 'a Tanna who agrees with him', matching הוא דאמר כי האי תנא; 'disagrees' is only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean step says 'Rashi explains' that this and that are large and small, which is Rashi's זו וזו. גסה ודקה בהגבהה; planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean brothers overview ends with דלשתמעון מיליה (people should listen to him) and has no sentence on redeeming; it was planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean coreMove says 'The two views', Rabbi Elazar's פטור and Rava's חייב; the word 'three' is only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean finalRuling of the guard topic is empty, as the dispute with רבא אמר שומר שמסר לשומר חייב is undecided; the ruling was planted."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi line 29 (מדידהו במלבושים נאים) and line 46 (שלא פשע: גובין) each translate their own Hebrew; the swap was only planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi line 33 reads 'we do not say that this is carelessness', keeping ולא אמרי' פשיעה; the dropped 'not' was planted."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi line 40 reads 'since a paid guard is liable', as שהרי שומר שכר חייב; the word 'exempt' is only a planted change."
+     }
+    },
+    "mc1-11b-l4": {
+     "bavakamma-011b-s01|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The background leaves out Rava's amendment (אלא אמר רבא לחוש חוששת) before מאי קמ\"ל; the Mishnah point it reports is right, so this is a minor omission in background."
+     }
+    }
+   }
   }
  ]
 }

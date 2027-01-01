@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "40b",
- "candidateFingerprint": "c31af681dc644e29c3cf9bc5b63fbf7cb083f14acf0e9bdce68dd16a83f1d0c9",
+ "candidateFingerprint": "dd809d0f55d56b2761b23b989ef87949096a890d357b7060dc47eed1f6c4aa09",
  "layerFingerprints": {
-  "writeup": "c8e0cd72c1663a4110549d4958b38b3b4c8bb73102803422703db664e7a8c5f4",
+  "writeup": "8e1dbef17ace1bce48a82bb05e85501794545e0413e8c1e18313590f62e778dd",
   "rashiEn": "6ac29acfdbb04f25feab4ee2073a6f30e7c54fce1d34f29798d6e473e7a0059f",
   "rashiLink": "8b7a1ff14f68bb48fdbdfcb8aab2833d9c8176426f46f96f986a01525979073b",
   "segmentEn": "198b6342d68645983796d1d53c0f405388c6773cc68c72fbea90834a69eb8b38",
@@ -78,16 +78,83 @@
     "handback": "b15c612ebe36032a5b55bb9450ba93806ca88383a2bff4d9551374e9043a8f07"
    },
    "ledgerEntries": 304,
-   "ledgerClaims": 389,
+   "ledgerClaims": 389
+  },
+  {
+   "reviewId": "mc1-40b-c3",
+   "contextId": "ab8b6bd3ce5458c41",
+   "role": "confirmation",
+   "candidateFingerprint": "dd809d0f55d56b2761b23b989ef87949096a890d357b7060dc47eed1f6c4aa09",
+   "reviewerModel": "opus",
+   "agentId": "ab8b6bd3ce5458c41",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9c38acddcd3fae4addb92a9f20c32111c8311910131e59524ccfb7da7d70e670",
+    "handback": "9754c3bc0952f2c95676ebd6bfc275bdc1cb5687b4a58b0c4c05ab5d77037bad",
+    "key": "f3b65e61127adf38d6325c6adfeef80a81930ed8f6cf1d96166b3fc1b8cdf4b4"
+   }
+  },
+  {
+   "reviewId": "mc1-40b-c4",
+   "contextId": "a445d5ada9e878553",
+   "role": "confirmation",
+   "candidateFingerprint": "dd809d0f55d56b2761b23b989ef87949096a890d357b7060dc47eed1f6c4aa09",
+   "reviewerModel": "sonnet",
+   "agentId": "a445d5ada9e878553",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "e8a465db845c61fcaf782aa198645406110ea10c7c44bb4d89c1df4ce9d84705",
+    "handback": "476e5ebd05179746dc1960c0a9f4f1a03af9f6a0946c57a39facb9f3767002d4",
+    "key": "b4d32757b0b79ddfea1a9b2cc908e2f49fc7fce174434129f2c49291e61c46a3"
+   }
+  },
+  {
+   "reviewId": "mc1-40b-l2",
+   "contextId": "a5ee49ced4326e2f6",
+   "role": "ledger",
+   "candidateFingerprint": "dd809d0f55d56b2761b23b989ef87949096a890d357b7060dc47eed1f6c4aa09",
+   "reviewerModel": "sonnet",
+   "agentId": "a5ee49ced4326e2f6",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "747a14de934b301dd8669aa1330ac2c5f7158a09457426b02666ee9bd11dd58b",
+    "handback": "e37f44c57fb48d32cd17d9a232afcaded07544611dda279416eaae211d3f0682"
+   },
+   "ledgerEntries": 304,
+   "ledgerClaims": 359,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "051947cf1e7b3ea1905754ad31256b075d8d7eb6b23ad9a000a66b7df44df8ed",
- "independentRulingsSha256": "e4582d452704f7708808cbb35de9088bd11c31c4bfce45582b89c5b688482c90",
+ "adjudicationSha256": "9aeec23a94294347119da8029f124a878937b2991eb9e11d9189ffbdea535a52",
+ "independentRulingsSha256": "af963e9f41198dbfe2898951721b21efccda0d8c18f444e554c4029ad3b4169c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -99,6 +166,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found."
+  "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why hiding the ox would or would not help, who owes whom in Rabbi Natan's law, and what the objection to Shmuel attacks."
  ]
 }

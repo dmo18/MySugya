@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "7b",
- "candidateFingerprint": "c4db6ad695fd49d9ce621fce0fc49d3120350191a103295bfbe299b40ab6ac91",
+ "candidateFingerprint": "b3b724d426e058fbd531c5e0fa13a2bb84a38b7f0c29ad290a35e6666bc1d193",
  "layerFingerprints": {
-  "writeup": "5e35796477c181738ba9c43d00141eca615b909ad802af77c061017211cb7b3a",
+  "writeup": "55d58377cc473219d1a714038ee965b43863398db9aab5ad21b4c4783d27afea",
   "rashiEn": "c3cfc4781a51e541f35dada4ecb4e5d034bf7ed10f5b1bb17fc45af818edaa4b",
   "rashiLink": "64d85ba74640566a0596d19e325ee667fceea5de5a9161abd7af205e0c3cfc70",
   "segmentEn": "39f411d15528759e7f6283c1d3688dc733f69fe02ffb05fdbecbcd8d8fb49853",
@@ -122,18 +122,87 @@
     "handback": "24eb0a58ef01960e1ca463023e645e1f433e9b061ddd31302e65207d431d949f"
    },
    "ledgerEntries": 234,
-   "ledgerClaims": 374,
+   "ledgerClaims": 374
+  },
+  {
+   "reviewId": "mc1-7b-c5",
+   "contextId": "a25b1faf088b53356",
+   "role": "confirmation",
+   "candidateFingerprint": "b3b724d426e058fbd531c5e0fa13a2bb84a38b7f0c29ad290a35e6666bc1d193",
+   "reviewerModel": "opus",
+   "agentId": "a25b1faf088b53356",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "540db6b27dacadad0bff7c8962e134479b27b96c8dbbd6476a99f58467f86a9b",
+    "handback": "6d3c5ccb012d1532061c3010b55ceda272b792f5f034a8d3264696aafa9c6abd",
+    "key": "29030d8540b9321519d3104369007721d0011123f0c2ac4dd356bb62f0e1d370"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c6",
+   "contextId": "af309df6c9f3db819",
+   "role": "confirmation",
+   "candidateFingerprint": "b3b724d426e058fbd531c5e0fa13a2bb84a38b7f0c29ad290a35e6666bc1d193",
+   "reviewerModel": "sonnet",
+   "agentId": "af309df6c9f3db819",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ed71fd11b26d156ef78137d1c4a88e60f1f507fc5c553963049f5d2a8264492e",
+    "handback": "61778d61706c057c591619a13a7c53505bb7bec73a6a28eb9aa51b5af8627818",
+    "key": "a89cf0cf44aad4a5f07eedab8878fb110b7e84f26827cc7c5caaed5bb924b405"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-l3",
+   "contextId": "a5076d38e7b22ecb1",
+   "role": "ledger",
+   "candidateFingerprint": "b3b724d426e058fbd531c5e0fa13a2bb84a38b7f0c29ad290a35e6666bc1d193",
+   "reviewerModel": "sonnet",
+   "agentId": "a5076d38e7b22ecb1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "12d1f46c8f419eea11e29e81e05862e23bfaf722db561bbb3b6c769db4c2c929",
+    "handback": "cdfa733a640847a66dcba629827eed79eb74d5a6f3ceef56113f6526d50583c3"
+   },
+   "ledgerEntries": 234,
+   "ledgerClaims": 302,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "3147e082c86735273ba00493add46f4b20b6c0470e06f4c0816c75ecbb95129a",
- "independentRulingsSha256": "9a5c9551248758d24eee2a643b184e2e51624824d435ac8cd91a576b789e24a9",
+ "adjudicationSha256": "47c300d6220165c91a3489a3322555aba07f93cbccd8f93b109b83f4c2647d87",
+ "independentRulingsSha256": "dcb3399439f43c55ebc66eafaf89e4a2c835015d289be732b92f20aaa2765f4d",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-7b-c5 F14 (S3), segments[bavakamma-007b-l28b].en: Hebrew: מבי רב. Sefaria's English names Rav's academy where our text says the study hall; the page does not decide it and the law does not change. Owner's layer; logged."
+ ],
  "limitations": [
   "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
   "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
@@ -143,6 +212,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "2 versions: the findings of the earlier reviews were corrected and the page was measured again."
+  "2 versions: the findings of the earlier reviews were corrected and the page was measured again.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added who the one who was harmed is paid by, Rashi's explanation of \"up to half\", and the case behind valuing by his own land or the world's."
  ]
 }

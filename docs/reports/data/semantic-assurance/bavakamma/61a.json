@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "61a",
- "candidateFingerprint": "6d1793c68ed5950f95c49fd7de005d7ecdb6d66411b0e80cdec57109c3a596a4",
+ "candidateFingerprint": "72b6e1aeb7f38501d7f5cf29476a22085e2d7c44915820dff4f49130f003c857",
  "layerFingerprints": {
-  "writeup": "834719db4a51f350db8e66e5dcd042355d89af95da4fdfa5b99e5b31dd9e2296",
+  "writeup": "63a60edc96299a59e0c8e5909d3d3c81ba2396a13cb090d32683820cd0c9e613",
   "rashiEn": "e3d05dea67f4115803639c7929503320bb41e9eb705d669b268bf44da9645cc5",
   "rashiLink": "3952effa7d3e5cffb07dd3c72ebc359f3fa589b0853ac101da52e41a115db74d",
   "segmentEn": "d138ad8df08315c48953f571fd1ae091d00dd821136e6becac9ae5d000b363c3",
@@ -78,16 +78,83 @@
     "handback": "fbb202456432bf1abe221a3f9be3ed92615904c77a5905deb04ae929497a0a5f"
    },
    "ledgerEntries": 325,
-   "ledgerClaims": 490,
+   "ledgerClaims": 490
+  },
+  {
+   "reviewId": "mc1-61a-c3",
+   "contextId": "aedbf09db4c150353",
+   "role": "confirmation",
+   "candidateFingerprint": "72b6e1aeb7f38501d7f5cf29476a22085e2d7c44915820dff4f49130f003c857",
+   "reviewerModel": "opus",
+   "agentId": "aedbf09db4c150353",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "0bae8e6d18c15ad1f6b0fa4d75ad6d53dfd2adabb6f3e829e8796b936903125b",
+    "handback": "90a617c35b0644a2aef459e7d71c6b90eb2cd37eed651faf45e39303f78d60e3",
+    "key": "debf888574c1ccbfc71b3294a5a16e207f768c0350cef4846fbb7b167691f52a"
+   }
+  },
+  {
+   "reviewId": "mc1-61a-c4",
+   "contextId": "a182f9e9723ff97d7",
+   "role": "confirmation",
+   "candidateFingerprint": "72b6e1aeb7f38501d7f5cf29476a22085e2d7c44915820dff4f49130f003c857",
+   "reviewerModel": "sonnet",
+   "agentId": "a182f9e9723ff97d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d70d9462cf6c1ab067020ef0332385ac416be7bf0f7d8d38363f9b8ddcb222ab",
+    "handback": "f8f526312c1be866e8dd76910eae37e9763d1234ebb8bec63a636f33dc0bb5a2",
+    "key": "6d5f32c9f7f7f75c5efd9d946c4491776bfa4fb631f643baecb5dfdf26736b87"
+   }
+  },
+  {
+   "reviewId": "mc1-61a-l2",
+   "contextId": "a44aafbf59e62562c",
+   "role": "ledger",
+   "candidateFingerprint": "72b6e1aeb7f38501d7f5cf29476a22085e2d7c44915820dff4f49130f003c857",
+   "reviewerModel": "sonnet",
+   "agentId": "a44aafbf59e62562c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "90e5b15a7671ac2c290fa4c79af4a934ba38a9bde19598ffba57fcd3fa69713e",
+    "handback": "63f0c54944005e4661cb65836396ccdfc79903f68912573fe3900058ed94698f"
+   },
+   "ledgerEntries": 325,
+   "ledgerClaims": 462,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "8ce9e53feb1afdbd36704aecb052ba5ffd6055a47017f7476382dc97739e378a",
- "independentRulingsSha256": "5b25d83b6206a87d5a2d5e7d8ee9ec8989da986c808de446fbe5e6dc1a2c28a4",
+ "adjudicationSha256": "0966d98a6997276b6631cc2475c85e5e6137847b612c0e789e2275d18bf2e951",
+ "independentRulingsSha256": "d71235b6b0138999e87a19f04581cfb405d0aeda6e78fa9e3e33ba80296d9bd9",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -101,6 +168,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before measuring, the printed Hebrew was compared with one scan of the Vilna page (National Library copy): no word difference that needs a fix.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added who is exempt in each case, what the cubits measure, and what \"these two explanations\" are."
  ]
 }

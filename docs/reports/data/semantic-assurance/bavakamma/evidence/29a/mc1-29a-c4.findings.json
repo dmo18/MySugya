@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-29a-c4",
+ "daf": "29a",
+ "pageReading": "Lines 1-6: end of the Sages' view (exempt in human law, liable in Heaven's), then mutual concessions of the Rabbis and Rabbi Meir about things on a roof. 6-11: Abaye: two disputes, stumbling at time of fall, giving up ownership after. 12-15: the mishna's water and shards. 15-19: baraita also two; the camel at time of fall? 20-22: Rav Acha's flooded river, rejected. 23-24: he stumbled and the camel over him. 24-26: what intention; Rav Yosef and Rav Ashi: to acquire the shards. 26-31: Rabbi Elazar, at time of fall, explained as 'even', like Abaye. 32: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "Rabbi Elazar's \"at the time of the fall\" means \"even at the time of the fall\", in agreement with Abaye.",
+   "problem": "This topic covers lines 1 to 15; Rabbi Elazar's statement is on lines 26 to 31, in the third topic.",
+   "fix": "Delete the sentence from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אף בשעת נפילה וקמשמע לן כדאביי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Meir.",
+   "problem": "No ruling is stated; the topic's own resolution says the disputes are not decided here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מר סבר מפקיר נזקיו חייב ומר סבר פטור"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef; Rav Ashi",
+   "problem": "The case of the flooded river is Rav Acha's, as the step's own source note says.",
+   "fix": "Rav Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר רב אחא כגון"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "on a dry road as The Gemara states",
+   "problem": "The dry road is Rashi's explanation; the Gemara says only that he stumbled and the camel stumbled over him.",
+   "fix": "on a dry road, as Rashi explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בדרך יבשה ונתקל ביה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which states three cases",
+   "problem": "Rashi and the mishna have two cases, not three.",
+   "fix": "which states two cases",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דקתני תרתי כדאמר אביי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "after the fall everyone disagrees that he is exempt",
+   "problem": "The possibility raised and rejected is that everyone agrees that he is exempt.",
+   "fix": "after the fall everyone agrees that he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מאי דברי הכל פטור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "that he is obligated, [holds]",
+   "problem": "The Hebrew word is exempt: Rabbi Yehuda, who holds that he is exempt.",
+   "fix": "that he is exempt, [holds]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דהפקיר רשותו ולא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "stand it up\", it follows that it is about damage after",
+   "problem": "The English belongs to another Rashi line; this line says he did not give up ownership of his pit, that is the Torah's pit.",
+   "fix": "give up ownership of his pit, that is the pit spoken of in the Torah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "זהו בור האמור בתורה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "give up ownership of his pit, that is the pit spoken of in the Torah.",
+   "problem": "The English belongs to another Rashi line; this line says 'stand it up', so it is about damage after...",
+   "fix": "stand it up\", it follows that it is about damage after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "העמידה מכלל דבהיזק דלאחר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "since he did give up ownership of them, he is liable",
+   "problem": "Rashi says he did not give up ownership of the shards, and therefore is liable.",
+   "fix": "since he did not give up ownership of them, he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שלא הפקירן חייב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise given elsewhere in the topic",
+   "quote": "Abaye then says that they disagree about two things.",
+   "problem": "'They' reads as Rabbi Meir and the Rabbis of the baraita; Rashi says Abaye speaks of the mishna, that is Rabbi Meir and Rabbi Yehuda, whom this field never names.",
+   "fix": "Abaye then says that in the mishna Rabbi Meir and Rabbi Yehuda disagree about two things.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "במתני' כשהזיק הכד בשעת נפילה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The mishna text itself is not in the packet; read only as quoted."
+ ]
+}

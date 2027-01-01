@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-55a-c4",
+ "daf": "55a",
+ "pageReading": "L1-12 end of the question why good is said only in the last tablets: Rabbi Chiya bar Abba sends to Rabbi Tanchum, who reports Shmuel bar Nachum: they were to be broken; Rav Ashi: good would have ceased. L12-20 tet in a dream (Rabbi Yehoshua), objections, first tet for good; hesped in writing (Rabbi Yehoshua ben Levi). L20-28 kilayim in birds: Reish Lakish, Rav Chaviva, Shmuel goose, Rava bar Rav Chanan, Abaye, Rav Pappa. L28-36 crossbreeding sea creatures, Rachava's goat and fish, Ravina's objection answered; chapter ends.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehoshua bar Abba",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-055a-l06",
+    "quote": "אֶלָּא כָּךְ אָמַר לִי"
+   },
+   "problem": "The one asked about the word good is Rabbi Chiya bar Abba (previous amud: את רבי חייא בר אבא), not Rabbi Yehoshua bar Abba.",
+   "fix": "Rabbi Chiya bar Abba"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Chiya ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ר' יהושע בן לוי"
+   },
+   "problem": "The Sage whom Rabbi Tanchum frequented is Rabbi Yehoshua ben Levi, not Rabbi Chiya ben Levi.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "After four objections from verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אימא טבעו בארץ שעריה"
+   },
+   "problem": "There are three objections from verses (broom, impurity, gates).",
+   "fix": "After three objections from verses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yehoshua.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "הרואה טי\"ת בחלומו"
+   },
+   "problem": "This is an aggadic statement about dreams; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "a permitted mixture of different kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "כלאים זה בזה"
+   },
+   "problem": "Kilayim is a forbidden mixture.",
+   "fix": "a forbidden mixture of different kinds"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara states that the wild goose does not carry a second egg",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אווז בר אינו טוען ביצה שניה"
+   },
+   "problem": "This explanation is Rashi's; the Gemara only says one egg against several and does not state this.",
+   "fix": "Rashi explains that the wild goose does not carry a second egg until it has laid the first."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "rests outside the topic's range",
+   "quote": "The Gemara does not leave the length of the beak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דהאי אריך קועיה"
+   },
+   "problem": "The sea-creature topic (lines 28 to 36) ends with the goose discussion of lines 23 to 28, which is another topic.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of the males can be seen from outside in the wild goose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "תיבה זו לבדה הראוהו"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "this word alone they showed him: \"Here he taught\" - in this Mishnah, which teaches that kilayim applies"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this word alone they showed him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "הזכרות ניכרין באווז הבר מבחוץ"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "of the males can be seen from outside in the wild goose:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "a kind with one that is its kind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מין בשאינו מינו"
+   },
+   "problem": "The Hebrew says a kind with one that is not its kind.",
+   "fix": "a kind with one that is not its kind"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "two kinds, he would be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שני מינין חייב"
+   },
+   "problem": "Rashi says he is liable, not exempt.",
+   "fix": "two kinds, he is liable, for we expound \"according to its kind\","
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 577,
+  "rashiLinesChecked": 23,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}

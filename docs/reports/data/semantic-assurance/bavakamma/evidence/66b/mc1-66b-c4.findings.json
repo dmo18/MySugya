@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-66b-c4",
+ "daf": "66b",
+ "pageReading": "L1-6 end of Rav Yosef's objection (here is yours before you); Rabba: ye'ush acquires only if the robber wants to. L6-14 Abaye to Rabbah from korbano not stolen; Rava from mishkavo: another's offering. L14-26 Abaye to Rav Yosef from hides mishna; trimmed; Rabba bar Rav Chanan: itzba needs no trimming. L26-37 Rava: Rabbah's difficulty to Rav Yosef 22 years; change of name like change by action; objection from stolen beam; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef says that this matter was a difficulty that Rabbah put to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אלא אמר רבא האי מילתא קשי בה רבה לרב יוסף"
+   },
+   "problem": "Rava and Rav Yosef are swapped: Rava reports that Rabbah put the difficulty to Rav Yosef, and Rav Yosef resolved it; so the answer about a change of name is Rav Yosef's.",
+   "fix": "Rava says that Rabbah put this difficulty to Rav Yosef, and Rav Yosef, once he sat at the head, answered that a change of name is like a change by an action."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "rests outside the topic's range",
+   "quote": "Rav Yosef says that a change of name is like a change made by an action",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שינוי השם כשינוי מעשה"
+   },
+   "problem": "The takeaway of lines 1 to 6 brings in the change of name from lines 29 onward, which belongs to another topic.",
+   "fix": "End the takeaway after the robber wants to acquire the item."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ל\"א דגזל קרבן דחבריה"
+   },
+   "problem": "Rashi gives two explanations (the first and another version), not three.",
+   "fix": "two explanations"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, to Rabbah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שהקדיש חבירו ולעולם לפני"
+   },
+   "problem": "This step is Rashi's explanation of Rava's answer, not anything Abaye says.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara states that the amoraim disagree about ye'ush, and not about this.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ביאוש הוא דפליגי"
+   },
+   "problem": "This is Rashi's remark; the Gemara does not say it.",
+   "fix": "Rashi explains that the amoraim disagree about ye'ush, not about this."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava reads the three teachings alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "משכבו ולא הגזול"
+   },
+   "problem": "There are only two teachings here, about the offering and about the bedding.",
+   "fix": "Rava reads the two teachings alike"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure for impure",
+   "quote": "can become ritually pure right away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "חסרון מלאכה מקבלין טומאה מיד"
+   },
+   "problem": "Rashi says such a hide can receive impurity right away, not become pure.",
+   "fix": "can become ritually impure right away"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Yosef's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "וש\"מ יאוש קנה"
+   },
+   "problem": "The page states no ruling between Rabbah and Rav Yosef.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure for impure",
+   "quote": "a man made pure by a bodily discharge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "זב: משכבו"
+   },
+   "problem": "A zav is made impure by his discharge.",
+   "fix": "a man made impure by a bodily discharge"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "after ye'ush he did acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לאחר יאוש לא קנייה"
+   },
+   "problem": "The Hebrew says he did not acquire it.",
+   "fix": "after ye'ush he did not acquire it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "alone does not acquire. \"But did they not teach about an itzba",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מהן מטות ודולבקאות וקטבלאות"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "from them beds, tables and leather spreads,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from them beds, tables and leather spreads",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "גרידא לא קני: והלא עיצבא שנו"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "alone does not acquire. \"But did they not teach about an itzba"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "open_question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ופרקה שינוי השם כשינוי מעשה"
+   },
+   "problem": "The page goes on to answer this difficulty, so open_question fits loosely.",
+   "fix": "conceptual"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 542,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Kelim wording outside what the page and Rashi quote"
+ ]
+}

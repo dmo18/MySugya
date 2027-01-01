@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-40b-c4",
+ "daf": "40b",
+ "pageReading": "Lines 1-4 continue the borrower's claims: with a tam I would have admitted, or smuggled it; court seized it first. 4-13 owner's complaint and borrower's replies. 13-17 Rabbi Natan. 18-20 last clause of the baraita vs first on change of custody. 20-27 Rabbi Yochanan, Rabbah, Rav Pappa. 27-31 stadium ox and the altar: Rav fit, Shmuel unfit. 31-37 baraita exclusions and Rabbi Shimon on rovea and noge'ach. 37-40 objection: for offering or for death; for death. 40-44 kofer: Abaye, she was brought to court and executed; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav says that it is fit, because it was forced, and Rabbi Shimon says that it is unfit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רב אמר כשר ושמואל אמר פסול"
+   },
+   "problem": "Shmuel and Rabbi Shimon are swapped throughout the topic: the dispute with Rav is Shmuel's, and the baraita statement about the goring animal (why both are stated, force and will, kofer) is Rabbi Shimon's.",
+   "fix": "The dispute is Rav and Shmuel; the baraita statements and \"words about force and will\" are Rabbi Shimon's; the objection is to Shmuel."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Shmuel's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רב אמר כשר ושמואל אמר פסול"
+   },
+   "problem": "No line of the page decides between Rav and Shmuel.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim resting on lines outside the topic range",
+   "quote": "Rabbi Shimon's statement that for a goring animal being forced is not like acting willingly is explained as being about putting the animal to death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "נוגח לא עשה בו אונס כרצון"
+   },
+   "problem": "This belongs to the stadium ox topic (lines 27-40) and is attached to the seized ox topic (lines 1-17).",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (exempt / liable)",
+   "quote": "I would have admitted and been liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הוה מודינא ומפטרינא"
+   },
+   "problem": "The Hebrew says he would have admitted and been exempt.",
+   "fix": "I would have admitted and been exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara quotes the last clause of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הועד בבית שואל והחזירו לבעלים"
+   },
+   "problem": "The clause quoted is from the baraita of the previous amud (תנו רבנן), not from a Mishnah.",
+   "fix": "the last clause of the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ורישא היינו טעמא משום דכל מקום שהולך שם בעליו עליו"
+   },
+   "problem": "This reason for the first clause is Rav Pappa's own words, not the baraita's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "so that it was stoned; it is unfit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "שלא נסקל דפסול"
+   },
+   "problem": "Rashi says it was not stoned.",
+   "fix": "so that it was not stoned; it is unfit"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (exempt / liable)",
+   "quote": "and was liable from stoning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ונפטר מן הסקילה"
+   },
+   "problem": "Rashi says it was exempt from stoning.",
+   "fix": "and was exempt from stoning"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "an offering that it is speaking. \"No, for putting it to death\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "בעבירה לענין סקילה במקום עדים"
+   },
+   "problem": "The English of Rashi lines 23 and 30 is swapped.",
+   "fix": "23: in the transgression, with regard to stoning where there are witnesses; 30: an offering that it is speaking. \"No, for putting it to death\" - and that is why"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Rashi placement checked by eye only; the Mishnah's wording on earlier amudim is not in the packet."
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "reviewId": "mc1-24b-c4",
+ "daf": "24b",
+ "pageReading": "Lines 1-3: difficulty for warning the man. 3-7: Rav Ashi reports Rav Kahana's difficulty for making the ox mu'ad. 8-12: hinting; Rav Ashi: in succession; Ravina: know owner not ox; goring ox in your herd. 12-17: dilemma about inciting another's dog. 17-21: Rabbi Zeira's proof from children touching, Abaye rejects. 21-23: incited dog or snake, rejected. 24-27: Rava. 27-34: Rav Pappa cites Reish Lakish's two cows; Rava would hold liable. 34-44: Mishnah, Rabbi Tarfon and the Sages; 44-45 his reply cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye brings a proof",
+   "problem": "The speakers are exchanged: Rabbi Zeira brings the proof from the ox that children touch, and Abaye (line 19) rejects it.",
+   "fix": "Rabbi Zeira brings the proof and Abaye answers it, in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר רבי זירא ת\"ש"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "problem": "The dilemma about inciting a dog is raised anonymously (a dilemma was raised before the Sages), not by Rabbi Zeira.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אבעיא להו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three difficulties come from opposite ends.",
+   "problem": "There are two difficulties, one against each side, as the next sentence itself says; three is the number of answers.",
+   "fix": "The two difficulties come from opposite ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולייעודי תורא מי ניחא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Ravina's view is the halacha.",
+   "problem": "No ruling is stated; Ravina only offers one of three answers.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רבינא אמר במכירין בעל השור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "The Sages say that it is enough for what comes from the argument to be like the case it is argued from",
+   "problem": "This topic covers lines 24 to 34; the sentence belongs to the Mishnah's argument on lines 43 to 44.",
+   "fix": "Delete the sentence from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמרו לו דיו לבא מן הדין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the dog bit the one who incited it.",
+   "problem": "That the dog bit the inciter is Rashi's explanation; the Gemara says only that he incited it against himself.",
+   "fix": "Rashi explains that the dog bit the one who incited it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שנשך הכלב את המשסה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Levi, who incites Reuven's dog against Shimon:",
+   "problem": "The English belongs to another Rashi line; this line explains the hinting.",
+   "fix": "hinting\" - that is to say, making the ox mu'ad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מרמזי רמוזי. כלומר לייעודי תורא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is to say, making the ox mu'ad",
+   "problem": "The English belongs to another Rashi line; this line sets out Levi inciting Reuven's dog against Shimon.",
+   "fix": "Levi, who incites Reuven's dog against Shimon:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לוי המשסה כלב ראובן בשמעון"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "the man does work well, for the first ones can say",
+   "problem": "Rashi says that to warn the man does not work well.",
+   "fix": "the man does not work well, for the first ones can say:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "גברא לא ניחא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "\"Is certainly obligated\"",
+   "problem": "The word is exempt, not obligated.",
+   "fix": "\"Is certainly exempt\" - for it is indirect damage:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ודאי פטור. דגרמא בנזקין"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Sanhedrin source of the dog and snake teaching was not looked up."
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-37a-c4",
+ "daf": "37a",
+ "pageReading": "L1-3 orphans need no prosbol (Rami bar Chama). L3-8 Chanan the wicked, Rav Huna: half zuz; second slap, whole zuz. L8-16 Mishnah: mu'ad by species, man, size; Shabbat case before Rabbi Yehuda; return to tam after three Shabbatot. L17-49 Rav Zevid vs Rav Pappa on wording, proofs from seifa and reisha, Sumakhos. L49-56 Rav Ashi and Rav Yannai support Rav Zevid. L57-60 three kinds make mu'ad for all; two baraitot on alternate goring; question begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel told him to give the man half a zuz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אתא לקמיה דרב הונא"
+   },
+   "problem": "The man came before Rav Huna, who gave the instruction; Shmuel is not in this story.",
+   "fix": "Replace Shmuel with Rav Huna."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "in the name of Rav Huna",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-037a-l03",
+    "quote": "דְּרַב הוּנָא"
+   },
+   "problem": "The previous amud gives the orphans rule as Rav Yehuda in the name of Shmuel (דאמר רב יהודה אמר שמואל יתומים), not of Rav Huna, who appears here only in the story of Chanan.",
+   "fix": "Rav Yehuda, in the name of Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "rests outside the topic's range",
+   "quote": "Rav Ashi and Rav Yannai weigh the two wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אמר רב אשי ת\"ש"
+   },
+   "problem": "The Mishnah topic (lines 8 to 16) brings in the later proofs of Rav Ashi and Rav Yannai from lines 49 to 56.",
+   "fix": "Delete that sentence from this topic."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The wording of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ואינו מועד תנן"
+   },
+   "problem": "The dispute is about the wording of the Mishnah (תנן), not of a baraita.",
+   "fix": "The wording of the Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רב פפא אמר אינו מועד תנן"
+   },
+   "problem": "There are only two wordings of the Mishnah, with and without the word and.",
+   "fix": "the two wordings"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57
+    ],
+    "quote": "ואת\"ל נמי איתא לדרב פפא"
+   },
+   "problem": "The page states no ruling; it only says even if Rav Pappa's view is accepted.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "If it gored an ox and a donkey and a camel, it becomes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אשמעינן רישא אינו מועד"
+   },
+   "problem": "The English belongs to another Rashi line; this line says the first clause taught that it is not mu'ad.",
+   "fix": "its kind, the first clause taught us that it is not mu'ad;"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the first clause taught us that it is not mu'ad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "נגח שור וחמור וגמל נעשה"
+   },
+   "problem": "The English belongs to another Rashi line; this line quotes the case of the ox, donkey and camel.",
+   "fix": "its kind: \"If it gored an ox and a donkey and a camel, it becomes"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "you say 'and is mu'ad'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אמרת ואינו מועד"
+   },
+   "problem": "The Hebrew is 'and is not mu'ad'; the English drops the not.",
+   "fix": "you say 'and is not mu'ad'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as we infer: but by default it is mu'ad, you are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "קא מהדר להו. הא אינהו נמי"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "was he answering them?\" - They too said \"is not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "was he answering them?\" - They too said \"is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "דדייקינן הא סתמא הוי מועד"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "as we infer: but by default it is mu'ad, you are"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-037a-l57a].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss narrows the ruling",
+   "quote": "rendered forewarned with regard to all three species",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-037a-l57a",
+    "quote": "נַעֲשָׂה מוּעָד לַכֹּל"
+   },
+   "problem": "The ox becomes forewarned for all animals, not only for the three kinds it gored.",
+   "fix": "The ox is rendered forewarned with regard to all species.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label loose",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר להם לשבתות משלם"
+   },
+   "problem": "This step is Rabbi Yehuda's answer.",
+   "fix": "Rabbi Yehuda"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 744,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 28
+ },
+ "notChecked": []
+}

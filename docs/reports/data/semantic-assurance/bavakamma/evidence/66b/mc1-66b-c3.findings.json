@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-66b-c3",
+ "daf": "66b",
+ "pageReading": "L1-4: end of Rav Yosef's objection to Rabbah from stolen chametz: at the time of prohibition the owner gives up hope, so why 'here is yours'? L4-6 Rabbah: the robber does not want to acquire. L6-9 Abaye to Rabbah: 'his offering' and not stolen must be after ye'ush, so ye'ush does not acquire. L9-14 Rava: as 'his bedding' must be another's bedding and not stolen wool, so here another's offering (Rashi: two versions). L14-21 Abaye to Rav Yosef, mishna of hides: homeowner yes, leatherworker no, thief yes, robber no, R. Shimon reverses; so ye'ush acquires. L21-26 Rav Yosef: he trimmed them; Rabbah bar Rav Chanan: it is an itzba, which needs no trimming, with a mishna. L26-32 Rava: Rabbah's difficulty to Rav Yosef stood 22 years until Rav Yosef headed the school and answered: a change of name is like a change by action (wood/vessels, hide/abrazin). L32-36 objection from a stolen beam, now a roof: paid in value because of the enactment for those who repent. L37 cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אומר לו הרי שלך לפניך"
+   },
+   "problem": "The teaching is quoted by Rav Yosef as part of his objection to Rabbah (begun on 66a), not by Rabbah. Rabbah only answers it on lines 4 to 6.",
+   "fix": "Rav Yosef, citing a teaching (continued from 66a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the stolen item became permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כיון דמטא עידן איסורא"
+   },
+   "problem": "The time of prohibition (issura) came: the item became prohibited, not permitted.",
+   "fix": "the stolen item became prohibited"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "If the hides in the mishna did not need trimming, how can Rav Yosef explain why the intention of one who stole them counts?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "כגון שקיצען מתקיף לה רבה בר רב חנן"
+   },
+   "problem": "The hides and their trimming belong to lines 14 to 26, not to this topic (lines 1 to 6).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ל\"א דגזל קרבן דחבריה"
+   },
+   "problem": "Rashi gives two explanations: the first (before ye'ush) and one other version (even after ye'ush). The step text itself has only two.",
+   "fix": "two explanations"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הא דתניא משכבו ולא הגזול"
+   },
+   "problem": "Two teachings are read alike: \"his offering\" and \"his bedding\".",
+   "fix": "the two teachings"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "והלא עיצבא שנו כאן"
+   },
+   "problem": "No line states a halacha. The topic ends with an objection to Rav Yosef left open, as the resolution and the open_question takeaway say.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אלא אמר רבא האי מילתא קשי בה רבה לרב יוסף"
+   },
+   "problem": "Rava is the one who reports that this was a difficulty. Rav Yosef is the one to whom it was put.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "עד דיתיב רב יוסף ברישא ופרקה שינוי השם"
+   },
+   "problem": "Rabbah put the difficulty to Rav Yosef, and Rav Yosef sat at the head and resolved it with \"a change of name is like a change made by an action\". The fields give this to Rava.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: a beam before it was put into the building, and a roof after it was put into the building.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "קודם שניתן בבנין והשתא טללא גג לאחר שנתנו בבירה"
+   },
+   "problem": "This is Rashi's explanation. The Gemara says only \"at first a beam and now a roof\".",
+   "fix": "Rashi explains: a beam before it was put into the building, and a roof after it was put into the building."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "a man made pure by a bodily discharge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "זב משכבו איש אשר יגע במשכבו"
+   },
+   "problem": "A zav is made impure by his discharge, not pure.",
+   "fix": "a man made impure by a bodily discharge"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "which does become a primary source",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "המשכב הגזול שאינו נעשה אב"
+   },
+   "problem": "Rashi says stolen bedding does NOT become a primary source of impurity.",
+   "fix": "which does not become a primary source"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "alone does not acquire. \"But did they not teach about an itzba",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אין מחשבה מטמאתן ואע\"פ שחישב"
+   },
+   "problem": "The English is that of entry 42. This line says: intention does not make them open to impurity, even though he intended.",
+   "fix": "intention does not make them open to impurity\" - and even though he intended"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "intention does not make them open to impurity\" - and even though he intended",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "גרידא לא קני והלא עיצבא שנו"
+   },
+   "problem": "The English is that of entry 30. This line says: alone does not acquire. \"But did they not teach about an itzba\".",
+   "fix": "alone does not acquire. \"But did they not teach about an itzba"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 526,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 18
+ },
+ "notChecked": []
+}

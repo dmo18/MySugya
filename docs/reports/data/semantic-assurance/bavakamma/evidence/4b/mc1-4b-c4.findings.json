@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-4b-c4",
+ "daf": "4b",
+ "pageReading": "Line 1: teach 'a person's guarding of his body is on him'. 2-4 Rav Mari: mav'eh is water; rejected (tiv'eh esh). 4-11 Rav Zevid: fire; rejected from the Mishnah's words. 11-14 Rabbi Oshaya's thirteen. 14-28 why not in the Mishnah; two kinds of person, not of ox; guardians: by hands vs by itself. 28-32 Rabbi Chiya's twenty-four. 32-39 fines omitted by R. Oshaya; thief and robber within guardians; R. Chiya: permitted vs forbidden possession.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לה רב מרי"
+   },
+   "problem": "Rav Mari suggests that mav'eh is water, not Rav Zevid.",
+   "fix": "Rav Mari"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מתקיף לה רב זביד"
+   },
+   "problem": "Rav Zevid suggests that mav'eh is fire, not Rav Mari.",
+   "fix": "Rav Zevid"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rabbi Oshaya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בנזקי גופו לא קמיירי"
+   },
+   "problem": "The Gemara only explains the lists; no ruling for Rabbi Oshaya is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "one who admits to a fine is liable from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דמודה בקנס פטור"
+   },
+   "problem": "Rashi says one who admits to a fine is exempt.",
+   "fix": "one who admits to a fine is exempt from it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "If mav'eh were fire, the Mishnah's words would not fit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואימא מבעה זה האש"
+   },
+   "problem": "The mav'eh/fire discussion belongs to lines 5 to 11, not to Rabbi Chiya's list.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the last four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "ומנסך. יין לע\"ז"
+   },
+   "problem": "The explanations that follow are of the last three (impure, mixes, pours), and only three are listed.",
+   "fix": "Rashi explains the last three"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "for he does speak of tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דבתמין לא קמיירי"
+   },
+   "problem": "Rashi says he does not speak of tam.",
+   "fix": "for he does not speak of the tam"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "pay more than the principal, let him teach them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שומר חנם. חייב בפשיעה"
+   },
+   "problem": "The line says: 'An unpaid guardian' - is liable for negligence, and the borrower. The English belongs to line 63.",
+   "fix": "\"Unpaid guardian\" - liable for negligence. \"And the borrower\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is liable for negligence. And the borrower",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "משלמי אלא קרן"
+   },
+   "problem": "The line says: pay only the principal, let him teach them: he taught the unpaid guardian and the borrower... The English belongs to line 22.",
+   "fix": "pay only the principal, let him teach them: \"He taught the unpaid guardian and the borrower\" - for there too theft applies ... and we say"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversing word",
+   "quote": "guardian are exempt for theft and loss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "חייבים בגניבה ואבידה"
+   },
+   "problem": "Rashi says the renter and paid guardian are liable for theft and loss.",
+   "fix": "guardian are liable for theft and loss"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 wrong layer",
+   "quote": "The Gemara states the grammar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דתבעה לשון יחיד"
+   },
+   "problem": "That tiv'eh is singular is stated by Rashi; the Gemara only asks whether 'mayim niv'u' is written.",
+   "fix": "Rashi states the grammar",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker of a list",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ומוציא שם רע"
+   },
+   "problem": "The names continue Rabbi Chiya's list.",
+   "fix": "Rabbi Chiya",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

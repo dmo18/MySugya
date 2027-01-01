@@ -1,0 +1,382 @@
+{
+ "reviewId": "mc1-10a-c8",
+ "daf": "10a",
+ "pageReading": "L1-12: the baraita (begun on 9b) compares ox/fire (1-6), fire/pit (6-12). L13-15: why not teach ox stricter than pit re vessels? It is R. Yehudah. L16-22: the end of the baraita (vessels as what is not fit) contradicts that. L23-24: rather the Rabbis, tanna taught and omitted; omitted tamun. L24-27: or R. Yehudah, and 'not fit' includes licking the furrow and singeing stones. L27-34: Rav Ashi: also disqualified consecrated ox; for R. Yehudah what else is omitted? dash beniro, rejected. L34-41: Mishnah lemma; baraita: pit of nine completed to ten, last liable; not like Rabbi; Rav Pappa: death, all agree. L42-43: other version. L43-48: R. Zeira: five guards; rejected. L48-49: Rav Sheshet: adding a bundle; what is the case? L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "[and does pay as well]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "וקם ליה בדרבה מיניה"
+   },
+   "problem": "Kim leih bidrabbah mineih means he gets only the greater penalty and does not pay; the bracket says he also pays.",
+   "fix": "and he gets the greater penalty [and so does not pay]"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for we learn (further on, folio 60a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "אלא לעולם רבנן היא"
+   },
+   "problem": "The English belongs to Rashi line 18; this line reads '(further on, folio 53b): Rather, actually it is the Rabbis'.",
+   "fix": "(further on, folio 53b): \"Rather, actually it is the Rabbis\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "(further on, folio 53b): \"Rather, it is the Rabbis\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מאו הקמה"
+   },
+   "problem": "The English belongs to Rashi line 10; this line says 'which we learn (further on, folio 60a) from \"or the standing grain\"'.",
+   "fix": "which we learn (further on, folio 60a) from \"or the standing grain\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "since it is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "ליתני חומר בשור שחייב"
+   },
+   "problem": "The Hebrew says the ox is liable (שחייב), not exempt.",
+   "fix": "let it teach that the ox is stricter, since it is liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's range; content of s04",
+   "quote": "So the five guards are not a case of a part.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מסר שורו לחמשה בני אדם"
+   },
+   "problem": "The sentences about one guard and the five guards belong to lines 43 to 48 (topic 4) and were put at the end of the explanation of lines 13 to 34.",
+   "fix": "Delete the last two sentences (\"If the ox could not be guarded ... not a case of a part.\")."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Mishnah leaves out a clear difference between ox and pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וליתני חומר בשור מבבור"
+   },
+   "problem": "It is the baraita, not the Mishnah, that leaves out the difference.",
+   "fix": "The baraita leaves out a clear difference between ox and pit"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא מני ר' יהודה היא"
+   },
+   "problem": "The answer that the baraita follows Rabbi Yehudah is the anonymous Gemara; Rav Ashi speaks first on line 27.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "reversed statement",
+   "quote": "With fire, one is exempt only for what is in the open.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דאינו חייב אלא בגלוי"
+   },
+   "problem": "Rashi says that in fire one is liable only for what is in the open.",
+   "fix": "With fire, one is liable only for what is in the open."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The pit of ten and ten",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "תשעה ובא אחר והשלימו לעשרה"
+   },
+   "problem": "The case is nine tefachim completed to ten.",
+   "fix": "The pit of nine and ten"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "One digs a pit of ten tefachim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "תשעה ובא אחר והשלימו לעשרה"
+   },
+   "problem": "The first digger dug nine tefachim, not ten.",
+   "fix": "One digs a pit of nine tefachim"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "ten tefachim are not enough to kill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "דט' טפחים אין בהם כדי להמית"
+   },
+   "problem": "Rashi says nine tefachim are not enough to kill (the takeaway says a pit of ten cannot kill).",
+   "fix": "Nine tefachim are not enough to kill."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The first one dug ten tefachim of the ten",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "החופר בור תשעה"
+   },
+   "problem": "These fields say the first digger made a pit of ten; he made nine.",
+   "fix": "Say nine tefachim for the first digger (\"dug a pit of nine\", \"nine tefachim of the ten\")."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8, speakers swapped",
+   "quote": "Rav Sheshet objects: is there nothing else?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתקיף לה רבי זירא ותו ליכא"
+   },
+   "problem": "Rabbi Zeira brings the five guards and Rav Sheshet the bundle; the text swaps them.",
+   "fix": "Rabbi Zeira objects with the five guards; then Rav Sheshet objects with the bundle."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתקיף לה רבי זירא ותו ליכא"
+   },
+   "problem": "The five-guards objection is Rabbi Zeira's.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מתקיף לה רב ששת"
+   },
+   "problem": "The bundle objection is Rav Sheshet's.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet is asking about cases like the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתקיף לה רבי זירא ותו ליכא"
+   },
+   "problem": "The point about a case where he did everything or nothing concerns Rabbi Zeira's five guards.",
+   "fix": "Rabbi Zeira is asking about cases like the pit"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "What case does Rabbi Zeira bring?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מתקיף לה רב ששת והא איכא מרבה בחבילה"
+   },
+   "problem": "Rav Sheshet brings the bundle case.",
+   "fix": "What case does Rav Sheshet bring?"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, ruling not on the page",
+   "quote": "Rabbi Zeira's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "פשיטא דאיהו קעביד"
+   },
+   "problem": "No line states any halacha for Rabbi Zeira; his proposed case is rejected and the amud breaks off.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 403,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids on other amudim",
+  "Verse numbers beyond what Rashi cites"
+ ]
+}

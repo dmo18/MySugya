@@ -1,0 +1,198 @@
+{
+ "reviewId": "mc1-11b-c8",
+ "daf": "11b",
+ "pageReading": "Lines 1-2 end the answer on the afterbirth. 2-6 Ulla in Rabbi Elazar's name: a firstborn killed within thirty days is not redeemed; Rami bar Chama derives it from 'but'. 6-9 large animal acquired by pulling; Mishnah says handing over; follows the Rabbis of the baraita, Rabbi Shimon says lifting. 9-14 brothers dividing: their clothes appraised, children's not; Rav Pappa: sometimes not the eldest's. 14-25 a bailee who gave to a bailee is exempt (Ulla/Rabbi Elazar); Rava: liable, owner trusts only the first with an oath. 25-33 one collects from slaves; Rav Nachman: from orphans? no, from him; that is obvious; case of an apotiki, as Rava: slave yes, ox no, because of publicity. Cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar, in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ואמר עולא אמר רבי אלעזר"
+   },
+   "problem": "The chain is reversed: Ulla says it in the name of Rabbi Elazar.",
+   "fix": "Ulla, in the name of Rabbi Elazar (speaker, whats and finalRuling)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara finds a Tanna who disagrees with him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוא דאמר כי האי תנא"
+   },
+   "problem": "The Gemara finds a Tanna who agrees with Rabbi Elazar (and disagrees with the Mishnah), not one who disagrees with him.",
+   "fix": "The Gemara finds a Tanna who agrees with him, so the question is only which Tanna one follows."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that \"this and that\" are a large animal and a small one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "זו וזו. גסה ודקה בהגבהה"
+   },
+   "problem": "That \"this and that\" means large and small, and the vine-branch method, are Rashi's words; the Gemara says neither.",
+   "fix": "Rashi explains that \"this and that\" are a large animal and a small one, and that a large animal is lifted by putting bundles of vine branches under its feet."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim resting on lines outside the topic range",
+   "quote": "The repeated Hebrew word for redeeming seems to include every case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "תפדה יכול אפי' נטרף בתוך ל' יום ת\"ל אך"
+   },
+   "problem": "This sentence belongs to the firstborn topic (lines 2-6) and is attached to the brothers topic (lines 9-14).",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   },
+   "problem": "There are two views here, Rabbi Elazar and Rava.",
+   "fix": "The two views look at different things"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha is in accordance with Ulla.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאמר ליה את מהימנת לי בשבועה"
+   },
+   "problem": "The page records Rabbi Elazar's view and Rava's opposing view and rules for neither.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "that he was not careless: \"One collects\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "מדידהו במלבושים נאים כי היכי"
+   },
+   "problem": "The English of Rashi lines 29 and 46 is swapped.",
+   "fix": "29: from what was theirs in fine clothes, so that; 46: that he was not careless: \"One collects\" - a debt, from slaves: \"Even from orphans\" - if the borrower died"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "and we do say that this is carelessness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ולא אמרי' פשיעה"
+   },
+   "problem": "Rashi says we do not say this is carelessness.",
+   "fix": "and we do not say that this is carelessness"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable / exempt)",
+   "quote": "since a paid guard is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שהרי שומר שכר חייב בגניבה ואבידה"
+   },
+   "problem": "A paid guard is liable for theft and loss.",
+   "fix": "since a paid guard is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The related-sugya link to 9a; Rashi placement checked by eye only."
+ ]
+}

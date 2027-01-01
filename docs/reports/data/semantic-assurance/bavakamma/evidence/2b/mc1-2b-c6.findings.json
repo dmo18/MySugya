@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-2b-c6",
+ "daf": "2b",
+ "pageReading": "1-5: impurity, subcategories unlike primaries; Rav Pappa on damages: some alike, some not. 5-17: baraita on three categories in an ox; source that goring is by horn; why two verses (detached vs attached). 17-31: subcategories of the horn; pushing is goring; person vs animal, mu'ad; biting not tooth, crouching/kicking not foot. 31-40: which did Rav Pappa mean: tooth and foot; verses for them, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "וטמא מת"
+   },
+   "problem": "The item is quoted by the Gemara from the Mishnah on impurity; Rav Pappa first speaks on line 4.",
+   "fix": "Gemara, quoting a Mishnah (continued from 2a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "it makes food and drink pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "אוכלין ומשקין מטמא"
+   },
+   "problem": "A subcategory makes food and drink impure, not pure.",
+   "fix": "it makes food and drink impure"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "which The Gemara states as the Prophets and Writings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דברי קבלה. נביאים וכתובים"
+   },
+   "problem": "It is Rashi who explains 'words of tradition' as Prophets and Writings; the Gemara does not.",
+   "fix": "which Rashi explains as the Prophets and Writings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that pushing means shoving with its body",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שדחפה בגופה והזיקה בכוונה"
+   },
+   "problem": "These definitions of pushing, crouching and kicking are Rashi's; the Gemara only names them.",
+   "fix": "Rashi explains that pushing means..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the topic's lines",
+   "quote": "So they are like the horn.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "תולדה דקרן כקרן"
+   },
+   "problem": "The closing two sentences give the conclusion of lines 33 to 36, which belong to the next topic, outside lines 17 to 31.",
+   "fix": "End the paragraph at 'crouching and kicking are not.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are read as three different kinds of damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "ושלח זה הרגל"
+   },
+   "problem": "There are two expressions and two kinds of damage, the foot and the tooth.",
+   "fix": "The words 'and he sends' and 'and it consumes' are read as two different kinds of damage"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "וכי קאמר רב פפא"
+   },
+   "problem": "The page states no halacha; it only identifies what Rav Pappa referred to.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversing word",
+   "quote": "Anything that the pure one touches shall be impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "יגע בו הטמא"
+   },
+   "problem": "The verse says what the impure one touches becomes impure.",
+   "fix": "Anything that the impure one touches shall be impure"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "death is money, that he pays the kofer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "עומד ודחפו בקרניו"
+   },
+   "problem": "This English belongs to line 63; line 59 says he was standing and it pushed him with its horns, and gives another version about mazal.",
+   "fix": "standing and shoved him with its horns. Another version: he has mazal..."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "standing and shoved him with its horns",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "מיתה היינו ממון"
+   },
+   "problem": "This English belongs to line 59; line 63 says that 'death' there means the money of the kofer.",
+   "fix": "death means money, that he pays the kofer, the value of the one killed, to his heirs..."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "for its damage is common",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "דאין הזיקו"
+   },
+   "problem": "Rashi says their damage is not common.",
+   "fix": "for its damage is not common"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}

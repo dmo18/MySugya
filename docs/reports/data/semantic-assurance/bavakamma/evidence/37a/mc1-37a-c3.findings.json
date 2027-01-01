@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-37a-c3",
+ "daf": "37a",
+ "pageReading": "L1-3: orphans need no prosbol (Rav Yehuda in Shmuel's name, from 36b); Rami bar Chama: Rabban Gamliel and his court are fathers of orphans. L3-8: Chanan the wicked slapped a man, Rav Huna set half a zuz, the worn zuz was not accepted, he slapped again and gave it all. L8-16 Mishnah: mu'ad for one target and not another, full and half damage; before R. Yehuda, Shabbat against weekdays; it becomes tam after three Shabbatot. L17-20: Rav Zevid reads 've-eino mu'ad' (default mu'ad), Rav Pappa 'eino mu'ad' (default not). L21-32 Rav Zevid from small/large, and Rav Pappa's reply. L33-45 Rav Pappa from people/animals, and Rav Zevid's reply: the clause is about going back. L45-49 Sumakhos objection and reply: he too speaks of going back. L49-53 Rav Ashi from the exchange with R. Yehuda; L53-56 Rav Yannai from the payment clause, both for 've-eino'. L57 three kinds make it mu'ad for all even for Rav Pappa. L57-59 two baraitot on alternate goring. L59-60 a question opens and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "in the name of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינן צריכין פרוזבול"
+   },
+   "problem": "The names are reversed. The context lines of 36b read \"Rav Yehuda said that Shmuel said: orphans\", so the tradent is Rav Yehuda and the author is Shmuel.",
+   "fix": "Rav Yehuda, in the name of Shmuel (and in the background item: what Rav Yehuda said in the name of Shmuel)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the Sabbatical year does not cancel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דבלאו הכי לא משמט שביעית לחוב שלהן"
+   },
+   "problem": "This reason is Rashi's, not the Gemara's: the Gemara line says only that they do not need a prosbol.",
+   "fix": "Rashi explains that the Sabbatical year does not cancel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Shmuel (continued from 36b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "חנן בישא תקע ליה לההוא גברא"
+   },
+   "problem": "The story of Chanan the wicked is told by the Gemara. It is not part of Rav Yehuda's statement from 36b.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the wording of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רב זביד אמר ואינו מועד תנן"
+   },
+   "problem": "The dispute is about the wording of the Mishnah (tenan), not of a baraita.",
+   "fix": "the wording of the Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "אמרת בשלמא ואינו מועד קתני"
+   },
+   "problem": "Only two wordings are tested: \"and is not mu'ad\" and \"is not mu'ad\".",
+   "fix": "the two wordings"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three proofs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "אמר רב ינאי מרישא נמי דיקא"
+   },
+   "problem": "There are two proofs, one of Rav Ashi and one of Rav Yannai, as the sentence itself goes on to list.",
+   "fix": "The two proofs"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Orphans do not need a prosbol, since Rabban Gamliel and his court were the fathers of orphans.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "היתומים אינן צריכין פרוזבול"
+   },
+   "problem": "This belongs to lines 1 to 3, not to the proofs of Rav Ashi and Rav Yannai (49 to 56).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר להן לשבתות משלם נזק שלם"
+   },
+   "problem": "No line of this topic rules like Rabbi Yehuda. His words are quoted only as a proof about the wording of the Mishnah.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "it did not gore, what is its law? \"And further, what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דבלאו הכי לא משמט שביעית לחוב שלהן"
+   },
+   "problem": "The English is that of entry 45. This line says \"do not need a prosbol\", since even without this the Sabbatical year does not cancel their debt.",
+   "fix": "\"Do not need a prosbol\" - for even without this, the Sabbatical year does not cancel their debt,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "\"Do not need a prosbol\" - for even without this, the Sabbatical year does not cancel their debt,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לא נגח מאי דיניה"
+   },
+   "problem": "The English is that of entry 1. This line says: it did not gore, what is its law? \"And further, what\".",
+   "fix": "it did not gore, what is its law? \"And further, what"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "the damage. But by default, if it became mu'ad for this one,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לתמותו ואם חזר ונגח אין משלם"
+   },
+   "problem": "The line says it returned to its tam status, and if it gored again he pays only (half).",
+   "fix": "to its tam status, and if it gored again, he pays"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "to its tam status, and if it gored again, he pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "נזק אבל מסתמא אם הועד לזה"
+   },
+   "problem": "The line says: the damage. But by default, if it became mu'ad for this one.",
+   "fix": "the damage. But by default, if it became mu'ad for this one,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "you say 'and is mu'ad'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אמרת ואינו מועד"
+   },
+   "problem": "The quoted wording is \"and is NOT mu'ad\" (ve-eino mu'ad). The \"not\" is missing.",
+   "fix": "you say 'and is not mu'ad'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 724,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 28
+ },
+ "notChecked": []
+}

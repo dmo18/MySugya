@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "91a",
- "candidateFingerprint": "33b9fac529bdb61ce9e0c78de564aa8bf952532a835311d837b803db2ab7fc39",
+ "candidateFingerprint": "fa1597f6c80aae221cd9111d4fc064a62b2d9a6631d1ba0cc54b241d4c16ebcd",
  "layerFingerprints": {
-  "writeup": "0acfe39d3eb8d5c3814d265b08133aa721f973faa7ac62ba1a5524f145a69ba8",
+  "writeup": "b3433f0e555b981c447f01566984d36e6bc7045dea3f5a056d8c0f98af6a6ba9",
   "rashiEn": "0d6ec0851a3ed0d8791d436bc89ab4e0c5ed1329785998cd4366d4cb3d6bfb48",
   "rashiLink": "09caf28df2c9c0a8f220e160455035cf7d23f2cdf9fc9b47def8960c881ed304",
   "segmentEn": "330168bc56eea3ef69dfc0876ada11627dc8046993d16786c42784b3de425d8f",
@@ -78,16 +78,85 @@
     "handback": "e1ca5f1a92c2773aa3a823215ac4439d3684c198a4402bfb1d4dafc1382793df"
    },
    "ledgerEntries": 334,
-   "ledgerClaims": 505,
+   "ledgerClaims": 505
+  },
+  {
+   "reviewId": "mc1-91a-c3",
+   "contextId": "a0487ca51282821f5",
+   "role": "confirmation",
+   "candidateFingerprint": "fa1597f6c80aae221cd9111d4fc064a62b2d9a6631d1ba0cc54b241d4c16ebcd",
+   "reviewerModel": "opus",
+   "agentId": "a0487ca51282821f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "112bb5fe1fde8daf8c94ccc32a6eb91f4da2ea5c75eab9d5c2974b11413f32c4",
+    "handback": "37c821b1623762b3586d83dbdac2d423fd5694bf25db1fd58c7d9deeccd4b6c3",
+    "key": "bdb5c32fdc2783995cee92e669bf2087dec738a5d8b25ecb8ec5998851a179f9"
+   }
+  },
+  {
+   "reviewId": "mc1-91a-c4",
+   "contextId": "a13ada71248722223",
+   "role": "confirmation",
+   "candidateFingerprint": "fa1597f6c80aae221cd9111d4fc064a62b2d9a6631d1ba0cc54b241d4c16ebcd",
+   "reviewerModel": "sonnet",
+   "agentId": "a13ada71248722223",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "bd896b5325f73022d2aa56e4921ca0fd28e63a7d8edbfdf28cc49b2819937a98",
+    "handback": "0e0f88e47627ac7d2f920058619a8d12ffc1bb79357cdee26f17e71f23a955bd",
+    "key": "be3d5a1ded6fa8bf1795a4f82375397ed63ea0fcfc1b1e33638d945e91bdf9c1"
+   }
+  },
+  {
+   "reviewId": "mc1-91a-l2",
+   "contextId": "af6dbc47c40a71e85",
+   "role": "ledger",
+   "candidateFingerprint": "fa1597f6c80aae221cd9111d4fc064a62b2d9a6631d1ba0cc54b241d4c16ebcd",
+   "reviewerModel": "sonnet",
+   "agentId": "af6dbc47c40a71e85",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "e7b73e81b6f1c6f6afb989ac78fbe4406cd9bbc9206ebf69dcf8d42a774b80ce",
+    "handback": "eaf220dc53e5b6098002c8c194ce936b8feb91d669b37de2ebb4d12de37ac551"
+   },
+   "ledgerEntries": 334,
+   "ledgerClaims": 410,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "3f5d6d0ccdf3ee8a6eea620221d363c346fa469ae8ce7a96f77083bdab8ef452",
- "independentRulingsSha256": "48371ae8453f95dec5f1a483cd1e591d74b2b132daf7b578e05eef7355621bc3",
+ "adjudicationSha256": "462cf1d7679103d3371f9e67bff14072e414bdbe2f3dde9a4faf565bef349bf3",
+ "independentRulingsSha256": "0b4630df8eb0ca95d279b3448fb9dc7f6aa120339807912477ede8d9f235a75c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -100,6 +169,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found that needs a correction. One scan copy was used.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the court assesses, which source permits injuring oneself and which does not, and Rashi's proof about the four hundred zuz."
  ]
 }

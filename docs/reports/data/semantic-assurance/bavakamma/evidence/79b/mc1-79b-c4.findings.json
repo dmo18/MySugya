@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-79b-c4",
+ "daf": "79b",
+ "pageReading": "L1-2: continuing from 79a, which rental takes a deed: not movables; Rav Chisda: rental of land. L3-6: R. Elazar: seen hiding in woods, slaughtered or sold, pays 4/5; Rav Chisda: he struck it with a stick. L6-7: he is a robber? hid, so thief. L7-16: what is a robber: R. Abbahu Benaiah; R. Yochanan men of Shechem, and why each. L16-26: students ask R. Yochanan b. Zakkai why thief stricter; servant/Master; eye below; verses. L26-33: R. Meir parable in Rabban Gamliel's name. L33-38: R. Meir work; RYbZ dignity. L38-45: Mishnah on small animals, chickens, pigs, dogs, snares. L46-54: two baraitot, large animals, decree principle, 30 days; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "reversed statement",
+   "quote": "The Gemara accepts the reading about movable property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בני שטרא נינהו"
+   },
+   "problem": "The Gemara rejects the reading of movable property with a question of surprise; this says it accepts it.",
+   "fix": "The Gemara rejects the reading about movable property"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "still with a deed they are acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "בשטר לא מיקנו"
+   },
+   "problem": "Rashi says movable property is NOT acquired with a deed.",
+   "fix": "still with a deed they are not acquired"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8 speakers swapped",
+   "quote": "Rav Chisda says that if people saw someone who hid in the woods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אמר ר' אלעזר ראוהו שהטמין בחורשין"
+   },
+   "problem": "Rabbi Elazar states the ruling and Rav Chisda answers with the stick; the field swaps them.",
+   "fix": "Rabbi Elazar says that ... and Rav Chisda explains that he hit it with a stick."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר ר' אלעזר ראוהו"
+   },
+   "problem": "The ruling is Rabbi Elazar's.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ר חסדא שהכישה"
+   },
+   "problem": "Rav Chisda gives the stick answer.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Elazar explains that he hit the animal with a stick",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "א\"ר חסדא שהכישה"
+   },
+   "problem": "The case is Rabbi Elazar's and the explanation Rav Chisda's; both are swapped.",
+   "fix": "In Rabbi Elazar's case ...; Rav Chisda explains that he hit the animal with a stick."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer: Rashi's explanation given as the Gemara's",
+   "quote": "The Gemara states the objection, and how this man differs from one who steals in front of two people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "ולא דומה לגנב"
+   },
+   "problem": "The comparison with stealing before two people and the grazing-ground reasoning are Rashi's; the step credits them to the Gemara.",
+   "fix": "Since they saw him, he is a robber. Rashi explains how this man differs from one who steals in front of two people ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, ruling not on the page",
+   "quote": "Rabbi Abbahu's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "נינהו ור' יוחנן"
+   },
+   "problem": "The page explains both Rabbi Abbahu and Rabbi Yochanan and decides neither.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שאלו תלמידיו את"
+   },
+   "problem": "The question is asked by Rabban Yochanan ben Zakkai's students, not Rabbi Meir.",
+   "fix": "Students of Rabban Yochanan ben Zakkai"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim from outside the topic's range",
+   "quote": "The Mishnah sets a different limit for small animals, chickens, pigs, dogs and pigeon snares.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מגדלין בהמה דקה"
+   },
+   "problem": "The second sentence is the next topic's Mishnah and has nothing to do with the thief's payment.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "are presumed to belong to Jews.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "ומעין של מעלה לא נזהר"
+   },
+   "problem": "This English belongs to Rashi line 28; line 20 says 'people, and about the Eye above he was not careful'.",
+   "fix": "people, and about the Eye above he was not careful."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "people, and about the Eye above he was not careful.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "סתמן דישראל: אבל מגדלין בסוריא"
+   },
+   "problem": "This English belongs to Rashi line 20; line 28 says the fields are presumed to be Israelites'.",
+   "fix": "are presumed to belong to Jews. \"But they may be raised in Syria\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "the Land it is forbidden to raise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "לארץ מותר לגדל"
+   },
+   "problem": "Rashi says it is permitted (מותר) outside the Land.",
+   "fix": "the Land it is permitted to raise [them]"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 574,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "79a content beyond the context lines"
+ ]
+}

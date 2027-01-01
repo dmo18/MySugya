@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-6b-c4",
+ "daf": "6b",
+ "pageReading": "Lines 1-2 finish the previous case: ox will prove, pit will prove. 2-6 Ravina: the common denominator adds the Mishnah of the wall and tree. 6-15 if ownerless it is pit (for Rav and Shmuel), if not it is pit for Shmuel; ownerless and unlike pit (not made for damage); ox and pit together. 15-18 'chav' is Jerusalem speech (Rav Yehuda in Rav's name). 18-23 baraita: Rabbi Yishmael, the best of the injured; Rabbi Akiva, from the best land, all the more for the Temple. 23-31 Rabbi Yishmael on a poor bed: Rav Idi, doubt; Rava rejects, claimant must prove. 31-45 Rav Acha bar Yaakov: injured's best equals damager's worst; by whose land; verbal analogy and verse. 46-53 what is the a fortiori for the Temple; not goring; a pledge; no more than a creditor, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel then gives another case for \"what they share\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רבינא אמר לאתויי הא דתנן"
+   },
+   "problem": "Ravina, not Shmuel, brings the wall and the tree; the dissenting name in the analysis is Shmuel (בין לרב בין לשמואל; לשמואל דאמר כולם מבורו למדנו), not Ravina. The two names are swapped through the topic.",
+   "fix": "Ravina brings the case (title, whats, resolution, step speaker, finalRuling); \"for both Rav and Shmuel\" and \"for Shmuel, who says that we learned all of them from his pit\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The baraita quoted here is not our Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "הא דתנן הכותל והאילן"
+   },
+   "problem": "The text quoted is a Mishnah (תנן), not a baraita.",
+   "fix": "The Mishnah quoted here is not our Mishnah."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (obligated / exempt)",
+   "quote": "So permission does not make one obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואם הזיק חייב"
+   },
+   "problem": "The point is that although it walks with permission it is still liable, so permission does not exempt.",
+   "fix": "So permission does not make one exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable / exempt)",
+   "quote": "if it did damage he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ואם הזיק חייב"
+   },
+   "problem": "Rashi says that if it did damage he is liable.",
+   "fix": "and if it did damage he is liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three Tannaim read it differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ר' עקיבא אומר לא בא הכתוב"
+   },
+   "problem": "Only two Tannaim dispute here, Rabbi Yishmael and Rabbi Akiva.",
+   "fix": "The two Tannaim read it differently."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling the page does not state and rejects",
+   "quote": "Rav Idi bar Avin's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     31
+    ],
+    "quote": "המוציא מחבירו עליו הראיה אלא אמר רב אחא בר יעקב"
+   },
+   "problem": "Rav Idi bar Avin's explanation is rejected by Rava and replaced; no ruling follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker or layer",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ורבי עקיבא מיטב שדהו ומיטב כרמו ישלם"
+   },
+   "problem": "This step is the Gemara giving Rabbi Akiva's reading of the verse; Rav Acha bar Yaakov is not the speaker of these lines.",
+   "fix": "Gemara, for Rabbi Akiva",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim resting on lines outside the topic range",
+   "quote": "Rabbi Yishmael lets him pay from the poorest, and Rabbi Akiva has him pay from his best",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     35
+    ],
+    "quote": "כגון שהיתה עידית דניזק כזיבורית דמזיק"
+   },
+   "problem": "This summary of the dispute on lines 31-45 is attached to the Temple topic (lines 46-53), which says nothing of it.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "and the comparison does come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ולא אתי גזרה שוה ועקר ליה לקרא"
+   },
+   "problem": "Rashi says the comparison does not come and uproot the verse.",
+   "fix": "and the comparison does not come and uproot the verse"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "to another person, and when it goes out in the yovel it belongs to the priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "דהקדש. דאם נגח שור של הקדש"
+   },
+   "problem": "The English of Rashi lines 54 and 64 is swapped.",
+   "fix": "54: \"of the Temple\" - for if it gored an ox of the Temple; 64: to another person, and when it goes out in the yovel it belongs to the priests"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 28
+ },
+ "notChecked": [
+  "Rashi placement checked by eye only; verse wording checked from memory."
+ ]
+}

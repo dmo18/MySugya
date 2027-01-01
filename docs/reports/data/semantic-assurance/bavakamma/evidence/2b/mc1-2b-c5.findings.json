@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-2b-c5",
+ "daf": "2b",
+ "pageReading": "Lines 1-5: end of the Mishnah list of primary impurities (one impure from a corpse); subcategories are not like them: primary makes person and vessels impure, subcategory only food and drink. Here in damages? Rav Pappa: some alike, some not. 5-17: baraita, three primaries in an ox; horn from 'gores' with the verses of Tzidkiyah and the firstborn bull; why the second verse: not because of words of tradition (only clarification), but so as not to think an attached horn is always mu'ad. 17-31: subcategories of horn: pushing, biting, crouching, kicking; pushing in the verse is goring; gores for a person (mazal), pushes for an animal; mu'ad for person is for animal, not the reverse; biting not tooth (no pleasure), crouching and kicking not foot (not common). 31-40: Rav Pappa meant not these but tooth and foot; their verses: and he sends is foot, and it consumes is tooth; verse cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P3 ruling not on the page",
+   "quote": "The halacha follows Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא יש מהן כיוצא בהן"
+   },
+   "problem": "Rav Pappa's statement about subcategories is quoted; nothing on the page says that the halacha follows him.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita (continued from 2a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וטמא מת"
+   },
+   "problem": "The list that ends with these words opens on the previous amud with תנן: it is a Mishnah, as this topic's own background item says ('began to quote a Mishnah').",
+   "fix": "Mishnah (continued from 2a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "and accepts this, since the verse only clarifies what goring is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "והאי מילף הוא גילוי מילתא בעלמא הוא"
+   },
+   "problem": "The Gemara rejects this suggestion ('is this a derivation?') and goes on with 'rather'.",
+   "fix": "and rejects this, since the verse only clarifies what goring is"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Subcategories of the horn share its features: they intend to do damage, they are your property and guarding them is on you. So they are like the horn.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הני נמי כוונתן להזיק וממונך ושמירתן עליך"
+   },
+   "problem": "This is the next topic's argument (lines 33-36); it is not in lines 17-31.",
+   "fix": "Delete these sentences here."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 screen contradicts itself, wrong number",
+   "quote": "The word \"pushing\" is used in three ways.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דהך נגיפה לאו דחיפת הגוף היא אלא נגיחת קרן"
+   },
+   "problem": "There are two uses, and the field itself lists two: shoving with the body, and goring.",
+   "fix": "The word \"pushing\" is used in two ways."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why three words?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "דכתיב כי יגח ומאי שנא גבי בהמה דכתיב כי יגוף"
+   },
+   "problem": "The question is about two words, 'gores' and 'pushes'.",
+   "fix": "Why two words?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the verse's wording implies that an animal dies more easily than a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "דמשמע נוחה היא הבהמה למות מן האדם"
+   },
+   "problem": "This explanation is Rashi's; the Gemara only states the rule for the two kinds of mu'ad.",
+   "fix": "Rashi explains that the verse's wording implies that an animal dies more easily than a person"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אילימא אהני מאי שנא קרן"
+   },
+   "problem": "This is the Gemara's own reasoning about what Rav Pappa meant; the baraita is quoted only from line 37.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "\"And one who is pure from a corpse\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וטמא מת מי שנגע במת"
+   },
+   "problem": "The word is impure; the same line says he is a primary source of impurity.",
+   "fix": "\"And one who is impure from a corpse\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and a mu'ad, for about a tam ox it is written, \"and they shall divide its",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "לנגוח השן לאכול רגל דריסה"
+   },
+   "problem": "This is the English of Rashi line 22, not of this line.",
+   "fix": "to gore: \"The tooth\" - to eat: \"The foot\" - trampling"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to gore: \"The tooth\" - to eat: \"The foot\" - trampling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "למועדת דבשור תם כתיב וחצו את"
+   },
+   "problem": "This is the English of Rashi line 12, not of this line.",
+   "fix": "and a mu'ad, for about a tam ox it is written, \"and they shall divide its"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "that is its usual way, and the owner did not have to guard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משום דאין דרכה בכך"
+   },
+   "problem": "Rashi says goring with a detached horn is NOT its usual way; the reason for the tam's half payment is reversed.",
+   "fix": "that is not its usual way, and the owner did not have to guard"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-002b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "a subcategory of ritual impurity impurifies food or drink",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-002b-l01",
+    "quote": "ואילו תולדות אוכלין ומשקין מטמא"
+   },
+   "problem": "'of ritual impurity' stands in bold as if translated; the Hebrew has only 'subcategories'. The sense is right.",
+   "fix": "a subcategory</b> of ritual impurity <b>impurifies food or drink",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 165,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Readings from outside the packet (parallel passages, manuscripts) were not consulted."
+ ]
+}

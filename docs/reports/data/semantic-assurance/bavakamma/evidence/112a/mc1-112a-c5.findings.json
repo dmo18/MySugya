@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-112a-c5",
+ "daf": "112a",
+ "pageReading": "Line 1: end of Rami bar Chama's answer (before despair). 1-5: Rav Adda bar Ahava applies Rami's statement to money of interest left to children; Rami: heir is like purchaser. 6-10: Rava: verse warns the lender, not his son. 11-13: which source Rami is taught on. 13-21: baraita (adults liable, minors exempt; 'we do not know'), Rava: means 'we know'. 21-26: second baraita (all liable if they ate), Rav Pappa: not yet eaten. 26-30: Rava on a borrowed cow. 30-32: first or latter clause. 32-34: Rav Pappa, stolen and borrowed cow on Shabbat. 34-37: baraita 'that he robbed', Sumakhos. 37-40: Rabbi Yirmeya, son of his father-in-law, Rabbi Avin, cut off at 'do they accept witnesses'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa turns \"we do not know\" into \"we know\", and Rava turns",
+   "problem": "The two amoraim are exchanged: Rava reformulates the first baraita (we know, line 18) and Rav Pappa reformulates the second (not yet eaten, line 24).",
+   "fix": "Rava explains the first baraita and Rav Pappa the second, in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רבא הכי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "has three explanations",
+   "problem": "Only two explanations are given (Rami bar Chama and Rava), and the sentence itself lists two.",
+   "fix": "has two explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "זאת אומרת רשות יורש כרשות לוקח דמי רבא אמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rava does not dispute that the children are liable in the case of interest",
+   "problem": "The children are not obligated to return the interest; the text says they are liable.",
+   "fix": "Rava does not dispute that the children are exempt in the case of interest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אין חייבין להחזיר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that if the stolen item exists he returns it",
+   "problem": "This explanation is Rashi's; the Gemara's text on these lines says only that he returns it like what he robbed.",
+   "fix": "Rashi explains that if the stolen item exists he returns it ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "אם גזילה קיימת יחזיר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "The baraita about money of interest has two explanations",
+   "problem": "The second sentence is about the money of interest of lines 1 to 10, which this topic (lines 34 to 37, whose lines teach returning what he robbed) does not contain.",
+   "fix": "Delete the sentence about money of interest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "יחזיר כעין שגזל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "problem": "The question about accepting witnesses is Rabbi Avin's reply, as the step's own text says.",
+   "fix": "Rabbi Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "א\"ל וכי מקבלין עדים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yirmeya.",
+   "problem": "The amud states no ruling; the exchange is cut off and the topic's own resolution says it is not settled.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "וכי מקבלין עדים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the stolen item does not exist he is exempt. And this cannot be set",
+   "problem": "The English belongs to another Rashi line; this line says even minors are liable since the stolen item...",
+   "fix": "even minors are liable, since the stolen item",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אפילו קטנים חייבים כיון דגזילה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even minors are liable, since the stolen item",
+   "problem": "The line says the opposite and continues with the son of Rabbi Yirmeya's father-in-law and the closed door.",
+   "fix": "the stolen item does not exist he is exempt. And this cannot be set in the case of the robber himself, but only of his children. \"The son of Rabbi Yirmeya's father-in-law\" - he was a minor. \"Closed the door\" - an open door in his father's house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "גזילה קיימת פטור ובדידיה ליכא לאוקמה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "they are not exempt for its accidents",
+   "problem": "The Hebrew says they are not liable, not that they are not exempt.",
+   "fix": "they are not liable for its accidents",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "אין חייבין באונסיה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "But in Rav Pappa's statement it should be read, neither there nor here.",
+   "problem": "Rashi says the words should not be read in Rav Pappa's statement, either there or here.",
+   "fix": "But in Rav Pappa's statement it should not be read, neither there nor here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "ליכא למגרסא לא התם ולא הכא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Outside sources and the 87a citation were not looked up."
+ ]
+}

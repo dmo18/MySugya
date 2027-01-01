@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-49b-c4",
+ "daf": "49b",
+ "pageReading": "Lines 1-15: teach 'she acquired'; two baraitot on a convert's pregnant wife injured after his death (liable/exempt); for Rabbah a tannaitic dispute, for Rav Chisda resolved as Rabbis vs Rabban Shimon ben Gamliel, or both RSbG on increase vs payment; objection and answer (share or no share). 15-22: Rav Yeiva the Elder asks Rav Nachman about taking a convert's documents; 'to cover, to cover'. 22-35: Rabbah on a Jew's and a convert's collateral; courtyard objection; answer lender not present; halacha. 35-37 Mishnah on pits. 38-47: baraita R. Yishmael vs R. Akiva; Rabbah: all agree on public domain; disagreement cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachman the Elder asks Rav Yeiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי מיניה רב ייבא סבא מר\"נ"
+   },
+   "problem": "Rav Yeiva the Elder asks Rav Nachman; the asker, the addressee and the title are reversed.",
+   "fix": "Rav Yeiva the Elder asks Rav Nachman"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachman the Elder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי מיניה רב ייבא סבא מר\"נ"
+   },
+   "problem": "The one who asks and sets out the two sides is Rav Yeiva the Elder, asking Rav Nachman; there is no Rav Nachman the Elder here.",
+   "fix": "Rav Yeiva the Elder, to Rav Nachman (steps 1 to 3); Rav Nachman (final answer)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman makes the question depend",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי מיניה רב ייבא סבא מר\"נ"
+   },
+   "problem": "The two sides are framed by Rav Yeiva's question, not by Rav Nachman.",
+   "fix": "Rav Yeiva makes the question depend on the person's intention."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rav Nachman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "לצור ולצור"
+   },
+   "problem": "The topic states no halacha in anyone's name, and its own resolution says no ruling is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-049b-l20].en"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 speaker not named by the Hebrew",
+   "quote": "Rav Naḥman <b>said to him: Answer</b> this",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-049b-l20",
+    "quote": "אֲמַר לֵיהּ: עֲנַי"
+   },
+   "problem": "The Hebrew names no speaker; 'answer me, my master' reads as the questioner (Rav Yeiva) pressing Rav Nachman, and the reply 'to cover' as Rav Nachman's. The English assigns them the other way.",
+   "fix": "Rav Yeiva said to him: Answer me, my master... Rav Nachman said to him: ...",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "domain; and do not say that it is specifically one who digs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "אבל איתיה למשכון"
+   },
+   "problem": "The line says: but if the collateral is in his courtyard, it is acquired for him. The English belongs to another line.",
+   "fix": "but if the collateral is in his courtyard, it is acquired for him by"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "but if the collateral is in his courtyard, it is acquired for him by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ולא תימא דוקא חופר"
+   },
+   "problem": "The line says 'public; and do not say that it is specifically one who digs'. The English belongs to another line.",
+   "fix": "public [domain]; and do not say that it is specifically one who digs"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "We do read [the word] \"unspecified\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "סתם לא גרסינן"
+   },
+   "problem": "Rashi says we do NOT read the word.",
+   "fix": "We do not read [the word] \"unspecified\"."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The pit involves three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ופתחו לרה\"ר או ברה\"ר"
+   },
+   "problem": "Each case has two places, the domain dug and the domain opened into, and the sentence itself lists only two.",
+   "fix": "The pit involves two places"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: provided that he gave up ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "אם הפקיר רשותו"
+   },
+   "problem": "The condition is Rashi's; the Gemara and Mishnah on this page do not state it.",
+   "fix": "Rashi adds: provided that he gave up ownership"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's range",
+   "quote": "a person's courtyard acquires for him where he is present",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כל היכא דאיתא לדידיה"
+   },
+   "problem": "The collateral and courtyard discussion (lines 28 to 35) belongs to another topic and has nothing to do with the pit.",
+   "fix": "Delete everything from 'In the Gemara's answer, a person's courtyard' to the end."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רבה בבור"
+   },
+   "problem": "The question about opening and digging is part of Rabbah's statement, not the baraita or Rabbi Yishmael.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "If he is exempt for opening",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אם על פתיחה חייב"
+   },
+   "problem": "The Gemara says if he is liable for opening.",
+   "fix": "If he is liable for opening, is he not all the more so liable for digging?"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "The one responsible for",
+   "problem": "The bare catchword is rendered using what only the next amud shows.",
+   "fix": "(catchword)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 18
+ },
+ "notChecked": []
+}

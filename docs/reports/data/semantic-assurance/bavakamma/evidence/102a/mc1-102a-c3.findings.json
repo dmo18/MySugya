@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-102a-c3",
+ "daf": "102a",
+ "pageReading": "Lines 1-10: end of Rava's answer from 101b (ordinary wood is for fuel). Rav Kahana: wood for fuel is a dispute of tannaim; baraita: no Sabbatical produce for soaking or laundering, R. Yosei allows; the Rabbis from 'for food', R. Yosei from 'for you'; Rabbis read 'for you' like 'for food' (benefit with consumption). 10-23: R. Yosei's 'for food' excludes a poultice; laundering is the same for everyone; baraita of poultice, sprinkling, emetic follows R. Yosei. 23-50: Rav Huna rules like R. Yehoshua b. Korcha and R. Yehuda; Rav Yosef: second not needed, dispute (Bava Kamma) then unattributed (Bava Metzia); Rav Huna: no order across two tractates; Rav Yosef: Nezikin is one, or it is taught among decided laws. 50-51: baraita on money given to an agent, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that the matter of wood for fuel is a dispute of tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב כהנא ועצים להסקה תנאי היא"
+   },
+   "problem": "Rava and Rav Kahana are exchanged. Rava (named at the foot of 101b, אמר רבא) says that ordinary wood is for fuel; Rav Kahana says it is a dispute of tannaim, as the summary has it.",
+   "fix": "Exchange the two names in all these fields: Rava (continued from 101b) for the first step, Rav Kahana for the second."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, first opinion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מאי טעמא דרבנן אמר קרא לאכלה"
+   },
+   "problem": "The Gemara asks for the reason of the Rabbis and answers with the verse; these words are not in the baraita quoted on lines 2-5.",
+   "fix": "Gemara, for the Rabbis"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rav Kahana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב כהנא ועצים להסקה תנאי היא"
+   },
+   "problem": "No halacha is given here. Rav Kahana only says that the matter is a dispute of tannaim, and the topic's resolution says it is not decided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rabbi Yosei forbids \"all your needs\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ורבי יוסי אומר אמר קרא לכם לכל צרכיכם"
+   },
+   "problem": "Rabbi Yosei reads the verse as allowing all your needs; he does not forbid it.",
+   "fix": "Rabbi Yosei reads \"for you\" as \"all your needs\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts itself",
+   "quote": "The four uses excluded in the last baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ולא לזילוף לאכלה ולא לעשות ממנה אפיקטויזין"
+   },
+   "problem": "The baraita excludes three uses, and the item itself lists three: a poultice, sprinkling and an emetic.",
+   "fix": "The three uses excluded in the last baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "For the Rabbis, \"for you\" is read as similar to \"for food\", so it covers what gives its benefit as it is consumed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לכם דומיא דלאכלה במי שהנאתו וביעורו שוין"
+   },
+   "problem": "This belongs to the first topic (lines 8-10) and has nothing to do with Rav Huna and Rav Yosef.",
+   "fix": "Delete the sentence here."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "When do we not say that the baraita has no fixed order?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אין סדר למשנה בחדא מסכתא"
+   },
+   "problem": "The Gemara speaks of the order of the Mishnah, not of a baraita.",
+   "fix": "When do we not say that the Mishnah has no fixed order?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "backs out\", for no one disagreed about them:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא חל עלייהו שביעית אבל ספיחי סטים"
+   },
+   "problem": "This is the English of Rashi line 56, not of this line.",
+   "fix": "the Sabbatical Year did not take effect on it. But aftergrowths of woad are ordinarily for dyeing. Therefore"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "But aftergrowths of woad are ordinarily for dyeing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "החוזר בו שלא נחלק אדם עליהן"
+   },
+   "problem": "This is the English of Rashi line 2, not of this line.",
+   "fix": "backs out\", for no one disagreed about them:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "they are permitted after the time of removal even for fuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואסירי לאחר הביעור אף להיסק"
+   },
+   "problem": "אסירי is forbidden, not permitted.",
+   "fix": "they are forbidden after the time of removal even for fuel"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "after that intention does help",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ותו לא מהני מחשבה לאפקועי"
+   },
+   "problem": "Rashi says that after that intention does NOT help to remove the sanctity.",
+   "fix": "after that intention does not help"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 175,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Readings from outside the packet (parallel passages, manuscripts) were not consulted."
+ ]
+}

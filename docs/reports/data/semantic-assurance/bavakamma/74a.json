@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "74a",
- "candidateFingerprint": "dc0733269c1dc45bb473d5564475675238e46d777099e9d182d374cb1b23d81a",
+ "candidateFingerprint": "0d92b33c7bf0939d222bde1aa54fe58504ff87b2caa069a133baf620bbc0638d",
  "layerFingerprints": {
-  "writeup": "bc03efeb954c2b72f5a8469cc3ef07bb22ebcad1327e1e2b9764baded5086df6",
+  "writeup": "7a352fd024cadc3dd9d58e51ceae55f709eab5729bdf43203dbf5a6a36b462de",
   "rashiEn": "c57d2754e580e476e19daac9c1de2162e90bd8e56db64f10c9b9629462d2fd81",
   "rashiLink": "0fd38c0c425df2c5cc021065d407d0bd2afa99ba1e3bb8021b6c20258901b4ee",
   "segmentEn": "f71bc52e13a29db0faa5a620b7301c08e4ff265aa8be49cf68d44a3bd51328b1",
@@ -78,16 +78,83 @@
     "handback": "9766a573206ffaa9b8b5b46a73904f3579bd7cd9ce62df9db2d6472c8260ee55"
    },
    "ledgerEntries": 183,
-   "ledgerClaims": 296,
+   "ledgerClaims": 296
+  },
+  {
+   "reviewId": "mc1-74a-c3",
+   "contextId": "ab8b6bd3ce5458c41",
+   "role": "confirmation",
+   "candidateFingerprint": "0d92b33c7bf0939d222bde1aa54fe58504ff87b2caa069a133baf620bbc0638d",
+   "reviewerModel": "opus",
+   "agentId": "ab8b6bd3ce5458c41",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "498181211c90330c60f4c978a0483533465fabf2d87459b979dec0aaa685fd25",
+    "handback": "9754c3bc0952f2c95676ebd6bfc275bdc1cb5687b4a58b0c4c05ab5d77037bad",
+    "key": "fe834085ddade9f3c3882d6509db913f7b970e4e21691857349a5d5c7e831a5f"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-c4",
+   "contextId": "a445d5ada9e878553",
+   "role": "confirmation",
+   "candidateFingerprint": "0d92b33c7bf0939d222bde1aa54fe58504ff87b2caa069a133baf620bbc0638d",
+   "reviewerModel": "sonnet",
+   "agentId": "a445d5ada9e878553",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ba2424a4d64379b38e6966d7ce8b5b77b30df66f8297ed0981ad9f7e597e3c1d",
+    "handback": "476e5ebd05179746dc1960c0a9f4f1a03af9f6a0946c57a39facb9f3767002d4",
+    "key": "c106bf49881f28cee201480586dd40a9e5007e66a0f02418351a49f3b6140d0a"
+   }
+  },
+  {
+   "reviewId": "mc1-74a-l2",
+   "contextId": "a5ee49ced4326e2f6",
+   "role": "ledger",
+   "candidateFingerprint": "0d92b33c7bf0939d222bde1aa54fe58504ff87b2caa069a133baf620bbc0638d",
+   "reviewerModel": "sonnet",
+   "agentId": "a5ee49ced4326e2f6",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "97c1c82bedf8e62bc53eb6822bfe824e80dedaa536f238fa34823fb396063276",
+    "handback": "96d6e44a2c701855c1753e6b8270f1fb15b98e8041dc925ea2dae571a6a517ff"
+   },
+   "ledgerEntries": 183,
+   "ledgerClaims": 285,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "8d2486598159c7c8bf740130cf29aa9feeba157252bc2478d95f8151adc6c45f",
- "independentRulingsSha256": "589d7a7e5acb4ce56c16843661f403737b93db9692fafbe367f5849a7c621fa6",
+ "adjudicationSha256": "2a165443763cd95b88d03b138e05e41f8a312cfb5a78f9fb7af1aeb05f2dd5c1",
+ "independentRulingsSha256": "39b3cc47c734d940d1795973744750ae4773060446218741065188d139df3ef5",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what each set of witnesses says, why the middle set must come first, and what the slave claims after the first court."
  ]
 }

@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-49b-c3",
+ "daf": "49b",
+ "pageReading": "Lines 1-15: 'teach: she acquired'; are the liable/exempt baraitot about injury after the convert's death a dispute of tannaim? For Rabbah yes. For Rav Chisda: exempt is the Rabbis, liable is Rabban Shimon b. Gamliel (increase); why then after death, half alive, all after; or both RSbG, increase against payment; objection to learn one from the other; she has a share only in the increase. 15-22: Rav Yeiva asks Rav Nachman about one who takes a convert's documents: mind on land, or also on the document; Rav Nachman: does he need it for his flask? To cover. 22-35: Rabbah on collateral; courtyard of R. Yosei bar Chanina; not present; halacha: not in his courtyard. 35-37 Mishnah: three pits, liable. 38-47: baraita, R. Yishmael (opened into other domain), R. Akiva (gave up property, not pit); Rabbah: public domain agreed, from opens/digs; they disagree only... cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The question about the document turns on what the person had in mind when he took it: the land alone, or the document too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "או דלמא דעתיה נמי אשטרא"
+   },
+   "problem": "This sentence belongs to the next topic (Rav Yeiva's question, lines 15-20), not to the injury topic.",
+   "fix": "Delete the sentence here."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong baraita",
+   "quote": "If the \"exempt\" baraita is Rabban Shimon ben Gamliel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דתני חייב ליתן לה חלקה"
+   },
+   "problem": "The baraita given to Rabban Shimon ben Gamliel is the 'liable' one; the previous step says so and Rashi explains the question on 'liable'.",
+   "fix": "If the \"liable\" baraita is Rabban Shimon ben Gamliel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי מיניה רב ייבא סבא מרנ"
+   },
+   "problem": "'Or perhaps his mind is also on the document' is the second side of Rav Yeiva's question; Rav Nachman speaks only from line 20.",
+   "fix": "Rav Yeiva the Elder"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P3 ruling not on the page",
+   "quote": "Rav Nachman's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אל לצור ולצור"
+   },
+   "problem": "No halacha is stated here; the exchange ends with Rav Yeiva's reply, and the topic's resolution says no ruling is added.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 screen contradicts itself, wrong number",
+   "quote": "The document is looked at in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     21
+    ],
+    "quote": "וכי לצור עפ צלוחיתו"
+   },
+   "problem": "Only two ways are on the page and only two are listed: as a way to the land and as an object.",
+   "fix": "The document is looked at in two ways"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, identified in another field",
+   "quote": "the one acquires up to the value of his money and the other acquires the rest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "זה קנה כנגד מעותיו"
+   },
+   "problem": "'The one' and 'the other' are not identified in this field; the step text does identify them (holder, and the Jew who took possession).",
+   "fix": "the Jew who held it acquires up to the value of his money and the one who took possession acquires the rest"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita goes through three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מתני החופר בור"
+   },
+   "problem": "The three cases are the Mishnah's; the baraita comes in the next topic and has only two.",
+   "fix": "The Mishnah goes through three cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "These are the words of Rabbi Akiva. Rabbi Yishmael says that the pit stated in the Torah is where a person gave up ownership of his property but not of his pit.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דברי ר ישמעאל רע אומר הפקיר"
+   },
+   "problem": "The two names are exchanged. The pit opened into another domain is Rabbi Yishmael's; the one who gave up his property and not his pit is Rabbi Akiva's. The summary and the source notes have it right.",
+   "fix": "Exchange the two names in all these fields."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Yishmael concedes to Rabbi Akiva about a pit in the public domain, but Rabbi Akiva does not concede to Rabbi Yishmael about a pit in one's own domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     68
+    ],
+    "quote": "ורע מודה ליה לרבי ישמעאל בבור ברשות הרבים"
+   },
+   "problem": "Rashi says the reverse: Rabbi Akiva concedes to Rabbi Yishmael about the public domain, and Rabbi Yishmael does not concede to Rabbi Akiva about one's own domain.",
+   "fix": "Rabbi Akiva concedes to Rabbi Yishmael about a pit in the public domain, but Rabbi Yishmael does not concede to Rabbi Akiva about a pit in one's own domain"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "the offspring he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דבדמי ולדות פטור"
+   },
+   "problem": "Rashi says he is exempt from the payment for the offspring.",
+   "fix": "the offspring he is exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that she acquired his share, let us learn also according to the Rabbis",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פלגא בהו והיא קיימת"
+   },
+   "problem": "This is the English of Rashi line 30, not of this line.",
+   "fix": "half of it, and she is alive. \"And this\" - which teaches"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "half of it, and she is alive.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דזכתה בחלקו נשמע נמי לרבנן"
+   },
+   "problem": "This is the English of Rashi line 11, not of this line.",
+   "fix": "that she acquired his share, let us learn also according to the Rabbis"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "they are alike, the payment for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא דמו דמי ולדות לשבח ולדות"
+   },
+   "problem": "The negative was dropped: Rashi says the payment and the increase are NOT alike.",
+   "fix": "they are not alike, the payment for"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Readings from outside the packet (parallel passages, manuscripts) were not consulted."
+ ]
+}

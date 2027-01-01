@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "6b",
- "candidateFingerprint": "20a12040851390f5b5b68d0b4e0a932266162cbe78b123951902c08ec9c132c6",
+ "candidateFingerprint": "a8f2eae736fe9f416bc5be53e35edf01d40cb5a513486d8ba3663fbfef186d6b",
  "layerFingerprints": {
-  "writeup": "b672e047083fc4211123dd6c0146e3e14aadf78e1b9f4270683a5ccff642d673",
+  "writeup": "a4eaf14c028483fd25fb557c3fbe34c0398b5204abd5505efc443cdcfea137d8",
   "rashiEn": "2699877fdc4fab218c42e9ec8a93e03751023b36c1efddcd6c1c0e30ee81953a",
   "rashiLink": "e3b4a8c1c6de89ee93a42600eb7d276969a1a8f76f1928a23c299ddb8b1ca5cc",
   "segmentEn": "0e3b383328b64431c04b2ba07a10976ed688d8a3d275b51e483111a66806a6de",
@@ -78,16 +78,83 @@
     "handback": "ef38acc6980d2c9ef9bd27f4d7b66591fd38692b601a92c1c53f55ea9354101d"
    },
    "ledgerEntries": 263,
-   "ledgerClaims": 356,
+   "ledgerClaims": 356
+  },
+  {
+   "reviewId": "mc1-6b-c3",
+   "contextId": "ab8b6bd3ce5458c41",
+   "role": "confirmation",
+   "candidateFingerprint": "a8f2eae736fe9f416bc5be53e35edf01d40cb5a513486d8ba3663fbfef186d6b",
+   "reviewerModel": "opus",
+   "agentId": "ab8b6bd3ce5458c41",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "724c2380be855b2cbf57a7162dfe001a6047e6446d1d4d9c5b61e2e630a10869",
+    "handback": "9754c3bc0952f2c95676ebd6bfc275bdc1cb5687b4a58b0c4c05ab5d77037bad",
+    "key": "e5c705eb29ff33eb013d3708ad48651bac5b310f4c0fcf855bd698143ed01d89"
+   }
+  },
+  {
+   "reviewId": "mc1-6b-c4",
+   "contextId": "a445d5ada9e878553",
+   "role": "confirmation",
+   "candidateFingerprint": "a8f2eae736fe9f416bc5be53e35edf01d40cb5a513486d8ba3663fbfef186d6b",
+   "reviewerModel": "sonnet",
+   "agentId": "a445d5ada9e878553",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "df5bc55554677fc6db02564d582a8820004286b2d60202f84f23389cb35a8a45",
+    "handback": "476e5ebd05179746dc1960c0a9f4f1a03af9f6a0946c57a39facb9f3767002d4",
+    "key": "50efc30253fbbb27b6a055ab514a2829e917d2ce0fe60f61a89fa79718c01ac8"
+   }
+  },
+  {
+   "reviewId": "mc1-6b-l2",
+   "contextId": "a5ee49ced4326e2f6",
+   "role": "ledger",
+   "candidateFingerprint": "a8f2eae736fe9f416bc5be53e35edf01d40cb5a513486d8ba3663fbfef186d6b",
+   "reviewerModel": "sonnet",
+   "agentId": "a5ee49ced4326e2f6",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "2b083243f08da4ede31f163e6ba99762d41b7b3398cfe6cd0c9a0c9db56fab95",
+    "handback": "e37f44c57fb48d32cd17d9a232afcaded07544611dda279416eaae211d3f0682"
+   },
+   "ledgerEntries": 263,
+   "ledgerClaims": 343,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "734f13a727b5e1bafd0c8029aa38072c0ccc58ec13ecf09a8707af5fbe1bc3c1",
- "independentRulingsSha256": "262cdfbb962013e482e700b153d84affa51647788113db3550972f1f50a08c53",
+ "adjudicationSha256": "21ec6c14a9477fb45b3521a0a37004f5769b2b0d2baa9cf46dd32976993e9aa9",
+ "independentRulingsSha256": "03c99cb15971101fa654891fe0faada8bb8ee30cf3e97c967023281a8e4f66e6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added whose land each tanna values, what the comparison of the word field teaches, what the ox and the pit prove, and why the Temple case is asked about."
  ]
 }

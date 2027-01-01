@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-7b-c5",
+ "daf": "7b",
+ "pageReading": "Lines 1-6: from 7a, the Master's question on the landowner and the tithe for the poor, answered by prices in Nisan and Tishrei; land falls by up to half. Lines 6-9: Abaye: so too damages: best land at today's price, middle land at the later price. Lines 9-26: Rav Acha bar Yaakov objects and compares to a creditor; Rav Acha son of Rav Ika objects (locking the door to borrowers) and compares to a ketubah. Lines 26-30: still difficult; Rava: the best of whatever he gives; objection from 'his field'; Rav Pappa and Rav Huna son of Rav Yehoshua: everything is the best except land. Lines 30-39: Rav Shmuel bar Abba asks Rabbi Abba: by his own or the world's, for Rabbi Akiva only; Rabbi Abba: his own; objection from a teaching on one, three and two kinds of land, unfinished. Line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "And he is rich, since for everyone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ועשיר לא הוי הואיל ולכולי"
+   },
+   "problem": "The Hebrew says he is not rich.",
+   "fix": "two hundred. And he is not rich, since for everyone"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "at half their value. They feed him from the tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בתשרי שוה מנה ובא לגבות מנה"
+   },
+   "problem": "The English belongs to Rashi line 40. This line says he did damage in Tishrei worth a maneh and comes to collect a maneh.",
+   "fix": "in Tishrei worth a maneh, and he comes to collect a maneh"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "in Tishrei worth a maneh, and he comes to collect a maneh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "בחצי דמיהן מאכילין אותו מעשר"
+   },
+   "problem": "The English belongs to Rashi line 14. This line says: at half their value, they feed him from the tithe.",
+   "fix": "at half their value. They feed him from the tithe"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "that we do go by the best of the one who was harmed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "דלא אזלינן בתר מיטב דניזק"
+   },
+   "problem": "The Hebrew says we do not go by the best land of the one who was harmed.",
+   "fix": "that we do not go by the best of the one who was harmed"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they therefore complete it for him up to two hundred zuz, and this is the half.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הלכך משלימין לו עד מאתים והיינו מחצה"
+   },
+   "problem": "Completing to two hundred is Rashi's explanation; the Gemara does not mention two hundred.",
+   "fix": "Rashi explains that they therefore complete it for him up to two hundred zuz, and this is the half."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "The Master (continued from 7a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "והכא נמי גבי נזקין דיניה בעידית"
+   },
+   "problem": "The Master spoke of the tithe for the poor. The application to damages is Abaye's, as the topic's other fields and the next step say (Rashi 27 to 28 also names Abaye).",
+   "fix": "Abaye (continued from 7a)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Everything except land counts as \"the best\", because if it is not sold here it can be sold in another town. Land is given from the best, so that buyers will want it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כל מילי מיטב הוא דאי לא מזדבן הכא"
+   },
+   "problem": "These two sentences belong to the next topic (lines 28 to 30), not to lines 9 to 26.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Acha bar Yaakov.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתקיף לה רב אחא בריה דרב איקא א\"כ נעלת דלת"
+   },
+   "problem": "No halacha is given, and Rav Acha bar Yaakov's comparison to a creditor is objected to and replaced by the ketubah.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבא כל דיהיב ליה ממיטב"
+   },
+   "problem": "The speaker is Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna son of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ורב הונא בריה דרב יהושע"
+   },
+   "problem": "He is Rav Huna son of Rav Yehoshua, as the topic tag also has.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only one kind of land, or three kinds, or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "עידית ובינונית נזקין בעידית"
+   },
+   "problem": "The baraita lists one kind, all three kinds, and pairs of two kinds. The pairs are missing and three is said twice.",
+   "fix": "only one kind of land, or three kinds, or two"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, same-screen contradiction",
+   "quote": "The objection from the Mishnah is not finished on this amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "איתיביה אין לו אלא עידית כולם גובין"
+   },
+   "problem": "Nothing on the page calls this a Mishnah, and the same topic calls it a baraita everywhere else, as does the English shown.",
+   "fix": "The objection from the baraita is not finished on this amud."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "למעוטי דניזק או דלמא למעוטי דעלמא נמי"
+   },
+   "problem": "The question has two sides: to leave out only the harmed person's land, or the world's too.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-007b-l28b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "came from Rav’s academy",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-007b-l28b",
+    "quote": "מִבֵּי רַב"
+   },
+   "problem": "The phrase is the usual one for the study hall, as the write-up has it, and need not name Rav. Small wording point.",
+   "fix": "came from the study hall",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 248,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Gittin 48b and 49b, cited by Rashi, were not opened."
+ ]
+}

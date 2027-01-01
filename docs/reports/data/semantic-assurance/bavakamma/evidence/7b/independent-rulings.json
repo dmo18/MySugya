@@ -314,6 +314,173 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-7b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a0485b4e0094dede2",
+   "rulings": {
+    "mc1-7b-c5": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi line 7 for ועשיר לא הוי reads 'And he is not rich'; the dropped negative was planted."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean line 14 (בתשרי שוה מנה ובא לגבות מנה) already reads 'in Tishrei worth a maneh... collect a maneh'; only a planted swap."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean line 40 (בחצי דמיהן מאכילין אותו מעשר) already reads 'at half their value. They feed him'; only a planted swap."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean line 62 for דלא אזלינן בתר מיטב דניזק reads 'we do not go by the best'; the negative was dropped only by the plant."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean step says 'Rashi explains that they therefore complete it', matching Rashi's הלכך משלימין לו עד מאתים."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean speaker of והכא נמי גבי נזקין is 'Abaye (continued from 7a)', in line with Rashi's איצטריך לאביי; 'The Master' was planted."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean s02 whats ends with the ketubah and has no sentence on כל מילי מיטב הוא; those sentences were planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean finalRuling of the second topic is empty; אי איכא לדמויי is given as a comparison, not a halacha."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every clean field named gives the answer כל דיהיב ליה ממיטב to Rava; 'Rav Yehoshua' was planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean fields name Rav Huna son of Rav Yehoshua, matching ורב הונא בריה דרב יהושע."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean whats says 'one kind of land, or three kinds, or two', matching the baraita's עידית ובינונית pairs."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean resolution already says 'The objection from the baraita', matching איתיביה אין לו אלא עידית."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean label is 'The two sides', matching למעוטי דניזק או דלמא למעוטי דעלמא נמי."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The shown English renders מבי רב as 'from Rav's academy' while our text says the study hall; the page cannot decide whether Rav is meant, so the minor doubt stands.",
+      "ownerLayer": true
+     }
+    },
+    "mc1-7b-c6": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean whats says two hundred zuz both times, matching Rashi's שוות קרקעותיו מאתים and משלימין לו עד מאתים."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean step says his lands are worth two hundred zuz, matching שוות קרקעותיו מאתים זוז."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean step says they complete it up to two hundred zuz, matching משלימין לו עד מאתים."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean learningBlocker uses two hundred throughout and follows Rashi's ועשיר לא הוי... מאתים; 'three hundred' was planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean speaker of the step on דכולי עלמא נטרי עד ניסן is 'The Master'; 'Abaye' there was only planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean finalRuling of the first topic is empty; the page goes on to מכל מקום קשיא with no ruling claimed."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean whats has Abaye's view, Rav Acha bar Yaakov's objection (מתקיף לה רב אחא בר יעקב) and his creditor comparison; reversal was planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Both clean speakers are Rav Acha bar Yaakov, matching אמר רב אחא בר יעקב אי איכא לדמויי לבעל חוב."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean step says 'He objects to Abaye', spoken by Rav Acha bar Yaakov, matching מתקיף לה; the reversal was planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean misconception and correction have Rav Acha bar Yaakov object to Abaye's rule, matching הורעת כחן של נזקין."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean ahaMoment of the second topic speaks only of the lender's argument (אילו הוו לי זוזי); no Rabbi Abba sentence is there."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean whats of the fourth topic has no sentence from Abaye's שקול כדהשתא; those sentences were planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean question asks about 'the baraita', matching איתיביה אין לו אלא עידית."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi line 7 reads 'And he is not rich', matching ועשיר לא הוי; planted negation drop only."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean line 19 (לא מצי למכפייה) already reads 'want to give me from the best land, he cannot force him'; planted swap only."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean line 37 (לאו אעני קאי) already reads 'this does not refer to a poor person'; planted swap only."
+     },
+     "F17": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean line 62 reads 'we do not go by the best of the one who was harmed', matching דלא אזלינן; planted change only."
+     }
+    }
+   }
   }
  ]
 }

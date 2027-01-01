@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-112a-c4",
+ "daf": "112a",
+ "pageReading": "L1 ends Rami bar Chama's answer from 111b: before despair. L1-5 Rav Adda bar Ahava teaches Rami bar Chama's statement about a baraita on money of interest: heirs need not return it, so an heir's domain is like a purchaser's. L6-10 Rava: it is not; the verse warns the father and not the son. L11-13 compares the two traditions (about the baraita / about the Mishnah). L13-17 baraita: fed children exempt; left before them, adults liable, minors exempt; adults who say 'we do not know' exempt. L17-21 objection, Rava: they say 'we know'. L21-26 second baraita: they ate it, both liable; minors liable? Rav Pappa: not yet eaten. L26-30 Rava: borrowed cow; use, no liability for accidents, cheap meat price, guaranteed property. L30-32 two versions, about first or latter clause, against or with Rav Pappa. L32-34 Rav Pappa: stolen cow on Shabbat liable, borrowed exempt. L34-37 baraita on 'that he robbed', anonymous view and Sumakhos. L37-40 Rabbi Yirmeya, his father-in-law's son and Rabbi Avin; cut off in the question about accepting witnesses.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].prerequisiteKnowledge[1]",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Adda bar Ahava says that the domain of an heir may still not be like the domain of a purchaser",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבא אמר לעולם אימא לך רשות יורש לאו כרשות לוקח"
+   },
+   "problem": "Rava and Rav Adda bar Ahava are exchanged through the whole topic. Rav Adda bar Ahava only teaches Rami bar Chama's statement about the baraita (line 1); Rava is the one who rejects the proof and explains by the verse (and 'as Rava' in line 13).",
+   "fix": "Exchange the names: Rav Adda bar Ahava teaches the statement about the baraita; Rava says the domain of an heir is not like a purchaser's and explains by the verse."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רמי בר חמא זאת אומרת רשות יורש כרשות לוקח"
+   },
+   "problem": "The inference 'this shows that the domain of an heir is like the domain of a purchaser' is Rami bar Chama's, by name.",
+   "fix": "Rami bar Chama"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "Rav Pappa's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "א\"ר פפא הכי קאמר"
+   },
+   "problem": "Nothing on the page rules the halacha like Rav Pappa; he only explains what the baraita means. The bottom line invents a ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who slaughters a borrowed cow on Shabbat is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "היתה פרה שאולה לו וטבחה בשבת פטור"
+   },
+   "problem": "Rav Pappa exempts the one who slaughters a borrowed cow on Shabbat.",
+   "fix": "one who slaughters a borrowed cow on Shabbat is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara leaves three versions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "איכא דמתני לה ארישא ואיכא דמתני לה אסיפא"
+   },
+   "problem": "There are two versions, about the first clause or about the latter clause, not three. The topic itself describes only two.",
+   "fix": "The Gemara leaves two versions (and \"in two ways\", \"the two versions\")."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "this is three thirds of the price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "והיינו שני שלישי דמים"
+   },
+   "problem": "Rashi says two thirds of the price; three thirds would be the full price.",
+   "fix": "this is two thirds of the price"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah gives two opinions about minors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ת\"ר והשיב את הגזילה אשר גזל"
+   },
+   "problem": "The two opinions stand in a baraita (the Sages taught), not in the Mishnah.",
+   "fix": "The baraita gives two opinions about minors"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rava's line about guaranteed property is taught about the cow that died or about the cow that was eaten, and the choice decides whether Rava disagrees with Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "והא מייתינא סהדי דאחזקי ביה בחיי דאבוה"
+   },
+   "problem": "This sentence belongs to the borrowed cow topic (lines 29 to 32). It has nothing to do with Rabbi Yirmeya's claim and its lines are outside this topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "even though the fine does come on him until Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "דקנסא לא אתי עליה עד שבת"
+   },
+   "problem": "Rashi says that the fine does not come on him until Shabbat. The negative was dropped.",
+   "fix": "even though the fine does not come on him until Shabbat"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en",
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "But in Rav Pappa's statement it should not be read, neither there nor here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מן הכל דלא אמרינן משעת שאלה מחייב ליה אקרנא"
+   },
+   "problem": "The English of Rashi lines 57 and 67 is exchanged: line 57 explains why the borrower is exempt from everything, line 67 discusses the reading in Rav Pappa.",
+   "fix": "Exchange the English of the two lines."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "he is obligated, for the Torah said payments of four and five",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "פטור דתשלומי ארבעה וחמשה אמר רחמנא"
+   },
+   "problem": "Rashi says that he is exempt: without the principal there are no payments of four and five.",
+   "fix": "he is exempt, for the Torah said payments of four and five"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 82,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Tosefta reference in the shown English of l13: no outside source available"
+ ]
+}
