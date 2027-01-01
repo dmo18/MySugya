@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-51b-c4",
+ "daf": "51b",
+ "pageReading": "L1-13: are the two baraitot Rabbi vs Rabbis; Rav Zevid: both Rabbis (objection from plaster, answered by no fumes for death) or both Rabbi (no fumes for death or damage). L13-21: Rava, stone at mouth is the same dispute; his question on stopping up a handbreadth, teiku. L21-40: water in a pit (8 with 2 liable; 9 with 1 and 7 with 3 teiku); Rav Sheizvi and Rabbah on widening, Rav Ashi two versions; depth equal to width, two reports. L40-50: when is the first exempt; baraita; bereirah; Ravina and the vowing partners. L50-54: Rabbi Elazar, sale of a pit by handing the bucket; Rabbi Yehoshua ben Levi on a house, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "א\"ל הרי מיעט הבלא"
+   },
+   "problem": "Rav Sheizvi asked Rabbah, and it is Rabbah who answers that he reduced the fumes. Rav Ashi speaks only later.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Shmuel's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "בור שמונה ומהן שני טפחים מים חייב"
+   },
+   "problem": "No line of the topic states that the halakhah follows Shmuel, and the topic leaves questions open.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "א\"ר אלעזר המוכר בור"
+   },
+   "problem": "The sale of a pit by handing over the bucket is Rabbi Elazar's statement, not Rabbi Yehoshua's.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "א\"ר יהושע בן לוי המוכר בית"
+   },
+   "problem": "The statement about selling a house is Rabbi Yehoshua ben Levi's.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that besides the handing over, the buyer must take possession.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "לבד מסירת דליו בעי לאחזוקי ביה"
+   },
+   "problem": "The words 'besides the handing over he needs to take possession' are Rashi's, not the Gemara's.",
+   "fix": "Rashi states that besides the handing over, the buyer must take possession."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "the last is liable and the first is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אחרון חייב וראשון פטור"
+   },
+   "problem": "Rashi says that in this baraita the first is exempt, the opposite of obligated.",
+   "fix": "the last is liable and the first is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "For Rav Ashi, widening a pit has two effects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי ניחזי אנן"
+   },
+   "problem": "Rav Ashi and the widened pit stand at lines 31 to 37, outside this topic's range of lines 1 to 13.",
+   "fix": "Delete the sentence about Rav Ashi."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "if the three had just walked by one after the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שעברו עליו שניהן זה אחר זה"
+   },
+   "problem": "The case has two partners; Rashi says 'the two of them'.",
+   "fix": "if the two had just walked by one after the other"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "A courtyard shared by three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "השותפין שנדרו הנאה זה מזה"
+   },
+   "problem": "The Mishnah quoted here gives no number of partners; it speaks of this one and that one.",
+   "fix": "A courtyard shared by partners who vowed not to benefit from each other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negation",
+   "quote": "is exempt, for it is his fumes that killed it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דלאו הבלא דידיה קטליה"
+   },
+   "problem": "The Hebrew says it is NOT his fumes that killed it.",
+   "fix": "is exempt, for it is not his fumes that killed it."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "just as they obligated one who digs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כי היכי דפטרי חופר"
+   },
+   "problem": "דפטרי means they exempted, not obligated.",
+   "fix": "for as to the Rabbis, just as they exempted one who digs"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "completed it to ten, and the last one went back and closed up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "השלימו לעשרה וחזר אחרון וסתם"
+   },
+   "problem": "The English of entries 36 and 45 is swapped: 36 shows the widening text about the mouth and fumes, and 45 shows the text of entry 36.",
+   "fix": "Exchange the English of rashi 36 and rashi 45."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": []
+}
