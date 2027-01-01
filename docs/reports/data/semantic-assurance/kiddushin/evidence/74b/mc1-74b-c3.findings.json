@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-74b-c3",
+ "daf": "74b",
+ "pageReading": "Lines 1-4: Rav Yehuda (from 74a): the Mishnah means those forbidden to the priesthood, even a convert under three, not like R. Shimon ben Yochai. 4-11: Gemara asks to set it at three years; the wording would refute itself by implying the younger girl is forbidden to a mamzer. 11-16: two objections: widow, divorcee, chalala, zona forbidden to both; a convert permitted to both. 16-19: Rav Natan bar Hoshaya: whose daughter a priest may not marry, two converts, like R. Eliezer ben Ya'akov. 19-23: objection from a chalal with an Israelite wife, answered by R. Dostai. 23-27: objections from chalal with chalala and convert with Israelite wife, unanswered. 27-32: Rav Nachman citing Rabba bar Avuh: child of a sister. 32-36: already taught: R. Akiva, Shimon HaTimni (halakha like him), R. Yehoshua. 36-43: Rava: Ammonite and Moabite converts; R. Yehuda prohibits only a convert fit for the congregation. 43-48: baraita on a nine year old, R. Yosei's test, Rabban Shimon ben Gamliel cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ודלא כר שמעון בן יוחי"
+   },
+   "problem": "The explanation 'the congregation of the priesthood' is Rav Yehuda's (74a last lines: אמר רב יהודה הכי קאמר), and it is expressly not like Rabbi Shimon ben Yochai. The topic credits it to Rabbi Shimon throughout (title, what's, steps 1 and 2 speaker, takeaway, background).",
+   "fix": "Rav Yehuda (continued from 74a) in every place"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Yehuda ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "לר שמעון בן יוחי"
+   },
+   "problem": "The sage is Rabbi Shimon ben Yochai; there is no Rav Yehuda ben Yochai. In step 2 Rashi likewise says it is Rabbi Shimon, not Rav Yehuda, who holds the younger convert fit for the priesthood.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rashi explains that Rav Yehuda holds that a convert of that younger age is fit for the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "ודלא כרש דאמר לקמן"
+   },
+   "problem": "Rashi says that Rabbi Shimon is the one who holds that a convert under three is fit for the priesthood. Rav Yehuda says the opposite here.",
+   "fix": "Rashi explains that Rabbi Shimon holds that a convert of that younger age is fit for the priesthood."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda (continued from 74a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ונוקמה בבת שלש שנים"
+   },
+   "problem": "The question ונוקמה is the anonymous Gemara questioning the explanation, not the sage who gave it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he therefore forbids these three to marry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "ור יהודה אוסר לבא חייבי כריתות בבני חייבי מיתות"
+   },
+   "problem": "There are two children: the one from a sister and the one from a married woman. No third person is in the case.",
+   "fix": "he therefore forbids these two to marry"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "need to teach it in three places",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "ולמה ליה לרבי למיתני לתרתי בבי"
+   },
+   "problem": "Rashi says two clauses (תרתי בבי), not three.",
+   "fix": "need to teach it in two places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this means mamzerim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     66
+    ],
+    "quote": "הם בממזרים וממזרים בהם"
+   },
+   "problem": "The Gemara says only \"to marry one another\"; that this means mamzerim is Rashi's explanation, as the topic itself says elsewhere.",
+   "fix": "Rashi explains that this means mamzerim."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "a mamzer (a person of permitted birth)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "חלל וממזר"
+   },
+   "problem": "A mamzer is the child of a forbidden union, not of a permitted one.",
+   "fix": "a mamzer (a person of forbidden birth)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "Rav Yehuda's rule is questioned from both sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "והרי אלמנה וגרושה וחללה וזונה"
+   },
+   "problem": "This sentence belongs to the first topic (lines 11 to 16). Nothing in the baraita of lines 43 to 48 speaks of Rav Yehuda's rule or a convert marrying a mamzeret.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided dispute given as decided",
+   "quote": "Rabbi Yosei's view is the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "ר יוסי אומר כל שזרעו פסול פוסל"
+   },
+   "problem": "The page gives no ruling between the views, the baraita is cut off, and the topic's own resolution says nothing is decided here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "holds that the congregation of converts is called a congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "קהל גרים לא איקרי קהל"
+   },
+   "problem": "Rashi says the congregation of converts is NOT called a congregation; that is why a convert may marry a mamzeret.",
+   "fix": "holds that the congregation of converts is not called a congregation."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "this rule adds to those permitted to Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "האי כללא על האסורין לישראל"
+   },
+   "problem": "האסורין means those forbidden to Israel.",
+   "fix": "this rule adds to those forbidden to Israel? A convert"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his daughter? Rabbi Yehuda, who said in the Mishnah (there): The daughter of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שנשא גיורת וכר אליעזר בן יעקב"
+   },
+   "problem": "The line says \"who married a convert woman, and in accordance with Rabbi Eliezer ben Ya'akov\". The English shown is that of entry 47, and it credits the view to Rabbi Yehuda.",
+   "fix": "who married a convert woman, and in accordance with Rabbi Eliezer ben Ya'akov,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "who married a convert woman, and in accordance with Rabbi Eliezer ben Ya'akov",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "בתו ר יהודה דאמר במתני"
+   },
+   "problem": "The line says \"his daughter? Rabbi Yehuda, who said in the Mishnah (there): The daughter of\". The English shown is that of entry 40 and names the wrong sage.",
+   "fix": "his daughter? Rabbi Yehuda, who said in the Mishnah (there): The daughter of"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, supplied in another field",
+   "quote": "yet they are forbidden here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "והיינו גר מותר בממזרת"
+   },
+   "problem": "\"Forbidden here\" and \"such people\" do not say to whom; the steps of the same topic say mamzerim.",
+   "fix": "yet they too are forbidden to marry mamzerim",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 512,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Mishnah and Tosefta references outside the page",
+  "letters of the print against a scan"
+ ]
+}
