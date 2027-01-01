@@ -405205,7 +405205,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "One witness in a village court and in a government court",
-          whats: "The amud opens in the middle of a reason: \"on the word of one\". Rashi explains that he turns out to have made the other lose unlawfully. The Gemara limits what was said. It was said only of one witness, not of two. Even of one, it was said only about the courts of the magista, which Rashi explains as villagers who do not know how to judge. In the government court they too only impose an oath on the word of one. Rav Ashi then reports a question raised in the study house of Rav Huna about an important person who is relied on like two witnesses. The question is left standing.",
+          whats: "The amud opens in the middle of a reason: \"on the word of one\". Rashi explains that the witness turns out to have made the other person lose unlawfully. The Gemara limits what was said. It was said only of one witness, not of two. Even of one, it was said only about the courts of the magista, which Rashi explains as villagers who do not know how to judge. In the government court they too only impose an oath on the word of one. Rav Ashi then reports a question raised in the study house of Rav Huna about an important person who is relied on like two witnesses. The question is left standing.",
           hint: "If a court will take money on one respected person's word, may that person testify there?"
         },
         learning: {
@@ -405235,7 +405235,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "On the word of one",
             speaker: "Gemara (continued from 113b)",
-            text: "The amud opens with the end of a reason: \"on the word of one\". Rashi explains that he turns out to have made the other lose unlawfully.",
+            text: "The amud opens with the end of a reason: \"on the word of one\". Rashi explains that the witness turns out to have made the other person lose unlawfully.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405313,7 +405313,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Unable to get out of it",
             speaker: "Rav Ashi, reporting from the study house of Rav Huna",
-            text: "Or perhaps, since this is an important person, they cannot get away from them, and may testify.",
+            text: "Or perhaps, since this is an important person, they cannot get out of testifying, and so they may testify.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405523,7 +405523,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "A lion on the border",
             speaker: "Gemara",
-            text: "Rather, he is told, \"You have set a lion on my border\". He is excommunicated until he accepts on himself all harm that comes on account of it.",
+            text: "Rather, the seller is told, \"You have set a lion on my border\". He is excommunicated until he accepts on himself all harm that comes on account of it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405652,7 +405652,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A donkey or a garment given in exchange",
             speaker: "Mishnah",
-            text: "If customs collectors took his donkey and gave him another, or bandits took his garment and gave him another, these are his, because the owners despair of them. Rashi explains that presumably they despaired at once, and this person acquired them through despair together with a change of possession.",
+            text: "If customs collectors took his donkey and gave him another, or bandits took his garment and gave him another, these are his, because the owners of the donkey or garment that he was given despair of them. Rashi explains that presumably they despaired at once, and this person acquired them through despair together with a change of possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405778,7 +405778,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "He returns it to the first owners",
             speaker: "Baraita, explained by the Gemara",
-            text: "If he took it, he returns it to the first owners. He holds that despair alone does not acquire, and from the start it came into his hand in a forbidden way. Rashi says that this is about a donkey from the customs collectors, and that the baraita disagrees with the Mishnah. He explains that the customs collector did not acquire the donkey through the owners' despair alone, so it came into the hand of the second person, who was given it, in a forbidden way.",
+            text: "If a person took it, he returns it to the first owners. The author of the baraita holds that despair alone does not acquire, and from the start it came into his hand in a forbidden way. Rashi says that this is about a donkey from the customs collectors, and that the baraita disagrees with the Mishnah. He explains that the customs collector did not acquire the donkey through the owners' despair alone, so it came into the hand of the second person, who was given it, in a forbidden way.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405799,7 +405799,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "If he comes to return it",
             speaker: "Others, reporting the baraita",
-            text: "If he comes to return it, he returns it to the first owners. What is the reason? Despair alone does acquire. But if he says, \"I do not want money that is not mine\", he returns it to the first owners. Rashi describes one who comes to return it as a pious person.",
+            text: "The baraita says: if he comes to return it, he returns it to the first owners. What is the reason? Despair alone does acquire, so he does not have to return it. But if he says, \"I do not want money that is not mine\", he returns it to the first owners. Rashi explains that one who comes to return it is a pious person, and that he returns it to them and not to the customs collector.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405954,7 +405954,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "First version: a non-Jewish bandit",
             speaker: "Rav Ashi",
-            text: "On the words \"these are his, because the owners\": this was taught only of a non-Jewish bandit, but not of a Jewish bandit. The Gemara will reject this version.",
+            text: "On the words \"these are his, because the owners\": this rule, that the goods are his, was taught only of a non-Jewish bandit, but not of a Jewish bandit. The Gemara will reject this version.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405990,7 +405990,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The opposite is more reasonable",
             speaker: "Rav Yosef",
-            text: "On the contrary, the opposite is more reasonable. With non-Jews, who judge with force, he does not despair. With a Jew, since they only speak, he despairs. Rashi explains that they say, \"Go out and give it to him\", and do not beat with sticks.",
+            text: "On the contrary, the opposite is more reasonable. With non-Jews, who judge with force, the owner does not despair. With a Jew, since they only speak, the owner despairs. Rashi explains that they say, \"Go out and give it to him\", and do not beat with sticks.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406032,7 +406032,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "The statement in its new place",
             speaker: "Gemara, giving the restated version",
-            text: "This was taught only of a non-Jew, because they judge with force. But with a Jewish bandit, since they only speak, he despairs.",
+            text: "This rule, that if it is not specified the goods are not his, was taught only of a non-Jew, because they judge with force. But with a Jewish bandit, since they only speak, he despairs.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406172,7 +406172,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The hides of a householder",
             speaker: "Mishnah, quoted by the Gemara",
-            text: "The hides of a householder: thought makes them able to become impure. Rashi explains that he decided to use them for something that needs no more work.",
+            text: "The hides of a householder: the thought of the one who has them makes them able to become impure. Rashi explains that he decided to use them for something that needs no more work.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406259,7 +406259,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "They disagree even where it is known",
             speaker: "Rabbah",
-            text: "Where it is known there is also a dispute. Rashi explains that for the first opinion with a robber, and for Rabbi Shimon with a thief, even despair we have heard is not despair.",
+            text: "Where it is known there is also a dispute. Rashi explains that for the first opinion with a robber, and for Rabbi Shimon with a thief, even despair we have heard is not despair. He gives the reason: at every moment the owner's mind is set on taking hold of the robber, or for Rabbi Shimon the thief, in court.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406274,7 +406274,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The Mishnah agrees with Ulla",
             speaker: "Abaye, to Rabbah",
-            text: "Do not disagree with Ulla, for we learned in the Mishnah like him: \"because the owners have not despaired\". The reason is that they have not despaired, but if they did, these are his.",
+            text: "Do not disagree with Ulla, for the Mishnah about the hides agrees with Ulla: \"because the owners have not despaired\". The reason is that they have not despaired, but if they did, the hides are the thief's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406444,7 +406444,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Whose view is the Mishnah?",
             speaker: "Gemara",
-            text: "We learned: \"If customs collectors took his donkey\" and so on. Whose view is this?",
+            text: "We learned: \"If customs collectors took his donkey\" and so on. Whose view is this? The Mishnah gives one rule for customs collectors and for bandits: what they gave the person is his.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406480,7 +406480,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "It fits Ulla",
             speaker: "Gemara",
-            text: "It is fine for Ulla, who says that where it is known he acquires. Here too it is known, and all agree.",
+            text: "It is fine for Ulla, who says that where it is known that the owners despaired, despair acquires. Here too it is known, and all agree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406522,7 +406522,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "An armed bandit",
             speaker: "Gemara",
-            text: "It is about an armed bandit, and it is Rabbi Shimon. Rashi explains that he is a robber.",
+            text: "It is about an armed bandit, and it is Rabbi Shimon. Rashi explains that an armed bandit is a robber.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406567,7 +406567,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The same question",
             speaker: "Gemara",
-            text: "Whose view is this? If it is the Rabbis, the robber is difficult. If it is Rabbi Shimon, the thief is difficult.",
+            text: "The baraita gives a thief and a robber the same law. Whose view is this? If it is the Rabbis, the robber is difficult. If it is Rabbi Shimon, the thief is difficult.",
             sourceRefs: [
               {
                 sourceType: "gemara",
