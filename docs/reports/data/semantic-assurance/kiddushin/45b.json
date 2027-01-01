@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "45b",
- "candidateFingerprint": "761d141fb93cb79a3537d018f835a9af6c69307e7bae8a86101037a791276282",
+ "candidateFingerprint": "33251539bfb3a13fae35156506904f4ac72dd4b3f92a0cb773272537cc32a93e",
  "layerFingerprints": {
-  "writeup": "2503716dbd36c2e3fb2039c5e97e32ef60a5616c97e172f9776a00e8a49bbb91",
+  "writeup": "1c26d0c69b32e5310ff1ca80ff2c906bedf3fe64e203236095fdc38f9027d718",
   "rashiEn": "f61073616d5e4722b2fa2914f93a21edd3d1a3e9709a801c757b5acd935bfdbe",
   "rashiLink": "2f09e42d4660a5387f11f8e448cb1b631f2f399d23e2de081893b72ad656c941",
   "segmentEn": "e7b43cd80e198e09ab0c34db6f3464692d2147e42b2176c00d6c49566ad03823",
@@ -78,12 +78,79 @@
     "handback": "9f33846b34681d468e51d75c3247d5c336d6d6bfbc250172dd8045a57aa9f343"
    },
    "ledgerEntries": 331,
-   "ledgerClaims": 477,
+   "ledgerClaims": 477
+  },
+  {
+   "reviewId": "mc1-45b-c1",
+   "contextId": "a03921cfd5653e979",
+   "role": "confirmation",
+   "candidateFingerprint": "33251539bfb3a13fae35156506904f4ac72dd4b3f92a0cb773272537cc32a93e",
+   "reviewerModel": "opus",
+   "agentId": "a03921cfd5653e979",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "600d0044e524cee1225aa75f01e581cfe3fe3bf690bc7543f98865a2a1e4a973",
+    "handback": "2a7ca2b676fdc8dc289b3937b4e61f31a043811d0bea81466ff4a73441c76cde",
+    "key": "e79408679bd8f1aab46f110ad57e47d8e17a10679537347daf269a57b24c9529"
+   }
+  },
+  {
+   "reviewId": "mc1-45b-c2",
+   "contextId": "a55291cfb884cde56",
+   "role": "confirmation",
+   "candidateFingerprint": "33251539bfb3a13fae35156506904f4ac72dd4b3f92a0cb773272537cc32a93e",
+   "reviewerModel": "sonnet",
+   "agentId": "a55291cfb884cde56",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f7e399cbe887996529bd7718b11fd7ba0b61ebf30628cde4511eb0e87c157fa6",
+    "handback": "d9437619a922434a0e3ecc742c66eea205881a4fa4bf73c580e17a7cca98cecc",
+    "key": "fc090671daf05cfebec52986c3b0c0fda87763735d4136f36473ffe4cff02e08"
+   }
+  },
+  {
+   "reviewId": "mc1-45b-l2",
+   "contextId": "a67d6082c8c8a011d",
+   "role": "ledger",
+   "candidateFingerprint": "33251539bfb3a13fae35156506904f4ac72dd4b3f92a0cb773272537cc32a93e",
+   "reviewerModel": "sonnet",
+   "agentId": "a67d6082c8c8a011d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9e32fdd4f0dc239b7962964d35c0d4c0a7165e2d2334f2fae40d10eba2a014d5",
+    "handback": "630acfe7f9425748ef6ae1d63fbb99b1de7e2c2ec5ff8d873277869ae6ce84da"
+   },
+   "ledgerEntries": 331,
+   "ledgerClaims": 410,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "49c6cf7ae1d26ed1800a670bba830daf86332fdd375e0791a913751b984312d9",
- "independentRulingsSha256": "69d31a44faf6288f1988c6f79a4c22ba0ba80678cbed80bbd335c08f7c232b28",
+ "adjudicationSha256": "744b63f52e67f8afebc14f2e1a0745702f03a698ba62852503573cf614f9e700",
+ "independentRulingsSha256": "4385d9c709bba07238a3728d14dc1f295e44d1d7d1b037fdeb990caa53727cab",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -96,5 +163,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why a son's case is different, whose reason applies where no meal was made, and which case each ruling about terumah speaks of."
+ ]
 }
