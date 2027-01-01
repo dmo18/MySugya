@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "112b",
- "candidateFingerprint": "96444ee487473f8eccdf418c68e550339a32aae7dd8db46a4ac28162de4836a5",
+ "candidateFingerprint": "b09b0e715aa59e527d0d8990e6f817caf798989f874002b8b75d010d5348b745",
  "layerFingerprints": {
-  "writeup": "323b27263bcb75db8f641d8000fc971296d75e495eada3bd3633cfbbb234c57b",
+  "writeup": "e42e28fd66f070e6aa581baf56de9d164b31ab3ec186967c8ab1190adcfd6bd8",
   "rashiEn": "b770ed01a71e7cb80efd7f1acc1c2b8587cb65c3c4fa0d24be75ce66ac969020",
   "rashiLink": "abf46cc3da63febb73e9dfe53862705602d826614b898142c6ccd5e31f8b1942",
   "segmentEn": "0b1ce8642a9f0709ef4813cb8429b2158f74c910fb5512db7c574a88e947f014",
@@ -78,16 +78,83 @@
     "handback": "1a6647f4ec54055319f4c634d1e8bfcab7d5d8a1a4278ec3ccb0cdc8b1240a64"
    },
    "ledgerEntries": 364,
-   "ledgerClaims": 611,
+   "ledgerClaims": 611
+  },
+  {
+   "reviewId": "mc1-112b-c3",
+   "contextId": "acb89ad3f106005de",
+   "role": "confirmation",
+   "candidateFingerprint": "b09b0e715aa59e527d0d8990e6f817caf798989f874002b8b75d010d5348b745",
+   "reviewerModel": "opus",
+   "agentId": "acb89ad3f106005de",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "281bfd22ee2b4dbfbd0bdf1fdcf8a8798016c788d920c23b24b3a7361825da01",
+    "handback": "a2e9080521b69e9b60d05daf6c6e91579cd22723f56f8b7095a68013fc17aa6f",
+    "key": "52fe21675e2b5feaffc2ca1137e50c3f4ee7f59ca5572af4f4a594b588911872"
+   }
+  },
+  {
+   "reviewId": "mc1-112b-c4",
+   "contextId": "a6196beec6692048a",
+   "role": "confirmation",
+   "candidateFingerprint": "b09b0e715aa59e527d0d8990e6f817caf798989f874002b8b75d010d5348b745",
+   "reviewerModel": "sonnet",
+   "agentId": "a6196beec6692048a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6340d914036ad439e229debcdfb6ce86bdd535db53aabec58fc5c7abf2bb5b48",
+    "handback": "90cad286b9b829627c40aee7138e5c1f528691cd620068335d487ae55e70ba5c",
+    "key": "cc273da097d79e626c2c85fa343a56695441d83621fa350a82cb91d4816c2650"
+   }
+  },
+  {
+   "reviewId": "mc1-112b-l3",
+   "contextId": "a7599018a654b7245",
+   "role": "ledger",
+   "candidateFingerprint": "b09b0e715aa59e527d0d8990e6f817caf798989f874002b8b75d010d5348b745",
+   "reviewerModel": "sonnet",
+   "agentId": "a7599018a654b7245",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "8e9a62d73d56fd2c2e3797cb433636969adac243169cbeba5fe581b3a208a717",
+    "handback": "e7ea85fcb9beac4e3371c9d151103f6264be6a4c636d36def5d6529b283ed904"
+   },
+   "ledgerEntries": 364,
+   "ledgerClaims": 450,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "ed30f3c4155bb1c6f34aab130471b9e256eeb4a9bcb5699ea3fe8bb99d1514e4",
- "independentRulingsSha256": "63232df6ea3a8b5c6f709d7a0bc0636112ceefb477d1a108c2f2e8f2748a4dd9",
+ "adjudicationSha256": "34a825e9b4f6472b4c92a17afabf45c5fe31370cdbd27bdb1f16d4f43909f46e",
+ "independentRulingsSha256": "dc12617495ea5bf15892b2ecd7442a07ae7e7616b8c08e56e8c607e07858913f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -101,6 +168,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
-  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator."
+  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's explanations the steps were missing, and moved what the previous amud says about Sumakhos into the background item."
  ]
 }
