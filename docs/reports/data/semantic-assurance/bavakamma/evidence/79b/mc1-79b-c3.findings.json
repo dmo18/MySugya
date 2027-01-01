@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-79b-c3",
+ "daf": "79b",
+ "pageReading": "Lines 1-2: rental with a deed cannot be of movables; Rav Chisda: rental of land. Lines 3-16: Rabbi Elazar: seen hiding in the woods, slaughtered or sold, pays four and five; he did not pull; Rav Chisda: he hit it with a stick; seen so a robber; hiding so a thief; who is a robber: Rabbi Abbahu, Benayahu; Rabbi Yochanan, the men of Shechem; why Rabbi Abbahu did not use Shechem (they hid) and how Rabbi Yochanan answers (so that people would not flee). Lines 16-38: Rabban Yochanan ben Zakkai on thief and robber, the eye below, three verses; a baraita with Rabbi Meir's parable from Rabban Gamliel; power of work (Rabbi Meir), human dignity (Rabban Yochanan ben Zakkai). Lines 38-46: Mishnah on small animals, chickens, pigs, dogs, snares. Lines 46-53: two baraitot, large animals, thirty days before a festival, and the Gemara's explanation of the last one. Line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "are presumed to belong to Jews. \"But they may be raised in Syria\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ונהי נמי דמקנו בכספא לענין קבולי מי שפרע"
+   },
+   "problem": "The English belongs to Rashi line 28. This line says that even if money acquires movables as regards 'He who exacted payment', a deed does not.",
+   "fix": "And even granted that they are acquired with money, as regards receiving [the curse] \"He who exacted payment\", still with a deed they are not acquired"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "And even granted that they are acquired with money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "סתמן דישראל: אבל מגדלין בסוריא"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says the fields are presumed to be Jews', and opens 'But they may be raised in Syria'.",
+   "fix": "are presumed to belong to Jews. \"But they may be raised in Syria\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "just as he did fear the Holy One",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "כדרך שלא ירא מהקב\"ה"
+   },
+   "problem": "The Hebrew says he did not fear God.",
+   "fix": "people, just as he did not fear the Holy One, blessed be He;"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the Land it is forbidden to raise [them]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לארץ מותר לגדל דלא חיישינן לישוב"
+   },
+   "problem": "The Hebrew says it is permitted.",
+   "fix": "the Land it is permitted to raise [them], for we are not concerned about settling [it],"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The man in the woods is called a thief since he was hiding from people, even though they saw him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כיון דקא מטמרי מנייהו גנב הוא"
+   },
+   "problem": "This belongs to the next topic; lines 1 to 2 speak only of rental and a deed.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ר חסדא שהכישה במקל"
+   },
+   "problem": "The answer that he hit the animal with a stick is Rav Chisda's, not Rabbi Abbahu's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר ר' אבהו כגון בניהו בן יהוידע"
+   },
+   "problem": "The example of Benayahu, and the reason for not using the men of Shechem (line 13, ור' אבהו), are Rabbi Abbahu's. The glossary also says so.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ור' אבהו מאי טעמא לא אמר מהאי"
+   },
+   "problem": "The lines give no halachic decision between the named sages; the topic's own resolution says it is not decided.",
+   "fix": "Leave empty, or give only Rabbi Elazar's ruling as his."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah brings a parable.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-079b-l26",
+    "quote": "תַּנְיָא, אָמַר רַבִּי מֵאִיר"
+   },
+   "problem": "The passage is introduced with 'it was taught', a baraita, not a Mishnah.",
+   "fix": "A baraita brings a parable."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "It permits chickens in Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אין מגדלין תרנגולין בירושלים מפני הקדשים"
+   },
+   "problem": "The Mishnah forbids chickens in Jerusalem, and to priests in the Land of Israel.",
+   "fix": "It forbids chickens in Jerusalem, and for priests in the Land of Israel."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ת\"ר אין מגדלין בהמה דקה בא\"י"
+   },
+   "problem": "The step is the first baraita (the Sages taught), not the Gemara's own statement; the later steps say 'Second baraita'.",
+   "fix": "First baraita"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 402,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Passages cited by Rashi (Kiddushin 26a, Bava Metzia 49a) were not opened."
+ ]
+}
