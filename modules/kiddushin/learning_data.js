@@ -171707,7 +171707,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "One who betroths his sister: is the money returned or a gift?",
-          whats: "The amud opens with the inference that money in general is returned. Rashi explains that when a betrothal is not a betrothal, the money is not a gift but a deposit, and it is returned. The Gemara then records a dispute about one who betroths his sister: Rav says the money is returned, and Shmuel says the money is a gift. Both say that a person knows that betrothal does not take effect with his sister. For Rav he decided to give the money as a deposit, and for Shmuel he decided to give it as a gift. The Gemara asks each side why he did not say so openly. For Rav, he thought she would not accept it; for Shmuel, he thought the matter would embarrass her.",
+          whats: "The amud opens with the inference that money in general is returned. Rashi explains that when a betrothal is not a betrothal, the money is not a gift but a deposit, and it is returned. The proof is that the first ones she ate, in the case told in the background to this topic, are called a loan. The Gemara then records a dispute about one who betroths his sister: Rav says the money is returned, and Shmuel says the money is a gift. Both say that a person knows that betrothal does not take effect with his sister. For Rav he decided to give the money as a deposit, and for Shmuel he decided to give it as a gift. The Gemara asks each side why he did not say so openly. For Rav, he thought she would not accept it; for Shmuel, he thought the matter would embarrass her.",
           hint: "If a man knows that he cannot betroth his sister, what did he mean when he gave her the money?"
         },
         learning: {
@@ -171740,7 +171740,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Money in general is returned",
             speaker: "Rava (continued from 46a)",
-            text: "And conclude from it: money in general is returned. Rashi explains: in any betrothal that is not a betrothal, we do not say that the money is a gift, but a deposit, and it is returned.",
+            text: "And conclude from it: money in general is returned. Rashi explains: in any betrothal that is not a betrothal, we do not say that the money is a gift, but a deposit, and it is returned. He explains the proof: in the case told in the background to this topic, what she ate first is called a loan. It was like a deposit, and it became a loan when she ate it. If such money were a gift that she need not return, this would not be betrothing with a loan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171877,7 +171877,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (46a): Rava said that three things can be learned from Rabbi Ami's view. The first two are that one who betroths with a loan has not betrothed her, and that when one betroths with a loan and a perutah (a small coin), her mind is on the perutah."
+          "Background from the previous amud (46a): A man betroths a woman with dates, saying \"with this one and with this one and with this one\", and she eats them one after another. Rabbi Ami says that she is betrothed only if the last one is worth a perutah (a small coin). Rava said that three things can be learned from Rabbi Ami's view. The first two are that one who betroths with a loan has not betrothed her, and that when one betroths with a loan and a perutah, her mind is on the perutah."
         ],
         misconceptions: [
           {
@@ -171952,7 +171952,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Challah separated as flour: why must the priest give it back?",
-          whats: "Ravina raises an objection from a teaching: if one separates his challah, the portion given to a priest, as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift. The Gemara answers that a ruin can come from it: the priest may knead this flour with a small amount of his own, think that his dough is in order, and eat it as tevel, food from which the required portion was not separated. The Gemara explains that he knows the rule but not its reason. It then asks why the flour should not count as terumah that may not be eaten until challah is separated for it from another place, as in a Mishnah about a perforated vessel and one that is not perforated. The answer is that with two vessels he listens, and with one vessel he does not listen.",
+          whats: "Ravina raises an objection to Shmuel's reasoning, that a person knows the law and gives a gift, from a teaching: if one separates his challah, the portion given to a priest, as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift. The Gemara answers that a ruin can come from it: the priest may knead this flour with a small amount of his own, think that his dough is in order, and eat it as tevel, food from which the required portion was not separated. The Gemara explains that he knows the rule but not its reason. It then asks why the flour should not count as terumah that may not be eaten until challah is separated for it from another place, as in a Mishnah about a perforated vessel and one that is not perforated. The answer is that with two vessels the priest listens when he is told to separate again, and with one vessel he does not listen.",
           hint: "Why is the flour stolen property in the priest's hand, and not a gift from someone who knew the rule?"
         },
         learning: {
@@ -171991,7 +171991,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Challah separated as flour",
             speaker: "Ravina, citing a teaching",
-            text: "If one separates his challah as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen property in the priest's hand? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift.",
+            text: "If one separates his challah as flour, it is not challah, and it is stolen property in the priest's hand. Why is it stolen property in the priest's hand? Let us say that a person knows that challah is not separated as flour, and he gave it as a gift. This questions Shmuel, who reasoned in the same way that one who betroths his sister knows the law and gives the money as a gift. Rashi explains that flour is not challah because the verse says \"the first of your doughs\", and that it is stolen property if the priest does not return it to the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172018,7 +172018,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A ruin comes from it",
             speaker: "Gemara",
-            text: "It is different there, because a ruin comes from it. Sometimes the priest has less than five fourths of flour (Rashi explains five fourths as five lugin, a measure of volume), and he kneads this flour together with it. He thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that he thinks this flour has the name of challah and does not join his own flour to complete the amount that requires challah.",
+            text: "It is different there, because a ruin comes from it. Sometimes the priest has less than five fourths of flour (Rashi explains five fourths as five lugin, a measure of volume), and he kneads this flour together with it. He thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that he thinks this flour has the name of challah and does not join his own flour to complete the amount that requires challah. This is why the Sages required it to be returned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172060,7 +172060,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He knows and does not know",
             speaker: "Gemara",
-            text: "He knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest's trouble I have waived.",
+            text: "The priest knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest's trouble I have waived.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172087,7 +172087,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Let it be terumah",
             speaker: "Gemara",
-            text: "Let it be terumah, and let it not be eaten until he separates challah for it from another place. Rashi explains the question: why did they require the priest to return it because of this ruin?",
+            text: "Let it be terumah, and let it not be eaten until the priest separates challah for it from another place. Rashi explains the question: why did they require the priest to return it because of this ruin? Let them say that it is challah, but that he may not eat it until he separates challah for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172108,7 +172108,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "From a perforated vessel",
             speaker: "Gemara, citing a Mishnah",
-            text: "Did we not learn: if one separates from a perforated vessel for one that is not perforated, it is terumah, and it may not be eaten until he separates terumah and tithe for it from another place? Rashi explains that this is separating from what is obligated for what is exempt, and that the priest does not have to return it.",
+            text: "Did we not learn: if one separates from a perforated vessel for one that is not perforated, it is terumah, and it may not be eaten until he separates terumah and tithe for it from another place? Rashi explains that this is separating from what is obligated for what is exempt. \"It is terumah\" means that the priest does not have to return it. But he may not eat it, because the name of terumah did not take effect on it: it is complete tevel, and tevel is forbidden even to a priest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172135,7 +172135,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Two vessels and one vessel",
             speaker: "Gemara",
-            text: "With two vessels he listens; with one vessel he does not listen. Rashi explains that the perforated and the unperforated are two vessels, while the challah flour was taken for flour that remains there, and so they required the priest to return it.",
+            text: "With two vessels the priest listens when he is told to separate again; with one vessel he does not listen. Rashi explains that the perforated and the unperforated are two vessels, while the challah flour was taken for flour that remains there, and so they required the priest to return it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172207,7 +172207,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What is the difference between the case of the perforated vessel and the case of the flour?",
-            answer: "The first is a case of two vessels, where he listens. The second is a case of one vessel, where he does not listen.",
+            answer: "The first is a case of two vessels, where the priest listens when he is told to separate again. The second is a case of one vessel, where he does not listen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172286,7 +172286,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "The priest does listen",
             speaker: "Gemara",
-            text: "If you wish, say: in truth the priest does listen, but the householder thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that the householder thinks so if the priest keeps the flour.",
+            text: "If you wish, say: in truth the priest does listen, but the householder thinks that his dough is in order, and he comes to eat it as tevel. Rashi explains that the householder thinks so if the priest keeps the flour. He also explains why the priest listens: priests are careful and upright.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172328,7 +172328,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He knows and does not know",
             speaker: "Gemara",
-            text: "He knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest has accepted that trouble on himself.",
+            text: "The householder knows and he does not know. He knows that challah is not separated as flour, but he does not know the reason. He thinks: what is the reason? Because of the priest's trouble, and the priest has accepted that trouble on himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172355,7 +172355,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Let him separate again",
             speaker: "Gemara, citing a Mishnah",
-            text: "Let it be terumah, and let him separate again. Did we not learn: if one separates from a vessel that is not perforated for a perforated one, it is terumah, and he separates again? Rashi explains that there we do not say that the priest must return it out of concern that the householder will say his produce is in order.",
+            text: "Let it be terumah, and let the householder separate again. Did we not learn: if one separates from a vessel that is not perforated for a perforated one, it is terumah, and he separates again? Rashi explains that he separates again from the perforated one, which was not exempted the first time, and that there we do not say that the priest must return it out of concern that the householder will say his produce is in order.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172382,7 +172382,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two vessels and one vessel",
             speaker: "Gemara",
-            text: "We have already explained this: with two vessels he listens; with one vessel he does not listen.",
+            text: "We have already explained this: with two vessels, one who is told to separate again listens; with one vessel, he does not listen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172530,7 +172530,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The cucumber and the melon",
             speaker: "Gemara, citing a Mishnah",
-            text: "Does he not listen? But we learned: if one separated a cucumber as terumah and it was found bitter, or a melon and it was found spoiled, it is terumah, and he separates again.",
+            text: "This questions the statement that with one vessel, one who is told to separate again does not listen. Does he not listen? But we learned: if one separated a cucumber as terumah and it was found bitter, or a melon and it was found spoiled, it is terumah, and he separates again.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -172557,7 +172557,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Proper terumah by Torah law",
             speaker: "Gemara",
-            text: "It is different there, because by Torah law it is proper terumah. Rashi explains that even if he does not listen and eats the rest, there is no Torah prohibition, since the rest has been exempted.",
+            text: "It is different there, because by Torah law it is proper terumah. Rashi explains that even if the owner does not listen when told to separate again, and eats the rest, there is no Torah prohibition, since the rest has been exempted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
