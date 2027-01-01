@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "76a",
- "candidateFingerprint": "38d3395a595b1f9d2d9ab7bac6c131ba29b8fa4e2e8a338b97d1fafe5808c591",
+ "candidateFingerprint": "7d13dad04954ca9914231a0f2b3a9d2921988d09787e8327ee1c29a1fefb54ec",
  "layerFingerprints": {
-  "writeup": "b148efa9ba3ae03ca4d1e8addf587e239b34db123963c9e0a9e6cd6ea32c1a13",
+  "writeup": "42ed64f2f24b8e24cc2fb0e8f59d3fab207724760feaeb9f3325c109364638ab",
   "rashiEn": "e8ad702b05c9f0dc2b35fd47562d9ba1c556cda53ddfd3da30f70ee85905c751",
   "rashiLink": "ee4f54650f731d793aba3bb3f4e2e491dd79496d678153da7bd377a5bded3b2e",
   "segmentEn": "bd75ddc458235b946d1cc1a9a82c6b37537be42ef14c34d93a472da30f144bf2",
@@ -78,12 +78,79 @@
     "handback": "626d3542c78b4f5e07147fbafc474834dd4646f8f1cfe248904944bcede21a42"
    },
    "ledgerEntries": 241,
-   "ledgerClaims": 350,
+   "ledgerClaims": 350
+  },
+  {
+   "reviewId": "mc1-76a-c3",
+   "contextId": "ade9b5b90cd325d84",
+   "role": "confirmation",
+   "candidateFingerprint": "7d13dad04954ca9914231a0f2b3a9d2921988d09787e8327ee1c29a1fefb54ec",
+   "reviewerModel": "opus",
+   "agentId": "ade9b5b90cd325d84",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5231ea423baf4c363477bb77de83ba033238133ec4b988748b0dca4603b917c9",
+    "handback": "1da514b8bc0f5d79f131981011112b723121a4d6a0922edbbdab5223c95017d2",
+    "key": "2dd8a3050e801685fa5a98aa127d1b96795329b5d49515122eb3a719cdbae25e"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-c4",
+   "contextId": "a5cfa8f7991837039",
+   "role": "confirmation",
+   "candidateFingerprint": "7d13dad04954ca9914231a0f2b3a9d2921988d09787e8327ee1c29a1fefb54ec",
+   "reviewerModel": "sonnet",
+   "agentId": "a5cfa8f7991837039",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b4e73e9d1217a79c4c60b9cb0941872f900d9658dcbe14831a229b8599ace445",
+    "handback": "0df71b1a2e6b6b4c11c34078575f60133f2f92ccc753aeea6e76a19b5558d1ff",
+    "key": "7fb748e2ca0db63d78e66a5ea9e9e24fcce688b2a41cd73c133c48ba7a4145f3"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-l2",
+   "contextId": "ad31cc2e5f26499b4",
+   "role": "ledger",
+   "candidateFingerprint": "7d13dad04954ca9914231a0f2b3a9d2921988d09787e8327ee1c29a1fefb54ec",
+   "reviewerModel": "sonnet",
+   "agentId": "ad31cc2e5f26499b4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c03cef674e5b506860267bdab0a1c90df22ff0ef8dcedf344a2236f2d2ac8603",
+    "handback": "8fea0da84f2bc8642f8e3e02cffd2856bf4fbb5fc75027636544ef00befdbbe5"
+   },
+   "ledgerEntries": 241,
+   "ledgerClaims": 296,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0b681ce581a15a418f613741a505a8e4585a5cca50bc206a1a2a8e7e1c9ac356",
- "independentRulingsSha256": "87e4cb94f621d5603a3a608943c291bc2cc753c79e8f5822381790aac11d434c",
+ "adjudicationSha256": "9d220168db8a57967d5de7c16fc273391744f1465b190b0e8b326c45023097ed",
+ "independentRulingsSha256": "9409fca09620d2e46ea206a8cbaf9282ef9c04f93aa9ebed9e56c02ba48b0a03",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: which owner is meant in each sentence, the thief or the man he stole from, when consecrating is like a sale, who bears responsibility, and what each reported case of a slaughter inside the Temple is."
  ]
 }

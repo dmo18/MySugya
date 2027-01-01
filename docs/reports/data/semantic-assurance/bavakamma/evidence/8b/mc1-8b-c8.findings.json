@@ -1,0 +1,368 @@
+{
+ "reviewId": "mc1-8b-c8",
+ "daf": "8b",
+ "pageReading": "Lines 1-11: objection from damages; orphans; buyer refuses a rule made for him; Rava: one who says so is heard; Rav Huna on a wife. 11-27: obvious if he kept the best; if he sold the best, Abaye thought all collect from it, Rava: the second buyer bought the first's rights. 27-38: Rava on Reuven, Shimon, Levi, limited to middle land with none like it left. 38-47: Abaye on Reuven arguing with his creditor; another case cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "he does have the middle land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ובינונית הא לית ליה"
+   },
+   "problem": "Rashi says he does not have the middle land.",
+   "fix": "he does not have the middle land"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "I do want a rule of the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אי אפשי בתקנת חכמים"
+   },
+   "problem": "The phrase means I do not want the rule.",
+   "fix": "I do not want a rule of the Sages"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "he collects from poor land, for he says to him, \"You are the one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "בינונית הואי ולא שייר שמעון"
+   },
+   "problem": "This English belongs to Rashi line 53; the Hebrew says it was middle land and Shimon did not keep any.",
+   "fix": "was middle land, and Shimon did not leave"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "was middle land, and Shimon did not leave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "גובה מזיבורית"
+   },
+   "problem": "This English belongs to Rashi line 49; the Hebrew says he collects from poor land.",
+   "fix": "he collects from poor land, for he says to him, \"You are the one"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "This is like Rav Huna, who says that if a person says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דאמר רבא כל האומר אי אפשי בתקנת חכמים"
+   },
+   "problem": "The general rule is Rava's, not Rav Huna's.",
+   "fix": "This is like Rava, who says"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דאמר רבא כל האומר אי אפשי בתקנת חכמים"
+   },
+   "problem": "The speaker of this rule is Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says that a person who says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דאמר רבא כל האומר אי אפשי בתקנת חכמים"
+   },
+   "problem": "The rule is Rava's.",
+   "fix": "Rava says that a person who says"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says that one who says he does not want a rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דאמר רבא כל האומר אי אפשי בתקנת חכמים"
+   },
+   "problem": "The rule is Rava's.",
+   "fix": "Rava says that one who says he does not want a rule"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "It is like what Rava said: a woman may say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב הונא יכולה אשה שתאמר לבעלה"
+   },
+   "problem": "The rule about the wife is Rav Huna's.",
+   "fix": "It is like what Rav Huna said"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב הונא יכולה אשה שתאמר לבעלה"
+   },
+   "problem": "The Gemara explains it by Rav Huna's statement, not one of Rava's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that the woman may say this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב הונא יכולה אשה שתאמר לבעלה"
+   },
+   "problem": "Rav Huna says this.",
+   "fix": "Rav Huna says that the woman may say this to her husband."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What is Rava's example of refusing a rule?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב הונא יכולה אשה שתאמר לבעלה"
+   },
+   "problem": "The example is Rav Huna's statement.",
+   "fix": "What is Rav Huna's example of refusing a rule?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rava says that a second buyer gets every right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רבא מה מכר ראשון לשני"
+   },
+   "problem": "This is from the second-buyer discussion on lines 18-27, outside this topic (lines 1-11).",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states, he tells them: take according to your law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שקילו כדינייכו"
+   },
+   "problem": "These words are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that he tells them: take according to your law."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the question",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אזלי כולהו בתר לוקח"
+   },
+   "problem": "The spelled-out form of the question is Rashi's; the Gemara only asks what the law is.",
+   "fix": "Rashi explains the question"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ל רבא מה"
+   },
+   "problem": "This answer is Rava's reply to Abaye.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ל רבא מה"
+   },
+   "problem": "Rava rejects what Abaye thought to say, and the page states no ruling for Abaye.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rava says that a person who says, \"I do not want a rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אי אפשי בתקנת חכמים כגון זו"
+   },
+   "problem": "This sentence is from lines 7-9, outside this topic (lines 27-38), and does not bear on Levi's case.",
+   "fix": "Delete the last sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 258,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

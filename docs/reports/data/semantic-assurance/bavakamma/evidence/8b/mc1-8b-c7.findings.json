@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-8b-c7",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: objection from damages (from 8a); the case is orphans, who need not pay, so the threat of returning the deed fails. 4-11: the buyer can say that he does not want the rule made for his benefit; like Rava, with Rav Huna's example of a wife. 11-16: if the buyer sold middle and poor and kept the best, all collect from the best. 16-27: if he sold the best, Abaye thought all collect from it; Rava: the second buyer has every right of the first and sends them to middle and poor. 27-38: Rava: Reuven sold all to Shimon, who sold one field to Levi; the creditor chooses, but only if Levi bought middle land and left none like it with Shimon. 38-45: Abaye: Reuven who sold with a guarantee may argue with the creditor; some say also without. 45-47: a further case of Abaye, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that I did not pay you\", he must swear: \"And he cannot say to him\" - the creditor to Reuven",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "פריך מב\"ח דמאי לימא ליה אי"
+   },
+   "problem": "The English belongs to Rashi line 62. This line says why he does not object from a creditor: what would he say to him, \"If\".",
+   "fix": "object from a creditor, for what will he say to him? \"If"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "object from a creditor, for what will he say to him",
+   "hebrew": {
+    "src": "r",
+    "lines": 62,
+    "quote": "דלא פרעתיך בעי אישתבועי"
+   },
+   "problem": "The English belongs to Rashi line 9. This line is about the oath \"that I did not pay you\" and opens the lemma of the creditor to Reuven.",
+   "fix": "that I did not pay you\", he must swear: \"And he cannot say to him\" - the creditor to Reuven: \"You are not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P7",
+   "quote": "I will be supported",
+   "hebrew": {
+    "src": "r",
+    "lines": 24,
+    "quote": "איני ניזונית משלך"
+   },
+   "problem": "The woman says that she will NOT be supported from what is his; the \"not\" is missing.",
+   "fix": "\"I will not be supported\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P7",
+   "quote": "he does have the middle land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ובינונית הא לית ליה השתא"
+   },
+   "problem": "Rashi says that he does NOT have the middle land now, so he cannot send them to it.",
+   "fix": "and he does not have the middle land"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "A seller who gave a guarantee may argue with the creditor who took the field",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     41
+    ],
+    "quote": "ראובן שמכר שדה לשמעון באחריות"
+   },
+   "problem": "The seller with and without a guarantee is Abaye's case on lines 38-45, in the last topic. Nothing on lines 1-11 speaks of it.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava thought",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "סבר אביי למימר אתו כולהו"
+   },
+   "problem": "The two names are exchanged throughout the topic. Abaye thought that all collect from the best land, and Rava told him that the second buyer gets every right of the first. The page summary has it right.",
+   "fix": "Exchange the names back in all these fields: Abaye proposes; Rava answers and rules for the second buyer."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "when he made his first three purchases",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בשתי לקוחות הראשונות"
+   },
+   "problem": "Rashi says that the best land was free at the first TWO purchases (middle and poor).",
+   "fix": "when he made his first two purchases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "No line on the page states that the halacha follows Rava.",
+   "fix": "Leave finalRuling empty, or give the statement only as Rava's."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Levi's field was middle land, so the creditor can say to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     55
+    ],
+    "quote": "וההיא שדה בינונית הואי ולא שייר שמעון"
+   },
+   "problem": "That this field was middle land, that Shimon kept none, and both arguments of the creditor are Rashi's explanation, not words of the Gemara.",
+   "fix": "Rashi explains that Levi's field was middle land"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states, by saying that he already paid him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     60
+    ],
+    "quote": "תביעה על בעל חובו לומר פרעתיך"
+   },
+   "problem": "The claim \"I paid you\" is Rashi's example. The Gemara says only that Reuven argues the case. The topic's first step credits Rashi.",
+   "fix": "for example, Rashi explains, by saying that he already paid him"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong attribution",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואיכא דאמרי אפילו שלא באחריות"
+   },
+   "problem": "The line is introduced with \"and some say\"; it is the other version, as the topic's other fields say. Neither the speaker nor the text of this step marks that.",
+   "fix": "Some say (another version of Abaye's words)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 386,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

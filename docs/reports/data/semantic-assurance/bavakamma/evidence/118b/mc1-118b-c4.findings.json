@@ -1,0 +1,323 @@
+{
+ "reviewId": "mc1-118b-c4",
+ "daf": "118b",
+ "pageReading": "L1 Rava's reason (continued from 118a) for Rav Chisda. L2-6 objection from Rava, answered: he did not count. L6-8 objection from Rav, answered by Rav Chanan bar Abba: a spotted lamb. L8-17 baraita of Rabbi Yishmael and Rabbi Akiva, explained two ways (without knowledge; Rav Zevid: guardian). L17-26 two baraitot on a robber slipping money into a reckoning, three explanations. L26-29 Mishnah on buying from shepherds and others. L29-47 baraita; Rav Chisda on five; three sheep; dilemma about Rabbi Yehuda; proof from baraita continuing on 119a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ר\"י אומר בייתות"
+   },
+   "problem": "The baraita's statement about home and wilderness animals is Rabbi Yehuda's, not Rav Chisda's.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda says that one may buy home animals from them but not wilderness animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ר\"י אומר בייתות"
+   },
+   "problem": "Rabbi Yehuda says this. The same field also asks whether Rav Chisda is stricter, and gives the two-version answer to Rabbi Yehuda, though it is Rav Chisda's.",
+   "fix": "Rabbi Yehuda says it; Rav Chisda's answer about five is given in two versions; the question is about Rabbi Yehuda."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[7].speaker",
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "א\"ר חסדא ארבעה מתוך חמשה"
+   },
+   "problem": "Both versions of the answer about five are Rav Chisda's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[10].text",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "איבעיא להו ר\"י ארישא"
+   },
+   "problem": "The open question (stricter or more lenient) is about Rabbi Yehuda, not Rav Chisda.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda says that one may buy home animals from them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "ת\"ש דתניא ר\"י אומר"
+   },
+   "problem": "The baraita brought as proof quotes Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda says that one may buy home animals from them"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; adds a ruling the page does not state",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ר\"י ארישא קאי ולחומרא"
+   },
+   "problem": "No line of the topic states a ruling like Rabbi Yehuda, and the discussion of his view is still open at the foot of the amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The Mishnah forbids buying wool, milk and kids from shepherds and wood and fruit from fruit guards",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אין לוקחין מן הרועים צמר וחלב"
+   },
+   "problem": "The takeaway of the Gemara topic repeats the Mishnah's fruit-guard and hiding rules, which belong to the previous topic and are not discussed in these lines.",
+   "fix": "Delete the second sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "They thought that everyone rejects Rabbi Yitzchak's statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "סברוה דכולי עלמא אית להו דרבי יצחק"
+   },
+   "problem": "The Gemara assumes that everyone accepts Rabbi Yitzchak's statement.",
+   "fix": "They thought that everyone accepts Rabbi Yitzchak's statement"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "The three difficulties are answered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ומי אמר רבא הכי"
+   },
+   "problem": "There are two difficulties, one from Rava and one from Rav, as the summary says.",
+   "fix": "The two difficulties are answered."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 continued speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The reason is Rava's, begun at the foot of 118a (אמר רבא מ\"ט), and coreTension says Rava gives it, but the step credits the Gemara.",
+   "fix": "Rava (continued from 118a)"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "even if he did count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ואפי' לא מנה"
+   },
+   "problem": "Rashi says even if he did not count.",
+   "fix": "even if he did not count."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "[so the thief is] obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "פטור וכשמואל"
+   },
+   "problem": "פטור means exempt.",
+   "fix": "[so the thief is] exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "by little. \"Sewn items\" - sewn garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "גנב כלתה שמירתו"
+   },
+   "problem": "The English belongs to another Rashi line (62); this line says he became a thief, his guarding ended, and he is no longer trusted.",
+   "fix": "a thief, his guarding has ended, for he is no longer trusted"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a thief, his guarding has ended, for he is no longer trusted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "תפורים. בגדים תפורים"
+   },
+   "problem": "The English belongs to line 32; this line explains torn-off pieces, sewn garments, and milk and cheese in the wilderness.",
+   "fix": "by little. \"Sewn items\" - sewn garments; even if they stole them, they acquired them by the change. \"Milk and cheese in the wilderness\" - owners do not usually go there, and the shepherd takes them. \"But"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "P5 wrong layer",
+   "quote": "The Gemara states that the robber counts the money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "הא דמני ורמא ליה בכיסיה"
+   },
+   "problem": "That the robbed person's later counting is what exempts is not stated in so many words; Rashi spells it out.",
+   "fix": "Credit the robbed person's counting to Rashi.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta citation number in the shown English"
+ ]
+}

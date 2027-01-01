@@ -1,0 +1,322 @@
+{
+ "reviewId": "mc1-112b-c4",
+ "daf": "112b",
+ "pageReading": "L1-4 end of Rabbi Yirmeya and Rabbi Avin on testimony without the litigant. L4-14 Rabbi Abbahu's case of a child, rejected where the child holds from his father. L14-27 accepting witnesses without the litigant, with explanations. L27-33 Rav vs Rabbi Yochanan on confirming a document; Rav Sheshet explains Rabbi Yochanan. L33-43 Rava's halacha and procedure. L43-54 adrachta, informing the borrower. L54-58 Ravina on the court agent, woman and neighbors, continuing on 113a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, to Rabbi Yosei bar Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "א\"ל רב ששת לרבי יוסי בר אבהו"
+   },
+   "problem": "Rav Sheshet, not Rava, explains Rabbi Yochanan's reason.",
+   "fix": "Rav Sheshet, to Rabbi Yosei bar Abbahu"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava explains Rabbi Yochanan's reason from the verse about the owner of an ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "א\"ל רב ששת לרבי יוסי בר אבהו"
+   },
+   "problem": "Rav Sheshet explains the reason and Rava states the halacha; the field swaps them.",
+   "fix": "Rav Sheshet explains ... Rava states that the halacha is ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אמר רבא הלכתא"
+   },
+   "problem": "The halacha, including time to bring witnesses, is Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "continuing from Rav Sheshet's ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אמר רבא הלכתא"
+   },
+   "problem": "The ruling being continued is Rava's.",
+   "fix": "Gemara, continuing from Rava's ruling"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אמר רבא הלכתא"
+   },
+   "problem": "The halacha that a document is confirmed in the litigant's absence is Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the witnesses who signed testify about their handwriting, and the court writes its confirmation below.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "היו עדים"
+   },
+   "problem": "This description is Rashi's; the Gemara does not say it.",
+   "fix": "Rashi explains that ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "The Gemara separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "היכא דאית ליה חזקה"
+   },
+   "problem": "The distinction separates two cases: a child without a holding from his father and one with it.",
+   "fix": "two cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara brings this and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ולא היא אדרכתא אמטלטלי לא כתבינן"
+   },
+   "problem": "The Gemara rejects the proposal (ולא היא).",
+   "fix": "The Gemara brings this and rejects it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "אמר רבינא האי שלוחא דרבנן"
+   },
+   "problem": "The statement that the agent is believed like two is Ravina's.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; adds a ruling",
+   "quote": "The halacha follows Ravina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "מהימנינן ליה כבי תרי"
+   },
+   "problem": "No line says the halacha follows Ravina, and no opposing opinion appears.",
+   "fix": "Leave empty, or state Ravina's ruling as his."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "A child with no holding from his father in the field he entered is removed at once.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "היכא דאית ליה חזקה"
+   },
+   "problem": "The last two sentences are about the child case of lines 8-14, unrelated to this topic on lines 54-58.",
+   "fix": "Delete them."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "When so-and-so returns, tell him to come.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ידן ובית דין כותבין תחתיו"
+   },
+   "problem": "The English belongs to line 44.",
+   "fix": "of their hand, and the court writes below it: \"In a session"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of their hand, and the court writes below it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "כשישוב פלוני אמרו לו"
+   },
+   "problem": "The English belongs to line 16.",
+   "fix": "\"When so-and-so returns, tell him to come.\""
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we are concerned. \"Peticha\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "הוא אין חוששין"
+   },
+   "problem": "Rashi says we are not concerned.",
+   "fix": "we are not concerned. \"Peticha\" - a document"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the borrower was in the town",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "ולא היה הלוה בעיר"
+   },
+   "problem": "Rashi says the borrower was not in the town.",
+   "fix": "the borrower was not in the town."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

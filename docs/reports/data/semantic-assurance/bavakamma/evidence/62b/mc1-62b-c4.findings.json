@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-62b-c4",
+ "daf": "62b",
+ "pageReading": "L1-6 Mishnah: spark from a hammer is liable; camel's flax lit by a shopkeeper's lamp, camel owner liable, lamp outside shopkeeper liable, R. Yehuda exempts for Chanukah lamp. L6-12 Ravina for Rava infers lamp within ten; L12-14 rejected. L14-16 R. Tanchum via Rav Natan b. Minyumi: above twenty amot invalid. L17 chapter ends. L18-23 Mishnah: kefel broader than 4/5; no kefel or 4/5 after a thief. L23-30 two versions on support for R. Chiya b. Abba in R. Yochanan's name. L30-35 baraita klal-prat-klal; L35-39 objection about birds, cut at catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this shows that the fourfold or fivefold payment does apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הדרן עלך הכונס"
+   },
+   "problem": "The line is only the chapter's closing words; the English is the text of another Rashi line.",
+   "fix": "We will return to you, [chapter] HaKones."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "We will return to you, [chapter] HaKones.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "אלמא נהגי ד' וה' בטוען טענת גנב"
+   },
+   "problem": "The line says the fourfold/fivefold payment applies to one who claims a thief took it; the English is the chapter closing.",
+   "fix": "this shows that the fourfold or fivefold payment does apply to one who claims that a thief took it,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable/exempt)",
+   "quote": "made him exempt for double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דחייבו רחמנא כפילא"
+   },
+   "problem": "Rashi says the Torah made him liable for double payment, not exempt.",
+   "fix": "made him liable for double payment"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable/exempt)",
+   "quote": "the Torah made such a person exempt for kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דחייבו רחמנא כפילא"
+   },
+   "problem": "Rashi says the Torah made him liable for kefel; this also contradicts the glossary and prerequisite.",
+   "fix": "the Torah made such a person liable for kefel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / name (P8)",
+   "quote": "Rabbi Yochanan bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "חייא בר אבא א\"ר יוחנן"
+   },
+   "problem": "The statement is Rabbi Chiya bar Abba's in the name of Rabbi Yochanan; the two names are swapped (the summary has them right).",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "הניח חנוני נרו מבחוץ החנוני חייב"
+   },
+   "problem": "The ruling that the shopkeeper is liable is Mishnah text, not Gemara.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "שנאמר כי יגנוב איש שור או שה"
+   },
+   "problem": "The verse is cited by the Mishnah itself; no baraita is involved.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's range",
+   "quote": "In the Mishnah the place of the lamp decides who pays",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "על כל דבר פשע כלל"
+   },
+   "problem": "A sentence about the fire Mishnah and the Chanukah lamp (lines 1-6, another topic) is stated as part of the double-payment derivation.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's range",
+   "quote": "Kefel applies to living things and to things that are not alive, and the fourfold or fivefold payment applies only to an ox and a sheep.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שאף על פי שמטלטלין אין גופן ממון"
+   },
+   "problem": "After the point about documents, the field adds the previous topic's Mishnah rule and its 'second version', which this topic never introduces.",
+   "fix": "End the field after the Rashi sentence about documents."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "There are three different heights here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "למעלה מגמל ורוכבו"
+   },
+   "problem": "It announces three heights but names only two (ten handbreadths and twenty amot); camel-and-rider height is not named.",
+   "fix": "Name the third height, above a camel and its rider.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 17,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Old French gloss estencele not verified beyond the printed word"
+ ]
+}

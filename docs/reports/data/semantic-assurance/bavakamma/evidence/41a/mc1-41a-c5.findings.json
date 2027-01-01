@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-41a-c5",
+ "daf": "41a",
+ "pageReading": "1 ends Abaye's answer from 40b (ox did not kill her). 1-4 Rava: it did kill her; horn means harm, this its own pleasure. 4-7 dispute: regel trampling a child in the injured party's courtyard. 7-9 baraita like Rav: stadium ox. 9-14 Mishnah: mu'ad pays kofer, tam exempt, both liable to death; boy, girl; slave thirty sela. 14-15 how is a mu'ad possible; 15-17 Rabbah assessed; 17-19 Rav Ashi endangered; 19-20 Rav Zevid three animals, rejected; 21-22 Rav Shimi non-Jews, rejected; 23-24 Reish Lakish tereifah, rejected; 25-26 Rav Pappa marsh; 26-31 Rav Acha son of Rav Ika refuted refuters, ox or man warned; 31-34 Ravina owner recognized. 34-43 baraita: flesh not eaten after verdict; benefit from 'clear', Ben Zoma. 43-51 Gemara: perhaps benefit after stoning, Rabbi Abbahu's rule with three wordings; 51-55 reply from wording; 55-56 Mar Zutra objects, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "problem": "Rava says this, as an alternative to Abaye; it is not a baraita. The next step and the source note name Rava.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבא אמר לעולם דרבעה וקטלה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita: an ox that killed a person",
+   "problem": "The text is a Mishnah, headed as such on line 9, not a baraita.",
+   "fix": "Mishnah: an ox that killed a person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "מתני' שור שנגח את האדם"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "To explain how an ox can be mu'ad to kill people, the Sages look for cases",
+   "problem": "The search for such cases, and the marsh, stand on lines 14-34 in the next topic, not in this Mishnah (lines 9-14).",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דקטל וערק לאגמא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha",
+   "problem": "The answer of three animals is Rav Zevid's, not Rav Acha's.",
+   "fix": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רב זביד אמר כגון שהרג שלשה בהמות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zevid son of Rav Ika",
+   "problem": "The answer about refuted refuting witnesses is by Rav Acha son of Rav Ika. No Rav Zevid son of Rav Ika is on the page.",
+   "fix": "Rav Acha son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רב אחא בריה דרב איקא אמר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "why do you make him exempt for kofer?",
+   "problem": "Rashi asks why you make him liable for kofer; exempt reverses the question.",
+   "fix": "why do you make him liable for kofer?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואמאי מחייבת ליה כופר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Reish Lakish.",
+   "problem": "The page gives no ruling here, and the answer of Reish Lakish is challenged and replaced by another.",
+   "fix": "Leave the field empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ומועד לטרפה הוי מועד לשלם אלא אמר רב פפא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in any of four wordings",
+   "problem": "Three wordings are listed, as the source note says.",
+   "fix": "in any of three wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "לא יאכל לא תאכל לא תאכלו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "where it was stoned for the first two, such as",
+   "problem": "The Hebrew says the ox was not stoned for the first two; that is the whole point of the case.",
+   "fix": "where it was not stoned for the first two, such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דלא נסקל בשתים הראשונות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "the ban on benefit in the language of eating.",
+   "problem": "The English belongs to entry 52. This line says that the verse wrote \"you shall not eat\" about a nevelah and had to spell out.",
+   "fix": "about it, \"you shall not eat\", and the verse had to spell out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "בה לא תאכלו והוצרך הכתוב לפרש"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "about it, \"you shall not eat\", and the verse had to spell out",
+   "problem": "The English belongs to entry 48. This line says that the verse expresses the ban on benefit in the language of eating.",
+   "fix": "the ban on benefit in the language of eating.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "קרא לאיסור הנאה בלשון אכילה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "like meat that was properly slaughtered, it is permitted",
+   "problem": "The Hebrew says that it is forbidden, for eating and for benefit.",
+   "fix": "like meat that was properly slaughtered, it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "כעין בשר שחוטה בהכשר אסור"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-041a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in this segment",
+   "quote": "This is so <b>unless the verse specifies for you</b> that one may derive benefit, <b>in the manner that it specified for you with regard to an animal carcass,</b> from which the verse explicitly permits one to derive benefit.",
+   "problem": "This sentence translates Hebrew words that stand in the next segment (l50), where the same English appears again; the reader sees it twice.",
+   "fix": "Delete the last sentence from this segment.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-041a-l48",
+    "quote": "איסור אכילה ואחד איסור הנאה במשמע"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 636,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; readings of other editions"
+ ]
+}

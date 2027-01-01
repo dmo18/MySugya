@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-114a-c6",
+ "daf": "114a",
+ "pageReading": "1-4 end of a reason from 113b; limits: one witness, not two; magista courts, not bei davar, which only imposes an oath. 4-8 Rav Ashi: important person relied on like two; teiku. 9-16 Rav Ashi: selling land to a non-Jew on a Jew's border; not bar mitzra but a lion on the border. 16-26 Mishnah: exchanged donkey/garment, saved goods, bees; Rabbi Yochanan ben Beroka on woman or minor; his son Rabbi Yishmael on cutting the branch. 26-29 baraita in two versions, does despair alone acquire. 29-35 Rav Ashi, Rav Yosef's reversal, moved to the later clause. 35-39 Mishnah on hides, Rabbi Shimon reverses. 39-43 Ulla/Rabbah, Abaye's proof, Rabbah's reading. 43-46 whose is our Mishnah; Ulla known, Rabbah armed bandit, two kinds of robber; 46-51 same for baraita; 51 or it is Rabbi; 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "relied on like three",
+   "problem": "The Hebrew says two throughout: the rule is not said of two witnesses (אבל בתרי לא, lines 1-2), and the important person is relied on like two (line 5). The text says three.",
+   "fix": "two witnesses; relied on like two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     5
+    ],
+    "quote": "אדם חשוב דסמכי עליה כבי תרי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One witness, three courts",
+   "problem": "There are two limits (how many witnesses, which court), two courts (magista and bei davar) and two sides to the question about an important person. Each field says three and then lists two.",
+   "fix": "The two limits are separate; One witness, two courts; What are the two sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בדיני דמגיסתא אבל בי דוואר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it stands until the seller rejects on himself the harm that comes",
+   "problem": "The excommunication ends when he accepts the harm on himself, not when he rejects it.",
+   "fix": "it stands until the seller accepts on himself the harm that comes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "עד דקביל עליה כל אונסא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael ben Beroka",
+   "problem": "The speaker is Rabbi Yochanan ben Beroka; Rabbi Yishmael is his son.",
+   "fix": "Rabbi Yochanan ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "א\"ר יוחנן בן ברוקה נאמנת אשה או קטן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan, son of Rabbi Yishmael ben Beroka",
+   "problem": "The one who allows cutting the branch is Rabbi Yishmael, the son of Rabbi Yochanan ben Beroka; father and son are exchanged.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ר' ישמעאל בנו של ר' יוחנן בן ברוקה אומר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3 one side of an undecided dispute",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "problem": "The page gives no ruling between the views in the Mishnah or between the versions of the baraita.",
+   "fix": "Leave empty, or state only the Mishnah's undisputed rules as the Mishnah's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אומר אף קוצץ ונותן את הדמים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Ulla and Rabbah divide over one point",
+   "problem": "Ulla and Rabbah stand on lines 39-43 in the next topic; this topic is lines 29-35.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר עולא מחלוקת בסתם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "problem": "Rabbah answers Abaye here, as the topic's other fields say; Rabbi Shimon is the tanna whose wording is discussed.",
+   "fix": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     43
+    ],
+    "quote": "אמר ליה אנן לפי שאין יאוש לבעלים מתנינן לה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Whose view is the baraita?",
+   "problem": "The text asked about here is our Mishnah (tenan); the baraita comes only on line 46.",
+   "fix": "Whose view is the Mishnah?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "תנן נטלו מוכסין חמורו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "who do know how to judge the law",
+   "problem": "The Hebrew says the villagers do not know how to judge.",
+   "fix": "who do not know how to judge the law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שאין יודעין לדון במשפט"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "and the baraita agrees with our Mishnah",
+   "problem": "The Hebrew says that the baraita disagrees with our Mishnah.",
+   "fix": "and the baraita disagrees with our Mishnah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ופליגא ברייתא אמתני"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "he will sell it to them, and it turns out that in the end they are for shoes,",
+   "problem": "The English belongs to entry 40. This line gives examples of uses that need no more work: a spread or a bed.",
+   "fix": "such as for a spread or for a bed: they become able to contract impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "כגון לעוצבא ולמטה ירדו לטומאה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "such as for a spread or for a bed: they become able to contract impurity",
+   "problem": "The English belongs to entry 36. This line says the tanner will sell the hides, which end up as shoes.",
+   "fix": "he will sell it to them, and it turns out that in the end they are for shoes,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ימכרנו להן ונמצא שסופן למנעלין"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 775,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; readings of other editions"
+ ]
+}

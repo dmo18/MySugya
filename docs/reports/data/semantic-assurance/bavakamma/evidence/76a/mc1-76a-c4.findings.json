@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-76a-c4",
+ "daf": "76a",
+ "pageReading": "L1 end of R. Elazar's 'teach: the payment of double'. L1-20 one who consecrated then slaughtered: why not liable for consecrating as for a sale; R. Shimon answer rejected (L7), kodashim kalim/Yosei HaGelili rejected (L11-15), answer: sold to Heaven it is still Reuven's ox. L21-33 R. Shimon should say the opposite; he speaks of stealing hekdesh from the owner's house. L33-41 unfit slaughter; Rav Dimi (R. Yochanan): inside for the owner, blood spilled; Ravin (R. Yochanan): not for the owner; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three for an ox and three for a ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תשלום דכפל"
+   },
+   "problem": "The previous amud says the thief pays three for an ox and two for a ram (שלשה לפר ושנים לאיל), as in the context lines shown.",
+   "fix": "three for an ox and two for a ram"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, in the name of Rav (continued from 75b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לעולם לא שנא קדשי קדשים"
+   },
+   "problem": "The final answer (אלא לעולם) is the anonymous Gemara at the end of its own give and take, not Rabbi Elazar's statement from the previous amud.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Rabbi Shimon applies the words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "תורא דראובן והשתא תורא דראובן"
+   },
+   "problem": "The last sentence states content of lines 28-33 (the next topic), appended to a topic that ends at line 20.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "has three sides here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "תורא דראובן והשתא תורא דראובן"
+   },
+   "problem": "It announces three sides and names two.",
+   "fix": "The same consecration has two sides here.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable/exempt)",
+   "quote": "Rabbi Shimon holds the thief exempt for the moment of consecrating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אשעתא דהקדש קמחייב ליה דהויא מכירה"
+   },
+   "problem": "Rashi says the assumption is that Rabbi Shimon holds him LIABLE for the moment of consecrating, since it is a sale.",
+   "fix": "Rabbi Shimon holds the thief liable for the moment of consecrating, which is a sale."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the owner, who consecrated the animal, bears the responsibility for it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "דדבר הגורם לממון כממון דמי"
+   },
+   "problem": "The premise about the consecrating owner and 'a thing that causes money is like money' is Rashi's; the Gemara here says only that the verse applies.",
+   "fix": "Rashi explains that the owner, who consecrated the animal, bears the responsibility for it..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan, in the name of Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "כי אתא רב דימי אמר ר' יוחנן"
+   },
+   "problem": "The attribution is inverted: Rav Dimi and Ravin each report Rabbi Yochanan's answer, not Rabbi Yochanan or Ravin reporting Rav Dimi's (the summary has it right).",
+   "fix": "Rav Dimi, in the name of Rabbi Yochanan; Ravin, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rabbi Yitzchak.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רבי יצחק בר אבין שנשפך הדם"
+   },
+   "problem": "No ruling is stated on the amud; Rabbi Yitzchak bar Avin only explains a case.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "by the owner. For since the owner bears the responsibility",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "טבח וכי מחייב ליה"
+   },
+   "problem": "The English is that of another line (55).",
+   "fix": "slaughters. And when Rabbi Shimon holds him liable, it is for the moment"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that he slaughters. And when Rabbi Shimon holds him liable, it is for the moment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "בעלים קאי דכיון דחייב בעלים באחריות"
+   },
+   "problem": "The English is that of another line (43).",
+   "fix": "by the owner. For since the owner bears the responsibility, when he slaughters, it is the owner's animal that he"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rabbi Shimon does hold him liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "לא מחייב ליה"
+   },
+   "problem": "The Hebrew says Rabbi Shimon does not hold him liable.",
+   "fix": "or for a donation, Rabbi Shimon does not hold him liable, not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable/exempt)",
+   "quote": "for offerings that one bears responsibility for he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "קדשים שחייב באחריותן חייב"
+   },
+   "problem": "Rashi quotes Rabbi Shimon as saying liable, not exempt.",
+   "fix": "for offerings that one bears responsibility for he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 115,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the Sefaria English's page reference (70a) for the earlier clause of the Mishnah is right: that Mishnah is not on this page"
+ ]
+}

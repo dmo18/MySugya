@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-62b-c3",
+ "daf": "62b",
+ "pageReading": "Lines 1-6 Mishnah: spark from under the hammer, liable; camel laden with flax caught fire inside the shop, camel owner liable; lamp put outside, shopkeeper liable; Rabbi Yehuda exempts with a Chanukah lamp. 7-12 Ravina in the name of Rava infers the mitzvah is within ten; 12-14 Gemara rejects: even above ten, busy with a mitzvah. 14-16 Rav Kahana/Rav Natan bar Minyumi/Rabbi Tanchum: above twenty amot invalid. 17 end of chapter. 18-23 Mishnah: kefel broader than fourfold/fivefold; one who steals, slaughters or sells after a thief. 23-27 Gemara: Mishnah does not teach the thief/claims-a-thief difference, supports Rabbi Chiya bar Abba; 27-30 second version: suggested support rejected, taught and left out. 30-35 baraita: general, specific, general, with exclusions of land, slaves, documents, hekdesh. 35-39 Gemara objects about birds; garment; limited to living creatures; 40 catchword, open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range / wrong topic",
+   "quote": "The baraita says that with a general term, a specific term and a general term, one judges only by what is like the specific.",
+   "problem": "This baraita stands on lines 30-35 in the next topic; this topic (18-30) has no baraita and no general/specific derivation.",
+   "fix": "Delete the last two sentences of the field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "כלל ופרט וכלל אי אתה דן אלא כעין הפרט"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range / wrong topic",
+   "quote": "In the Mishnah the place of the lamp decides who pays",
+   "problem": "The lamp Mishnah is on lines 2-6, in the first topic; it has nothing to do with the source of kefel on lines 30-40.",
+   "fix": "Delete the last sentence of the field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הניח חנוני נרו מבחוץ החנוני חייב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "problem": "The Gemara speaks here, after the heading of the Gemara, pointing out what the Mishnah does not teach. The Mishnah does not say these words.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "בגנב בלבד לא קתני"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "That the baraita does not teach this difference",
+   "problem": "The text that does not teach the difference is the Mishnah just quoted, not a baraita. There is no baraita in this topic.",
+   "fix": "That the Mishnah does not teach this difference",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "בגנב בלבד לא קתני מסייע ליה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "It accepts only the support from the Mishnah.",
+   "problem": "The second version turns the support aside. \"Accepts\" reverses it, and contradicts the next sentence and the resolution.",
+   "fix": "It rejects only the support from the Mishnah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מי קתני אין בין מרובה קתני תנא ושייר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "them\", etc. (Leviticus 25). \"They are not themselves",
+   "problem": "The English belongs to another line (entry 15). This line is on the spark and on the lamp above twenty amot.",
+   "fix": "Mishnah. \"A spark\" - estencele [Old French]. Gemara. \"Above twenty amot\" - it is not seen by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "למעלה מעשרים אמה לא חזו לה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "Mishnah. \"A spark\" - estencele [Old French]. Gemara. \"Above twenty amot\" - it is not seen by",
+   "problem": "The English belongs to entry 1. This line ends the verse about slaves and opens the comment on documents.",
+   "fix": "them\", etc. (Leviticus 25). \"They are not themselves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אותם וגו ויקרא כה אין גופן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "the Torah made him exempt for double payment",
+   "problem": "The Hebrew says the Torah made him liable for double payment.",
+   "fix": "later in our discussion that the Torah made him liable for double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דחייבו רחמנא כפילא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "\"It does teach\" -",
+   "problem": "The quoted Gemara words are \"it does not teach\"; the negative is lost, and the inference on the next line depends on it.",
+   "fix": "if he swore and was found to be lying. \"It does not teach\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא קתני"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "problem": "The exclusions are the continuation of the baraita opened on line 30; the Gemara resumes only with the objection on line 35. The topic's own resolution credits them to the baraita's rule.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "יצאו קרקעות שאינן מטלטלין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "There are three different heights here.",
+   "problem": "Three heights are announced but only two are listed; above a camel and its rider is not named.",
+   "fix": "Add: Above a camel and its rider is what the shopkeeper might have been told to do.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "למעלה מגמל ורוכבו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 438,
+  "rashiLinesChecked": 17,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; readings of other editions"
+ ]
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "116a",
- "candidateFingerprint": "a083333e6776d3a15b3927b52c4f23d73ebf5d2a6d6c5a20144eb0ff09421708",
+ "candidateFingerprint": "320b94f77f3ee9616a8d48790cb87e8000194246918ae43de553bbcd7c6e40f0",
  "layerFingerprints": {
-  "writeup": "1d38280dd6b9fcf5ec53157f7e693d70e8079c552856834901a7f7f4930f1d8d",
+  "writeup": "b2d09efdc269105f92731a7232f1dad5b294629252a9b3bcda12793acbf1487e",
   "rashiEn": "9824e29b9daea2b02f64dbe262e086c3228af667f0f3856ddac36887ada682b9",
   "rashiLink": "b4aaa530f1793e601b14c17fe53bdee00ceb9f685e8cbbde90cde2c12e069206",
   "segmentEn": "d7a4fde167927af2daa70b7115a41ec7799d0c10d28fd358fd0c914862e901b3",
@@ -78,16 +78,83 @@
     "handback": "74e1f5112367b8afa32dd11af58ec776277927d9cd0a59951df4ff875840a7d8"
    },
    "ledgerEntries": 271,
-   "ledgerClaims": 334,
+   "ledgerClaims": 334
+  },
+  {
+   "reviewId": "mc1-116a-c3",
+   "contextId": "ad18ba1eff913309f",
+   "role": "confirmation",
+   "candidateFingerprint": "320b94f77f3ee9616a8d48790cb87e8000194246918ae43de553bbcd7c6e40f0",
+   "reviewerModel": "opus",
+   "agentId": "ad18ba1eff913309f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "719541bf897a358213b9e103fa5e6a38fabad06d42ed3f3ffd4d14707458a520",
+    "handback": "5ae656b8ebf6fa81388002a34fc96edbbe996c557d9a061cbf75cb6158a911e7",
+    "key": "1e145d0ffe05cc4049094a02a517ce873040146b06912a2686ceb9d4bbc21d6d"
+   }
+  },
+  {
+   "reviewId": "mc1-116a-c4",
+   "contextId": "a6f24225cb4b3cafa",
+   "role": "confirmation",
+   "candidateFingerprint": "320b94f77f3ee9616a8d48790cb87e8000194246918ae43de553bbcd7c6e40f0",
+   "reviewerModel": "sonnet",
+   "agentId": "a6f24225cb4b3cafa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ffcd02964f70f9071f82c052a7fb47ebb0264f31ae5c7a2bc575899067b9b626",
+    "handback": "a75551924e752ff9258aacdf92afe9a70b9a13f2dcd39a01596974395cae6105",
+    "key": "e197db2e63acb7c971ed759840f3aefdd9277d0a07f26a28e532756aa6f740d4"
+   }
+  },
+  {
+   "reviewId": "mc1-116a-l3",
+   "contextId": "ae2a1eff0b126a59c",
+   "role": "ledger",
+   "candidateFingerprint": "320b94f77f3ee9616a8d48790cb87e8000194246918ae43de553bbcd7c6e40f0",
+   "reviewerModel": "sonnet",
+   "agentId": "ae2a1eff0b126a59c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "643ab114343d6853f5dacd4b2ec3d5dd1484e0630201512770cc61db2675edba",
+    "handback": "fe82fb198d0ea36b8234094bf73fb65e8b7cc15a99d5fff49d9e892d4242fddc"
+   },
+   "ledgerEntries": 271,
+   "ledgerClaims": 331,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6b94671a7a3f1d094eb9a5c63e8619fa536714f85bbe440fbfda462f1e08c91f",
- "independentRulingsSha256": "61b1f058e1947b019334a7916a5ed1484833f43e3225fb2d7a3a31a59526bdbb",
+ "adjudicationSha256": "b01befa9bdf8e4e5c4f9213abdd4737bd2cf8a2a5a5b932e037882458979122c",
+ "independentRulingsSha256": "b28bbc37619e27538a63bd050279cf181519bbc96f2b4b08f7c0442e6f5dc08f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -101,6 +168,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
-  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator."
+  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: who disputes about the wine that became impure, why the owner must pay in full, who \"he\" is in the baraita of the ferryman, whose donkey is meant in each question, and what Rav Safra's story shows."
  ]
 }

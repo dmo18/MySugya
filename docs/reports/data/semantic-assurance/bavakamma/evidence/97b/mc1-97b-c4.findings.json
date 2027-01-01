@@ -1,0 +1,580 @@
+{
+ "reviewId": "mc1-97b-c4",
+ "daf": "97b",
+ "pageReading": "L1-5 Rav (from 97a): coin current at the time; Shmuel: spend it in Meishan; Rav Nachman: if a way to go. L5-14 Rava's objection from redeeming second tithe; answer: kingdoms not particular; Shmuel: particular but do not search. L14-21 come and hear: coins of here/Babylonia; kingdoms particular; buy an animal. L21-25 baraita that coins circulate in Jerusalem; Rabbi Zeira: two times. L25-28 coins of Jerusalem and Abraham. L29-35 Rava asks Rav Chisda about an enlarged coin; yes even sieve/tartiya; produce cheaper; Rav Ashi: check cause; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava asks Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "Rava asks Rav Chisda, and Rav Chisda gives the replies.",
+   "fix": "Rava asks Rav Chisda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi answers that the borrower gives him a coin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "The answer (and both 'yes' replies) is Rav Chisda's.",
+   "fix": "Rav Chisda answers... Rav Chisda says yes both times"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Chisda answers that we look",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "The answer 'we look' is Rav Ashi's.",
+   "fix": "Rav Ashi answers that we look"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "The question is put to Rav Chisda.",
+   "fix": "Rava to Rav Chisda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "Rav Chisda answers here.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "The replies and the answer objected to are Rav Chisda's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "'We look' is said by Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi says that the borrower gives the coin in circulation at that time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "Rav Chisda and Rav Ashi are swapped.",
+   "fix": "Rav Chisda says ... Rav Ashi says that if the produce became cheaper..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Chisda looks at why the produce became cheaper",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "It is Rav Ashi.",
+   "fix": "Rav Ashi looks at why"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "According to Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "The deduction ruling is Rav Ashi's.",
+   "fix": "According to Rav Ashi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "It is Rav Chisda who is asked and answers yes.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "What does Rav Ashi say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "It is Rav Chisda.",
+   "fix": "What does Rav Chisda say"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "In what case does Rav Chisda say here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "It is Rav Ashi.",
+   "fix": "In what case does Rav Ashi say"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "No ruling is stated on these lines, and the discussion is cut off.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אין מחללין על מעות"
+   },
+   "problem": "'Come and hear' is the anonymous Gemara; Rabbi Zeira appears only at line 22.",
+   "fix": "Gemara, citing a teaching"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "permitted/forbidden reversal",
+   "quote": "It permits it when they are here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ושל בבל והן כאן"
+   },
+   "problem": "The teaching forbids redeeming onto coins of Babylonia when they are here.",
+   "fix": "It forbids it when they are here."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's lines",
+   "quote": "In this teaching, one may redeem onto coins of Babylonia in Babylonia",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "של בבל והן בבבל מחללין"
+   },
+   "problem": "The sentence belongs to the second-tithe topic (lines 14-25), not to the coins baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the three sides of the coin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מצד אחד וירושלים עיר הקודש"
+   },
+   "problem": "Each coin has two sides.",
+   "fix": "the two sides"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the three sides of the coin of Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מצד אחד וירושלים עיר הקודש"
+   },
+   "problem": "The coin has two sides.",
+   "fix": "the two sides of the coin of Jerusalem"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "these three coins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואיזהו מטבע של אברהם אבינו"
+   },
+   "problem": "The baraita asks about two coins.",
+   "fix": "these two coins"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "describes three coins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואיזהו מטבע של אברהם אבינו"
+   },
+   "problem": "It describes two coins.",
+   "fix": "describes two coins"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "shows three generations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "זקן וזקינה אברהם ושרה"
+   },
+   "problem": "Abraham and Sarah, Isaac and Rebecca are two generations.",
+   "fix": "shows two generations"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the three couples",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "זקן וזקינה מצד אחד ובחור ובתולה"
+   },
+   "problem": "There are two couples.",
+   "fix": "the two couples"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara states that the old man and old woman are Abraham and Sarah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "זקן וזקינה אברהם ושרה"
+   },
+   "problem": "The identification is Rashi's; the baraita names no one.",
+   "fix": "Rashi explains that..."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "of Keziv, and this is the reading",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נותן לו מטבע היוצא"
+   },
+   "problem": "This is the English of line 8.",
+   "fix": "\"He gives him a coin that is in circulation\" - at the time of repayment, since he undertook to give him"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "\"He gives him a coin that is in circulation\" - at the time of repayment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "של כזיב וה\"ג כוזביות"
+   },
+   "problem": "This is the English of line 1.",
+   "fix": "of Keziv, and this is the reading: \"kozviyot, or those of Jerusalem,"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "opposite meaning",
+   "quote": "In any case it teaches: one may redeem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "קתני מיהת אין מחללין"
+   },
+   "problem": "The Hebrew says one may not redeem.",
+   "fix": "In any case it teaches: one may not redeem"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "very much. \"What are they fit for\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "על המעות של כאן והן בבבל"
+   },
+   "problem": "This is the English of line 47.",
+   "fix": "onto coins of here when they are in Babylonia\" - we see from this that"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "English does not translate its line",
+   "quote": "onto coins of here when they are in Babylonia\" - we see from this that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "למאי חזי הא לא מצי"
+   },
+   "problem": "This is the English of line 41.",
+   "fix": "very much. \"What are they fit for\" - he cannot bring them here. \"But was it not taught: they instituted, etc.\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether 'over themselves' in line 25 means over Israel; the shown English and write-up read it so.",
+  "97a and 98a beyond the context lines."
+ ]
+}

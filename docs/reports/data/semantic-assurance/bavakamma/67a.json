@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "67a",
- "candidateFingerprint": "fc59a13cca76cc7c74fa4e5456a7fb2588dcdf71834be377806cb331caff14f5",
+ "candidateFingerprint": "d90b4693a72e7205a9ba105beabcc355a0a0e4fc257b6be2e98ebcd7c5a2ed4f",
  "layerFingerprints": {
-  "writeup": "f5b67629c3816498007af49dd7d9f36265d66a3544a2fef294224aac29989c5e",
+  "writeup": "b2e5d9856138753d6f6c688e38344db3a5701ebb26341c1924aee2ebe4894cce",
   "rashiEn": "3b8ec4a59b3da08b28cdf44eca947b2feec57bb5b4e98fddc4bf13ca56d44713",
   "rashiLink": "29e43fa841ab25cb92c47cec4b73dc9764fd7b00d31e0b5aec68c921505af9a4",
   "segmentEn": "1f995bab91126fba92ce2275a84369d2769d155b85832e7c2531f94eee1b782e",
@@ -145,16 +145,83 @@
     "handback": "8ef154e1b9a10f0a5f386d1f0921df68bce42893e7782e42caf20fa3852f4cac"
    },
    "ledgerEntries": 257,
-   "ledgerClaims": 397,
+   "ledgerClaims": 397
+  },
+  {
+   "reviewId": "mc1-67a-c5",
+   "contextId": "ad1f16c0837a47689",
+   "role": "confirmation",
+   "candidateFingerprint": "d90b4693a72e7205a9ba105beabcc355a0a0e4fc257b6be2e98ebcd7c5a2ed4f",
+   "reviewerModel": "opus",
+   "agentId": "ad1f16c0837a47689",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "47f4fec988bc0d2f2041f8d618974cd4fcb42fb6c5f47e437ac84f12929a527d",
+    "handback": "8e7d3f7298b2c922b56e40893805b53cd48707ba3a055d4140706bddd5ba041a",
+    "key": "3f344934f43a256f8f61f3d724d567aa5ccfa17044301705da8e1c1415e01998"
+   }
+  },
+  {
+   "reviewId": "mc1-67a-c6",
+   "contextId": "a86943ee60d7f1019",
+   "role": "confirmation",
+   "candidateFingerprint": "d90b4693a72e7205a9ba105beabcc355a0a0e4fc257b6be2e98ebcd7c5a2ed4f",
+   "reviewerModel": "sonnet",
+   "agentId": "a86943ee60d7f1019",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "e0e122099fda37aa61e01ceadb8c27dcac946fbfb47ba98ef48167a53c91a74e",
+    "handback": "735c85282072c800668937b6d1fe91188bf05ad6dcd8a2e2e87f9f91a31a15c9",
+    "key": "64cabf25977af9ae26ae5eb4d0d0929cbcd97b9c296a84b1ff99b01a0516fa34"
+   }
+  },
+  {
+   "reviewId": "mc1-67a-l3",
+   "contextId": "abf7efc8cb9ac60f0",
+   "role": "ledger",
+   "candidateFingerprint": "d90b4693a72e7205a9ba105beabcc355a0a0e4fc257b6be2e98ebcd7c5a2ed4f",
+   "reviewerModel": "sonnet",
+   "agentId": "abf7efc8cb9ac60f0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "c7ae21e4c2be732a9949c18cf823322ccb46eecffaffcc893d213733947b1c63",
+    "handback": "dc5886c4eed5d418a185f2b64f6bd3f4ef9fd096a5d0063c57b5f82608621b67"
+   },
+   "ledgerEntries": 257,
+   "ledgerClaims": 311,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "212829115bd60f79df687566fe2bbae2bee9ada2cc99bd308a3b74c796fe09f7",
- "independentRulingsSha256": "4ac0367efcf649569e1e67ec9fc3334c7da82e4f1d2ce61328f5d9d75ae75e3f",
+ "adjudicationSha256": "442bdb90f8a9102e4a9603aac51fbf78c9ff581c7b7345bf204fcfe0dcc46989",
+ "independentRulingsSha256": "64cdac25b3fcf9c76ae73bf0fd06e5eaf082cfaa36890eeb76118617d98191db",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -168,6 +235,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
-  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what each answer shows about a change of name, named the robber and the son, and kept what stands on the previous amud in the background item."
  ]
 }

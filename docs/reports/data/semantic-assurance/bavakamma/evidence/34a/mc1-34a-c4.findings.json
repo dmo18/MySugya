@@ -1,0 +1,346 @@
+{
+ "reviewId": "mc1-34a-c4",
+ "daf": "34a",
+ "pageReading": "L1-6 end of the objection from 33b: creditor who seized the ox; distinction. L6-29 baraita on gain and loss of value, Rabbi Akiva, Rav Pappa, Rav Ashi. L29-37 Mishnah: Rabbi Meir (carcass worthless) and Rabbi Yehuda (carcass fifty). L38-47 baraita with the same dispute, L47-51 what is the difference, Rava: depreciation of carcass; Abaye's reply cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that about this it is stated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר ר\"מ על זה נאמר"
+   },
+   "problem": "In the Mishnah Rabbi Meir applies the verse to the worthless carcass and Rabbi Yehuda answers him; the field swaps them throughout.",
+   "fix": "Rabbi Meir says ... Rabbi Yehuda answers ... For Rabbi Yehuda the verse is about a carcass worth fifty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר ר\"מ על זה נאמר"
+   },
+   "problem": "The first statement is Rabbi Meir's.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "א\"ל רבי יהודה וכן"
+   },
+   "problem": "The reply and the case of fifty are Rabbi Yehuda's.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "א\"ל רבי יהודה וכן"
+   },
+   "problem": "Rabbi Meir and Rabbi Yehuda are exchanged: it is Rabbi Yehuda who accepts the halacha and objects that Rabbi Meir has not upheld the second part of the verse.",
+   "fix": "Exchange the two names."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In Rabbi Yehuda's case the carcass is worth nothing. In Rabbi Meir's case it is worth fifty zuz.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר ר\"מ על זה נאמר"
+   },
+   "problem": "The names are exchanged: the worthless carcass is Rabbi Meir's case and fifty is Rabbi Yehuda's.",
+   "fix": "Exchange the two names."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "An ox worth three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שור שוה מאתים שנגח שור שוה"
+   },
+   "problem": "The oxen are worth two hundred each.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; adds a ruling",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "פחת נבילה איכא בינייהו"
+   },
+   "problem": "No line states a ruling; the discussion is cut off.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "give the three parties different sums",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "האי מאה ועשרים"
+   },
+   "problem": "There are two parties, each taking 125.",
+   "fix": "give the two parties"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אימא סיפא כחש כשעת"
+   },
+   "problem": "The objection from the last clause is the anonymous Gemara's; Rav Ashi speaks only at line 27.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "את מכחשת ואנא יהיבנא"
+   },
+   "problem": "The Gemara does not accept that the other side pays for loss from work; it rejects that and Rav Ashi explains the loss as from the blow.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Rabbi Yehuda accepts the law that Rabbi Meir states, and disagrees about which case the verse describes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "א\"ל רבי יהודה וכן"
+   },
+   "problem": "The sentence is about the Mishnah (lines 29-37), outside this topic (lines 6-29).",
+   "fix": "Delete it."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but this is the ox stated in the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "אבל אין זה שור האמור"
+   },
+   "problem": "Rashi says this is not the ox stated in the Torah.",
+   "fix": "but this is not the ox stated in the Torah"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "cannot say: \"Give me two hundred, for had",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "קשיא ליה האי: אילו"
+   },
+   "problem": "The English belongs to line 46.",
+   "fix": "this is difficult for him. \"If it had been with you\" - that you had already"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this is difficult for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "למימר ניזק תן לי"
+   },
+   "problem": "The English belongs to line 5.",
+   "fix": "cannot say: \"Give me two hundred, for had"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he gives him as at the time of the damage and no more, and the injured party",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ועכשיו תובע ניזק"
+   },
+   "problem": "The English belongs to line 45.",
+   "fix": "he not damaged it\" etc., and now the injured party claims"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he not damaged it\" etc., and now the injured party claims",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "נותן לו כשעת הנזק ותו"
+   },
+   "problem": "The English belongs to line 16.",
+   "fix": "he gives him as at the time of the damage and no more, and the injured party"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

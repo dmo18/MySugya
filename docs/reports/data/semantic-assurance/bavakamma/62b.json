@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "62b",
- "candidateFingerprint": "cb1213a19f9b694df426466d165d2d017c7e6982afba5a6c5c1163341f5ed9e8",
+ "candidateFingerprint": "64679d44f3b242fd4ef06c9726d6b62c8b5378a514012cf69c49e81eaa19aadd",
  "layerFingerprints": {
-  "writeup": "395ff9a72d4ff9b1403f3df0a6227a631441d5628ab7c3cdd52f30e31110a423",
+  "writeup": "db051b940d8d8f7f9c8c00adf982fe2e046b1a38eff5ccab93f34c9b91af46ac",
   "rashiEn": "87ac6782a9166cde92f396e4776d3203ac0f3ef5a3f0d430b3c97ffb9ff07b99",
   "rashiLink": "c7767a8f763e69e743378a4534cbe4dac0d153c8d7cbe43508ea02e343bcaa49",
   "segmentEn": "11ae021d86e15b045dbb2d3f7943805c120265a8ba3bbcd7d1637a7becca6210",
@@ -78,12 +78,79 @@
     "handback": "33875dd3ed7523804ab849ce3cfdd939ac3a6c9a79afadd60b17f4db1aedd89d"
    },
    "ledgerEntries": 239,
-   "ledgerClaims": 374,
+   "ledgerClaims": 374
+  },
+  {
+   "reviewId": "mc1-62b-c3",
+   "contextId": "ade9b5b90cd325d84",
+   "role": "confirmation",
+   "candidateFingerprint": "64679d44f3b242fd4ef06c9726d6b62c8b5378a514012cf69c49e81eaa19aadd",
+   "reviewerModel": "opus",
+   "agentId": "ade9b5b90cd325d84",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "be1732e6876709348e38ce55da1d4deaa94b4812e2cc16459da9816d4d001cd2",
+    "handback": "1da514b8bc0f5d79f131981011112b723121a4d6a0922edbbdab5223c95017d2",
+    "key": "7995b1211ef0091e0bd7a28db60ea26024abe642cd78dd8c42a120cbc33a90fb"
+   }
+  },
+  {
+   "reviewId": "mc1-62b-c4",
+   "contextId": "a5cfa8f7991837039",
+   "role": "confirmation",
+   "candidateFingerprint": "64679d44f3b242fd4ef06c9726d6b62c8b5378a514012cf69c49e81eaa19aadd",
+   "reviewerModel": "sonnet",
+   "agentId": "a5cfa8f7991837039",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "afb323372bfb9a67d561023b847522b5e2339ea76ef0d04900d60912950fb365",
+    "handback": "0df71b1a2e6b6b4c11c34078575f60133f2f92ccc753aeea6e76a19b5558d1ff",
+    "key": "4254fb2d00b7fcd8cf309abf833b07c39a18fbcc3f0f0d7187ecd99f64c47969"
+   }
+  },
+  {
+   "reviewId": "mc1-62b-l2",
+   "contextId": "ad31cc2e5f26499b4",
+   "role": "ledger",
+   "candidateFingerprint": "64679d44f3b242fd4ef06c9726d6b62c8b5378a514012cf69c49e81eaa19aadd",
+   "reviewerModel": "sonnet",
+   "agentId": "ad31cc2e5f26499b4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "2ff96ef5d6573a5ba44994bed637707e3feb28b75995de0c3e7c9d7caf159ce7",
+    "handback": "8fea0da84f2bc8642f8e3e02cffd2856bf4fbb5fc75027636544ef00befdbbe5"
+   },
+   "ledgerEntries": 239,
+   "ledgerClaims": 313,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "b46dcfdbfc1c5d2cfcce43b3ace50e44afbcc4f9609d2a94e41c2b8fde341859",
- "independentRulingsSha256": "58cde07a4c034e0a66579801ceb64ab2c6a6ff304c9bb3c7634d2b25857cdd47",
+ "adjudicationSha256": "64bd167c207a24dba0bc5c1539bae24bf01043e4be141f1fb52975b23a4122be",
+ "independentRulingsSha256": "6c30737cced1a837fc66399a04d07a6a5da09985798fd05b5cc786609d3da351",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -100,6 +167,7 @@
   "New page: written from the Hebrew, then read in full a second time before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the claim that a thief came means and when it makes one pay double, what the Mishnah's silence supports or does not support, and why a Chanukah lamp has a height limit."
  ]
 }

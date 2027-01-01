@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-34a-c3",
+ "daf": "34a",
+ "pageReading": "Lines 1-6: the objection from 33b ends: even where damage came first, the creditor seized first; is a later creditor's collection invalid? No: here the injured party is paid from this very ox. Lines 6-12: baraita: injured ox gained, pay as at the damage; weakened, as at court; the same for the ox that did damage. Lines 12-17: gain fits Rabbi Yishmael (creditor), loss fits Rabbi Akiva (partners); answer: all Rabbi Akiva, where he fattened it. Lines 18-24: then the first clause is obvious; Rav Pappa: first clause covers fattening and gain by itself, last clause only fattening. Lines 24-29: weakened by work? Rav Ashi: by the blow, 'the horn of your ox is buried in it'. Lines 29-37: Mishnah: Rabbi Meir, carcass worth nothing; Rabbi Yehuda, the law is so, but the verse is about a carcass worth fifty. Lines 38-47: baraita of the same dispute; Rabbi Meir reads 'the dead' as the loss caused by death, divided from the live ox. Lines 47-51: each takes 125 for both; Rava: the later loss of the carcass is the difference; Abaye's reply is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מני ר' ישמעאל היא דאמר בעל חוב הוא"
+   },
+   "problem": "The view that the injured party is a creditor is Rabbi Yishmael's, not Rav Pappa's.",
+   "fix": "Rabbi Yishmael in each of these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רב פפא רישא משכחת לה בין דפטמה פטומי"
+   },
+   "problem": "Rav Pappa gives this answer about the two clauses, not Rabbi Yishmael.",
+   "fix": "Rav Pappa in each of these places"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and agrees about which case the verse describes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ומכרו את השור החי וחצו את כספו ולא קיימת וגם המת יחצון"
+   },
+   "problem": "Rabbi Yehuda disagrees about which case the verse describes: for him it is a carcass worth fifty zuz, not one worth nothing.",
+   "fix": "but disagrees about which case the verse describes"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "In this baraita the cause of the change matters: fattening explains the gain of the ox that did the damage, and the blow explains the injured ox's loss.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב אשי דכחש מחמת מכה"
+   },
+   "problem": "This sentence belongs to the topic on lines 6-29. This topic is a Mishnah, not a baraita, and has no change in value.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah brings the same dispute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "גמ' ת\"ר שור שוה מאתים"
+   },
+   "problem": "This is a baraita, opened by \"the Sages taught\" in the Gemara. The Mishnah is the previous topic.",
+   "fix": "A baraita brings the same dispute."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "ox worth three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שור שוה מאתים שנגח שור שוה מאתים"
+   },
+   "problem": "Both oxen are worth two hundred in both views. With three hundred the sum of a hundred and twenty-five each does not come out.",
+   "fix": "ox worth two hundred"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     46
+    ],
+    "quote": "רבי מאיר אומר אין זהו שור האמור בתורה"
+   },
+   "problem": "These words in the baraita are Rabbi Meir's. Abaye speaks only on line 50.",
+   "fix": "Baraita, Rabbi Meir"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "give the three parties different sums",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "האי מאה ועשרים וחמשה שקיל והאי מאה ועשרים וחמשה שקיל"
+   },
+   "problem": "There are two parties, the injured party and the one who did the damage.",
+   "fix": "give the two parties different sums"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 ruling not on the page; P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מאי בינייהו אמר רבא פחת נבילה איכא בינייהו"
+   },
+   "problem": "Rava only explains what two tannaim disagree about; no ruling is stated, and Abaye's reply to him is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he gives him, which is half the damage; but this is not the ox stated in the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שמונה מאות זוז נותן לו כ\"ה זוזים"
+   },
+   "problem": "The English belongs to line 64, on the Mishnah. This line is about the eight hundred zuz and the twenty-five paid.",
+   "fix": "eight hundred zuz, he gives him twenty-five zuz,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "eight hundred zuz, he gives him twenty-five zuz,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "נותן לו דהיינו ח\"נ אבל אין זה שור האמור בתורה"
+   },
+   "problem": "The English belongs to line 11. This line explains Rabbi Yehuda's \"and so is the halacha\".",
+   "fix": "he gives him, which is half the damage; but this is not the ox stated in the Torah, for you have upheld \"and they shall sell the live ox\" etc., and in the Gemara it explains what they disagree about. \"And the carcass is worth fifty zuz\" - so its damage is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "See, the gain it made is because of his fattening,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "וקאי על תמני מאה"
+   },
+   "problem": "The English belongs to line 42. Fattening is not mentioned here.",
+   "fix": "and be standing at eight hundred.\" Another version: \"For had"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and be standing at eight hundred.\" Another version: \"For had",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הא האי דאשבח משום פיטומו הוא"
+   },
+   "problem": "The English belongs to line 15. This line says that the gain came from the fattening.",
+   "fix": "See, the gain it made is because of his fattening,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "therefore the injured party does take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הלכך לא שקיל ניזק בשבחא"
+   },
+   "problem": "The negative is dropped. The injured party does not take a share in the gain.",
+   "fix": "therefore the injured party does not take"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 491,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Nothing in the packet was skipped. Wordings of other editions were not checked."
+ ]
+}

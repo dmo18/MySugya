@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-80a-c4",
+ "daf": "80a",
+ "pageReading": "L1-2 end of the baraita on a butcher. L2-7 Rabban Gamliel's students; Gemara: they asked about keeping; tied to the bed. L7-18 pious man and goat. L18-23 Rabbi Yishmael on his father's household. L23-34 baraita: repentant shepherd, convert, one who vowed; woman's oath. L34-39 small wild animals, Rabbi Yishmael's list, chuldot sena'im. L39-43 Rav Yehuda/Rav on Babylonia; Rav Adda bar Ahava and Rav Huna; another version. L43-45 Rav, Shmuel and Rav Asi at a celebration, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "א\"ל רב אדא בר אהבה לרב הונא"
+   },
+   "problem": "Rav Adda bar Ahava, not Rav Asi, questions Rav Huna, replies to Rav Huna, and gives the years.",
+   "fix": "Rav Adda bar Ahava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Did that satisfy Rav Asi?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "א\"ל רב אדא בר אהבה לרב הונא"
+   },
+   "problem": "Rav Adda bar Ahava is the questioner; the whats also names Rav Adda bar Ahava, not Rav Asi, among the guests.",
+   "fix": "Swap the two names: Rav Adda bar Ahava questions Rav Huna; Rav, Shmuel and Rav Asi come to the celebration."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "א\"ל רב אדא בר אהבה לרב הונא"
+   },
+   "problem": "The questioner is Rav Adda bar Ahava.",
+   "fix": "Rav Adda bar Ahava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav, Shmuel and Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "רב ושמואל ורב אסי"
+   },
+   "problem": "The three guests are Rav, Shmuel and Rav Asi.",
+   "fix": "Rav, Shmuel and Rav Asi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; adds a ruling",
+   "quote": "The halacha follows Rav Huna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "עשינו עצמנו בבבל"
+   },
+   "problem": "No line states that the halacha follows Rav Huna; there is no dispute decided in his favour on the page.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that many people settled there because of his yeshiva, or that he taught them to be careful about this.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "מכי אתא רב לבבל. רבו"
+   },
+   "problem": "These two explanations are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that is what he forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אמר להן מותר ובלבד"
+   },
+   "problem": "Rabban Gamliel permitted keeping them, with a condition.",
+   "fix": "that is what he permitted, with a condition."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In these cases one is not made to act at once: the sellers sell little by little",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     27
+    ],
+    "quote": "אלא מוכר על יד"
+   },
+   "problem": "The second sentence is about the shepherd, convert and vower of lines 23-29, outside this topic (lines 1-7).",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "קטנים וננסים הם ל\"א כלבים גדולים"
+   },
+   "problem": "Rashi gives two explanations: small dwarf dogs, or large hunting dogs that do no damage.",
+   "fix": "Rashi gives two explanations"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in our Mishnah that it is forbidden to raise them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "להשיב רוחו: לסטים מזויין"
+   },
+   "problem": "The English belongs to line 22.",
+   "fix": "to catch his breath. \"An armed bandit\" - [the goat] grazes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to catch his breath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "במתניתין דאסור לגדלן"
+   },
+   "problem": "The English belongs to line 9.",
+   "fix": "in our Mishnah that it is forbidden to raise them. \"Small wild animals\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of hunters, and they do no damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "בחורשין: ואע\"פ שהיו חורשין"
+   },
+   "problem": "The English belongs to line 25.",
+   "fix": "in the forests. \"And even though there were forests close"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in the forests. \"And even though there were forests close",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "של ציידים ואין מזיקין"
+   },
+   "problem": "The English belongs to line 12.",
+   "fix": "of hunters, and they do no damage. \"Chuldot"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}

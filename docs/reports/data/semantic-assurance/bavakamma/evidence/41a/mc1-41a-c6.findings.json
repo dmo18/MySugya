@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-41a-c6",
+ "daf": "41a",
+ "pageReading": "L1-4 Abaye's end; Rava: the ox killed her through relations, its intent is pleasure. L4-7 they differ on regel trampling a child. L7-9 baraita like Rav on stadium ox. L9-14 Mishnah: mu'ad pays kofer, tam exempt, both die; slaves thirty sela. L14-34 how a mu'ad for people arises: Rabbah, Rav Ashi, Rav Zevid, Rav Shimi, Resh Lakish (challenged), Rav Pappa, Rav Acha b. R. Ika, Ravina. L34-56 baraita on 'its flesh shall not be eaten', Ben Zoma, R. Abbahu, reply, Mar Zutra objection cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Acha says that an assessment is nothing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "רב אשי אמר אומדנא לאו כלום הוא"
+   },
+   "problem": "The sage who rejects assessment and speaks of endangering three people is Rav Ashi, not Rav Acha (all listed paths call him Rav Acha).",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Ashi son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "רב אחא בריה דרב איקא"
+   },
+   "problem": "The sage of the refuted refuting witnesses is Rav Acha son of Rav Ika.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].argumentFlow[11].text",
+    "sugyot[2].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the first three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא נסקל בשנים הראשונים"
+   },
+   "problem": "Rashi says the ox was not stoned (or the owner did not know) for the first TWO gorings; the third is when they died, it was recognized, or the refuters were refuted.",
+   "fix": "the first two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / P3",
+   "quote": "The halacha follows Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ומועד לטרפה הוי מועד לשלם"
+   },
+   "problem": "No ruling is stated; the Gemara challenges Reish Lakish's answer and moves on.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The reply says yes, and Mar Zutra's objection is still open when the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואין מכירין את השור"
+   },
+   "problem": "Two sentences about the next baraita topic (its flesh, Mar Zutra, lines 34-56) are appended to this topic.",
+   "fix": "End after the herd sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (obligated/exempt)",
+   "quote": "The owner is obligated from kofer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ותם פטור מן הכופר"
+   },
+   "problem": "The owner of a tam is exempt from kofer.",
+   "fix": "The owner is exempt from kofer, but the ox is liable to death."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"this\" is the ban on an ox that was slaughtered.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "דאסור אם שחטו"
+   },
+   "problem": "The Gemara's sentence is cut off after 'say these words apply'; it is Rashi who says what 'these words' are.",
+   "fix": "Rashi explains that 'these words' means that it is forbidden if he slaughtered it."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "when the witnesses who testify about it do recognize",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "אין מכירין"
+   },
+   "problem": "The Hebrew says the witnesses do not recognize (the ox).",
+   "fix": "when the witnesses who testify about it do not recognize"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable/exempt)",
+   "quote": "why do you make him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואמאי מחייבת ליה"
+   },
+   "problem": "Rashi asks why he is made liable.",
+   "fix": "why do you make him liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"Say that these words\" - that it is forbidden if he slaughtered it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "משמע קרא משבא שור לידי סקילה"
+   },
+   "problem": "The English is that of line 64.",
+   "fix": "what the verse means: once an ox has come to [a sentence of] stoning,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "what the verse means: once an ox has come to [a sentence of] stoning,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "דאסור אם שחטו"
+   },
+   "problem": "The English is that of line 41.",
+   "fix": "\"Say that these words\" - that it is forbidden if he slaughtered it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 25
+ },
+ "notChecked": []
+}

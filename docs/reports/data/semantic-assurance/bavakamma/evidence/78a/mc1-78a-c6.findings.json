@@ -1,0 +1,387 @@
+{
+ "reviewId": "mc1-78a-c6",
+ "daf": "78a",
+ "pageReading": "Lines 1-9: 'ox or sheep' of offerings, include or exclude; both parts exclude since two exclusions have a use (kilayim, nidmeh) but two inclusions do not. 9-16: for what did Rava say seh excludes kilayim? not offerings, tithe or firstborn. 16-19: redemption of a firstborn donkey, Mishnah. 19-26: Rabbi Elazar permits kilayim; for him, a non-kosher born of a kosher mother, unlike R. Yehoshua. 26-27: can it conceive? yes, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped; P7",
+   "quote": "to include it was needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לרבות לא איצטריך"
+   },
+   "problem": "Rashi says no word was needed to include it.",
+   "fix": "to include it was not needed"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "to the Lord\" (Exodus 13), \"and all that shall pass\" (Leviticus",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כל שכן דלא איצטריך"
+   },
+   "problem": "This English belongs to Rashi line 17; the Hebrew says nidmeh was all the more not needed.",
+   "fix": "nidmeh, all the more so it was not needed, for since kilayim is included from the first part, all"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "nidmeh, all the more so it was not needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "וכל אשר יעבור"
+   },
+   "problem": "This English belongs to Rashi line 4; the Hebrew cites the verses of passing.",
+   "fix": "to the Lord\" (Exodus 13), \"and all that shall pass\" (Leviticus"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "which is permitted to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "דאסור באכילה"
+   },
+   "problem": "Rashi says it is forbidden to eat.",
+   "fix": "which is forbidden to eat"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three animals from which you cannot produce kilayim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שאין אתה יכול להוציא כלאים מביניהם"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "two animals from which you cannot produce kilayim"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "from these three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שאין אתה יכול להוציא כלאים מביניהם"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "from these two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "kilayim can come from these three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שהרי כלאים באים מהם"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "kilayim can come from these two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "this is why three exclusions were needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרי מיעוטי"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "this is why two exclusions were needed"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "why are there three inclusions?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תרי ריבויי למה"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "why are there two inclusions?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "of three inclusions one would have no use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תרי ריבויי למה"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "two exclusions each have a use; of two inclusions one would have no use"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three inclusions, what for?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תרי ריבויי למה"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "Two exclusions, yes; two inclusions, what for?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "This is why there are three exclusions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרי מיעוטי"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "two exclusions"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "why does it need three exclusions?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרי מיעוטי"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "why does it need two exclusions?"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three inclusions of which the second has no use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תרי ריבויי למה"
+   },
+   "problem": "The Gemara speaks of two (an ox and a sheep, or a sheep and a goat; two exclusions or two inclusions), not three.",
+   "fix": "two inclusions"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "In this verse two exclusions each have a use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הוא דאיצטריך תרי מיעוטי"
+   },
+   "problem": "The sentence is about the verse discussion on lines 1-9, outside this topic (lines 9-16), where 'this verse' points at nothing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "In this verse two exclusions each have a use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הוא דאיצטריך תרי מיעוטי"
+   },
+   "problem": "The sentence is about the verse discussion on lines 1-9, outside this topic (lines 9-16), where 'this verse' points at nothing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "הכלאים למאי הלכתא"
+   },
+   "problem": "No ruling is stated; the topic only asks what Rava's rule is for.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כדתנן אין פודין"
+   },
+   "problem": "This Mishnah forbids kilayim and supports the answer against Rabbi Elazar's view; it is not said for Rabbi Elazar.",
+   "fix": "Gemara, citing a Mishnah"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that kilayim here is from two kinds of domestic animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "משני מיני בהמות"
+   },
+   "problem": "These definitions are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that kilayim here is from two kinds of domestic animals"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 231,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

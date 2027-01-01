@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-96a-c3",
+ "daf": "96a",
+ "pageReading": "1-2 Rav Ashi (from 95b) finishes: the creditor collects the gain when the debt equals land plus gain, not when it equals land only. 2-8 Ravina: fine if a purchaser with money cannot remove the creditor; if he can, let him claim a griva of land worth his gain. 8-11 Rav Ashi: the land was an apoteiki, \"no repayment but from this\" (Rashi 1-2: even with money he could not remove him). 11-13 Rava: a robber who improved and sold or bequeathed passes on the gain. 13-14 Rava asks about a purchaser who improved and resolves: every right was sold (Rashi 5-8, per Rabbi Shimon). 14-21 Rava asks about a non-Jew who improved; Rav Acha of Difti to Ravina; non-Jew sold to Jew; one who comes by way of a non-Jew is like him; Jew-non-Jew-Jew; teiku. 21-25 Rav Pappa: palm cut, logs no; logs to beams yes; large to small beams no; boards yes. 25-28 Rava: frond to leaves yes, leaves to broom yes, broom to rope no. 28-30 Rav Pappa asks about a split twin-leaf; proof from Rabbi Matun in the name of Rabbi Yehoshua ben Levi, removed twin-leaf is unfit; cut off at catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina (continued from 95b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר ליה הכא במאי עסקינן"
+   },
+   "problem": "The apoteiki answer is given to Ravina, the objector. \"He said to him: here we are dealing\" is the reply of the one he objected to, Rav Ashi.",
+   "fix": "Rav Ashi (continued from 95b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "בעי רבא השביח לוקח מהו"
+   },
+   "problem": "Rava, not Ravina, asks about a purchaser who improved the thing.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a non-Jew who stood between three Jews",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "דמעיקרא ישראל והדר ישראל"
+   },
+   "problem": "There are two Jews, the robber and the last buyer, with the non-Jew between them, not three.",
+   "fix": "a non-Jew who stood between two Jews"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rav Pappa says that a tree that was cut down is still called a palm tree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רב פפא האי מאן דגזל דיקלא"
+   },
+   "problem": "The last sentence is about changes to a palm tree and frond (lines 21-26), which belong to the next topic and have nothing to do with this one.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Shimon's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בתר דבעיא הדר פשטה"
+   },
+   "problem": "No line of the topic rules like Rabbi Shimon. Rashi only says that Rava's answer follows Rabbi Shimon; the topic also ends in teiku.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Matun",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב פפא האי מאן דגזל דיקלא"
+   },
+   "problem": "The palm tree rulings and the twin-leaf question are Rav Pappa's, not Rabbi Matun's. The summary itself says Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "דאמר רבי מתון אמר רבי יהושע בן לוי"
+   },
+   "problem": "The statement in the name of Rabbi Yehoshua ben Levi is by Rabbi Matun, not Rav Pappa, who is the one asking.",
+   "fix": "Gemara, citing Rabbi Matun in the name of Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the twin-leaf is the middle, topmost palm leaf.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "התיומת כף תומר האמצעי העליון"
+   },
+   "problem": "This definition is Rashi's; the Gemara never defines the twin-leaf.",
+   "fix": "Rashi explains that the twin-leaf is the middle, topmost palm leaf."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a half or a third or a quarter, so too when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "וכן יורש אי נמי כוליה שבחא כמתניתין"
+   },
+   "problem": "This is the English of Rashi line 6. Line 3 says: or a quarter, and so an heir, or else all the gain as in our Mishnah, because of the ordinance.",
+   "fix": "or a quarter [of the gain], and so does an heir; or else, even all of the gain, as in our Mishnah, because of the ordinance"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "goes back [to what it was]. \"Sharshura\" - a rope.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "השבים כדאמרן לעיל בשמעתא קמייתא"
+   },
+   "problem": "This is the English of Rashi line 16. Line 4 ends the comment on the ordinance for penitents and opens \"every right that would come into his hand\".",
+   "fix": "for penitents, as we said above in the first discussion. \"Every right that would come into his hand\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and so does an heir; or else, even all of the gain, as in our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מחצה או שליש או רביע הכי נמי כי"
+   },
+   "problem": "This is the English of Rashi line 3. Line 6 has no heir, Mishnah or ordinance; it says a half, a third or a quarter, so too when.",
+   "fix": "a half or a third or a quarter, so too when"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for penitents, as we said above in the first discussion.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הדרא שרשרא חבל התיומת כף"
+   },
+   "problem": "This is the English of Rashi line 4. Line 16 says it does not go back, then explains sharshura as a rope and opens the comment on the twin-leaf.",
+   "fix": "goes back [to what it was]. \"Sharshura\" - a rope. \"The twin-leaf\" - the"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "He did acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא קני לשלומי דמי"
+   },
+   "problem": "The Hebrew says he did NOT acquire it so as to pay money; he gives back the tree itself.",
+   "fix": "\"He did not acquire it\" - so as to pay money; rather, he gives him"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P10 / P5",
+   "quote": "a non-Jew who bought the stolen thing made the gain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "השביח עובד כוכבים מהו"
+   },
+   "problem": "The question says only \"a non-Jew improved it\". That he bought it is added, and the English beside the line speaks of a non-Jewish robber.",
+   "fix": "What is the law if a non-Jew made the gain?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 425,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; verses and parallels outside the packet"
+ ]
+}

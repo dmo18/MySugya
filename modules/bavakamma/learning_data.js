@@ -25969,7 +25969,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"I do not want this rule\"",
-          whats: "The amud opens with the objection: if the buyer can make such a threat, let him say it to one who was harmed as well. So the Gemara explains that it is about orphans, who do not have to pay, and the claim is on the buyer himself. So the threat cannot be the reason. The reason is that the buyer can say: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit, and I do not want this rule.\" This is like Rava, who says that if a person says, \"I do not want a rule of the Sages such as this one\", we listen to him. What does \"such as this one\" mean? It is like what Rav Huna said: a woman may say to her husband, \"I will not be supported by you and I will not work for you.\"",
+          whats: "The amud opens with the objection: if the buyer can make such a threat, let him say it to one who was harmed as well. So the Gemara explains that it is about orphans, who do not have to pay, and the claim is on the buyer himself. So the threat cannot be the reason. The reason is that the buyer can say: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit, and I do not want this rule.\" The rule would keep the claimants away from fields that he bought while other land was still free. This is like Rava, who says that if a person says, \"I do not want a rule of the Sages such as this one\", we listen to him. What does \"such as this one\" mean? It is like what Rav Huna said: a woman may say to her husband, \"I will not be supported by you and I will not work for you.\"",
           hint: "If the Sages made a rule to protect you, can you say, \"No, thank you\"?"
         },
         learning: {
@@ -26014,7 +26014,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Why not with damages?",
             speaker: "Gemara (continued from 8a)",
-            text: "With damages too, let him say this. Rashi explains: let the buyer say to one who was harmed, \"Take middle land, and if not, I will return the deed of the poor land and you will have to take poor land.\" Why then does he give him the best land?",
+            text: "With damages too, let him say this. Rashi explains: let the buyer say to one who was harmed, \"Take middle land, and if not, I will return the deed of the poor land and you will have to take poor land.\" Why then does the one who was harmed receive the best land?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26029,7 +26029,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Orphans",
             speaker: "Gemara",
-            text: "The case here is orphans, who do not have to pay, and the claim is on the buyer himself. So he cannot say this. Rashi explains that the seller died and left no land, and even if the buyer returns land to the orphans, it is like land that they bought after their father's death, so they do not have to pay from it.",
+            text: "The case here is orphans, who do not have to pay, and the claim is on the buyer himself. So the buyer cannot make this threat. Rashi explains that the seller died and left no land, and even if the buyer returns land to the orphans, it is like land that they bought after their father's death, so they do not have to pay from it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26056,7 +26056,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "A rule for my benefit",
             speaker: "Gemara, for the buyer",
-            text: "Rather, he says to them: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit. I do not want this rule.\"",
+            text: "Rather, the buyer says to the claimants: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit. I do not want this rule.\" By this rule the claimants do not collect from fields that he bought while other land was still free. When he refuses the rule, Rashi explains, he tells them: take according to your law.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26259,7 +26259,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "He kept the best land",
             speaker: "Gemara",
-            text: "It is obvious that if the buyer sold middle and poor land and kept the best for himself, all of them come and collect from the best, for it is the last. He does not have the middle and poor land, so that he could say, \"Collect from the middle and poor land, for I do not want the Rabbis' rule.\"",
+            text: "It is obvious that if the buyer, who had bought the best land last, sold the middle and poor land and kept the best for himself, all the claimants come and collect from the best, for it is the last. He does not have the middle and poor land, so that he could say, \"Collect from the middle and poor land, for I do not want the Rabbis' rule.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26286,7 +26286,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "He sold the best land",
             speaker: "Gemara",
-            text: "But if he sold the best land and kept the middle and poor, what is the law?",
+            text: "But if he sold the best land and kept the middle and poor, what is the law? Rashi explains the question: do they all go to the second buyer, since he bought what was pledged to them, while the first buyer says that he wants the Rabbis' rule, and that the best land was still free when he made his first two purchases?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26328,7 +26328,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Every right",
             speaker: "Rava",
-            text: "What did the first sell to the second? Every right that comes to his hand. If they had come to the first buyer, he could have let them collect from the middle and poor land. Even though the best land was still free when he bought those, and one does not collect from pledged property while there is free property, he could say, \"I do not want this rule.\"",
+            text: "What did the first sell to the second? Every right that comes to the first buyer's hand. If the claimants had come to the first buyer, he could have let them collect from the middle and poor land. Even though the best land was still free when he bought those, and one does not collect from pledged property while there is free property, he could say, \"I do not want this rule.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26489,7 +26489,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Whichever he wants",
             speaker: "Rava",
-            text: "Reuven sold all his fields to Shimon, and Shimon went and sold one field to Levi. Reuven's creditor comes: if he wants, he collects from Levi, and if he wants, he collects from Shimon. Rashi explains that Levi's field was middle land, so the creditor can say to him, \"You took what was pledged to me.\" To Shimon he can say, \"You took all the property of Reuven.\"",
+            text: "Reuven sold all his fields to Shimon, and Shimon went and sold one field to Levi. Reuven's creditor comes: if he wants, he collects from Levi, and if he wants, he collects from Shimon. Rashi explains that Levi's field was middle land, so the creditor can say to him, \"You took what was pledged to me.\" Shimon kept no middle land, so from him the creditor collects poor land, and can say to him, \"You are the one I am dealing with, for you took all the property of Reuven.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26516,7 +26516,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Only middle land",
             speaker: "Gemara",
-            text: "We said this only if he bought middle land. If he bought the best and poor land, no, for he says to him, \"This is why I was careful and bought the best and poor land, land that is not fit for you.\"",
+            text: "We said that the creditor may collect from Levi only if Levi bought middle land. If Levi bought the best and poor land, no, for he says to the creditor, \"This is why I was careful and bought the best and poor land, land that is not fit for you.\" The land that is fit for this creditor is middle land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26543,7 +26543,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Only if he left none",
             speaker: "Gemara",
-            text: "And even if he bought middle land, we said this only if he did not leave middle land like it, so that he cannot say, \"I left you a place with Shimon.\"",
+            text: "And even if Levi bought middle land, we said this only if he did not leave middle land like it with Shimon, so that Levi cannot say to the creditor, \"I left you a place with Shimon.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26570,7 +26570,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "I left you a place",
             speaker: "Gemara",
-            text: "But if he left middle land like it with Shimon, the creditor does not collect from him, for he can say, \"I left you a place to collect from.\"",
+            text: "But if Levi left middle land like it with Shimon, the creditor does not collect from Levi, for Levi can say, \"I left you a place to collect from.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26669,7 +26669,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can Reuven step in?",
-          whats: "Abaye speaks of Reuven, who sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with him. The creditor cannot say, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, he will come back to me.\" Some say that this is so even without a guarantee, for Reuven says, \"I do not want Shimon to have a complaint against me.\" Abaye then begins another case, a field that Reuven sold to Shimon without a guarantee, and it is cut off at the foot of the amud.",
+          whats: "Abaye speaks of Reuven, who sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with the creditor, for example, Rashi explains, by saying that he already paid him. The creditor cannot say, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, it comes back to me.\" Some say that this is so even without a guarantee, for Reuven says, \"I do not want Shimon to have a complaint against me.\" Abaye then begins another case, a field that Reuven sold to Shimon without a guarantee, and it is cut off at the foot of the amud.",
           hint: "If you sold a field and it is now taken from the buyer, is that still your business?"
         },
         learning: {
@@ -26705,7 +26705,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "With a guarantee",
             speaker: "Abaye",
-            text: "Reuven sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with him.",
+            text: "Reuven sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with the creditor. Rashi explains that he tries to remove the creditor from the land by words, if he has a claim against him, such as \"I paid you.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26732,7 +26732,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "It comes back to me",
             speaker: "Abaye",
-            text: "He cannot say, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, it comes back to me.\"",
+            text: "The creditor cannot say to Reuven, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, it comes back to me.\" Rashi explains that what the creditor takes from Shimon will come back to Reuven, because Reuven took the guarantee upon himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26753,7 +26753,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Even without a guarantee",
             speaker: "Some say",
-            text: "Even without a guarantee, for he says to him, \"I do not want Shimon to have a complaint against me.\"",
+            text: "Reuven may argue the case even if he sold without a guarantee, for he says to the creditor, \"I do not want Shimon to have a complaint against me.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122325,7 +122325,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A creditor seized the ox that did the damage",
-          whats: "The Gemara objects that even if the ox did the damage before the debt was made, the creditor comes first. Rashi explains: first in seizing, and since he seized the ox, why do we take it from him? The Gemara asks whether to learn from this that when a later creditor came first and collected, his collection does not stand. It answers no: it can still be said that what he collected is collected. This case is different, because the injured party can say to the creditor: if the ox had been with you, would I not have collected it from you? I am paid from this ox that did the damage.",
+          whats: "The Gemara objects that even if the ox did the damage before the debt was made, the creditor got there first. Rashi explains that he was first to seize the ox, and the question is: since he seized it, why do we take it from him? The Gemara asks whether to learn from this that when a later creditor came first and collected, his collection does not stand. It answers no: it can still be said that what he collected is collected. This case is different, because the injured party can say to the creditor: if the ox had been with you, would I not have collected it from you? I am paid from this ox that did the damage.",
           hint: "Why can the injured party take the ox from a creditor who seized it first?"
         },
         learning: {
@@ -122353,15 +122353,15 @@ const DAF_CONTENT = {
           {
             id: "s01-step-01",
             type: "objection",
-            label: "The creditor comes first",
+            label: "The creditor was first to seize",
             speaker: "Gemara (continued from 33b)",
-            text: "Even if the ox did the damage before he owed, the creditor comes first. Rashi explains: the creditor is first in seizing, and since he seized it, why do we take it from him?",
+            text: "Even if the ox did the damage before its owner owed the debt, the creditor got there first. Rashi explains that he was first to seize the ox, and the question is: since he seized it, why do we take it from him?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "bavakamma-034a-l01",
                 vilnaLine: 1,
-                note: "The creditor comes first"
+                note: "The creditor was first to seize the ox"
               }
             ]
           },
@@ -122560,7 +122560,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The injured ox gained value",
             speaker: "Baraita",
-            text: "An ox worth two hundred gored an ox worth two hundred and injured it by fifty zuz. The injured ox gained and stood at four hundred zuz, and had it not been injured it would have stood at eight hundred. He pays as at the time of the damage. Rashi explains: twenty-five zuz.",
+            text: "An ox worth two hundred gored an ox worth two hundred and injured it by fifty zuz. The injured ox gained and stood at four hundred zuz, and had it not been injured it would have stood at eight hundred. The owner of the ox that gored pays as at the time of the damage. Rashi explains that this is twenty-five zuz, half of the fifty. He cannot say, \"What did I make you lose? It has gained more\", because the injured party answers: if you had not damaged me, it would be standing at eight hundred.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122587,7 +122587,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "The injured ox weakened",
             speaker: "Baraita",
-            text: "If it weakened, he pays as at the time of standing in court.",
+            text: "If it weakened, he pays as at the time of standing in court. Rashi explains that it weakened because of the blow, so the damage now appears greater than it was at first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122602,7 +122602,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "The ox that did the damage changed",
             speaker: "Baraita",
-            text: "If the ox that did the damage gained, he gives him as at the time of the damage. If it weakened, as at the time of standing in court. Rashi explains that in the first case he gives twenty-five zuz, and in the second an eighth share of the ox.",
+            text: "If the ox that did the damage gained, he gives him as at the time of the damage. If it weakened, as at the time of standing in court. Rashi explains that in the first case he gives twenty-five zuz, and in the second an eighth share of the ox. Twenty-five is an eighth of the two hundred that this ox was worth, and Rashi explains that this eighth weakened in the injured party's possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122617,7 +122617,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "This sounds like Rabbi Yishmael",
             speaker: "Gemara",
-            text: "Whose view is it that when the ox that did the damage gained, he gives as at the time of the damage? It is Rabbi Yishmael, who says that the injured party is a creditor, and it is money that he claims from him.",
+            text: "Whose view is it that when the ox that did the damage gained, he gives as at the time of the damage? It is Rabbi Yishmael, who says that the injured party is a creditor, and it is money that he claims from him. So he has no share in what the ox gained.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122638,7 +122638,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The last clause sounds like Rabbi Akiva",
             speaker: "Gemara",
-            text: "Say the last clause: if it weakened, as at the time of standing in court. There we come to Rabbi Akiva, who says that they are partners. Is the first clause Rabbi Yishmael and the last clause Rabbi Akiva?",
+            text: "Say the last clause: if it weakened, as at the time of standing in court. There we come to Rabbi Akiva, who says that they are partners, so the injured party shares in the ox's loss. Is the first clause Rabbi Yishmael and the last clause Rabbi Akiva?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122674,7 +122674,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Then the first clause is obvious",
             speaker: "Gemara",
-            text: "If it is a case of fattening, say the first clause: it gained and stood at four hundred zuz, and he gives him as at the time of the damage. If he fattened it, does this need to be said? Rashi explains that here the injured party fattened his own ox.",
+            text: "If it is a case of fattening, say the first clause: it gained and stood at four hundred zuz, and he gives him as at the time of the damage. If he fattened it, does this need to be said? Rashi explains that here the injured party fattened his own ox. The gain came from his fattening and he spent money on it, so it is obvious that the other owner cannot say, \"What did I make you lose?\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122695,7 +122695,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The two clauses differ",
             speaker: "Rav Pappa",
-            text: "The first clause can be found both where he fattened it and where it gained by itself. It was needed to teach us that where it gained by itself, he gives him as at the time of the damage. The last clause can be found only where he fattened it.",
+            text: "The first clause, about the injured ox, can be found both where its owner fattened it and where it gained by itself. It was needed to teach us that where it gained by itself, he gives him as at the time of the damage. Rashi explains that there too the one who pays cannot say, \"What did I make you lose?\" The last clause, about the ox that did the damage, can be found only where its owner fattened it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122722,7 +122722,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What made it weaken?",
             speaker: "Gemara",
-            text: "If it weakened, as at the time of standing in court. Because of what did it weaken? If you say because of work, let him say to him: you weakened it, and I should pay? Rashi explains that this goes back to the first clause.",
+            text: "If it weakened, as at the time of standing in court. Because of what did it weaken? If you say because of work, let the owner of the ox that gored say to the injured party: you weakened it, and I should pay? Rashi explains that this goes back to the first clause, which is about the injured ox.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122749,7 +122749,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The blow weakened it",
             speaker: "Rav Ashi",
-            text: "It weakened because of the blow, so the injured party can say to him: the horn of your ox is buried in it.",
+            text: "It weakened because of the blow, so the injured party can say to the owner of the ox that gored: the horn of your ox is buried in it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122901,7 +122901,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Half of the verse is left out",
             speaker: "Rabbi Yehuda",
-            text: "And so is the halacha. But you have upheld \"and they shall sell the live ox and divide its money\", and you have not upheld \"and the dead they shall also divide\".",
+            text: "And so is the halacha. But you have upheld \"and they shall sell the live ox and divide its money\", and you have not upheld \"and the dead they shall also divide\". In Rabbi Meir's case the carcass is worth nothing, so dividing it gives neither side anything.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -122943,7 +122943,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Both take the same",
             speaker: "Rabbi Yehuda",
-            text: "This one takes half of the live ox and half of the dead one, and that one takes half of the live ox and half of the dead one. Rashi explains that the damage is a hundred and fifty, each takes a hundred and twenty-five, and each loses seventy-five.",
+            text: "This one takes half of the live ox and half of the dead one, and that one takes half of the live ox and half of the dead one. Rashi explains that the damage is a hundred and fifty, each takes a hundred and twenty-five (a hundred from the live ox and twenty-five from the dead one), and each loses seventy-five.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -123156,7 +123156,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is the difference?",
             speaker: "Gemara",
-            text: "According to both Rabbi Meir and Rabbi Yehuda, this one takes a hundred and twenty-five and that one takes a hundred and twenty-five. What is the difference between them? Rashi explains that this is where the carcass is worth fifty.",
+            text: "According to both Rabbi Meir and Rabbi Yehuda, this one takes a hundred and twenty-five and that one takes a hundred and twenty-five. What is the difference between them? Rashi explains that this is where the carcass is worth fifty. For Rabbi Meir, who does not divide the carcass, the injured party takes all fifty of the carcass and seventy-five from the live ox, which is half of the loss that death caused. For Rabbi Yehuda, he takes a hundred, half of the live ox, and twenty-five, half of the dead one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148203,7 +148203,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "\"Like one that killed her\"",
             speaker: "Abaye (continued from 40b)",
-            text: "One might have thought that the ox is like one that killed her. The teaching tells us that this is not so.",
+            text: "One might have thought that the ox is like one that killed her. The teaching tells us that this is not so. Rashi explains that Abaye speaks of an ox that did not kill the woman; if it had killed her, the owner would pay kofer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148430,7 +148430,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Both are liable to death",
             speaker: "Mishnah",
-            text: "This one and that one are liable to death. Rashi explains that for a tam too the verse says \"it shall surely be stoned\".",
+            text: "Both the mu'ad and the tam are liable to death. Rashi explains that for a tam too the verse says \"it shall surely be stoned\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148460,7 +148460,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A slave or a maidservant",
             speaker: "Mishnah",
-            text: "If it gored a slave or a maidservant, he gives thirty sela, whether the slave was worth a hundred maneh or worth only one dinar.",
+            text: "If it gored a slave or a maidservant, the owner of the ox gives thirty sela, whether the slave was worth a hundred maneh or worth only one dinar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148483,7 +148483,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "Since the owner of a tam is exempt, nothing happens to the ox either.",
-            correction: "The exemption is from kofer. The Mishnah says that this one and that one are liable to death."
+            correction: "The exemption is from kofer. The Mishnah says that both the mu'ad and the tam are liable to death."
           }
         ],
         relatedSugyot: [
@@ -148631,7 +148631,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "How can there be a mu'ad?",
             speaker: "Gemara",
-            text: "Since we kill the ox while it is a tam, how can you find a mu'ad?",
+            text: "Since we put an ox to death for killing a person while it is still a tam, how can you find a mu'ad that killed a person?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148715,7 +148715,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "From animals to a person?",
             speaker: "Gemara",
-            text: "Is an ox that is mu'ad for animals mu'ad for a person?",
+            text: "Is an ox that is mu'ad for animals mu'ad for a person? Rashi notes that this is said in astonishment: surely it is not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148787,7 +148787,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "From a tereifah to a healthy person?",
             speaker: "Gemara",
-            text: "Is an ox that is mu'ad for a tereifah mu'ad for a healthy person?",
+            text: "Is an ox that is mu'ad for a tereifah mu'ad for a healthy person? Rashi notes that this too is said in astonishment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148844,7 +148844,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Warning the ox or the man",
             speaker: "Gemara",
-            text: "This is well if we need to make the ox mu'ad. But if we need to warn the man, he can say, \"I did not know\". The answer: it is a case where they say that each time his ox killed, he was standing by it.",
+            text: "This is well if we need to make the ox mu'ad: Rashi explains that it did gore three times on three days. But if we need to warn the man, the owner can say, \"I did not know\". Rashi explains that he means the first two gorings: the refuting witnesses misled him, so he did not know to guard the ox. The answer: it is a case where those same refuting witnesses say that each time his ox killed, he was standing by it. Rashi explains that they testified that he was standing by it and saw its gorings.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148871,7 +148871,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "They recognize the owner, not the ox",
             speaker: "Ravina",
-            text: "It is a case where they recognize the owner of the ox but do not recognize the ox. Rashi explains that this is why it was not stoned for the first two, and at the third it was recognized.",
+            text: "It is a case where the witnesses recognize the owner of the ox but do not recognize the ox. Rashi explains that this is why it was not stoned for the first two, and at the third it was recognized.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148892,7 +148892,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Guard the whole herd",
             speaker: "Gemara",
-            text: "What could the owner have done? He is liable because they say to him: you have a goring ox in your herd, and you should have guarded your whole herd.",
+            text: "What could the owner have done? Rashi explains the question: why do you make him liable for kofer? He is liable because they say to him: you have a goring ox in your herd, and you should have guarded your whole herd.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -149164,7 +149164,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps the verse is about a stoned ox",
             speaker: "Gemara",
-            text: "From where do we know that \"its flesh shall not be eaten\" is about an ox slaughtered after its verdict? Say that such an ox may be eaten, and that the verse is about an ox that was stoned, and forbids benefit from it. This would follow Rabbi Abbahu.",
+            text: "From where do we know that \"its flesh shall not be eaten\" is about an ox slaughtered after its verdict? Say that such an ox may be eaten, and that the verse is about an ox that was stoned, and forbids benefit from it. This would follow Rabbi Abbahu. The baraita learned the ban on benefit from \"clear\", but Rashi explains that in this question \"clear\" is needed for another teaching, about half kofer and about payment for unborn children.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -225831,7 +225831,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "A spark from under the hammer",
             speaker: "Mishnah",
-            text: "If a spark flew out from under the hammer and caused damage, he is liable.",
+            text: "If a spark flew out from under the hammer and caused damage, there is liability for the damage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -225894,7 +225894,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "A Chanukah lamp",
             speaker: "Rabbi Yehuda",
-            text: "With a Chanukah lamp, he is exempt.",
+            text: "If the lamp that the shopkeeper put outside was a Chanukah lamp, he is exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -225909,7 +225909,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Within ten",
             speaker: "Ravina, in the name of Rava",
-            text: "Conclude from Rabbi Yehuda that the mitzvah is to place a Chanukah lamp within ten handbreadths. For if it may stand above ten, why did Rabbi Yehuda exempt him? Let the other say to him: \"You should have placed it above a camel and its rider\".",
+            text: "Conclude from Rabbi Yehuda that the mitzvah is to place a Chanukah lamp within ten handbreadths. For if it may stand above ten, why did Rabbi Yehuda exempt the shopkeeper? Let him be told: \"You should have placed it above a camel and its rider\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -225936,7 +225936,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The Sages did not burden him that much",
             speaker: "Gemara",
-            text: "No. I can still say to you that it may be even above ten. As for \"you should have placed it above a camel and its rider\": since he is busy with a mitzvah, the Sages did not burden him that much.",
+            text: "No. I can still say to you that it may be even above ten. As for \"you should have placed it above a camel and its rider\": since the shopkeeper is busy with a mitzvah, the Sages did not burden him that much.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -225957,7 +225957,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Above twenty amot",
             speaker: "Rav Kahana, reporting what Rav Natan bar Minyumi taught in the name of Rabbi Tanchum",
-            text: "A Chanukah lamp that was placed above twenty amot is invalid, like a sukkah and like an alleyway. Rashi explains that people do not see it and the miracle is not publicized, and we need to publicize the miracle.",
+            text: "A Chanukah lamp that was placed above twenty amot is invalid, just as a sukkah and an alleyway are invalid above that height. Rashi explains that people do not see it and the miracle is not publicized, and we need to publicize the miracle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226071,7 +226071,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Where double payment applies and the fourfold or fivefold payment does not",
-          whats: "A new Mishnah says that kefel (double payment) covers more than the fourfold or fivefold payment, which is for a stolen sheep or ox that the thief slaughtered or sold. Kefel applies to living things and to things that are not alive, and the other payment applies only to an ox and a sheep. One who steals from a thief does not pay kefel, and one who slaughters or sells after a thief does not pay the fourfold or fivefold payment. The Gemara points out what the Mishnah does not say: that kefel applies both to a thief and to one who claims that a thief took it, while the other payment applies only to a thief. In one version, this silence supports Rabbi Chiya bar Abba, who said in the name of Rabbi Yochanan that one who claims that a thief took a deposit pays kefel, and if he slaughtered or sold it, he pays the fourfold or fivefold payment. In another version, the support is only suggested, and it is turned aside: the Mishnah says \"covers more\", not \"there is no difference except\", so it taught some cases and left others out.",
+          whats: "A new Mishnah says that kefel (double payment) covers more than the fourfold or fivefold payment, which is for a stolen sheep or ox that the thief slaughtered or sold. Kefel applies to living things and to things that are not alive, and the other payment applies only to an ox and a sheep. One who steals from a thief does not pay kefel, and one who slaughters or sells after a thief does not pay the fourfold or fivefold payment. The Gemara points out what the Mishnah does not say: that kefel applies both to a thief and to one who claims that a thief took it, while the other payment applies only to a thief. In one version, this silence supports Rabbi Chiya bar Abba, who said in the name of Rabbi Yochanan that one who claims that a thief took a deposit pays kefel, and if he slaughtered or sold it, he pays the fourfold or fivefold payment. Rashi explains that his claim is \"a thief came and stole it\", and that he is liable for kefel if he swore to this and was found to be lying. In another version, the support is only suggested, and it is turned aside: the Mishnah says \"covers more\", not \"there is no difference except\", so it taught some cases and left others out.",
           hint: "If the Mishnah does not mention a difference between the two payments, does that show there is no such difference?"
         },
         learning: {
@@ -226191,7 +226191,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "Support for Rabbi Chiya bar Abba",
             speaker: "Gemara, first version",
-            text: "This supports Rabbi Chiya bar Abba, who said that Rabbi Yochanan said: One who claims that a thief took a deposit pays kefel. If he slaughtered or sold it, he pays the fourfold or fivefold payment.",
+            text: "That the Mishnah does not teach this difference supports Rabbi Chiya bar Abba, who said that Rabbi Yochanan said: One who claims that a thief took a deposit pays kefel. If he slaughtered or sold it, he pays the fourfold or fivefold payment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226212,7 +226212,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Shall we say it supports him?",
             speaker: "Gemara, second version",
-            text: "There are those who say it this way: Shall we say that the Mishnah supports Rabbi Chiya bar Abba and what he said in the name of Rabbi Yochanan, about one who claims that a thief took a deposit?",
+            text: "There are those who say it this way: Shall we say that the Mishnah supports Rabbi Chiya bar Abba and what he said in the name of Rabbi Yochanan, that one who claims that a thief took a deposit pays kefel, and pays the fourfold or fivefold payment if he slaughtered or sold it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226233,7 +226233,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "It taught some and left out others",
             speaker: "Gemara, second version",
-            text: "Does it teach \"there is no difference except\"? It teaches \"covers more\": it taught some cases and left out others. Rashi explains that the words \"there is no difference except\" would be exact and would leave nothing out.",
+            text: "Does it teach \"there is no difference except\"? It teaches \"covers more\": it taught some cases and left out others. Rashi explains that the words \"there is no difference except\" would be exact and would leave nothing out. So the Mishnah's silence about one who claims that a thief took a deposit is no support.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226285,7 +226285,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "According to Rabbi Chiya bar Abba in the name of Rabbi Yochanan, what does a person pay if he claims that a thief took a deposit, and what if he slaughtered or sold it?",
-            answer: "For the claim he pays kefel (double payment). If he slaughtered or sold it, he pays the fourfold or fivefold payment.",
+            answer: "He pays kefel (double payment). Rashi explains that this is if he swore to his claim and was found to be lying. If he slaughtered or sold it, he pays the fourfold or fivefold payment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226495,7 +226495,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "\"Garment\" is written",
             speaker: "Gemara",
-            text: "But can you say that? \"Garment\" is written.",
+            text: "But can you say that? \"Garment\" is written in the verse too, and a garment has no carcass.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240575,13 +240575,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A change of name: the beam and the duct",
-          whats: "The amud opens at the end of an objection: were it not for this, it would be returned as it is. Rav Yosef answers that a beam still carries its name, and a baraita on the words \"the tzela'ot of the house and the ubbim\" shows it, because it explains the ubbim as beams. Rabbi Zeira answers differently: where a change can go back to its original state, a change of name is not a change. The Gemara asks whether a change of name that cannot go back really counts, and brings a baraita about a duct, which was first called a cut piece of wood and is now called a duct. If it was hollowed out and then attached, it invalidates a mikveh; if it was attached and then hollowed out, it does not. If a change of name matters, the Gemara asks, the second duct should invalidate as well. The answer is that the rule about drawn water is rabbinic, and that only the first duct had the status of a vessel while it was detached.",
+          whats: "The amud opens at the end of an objection that the background to this topic tells: were it not for this, it would be returned as it is. Rav Yosef answers that a beam still carries its name, and a baraita on the words \"the tzela'ot of the house and the ubbim\" shows it, because it explains the ubbim as beams. Rabbi Zeira answers differently: where a change can go back to its original state, a change of name is not a change. The Gemara asks whether a change of name that cannot go back really counts, and brings a baraita about a duct, which was first called a cut piece of wood and is now called a duct. If it was hollowed out and then attached, it invalidates a mikveh; if it was attached and then hollowed out, it does not. If a change of name matters, the Gemara asks, the second duct should invalidate as well. The answer is that the rule about drawn water is rabbinic, and that only the first duct had the status of a vessel while it was detached.",
           hint: "When a thing is given a new name, has it really changed?"
         },
         learning: {
           learnerQuestion: "Does a new name count as a change (shinui) in a stolen item?",
           coreTension: "Rashi explains that the discussion is about why a beam is not acquired through a change of name. If a change of name counts, that has to be explained, and so does the duct that got its new name after it was attached and still does not invalidate a mikveh.",
-          coreMove: "The answers sort the cases. Rav Yosef says that the beam still has its name. Rabbi Zeira says that a change of name that can go back is not a change. The duct is set apart because the rule about drawn water is rabbinic.",
+          coreMove: "The answers sort the cases. Rav Yosef says that the beam still has its name. Rabbi Zeira says that a change of name that can go back is not a change. The duct is set apart because the rule about drawn water is rabbinic, and because only the duct that was hollowed out first was a vessel while it was detached.",
           resolution: "Both objections are answered. For the beam there are two answers, Rav Yosef's and Rabbi Zeira's. For the duct, the Gemara answers that drawn water is a rabbinic rule, and that one duct had the status of a vessel while detached and the other did not.",
           takeaway: {
             type: "conceptual",
@@ -240617,7 +240617,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "It would be returned as it is",
             speaker: "Gemara (continued from 66b)",
-            text: "Were it not for this, it would be returned as it is.",
+            text: "The Gemara ends an objection that began on the previous amud: were it not for this, it would be returned as it is. The background to this topic tells what \"this\" and \"it\" are.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240632,7 +240632,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A beam still has its name",
             speaker: "Rav Yosef",
-            text: "A beam's name is still on it.",
+            text: "A beam's name is still on it. So its name has not changed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240674,7 +240674,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "A change that can go back",
             speaker: "Rabbi Zeira",
-            text: "Where a change can go back to its original state, a change of name is not a change. Rashi explains that this is why the beam is not acquired through a change of name: if one takes the building down, it is a beam as it was at first.",
+            text: "Where a change can go back to its original state, a change of name is not a change. Rashi explains that this is why the beam is not acquired through a change of name: if one takes the building down, it is a beam as it was at first. But a hide that was made into a cover is no longer called a hide.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240758,7 +240758,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The second duct should also invalidate",
             speaker: "Gemara",
-            text: "If you say that a change of name matters, then even if he attached it and then hollowed it out, it should invalidate the mikveh.",
+            text: "If you say that a change of name matters, then even if he attached it and then hollowed it out, it should invalidate the mikveh. Yet the baraita says that it does not, and so it seems that a change of name does not matter.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -240934,7 +240934,7 @@ const DAF_CONTENT = {
           learnerQuestion: "What does it show that a thief's consecration, terumah and tithes take effect?",
           coreTension: "The baraita says that the thief's act takes effect on a stolen item. Rashi explains the difficulty: it seems that he acquires it through ye'ush, when the owner gives up hope of getting it back.",
           coreMove: "The Gemara points to something else that happened in each case: the item received a new name.",
-          resolution: "The objection is answered: in the cases of the baraita there is a change of name.",
+          resolution: "The objection is answered: in the cases of the baraita there is a change of name. So the baraita is no proof that ye'ush by itself makes the stolen item his.",
           takeaway: {
             type: "conceptual",
             text: "The Gemara explains that when stolen produce becomes terumah, or a stolen item becomes consecrated, there is a change of name."
@@ -240999,7 +240999,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The same with consecration",
             speaker: "Gemara",
-            text: "With consecration, at first the item is not sacred, and now it is consecrated.",
+            text: "With consecration, at first the item is not sacred, and now it is consecrated. So the baraita does not prove that he acquires through ye'ush alone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241129,7 +241129,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "From where do we know that a change acquires?",
             speaker: "Rav Chisda, in the name of Rabbi Yonatan",
-            text: "From where do we know that a change acquires?",
+            text: "From where do we know that a change acquires? That is, from where do we know that a robber acquires the item he robbed once it has changed?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241144,7 +241144,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "As it was when he robbed it",
             speaker: "Rav Chisda, in the name of Rabbi Yonatan",
-            text: "It says, \"and he shall return the robbed item\". What do the words \"that he robbed\" teach? If it is as it was when he robbed it, he returns it, and if not, he only has to pay money.",
+            text: "It says, \"and he shall return the robbed item\". What do the words \"that he robbed\" teach? If it is as it was when he robbed it, the robber returns it, and if not, he only has to pay money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241165,7 +241165,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The words are needed for the fifth",
             speaker: "Gemara",
-            text: "These words, \"that he robbed\", are needed to exclude what his father robbed, for he does not add a fifth for what his father robbed. Rashi explains that this is so even if the father swore falsely, but that the verse does make him liable for the principal.",
+            text: "These words, \"that he robbed\", are needed to exclude what one's father robbed, for a son does not add a fifth when he repays what his father robbed. Rashi explains that this is so even if the father swore falsely, but that the verse does make the son liable for the principal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241186,7 +241186,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The verse teaches two things",
             speaker: "Gemara",
-            text: "If so, the Torah should have written \"and he shall return his robbed item\". Why write \"that he robbed\"? Learn two things from it. Rashi explains that the wording \"his robbed item\" would by itself exclude what his father robbed.",
+            text: "If the verse taught only this, the Torah should have written \"and he shall return his robbed item\". Why write \"that he robbed\"? Learn two things from it. Rashi explains that the wording \"his robbed item\" would by itself exclude what his father robbed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241228,7 +241228,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But it says \"that he robbed\"",
             speaker: "Gemara",
-            text: "But \"that he robbed\" is written.",
+            text: "But \"that he robbed\" is written. This is an objection to the second version. These words seem to say that the robber returns the item only if it is as it was when he robbed it, as the first version reads them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241243,7 +241243,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "For his own robbery he adds a fifth",
             speaker: "Gemara",
-            text: "Those words are needed to teach that he adds a fifth for what he himself robbed, and does not add a fifth for what his father robbed.",
+            text: "Those words are needed to teach that one adds a fifth for what he himself robbed, and does not add a fifth for what his father robbed. So they do not speak about a change in the item.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -241361,7 +241361,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The comparison rests on the place of the robbed animal in a list, next to the lame one.",
           learningBlocker: "The verse seems to be only a list. Ulla uses the fact that the robbed and the lame stand together to compare them.",
-          memoryAnchor: "The robbed beside the lame: no remedy at all."
+          memoryAnchor: "The robbed stands beside the lame in the verse, and Ulla compares them."
         },
         lines: [
           { id: "bavakamma-067a-l25", kind: "gemara", he: "אָמַר עוּלָּא: מִנַּיִין לְיֵאוּשׁ שֶׁאֵינוֹ קוֹנֶה? שֶׁנֶּאֱמַר: ״וַהֲבֵאתֶם גָּזוּל אֶת\nהַפִּסֵּחַ וְאֶת הַחוֹלֶה״ – גָּזוּל דּוּמְיָא דְּפִסֵּחַ, מָה פִּסֵּחַ דְּלֵית לֵיהּ תַּקַּנְתָּא כְּלָל,",
@@ -241501,7 +241501,7 @@ const DAF_CONTENT = {
       {
         he: "חומש",
         translit: "chomesh",
-        en: "A fifth, which one adds for what he himself robbed and not for what his father robbed."
+        en: "A fifth, which one adds when he repays what he himself robbed, and not for what his father robbed. It belongs to a case of a false oath: Rashi says that it is not added for a father's robbery even if the father swore falsely."
       },
       {
         he: "יאוש",
@@ -269051,7 +269051,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "Why is a thief not liable for the act of consecrating the animal he stole, as he would be for selling it?",
           coreTension: "Consecrating the animal looks like a sale: \"What is it to me if he sold it to an ordinary person, what is it to me if he sold it to Heaven?\" Yet the Mishnah does not make him liable for it.",
-          coreMove: "The Gemara first looks for a view by which the consecrated animal is still in its owner's possession. When both attempts fail, it compares whose ox it is before and after: a sale changes this, and consecrating does not.",
+          coreMove: "The Gemara first looks for a view by which the consecrated animal is still in the possession of the thief who consecrated it. When both attempts fail, it compares whose ox it is before and after: a sale changes this, and consecrating does not.",
           resolution: "The Mishnah speaks of offerings of the most sacred order and of lesser sanctity alike. Selling to Heaven is not like selling to an ordinary person, since the ox was Reuven's and is still Reuven's. Rashi explains that it is still called by the name of the one who consecrated it.",
           takeaway: {
             type: "conceptual",
@@ -269096,7 +269096,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "\"The payment of the double\"",
             speaker: "Rabbi Elazar, in the name of Rav (continued from 75b)",
-            text: "The wording is \"the payment of the double\". Rashi explains: they pay the double, and he pays three besides the principal.",
+            text: "The wording is \"the payment of the double\". Rashi explains: they, the witnesses, pay the double, and he, the thief, pays three besides the principal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269126,7 +269126,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "The slaughter is understood",
             speaker: "Gemara",
-            text: "It is understood that he is not liable for the slaughter: when he slaughters, he slaughters what belongs to hekdesh, and he does not slaughter what belongs to the owner. Rashi explains that this is after the owner gave up hope of getting the animal back, for before that it would not become consecrated.",
+            text: "It is understood that the thief is not liable for the slaughter: when he slaughters, he slaughters what belongs to hekdesh, and he does not slaughter what belongs to the owner, the man it was stolen from. Rashi explains that this is after the owner gave up hope of getting the animal back, for before that it would not become consecrated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269147,7 +269147,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Let him be liable for consecrating",
             speaker: "Gemara",
-            text: "But let him be liable for consecrating it. What is it to me if he sold it to an ordinary person, and what is it to me if he sold it to Heaven?",
+            text: "But let the thief be liable for consecrating it. What is it to me if he sold it to an ordinary person, and what is it to me if he sold it to Heaven?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269168,7 +269168,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "The Mishnah follows Rabbi Shimon",
             speaker: "Gemara",
-            text: "Whose view is this? It is Rabbi Shimon's, who said that offerings for which one bears responsibility are in the possession of their owner. Rashi explains the case: the thief said, \"I take it upon myself to bring a burnt offering\", and set aside this stolen animal for his vow. Since he must replace it, consecrating it is not a sale.",
+            text: "Whose view is this? It is Rabbi Shimon's, who said that offerings for which one bears responsibility are in the possession of their owner. Rashi explains the case: the thief said, \"I take it upon myself to bring a burnt offering\", and set aside this stolen animal for his vow. Since he must replace it, consecrating it is not a sale. So \"their owner\" here means the thief who consecrated the animal, not the man it was stolen from. For the slaughter he is still exempt, Rashi says, since the name of hekdesh took the animal out of the first owner's possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269204,7 +269204,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Offerings of lesser sanctity",
             speaker: "Gemara",
-            text: "Rather, the case here is offerings of lesser sanctity, following Rabbi Yosei HaGelili, who said that offerings of lesser sanctity are the owner's property and are in his possession. Rashi explains that the thief consecrated the animal as a peace offering, so this is not a sale.",
+            text: "Rather, the case here is offerings of lesser sanctity, following Rabbi Yosei HaGelili, who said that offerings of lesser sanctity are the owner's property and are in his possession. Rashi explains that the thief consecrated the animal as a peace offering, so this is not a sale. Here too \"the owner\" is the thief who consecrated it, for Rashi says that the name of hekdesh took the animal out of the first owner's possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269231,7 +269231,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Then distinguish within the case itself",
             speaker: "Gemara",
-            text: "But then what about offerings of the most sacred order: would he pay four or five times? Instead of teaching in the first clause that if he stole and slaughtered, and afterward consecrated, he pays four or five times, let the Mishnah distinguish and teach within this case itself.",
+            text: "But then what about offerings of the most sacred order: would the thief pay four or five times for consecrating them? Instead of teaching in the first clause that if he stole and slaughtered, and afterward consecrated, he pays four or five times, let the Mishnah distinguish and teach within this case itself. Rashi explains: let it teach us liability even where he consecrated the animal before the slaughter.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269294,7 +269294,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Reuven's ox and Shimon's ox",
             speaker: "Gemara",
-            text: "As for the difficulty about selling to an ordinary person and selling to Heaven: if he sold it to an ordinary person, at first it was Reuven's ox and now it is Shimon's ox. If he sold it to Heaven, at first it was Reuven's ox and now it is Reuven's ox. Rashi explains that the name of the one who consecrated it is still on it, for it is called so-and-so's burnt offering.",
+            text: "As for the difficulty about selling to an ordinary person and selling to Heaven: if he sold it to an ordinary person, at first it was Reuven's ox and now it is Shimon's ox. If he sold it to Heaven, at first it was Reuven's ox and now it is Reuven's ox. Rashi explains that before the sale the ox is called by the name of the thief, so Reuven here is the thief. After he consecrates it, the name of the one who consecrated it is still on it, for it is called so-and-so's burnt offering.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269465,7 +269465,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "He should say the opposite",
             speaker: "Gemara",
-            text: "Granted that Rabbi Shimon holds that it makes no difference whether he sold it to an ordinary person or sold it to Heaven, he should have said the opposite. Rashi explains the assumption: Rabbi Shimon holds the thief liable for the moment of consecrating, which is a sale.",
+            text: "Granted that Rabbi Shimon holds that it makes no difference whether the thief sold it to an ordinary person or sold it to Heaven, Rabbi Shimon should have said the opposite. Rashi explains the assumption: Rabbi Shimon holds the thief liable for the moment of consecrating, which is a sale.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269486,7 +269486,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "With responsibility: exempt",
             speaker: "Gemara",
-            text: "For offerings that he bears responsibility for, he should be exempt, since the animal has not yet left his possession. Rashi explains that this makes it not a sale.",
+            text: "For offerings that the thief bears responsibility for, he should be exempt, since the animal has not yet left the thief's possession. Rashi explains that this makes it not a sale.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269501,7 +269501,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Without responsibility: liable",
             speaker: "Gemara",
-            text: "For offerings that he does not bear responsibility for, he should be liable, since he takes the animal out of his possession.",
+            text: "For offerings that the thief does not bear responsibility for, he should be liable, since he takes the animal out of his possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269567,7 +269567,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Rabbi Shimon: liable",
             speaker: "Rabbi Shimon, with the reason given by the Gemara",
-            text: "For offerings that responsibility is borne for, he is liable. What is the reason? We apply to it the words \"and it was stolen from the house of the man\".",
+            text: "For offerings that responsibility is borne for, he is liable. What is the reason? We apply to it the words \"and it was stolen from the house of the man\". Rashi explains that the owner, who consecrated the animal, bears the responsibility for it. A thing that causes a gain or loss of money is like money, so the thief slaughters what is the owner's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269653,7 +269653,7 @@ const DAF_CONTENT = {
           },
           {
             question: "In the Gemara's answer, why does Rabbi Shimon hold a thief liable for an offering that responsibility is borne for?",
-            answer: "The words \"and it was stolen from the house of the man\" apply to it.",
+            answer: "The words \"and it was stolen from the house of the man\" apply to it. Rashi explains that since the owner bears the responsibility for it, it counts as the owner's animal.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269692,7 +269692,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Is slaughtering a stolen offering a fit slaughter?",
-          whats: "The Gemara recalls that Rabbi Shimon says a slaughter that is not fit is not called a slaughter, and the slaughter of offerings is also one that is not fit. Rav Dimi reports an answer from Rabbi Yochanan: the thief slaughters unblemished animals inside, for the sake of the owner. The Gemara objects that the principal has then been returned to the owner. Rabbi Yitzchak bar Avin answers that the blood was spilled. Ravin reports Rabbi Yochanan's answer differently: the thief slaughters unblemished animals inside, not for the sake of the owner.",
+          whats: "The Gemara recalls that Rabbi Shimon says a slaughter that is not fit is not called a slaughter, and the slaughter of offerings is also one that is not fit. Rav Dimi reports an answer from Rabbi Yochanan: the thief slaughters unblemished animals inside the Temple, for the sake of the owner. The Gemara objects that the principal has then been returned to the owner. Rabbi Yitzchak bar Avin answers that the blood was spilled. Ravin reports Rabbi Yochanan's answer differently: the thief slaughters unblemished animals inside, not for the sake of the owner.",
           hint: "How can Rabbi Shimon hold a thief liable for slaughtering an offering, if he does not count an unfit slaughter as a slaughter?"
         },
         learning: {
@@ -269731,7 +269731,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "An unfit slaughter",
             speaker: "Gemara",
-            text: "We have heard that Rabbi Shimon says a slaughter that is not fit is not called a slaughter. With offerings too, it is a slaughter that is not fit. Rashi explains that offerings slaughtered outside are disqualified, so why does Rabbi Shimon hold the thief liable?",
+            text: "We have heard that Rabbi Shimon says a slaughter that is not fit is not called a slaughter. With offerings too, it is a slaughter that is not fit. Rashi explains that offerings slaughtered outside the Temple are disqualified. So why does Rabbi Shimon say \"liable\" about offerings that one bears responsibility for, which implies that a thief who slaughtered them pays four or five times?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269752,7 +269752,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Inside, for the sake of the owner",
             speaker: "Rav Dimi, in the name of Rabbi Yochanan",
-            text: "When Rav Dimi came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside, for the sake of the owner.",
+            text: "When Rav Dimi came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside the Temple, for the sake of the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269773,7 +269773,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The principal was returned",
             speaker: "Gemara",
-            text: "But the principal has been returned to the owner! Rashi explains: since they were slaughtered for the sake of the owner.",
+            text: "This is asked against Rav Dimi's report: but the principal has been returned to the owner! Rashi explains: since they were slaughtered for the sake of the owner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269788,7 +269788,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The blood was spilled",
             speaker: "Rabbi Yitzchak bar Avin",
-            text: "It is a case where the blood was spilled. Rashi adds that at the time of the slaughter it was still fit.",
+            text: "It is a case where the blood was spilled, and so the principal was not returned to the owner. Rashi adds that at the time of the slaughter it was still fit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -269803,7 +269803,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Inside, not for the sake of the owner",
             speaker: "Ravin, in the name of Rabbi Yochanan",
-            text: "When Ravin came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside, not for the sake of the owner. Rashi explains that this slaughter is fit, and that the principal has not been returned to the owner, since the offerings did not count toward the owner's obligation.",
+            text: "When Ravin came, he said that Rabbi Yochanan said: it is about one who slaughters unblemished animals inside the Temple, not for the sake of the owner. Rashi explains that this slaughter is fit, and that the principal has not been returned to the owner, since the offerings did not count toward the owner's obligation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -273575,12 +273575,12 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"An ox or a sheep\" about offerings: to include or to exclude?",
-          whats: "About offerings too it says \"an ox or a sheep\", two animals from which you cannot produce kilayim (an animal of mixed breeds). The Gemara asks: then let us include kilayim there! It answers that since the latter part of the verse excludes, the first part also excludes. It objects that one could say the opposite: since the first part includes, the latter part also includes. The Gemara rejects this by counting. Two exclusions are needed, one for kilayim and another for nidmeh (an animal that looks like another kind). Two inclusions are not needed, since once kilayim is included there is no need to include nidmeh.",
+          whats: "About offerings too it says \"an ox or a sheep\", two animals from which you cannot produce kilayim (an animal of mixed breeds). So there is no kilayim there for the word \"or\" to exclude, and the Gemara asks: then let us say that it includes kilayim! It answers that since the latter part of the verse excludes, the first part also excludes. It objects that one could say the opposite: since the first part includes, the latter part also includes. The Gemara rejects this by counting. Two exclusions are needed, one for kilayim and another for nidmeh (an animal that looks like another kind). Two inclusions are not needed, since once kilayim is included there is no need to include nidmeh.",
           hint: "If one part of a verse seems to include and the other to exclude, how does the Gemara decide which part sets the reading of both?"
         },
         learning: {
           learnerQuestion: "Does \"an ox or a sheep\", said about offerings, include kilayim or exclude it?",
-          coreTension: "Kilayim cannot be produced from an ox and a sheep, and this suggests that the words include kilayim. But the latter part of the same verse excludes.",
+          coreTension: "Kilayim cannot be produced from an ox and a sheep, so there is none for the word \"or\" to exclude, and this suggests that it includes kilayim. But the latter part of the same verse excludes.",
           coreMove: "The Gemara tests each reading by asking whether both parts of the verse would be needed.",
           resolution: "Both parts exclude. Even though kilayim is excluded, a second exclusion is needed for nidmeh. If both parts included, the second inclusion would have no use.",
           takeaway: {
@@ -273605,7 +273605,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"An ox or a sheep\" is also said of offerings",
             speaker: "Gemara (continued from 77b)",
-            text: "About offerings too it is said, \"an ox or a sheep\", from which you cannot produce kilayim. So let us include kilayim!",
+            text: "This objects to reading the verse about offerings as an exclusion. About offerings too it is said, \"an ox or a sheep\", and you cannot produce kilayim (an animal of mixed breeds) from these two. So there is no kilayim here for the word \"or\" to exclude, and we should say that it includes kilayim!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -273794,7 +273794,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "What is Rava's rule about the word \"seh\" for?",
-          whats: "Rava said that this verse sets the pattern: wherever \"seh\" (a sheep or goat) is stated, it comes only to exclude kilayim. The Gemara asks for which law he said it. If for offerings, \"an ox or a sheep\" is explicitly written about them, excluding kilayim. If for the tithe of animals, that is learned from offerings through the shared word \"under\". If for a firstborn animal, that is learned from the tithe through the shared word \"passing\". Or else, for a firstborn even nidmeh is ruled out by \"but the firstborn of an ox\", so is it necessary to speak of kilayim?",
+          whats: "Rava said, \"This sets the pattern\": wherever \"seh\" (a sheep or goat) is stated, it comes only to exclude kilayim (an animal of mixed breeds). The Gemara asks for which law he said it. If for offerings, \"an ox or a sheep\" is explicitly written about them, excluding kilayim. If for the tithe of animals, that is learned from offerings through the shared word \"under\". If for a firstborn animal, that is learned from the tithe through the shared word \"passing\". Or else, for a firstborn even nidmeh (an animal that looks like another kind) is ruled out by \"but the firstborn of an ox\", so is it necessary to speak of kilayim?",
           hint: "If offerings, the tithe and the firstborn each have their own source for excluding kilayim, where is Rava's rule needed?"
         },
         learning: {
@@ -273807,7 +273807,7 @@ const DAF_CONTENT = {
             text: "Rava's rule is not explained by offerings, the tithe or the firstborn, since for each of them the Gemara has another source that excludes kilayim."
           },
           ahaMoment: "The laws form a chain: the tithe is learned from offerings, and the firstborn is learned from the tithe.",
-          learningBlocker: "Offerings, the tithe and the firstborn are suggestions that the Gemara rejects. They are not places where Rava applied his rule.",
+          learningBlocker: "Offerings, the tithe and the firstborn are suggestions that the Gemara rejects. The Gemara finds that Rava's rule is not needed for any of them.",
           memoryAnchor: "\"Under\" from offerings to the tithe, \"passing\" from the tithe to the firstborn."
         },
         lines: [
@@ -273914,7 +273914,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Another reason it is not for the firstborn",
             speaker: "Gemara",
-            text: "Or else: for nidmeh you have said no, for it is written, \"but the firstborn of an ox\", meaning not until it is an ox and its firstborn is an ox. So is it necessary to say this of kilayim?",
+            text: "Or else: for a firstborn, you have said no even to nidmeh (an animal that looks like another kind), for it is written, \"but the firstborn of an ox\", meaning not until it is an ox and its firstborn is an ox. So is it necessary to say this of kilayim?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274026,7 +274026,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rava's rule: the firstborn donkey and a non-kosher animal born from a kosher one",
-          whats: "The Gemara answers that Rava's rule was said about redeeming a firstborn donkey. A Mishnah teaches that one may not redeem it with a calf, a wild animal, a slaughtered animal, a tereifah (an animal with a fatal defect), kilayim or a koy. But Rabbi Elazar permits kilayim there, because it is a \"seh\", so for which law is the rule according to him? He can say that it was said about a non-kosher animal born from a kosher mother that became pregnant from a non-kosher male. This is not like Rabbi Yehoshua, who learns that law from \"seh of sheep and seh of goats\". The Gemara asks whether a kosher animal can become pregnant from a non-kosher one at all. It answers yes, and its support is cut off at the foot of the amud.",
+          whats: "The Gemara answers that Rava's rule was said about redeeming a firstborn donkey. A Mishnah teaches that one may not redeem it with a calf, a wild animal, a slaughtered animal, a tereifah (an animal with a fatal defect), kilayim or a koy. But Rabbi Elazar permits kilayim there, because it is a \"seh\", so for which law is the rule according to him? He can say that it was said about a non-kosher animal born from a kosher mother that became pregnant from a non-kosher male. Rashi explains that it may not be eaten, since \"seh\" in the verse about what may be eaten excludes kilayim of this kind. This is not like Rabbi Yehoshua, who learns that law from \"seh of sheep and seh of goats\". The Gemara asks whether a kosher animal can become pregnant from a non-kosher one at all. It answers yes, and its support is cut off at the foot of the amud.",
           hint: "If Rabbi Elazar allows a donkey to be redeemed with kilayim, what is left for \"seh\" to exclude?"
         },
         learning: {
@@ -274039,8 +274039,8 @@ const DAF_CONTENT = {
             text: "The Gemara finds two uses for Rava's rule: redeeming a firstborn donkey, and, according to Rabbi Elazar, a non-kosher animal born from a kosher one."
           },
           ahaMoment: "Rabbi Elazar permits kilayim for the donkey because it is a \"seh\", and he can still accept Rava's rule that \"seh\" excludes kilayim, in a different case.",
-          learningBlocker: "Rabbi Yehoshua is not the one who permits kilayim for the donkey. He is named here for learning the law about the animal's parents from a different source, \"seh of sheep and seh of goats\".",
-          memoryAnchor: "Its father a sheep and its mother a ewe."
+          learningBlocker: "Rabbi Yehoshua is not the one who permits kilayim for the donkey. He is named here because he learns from \"seh of sheep and seh of goats\" that the father must be a sheep and the mother a ewe, and so he does not need Rava's rule for this.",
+          memoryAnchor: "Two places for Rava's rule: redeeming a firstborn donkey, and a non-kosher animal born from a kosher one."
         },
         lines: [
           { id: "bavakamma-078a-l16", kind: "gemara", he: "אֶלָּא כִּי\nאִיתְּמַר דְּרָבָא – לְעִנְיַן פֶּטֶר חֲמוֹר. כְּדִתְנַן: אֵין\nפּוֹדִין לֹא בְּעֵגֶל וְלֹא בְּחַיָּה וְלֹא בִּשְׁחוּטָה\nוְלֹא בִּטְרֵיפָה וְלֹא בְּכִלְאַיִם וְלֹא בְּכוֹי.",
@@ -274101,7 +274101,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What about Rabbi Elazar?",
             speaker: "Gemara, citing a Mishnah",
-            text: "And according to Rabbi Elazar, who permits kilayim, as we learned, \"Rabbi Elazar permits kilayim, because it is a 'seh'\", for which law is Rava's rule?",
+            text: "And according to Rabbi Elazar, who permits kilayim, as we learned, \"Rabbi Elazar permits kilayim, because it is a 'seh'\", for which law is Rava's rule? The rule says that \"seh\" excludes kilayim, so for him it cannot be about redeeming a firstborn donkey.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274122,7 +274122,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A non-kosher animal born from a kosher one",
             speaker: "Gemara, for Rabbi Elazar",
-            text: "Rabbi Elazar can say to you: Rava's rule was said about a non-kosher animal that was born from a kosher one, whose conception was from a non-kosher one. Rashi gives the example of a cow that gave birth to a horse whose father is a horse, and explains that the offspring may not be eaten.",
+            text: "Rabbi Elazar can say to you: Rava's rule was said about a non-kosher animal that was born from a kosher one, whose conception was from a non-kosher one. Rashi gives the example of a cow that gave birth to a horse whose father is a horse, and explains that the offspring may not be eaten. The verse about what may be eaten says, \"an ox, a seh of sheep\", and since \"seh\" is written, it excludes kilayim of this kind.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274143,7 +274143,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Not like Rabbi Yehoshua",
             speaker: "Gemara",
-            text: "This is not like Rabbi Yehoshua. If it were Rabbi Yehoshua, he learns it from \"seh of sheep and seh of goats\": not until its father is a sheep and its mother is a ewe.",
+            text: "This is not like Rabbi Yehoshua. Rabbi Yehoshua does not need Rava's rule for this offspring, since he learns it from \"seh of sheep and seh of goats\": not until its father is a sheep and its mother is a ewe.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -274185,7 +274185,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Yes",
             speaker: "Gemara",
-            text: "Yes, for we hold. The sentence is cut off here and continues on the next amud.",
+            text: "Yes, it can, \"for we hold\". The sentence is cut off here and continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280335,7 +280335,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "The butcher",
             speaker: "Baraita (continued from 79b)",
-            text: "A butcher may buy and slaughter, or buy and keep. Rashi explains that this is a butcher who gathers animals for the market day, and that he may keep them until then, thirty days from the purchase.",
+            text: "A butcher may buy small domestic animals and slaughter them, or buy them and keep them for a while. Rashi explains that this is a butcher who gathers animals for the market day, and that he may keep them until then, thirty days from the purchase.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280365,7 +280365,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "May one raise them?",
             speaker: "Rabban Gamliel's students",
-            text: "They asked Rabban Gamliel: what is the law about raising them? He said to them: it is permitted.",
+            text: "They asked Rabban Gamliel: what is the law about raising small domestic animals? He said to them: it is permitted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280520,7 +280520,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Why is a single goat, or a small field on the way to the forest, treated so seriously here?",
-          coreTension: "The man needed the goat's milk as his cure, and the goat was tied to the legs of his bed. Still, his friends turn back, and he himself calls it a sin.",
+          coreTension: "The man needed the goat's milk as his cure, and the goat was tied to the legs of his bed, which is how Rabban Gamliel, earlier on this page, permits keeping such an animal. Still, his friends turn back, and he himself calls it a sin against the words of his colleagues. Rashi comments there that the Rabbis disagree with Rabban Gamliel.",
           coreMove: "The passage places two accounts side by side: a man whose one sin was his goat, and a household whose destruction is explained partly by how it grazed its animals.",
           resolution: "The friends find no sin in the man except that of the goat, and at his death he says that in this he went against the words of his colleagues. Rabbi Yishmael gives two reasons for the destruction of his father's household: grazing in the forests, with a small field on the way there across which they led the animals, and judging money cases with a single judge.",
           takeaway: {
@@ -280623,7 +280623,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "His own words",
             speaker: "The pious man, at the time of his death",
-            text: "I know that I have no sin except the sin of that goat, for I went against the words of my colleagues.",
+            text: "I know that I have no sin except the sin of that goat, for I went against the words of my colleagues. Earlier on this page a Mishnah says that one may not raise such animals. Rabban Gamliel permits keeping one tied to the bed, but Rashi comments there that the Rabbis disagree with him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280644,7 +280644,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Why the household was destroyed",
             speaker: "Rabbi Yishmael",
-            text: "My father's household were among the householders of the upper Galilee. Why were they destroyed? Because they would graze in the forests and judge money cases with a single judge.",
+            text: "My father's household were among the householders of the upper Galilee. Why were they destroyed? Because they would graze in the forests and judge money cases with a single judge. Rashi explains that they grazed their small domestic animals there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280733,7 +280733,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Which two things does Rabbi Yishmael name as the reasons his father's household was destroyed?",
-            answer: "They grazed animals in the forests, and they judged money cases with a single judge.",
+            answer: "They grazed animals in the forests, and they judged money cases with a single judge. Rashi explains that the forests themselves were not the fault in the grazing: they were punished because of the small field in between, which belonged to others.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280779,7 +280779,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "No need to do it at once: selling, buying and marrying",
-          whats: "A baraita teaches that a shepherd who repented is not made to sell his animals at once, but sells them little by little. The same is said of a convert who inherited dogs and pigs. Likewise, someone who vowed to buy a house and marry a woman in Eretz Yisrael does not have to do so at once, but may wait until he finds the one that suits him. The baraita then tells of a woman whose son was distressing her, and who swore not to turn away anyone who came. Unworthy people jumped at the chance, and the Sages said that she had meant only someone suitable for her.",
+          whats: "A baraita teaches that a shepherd who repented is not made to sell his animals at once, but sells them little by little. The same is said of a convert who inherited dogs and pigs. Likewise, someone who vowed to buy a house and marry a woman in Eretz Yisrael does not have to do so at once, but may wait until he finds the one that suits him. The baraita then tells of a woman whose son was distressing her, and who swore not to turn away any man who came to marry her. Unworthy people jumped at the chance, and the Sages said that she had meant only a man suitable for her.",
           hint: "If you have sworn to accept \"whoever comes\", are you bound to accept someone unworthy?"
         },
         learning: {
@@ -280875,7 +280875,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The woman's oath",
             speaker: "Baraita",
-            text: "There was a woman whose son was distressing her. She jumped up and swore: whoever comes, I will not turn him away. Unworthy people jumped at the chance.",
+            text: "There was a woman whose son was distressing her. She jumped up and swore: whoever comes, I will not turn him away. She was speaking of men who would come to marry her, and the story follows the rule about waiting for a suitable match. Unworthy men jumped at the chance.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280902,7 +280902,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "What she meant",
             speaker: "The Sages",
-            text: "When the matter came before the Sages, they said: she meant only someone suitable for her.",
+            text: "When the matter came before the Sages, they said: she meant only a man suitable for her. So her oath did not oblige her to accept the unworthy men.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -281258,7 +281258,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Like Eretz Yisrael",
             speaker: "Rav Yehuda, in the name of Rav",
-            text: "We have made ourselves in Babylonia like Eretz Yisrael for small domestic animals. Rashi explains that since the exile of Yechonyah there were many students there, and they had settled there permanently.",
+            text: "We have made ourselves in Babylonia like Eretz Yisrael for small domestic animals. Earlier on this page it was said that one may not raise them, and Rav says that Babylonia is treated the same way. Rashi explains that since the exile of Yechonyah there were many students there, and they had settled there permanently.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340205,8 +340205,8 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can the purchaser ask the creditor for a piece of the land?",
-          whats: "The amud opens with an answer that separates two cases: a debt as large as the land and its gain in value together, and a debt only as large as the land. An objection follows. If a purchaser who has money cannot use it to remove the creditor from the land, all is well. But if he can, let him say: if I had money I would remove you from all the land, so now give me a piece of land worth my gain. The answer is that the case is one where the debtor made this land a designated repayment, saying \"you shall have no repayment except from this\". Rashi explains that then the purchaser could not remove the creditor even if he had money.",
-          hint: "If the purchaser could have kept the whole field by paying money, why can he not keep a piece of it worth his gain?"
+          whats: "The amud opens with an answer that separates two cases: a debt as large as the land and its gain in value together, and a debt only as large as the land. In the first the creditor collects the gain too, and in the second he does not. An objection follows. If a purchaser who has money cannot use it to remove the creditor from the land, all is well. But if he can, let him say: if I had money I would remove you from all the land, so now give me a piece of land worth my gain. The answer is that the case is one where the debtor made this land a designated repayment, saying \"you shall have no repayment except from this\". Rashi explains that then the purchaser could not remove the creditor even if he had money.",
+          hint: "If one holds that a purchaser with money can remove the creditor from the land, may a purchaser without money at least keep a piece of it worth his gain?"
         },
         learning: {
           learnerQuestion: "When a creditor takes land from a purchaser who improved it, can the purchaser insist on keeping a piece of the land for his gain?",
@@ -340238,7 +340238,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two sizes of debt",
             speaker: "Rav Ashi (continued from 95b)",
-            text: "One is a case where the creditor is owed as much as the land and its gain in value. The other is a case where he is owed only as much as the land.",
+            text: "One is a case where the creditor is owed as much as the land and its gain in value. The other is a case where he is owed only as much as the land. In the first case the creditor collects the gain together with the land. In the second he does not collect the gain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340259,7 +340259,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "One view has no difficulty",
             speaker: "Ravina (continued from 95b)",
-            text: "This is well for the one who says that even if the purchaser has money, he cannot remove the creditor.",
+            text: "It is well that the purchaser is paid for his gain and gets no land, for the one who says that even if the purchaser has money, he cannot remove the creditor.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340280,7 +340280,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"Give me a piece of land\"",
             speaker: "Ravina (continued from 95b)",
-            text: "But for the one who says that a purchaser with money can remove the creditor, let the purchaser say to him: If I had money, I would remove you from all the land. Now give me a griva (a measure) of land, the amount of my gain.",
+            text: "But for the one who says that a purchaser with money can remove the creditor, let the purchaser say to the creditor: If I had money, I would remove you from all the land. Now give me a griva (a measure) of land, the amount of my gain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340307,7 +340307,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The land was designated for the debt",
             speaker: "Rav Ashi (continued from 95b)",
-            text: "Here we are dealing with a case where the debtor made the land a designated repayment for the creditor, saying to him: You shall have no repayment except from this. Rashi explains that even if the purchaser had money, he could not remove the creditor.",
+            text: "Here we are dealing with a case where the debtor made the land a designated repayment for the creditor, saying to him: You shall have no repayment except from this. Rashi explains that even if the purchaser had money, he could not remove the creditor. So here he cannot argue that with money he would have kept all the land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340412,7 +340412,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Who has the gain when a stolen thing is sold or inherited?",
-          whats: "Rava says that if a robber improved what he stole and then sold it or left it to his heirs, he sold or left them the gain he made. Rava then asks about a purchaser who made the gain himself, and answers that the first sold the second every right that would come into his hand. Rava next asks about a non-Jew who made the gain. Rav Acha of Difti asks Ravina in surprise whether an ordinance should be made for a non-Jew, and Ravina answers that the question is about a non-Jew who sold it to a Jew. That is met with the point that one who comes by way of a non-Jew is like a non-Jew. So the question is placed in another case: a Jew robbed and sold to a non-Jew, the non-Jew made the gain, and then he sold it to a Jew. This question is left standing.",
+          whats: "Rava says that if a robber improved what he stole and then sold it or left it to his heirs, he sold or left them the gain he made. Rava then asks about a purchaser who made the gain himself, and answers that the first sold the second every right that would come into his hand. Rashi explains that a robber's purchaser or heir has a share in the gain, or all of it, because of the ordinance for penitents. Rava next asks about a non-Jew who made the gain. Rav Acha of Difti asks Ravina in surprise whether such an ordinance should be made for a non-Jew, and Ravina answers that the question is about a non-Jew who sold it to a Jew. That is met with the point that one who comes by way of a non-Jew is like a non-Jew. So the question is placed in another case: a Jew robbed and sold to a non-Jew, the non-Jew made the gain, and then he sold it to a Jew. This question is left standing.",
           hint: "When a stolen thing passes from a Jew to a non-Jew and back to a Jew, does the ordinance still apply to the gain the non-Jew made?"
         },
         learning: {
@@ -340475,7 +340475,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The purchaser made the gain",
             speaker: "Rava",
-            text: "What is the law if the purchaser made the gain?",
+            text: "What is the law if the purchaser made the gain himself? Does he have a right to it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340490,7 +340490,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Every right was sold",
             speaker: "Rava",
-            text: "After he asked it, he answered it: What did the first sell to the second? Every right that would come into his hand. Rashi explains that just as the robber would have taken a half, a third or a quarter of the gain had he made it, so the purchaser takes a half, a third or a quarter when he makes the gain, and that this follows Rabbi Shimon.",
+            text: "After he asked it, he answered it: What did the first, the robber, sell to the second, the purchaser? Every right that would come into his hand. Rashi explains that just as the robber would have taken a half, a third or a quarter of the gain had he made it, so the purchaser takes a half, a third or a quarter when he makes the gain, and that this follows Rabbi Shimon.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340505,7 +340505,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A non-Jew made the gain",
             speaker: "Rava",
-            text: "What is the law if a non-Jew made the gain?",
+            text: "What is the law if a non-Jew who bought the stolen thing made the gain? The question is whether the ordinance, which gives a right to the gain, applies here too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340556,7 +340556,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "He is like the non-Jew",
             speaker: "Gemara",
-            text: "In the end, one who comes by way of a non-Jew is like a non-Jew.",
+            text: "In the end, one who comes by way of a non-Jew is like a non-Jew. So the Jew who bought from him should have no more right than he has.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340688,13 +340688,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "When does changing a stolen palm make it the robber's?",
-          whats: "Rav Pappa goes through changes to a stolen palm tree. Cutting it down does not make it the robber's, since it is still called a palm tree, and neither does making it into logs, since they are called palm logs. Making logs into beams does, making large beams into small beams does not, and making them into boards does. Rava does the same for a palm frond: leaves made from a frond and a broom made from leaves become the robber's, but a rope made from a broom does not, since it can be undone and be a broom again. Rav Pappa then asks what the law is if the twin-leaf was split. The Gemara brings Rabbi Matun's statement in the name of Rabbi Yehoshua ben Levi that if the twin-leaf was removed, it is unfit, and the discussion is cut off at the foot of the amud.",
+          whats: "Rav Pappa goes through changes to a stolen palm tree. Cutting it down does not make it the robber's, since it is still called a palm tree, and neither does making it into logs, since they are called palm logs. Making logs into beams does, making large beams into small beams does not, and making them into boards does. Rava does the same for a palm frond: leaves made from a frond and a broom made from leaves become the robber's, but a rope made from a broom does not, since it can be undone and be a broom again. Rav Pappa then asks what the law is if the twin-leaf of a palm frond was split: is that a change by which the robber acquires it? The Gemara brings Rabbi Matun's statement in the name of Rabbi Yehoshua ben Levi that if the twin-leaf was removed, the palm frond (lulav) is unfit for its mitzvah, and the discussion is cut off at the foot of the amud.",
           hint: "If a robber cuts down the palm tree he stole and throws it onto his own land, is it now his?"
         },
         learning: {
           learnerQuestion: "How much must a robber change a stolen palm tree or palm frond before it becomes his?",
           coreTension: "In each of the rulings the robber did something to the stolen thing, yet in some cases it becomes his and in others it does not.",
-          coreMove: "The reasons given compare what the thing was called at first with what it is called now. For the rope, Rava adds that it can be undone and be a broom again.",
+          coreMove: "The reasons given compare what the thing was called at first with what it is called now. For the rope, the reason Rava gives is that it can be undone and be a broom again.",
           resolution: "Rav Pappa and Rava each say which changes make the thing the robber's. Rav Pappa's question about a split twin-leaf is still being discussed when the amud ends.",
           takeaway: {
             type: "conceptual",
@@ -340841,7 +340841,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "From a broom to a rope",
             speaker: "Rava",
-            text: "If he made a broom into a rope, he did not acquire it. What is the reason? He can go back and undo it, and it is a broom.",
+            text: "If he made a broom into a rope, he did not acquire it. What is the reason? The robber can go back and undo it, and it is a broom.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340862,7 +340862,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The twin-leaf was split",
             speaker: "Rav Pappa",
-            text: "What is the law if the twin-leaf was split? Rashi explains that the twin-leaf is the middle, topmost palm leaf.",
+            text: "What is the law if the twin-leaf was split? Rashi explains that the twin-leaf is the middle, topmost palm leaf. The question comes after rulings about a stolen palm frond: is the split a change by which the robber acquires it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340877,7 +340877,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "A statement about a removed twin-leaf",
             speaker: "Gemara, citing Rabbi Matun in the name of Rabbi Yehoshua ben Levi",
-            text: "Come and hear: if the twin-leaf was removed, it is unfit. The discussion of this statement is cut off at the end of the amud.",
+            text: "Come and hear: if the twin-leaf was removed, it is unfit, that is, the lulav (palm frond) is unfit for its mitzvah. This is brought to answer the question about the robber, but it speaks of a twin-leaf that was removed, and he asked about one that was split. The discussion of this statement is cut off at the end of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340985,7 +340985,7 @@ const DAF_CONTENT = {
       {
         he: "תקנתא",
         translit: "takkanta",
-        en: "An ordinance made by the Sages."
+        en: "An ordinance made by the Sages. Here it is the ordinance for penitents, because of which, Rashi explains, the robber's purchaser or heir has a right to the gain."
       },
       {
         he: "תיקו",
@@ -345266,7 +345266,7 @@ const DAF_CONTENT = {
   "97b": {
     canonicalRef: "Bava Kamma 97b",
     daf: "97b",
-    summary: "The amud continues a dispute about one who owes a coin that is no longer in circulation: the first opinion says that he gives a coin in circulation at that time, and Shmuel says that he can tell the lender to go spend the old one in Meishan. Rav Nachman limits Shmuel to a lender who has a way to go there, and answers Rava's objection by distinguishing between kingdoms that are particular about one another's coins and kingdoms that are not. A second teaching, about redeeming onto coins of here and of Babylonia, is explained as a case where the kingdoms are particular, and Rabbi Zeira answers a difficulty about coins of Babylonia in Jerusalem by speaking of two different times. A baraita describes the coin of Jerusalem and the coin of Abraham. Rava then asks Rav Chisda about a coin that was made larger after the loan, and Rav Chisda says that the borrower gives the coin in circulation at that time. The objection is raised that produce has become cheaper, and Rav Ashi's answer, which depends on the reason for the lower price, is cut off at the foot of the amud.",
+    summary: "The amud continues a dispute about one who owes a coin that is no longer in circulation: Rav says that he gives a coin in circulation at that time, and Shmuel says that he can tell the lender to go spend the old one in Meishan. Rav Nachman limits Shmuel to a lender who has a way to go there, and answers Rava's objection by distinguishing between kingdoms that are particular about one another's coins and kingdoms that are not. A second teaching, about redeeming onto coins of here and of Babylonia, is explained as a case where the kingdoms are particular, and Rabbi Zeira answers a difficulty about coins of Babylonia in Jerusalem by speaking of two different times. A baraita describes the coin of Jerusalem and the coin of Abraham. Rava then asks Rav Chisda about a coin that was made larger after the loan, and Rav Chisda says that the borrower gives the coin in circulation at that time. The objection is raised that produce has become cheaper, and Rav Ashi's answer, which depends on the reason for the lower price, is cut off at the foot of the amud.",
     sugyot: [
       {
         id: "bavakamma-097b-s01",
@@ -345281,7 +345281,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"Go spend it in Meishan\": repaying with a coin no longer used here",
-          whats: "The amud opens with the end of the first opinion: the borrower gives the lender a coin that is in circulation at that time, which Rashi explains as the time of repayment. Shmuel says that the borrower can tell him, \"Go spend it in Meishan\". Rav Nachman finds this reasonable when the lender has a way to go to Meishan, but not when he has none. Rava objects from a teaching about redeeming onto coins, which Rashi explains is the redeeming of second tithe. It rules out coins of early kings, and Rava infers that later coins are allowed. Rashi explains that these too are not in circulation here, but are used in another province. Rav Nachman answers that the teaching speaks of kingdoms that are not particular with one another. The Gemara asks how anyone could bring the coins to Meishan if Shmuel's case is one of kingdoms that are particular, and answers that he can bring them with difficulty: they do not search, but if they find such coins they are particular.",
+          whats: "The amud opens with the end of Rav's opinion: the borrower gives the lender a coin that is in circulation at that time, which Rashi explains as the time of repayment. Shmuel says that the borrower can tell him, \"Go spend it in Meishan\". Rav Nachman finds this reasonable when the lender has a way to go to Meishan, but not when he has none. Rava objects from a teaching about redeeming onto coins, which Rashi explains is the redeeming of second tithe. It rules out coins of early kings, and Rava infers that later coins are allowed. Rashi explains that these too are not in circulation here, but are used in another province. Rav Nachman answers that the teaching speaks of kingdoms that are not particular with one another. The Gemara asks how anyone could bring the coins to Meishan if Shmuel's case is one of kingdoms that are particular, and answers that he can bring them with difficulty: they do not search, but if they find such coins they are particular.",
           hint: "Can a borrower repay with a coin that is no longer used here but is still used in Meishan?"
         },
         learning: {
@@ -345317,7 +345317,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "A coin in circulation at that time",
             speaker: "Rav (continued from 97a)",
-            text: "He gives him a coin that is in circulation at that time. Rashi explains that this means the time of repayment, since he undertook to give him a coin, and the old one is not a coin. Rashi adds that this applies where he lent him merchandise; if he lent him coins, the borrower pays him those that he lent.",
+            text: "The borrower gives the lender a coin that is in circulation at that time. Rashi explains that this means the time of repayment, since he undertook to give him a coin, and the old one is not a coin. Rashi adds that this applies where he lent him merchandise; if he lent him coins, the borrower pays him those that he lent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345332,7 +345332,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "\"Go spend it in Meishan\"",
             speaker: "Shmuel",
-            text: "The borrower can say to him, \"Go spend it in Meishan\".",
+            text: "The borrower can repay with the old coin and say to the lender, \"Go spend it in Meishan\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345374,7 +345374,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A teaching about redeeming onto coins",
             speaker: "Rava to Rav Nachman, citing a teaching",
-            text: "One may not redeem onto coins that are not in circulation. How so? If he had kozviyot coins of Jerusalem, or coins of the early kings, he may not redeem onto them. Rashi explains that this is about second tithe, and that kozviyot are coins of ben Koziva. He also brings another version, \"kozviyot, or those of Jerusalem\", in which these are two separate kinds of coin.",
+            text: "One may not redeem onto coins that are not in circulation. How so? If he had kozviyot coins of Jerusalem, or coins of the early kings, he may not redeem onto them. Rashi explains that this is about second tithe, and that kozviyot are coins of ben Koziva. He also brings another version, \"kozviyot, or those of Jerusalem\", in which kozviyot are coins of Keziv, and these are two separate kinds of coin.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345401,7 +345401,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "But later coins are allowed",
             speaker: "Rava",
-            text: "It follows that onto coins of later kings that are similar to those of the early ones, he may redeem. Rashi explains that these are used in another province but not here, and that he may redeem onto them even though he has no way to go there. This is difficult for Rav Nachman.",
+            text: "It follows that onto coins of later kings that are similar to those of the early ones, he may redeem. Rashi explains that these are used in another province but not here, and that he may redeem onto them even though he has no way to go there. This is difficult for Rav Nachman, who said that Shmuel's statement does not hold for one who has no way to go there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345422,7 +345422,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The kingdoms are not particular",
             speaker: "Rav Nachman",
-            text: "Here we are dealing with a case where the kingdoms are not particular with one another.",
+            text: "Here we are dealing with a case where the kingdoms are not particular with one another. So the teaching can allow the coins even for one who has no way to go to the other province. Shmuel spoke of kingdoms that are particular, and Rashi explains that there the lender cannot show the coins here in public to people from Meishan.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345563,7 +345563,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Coins of here and coins of Babylonia: redeeming second tithe",
-          whats: "The Gemara brings another teaching: one may not redeem onto coins of here when they are in Babylonia, nor onto coins of Babylonia when they are here, but one may redeem onto coins of Babylonia when they are in Babylonia. Rashi explains that this is about second tithe, that \"here\" is Jerusalem, and that \"they\" are the coins and their owners. The first case is a difficulty, since the owner will in the end go up there, and still he may not redeem onto those coins. The Gemara answers that the kingdoms are particular with one another, and Rashi explains that they are extremely particular and do search. Then what use are Babylonian coins in Babylonia? One can buy an animal with them and bring it up to Jerusalem. The Gemara then asks from a teaching that it was instituted that the coins should circulate in Jerusalem, and Rabbi Zeira distinguishes between a time when Israel's hand is strong over the nations and a time when the nations' hand is strong over them.",
+          whats: "The Gemara brings another teaching: one may not redeem onto coins of here when they are in Babylonia, nor onto coins of Babylonia when they are here, but one may redeem onto coins of Babylonia when they are in Babylonia. Rashi explains that this is about second tithe, that \"here\" is Jerusalem, and that \"they\" are the coins and their owners. The first case is a difficulty for Shmuel, who lets a borrower repay with a coin used elsewhere if the lender has a way to go there, since the owner will in the end go up there, and still he may not redeem onto those coins. The Gemara answers that the kingdoms are particular with one another, and Rashi explains that they are extremely particular and do search. Then what use are Babylonian coins in Babylonia? One can buy an animal with them and bring it up to Jerusalem. The Gemara then asks from a teaching that it was instituted that the coins should circulate in Jerusalem, and Rabbi Zeira distinguishes between a time when Israel's hand is strong over the nations, when the coins circulate there, and a time when the nations' hand is strong over Israel.",
           hint: "If the owner will in the end go up to Jerusalem, why can he not redeem in Babylonia onto coins of here?"
         },
         learning: {
@@ -345623,7 +345623,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Even though he will go up there",
             speaker: "Gemara",
-            text: "In any case it teaches that one may not redeem onto coins of here when they are in Babylonia, even though in the end he will go up there. Rashi explains that money found in one's hand is required, and that these coins are not called coins in circulation even though he has a way to go to the place where they are used.",
+            text: "In any case it teaches that one may not redeem onto coins of here when they are in Babylonia, even though in the end he will go up there. Rashi explains that money found in one's hand is required, and that these coins are not called coins in circulation even though he has a way to go to the place where they are used. This is an objection to Shmuel, who, as Rav Nachman explained him, lets a borrower repay with a coin that is used elsewhere when the lender has a way to go there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345644,7 +345644,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The kingdoms are particular",
             speaker: "Gemara",
-            text: "Here we are dealing with a case where the kingdoms are particular with one another. Rashi explains that they are extremely particular, and search and check.",
+            text: "Here we are dealing with a case where the kingdoms are particular with one another. Rashi explains that they are extremely particular, and search and check. Shmuel spoke of a case where they do not search, and so the coins can be brought with difficulty.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345707,7 +345707,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Coins were to circulate in Jerusalem",
             speaker: "Gemara, citing a baraita",
-            text: "But was it not taught that they instituted that the coins should circulate in Jerusalem for this reason? Rashi explains the question: why then was it taught above that one may not redeem onto coins of Babylonia when they are here?",
+            text: "But was it not taught that they instituted that the coins should circulate in Jerusalem \"for this reason\"? The reason itself is not spelled out in these lines. Rashi explains the question: why then was it taught above that one may not redeem onto coins of Babylonia when they are here?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345728,7 +345728,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Two different times",
             speaker: "Rabbi Zeira",
-            text: "It is not difficult. One is at a time when Israel's hand is strong over the nations of the world, and the other is at a time when the hand of the nations of the world is strong over them.",
+            text: "It is not difficult. The teaching that the coins circulate in Jerusalem is about a time when Israel's hand is strong over the nations of the world. The teaching that one may not redeem onto coins of Babylonia in Jerusalem is about a time when the hand of the nations is strong over Israel.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -345800,7 +345800,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does Rabbi Zeira answer the question from the teaching that coins should circulate in Jerusalem?",
-            answer: "The teachings speak of different times: one when Israel's hand is strong over the nations, and one when the nations' hand is strong over them.",
+            answer: "The teachings speak of different times: the coins circulate in Jerusalem when Israel's hand is strong over the nations, and one may not redeem onto Babylonian coins there when the nations' hand is strong over Israel.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346041,7 +346041,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "They added to the coin",
             speaker: "Rava to Rav Chisda",
-            text: "If one lends to another on the coin, and they added to it, what is the law? Rashi explains that this is asked according to Rav, who says that he gives him a coin of that time.",
+            text: "If one lends to another on the coin, and they added to it, making the coin larger, what is the law? Rashi explains that this is asked according to Rav, who says that the borrower gives the lender a coin of that time.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346062,7 +346062,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A coin in circulation at that time",
             speaker: "Rav Chisda",
-            text: "He gives him a coin that is in circulation at that time. Rashi explains: at the time of repayment.",
+            text: "The borrower gives the lender a coin that is in circulation at that time. Rashi explains: at the time of repayment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346113,7 +346113,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The produce has become cheaper",
             speaker: "Speaker not named",
-            text: "But the produce has become cheaper. Rashi explains that this is measured by this coin, so the one who receives it gains from the addition, and it is interest.",
+            text: "This is an objection to Rav Chisda's answer: but the produce has become cheaper. Rashi explains that this is measured by this coin, so the lender who receives it gains from the addition, and it is interest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -346128,7 +346128,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Was it because of the coin?",
             speaker: "Rav Ashi",
-            text: "We look: if it became cheaper because of the coin, we deduct for him. The statement continues past the foot of the amud.",
+            text: "We look: if the produce became cheaper because of the coin, we deduct for the borrower. The statement continues past the foot of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398518,7 +398518,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Must a claim wait until a child grows up?",
-          whats: "The amud opens with the end of a question about witnesses heard in the absence of a litigant. Rashi explains that a minor is treated as if he were not there. The reply quotes a teaching: whether adults or minors, they are liable. The one who quotes it is told that the dispute of Sumakhos is at his side, and he protests: has the whole world lined up with Sumakhos to take away what is mine? The matter reaches Rabbi Abbahu, who cites Rabbi Oshaya: a child who went into another person's field with his slaves and said \"It is mine\" is removed at once, and he can bring witnesses when he grows up. The Gemara rejects the comparison. That child had no holding from his father, but where a child does have a holding from his father, he is not removed.",
+          whats: "The amud opens with the end of a question about witnesses heard in the absence of a litigant. Rashi explains that a minor is treated as if he were not there. The reply quotes a teaching: whether adults or minors, they are liable. Rabbi Yirmeya, who quotes it, is told by Rabbi Avin that the dispute of Sumakhos is at his side, and he protests: has the whole world lined up with Sumakhos to take away what is mine? The matter reaches Rabbi Abbahu, who cites Rabbi Oshaya: a child who went into another person's field with his slaves and said \"It is mine\" is removed at once, and he can bring witnesses when he grows up. The Gemara rejects the comparison. That child had no holding from his father, but where a child does have a holding from his father, he is not removed.",
           hint: "When a child holds disputed property, does it matter whether his father held it before him?"
         },
         learning: {
@@ -398566,7 +398566,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Adults or minors, they are liable",
             speaker: "Rabbi Yirmeya (continued from 112a)",
-            text: "And not? But it is taught: whether adults or minors, they are liable!",
+            text: "And not? But it is taught: whether adults or minors, they are liable! This is an objection to Rabbi Avin: if minors are liable, then witnesses must be accepted against a minor, even though he is considered as if he were not there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398587,7 +398587,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The dispute of Sumakhos",
             speaker: "Rabbi Avin (continued from 112a)",
-            text: "The dispute of Sumakhos is at your side.",
+            text: "The dispute of Sumakhos is at your side. This is said against Rabbi Yirmeya, not in his support: Sumakhos disagrees with the teaching he quoted. The background to this topic tells his view.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398629,7 +398629,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "The child in another person's field",
             speaker: "Rabbi Abbahu, citing Rav Yosef bar Chama in the name of Rabbi Oshaya",
-            text: "The matter came around to Rabbi Abbahu. He asked whether they had not heard Rabbi Oshaya's teaching: if a child seized with his slaves, went into another person's field and said \"It is mine\", we do not say, \"Let us wait until he grows up\". We take it from him at once, and when he grows up he can bring witnesses and we will see. Rashi explains that he took his slaves with him to help him.",
+            text: "The matter came around to Rabbi Abbahu. He asked whether they had not heard Rabbi Oshaya's teaching: if a child, using force with the help of his slaves, went into another person's field and said \"It is mine\", we do not say, \"Let us wait until he grows up\". We take it from him at once, and when he grows up he can bring witnesses and we will see. Rabbi Abbahu's point is that property is not left with a child just because he is still a child. Rashi explains that he took his slaves with him to help him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398641,7 +398641,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "bavakamma-112b-l04",
                 vilnaLine: 8,
-                note: "A child who seized with his slaves"
+                note: "A child who used force with the help of his slaves"
               },
               {
                 sourceType: "gemara",
@@ -398656,7 +398656,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "No holding from his father",
             speaker: "Gemara",
-            text: "Are the cases alike? There we take it from him, since he has no holding from his father. But where he does have a holding from his father, no.",
+            text: "Are the cases alike? There we take it from him, since he has no holding from his father. But where he does have a holding from his father, no. That is the case here: Rashi explains that this child has a holding from his father in the house.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398763,7 +398763,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Hearing witnesses when the other side is absent",
-          whats: "Rav Ashi reports Rabbi Shabtai's ruling that witnesses are accepted in the absence of a litigant, and Rabbi Yochanan wonders at it. Rabbi Yosei bar Chanina received it from him as applying to certain cases: he was ill, or his witnesses were ill, or his witnesses wanted to go overseas, and the other side was sent for and did not come. Rav Yehuda reports the same ruling from Shmuel. Mar Ukva says that Shmuel himself explained it to him: it applies when the court opened the case, sent for the litigant and he did not come. If the case was not opened, he can say that he is going to the great court. The Gemara asks why he cannot say this even after the case was opened, and Ravina answers that it speaks of one who holds a letter from the great court.",
+          whats: "Rav Ashi reports Rabbi Shabtai's ruling that witnesses are accepted in the absence of a litigant, and Rabbi Yochanan wonders at it. Rabbi Yosei bar Chanina received it as applying to certain cases: the one bringing the witnesses was ill, or his witnesses were ill, or his witnesses wanted to go overseas, and the other side was sent for and did not come. Rav Yehuda reports the same ruling from Shmuel. Mar Ukva says that Shmuel himself explained it to him: it applies when the court opened the case, sent for the litigant and he did not come. If the case was not opened, he can say that he is going to the great court. The Gemara asks why he cannot say this even after the case was opened, and Ravina answers that it speaks of one who holds a letter from the great court.",
           hint: "When can a court listen to witnesses although the other side is not there?"
         },
         learning: {
@@ -398841,7 +398841,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Illness or travel",
             speaker: "Rabbi Yosei bar Chanina",
-            text: "He received it from him as a case where he was ill, or his witnesses were ill, or his witnesses wanted to go overseas, and they sent for the other side and he did not come. Rashi explains \"ill\" as in danger of death: if not now, when?",
+            text: "Rabbi Yosei bar Chanina received this ruling as a case where the one bringing the witnesses was ill, or his witnesses were ill, or his witnesses wanted to go overseas, and they sent for the other side and he did not come. Rashi explains \"ill\" as in danger of death: if not now, when?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398931,7 +398931,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A letter from the great court",
             speaker: "Ravina",
-            text: "This is where he holds a letter from the great court. Rashi explains that the opposing litigant holds it, and that it was sent by the great court to the court here.",
+            text: "This is where he holds a letter from the great court. Rashi explains that the opposing litigant holds it, and that the great court sent it to the court here to compel the one who does not come. So he cannot put off the case here by saying that he is going to the great court.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -398983,7 +398983,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does Ravina answer the objection that even after the case was opened the litigant could go to the great court?",
-            answer: "He says that it speaks of one who holds a letter from the great court. Rashi explains that the opposing litigant holds it.",
+            answer: "He says that it speaks of one who holds a letter from the great court. Rashi explains that the opposing litigant holds it. It was sent to the court here to compel the one who does not come.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399082,7 +399082,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "The owner stands by his ox",
             speaker: "Rav Sheshet, to Rabbi Yosei bar Abbahu",
-            text: "I will explain to you Rabbi Yochanan's reason. The verse says, \"and its owner was warned, and he did not guard it\". The Torah said: let the owner of the ox come and stand by his ox.",
+            text: "I will explain to you Rabbi Yochanan's reason. The verse says, \"and its owner was warned, and he did not guard it\". The Torah said: let the owner of the ox come and stand by his ox. In the same way, Rabbi Yochanan holds that the litigant should be there when the document is confirmed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399136,7 +399136,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "\"Give me time\"",
             speaker: "Rava",
-            text: "If he said, \"Give me time until I bring witnesses and undermine the document\", we give it to him. If he came, he came. If he did not come, we wait for him Monday, Thursday and Monday. Rashi explains that courts sit regularly in the towns on these days, by an enactment of Ezra.",
+            text: "If the borrower said, \"Give me time until I bring witnesses and undermine the document\", we give it to him. If he came, he came. If he did not come, we wait for him Monday, Thursday and Monday. Rashi explains that courts sit regularly in the towns on these days, by an enactment of Ezra.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399178,7 +399178,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Why the court waits each time",
             speaker: "Gemara, continuing from Rava's ruling",
-            text: "In the first thirty days we do not go to his property, since we say he is busy getting money and borrowing. In the middle thirty too, since perhaps he did not find where to borrow and is busy selling. In the last thirty too, since the buyer himself is busy getting the money.",
+            text: "In the first thirty days we do not go to his property, since we say the borrower is busy getting money and borrowing. In the middle thirty too, since perhaps he did not find where to borrow and is busy selling. In the last thirty too, since the buyer himself is busy getting the money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399343,7 +399343,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "What the adrachta covers, and whether the borrower is told",
-          whats: "The Gemara says that an adrachta is written on land but not on movable property. The lender might seize and use up the movable property, and if the borrower then brings witnesses and undermines the document, he will find nothing to collect. A suggestion that it is written on movable property if the lender has land is rejected: we are concerned that it may lose value. When an adrachta is written we inform him, if he is near but not if he is far. A further suggestion is to wait twelve months if he is far but has relatives, or if caravans go and return, as Ravina waited in the case of Mar Acha. The Gemara rejects this too: in that case he was a forceful man, and the adrachta could not have been taken back from him. Here the wait is only until an agent goes on Tuesday and comes on Wednesday, and on Thursday he stands in judgment.",
+          whats: "The Gemara says that an adrachta is written on land but not on movable property. The lender might seize and use up the movable property, and if the borrower then brings witnesses and undermines the document, he will find nothing to collect. A suggestion that it is written on movable property if the lender has land is rejected: we are concerned that the lender's land may lose value. When an adrachta is written we inform the borrower, if he is near but not if he is far. A further suggestion is to wait twelve months if he is far but has relatives, or if caravans go and return, as Ravina made the lender Mar Acha wait. The Gemara rejects this too: in that case he was a forceful man, and the adrachta could not have been taken back from him. Here the wait is only until an agent goes on Tuesday and comes on Wednesday, and on Thursday he stands in judgment.",
           hint: "How long does the court wait in order to tell a borrower that his property can now be collected?"
         },
         learning: {
@@ -399409,7 +399409,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "If the lender has land",
             speaker: "Gemara (rejected in the next step)",
-            text: "If the lender has land, we write it.",
+            text: "If the lender has land, we write it on the borrower's movable property too. The borrower would then have something to collect from.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399430,7 +399430,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "It may lose value",
             speaker: "Gemara",
-            text: "That is not so. We do not write an adrachta on movable property even though he has land, since we are concerned that it may lose value. Rashi explains that the lender's land may lie untilled and be worth less.",
+            text: "That is not so. We do not write an adrachta on movable property even though the lender has land, since we are concerned that this land may lose value. Rashi explains that the lender's land may lie untilled and be worth less.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399451,7 +399451,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "We inform him",
             speaker: "Gemara",
-            text: "When we write an adrachta we inform him. This applies when he is near, but when he is far, no.",
+            text: "When we write an adrachta we inform the borrower. This applies when he is near, but when he is far, no.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399493,7 +399493,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "Ravina and Mar Acha",
             speaker: "Gemara, citing an act of Ravina",
-            text: "This is like the case where Ravina waited twelve months for Mar Acha, until a caravan went to Bei Chozai and came back. Rashi explains that Mar Acha was owed a debt and the borrower was not in the town.",
+            text: "This is like the case where Ravina made Mar Acha wait twelve months, until a caravan went to Bei Chozai and came back. Rashi explains that Mar Acha was the one who was owed a debt, and the borrower was not in the town.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399514,7 +399514,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "He was a forceful man",
             speaker: "Gemara",
-            text: "That is not so. There he was a forceful man, and if the adrachta had come into his hand it would not have been possible to take it from him.",
+            text: "That is not so. There Mar Acha was a forceful man, and if the adrachta had come into his hand it would not have been possible to take it from him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399535,7 +399535,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Tuesday, Wednesday, Thursday",
             speaker: "Gemara",
-            text: "But here we wait for him only until an agent goes on Tuesday and comes on Wednesday, and on Thursday he stands in judgment.",
+            text: "But here we wait for the borrower only until an agent goes on Tuesday and comes on Wednesday, and on Thursday the borrower stands in judgment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -399562,7 +399562,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "If the lender owns land, the adrachta may be written on the borrower's movable property.",
-            correction: "The Gemara brings this and rejects it: \"that is not so\". It is not written on movable property even though he has land, since that may lose value."
+            correction: "The Gemara brings this and rejects it: \"that is not so\". It is not written on movable property even though the lender has land, since that land may lose value."
           },
           {
             misconception: "Ravina's twelve months are how long a court waits for any borrower who is far away.",
@@ -399727,7 +399727,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A woman or neighbors",
             speaker: "Ravina",
-            text: "We give a time through the mouth of a woman and through the mouth of neighbors. Rashi explains that a day for judgment is set for him through a woman who is going to him on her way or through his neighbors, and we rely on them to deliver the message.",
+            text: "We give a time through the mouth of a woman and through the mouth of neighbors. Rashi explains that a day for judgment is set for him through a woman who is going to him on her way or through his neighbors, and we rely on them to deliver the message. Rashi adds that if he does not come, the court holds him to be insolent and excommunicates him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -400535,9 +400535,9 @@ const DAF_CONTENT = {
           coreTension: "A message was sent, but the people who carried it may have left it to the court or forgotten it. And a man against whom a writ was written may give his word before he has acted.",
           coreMove: "For the summons, the amud lists reasons why the messengers may not have told him. For the writ, Rava asks for the act itself, and the Gemara answers that for a man who did not obey the ruling, saying \"I will obey\" is enough.",
           resolution: "The summons is not relied on if the man is in town, if he passes the door of the court, or if he does not come home that day. A writ for not coming to court is not torn up until he comes. Against Rava, the Gemara says that once a man who did not obey the ruling says \"I will obey\", the writ is torn up.",
-          ahaMoment: "Being near the court makes this summons weaker, not stronger: the messengers may think that the court has already told him.",
+          ahaMoment: "Passing the door of the court makes this summons weaker, not stronger: the messengers may think that the court has already told him.",
           learningBlocker: "The Gemara's words \"it is not so\" come after both of Rava's statements. Rashi explains them about the man who did not obey the ruling: perhaps he has no money now. But for one who does not come to court, as long as he does not come it is contempt.",
-          memoryAnchor: "\"I will obey\": and the writ is torn up.",
+          memoryAnchor: "\"I will obey\": and the writ for not obeying is torn up.",
           takeaway: {
             type: "legal_principle",
             text: "Once a man who did not obey the ruling says \"I will obey\", the Gemara says that the writ against him is torn up. Rashi explains that perhaps he has no money now."
@@ -400563,7 +400563,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "If he is in town",
             speaker: "Ravina (continued from 112b)",
-            text: "But if he is in town, no, for we say: perhaps they did not tell him, because they say that the court's agent found him and told him. Rashi explains: we do not ostracize him, for the woman and the neighbors do not carry out their errand. Rather, we send him another message after it.",
+            text: "But if the man is in town, no, we do not rely on a summons left with a woman or with neighbors. For we say: perhaps they did not tell him, because they say that the court's agent found him and told him. Rashi explains: we do not ostracize him, for the woman and the neighbors do not carry out their errand. Rather, we send him another message after it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -400584,7 +400584,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "If he passes the court's door",
             speaker: "Ravina (continued from 112b)",
-            text: "This was said only if he does not pass the door of the court. If he does pass it, no, for they say that the court found him and told him. Rashi explains that when he comes to his house, his way is not by the door of the court.",
+            text: "This was said only if he does not pass the door of the court. If he does pass it, no, for the neighbors say that the court found him and told him. Rashi explains that the summons is relied on when the man's way home is not by the door of the court.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -400605,7 +400605,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "If he does not come home that day",
             speaker: "Ravina (continued from 112b)",
-            text: "This was said only if he comes home that day. If he does not come home that day, no: say that they forgot. Rashi explains that they forgot their errand before that man returned home.",
+            text: "This was said only if he comes home that day. If he does not come home that day, no: say that the messengers forgot. Rashi explains that they forgot their errand before that man returned home.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -400680,7 +400680,7 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "If a man lives near and passes the court's door, a message left with his neighbors is surely good enough.",
+            misconception: "If a man's way passes the court's door, a message left with his neighbors is surely good enough.",
             correction: "The amud says the opposite: if he passes the door of the court, the neighbors may think that the court found him and told him."
           }
         ],
@@ -400761,14 +400761,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Setting court dates: Monday, Thursday and Monday",
-          whats: "Rav Chisda says that the court sets a date for Monday, Thursday and Monday, and writes the writ on the next day. Rav Asi visits Rav Kahana and sees that a woman was summoned in the evening and a writ was written against her in the morning. He asks whether Rav Kahana does not agree with Rav Chisda. Rav Kahana answers that the three dates are for a man, who may be held back and not be in town, but a woman who is in town and does not come is rebellious. Rav Yehuda lists times when no date is given: in Nisan, in Tishrei, on the eve of a Festival and on the eve of Shabbat. Rav Nachman adds that no date is given to those who come for the kallah (Rashi: to hear the lecture) or for the Festival gathering while it is on. The Gemara adds that now, when there are deceivers, we are concerned.",
+          whats: "Rav Chisda says that the court sets a date for Monday, Thursday and Monday, and writes the writ on the next day. Rav Asi visits Rav Kahana and sees that a woman was summoned in the evening and a writ was written against her in the morning. He asks whether Rav Kahana does not agree with Rav Chisda. Rav Kahana answers that the three dates are for a man, who may be held back and not be in town, but a woman who is in town and does not come is rebellious. Rav Yehuda lists times when no date is given: in Nisan, in Tishrei, on the eve of a Festival and on the eve of Shabbat. Rav Nachman adds that no date is given to those who come for the kallah (Rashi: to hear the lecture) or for the Festival gathering while it is on. The Gemara adds that now, when there are deceivers, we are concerned, and so a date is given even to those who come to learn.",
           hint: "How many chances does a person get to come to court before a writ is written, and does everyone get the same number?"
         },
         learning: {
           learnerQuestion: "How does the court choose the dates on which it calls a person to come?",
           coreTension: "The court wants the person to come, but he may be held back, busy with the work of Shabbat, or taking part in a gathering for learning.",
           coreMove: "Each Sage names a limit: three dates before a writ, times when no date is given, and people who are not called while they are gathered to learn.",
-          resolution: "Rav Chisda's three dates stand for a man, and Rav Kahana explains why the woman was treated differently. In Nisan or Tishrei a date may be set for after the month, but on the eve of Shabbat no date is set even for after it. About those who come to learn, the Gemara says that now that there are deceivers, we are concerned.",
+          resolution: "Rav Chisda's three dates stand for a man, and Rav Kahana explains why the woman was treated differently. In Nisan or Tishrei a date may be set for after the month, but on the eve of Shabbat no date is set even for after it. About those who come to learn, the Gemara says that now that there are deceivers, we are concerned, and so they too are given a date.",
           ahaMoment: "The eve of Shabbat is stricter than Nisan and Tishrei. During those months a date can be set for later, but on the eve of Shabbat it cannot.",
           learningBlocker: "Rav Yehuda's list mixes two questions: for which days a date is given, and on which days a later date may be set.",
           memoryAnchor: "Monday, Thursday, Monday, and the writ on the next day.",
@@ -400800,7 +400800,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Three dates",
             speaker: "Rav Chisda",
-            text: "We set a date for Monday, Thursday and Monday: a date, and a date after a date, and on the next day we write. Rashi explains that all that day the court waits in case he comes.",
+            text: "We set a date for Monday, Thursday and Monday: a date, and a date after a date, and on the next day we write. Rashi explains that each further date is set only if he did not come on the one before, and that all the last day the court waits in case he comes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -400962,7 +400962,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Now that there are deceivers",
             speaker: "Gemara",
-            text: "And now that there are deceivers, we are concerned.",
+            text: "And now that there are deceivers, we are concerned. This limits Rav Nachman's ruling: now a date is given even to those who come to learn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401066,7 +401066,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Giving it back for their father's honor: a cow, a donkey, a bed, a table",
-          whats: "The Gemara quotes the words \"if it was something that has a guarantee, he is liable to pay\". Rabbi taught his son Rabbi Shimon that this does not mean something that has an actual guarantee. Even for a cow that one plows with, or a donkey that one drives from behind, the children must return it because of the honor of their father. Rav Kahana asks Rav about a bed that one lies on and a table that one eats at. Rav answers with a verse: \"Give to a wise man, and he will become wiser still\". Rashi explains the answer: as with a cow and a donkey, so with a bed and a table.",
+          whats: "The Gemara quotes the words of the Mishnah about children and the honor of their father: \"if it was something that has a guarantee, he is liable to pay\". Rabbi taught his son Rabbi Shimon that this does not mean only something that has an actual guarantee. Even for a cow that one plows with, or a donkey that one drives from behind, the children must return it to its owner because of the honor of their father. Rav Kahana asks Rav about a bed that one lies on and a table that one eats at. Rav answers with a verse: \"Give to a wise man, and he will become wiser still\". Rashi explains the answer: as with a cow and a donkey, so with a bed and a table.",
           hint: "If things that everyone sees must be returned for the father's honor, what about things that stay inside the house?"
         },
         learning: {
@@ -401096,7 +401096,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Something with a guarantee",
             speaker: "Gemara, quoting the Mishnah",
-            text: "If it was something that has a guarantee, he is liable to pay.",
+            text: "The Gemara quotes the Mishnah: if it was something that has a guarantee, he is liable to pay. The next lines show that this is about children who return a thing because of the honor of their father.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401111,7 +401111,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "Even a cow and a donkey",
             speaker: "Rabbi, to his son Rabbi Shimon",
-            text: "It does not mean something that has an actual guarantee. Rather, even a cow that one plows with, or a donkey that one drives from behind, the children must return because of the honor of their father.",
+            text: "It does not mean only something that has an actual guarantee. Rather, even a cow that one plows with, or a donkey that one drives from behind, the children must return to its owner because of the honor of their father.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401315,7 +401315,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Giving a dinar and taking change",
             speaker: "Baraita",
-            text: "But one may give him a dinar, and he gives him the rest. Rashi explains that the man owes customs worth half a dinar and has no small coins. He may take the change, since he is like one who rescues it from the collector's hand.",
+            text: "But one may give the collector a dinar, and the collector gives him the rest. Rashi explains that the man owes customs worth half a dinar and has no small coins. He may take the change, since he is like one who rescues it from the collector's hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401330,7 +401330,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The law of the kingdom",
             speaker: "Gemara",
-            text: "About customs collectors: did Shmuel not say that the law of the kingdom is the law? Rashi explains that a collector who received the customs from the king for a fixed yearly sum is not a robber.",
+            text: "The Mishnah treats the money in the box of customs collectors as something one may not use. But did Shmuel not say that the law of the kingdom is the law? Rashi explains that a collector who received the customs from the king for a fixed yearly sum is not a robber.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401375,7 +401375,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "A second version: kilayim",
             speaker: "Gemara",
-            text: "Some teach it about this: a person may not wear kilayim, even over ten garments, to evade customs with it. This Mishnah is not like Rabbi Akiva.",
+            text: "Some teach it about this: a person may not wear kilayim, even over ten garments, to evade customs with it. This Mishnah is not like Rabbi Akiva. Rashi explains that he evades the customs by wearing the kilayim.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401417,7 +401417,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The kilayim side is understood",
             speaker: "Gemara",
-            text: "As for kilayim, they disagree about this: one holds that an act done without intending it is permitted, and the other holds that it is forbidden. Rashi explains that the man does not intend the enjoyment of wearing the garment, but to evade customs with it.",
+            text: "As for kilayim, they disagree about this: Rabbi Akiva, who permits, holds that a result that a person does not intend is permitted, and the one who forbids holds that it is forbidden. The man does mean to wear the garment, but Rashi explains that he does not intend the enjoyment of wearing the garment, but to evade customs with it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401438,7 +401438,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "But evading customs?",
             speaker: "Gemara",
-            text: "But is it permitted to evade customs? Did Shmuel not say that the law of the kingdom is the law? Rashi explains that one would be robbing the Jewish collector, who received the customs lawfully from the king.",
+            text: "This is an objection to Rabbi Akiva's words: is it permitted to evade customs? Did Shmuel not say that the law of the kingdom is the law? Rashi explains that one would be robbing the Jewish collector, who received the customs lawfully from the king.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401480,7 +401480,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "A third version: vows",
             speaker: "Gemara",
-            text: "And some teach it about this: one may vow to murderers, to robbers and to customs collectors that the goods are terumah or belong to the king's house, even though they are not terumah and not the king's.",
+            text: "And some teach it about this: one may vow to murderers, to robbers and to customs collectors that the goods are terumah or belong to the king's house, even though they are not terumah and not the king's. Rashi gives the words of such a vow: \"Konam (forbidden by a vow) be all fruits to me if this grain does not belong to the king's house.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401507,7 +401507,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Vowing to customs collectors",
             speaker: "Gemara",
-            text: "To customs collectors? Did Shmuel not say that the law of the kingdom is the law?",
+            text: "May one vow this way to customs collectors too? Did Shmuel not say that the law of the kingdom is the law?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401588,7 +401588,7 @@ const DAF_CONTENT = {
           },
           {
             question: "In the version about kilayim, what does the Gemara understand easily, and what does it find difficult?",
-            answer: "It understands the dispute about kilayim, over an act done without intending it. It finds it difficult that evading customs is permitted, since the law of the kingdom is the law.",
+            answer: "It understands the dispute about kilayim, over a result that a person does not intend. It finds it difficult that evading customs is permitted, since the law of the kingdom is the law.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401635,7 +401635,7 @@ const DAF_CONTENT = {
         display: {
           title: "Rav Ashi: a non-Jewish customs collector, and the sanctification of God's name",
           whats: "Rav Ashi says that the customs collector under discussion is a non-Jew, and brings a baraita about a Jew and a non-Jew who come to judgment. The printed page says there: a non-Jew who takes by force. Rabbi Yishmael says: if you can rule in the Jew's favor by Jewish law or by the law of the non-Jews, do so and tell the other that this is the law; if not, one comes at him in a roundabout way. Rabbi Akiva says that one does not, because of the sanctification of God's name. The Gemara infers that where God's name is not involved, Rabbi Akiva too would allow it. It then asks: is robbing a non-Jew permitted? In a baraita, Rabbi Shimon reports that Rabbi Akiva taught that it is forbidden, from the verse \"after he is sold, he shall have redemption\". The amud ends in the middle of this teaching.",
-          hint: "If Rabbi Akiva taught that robbing a non-Jew is forbidden, how can roundabout ways against a non-Jew ever be allowed?"
+          hint: "If Rabbi Akiva taught that robbing a non-Jew is forbidden, can we infer that he allows roundabout ways where God's name is not involved?"
         },
         learning: {
           learnerQuestion: "Does Rabbi Akiva object to roundabout ways against a non-Jew only because of the sanctification of God's name, or is robbing a non-Jew forbidden in itself?",
@@ -401670,7 +401670,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "A non-Jewish customs collector",
             speaker: "Rav Ashi",
-            text: "It is about a non-Jewish customs collector. Rashi explains that there is no concern about robbing him where God's name is not desecrated, since he does not understand that the man is lying.",
+            text: "Rav Ashi gives another answer to the objection from Shmuel's words that the law of the kingdom is the law: it is about a non-Jewish customs collector. Rashi explains that there is no concern about robbing him where God's name is not desecrated, since he does not understand that the man is lying.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401712,7 +401712,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Not in a roundabout way",
             speaker: "Rabbi Akiva, in a baraita",
-            text: "One does not come at him in a roundabout way, because of the sanctification of God's name.",
+            text: "One does not come at the non-Jew in a roundabout way, because of the sanctification of God's name.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401733,7 +401733,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Where God's name is not involved",
             speaker: "Gemara",
-            text: "And for Rabbi Akiva, the reason is that there is sanctification of God's name. So where there is no sanctification of God's name, one does come at him in that way.",
+            text: "And for Rabbi Akiva, the reason is that there is sanctification of God's name. So where there is no sanctification of God's name, one does come at the non-Jew in a roundabout way.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -401748,7 +401748,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Is robbing a non-Jew permitted?",
             speaker: "Gemara",
-            text: "And is robbing a non-Jew permitted? But it is taught in a baraita that it is forbidden.",
+            text: "This is an objection to the inference: is robbing a non-Jew permitted? But it is taught in a baraita that Rabbi Akiva himself derived that it is forbidden.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405205,7 +405205,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "One witness in a village court and in a government court",
-          whats: "The amud opens in the middle of a reason: \"on the word of one\". Rashi explains that he turns out to have made the other lose unlawfully. The Gemara limits what was said. It was said only of one witness, not of two. Even of one, it was said only about the courts of the magista, which Rashi explains as villagers who do not know how to judge. In the government court they too only impose an oath on the word of one. Rav Ashi then reports a question raised in the study house of Rav Huna about an important person who is relied on like two witnesses. The question is left standing.",
+          whats: "The amud opens in the middle of a reason: \"on the word of one\". Rashi explains that the witness turns out to have made the other person lose unlawfully. The Gemara limits what was said. It was said only of one witness, not of two. Even of one, it was said only about the courts of the magista, which Rashi explains as villagers who do not know how to judge. In the government court they too only impose an oath on the word of one. Rav Ashi then reports a question raised in the study house of Rav Huna about an important person who is relied on like two witnesses. The question is left standing.",
           hint: "If a court will take money on one respected person's word, may that person testify there?"
         },
         learning: {
@@ -405235,7 +405235,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "On the word of one",
             speaker: "Gemara (continued from 113b)",
-            text: "The amud opens with the end of a reason: \"on the word of one\". Rashi explains that he turns out to have made the other lose unlawfully.",
+            text: "The amud opens with the end of a reason: \"on the word of one\". Rashi explains that the witness turns out to have made the other person lose unlawfully.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405313,7 +405313,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Unable to get out of it",
             speaker: "Rav Ashi, reporting from the study house of Rav Huna",
-            text: "Or perhaps, since this is an important person, they cannot get away from them, and may testify.",
+            text: "Or perhaps, since this is an important person, they cannot get out of testifying, and so they may testify.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405523,7 +405523,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "A lion on the border",
             speaker: "Gemara",
-            text: "Rather, he is told, \"You have set a lion on my border\". He is excommunicated until he accepts on himself all harm that comes on account of it.",
+            text: "Rather, the seller is told, \"You have set a lion on my border\". He is excommunicated until he accepts on himself all harm that comes on account of it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405652,7 +405652,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A donkey or a garment given in exchange",
             speaker: "Mishnah",
-            text: "If customs collectors took his donkey and gave him another, or bandits took his garment and gave him another, these are his, because the owners despair of them. Rashi explains that presumably they despaired at once, and this person acquired them through despair together with a change of possession.",
+            text: "If customs collectors took his donkey and gave him another, or bandits took his garment and gave him another, these are his, because the owners of the donkey or garment that he was given despair of them. Rashi explains that presumably they despaired at once, and this person acquired them through despair together with a change of possession.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405778,7 +405778,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "He returns it to the first owners",
             speaker: "Baraita, explained by the Gemara",
-            text: "If he took it, he returns it to the first owners. He holds that despair alone does not acquire, and from the start it came into his hand in a forbidden way. Rashi says that this is about a donkey from the customs collectors, and that the baraita disagrees with the Mishnah. He explains that the customs collector did not acquire the donkey through the owners' despair alone, so it came into the hand of the second person, who was given it, in a forbidden way.",
+            text: "If a person took it, he returns it to the first owners. The author of the baraita holds that despair alone does not acquire, and from the start it came into his hand in a forbidden way. Rashi says that this is about a donkey from the customs collectors, and that the baraita disagrees with the Mishnah. He explains that the customs collector did not acquire the donkey through the owners' despair alone, so it came into the hand of the second person, who was given it, in a forbidden way.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405799,7 +405799,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "If he comes to return it",
             speaker: "Others, reporting the baraita",
-            text: "If he comes to return it, he returns it to the first owners. What is the reason? Despair alone does acquire. But if he says, \"I do not want money that is not mine\", he returns it to the first owners. Rashi describes one who comes to return it as a pious person.",
+            text: "The baraita says: if he comes to return it, he returns it to the first owners. What is the reason? Despair alone does acquire, so he does not have to return it. But if he says, \"I do not want money that is not mine\", he returns it to the first owners. Rashi explains that one who comes to return it is a pious person, and that he returns it to them and not to the customs collector.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405954,7 +405954,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "First version: a non-Jewish bandit",
             speaker: "Rav Ashi",
-            text: "On the words \"these are his, because the owners\": this was taught only of a non-Jewish bandit, but not of a Jewish bandit. The Gemara will reject this version.",
+            text: "On the words \"these are his, because the owners\": this rule, that the goods are his, was taught only of a non-Jewish bandit, but not of a Jewish bandit. The Gemara will reject this version.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -405990,7 +405990,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The opposite is more reasonable",
             speaker: "Rav Yosef",
-            text: "On the contrary, the opposite is more reasonable. With non-Jews, who judge with force, he does not despair. With a Jew, since they only speak, he despairs. Rashi explains that they say, \"Go out and give it to him\", and do not beat with sticks.",
+            text: "On the contrary, the opposite is more reasonable. With non-Jews, who judge with force, the owner does not despair. With a Jew, since they only speak, the owner despairs. Rashi explains that they say, \"Go out and give it to him\", and do not beat with sticks.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406032,7 +406032,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "The statement in its new place",
             speaker: "Gemara, giving the restated version",
-            text: "This was taught only of a non-Jew, because they judge with force. But with a Jewish bandit, since they only speak, he despairs.",
+            text: "This rule, that if it is not specified the goods are not his, was taught only of a non-Jew, because they judge with force. But with a Jewish bandit, since they only speak, he despairs.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406172,7 +406172,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The hides of a householder",
             speaker: "Mishnah, quoted by the Gemara",
-            text: "The hides of a householder: thought makes them able to become impure. Rashi explains that he decided to use them for something that needs no more work.",
+            text: "The hides of a householder: the thought of the one who has them makes them able to become impure. Rashi explains that he decided to use them for something that needs no more work.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406259,7 +406259,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "They disagree even where it is known",
             speaker: "Rabbah",
-            text: "Where it is known there is also a dispute. Rashi explains that for the first opinion with a robber, and for Rabbi Shimon with a thief, even despair we have heard is not despair.",
+            text: "Where it is known there is also a dispute. Rashi explains that for the first opinion with a robber, and for Rabbi Shimon with a thief, even despair we have heard is not despair. He gives the reason: at every moment the owner's mind is set on taking hold of the robber, or for Rabbi Shimon the thief, in court.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406274,7 +406274,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The Mishnah agrees with Ulla",
             speaker: "Abaye, to Rabbah",
-            text: "Do not disagree with Ulla, for we learned in the Mishnah like him: \"because the owners have not despaired\". The reason is that they have not despaired, but if they did, these are his.",
+            text: "Do not disagree with Ulla, for the Mishnah about the hides agrees with Ulla: \"because the owners have not despaired\". The reason is that they have not despaired, but if they did, the hides are the thief's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406444,7 +406444,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Whose view is the Mishnah?",
             speaker: "Gemara",
-            text: "We learned: \"If customs collectors took his donkey\" and so on. Whose view is this?",
+            text: "We learned: \"If customs collectors took his donkey\" and so on. Whose view is this? The Mishnah gives one rule for customs collectors and for bandits: what they gave the person is his.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406480,7 +406480,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "It fits Ulla",
             speaker: "Gemara",
-            text: "It is fine for Ulla, who says that where it is known he acquires. Here too it is known, and all agree.",
+            text: "It is fine for Ulla, who says that where it is known that the owners despaired, despair acquires. Here too it is known, and all agree.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406522,7 +406522,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "An armed bandit",
             speaker: "Gemara",
-            text: "It is about an armed bandit, and it is Rabbi Shimon. Rashi explains that he is a robber.",
+            text: "It is about an armed bandit, and it is Rabbi Shimon. Rashi explains that an armed bandit is a robber.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -406567,7 +406567,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The same question",
             speaker: "Gemara",
-            text: "Whose view is this? If it is the Rabbis, the robber is difficult. If it is Rabbi Shimon, the thief is difficult.",
+            text: "The baraita gives a thief and a robber the same law. Whose view is this? If it is the Rabbis, the robber is difficult. If it is Rabbi Shimon, the thief is difficult.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414346,7 +414346,7 @@ const DAF_CONTENT = {
   "116a": {
     canonicalRef: "Bava Kamma 116a",
     daf: "116a",
-    summary: "The amud opens with the dispute of Beit Shammai and Beit Hillel, whether what became impure must all be poured out or should be used for sprinkling, and Rabbi Yishmael son of Rabbi Yosei is told that his third decision does not decide. The Gemara then asks why one who agreed to a payment cannot say, \"I was joking with you\", and answers from a baraita about a man fleeing from prison and a ferryman: its first part seems to show that he can say so, and its last part, which is like our case, shows that he cannot. It explains why the Mishnah needs both of its cases, the loss by hand and the loss that comes by itself. Rav Kahana asks Rav about one who went down to save and whose own property came up by itself, and Rav says that from Heaven they had mercy on him. This is compared to Rav Safra, whose donkey was not eaten by the lion. Rabbi tells Rav that one who went down to save and did not save has only his wage, and an objection from the case of one who hires a worker begins at the foot of the amud.",
+    summary: "The amud opens with the dispute of Beit Shammai and Beit Hillel, whether wine that became impure must all be poured out or should be used for sprinkling, and Rabbi Yishmael son of Rabbi Yosei is told that his third decision does not decide. The Gemara then asks why one who agreed to a payment cannot say, \"I was joking with you\", and supports the question from the first part of a baraita about a man fleeing from prison and a ferryman. It answers that our case is like the last part of that baraita, where the wage is paid in full. It explains why the Mishnah needs both of its cases, the loss by hand and the loss that comes by itself. Rav Kahana asks Rav about one who went down to save and whose own property came up by itself, and Rav says that from Heaven they had mercy on him. This is compared to Rav Safra, whose donkey was not eaten by the lion. Rabbi tells Rav that one who went down to save and did not save has only his wage, and an objection from the case of one who hires a worker begins at the foot of the amud.",
     sugyot: [
       {
         id: "bavakamma-116a-s01",
@@ -414361,7 +414361,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Pour it all out, or use it for sprinkling?",
-          whats: "The amud opens in the middle of a dispute. One side says that it must all be poured out, and Beit Hillel say that it should be used for sprinkling. Rabbi Yishmael son of Rabbi Yosei offers to decide: in the house it should be used for sprinkling, and in the field it must all be poured out. Another version of his words divides between old, which should be used for sprinkling, and new, which must all be poured out. They answered him that a third decision does not decide.",
+          whats: "The amud opens in the middle of a dispute about wine that became impure. Beit Shammai say that it must all be poured out, and Beit Hillel say that it should be used for sprinkling. Rabbi Yishmael son of Rabbi Yosei offers to decide: in the house it should be used for sprinkling, and in the field it must all be poured out. Another version of his words divides between old, which should be used for sprinkling, and new, which must all be poured out. They answered him that a third decision does not decide.",
           hint: "When two sides disagree and a third person offers a middle position, does that settle the dispute?"
         },
         learning: {
@@ -414373,7 +414373,7 @@ const DAF_CONTENT = {
             type: "conceptual",
             text: "Rabbi Yishmael son of Rabbi Yosei wanted to decide between the two views, and was told that a third decision does not decide."
           },
-          ahaMoment: "Rashi describes what would have counted: if each side had said that its rule applies both in the house and in the field, one who agreed with one side about the house and with the other about the field would be deciding between them.",
+          ahaMoment: "Rashi describes what would have counted: if each side had said that its rule applies both in the house and in the field, one who agreed with one side about the house and with the other about the field would be deciding between them. On each point there would then be two against one, and the majority is followed.",
           learningBlocker: "The word \"decide\" can sound as if the matter is now settled. The reply to him says that it is not.",
           memoryAnchor: "House or field, old or new: a third decision does not decide."
         },
@@ -414391,7 +414391,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Pour it all out",
             speaker: "Beit Shammai (continued from 115b)",
-            text: "It must all be poured out. Rashi explains: all of it together.",
+            text: "The wine that became impure must all be poured out. Rashi explains: all of it together.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414406,7 +414406,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Use it for sprinkling",
             speaker: "Beit Hillel",
-            text: "It should be used for sprinkling.",
+            text: "The impure wine should be used for sprinkling, and need not be poured out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414442,7 +414442,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Old and new",
             speaker: "Another version of Rabbi Yishmael son of Rabbi Yosei's words",
-            text: "Some say that he divided this way: when it is old, it should be used for sprinkling, and when it is new, it must all be poured out.",
+            text: "Some say that he divided this way: when the wine is old, it should be used for sprinkling, and when it is new, it must all be poured out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414546,14 +414546,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"I was joking with you\": when is a promised payment binding?",
-          whats: "The Gemara quotes the words \"if he said to him: I will save yours\", etc., and asks why the other cannot answer, \"I was joking with you\". It brings a baraita: one who was fleeing from prison and said to a ferryman, \"take a dinar and take me across\", owes him only his wage. The Gemara answers that our case is like the end of that baraita: if he said, \"take this dinar as your wage and take me across\", he gives him his wage in full. What is the difference between the two parts? Rami bar Chama says that the case is a fisherman, who can say, \"you made me lose fish worth a zuz\". Rashi explains that in our Mishnah too, the loss is evident.",
+          whats: "The Gemara quotes the words \"if he said to him: I will save yours\", etc. One man pours out his own wine to save another person's goods, after stating that he will be paid its value. The Gemara asks why the owner of the goods cannot answer, \"I was joking with you\". It brings a baraita: one who was fleeing from prison and said to a ferryman, \"take a dinar and take me across\", owes him only his wage. The Gemara answers that our case is like the end of that baraita: if he said, \"take this dinar as your wage and take me across\", he gives him his wage in full. What is the difference between the two parts? Rami bar Chama says that the case is a fisherman, who can say, \"you made me lose fish worth a zuz\". Rashi explains that in our Mishnah too, the loss is evident.",
           hint: "If someone fleeing from prison promises a ferryman a dinar, when can he later say that he was joking?"
         },
         learning: {
           learnerQuestion: "When can a person who agreed to pay a sum say afterward that he was joking, and when must he pay it?",
           coreTension: "In the baraita, one who flees from prison promises a dinar, and the ferryman still gets only his wage. That seems to show that the same claim, \"I was joking with you\", should work in our case.",
           coreMove: "The Gemara compares our case to the end of the baraita and not to its beginning. Rami bar Chama explains the end as a fisherman who gave up a catch.",
-          resolution: "The claim \"I was joking with you\" is not accepted in our case, which is like the end of the baraita. Rashi explains that there too the loss is evident.",
+          resolution: "The claim \"I was joking with you\" is not accepted in our case, which is like the end of the baraita. Rashi explains that in our Mishnah too the loss is evident, as it is with the fisherman.",
           takeaway: {
             type: "legal_principle",
             text: "One who fled from prison and promised a dinar for the crossing pays only the ferryman's wage, but when he said \"as your wage\", which Rami bar Chama explains of a fisherman who lost his catch, he pays in full."
@@ -414582,7 +414582,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The words of the Mishnah",
             speaker: "Mishnah, quoted by the Gemara",
-            text: "\"If he said to him: I will save yours\", etc.",
+            text: "\"If he said to him: I will save yours\", etc. In this case a man pours out his own wine to save another person's goods, after stating that he will be paid its value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414597,7 +414597,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Let him say he was joking",
             speaker: "Gemara",
-            text: "Why? Let him say to him, \"I was joking with you\".",
+            text: "Why? Why must the owner of the saved goods pay the full sum? Let him say to the man who saved them, \"I was joking with you\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414618,7 +414618,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The man fleeing from prison",
             speaker: "Gemara, citing a baraita",
-            text: "One was fleeing from prison and there was a ferry before him. He said to him, \"take a dinar and take me across\": he has only his wage. So he can say to him, \"I was joking with you\". Here too, let him say it.",
+            text: "One was fleeing from prison and there was a ferry before him. He said to the ferryman, \"take a dinar and take me across\": the ferryman has only his wage. So the man who fled can say to him, \"I was joking with you\". Here too, let the owner of the saved goods say it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414645,7 +414645,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Our case is like the end of the baraita",
             speaker: "Gemara, citing the baraita",
-            text: "It is comparable only to the latter part: if he said to him, \"take this dinar as your wage and take me across\", he gives him his wage in full.",
+            text: "Our case is comparable only to the latter part: if the man who fled said to the ferryman, \"take this dinar as your wage and take me across\", he gives him his wage in full.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414681,7 +414681,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "A fisherman who loses his catch",
             speaker: "Rami bar Chama",
-            text: "It speaks of a trapper who draws up fish from the sea, and he says to him, \"you made me lose fish worth a zuz\". Rashi explains that \"as your wage\" means payment for what you lose here, and that in our Mishnah too the loss is evident.",
+            text: "The latter part speaks of a ferryman who is a trapper and draws up fish from the sea, and he says to the man who fled, \"you made me lose fish worth a zuz\". Rashi explains that \"as your wage\" means payment for what you lose here, and that in our Mishnah too the loss is evident.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414817,7 +414817,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The two donkeys",
             speaker: "Mishnah, quoted by the Gemara",
-            text: "\"If a river swept away his donkey and his fellow's donkey, his being worth a maneh\" (a hundred dinars), etc.",
+            text: "\"If a river swept away his donkey and his fellow's donkey, his being worth a maneh\" (a hundred dinars), etc. Here he saves the other person's donkey, and his own is lost by itself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414838,7 +414838,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "If only the first case were taught",
             speaker: "Gemara",
-            text: "Both are needed. If it had taught us the first case, we would say that only there, when he stated his condition, does the other give him the value of all of it, because he loses it by hand. Rashi explains: he pours out his wine with his hands for the other.",
+            text: "Both are needed. If the Mishnah had taught us only the first case, the wine, we would say that only there, when he stated his condition, does the other give him the value of all of it, because he loses it by hand. Rashi explains: he pours out his wine with his hands for the other.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -414886,7 +414886,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "If only the latter case were taught",
             speaker: "Gemara",
-            text: "If it had taught us the latter case, we would say that only here, when nothing was stated, does he have only his wage, because it is by itself.",
+            text: "If it had taught us only the latter case, the donkeys, we would say that only here, when nothing was stated, does he have only his wage, because it is by itself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -415021,7 +415021,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "One who went down to save: his own came up by itself, or he did not save",
-          whats: "Rav Kahana asks Rav: if one went down to save, and his own came up by itself, what is the rule? Rashi explains that he went down on condition that the other pay him the value of his own. Rav answers that from Heaven they had mercy on him, and Rashi explains that he is paid as if it had died. The Gemara compares this to Rav Safra, whose donkey was left uneaten by the lion that accompanied his caravan, and who went ahead and acquired it. Rav Acha of Difti asks Ravina why he needed to acquire it, and Ravina says that he did it to be on the safe side. Then Rav asks Rabbi about one who went down to save and did not save, and Rabbi answers that he has only his wage. An objection to this from the case of one who hires a worker begins and is cut off at the foot of the amud.",
+          whats: "Rav Kahana asks Rav: if one went down into the river to save another person's donkey, and his own donkey came up by itself, is he still paid? Rashi explains that he went down on condition that the other pay him the value of his own. Rav answers that from Heaven they had mercy on him, and Rashi explains that he is paid as if it had died. The Gemara compares this to Rav Safra, whose donkey was left uneaten by the lion that accompanied his caravan, and who went ahead and acquired it. Rav Acha of Difti asks Ravina why he needed to acquire it, and Ravina says that he did it to be on the safe side. Then Rav asks Rabbi about one who went down to save and did not save, and Rabbi answers that he has only his wage. An objection to this from the case of one who hires a worker begins and is cut off at the foot of the amud.",
           hint: "If someone was promised the value of his property and then got the property back by itself, is he still paid?"
         },
         learning: {
@@ -415063,7 +415063,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "His own came up by itself",
             speaker: "Rav Kahana, asking Rav",
-            text: "If he went down to save, and his own came up by itself, what is the rule? Rashi explains that he went down on condition that the other give him the value of his own.",
+            text: "If a man went down into the river to save another person's donkey, and his own donkey came up by itself, what is the rule? Is he still paid for his own? Rashi explains that he went down on condition that the other person give him the value of his own donkey.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -415084,7 +415084,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Mercy from Heaven",
             speaker: "Rav",
-            text: "From Heaven they had mercy on him. Rashi explains: and the other gives him the value, as if it had died.",
+            text: "From Heaven they had mercy on him. Rashi explains: and the other person gives him the value of his donkey, as if it had died.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -415126,7 +415126,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "The donkey was not eaten",
             speaker: "Gemara",
-            text: "When Rav Safra's time came, he sent it a donkey, and it did not eat it. Rav Safra went ahead and acquired it. Rashi explains: before someone else would take hold of it, for it was hefker (ownerless).",
+            text: "When Rav Safra's time came, he sent the lion his donkey, and the lion did not eat it. Rav Safra went ahead and acquired it. Rashi explains: before someone else would take hold of it, for it was hefker (ownerless). This is like the case in the river: the owner had already given up his donkey, and it was spared.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -415147,7 +415147,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Why did he need to acquire it?",
             speaker: "Rav Acha of Difti, to Ravina",
-            text: "Why did he need to acquire it? Granted that he made it ownerless, he made it ownerless with the lion in mind; he did not make it ownerless with everyone in mind.",
+            text: "Why did Rav Safra need to acquire the donkey? Granted that he made it ownerless, he made it ownerless with the lion in mind; he did not make it ownerless with everyone in mind.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -415189,7 +415189,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "He did not save",
             speaker: "Rav, asking Rabbi",
-            text: "If he went down to save and did not save, what is the rule?",
+            text: "If he went down to save the other person's donkey and did not save it, what is the rule? Is he still paid the value of his own donkey?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -415219,7 +415219,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "One who hires a worker",
             speaker: "Rav, to Rabbi",
-            text: "He raised an objection to him: \"one who hires a worker\". The quotation is cut off at the foot of the amud.",
+            text: "Rav raised an objection to Rabbi's answer that he has only his wage: \"one who hires a worker\". The quotation is cut off at the foot of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424738,7 +424738,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Returning a stolen lamb: Rav Chisda's reason, and what Rava and Rav said",
-          whats: "The amud opens with the reason for Rav Chisda's view: the thief taught the lamb to step outside. Rashi explains that it now needs good guarding, and owners who did not know of the theft are not careful with it. The Gemara asks whether Rava could have said this, since Rava holds a person liable when the owner saw him lift a lamb, shouted at him, he threw it down, and the owner does not know whether he returned it. The Gemara suggests that this is so even if the owner counted, and rejects that: it is where he did not count. It then asks how Rav's view fits with another statement of Rav, that one who returned the lamb to a flock in the wilderness has fulfilled his obligation. Rav Chanan bar Abba answers that Rav concedes about a spotted lamb.",
+          whats: "The amud opens with the reason for Rav Chisda's view: the thief taught the lamb to step outside. Rashi explains that it now needs good guarding, and owners who did not know of the theft are not careful with it. The Gemara asks whether Rava could have said this, since Rava spoke of a person whom the owner saw lifting a lamb: the owner shouted, the person threw it down, and the owner does not know whether it was returned. If it then died or was stolen, Rava holds that person liable. The Gemara suggests that this is so even if the owner counted, and rejects that: it is where he did not count. It then asks how Rav's view fits with another statement of Rav, that one who returned the lamb to a flock in the wilderness has fulfilled his obligation. Rav Chanan bar Abba answers that Rav concedes about a spotted lamb.",
           hint: "When a thief puts a stolen lamb back in the flock, what does the owner need to know?"
         },
         learning: {
@@ -424789,7 +424789,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Did Rava say this?",
             speaker: "Gemara",
-            text: "Did Rava really say this? Rava said about one who saw another person lift a lamb from his flock, shouted at him, and he threw it down, and the owner does not know whether he returned it or not: if it died or was stolen, he is liable for it.",
+            text: "Did Rava really say this? Rava said about one who saw another person lift a lamb from his flock, shouted at him, and that person threw it down, and the owner does not know whether it was returned or not: if it died or was stolen, the one who lifted it is liable for it. Rashi explains that he lifted it in order to steal it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424816,7 +424816,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Even if he counted?",
             speaker: "Gemara",
-            text: "Is this not so even if the owner counted? Rashi explains that this would mean that when the owner knew of the theft, his knowledge of the return is required.",
+            text: "Is this not so even if the owner counted? Rashi explains that this would mean that when the owner knew of the theft, his knowledge of the return is required. That would not fit Rav Chisda's view, since Rashi explains that for Rav Chisda, when the owner knew of the theft, counting exempts.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424846,7 +424846,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Did Rav say this?",
             speaker: "Gemara",
-            text: "Did Rav really say this? Rav said that if he returned it to a flock in the wilderness, he has fulfilled his obligation. Rashi explains the difficulty: here there is neither knowledge nor counting, and for Rav one of these is needed.",
+            text: "Did Rav really say this? Rav said that if a thief returned the lamb to the owner's flock in the wilderness, the thief has fulfilled his obligation. Rashi explains the difficulty: here there is neither knowledge nor counting, and for Rav one of these is needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424867,7 +424867,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A spotted lamb",
             speaker: "Rav Chanan bar Abba",
-            text: "Rav concedes about a spotted lamb. Rashi explains that such a lamb is noticeable when it is stolen, and the shepherd in the wilderness notices when it is added to his flock, even if he did not count.",
+            text: "Rav's statement about the wilderness is only for a spotted lamb: there he concedes that returning it is enough. Rashi explains that such a lamb is noticeable when it is stolen, and the shepherd in the wilderness notices when it is added to his flock, even if he did not count.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -424902,7 +424902,7 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Rava holds a person liable for a lamb that the owner saw him lift and throw down. According to the Gemara's answer, did the owner count his flock?",
+            question: "The owner saw a person lift a lamb and throw it down, and does not know whether it was returned. It died or was stolen, and Rava holds that person liable. According to the Gemara's answer, did the owner count his flock?",
             answer: "No. Rava's statement is about a case where he did not count.",
             sourceRefs: [
               {
@@ -425033,7 +425033,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "A sela, when the owner knew",
             speaker: "Gemara",
-            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about a sela where the owner knew, in the dispute of Rav and Shmuel? Rashi explains that Rabbi Yishmael would be like Shmuel, that counting exempts, and Rabbi Akiva like Rav, that knowledge is needed.",
+            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about a sela where the owner knew, in the dispute of Rav and Shmuel? Rashi explains that a person who feels his purse also counts it: the owner knew of the theft because he counted and money was missing, and after the return he counted and it was complete. Rabbi Yishmael would be like Shmuel, that this counting exempts the thief, and Rabbi Akiva like Rav, that the owner's knowledge of the return is needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425054,7 +425054,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "A lamb, when the owner did not know",
             speaker: "Gemara",
-            text: "No, they disagree about a lamb where the owner did not know, in the dispute of Rav Chisda and Rabbi Yochanan. Rashi explains that Rabbi Yishmael is like Rabbi Yochanan, that even counting is not needed, and Rabbi Akiva is like Rav Chisda, that knowledge is needed.",
+            text: "No, they disagree about a lamb where the owner did not know, in the dispute of Rav Chisda and Rabbi Yochanan. Rashi explains that Rabbi Yishmael is like Rabbi Yochanan, that even counting is not needed, and Rabbi Akiva is like Rav Chisda, that the owner's knowledge of the return is needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425069,7 +425069,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "From the owner's domain, all agree",
             speaker: "Rav Zevid, in the name of Rava",
-            text: "Where a guardian stole from the owner's domain, no one disagrees: it is as Rav Chisda says. Rashi reads here \"one who steals from the owner's domain\", without the word guardian.",
+            text: "Where a guardian stole from the owner's domain, no one disagrees: it is as Rav Chisda says. Rashi explains that when the owner did not know of the theft, his knowledge of the return is needed, because the lamb was taught to step outside. Rashi reads here \"one who steals from the owner's domain\", without the word guardian.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425090,7 +425090,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "A guardian who stole from his own domain",
             speaker: "Rav Zevid, in the name of Rava",
-            text: "Here they disagree about a guardian who stole from his own domain, whether he returns it to the place from which he stole. Rabbi Akiva holds that his guarding has ended, and Rabbi Yishmael holds that his guarding has not ended. Rashi explains that for Rabbi Yishmael the guardian's own knowledge is therefore enough.",
+            text: "Here they disagree about a guardian who stole from his own domain, whether he returns it to the place from which he stole. Rabbi Akiva holds that his guarding has ended, and Rabbi Yishmael holds that his guarding has not ended. Rashi explains that for Rabbi Akiva, once the guardian became a thief the owners no longer trust him. He is like anyone who steals without the owner's knowledge, so the owner must know of the return, and the guardian's own knowledge is not enough. For Rabbi Yishmael he is still the guardian, so his own knowledge is enough.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425277,7 +425277,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "They disagree about counting",
             speaker: "Gemara",
-            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about this: one holds that counting exempts, and the other holds that counting does not exempt?",
+            text: "They thought that everyone accepts Rabbi Yitzchak's statement that a person is likely to feel his purse at any time. Do they not then disagree about this: one holds that counting exempts, and the other holds that counting does not exempt? Rashi explains that to feel the purse here means also to count what is in it. The robbed person counted right after the payment, found more than the price of what he sold, and recognized that the robbed money had been returned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425325,7 +425325,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "In the purse or in the hand",
             speaker: "Gemara",
-            text: "If you wish, say that everyone accepts Rabbi Yitzchak, and there is no difficulty: in one case he counted it and put it in his purse, and in the other he counted it and put it in his hand. Rashi explains that he has not fulfilled his obligation when he put it in the other's hand, since that person may have thrown it into his box without counting it.",
+            text: "If you wish, say that everyone accepts Rabbi Yitzchak, and there is no difficulty: in one case the robber counted the money and put it in the robbed person's purse, and in the other the robber counted it and put it in the robbed person's hand. Rashi explains that in the purse the robber has fulfilled his obligation, since we accept Rabbi Yitzchak's statement and counting exempts. In the hand he has not, since the robbed person may have thrown the money into his box without counting it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425346,7 +425346,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "With other coins or without",
             speaker: "Gemara",
-            text: "If you wish, say that in both cases he counted it and put it in his purse. In one case the owner has other zuz (coins) in his purse, and in the other he has no other zuz in his purse. Rashi adds that he does not know how many other coins there are.",
+            text: "If you wish, say that in both cases the robber counted it and put it in the robbed person's purse. In one case the robbed person has other zuz (coins) in his purse, and in the other he has no other zuz in his purse. Rashi explains that he does not know how many other coins there are, so he does not notice that money was added. This fits the baraita that says the robber has not fulfilled his obligation, and the purse without other coins fits the baraita that says he has.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425717,7 +425717,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Milk and cheese",
             speaker: "Baraita",
-            text: "One may buy milk and cheese from them in the wilderness, but not in a settled place. Rashi explains that owners do not usually go to the wilderness to take them, while in a settled place they are usually brought to the owner's house.",
+            text: "One may buy milk and cheese from them in the wilderness, but not in a settled place. Rashi explains that owners do not usually go to the wilderness to take them, and the shepherd takes them, while in a settled place they are usually brought to the owner's house.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425732,7 +425732,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Four or five, but not two",
             speaker: "Baraita",
-            text: "One may buy from them four or five sheep, or four or five fleeces, but not two sheep and not two fleeces.",
+            text: "One may buy from them four or five sheep, or four or five fleeces, but not two sheep and not two fleeces. Rashi explains that the loss of four or five sheep is noticeable in the flock.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -425867,7 +425867,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Healthy sheep and lean sheep",
             speaker: "Gemara",
-            text: "There is no difficulty: one is about healthy sheep and the other about lean ones. Rashi explains that the owner's eye is always on the healthy ones and he notices three, while the lean ones do not matter to him and he does not notice.",
+            text: "There is no difficulty: one is about healthy sheep and the other about lean ones. Rashi explains that the owner's eye is always on the healthy ones and he notices three, while the lean ones do not matter to him and he does not notice. So three healthy sheep may be bought, and three lean ones may not.",
             sourceRefs: [
               {
                 sourceType: "gemara",

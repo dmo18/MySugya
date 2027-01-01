@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "34a",
- "candidateFingerprint": "04819aed7bc013528c83412c53761fdc02a0061e88a92b875be433171615ed3d",
+ "candidateFingerprint": "13f0f8ca5ec344e778eb78d76939009fb8f8848c53f44725e2fe98401a892d3a",
  "layerFingerprints": {
-  "writeup": "d2d7b73a5096406647b98c11d0db63487d7f9a9148ea7354663cd597697ee69a",
+  "writeup": "0387444ec78e5ce6c3380d2049d9150fa9cb0467569dc50ad436b9d1e2219bad",
   "rashiEn": "b4111ceef167c89ae20f5a1f5b4d34e5da2371a415d4d516c31fc55c8f6e0817",
   "rashiLink": "88b4d7d68c378fbfe1aa034ae3461da8c42b0a42112146afc3a49885462152fc",
   "segmentEn": "ac47a9d1cde47d13a36359ebdd3434601cebf1ed161e1a23e00578f7d0c528c9",
@@ -78,16 +78,83 @@
     "handback": "06b114838183fa8b02a5b2d152e7e4bf4be11a208e9afaa1dda523d723036dbd"
    },
    "ledgerEntries": 266,
-   "ledgerClaims": 398,
+   "ledgerClaims": 398
+  },
+  {
+   "reviewId": "mc1-34a-c3",
+   "contextId": "acb89ad3f106005de",
+   "role": "confirmation",
+   "candidateFingerprint": "13f0f8ca5ec344e778eb78d76939009fb8f8848c53f44725e2fe98401a892d3a",
+   "reviewerModel": "opus",
+   "agentId": "acb89ad3f106005de",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b6e102d12c5765dafdaceb9c41f793aefcd7dbab1b7ccd5989be85e30abcb24e",
+    "handback": "a2e9080521b69e9b60d05daf6c6e91579cd22723f56f8b7095a68013fc17aa6f",
+    "key": "c8309a1284fada6d362b386b57a0cbcb813a7b53f5155b4bf537b87ce30474b9"
+   }
+  },
+  {
+   "reviewId": "mc1-34a-c4",
+   "contextId": "a6196beec6692048a",
+   "role": "confirmation",
+   "candidateFingerprint": "13f0f8ca5ec344e778eb78d76939009fb8f8848c53f44725e2fe98401a892d3a",
+   "reviewerModel": "sonnet",
+   "agentId": "a6196beec6692048a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5fe68cb3481cc53a5d15645c5f96c45bbba48111c845c251fdab316f463418e5",
+    "handback": "90cad286b9b829627c40aee7138e5c1f528691cd620068335d487ae55e70ba5c",
+    "key": "93b0c5c995f112623ed5db4d57d9773254cff8445da50df583d16f5bfb52b43c"
+   }
+  },
+  {
+   "reviewId": "mc1-34a-l2",
+   "contextId": "a7599018a654b7245",
+   "role": "ledger",
+   "candidateFingerprint": "13f0f8ca5ec344e778eb78d76939009fb8f8848c53f44725e2fe98401a892d3a",
+   "reviewerModel": "sonnet",
+   "agentId": "a7599018a654b7245",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "13d42a1e746b9c0cb65c332e4620fa4a449cf0f8bdaaf94c4f16518cad82d911",
+    "handback": "e7ea85fcb9beac4e3371c9d151103f6264be6a4c636d36def5d6529b283ed904"
+   },
+   "ledgerEntries": 266,
+   "ledgerClaims": 324,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9cb54caaf7abc299246ec2498b57887aa4133628cd0a6013a0f7c90eb2a04cdf",
- "independentRulingsSha256": "e16ef50b775f62d7c03b1014bf67983e6274633f7a28937ff226ca759124a2ed",
+ "adjudicationSha256": "a8249b33c63c63639b544f4ba3728c7b72fc40ddb1ca9739b99c83fdc5aebee5",
+ "independentRulingsSha256": "c6bd01c5e61abeb7580337c660962287f152594db680538b13a6fee8404125b6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -99,6 +166,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found."
+  "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Corrected what the page says of the creditor who seized the ox first, and added Rashi's explanations."
  ]
 }
