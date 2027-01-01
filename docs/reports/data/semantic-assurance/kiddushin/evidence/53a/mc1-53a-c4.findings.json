@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-53a-c4",
+ "daf": "53a",
+ "pageReading": "1-3: Rabbi Yochanan (begun on 52b): counted and concluded, betrothal with a portion not valid; Rav: still disputed; Abaye supports Yochanan. 4-28: baraita excluding exchange of shares verse by verse, then lesser holiness, who shares; Sifra is Rabbi Yehuda, so he retracted. 28-32: Rava: baraita for Rav, modest and gluttons; share = snatch; ben Chamtzan; verses. 33-34: Mishnah: second tithe, Meir not either way, Yehuda on purpose yes. 34-36: source. 36-41: objections from terumat maaser, challah, sheviit, terumah with answers. 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that one who betroths a woman with second tithe, whether by mistake or on purpose, has not betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא קידש דברי ר' מאיר ר' יהודה אומר"
+   },
+   "problem": "The Mishnah gives Rabbi Meir the view that second tithe does not betroth either by mistake or on purpose, and Rabbi Yehuda the view that on purpose it does; the names are swapped.",
+   "fix": "Exchange the two names."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "This is the view of Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא קידש דברי ר' מאיר ר' יהודה אומר"
+   },
+   "problem": "The Mishnah gives Rabbi Meir the view that second tithe does not betroth either by mistake or on purpose, and Rabbi Yehuda the view that on purpose it does; the names are swapped.",
+   "fix": "This is Rabbi Meir's view. Rabbi Yehuda says that by mistake not, on purpose yes."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "fits Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא קידש דברי ר' מאיר ר' יהודה אומר"
+   },
+   "problem": "The Mishnah gives Rabbi Meir the view that second tithe does not betroth either by mistake or on purpose, and Rabbi Yehuda the view that on purpose it does; the names are swapped.",
+   "fix": "fits Rabbi Meir"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir's: by mistake he has not betrothed, and on purpose he has.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא קידש דברי ר' מאיר ר' יהודה אומר"
+   },
+   "problem": "The Mishnah gives Rabbi Meir the view that second tithe does not betroth either by mistake or on purpose, and Rabbi Yehuda the view that on purpose it does; the names are swapped.",
+   "fix": "Rabbi Yehuda's. For Rabbi Meir he has not betrothed either way."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר' יהודה אומר שוגג לא קידש"
+   },
+   "problem": "The page states no ruling on the dispute.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "we learned in a baraita: one who betroths with produce of the Sabbatical year",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ותנן המקדש בפירות שביעית מקודשת"
+   },
+   "problem": "The Hebrew says ותנן, a Mishnah (as Rashi also explains), not a baraita.",
+   "fix": "we learned in a Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The Gemara separates second tithe from challah and from Sabbatical-year produce by words in the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "והרי חלה דכתיב בה תתנו לה'"
+   },
+   "problem": "This sentence is the third topic's content (lines 33-41) placed in the topic on lines 1-28.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (accepts / rejects)",
+   "quote": "rejects what was just ruled out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "יכול לא יחלקו מנחות כנגד זבחים"
+   },
+   "problem": "Each 'one might have thought' accepts the exclusion just learned and suggests the rule stops there; it does not reject it.",
+   "fix": "accepts what was just ruled out"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one who cannot afford three doves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "תשיג ידו לשתי תורים"
+   },
+   "problem": "The verse Rashi quotes speaks of two doves.",
+   "fix": "two doves"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     14
+    ],
+    "quote": "יכול לא יחלקו מנחות כנגד עופות"
+   },
+   "problem": "These are the words of the baraita, like the steps around it; Abaye only cites it.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three kinds of offerings are treated alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כשם שאין חולקין בקדשי קדשים כך אין חולקים בקדשים קלים"
+   },
+   "problem": "There are two categories here, most holy and lesser holiness.",
+   "fix": "the two kinds of offerings are treated alike"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (pure / impure)",
+   "quote": "about one who makes the Temple pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "דכתיב במטמא מקדש"
+   },
+   "problem": "Rashi speaks of one who makes the Temple impure.",
+   "fix": "about one who makes the Temple impure"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else",
+   "quote": "but they may share out one offering in exchange for another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "תהיה. דכולהו קראי יתירי נינהו"
+   },
+   "problem": "This English belongs to entry 44. The line says: shall be, for all these verses are extra.",
+   "fix": "shall have\" - for all these verses are extra,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else",
+   "quote": "for all these verses are extra",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מנחה אבל יחלקו קרבן כנגד חבירו"
+   },
+   "problem": "This English belongs to entry 21. The line says: a meal-offering, but they may share one offering for another.",
+   "fix": "a meal-offering, but they may share out one offering in exchange for another"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "we learn from it that it is his property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "דלאו ממונו הוא"
+   },
+   "problem": "Rashi says it is not his property.",
+   "fix": "and we learn from it that it is not his property; rather,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 585,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's cross-references (Sukkah 56a, Bava Kamma 46b) against those pages"
+ ]
+}

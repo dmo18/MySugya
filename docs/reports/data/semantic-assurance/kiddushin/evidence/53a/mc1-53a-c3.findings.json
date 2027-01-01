@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-53a-c3",
+ "daf": "53a",
+ "pageReading": "Lines 1-3: counted and concluded that one who betroths with his portion has not betrothed (Rabbi Yochanan, from 52b); Rav: still a dispute; Abaye finds Rabbi Yochanan reasonable. 4-27: baraita excludes, one by one, sharing meal-offerings for animals, for birds, birds for animals, meal-offering for meal-offering, griddle for griddle, and lesser holiness; a blemished man shares, a minor does not. 27-28: an unattributed Sifra is Rabbi Yehuda, and he says no law of sharing at all. 28-31: Rava brings a baraita for Rav, modest and gluttons; \"share\" means snatch, as the later part shows. 31-32: verses for chamtzan from Rabba bar Rav Sheila and Rabba. 33-34: Mishnah on second tithe, Rabbi Meir and Rabbi Yehuda. 34-36: source from Rav Acha son of Rava. 36-41: terumah of the tithe, challah, Sabbatical produce, terumah, each answered. 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "brings a Mishnah about how the sons of Aaron share offerings",
+   "problem": "דתניא introduces a baraita (a Sifra), as the next sentence of the same field and the summary say.",
+   "fix": "brings a baraita about how the sons of Aaron share offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מסתברא דתניא מנין שאין חולקים מנחות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one who cannot afford three doves",
+   "problem": "The verse Rashi quotes says two doves.",
+   "fix": "one who cannot afford two doves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "תשיג ידו לשתי תורים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so the three kinds of offerings are treated alike",
+   "problem": "Two kinds are compared: most holy offerings and offerings of lesser holiness.",
+   "fix": "so the two kinds of offerings are treated alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כשם שאין חולקין בקדשי קדשים כך אין חולקים בקדשים קלים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "problem": "No source here states a halacha. Abaye only says that the report of Rabbi Yochanan is reasonable, and Rav holds that the dispute stands.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר אביי כוותיה דר' יוחנן מסתברא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "In this baraita, phrases that spell out the kinds of meal-offerings are used to rule out more kinds of exchange between shares.",
+   "problem": "This sentence is about the baraita of the first topic (lines 4-26). Here \"this baraita\" would be the one about the modest and the gluttons, which says nothing of meal-offerings.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "וכל נעשה במרחשת לכל בני אהרן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "In this baraita, phrases that spell out the kinds of meal-offerings are used to rule out more kinds of exchange between shares.",
+   "problem": "This sentence is about the baraita of the first topic (lines 4-26); no baraita or meal-offering is discussed in the lines on second tithe.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "וכל נעשה במרחשת לכל בני אהרן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rava, in the name of tradition",
+   "problem": "This step is the quoted Mishnah, the dispute of Rabbi Meir and Rabbi Yehuda. Rav Acha speaks only afterward, on line 34.",
+   "fix": "Mishnah: Rabbi Meir and Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "לא קידש דברי ר' מאיר ר' יהודה אומר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word, P7",
+   "quote": "one who makes the Temple pure",
+   "problem": "מטמא means one who makes it impure.",
+   "fix": "in poverty\" - as it is written about one who makes the Temple impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דכתיב במטמא מקדש"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "that it is his property; rather,",
+   "problem": "The negative is dropped: Rashi says it is not his property, but is received from the table of the One on High.",
+   "fix": "and we learn from it that it is not his property; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דלאו ממונו הוא אלא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "\"and it was of the Sabbatical year\", and the Sages said",
+   "problem": "This English belongs to Rashi 64. Line 61 cites Bava Kamma and explains \"in the name of tradition\".",
+   "fix": "in Bava Kamma (46b), about \"From where do we know that we attend to the claimant first?\" \"In the name of tradition\" - so it was fixed in the Gemara, and it was fluent in the mouths of the people of the study hall. \"Because it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "משמיה דגמרא כך נקבעה בגמרא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in Bava Kamma (46b), about",
+   "problem": "This English belongs to Rashi 61. Line 64 quotes the Mishnah about the sisters and explains \"that is written about Israel\".",
+   "fix": "\"and it was of the Sabbatical year\", and the Sages said: \"The sisters are not betrothed.\" But women who are not related [to each other] are betrothed. \"That is written about Israel\" - and they are called \"holy to the Lord\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ושל שביעית היתה ואמרו חכמים"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 516,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna."
+ ]
+}
