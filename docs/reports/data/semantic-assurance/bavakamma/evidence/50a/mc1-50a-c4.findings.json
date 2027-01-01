@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-50a-c4",
+ "daf": "50a",
+ "pageReading": "L1-6 Rabbah: dispute of R. Akiva and R. Yishmael is a pit on own property; 'this is' = begins with payment. L6-19 Rav Yosef: private all agree; dispute public domain; R. Akiva: both verbs needed. L19-21 'this is' of R. Yishmael = begins with damages. L21-32 first baraita, Rav Yosef's answer, Rav Ashi. L32-36 second baraita, foundations. L36-39 giving pit to public, Nechunya. L39-45 daughter and Chanina ben Dosa. L45-48 R. Acha, R. Nechunya. L48-49 R. Chanina; L49 R. Chana, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8 names",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "ורב יוסף אמר"
+   },
+   "problem": "Rav Yosef and Rabbi Yishmael are interchanged throughout the topic (and in the background item). Rabbi Yishmael is the Tanna who disputes Rabbi Akiva and reads 'the one responsible for the hazard'; Rav Yosef is the Amora who says all agree about private property and the dispute is about the public domain.",
+   "fix": "Swap the two names back: Rabbi Yishmael for the Tanna's view, Rav Yosef for the Amora's explanation."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from lines outside the topic's range",
+   "quote": "Rabbi Acha teaches that the Holy One, Blessed be He, is exact with those around Him, even to a hair's breadth.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מלמד שהקדוש ברוך הוא מדקדק"
+   },
+   "problem": "This belongs to the fourth topic (lines 45-46); the first topic ends at line 20.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "even though he is not forbidden to do so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואף על פי שאינו רשאי"
+   },
+   "problem": "The baraita says that he is not permitted to do so.",
+   "fix": "even though he is not permitted to do so"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five handbreadths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ארבעה טפחים"
+   },
+   "problem": "The distance is four handbreadths.",
+   "fix": "four handbreadths"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "תנו רבנן מעשה בבתו"
+   },
+   "problem": "The story is a baraita (the Sages taught), not a statement of Rabbi Chanina.",
+   "fix": "The baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Acha's reading of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "וסביביו נשערה"
+   },
+   "problem": "Rabbi Acha is reading a verse (Psalms 50:3), not a Mishnah.",
+   "fix": "Rabbi Acha's reading of the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Chanina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אמר ר' חנינא כל האומר"
+   },
+   "problem": "This is an aggadic passage; the page states no halachic ruling in favor of Rabbi Chanina.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "Why did you obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אמאי פטרת"
+   },
+   "problem": "Rashi says 'why did you exempt', not obligate.",
+   "fix": "Why did you exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "who said that for a pit on his own property all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דאמר בור ברשותו דכולי"
+   },
+   "problem": "The English of Rashi lines 16 and 47 is swapped.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "but if it is for foundations, he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "הא לאו לאושין חייב"
+   },
+   "problem": "The Hebrew says 'if it is not for foundations he is liable'.",
+   "fix": "but if it is not for foundations, he is liable"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-050a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "shown English against the Hebrew",
+   "quote": "dug or opened",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-050a-l36",
+    "quote": "חָפַר וּפָתַח"
+   },
+   "problem": "The baraita says 'dug and opened', not 'dug or opened' (twice).",
+   "fix": "dug and opened",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 281,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Text against outside editions (not permitted)"
+ ]
+}
