@@ -1936962,7 +1936962,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "3d1c64b1ed2b5732db89dd77f00664abf9a283de",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-100b-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-100b-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-100b-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-100b-c3",
+    "reviewedSemanticFingerprint": "14148326443dc81cba65332eb8bb98b65d87acfdb5f5b3e7d08dd1047d4d26fd",
+    "reviewedSourceFingerprint": "ee59b2b90da8b4338f9cad46b99aa0145ac7e893712a1feaba57685d8774a4b9",
+    "reviewerContextId": "a747b92819f2788ba",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "14148326443dc81cba65332eb8bb98b65d87acfdb5f5b3e7d08dd1047d4d26fd",
+   "sourceFingerprint": "ee59b2b90da8b4338f9cad46b99aa0145ac7e893712a1feaba57685d8774a4b9",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "bavakamma-100b-s01"
   },
   "bavakamma-100b-s02": {
@@ -1936980,7 +1936994,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "3d1c64b1ed2b5732db89dd77f00664abf9a283de",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-100b-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-100b-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-100b-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-100b-c3",
+    "reviewedSemanticFingerprint": "6902bf07ac1326776755cba6ae51d69abee97ed46c3553667bf1e6fe1e154391",
+    "reviewedSourceFingerprint": "c0621071ac6ad66c9f180ac8c55c9d38e20f33b2d3a1eb6040bc3ea073eba5a8",
+    "reviewerContextId": "a747b92819f2788ba",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "6902bf07ac1326776755cba6ae51d69abee97ed46c3553667bf1e6fe1e154391",
+   "sourceFingerprint": "c0621071ac6ad66c9f180ac8c55c9d38e20f33b2d3a1eb6040bc3ea073eba5a8",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "bavakamma-100b-s02"
   },
   "bavakamma-101a-s01": {
