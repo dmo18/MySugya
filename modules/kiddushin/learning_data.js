@@ -106893,7 +106893,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Redeeming himself or his son: which comes first?",
-          whats: "When a father and his son both need to be redeemed, wherever there are only five selas (a sela is a coin) the father comes before his son, because the mitzvah of his own person is preferable. The dispute is about a different case: there are five selas' worth of liened property and five that are free. Rabbi Yehuda holds that a loan written in the Torah is like one written in a document. So with the free five he redeems his son, and the kohen goes and seizes the five of liened property for the father's own redemption. Rashi explains that the father owed his own redemption before he encumbered his lands, so the kohen can take them from the buyers. The Rabbis hold that a loan written in the Torah is not like one written in a document. Rashi explains that it is not collected from liened property. Therefore, for them, the mitzvah of his own person is preferable.",
+          whats: "When a father and his son both need to be redeemed, wherever there are only five selas (a sela is a coin) the father comes before his son, because the mitzvah of his own person is preferable. The dispute is about a different case: there are five selas' worth of liened property and five that are free. Rabbi Yehuda holds that a \"loan written in the Torah\", here the debt of redemption, is like one written in a document, which is collected even from liened property that buyers now hold. So with the free five he redeems his son, and the kohen goes and seizes the five of liened property for the father's own redemption. Rashi explains that the father owed his own redemption before he encumbered his lands, so the kohen can take them from the buyers. The Rabbis hold that a loan written in the Torah is not like one written in a document. Rashi explains that it is not collected from liened property. Therefore, for them, the mitzvah of his own person is preferable, and he redeems himself with the free five.",
           hint: "If a father has five free selas and five more tied up in liened property, can both he and his son be redeemed?"
         },
         learning: {
@@ -106926,7 +106926,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Only five selas",
             speaker: "Rabbi Yirmeya (continued from 29a)",
-            text: "Wherever there are only five selas, he comes before his son. Rashi explains: he has no property except five selas.",
+            text: "Wherever there are only five selas, the father comes before his son. Rashi explains: the father has no property except five selas.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -106962,7 +106962,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "Five liened and five free",
             speaker: "Rabbi Yirmeya (continued from 29a)",
-            text: "When they disagree is where there are five of liened property and five that are free.",
+            text: "Rabbi Yehuda and the Rabbis disagree where there are five of liened property and five that are free.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -106983,7 +106983,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "Like a loan in a document",
             speaker: "Rabbi Yehuda",
-            text: "He holds that a loan written in the Torah is like one written in a document.",
+            text: "He holds that a loan written in the Torah, here the debt of redemption, is like one written in a document.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107004,7 +107004,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Both are redeemed",
             speaker: "Gemara, explaining Rabbi Yehuda",
-            text: "With these five he redeems his son, and the kohen goes and seizes the five of liened property for the father himself. Rashi explains that the kohen seizes from the buyers, because the father owed his own redemption before he encumbered his lands.",
+            text: "With the five that are free he redeems his son, and the kohen goes and seizes the five of liened property for the father himself. Rashi explains that the kohen seizes from the buyers, because the father owed his own redemption before he encumbered his lands. Rashi adds that this is not unfair dealing, since the mitzvah of his son is upon him more than his own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107046,7 +107046,7 @@ const DAF_CONTENT = {
             type: "conclusion",
             label: "So his own mitzvah is preferable",
             speaker: "Gemara, explaining the Rabbis",
-            text: "Therefore the mitzvah of his own person is preferable.",
+            text: "Therefore the mitzvah of his own person is preferable, and he redeems himself with the five that are free.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107155,7 +107155,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"All the firstborn of your sons\": redemption before the festival, and five sons from five women",
-          whats: "A baraita discusses a man who has both to redeem his son and to go up for the pilgrimage festival. The first opinion says that he redeems his son and then goes up. Rabbi Yehuda says that he goes up and then redeems his son, because the festival is a mitzvah that passes and the redemption is a mitzvah that does not pass. The Gemara asks for the Rabbis' reason, and answers from the order of the verse: \"All the firstborn of your sons you shall redeem\", and then \"they shall not appear before Me empty-handed\". A second baraita uses the same words, \"All the firstborn of your sons you shall redeem\", for a man who had five sons from five women: he must redeem them all. The Gemara asks why this is not obvious, since the Torah made it depend on the opening of the womb. It answers that we might have compared \"firstborn\" here to \"firstborn\" in inheritance, where it says \"the first of his strength\". The baraita teaches us not to.",
+          whats: "A baraita discusses a man who has both to redeem his son and to go up for the pilgrimage festival. The first opinion says that he redeems his son and then goes up. Rabbi Yehuda says that he goes up and then redeems his son, because the festival is a mitzvah that passes and the redemption is a mitzvah that does not pass. The Gemara asks for the Rabbis' reason, and answers from the order of the verse: \"All the firstborn of your sons you shall redeem\", and then \"they shall not appear before Me empty-handed\". A second baraita uses the same words, \"All the firstborn of your sons you shall redeem\", for a man who had five sons from five women: he must redeem them all. The Gemara asks why this is not obvious, since the Torah made it depend on the opening of the womb. It answers that we might have compared \"firstborn\" here to \"firstborn\" in inheritance, where it says \"the first of his strength\". Then only the father's own first son would be redeemed, and not all five. The baraita teaches us not to make this comparison.",
           hint: "If a mitzvah that will pass and a mitzvah that will wait come together, which one goes first?"
         },
         learning: {
@@ -107212,7 +107212,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Go up first, then redeem",
             speaker: "Rabbi Yehuda, in the baraita",
-            text: "He goes up for the festival and afterwards redeems his son, because this is a mitzvah that passes, and that is a mitzvah that does not pass.",
+            text: "He goes up for the festival and afterwards redeems his son, because going up for the festival is a mitzvah that passes, and redeeming the son is a mitzvah that does not pass.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107239,7 +107239,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is the Rabbis' reason?",
             speaker: "Gemara",
-            text: "Rabbi Yehuda's view is fine, since he stated his reason. But what is the reason of the Rabbis?",
+            text: "Rabbi Yehuda's view is fine, since he stated his reason. But what is the reason of the Rabbis, who say to redeem first?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107260,7 +107260,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The order of the verse",
             speaker: "Gemara",
-            text: "The verse says, \"All the firstborn of your sons you shall redeem\", and then, \"they shall not appear before Me empty-handed\".",
+            text: "The verse says, \"All the firstborn of your sons you shall redeem\", and then, \"they shall not appear before Me empty-handed\". Redeeming is written first, and appearing before God comes after it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107302,7 +107302,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Isn't this obvious?",
             speaker: "Gemara",
-            text: "This is obvious! The Merciful One made it depend on the opening of the womb.",
+            text: "This is obvious! The Merciful One made it depend on the opening of the womb, and these five sons are from five different women.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107323,7 +107323,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The comparison we might have made",
             speaker: "Gemara",
-            text: "You might have said: let us learn \"firstborn\" from \"firstborn\" in inheritance. Just as there it is \"the first of his strength\", here too it is \"the first of his strength\". So the baraita teaches us that this comparison is not made.",
+            text: "You might have said: let us learn \"firstborn\" from \"firstborn\" in inheritance. Just as there it is \"the first of his strength\", here too it is \"the first of his strength\". Then only the father's own first son would be redeemed. So the baraita teaches us that this comparison is not made.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107447,7 +107447,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"To teach him Torah\": who must teach, and who must learn?",
-          whats: "The Gemara takes up the words \"to teach him Torah\" and asks for the source. It is the verse \"and you shall teach them to your sons\". If his father did not teach him, he must teach himself, as it is written \"and you shall learn\". Rashi says that this is another verse: \"and you shall learn them, and keep them to do them\". The Gemara then asks how we know that a woman is not obligated to teach, which Rashi explains as teaching her son. The words \"and you shall teach\" and \"and you shall learn\" are linked: whoever is commanded to learn is commanded to teach, and whoever is not commanded to learn is not commanded to teach. Next, how do we know that she is not obligated to teach herself? By the same link: whoever others are commanded to teach is commanded to teach himself, and whoever others are not commanded to teach is not. Finally, others are not commanded to teach her because the verse says \"your sons\", and not your daughters.",
+          whats: "The Gemara takes up the words \"to teach him Torah\" and asks for the source. It is the verse \"and you shall teach them to your sons\". If a father did not teach his son, the son must teach himself, as it is written \"and you shall learn\". Rashi says that this is another verse: \"and you shall learn them, and keep them to do them\". The Gemara then asks how we know that a woman is not obligated to teach, which Rashi explains as teaching her son. The words \"and you shall teach\" and \"and you shall learn\" are linked: whoever is commanded to learn is commanded to teach, and whoever is not commanded to learn is not commanded to teach. Next, how do we know that she is not obligated to teach herself? By the same link: whoever others are commanded to teach is commanded to teach himself, and whoever others are not commanded to teach is not. Finally, others are not commanded to teach her because the verse says \"your sons\", and not your daughters.",
           hint: "If a father did not teach his son Torah, whose obligation is it now?"
         },
         learning: {
@@ -107480,7 +107480,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The source for teaching a son",
             speaker: "Gemara",
-            text: "\"To teach him Torah\": from where do we know this?",
+            text: "\"To teach him Torah\": from where do we know that a father must do this for his son?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107516,7 +107516,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "If his father did not teach him",
             speaker: "Gemara",
-            text: "Where his father did not teach him, he is obligated to teach himself, as it is written, \"and you shall learn\". Rashi says that this is another verse: \"and you shall learn them, and keep them to do them\".",
+            text: "Where a father did not teach his son, the son is obligated to teach himself, as it is written, \"and you shall learn\". Rashi says that this is another verse: \"and you shall learn them, and keep them to do them\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107537,7 +107537,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A woman and teaching",
             speaker: "Gemara",
-            text: "From where do we know that she is not obligated? Rashi explains: to teach her son.",
+            text: "From where do we know that a woman is not obligated to teach? Rashi explains: to teach her son.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107558,7 +107558,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Learning and teaching go together",
             speaker: "Gemara",
-            text: "It is written \"and you shall teach\", \"and you shall learn\": whoever is commanded to learn is commanded to teach, and whoever is not commanded to learn is not commanded to teach.",
+            text: "It is written \"and you shall teach\", \"and you shall learn\": whoever is commanded to learn is commanded to teach, and whoever is not commanded to learn is not commanded to teach. Rashi explains that the word is read both ways in order to compare teaching and learning, and that a woman is not commanded to learn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107585,7 +107585,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A woman and teaching herself",
             speaker: "Gemara",
-            text: "From where do we know that she is not obligated to teach herself?",
+            text: "From where do we know that a woman is not obligated to teach herself?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107627,7 +107627,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Are others commanded to teach her?",
             speaker: "Gemara",
-            text: "From where do we know that others are not commanded to teach her?",
+            text: "From where do we know that others are not commanded to teach a woman?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107780,7 +107780,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "The father comes first",
             speaker: "Baraita, first opinion",
-            text: "When he has to learn and his son has to learn, he comes before his son.",
+            text: "When a man has to learn and his son has to learn, the father comes before his son.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107858,7 +107858,7 @@ const DAF_CONTENT = {
             type: "incident",
             label: "The demon in the study hall",
             speaker: "Gemara",
-            text: "Abaye heard that he was coming. There was a demon in Abaye's study hall, and when people entered in twos, even by day, they were harmed. Rashi explains that the study hall was far from where people lived.",
+            text: "Abaye heard that Rav Acha bar Yaakov was coming. There was a demon in Abaye's study hall, and when people entered in twos, even by day, they were harmed. Rashi explains that the study hall was far from where people lived.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107885,7 +107885,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "No place to stay",
             speaker: "Abaye",
-            text: "He said to them: let no one give him a place to stay. Perhaps a miracle will happen. Rashi explains that Rav Acha would have to sleep in the study hall, and through his piety a miracle would be done for him and he would kill the demon.",
+            text: "He said to them: let no one give Rav Acha a place to stay. Perhaps a miracle will happen. Rashi explains that Rav Acha would have to sleep in the study hall, and through his piety a miracle would be done for him and he would kill the demon.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107900,7 +107900,7 @@ const DAF_CONTENT = {
             type: "incident",
             label: "The serpent with seven heads",
             speaker: "Gemara",
-            text: "He entered and slept in that study hall. The demon appeared to him as a serpent with seven heads. With each bow that he made, one head fell off. Rashi explains that Rav Acha was praying about that demon.",
+            text: "Rav Acha entered and slept in that study hall. The demon appeared to him as a serpent with seven heads. With each bow that he made, one head fell off. Rashi explains that Rav Acha was praying about that demon.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -107921,7 +107921,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "\"You put me in danger\"",
             speaker: "Rav Acha bar Yaakov",
-            text: "The next day he said to them: if a miracle had not happened, you would have put me in danger.",
+            text: "The next day Rav Acha said to them: if a miracle had not happened, you would have put me in danger.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -108034,7 +108034,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Torah first or marriage first?",
-          whats: "A baraita teaches that a man who has to learn Torah and to marry should learn Torah and afterwards marry. If he cannot be without a wife, he should marry and afterwards learn Torah. Rav Yehuda says in the name of Shmuel that the halakha is that one marries and afterwards learns Torah. Rabbi Yochanan asks: with a millstone around his neck, will he engage in Torah? The Gemara says that they do not disagree: this is for us and that is for them. Rashi explains that the people of Babylonia used to go to learn in Eretz Yisrael. Away from home, the needs of the household were not on them, so a man could marry and then go and learn. The people of Eretz Yisrael learned in their own place, and if a man married, the needs of the household would be on him and would keep him from learning.",
+          whats: "A baraita teaches that a man who has to learn Torah and to marry should learn Torah and afterwards marry. If he cannot be without a wife, he should marry and afterwards learn Torah. Rav Yehuda says in the name of Shmuel that the halakha is that one marries and afterwards learns Torah. Rabbi Yochanan asks: with a millstone around his neck, will he engage in Torah? The Gemara says that they do not disagree: this is for us and that is for them. Rashi explains that the people of Babylonia used to go to learn in Eretz Yisrael. Away from home, the needs of the household were not on them, so a man would marry first, to be without thoughts of sin, and then go and learn. The people of Eretz Yisrael learned in their own place, and if a man married, the needs of the household would be on him and would keep him from learning.",
           hint: "Can the right order for Torah and marriage depend on where a person learns?"
         },
         learning: {
@@ -108121,7 +108121,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A millstone around his neck",
             speaker: "Rabbi Yochanan",
-            text: "With a millstone around his neck, will he engage in Torah?",
+            text: "With a millstone around his neck, will he engage in Torah? His question speaks for learning before marrying.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -108142,7 +108142,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "For us and for them",
             speaker: "Gemara",
-            text: "They do not disagree: this is for us and that is for them. Rashi explains that the people of Babylonia went to learn in Eretz Yisrael, away from the needs of the household. The people of Eretz Yisrael learned in their own place, where those needs would keep a married man from learning.",
+            text: "They do not disagree: this is for us and that is for them. Rashi explains that \"us\" is the people of Babylonia, who went to learn in Eretz Yisrael, away from the needs of the household. Such a man marries first, so that he is without thoughts of sin, and then goes and learns. \"Them\" is the people of Eretz Yisrael, who learned in their own place, where those needs would keep a married man from learning.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -108315,7 +108315,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "\"I am not married\"",
             speaker: "Rav Hamnuna",
-            text: "He said to him: because I am not married.",
+            text: "Rav Hamnuna said to Rav Huna: because I am not married.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -108330,7 +108330,7 @@ const DAF_CONTENT = {
             type: "response",
             label: "Rav Huna turns away",
             speaker: "Rav Huna",
-            text: "He turned his face away from him and said to him: see that you do not see my face until you marry.",
+            text: "Rav Huna turned his face away from Rav Hamnuna and said to him: see that you do not see my face until you marry.",
             sourceRefs: [
               {
                 sourceType: "gemara",
