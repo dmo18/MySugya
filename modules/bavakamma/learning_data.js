@@ -200828,7 +200828,7 @@ const DAF_CONTENT = {
   "55a": {
     canonicalRef: "Bava Kamma 55a",
     daf: "55a",
-    summary: "The amud opens with the end of a question about the word \"good\", and Rav Ashi explains the answer: God forbid, good would have ceased from Israel. Rabbi Yehoshua says that the letter tet in a dream is a good sign, and after three objections from verses the Gemara explains that Scripture first opened with this letter for good. Rabbi Yehoshua ben Levi says that for one who sees \"eulogy\" in a dream, in writing, Heaven had pity on him and redeemed him. The Gemara then turns to kilayim, a forbidden mixture of different kinds, in birds: rooster, peacock and pheasant, and then goose and wild goose. Reish Lakish says that one who mates two kinds in the sea receives lashes, and this is derived from dry land. Rachava asks about one who drives a goat and a fish together; an objection by Ravina is answered, and the chapter ends without a ruling on the question.",
+    summary: "The amud opens with the end of a question about the word \"good\", and Rav Ashi explains the answer: God forbid, good would have ceased from Israel. Rabbi Yehoshua says that the letter tet in a dream is a good sign, and after three objections from verses the Gemara explains that Scripture first opened with this letter for good. Rabbi Yehoshua ben Levi says that for one who sees \"eulogy\" in a dream, Heaven had pity on him and redeemed him; the Gemara adds that this is when he saw it in writing. The Gemara then turns to kilayim, a forbidden mixture of different kinds, in birds: rooster, peacock and pheasant, and then goose and wild goose. Reish Lakish says that one who mates two kinds in the sea receives lashes, and this is derived from dry land. Rachava asks about one who drives a goat and a fish together; an objection by Ravina is answered, and the chapter ends without a ruling on the question.",
     sugyot: [
       {
         id: "bavakamma-055a-s01",
@@ -200843,14 +200843,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The word \"good\", and what was going to be broken",
-          whats: "The amud opens with the last words of a question about the word \"good\". The one who was asked replies that he does not even know whether \"good\" is said there or not. He sends the questioner to Rabbi Tanchum bar Chanilai, who was often with Rabbi Yehoshua ben Levi. Rabbi Tanchum says that he did not hear about this from Rabbi Yehoshua ben Levi, but that Shmuel bar Nachum told him: \"since they were going to be broken in the end\". The Gemara asks what it matters that they were going to be broken. Rav Ashi answers that, God forbid, good would have ceased from Israel.",
+          whats: "The amud opens with the last words of a question about the word \"good\" in the Ten Commandments. The one who was asked replies that he does not even know whether \"good\" is said there or not. He sends the questioner to Rabbi Tanchum bar Chanilai, who was often with Rabbi Yehoshua ben Levi. Rabbi Tanchum says that he did not hear about this from Rabbi Yehoshua ben Levi, but that Shmuel bar Nachum told him: \"since they were going to be broken in the end\". \"They\" are the first tablets. The Gemara asks what it matters that they were going to be broken. Rav Ashi answers that if \"good\" had been written on them, then when they broke, God forbid, good would have ceased from Israel.",
           hint: "What does it matter to the word \"good\" that something was going to be broken in the end?"
         },
         learning: {
           learnerQuestion: "Why should the word \"good\" depend on something that was going to be broken?",
           coreTension: "The answer \"since they were going to be broken in the end\" does not yet say what the breaking has to do with the word \"good\".",
           coreMove: "The Gemara asks of the answer it has just heard, \"what of it?\", and Rav Ashi names the concern: good ceasing from Israel.",
-          resolution: "Rav Ashi explains the answer passed on by Rabbi Tanchum: God forbid, good would have ceased from Israel.",
+          resolution: "Rav Ashi explains the answer passed on by Rabbi Tanchum: if \"good\" had been written on the tablets that broke, God forbid, good would have ceased from Israel.",
           ahaMoment: "The one who was asked says openly that he does not know whether the word \"good\" is said there, and sends the questioner to someone else.",
           learningBlocker: "Rabbi Tanchum was often with Rabbi Yehoshua ben Levi, but the answer he gives is not from him. He heard it from Shmuel bar Nachum.",
           memoryAnchor: "They were going to be broken, and good would have ceased from Israel, God forbid.",
@@ -200876,7 +200876,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "\"Good\" is said in them",
             speaker: "Rabbi Chanina ben Agil (continued from 54b)",
-            text: "The question ends with the words: \"'good' is said in them?\" Rashi explains that this is about honoring father and mother, where it is written \"so that it will be good for you\".",
+            text: "The question ends with its second half: and in them \"good\" is said. Rashi explains that this is about honoring father and mother, where it is written \"so that it will be good for you\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -200939,7 +200939,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "They were going to be broken",
             speaker: "Rabbi Tanchum bar Chanilai, in the name of Shmuel bar Nachum",
-            text: "He went to him, and Rabbi Tanchum said: from him I did not hear it, but this is what Shmuel bar Nachum told me: since they were going to be broken in the end. Shmuel bar Nachum is described as the brother of the mother of Rav Acha son of Rabbi Chanina, and some say the father of the mother of Rav Achai son of Rabbi Chanina.",
+            text: "He went to him, and Rabbi Tanchum said: from him I did not hear it, but this is what Shmuel bar Nachum told me: since they, the first tablets, were going to be broken in the end. Shmuel bar Nachum is described as the brother of the mother of Rav Acha son of Rabbi Chanina, and some say the father of the mother of Rav Achai son of Rabbi Chanina.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -200987,7 +200987,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Good would have ceased",
             speaker: "Rav Ashi",
-            text: "God forbid, good would have ceased from Israel.",
+            text: "God forbid, good would have ceased from Israel. That is, if \"good\" had been written on the tablets that were going to be broken.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201081,7 +201081,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The letter tet and a eulogy in a dream",
-          whats: "Rabbi Yehoshua says that one who sees the letter tet in his dream has a good sign. The Gemara first suggests that this is because \"good\" (tov) is written with it, and objects from the verse \"and I will sweep it with the broom of destruction\". It answers that the statement is about one tet, and objects from \"her impurity is in her hems\". It answers that the statement is about tet and bet, and objects from \"her gates have sunk into the ground\". The Gemara then gives a different reason: Scripture first opened with this letter for good. Rabbi Yehoshua ben Levi also says that for one who sees \"eulogy\" in his dream, Heaven had pity on him and redeemed him, and this applies when he saw it in writing.",
+          whats: "Rabbi Yehoshua says that one who sees the letter tet in his dream has a good sign. The Gemara first suggests that this is because \"good\" (tov) is written with it, and objects from the verse \"and I will sweep it with the broom of destruction\". It answers that the statement is about one tet, and objects from \"her impurity is in her hems\". It answers that the statement is about tet and bet, and objects from \"her gates have sunk into the ground\". The Gemara then gives a different reason: Scripture first opened with this letter for good. Rabbi Yehoshua ben Levi also says that for one who sees \"eulogy\" in his dream, Heaven had pity on him and redeemed him. This applies when he saw the word in writing.",
           hint: "If the letter tet also stands in verses of destruction, why is it a good sign in a dream?"
         },
         learning: {
@@ -201159,7 +201159,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"The broom of destruction\"",
             speaker: "Gemara",
-            text: "Say instead: \"and I will sweep it with the broom of destruction\".",
+            text: "Say instead that it points to \"and I will sweep it with the broom of destruction\", a verse that is also written with the letter tet.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201180,7 +201180,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "One tet",
             speaker: "Gemara",
-            text: "We are speaking of one tet.",
+            text: "We are speaking of one tet. In the verse of the broom, the words for \"sweep\" and \"broom\" each have more than one tet.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201195,7 +201195,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"Her impurity is in her hems\"",
             speaker: "Gemara",
-            text: "Say instead: \"her impurity is in her hems\".",
+            text: "Say instead: \"her impurity is in her hems\". Here the word for \"her impurity\" (tum'atah) has one tet.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201210,7 +201210,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Tet and bet",
             speaker: "Gemara",
-            text: "We are speaking of tet and bet.",
+            text: "We are speaking of tet and bet, the letters with which \"good\" (tov) is written.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201225,7 +201225,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"Her gates have sunk\"",
             speaker: "Gemara",
-            text: "Say instead: \"her gates have sunk into the ground\".",
+            text: "Say instead: \"her gates have sunk into the ground\". Here the word for \"have sunk\" (tave'u) begins with tet and bet.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201261,7 +201261,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "A eulogy in a dream",
             speaker: "Rabbi Yehoshua ben Levi",
-            text: "One who sees a eulogy (hesped) in his dream: Heaven had pity on him and redeemed him.",
+            text: "One who sees a eulogy (hesped) in his dream: Heaven had pity on him and redeemed him. The Hebrew words for \"had pity\" (chasu) and \"redeemed him\" (peda'uhu) echo the sounds of hesped.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201282,7 +201282,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "In writing",
             speaker: "Gemara",
-            text: "This applies in writing. Rashi explains that he was shown this word alone.",
+            text: "This applies when he saw the word hesped in writing. Rashi explains that he was shown this word alone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201652,7 +201652,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Kilayim in the sea, and a goat driven together with a fish",
-          whats: "Rabbi Yirmeya reports that Reish Lakish said that one who mates two kinds that are in the sea receives lashes. Rav Adda bar Ahava, in the name of Ulla, derives this from dry land, through the words \"according to its kind\". Rachava asks about one who drives a goat and a shibbuta together; Rashi explains that he tied a wagon to a goat and a fish. Has he done nothing, since neither goes into the other's place, or does it count that at this moment he is driving them? Ravina objects with one who joined wheat and barley in his hand and sowed the wheat in the Land of Israel and the barley outside the Land. The Gemara answers that the cases are not alike: outside the Land is not a place of liability, but here both places are. The chapter ends without a ruling on Rachava's question.",
+          whats: "Rabbi Yirmeya reports that Reish Lakish said that one who mates two kinds that are in the sea receives lashes. Rav Adda bar Ahava, in the name of Ulla, derives this from dry land, through the words \"according to its kind\". Rachava asks not about mating but about one who drives a goat and a shibbuta together; Rashi explains that he tied a wagon to a goat and a fish. Has he done nothing, since neither goes into the other's place, or does it count that at this moment he is driving them? Ravina objects with one who joined wheat and barley in his hand and sowed the wheat in the Land of Israel and the barley outside the Land. The Gemara answers that the cases are not alike: outside the Land is not a place of liability, but here both places are. The chapter ends without a ruling on Rachava's question.",
           hint: "If a goat stays on land and a fish stays in the sea, has the person who drives them together done anything forbidden?"
         },
         learning: {
@@ -201733,7 +201733,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A goat and a shibbuta",
             speaker: "Rachava",
-            text: "One who drives with a goat and a shibbuta, what is the law? Rashi explains: he tied a wagon to a goat and a fish; one floats on the water, and the other pulls with it on the seashore.",
+            text: "The question now moves from mating two kinds to driving them together. One who drives with a goat and a shibbuta, what is the law? Rashi explains: he tied a wagon to a goat and a fish; one floats on the water, and the other pulls with it on the seashore.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -201775,7 +201775,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Wheat here and barley there",
             speaker: "Ravina",
-            text: "If so, one who joined wheat and barley in his hand, and sowed the wheat in the Land and the barley outside the Land, would he also be liable?",
+            text: "Ravina objects to the side that he is liable because he is now driving both. If so, one who joined wheat and barley in his hand, and sowed the wheat in the Land and the barley outside the Land, would he also be liable?",
             sourceRefs: [
               {
                 sourceType: "gemara",
