@@ -280335,7 +280335,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "The butcher",
             speaker: "Baraita (continued from 79b)",
-            text: "A butcher may buy and slaughter, or buy and keep. Rashi explains that this is a butcher who gathers animals for the market day, and that he may keep them until then, thirty days from the purchase.",
+            text: "A butcher may buy small domestic animals and slaughter them, or buy them and keep them for a while. Rashi explains that this is a butcher who gathers animals for the market day, and that he may keep them until then, thirty days from the purchase.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280365,7 +280365,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "May one raise them?",
             speaker: "Rabban Gamliel's students",
-            text: "They asked Rabban Gamliel: what is the law about raising them? He said to them: it is permitted.",
+            text: "They asked Rabban Gamliel: what is the law about raising small domestic animals? He said to them: it is permitted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280520,7 +280520,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Why is a single goat, or a small field on the way to the forest, treated so seriously here?",
-          coreTension: "The man needed the goat's milk as his cure, and the goat was tied to the legs of his bed. Still, his friends turn back, and he himself calls it a sin.",
+          coreTension: "The man needed the goat's milk as his cure, and the goat was tied to the legs of his bed, which is how Rabban Gamliel, earlier on this page, permits keeping such an animal. Still, his friends turn back, and he himself calls it a sin against the words of his colleagues. Rashi comments there that the Rabbis disagree with Rabban Gamliel.",
           coreMove: "The passage places two accounts side by side: a man whose one sin was his goat, and a household whose destruction is explained partly by how it grazed its animals.",
           resolution: "The friends find no sin in the man except that of the goat, and at his death he says that in this he went against the words of his colleagues. Rabbi Yishmael gives two reasons for the destruction of his father's household: grazing in the forests, with a small field on the way there across which they led the animals, and judging money cases with a single judge.",
           takeaway: {
@@ -280623,7 +280623,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "His own words",
             speaker: "The pious man, at the time of his death",
-            text: "I know that I have no sin except the sin of that goat, for I went against the words of my colleagues.",
+            text: "I know that I have no sin except the sin of that goat, for I went against the words of my colleagues. Earlier on this page a Mishnah says that one may not raise such animals. Rabban Gamliel permits keeping one tied to the bed, but Rashi comments there that the Rabbis disagree with him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280644,7 +280644,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Why the household was destroyed",
             speaker: "Rabbi Yishmael",
-            text: "My father's household were among the householders of the upper Galilee. Why were they destroyed? Because they would graze in the forests and judge money cases with a single judge.",
+            text: "My father's household were among the householders of the upper Galilee. Why were they destroyed? Because they would graze in the forests and judge money cases with a single judge. Rashi explains that they grazed their small domestic animals there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280733,7 +280733,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Which two things does Rabbi Yishmael name as the reasons his father's household was destroyed?",
-            answer: "They grazed animals in the forests, and they judged money cases with a single judge.",
+            answer: "They grazed animals in the forests, and they judged money cases with a single judge. Rashi explains that the forests themselves were not the fault in the grazing: they were punished because of the small field in between, which belonged to others.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280779,7 +280779,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "No need to do it at once: selling, buying and marrying",
-          whats: "A baraita teaches that a shepherd who repented is not made to sell his animals at once, but sells them little by little. The same is said of a convert who inherited dogs and pigs. Likewise, someone who vowed to buy a house and marry a woman in Eretz Yisrael does not have to do so at once, but may wait until he finds the one that suits him. The baraita then tells of a woman whose son was distressing her, and who swore not to turn away anyone who came. Unworthy people jumped at the chance, and the Sages said that she had meant only someone suitable for her.",
+          whats: "A baraita teaches that a shepherd who repented is not made to sell his animals at once, but sells them little by little. The same is said of a convert who inherited dogs and pigs. Likewise, someone who vowed to buy a house and marry a woman in Eretz Yisrael does not have to do so at once, but may wait until he finds the one that suits him. The baraita then tells of a woman whose son was distressing her, and who swore not to turn away any man who came to marry her. Unworthy people jumped at the chance, and the Sages said that she had meant only a man suitable for her.",
           hint: "If you have sworn to accept \"whoever comes\", are you bound to accept someone unworthy?"
         },
         learning: {
@@ -280875,7 +280875,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "The woman's oath",
             speaker: "Baraita",
-            text: "There was a woman whose son was distressing her. She jumped up and swore: whoever comes, I will not turn him away. Unworthy people jumped at the chance.",
+            text: "There was a woman whose son was distressing her. She jumped up and swore: whoever comes, I will not turn him away. She was speaking of men who would come to marry her, and the story follows the rule about waiting for a suitable match. Unworthy men jumped at the chance.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -280902,7 +280902,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "What she meant",
             speaker: "The Sages",
-            text: "When the matter came before the Sages, they said: she meant only someone suitable for her.",
+            text: "When the matter came before the Sages, they said: she meant only a man suitable for her. So her oath did not oblige her to accept the unworthy men.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -281258,7 +281258,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Like Eretz Yisrael",
             speaker: "Rav Yehuda, in the name of Rav",
-            text: "We have made ourselves in Babylonia like Eretz Yisrael for small domestic animals. Rashi explains that since the exile of Yechonyah there were many students there, and they had settled there permanently.",
+            text: "We have made ourselves in Babylonia like Eretz Yisrael for small domestic animals. Earlier on this page it was said that one may not raise them, and Rav says that Babylonia is treated the same way. Rashi explains that since the exile of Yechonyah there were many students there, and they had settled there permanently.",
             sourceRefs: [
               {
                 sourceType: "gemara",
