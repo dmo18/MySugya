@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "2b",
- "candidateFingerprint": "0f0dfdc674325bd0f83d6df4db90bc8dbdb8164a8f411de039a3a2a725445e41",
+ "candidateFingerprint": "217b444bf1e02ee1451d5ba7386ee072bce3a53b9aad51466ac72836827a135f",
  "layerFingerprints": {
-  "writeup": "ab794d98e96dca7346eca021ef43b15904ed56b2594dca972a1e79fc87334f37",
+  "writeup": "3a3f57c8bbc1f1b4ca29bcfb893a593539eb043adfaa8a977657bf4d2b146c1c",
   "rashiEn": "6d1d89e3768db7b57b8d4c5f3edbea110f2963127d17bb5d6009ebaeba3325ef",
   "rashiLink": "2f60b1a7cc699472e348acc1dc2e67b6b6370f71e858a9ac34c301c93129ca71",
   "segmentEn": "f2cd6ff3a2e38e469c4f93ea509f104e27a43894b818feb6a7e6482da70e6ad0",
@@ -132,16 +132,83 @@
     "handback": "6a66562e8d653d1971daa15c31d27ff97faf04a87b18052d09ad07ff65d7b928"
    },
    "ledgerEntries": 296,
-   "ledgerClaims": 416,
+   "ledgerClaims": 416
+  },
+  {
+   "reviewId": "mc1-2b-c5",
+   "contextId": "ae506e56a55ddba9f",
+   "role": "confirmation",
+   "candidateFingerprint": "217b444bf1e02ee1451d5ba7386ee072bce3a53b9aad51466ac72836827a135f",
+   "reviewerModel": "opus",
+   "agentId": "ae506e56a55ddba9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "e4f73c94453d6599397b468ff4cd1fc70eae86535bb4040210d7023a28db64d9",
+    "handback": "4f3718672bdf3cd9d9054286dc1f52b456cf8a4a0fe728a02e04870944024069",
+    "key": "f1bdad921e9229850ef13200aef65f94712de2670034c4b362a686744ec02368"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-c6",
+   "contextId": "adc4aa30dcfc11fba",
+   "role": "confirmation",
+   "candidateFingerprint": "217b444bf1e02ee1451d5ba7386ee072bce3a53b9aad51466ac72836827a135f",
+   "reviewerModel": "sonnet",
+   "agentId": "adc4aa30dcfc11fba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5a4db68985bf775148e973e12849a08175ee8b9828ebad405d11fb7c2749fb66",
+    "handback": "25425cf511ecfee19ffbd9f6abbfb750f13962d3f7a48e4bc3d5417d2d949f90",
+    "key": "89e463a5d060bf2a3717f05b5111a1ba5adee6cd2bf5c551630ee87d47373a5c"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-l3",
+   "contextId": "af169456b131b7d93",
+   "role": "ledger",
+   "candidateFingerprint": "217b444bf1e02ee1451d5ba7386ee072bce3a53b9aad51466ac72836827a135f",
+   "reviewerModel": "sonnet",
+   "agentId": "af169456b131b7d93",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e18c2b3e02b351ec17421268b5f0c1db301a13368904f1e5b20a42db54c607ba",
+    "handback": "2ed26afd90243d21763777bc3d7dc519a855407788a2b81b0e52af5c8cf8b73d"
+   },
+   "ledgerEntries": 296,
+   "ledgerClaims": 386,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "287af793441965a469557642ae84d687df1a4b8aeda7ea5a05b729b43ae04675",
- "independentRulingsSha256": "cea1516e91aeb780b3e7081cd8a2d2fa87da08a3aa742a69cb95409837574325",
+ "adjudicationSha256": "f5aabfa7e78bf79ae1fcb10f922fbf5d62651c520298f6b3375c92a5084a3404",
+ "independentRulingsSha256": "dc9fabc0e348aa50c31c6f334de7191bbcf841b808d648a01aaf0c10d33978d7",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-2b-c1 F13",
@@ -153,7 +220,8 @@
   "mc1-2b-c1 F13: segments[bavakamma-002b-l28].en: The gloss credits the list of pushing, biting, crouching and kicking to a baraita. On the page the list is the Gemara's own answer to \"what is a subcategory of the horn?\" (lines 17 and 18), with no baraita formula. The baraita on line 5 names only the three primary categories. (corrected in the final version of the page)",
   "mc1-2b-c1 F14: segments[bavakamma-002b-l31].en: The same wrong credit: the subcategories were listed by the Gemara (lines 17 and 18), not in a baraita. (corrected in the final version of the page)",
   "mc1-2b-c2 F11: segments[bavakamma-002b-l28].en: The list of subcategories of Goring on lines 17-18 is stated by the Gemara itself; no baraita formula introduces it. (corrected in the final version of the page)",
-  "mc1-2b-c2 F12: segments[bavakamma-002b-l31].en: The subcategories were not listed in a baraita; the Gemara lists them itself (lines 17-18). (corrected in the final version of the page)"
+  "mc1-2b-c2 F12: segments[bavakamma-002b-l31].en: The subcategories were not listed in a baraita; the Gemara lists them itself (lines 17-18). (corrected in the final version of the page)",
+  "mc1-2b-c5 F13 (S3), segments[bavakamma-002b-l01].en: Hebrew: ואילו תולדות. Bold type on true added words in Sefaria's English. Owner's layer; logged."
  ],
  "limitations": [
   "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
@@ -164,6 +232,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "2 versions: the findings of the earlier reviews were corrected and the page was measured again."
+  "2 versions: the findings of the earlier reviews were corrected and the page was measured again.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what a tam and a mu'ad are, why an attached horn might seem always mu'ad, and Rashi's reasons for pushing, kicking and crouching."
  ]
 }
