@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "72a",
- "candidateFingerprint": "21ef032f9daf8a5fd4c8b668edede0d9b4d0081e52ddfc6e599986e487731972",
+ "candidateFingerprint": "715720c9862f7b0d94460394b666705540526551808527a9efe383d014b12e60",
  "layerFingerprints": {
-  "writeup": "cfcce0f49ddc1efd46b3fe719d04079178b8c1417050114a0d3ceaeea41ced20",
+  "writeup": "49344cc031edab14d3af37fb438aac477641b3b579030fcfb9088aa1cbb74c63",
   "rashiEn": "0048ce1c104aaeee9aaa27752aaa9f1ba9363139456dc7a32c35b0a0f6f2dc61",
   "rashiLink": "08f53067e523bf028436522736001092ad7b3b187f268c7028e8cc6b2d0e94e7",
   "segmentEn": "72db43ec00ef2da6391855e1b06b453444599982ad5589150d8c862f775dd4c6",
@@ -129,16 +129,84 @@
     "handback": "b66ee380b09cec605045abdab22bfe5c092f3fcc087d5978a6bf8584230638c9"
    },
    "ledgerEntries": 228,
-   "ledgerClaims": 405,
+   "ledgerClaims": 405
+  },
+  {
+   "reviewId": "mc1-72a-c3",
+   "contextId": "a5de1ce3358877da9",
+   "role": "confirmation",
+   "candidateFingerprint": "715720c9862f7b0d94460394b666705540526551808527a9efe383d014b12e60",
+   "reviewerModel": "opus",
+   "agentId": "a5de1ce3358877da9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "dea8d946c97975894f8f61c1d06b69d25ba7bf15eb1cd12509c7626719a3d4c9",
+    "handback": "185fe2b75d4d90f8b4a2e763b1fac386afad2e2e0536451118ee10f31821d2a9",
+    "key": "cbff207f9e77caee538bfc0fbe0e46586b093bcfb0739bb2582a0e664a2600f8"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-c4",
+   "contextId": "a54fc2c7b412f23d4",
+   "role": "confirmation",
+   "candidateFingerprint": "715720c9862f7b0d94460394b666705540526551808527a9efe383d014b12e60",
+   "reviewerModel": "sonnet",
+   "agentId": "a54fc2c7b412f23d4",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "13aaf0eb14410f61b79eddd72f83e6a5eb7e65aa66adfc45b25bcb7ff34227ae",
+    "handback": "dbfb29cc4897900392ae2541be3777fd96fe01fa496a3cdacba1965f2f80e782",
+    "key": "01a727722a23032cab43b7fe5a38fdf136ce119d3ee283d95a74ccef205a75fc"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-l2",
+   "contextId": "a17368fe8f65963b9",
+   "role": "ledger",
+   "candidateFingerprint": "715720c9862f7b0d94460394b666705540526551808527a9efe383d014b12e60",
+   "reviewerModel": "sonnet",
+   "agentId": "a17368fe8f65963b9",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "ledger": "706bc4f913f4e9970b371f31b37b37f96818d2d24d84570d672e34981f921612",
+    "handback": "7165db70c5b1cd06598a0a786fc9cde2c2b5c03a9bd4fa15956424b990e2b6d3"
+   },
+   "ledgerEntries": 228,
+   "ledgerClaims": 314,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "fd1afb6fc63d14d0e43e79b7dacb346014e1f531d5af3ba471c526eeaa5797d4",
- "independentRulingsSha256": "dd77885a5a84ad84a4a2a0f9c7ed0586703efa7b70749b8bead8eb3cbb98f25d",
+ "adjudicationSha256": "e3048b42e1fbe17a654806aa196d5cd317748148ce8fc6ed9a7a37273e9c0feb",
+ "independentRulingsSha256": "3ffc18a217f4400ca89ff98db94984ca167ebdd14fe322cde269cb2aa5e3fb05",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 3
  },
  "ownerFlaggedFindings": [
   "mc1-72a-c1 F12"
@@ -157,6 +225,7 @@
   "The write-up of the page as found was largely wrong or about other pages. It was rewritten from the Hebrew by one author and cross-checked by a second author against the Hebrew and the discovery findings before the first repaired version was measured.",
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md)."
+  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why twelve is the number sought for the robe, what follows from the hem, and what the objection about the hem attacks."
  ]
 }
