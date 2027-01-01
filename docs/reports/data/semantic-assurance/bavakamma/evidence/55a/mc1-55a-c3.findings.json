@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-55a-c3",
+ "daf": "55a",
+ "pageReading": "L1-6: why is 'good' said in the last commandments (honoring parents, Rashi)? R. Chiya bar Abba does not know if it is said, sends him to R. Tanchum bar Chanilai. L6-12: not from R. Yehoshua ben Levi but from Shmuel bar Nachum: since they were to be broken; Rav Ashi: good would have ceased from Israel. L12-19 R. Yehoshua: tet in a dream is good; three verses are objected, the last answer is that Scripture first opened with it for good. L19-20 R. Yehoshua ben Levi: a eulogy in a dream, in writing. L20-23 Reish Lakish: rooster, peacock, pheasant are kilayim; Rav Chaviva: raised together. L23-28 Shmuel: goose and wild goose; Rava bar Rav Chanan objects from two camels; Abaye testicles, Rav Pappa eggs. L28-30 R. Yirmeya in Reish Lakish's name: mating two sea kinds, lashes; Ulla from le-minehu. L30-35 Rachava: goat and shibbuta; Ravina objects from wheat and barley, and is answered. No ruling. L36 end of chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Tanchum.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הואיל וסופן להשתבר"
+   },
+   "problem": "The topic is aggada about the word \"good\". No line states a halacha, nor is there a dispute to decide.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the tet that is written first in the Torah was said for good.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טי\"ת שכתובה ראשון בתורה נאמרה לטובה"
+   },
+   "problem": "This sentence is Rashi's, not the Gemara's. The ahaMoment of the same topic credits Rashi.",
+   "fix": "Rashi explains: the tet that is written first in the Torah was said for good."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three geese",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אווז ואווז הבר כלאים זה בזה"
+   },
+   "problem": "Shmuel speaks of two geese, the goose and the wild goose.",
+   "fix": "two geese"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What makes a goose and a wild goose three kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אווז ואווז הבר כלאים זה בזה"
+   },
+   "problem": "A goose and a wild goose are two kinds.",
+   "fix": "What makes a goose and a wild goose two kinds"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three camels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "גמלא פרסא וגמלא טייעא"
+   },
+   "problem": "There are two camels, the Persian and the Arabian.",
+   "fix": "two camels"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three birds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אווז ואווז הבר כלאים זה בזה"
+   },
+   "problem": "The question of what separates birds that seem alike is asked about two birds, the goose and the wild goose.",
+   "fix": "two birds (and \"two different kinds\")"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rav Ashi explains the concern about the breaking: God forbid, good would have ceased from Israel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חס ושלום פסקה טובה מישראל"
+   },
+   "problem": "This belongs to the first topic (lines 11 to 12), not to kilayim in birds.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אלא אמר אביי זה ביציו מבחוץ"
+   },
+   "problem": "The difference in the testicles is given by Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "א\"ר ירמיה אמר ריש לקיש המרביע שני מינים שבים"
+   },
+   "problem": "Rabbi Yirmeya reports the statement about mating two sea kinds in the name of Reish Lakish, not Ravina.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מתקיף לה רבינא אלא מעתה"
+   },
+   "problem": "The objection from wheat and barley is Ravina's, not Reish Lakish's.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "done anything permitted?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לא כלום עביד או דלמא"
+   },
+   "problem": "Rachava asks whether he has done something forbidden, not something permitted.",
+   "fix": "done anything forbidden?"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "Arabian: \"Thick ko'eih\" - its neck is thick:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טי\"ת שכתובה ראשון בתורה נאמרה לטובה"
+   },
+   "problem": "The English is that of entry 8. This line says: \"And opened with it\" - the tet written first in the Torah was said for good. \"A eulogy\".",
+   "fix": "\"And opened with it\" - the tet that is written first in the Torah was said for good: \"A eulogy\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "the tet that is written first in the Torah was said for good: \"A eulogy\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אלים קועיה צוארו עב"
+   },
+   "problem": "The English is that of entry 2. This line says: Arabian. \"Thick ko'eih\" - its neck is thick.",
+   "fix": "Arabian: \"Thick ko'eih\" - its neck is thick:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "Kilayim outside the Land does apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "כלאים בחוצה לארץ לא נהגה"
+   },
+   "problem": "Rashi says it does NOT apply outside the Land.",
+   "fix": "Kilayim outside the Land does not apply"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "two kinds, he would be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שני מינין חייב דהא דרשינן"
+   },
+   "problem": "Rashi says he is liable (chayav).",
+   "fix": "two kinds, he would be liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 561,
+  "rashiLinesChecked": 23,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}
