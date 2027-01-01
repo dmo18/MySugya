@@ -155098,7 +155098,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "A convert",
             speaker: "Baraita (continued from 42b)",
-            text: "Or if she was a convert, he gains. Rashi explains that she was pregnant from a convert and both died. She has no heirs, so whoever comes first acquires what was hers, and the one who already holds the money comes before everyone.",
+            text: "Or if she was a convert, the one who struck her gains. Rashi explains that she was pregnant from a convert and both died. She has no heirs, so whoever comes first acquires what was hers, and the one who already holds the money comes before everyone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155113,7 +155113,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "A divorced woman",
             speaker: "Rabbah",
-            text: "The baraita is about a divorced woman. Rashi explains that this is why he gives the payment to her heirs, since her husband divorced her after the injury.",
+            text: "The baraita is about a divorced woman. This answers why her payment goes to her heirs and not to her husband. Rashi explains that the one who struck her gives it to her heirs because her husband divorced her after the injury.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155297,7 +155297,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Why did Rabbah and Rav Nachman need to say that the woman was divorced?",
-          coreTension: "Each of them already has a case in which \"he does not have it\". Rashi explains that what was collected then counts only as something due to come. That seems able to explain the baraita without a divorce.",
+          coreTension: "Each of them already has a case in which \"he does not have it\". Rashi explains that what was collected then counts only as something due to come. Rashi adds that a husband is like a firstborn, and a firstborn does not take a double share in what was only due to come. That seems able to explain the baraita without a divorce.",
           coreMove: "The Gemara limits those rules to one opinion. They were said for the people of the West, according to the Rabbis, but here Rabbah and Rav Nachman speak according to Rabbi.",
           resolution: "The Gemara answers that their explanation here, that she was divorced, is according to Rabbi, while their dispute about land and money is according to the Rabbis.",
           takeaway: {
@@ -155328,7 +155328,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Why not explain it by their own views?",
             speaker: "Gemara",
-            text: "Let us explain the baraita for Rabbah as a case where they collected money, and for Rav Nachman as a case where they collected land. Rashi explains that the court collected it from the one who did the damage, to pay for damage and pain.",
+            text: "Why did they need to say that the woman was divorced? Let us explain the baraita for Rabbah as a case where they collected money, and for Rav Nachman as a case where they collected land. Rashi explains that the court collected it from the one who did the damage, to pay for damage and pain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155349,7 +155349,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "Land, he has",
             speaker: "Rabbah",
-            text: "If they collected land, he has it. If they collected money, he does not have it. Rashi explains that this is about a firstborn's double share in a loan his father had given: the land was pledged to the father, but this money is not what the father left.",
+            text: "If they collected land, he has it. If they collected money, he does not have it. Rashi explains that this is about heirs who collect a loan their father had given, and whether the firstborn has a double share in it: the land was pledged to the father, but this money is not what the father left.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155370,7 +155370,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Money, he has",
             speaker: "Rav Nachman",
-            text: "If they collected money, he has it. If they collected land, he does not have it. Rashi explains that the father lent money and they took money, but the father did not leave land.",
+            text: "If they collected money, he has it. If they collected land, he does not have it. Rashi explains that the father lent money and they took money, but the father did not leave land. So land is only something due to come. Here too, Rashi explains, Rav Nachman could speak of a case where land was collected, and no divorce would be needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155539,7 +155539,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A slave killed unintentionally",
             speaker: "Rabbi Shimon ben Lakish",
-            text: "If an ox killed a slave unintentionally, the owner is exempt from thirty shekels. Rashi explains that an ox that killed unintentionally is exempt from stoning.",
+            text: "If an ox killed a slave unintentionally, the owner is exempt from thirty shekels. Rashi explains that an ox that killed unintentionally is exempt from stoning. Rashi gives the case of an ox that intended to kill an animal. Here, then, it killed a slave instead.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155721,7 +155721,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Abaye's objection: an owner who admits that his ox killed",
-          whats: "Abaye objects to Rabbah from a Mishnah: one who says \"my ox killed so-and-so\" or \"so-and-so's ox\" pays on his own word. Is this not kofer (the payment for a life)? Rashi explains that the ox is not stoned on its owner's admission, so here there would be kofer without stoning. The answer is that it is not kofer but the value of the victim. The objection continues from the second part: one who says \"my ox killed so-and-so's slave\" does not pay on his own word, and if the Mishnah is about value, why not? Rabbah replies that he could have said that the first part is about value and the second about a fine, but that he will not give a forced answer. Both parts are about value. The amud is cut off there and the discussion continues.",
+          whats: "Abaye objects to Rabbah from a Mishnah: one who says \"my ox killed so-and-so\" or \"so-and-so's ox\" pays on his own word. Is this not kofer (the payment for a life)? Rashi explains that the ox is not stoned on its owner's admission, so here there would be kofer without stoning. The answer is that it is not kofer but the value of the victim. The objection continues from the second part: one who says \"my ox killed so-and-so's slave\" does not pay on his own word, and if the Mishnah is about value, why not? Rabbah replies that he could have said that the first part is about value and the second about a fine, but that he will not give a forced answer. Rashi explains that it is forced because it needs two reasons. Both parts are about value. The amud is cut off there and the discussion continues.",
           hint: "If an owner pays on his own word for a person his ox killed, what kind of payment is it?"
         },
         learning: {
@@ -155760,7 +155760,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"My ox killed so-and-so\"",
             speaker: "Abaye",
-            text: "One who says \"my ox killed so-and-so\" or \"my ox killed so-and-so's ox\" pays on his own word.",
+            text: "Abaye objects to Rabbah, who ties kofer (the payment for a life) to the stoning of the ox. A Mishnah teaches: one who says \"my ox killed so-and-so\" or \"my ox killed so-and-so's ox\" pays on his own word.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155802,7 +155802,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "The value",
             speaker: "Gemara, answering Abaye",
-            text: "No, he pays the value. Rashi explains that he pays the value of the person to his heirs, for killing is no less than injuring. If the ox had injured him, the owner would have to pay for his loss in value.",
+            text: "No, the owner pays the value. Rashi explains that he pays the value of the person to his heirs, for killing is no less than injuring. If the ox had injured him, the owner would have to pay for his loss in value.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155817,7 +155817,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "\"My ox killed so-and-so's slave\"",
             speaker: "Abaye",
-            text: "If it is the value, say the second part: one who says \"my ox killed so-and-so's slave\" does not pay on his own word. If it is the value, why not?",
+            text: "If it is the value, say the second part: one who says \"my ox killed so-and-so's slave\" does not pay on his own word. If it is the value, why not? Rashi explains: if the owner pays the value of a free person where there is no kofer, he should also pay the value of a slave where there is no fine.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -155865,7 +155865,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "No forced answer",
             speaker: "Rabbah",
-            text: "But I will not give you a forced answer. Both this and that are about the value. The amud is cut off here and the discussion continues.",
+            text: "But I will not give you a forced answer. Rashi explains that it is forced because it gives two different reasons, one for each part. Rabbah says that both parts are about the value. The amud is cut off here and the discussion continues.",
             sourceRefs: [
               {
                 sourceType: "gemara",
