@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-91a-c3",
+ "daf": "91a",
+ "pageReading": "L1-3 end of what the Rabbis said in Rava's report: a court assessment is needed, and a sentenced ox is not held back for it. L3-5 Rava: it can fit even Rabbi Akiva, where the owner fled. L5-7 how judge money without the owner? Witnesses were received, then he fled. L7-8 from where is he paid? From plowing. L8-10 then a tam too. L10-12 Rav Mari son of Rav Kahana: plowing is the owner's aliyah. L12-15 is there assessment for damage? L15-20 proof from the pit that there is none; L20-23 rejected, counting from the top down. L23-26 proof from the slave; L26-28 rejected, he frightened himself, with a baraita. L28-31 proof from the five things; L31-33 rejected, person and object differ. L33-35 Shimon HaTimni: there is assessment. L35-38 support for Rava on early recovery. L38-41 spit, Rav Pappa, words exempt. L41-46 according to his honor: leniency, from Rabbi Akiva. L46-48 time is given for humiliation, not injury. L48-50 the baraita of mighty waters, Rava: injury and humiliation; objection from the Mishnah, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rava answered that the law can fit even Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אנא אפילו תימא רבי עקיבא"
+   },
+   "problem": "Two names are exchanged through the topic: Rava says the ruling can fit even Rabbi Akiva (line 4), and Rav Mari is the son of Rav Kahana (lines 10 to 11), not of Rabbi Akiva.",
+   "fix": "even Rabbi Akiva; Rav Mari son of Rav Kahana"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "Rav Kahana's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רב מרי בריה דרב כהנא"
+   },
+   "problem": "Rav Kahana states no view here; he is only named as the father of Rav Mari. Nothing on these lines rules the halacha like anyone.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "סוף סוף מהיכא משתלם"
+   },
+   "problem": "This is the Gemara's anonymous question against the case Rava set up. Rava does not ask it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the plowing comes before the ox is judged for its life.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "אבל קדמו ודנוהו ליסקל לא מענינן בדיניה לשהויי לרידיא"
+   },
+   "problem": "The Gemara answers only 'from plowing'. That the ox is held for plowing first and judged for its life afterwards, and not delayed for plowing once sentenced, is Rashi's explanation (8 to 12), as the topic's own step says.",
+   "fix": "Rashi explains that the plowing comes before the ox is judged for its life."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "There is an assessment for damage: the court considers whether the object can do this damage or not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שמע מינה יש אומד לנזקין"
+   },
+   "problem": "This sentence is the conclusion of the second topic (lines 12 to 35), outside this topic's range, and has nothing to do with plowing income.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who humiliated another with words is liable from paying anything",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ביישו בדברים פטור מכלום"
+   },
+   "problem": "The ruling is that he is exempt from paying anything.",
+   "fix": "one who humiliated another with words is exempt from paying anything"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be read in three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "תנא קמא לקולא קאמר או לחומרא קאמר"
+   },
+   "problem": "The Gemara raises two readings, a leniency or a stringency, and the topic lists only two.",
+   "fix": "can be read in two directions; the two ways to read"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and from such a blow he was not due to go blind; rather, it was his fortune",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "הוא דאמדינן דכתיב באבן יד אשר"
+   },
+   "problem": "The English of Rashi lines 15 and 25 is exchanged: 15 says \"that we assess, as it is written, with a stone in the hand\", 25 that from such a blow he was not due to go blind.",
+   "fix": "Exchange the English of the two lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "for even if an object such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דאפי' אין חפץ זה ראוי להיזק זה חייב"
+   },
+   "problem": "Rashi says that even if this object is not fit to do this damage he is liable. Read with line 18, the English says \"even if an object such as this is fit\", the opposite case.",
+   "fix": "for even if an object such as this is not fit for this damage he is liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "you toiled to obligated yourself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "כלו' יגעת לפטור עצמך"
+   },
+   "problem": "Rashi says that he toiled to exempt himself, not to obligate himself.",
+   "fix": "you toiled to exempt yourself"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 67,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta references in the shown English: no outside source available",
+  "The wording of the Mishnah on 90a-90b, which is not in the packet"
+ ]
+}

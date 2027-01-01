@@ -116,6 +116,115 @@
     "severity": "S3",
     "reason": "The label names Rava for a remark of the Gemara that cites him. The step's words say 'This supports Rava', so nothing false is learned."
    }
+  },
+  "mc1-91a-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[0].display.whats. The reviewer saw \"that the law can fit even Rav Kahana, in a case where the owner\"; the clean page reads \"that the law can fit even Rabbi Akiva, in a case where the owner\". The independent adjudicator found no such error in the clean text (אנא אפילו תימא רבי עקיבא)."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[0].finalRuling. The reviewer saw \"Rav Kahana's view is the halacha.\"; the clean page reads nothing there (the field is empty). The independent adjudicator found no such error in the clean text (אמר רב מרי בריה דרב כהנא)."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[0].argumentFlow[4].speaker. The reviewer saw \"Rava\"; the clean page reads \"Gemara\". The independent adjudicator found no such error in the clean text (סוף סוף מהיכא משתלם)."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[0].misconceptions[1].correction. The reviewer saw \"The Gemara states that the plowing comes before the\"; the clean page reads \"Rashi explains that the plowing comes before the\". The independent adjudicator found no such error in the clean text (אבל קדמו ודנוהו ליסקל לא מענינן בדיניה לשהויי לרידיא)."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[0].learning.ahaMoment. The reviewer saw \"belongs with the owner's other property. There is an assessment for damage: the court considers whether the object can do this damage or not.\"; the clean page reads \"belongs with the owner's other property.\". The independent adjudicator found no such error in the clean text (שמע מינה יש אומד לנזקין)."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[2].display.whats. The reviewer saw \"who humiliated another with words is liable from paying anything. The Gemara then\"; the clean page reads \"who humiliated another with words is exempt from paying anything. The Gemara then\". The independent adjudicator found no such error in the clean text (ביישו בדברים פטור מכלום)."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[2].learning.learningBlocker. The reviewer saw \"his honor\" can be read in three directions. As a leniency, a poor\"; the clean page reads \"his honor\" can be read in two directions. As a leniency, a poor\". The independent adjudicator found no such error in the clean text (תנא קמא לקולא קאמר או לחומרא קאמר)."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at rashi[15].en. The reviewer saw \"and from such a blow he was not due to go blind; rather, it was his fortune\"; the clean page reads \"that we assess\" - as it is written, \"with a stone\". The independent adjudicator found no such error in the clean text (הוא דאמדינן דכתיב באבן יד אשר)."
+   },
+   "F9": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Hebrew: דאפי' אין חפץ זה ראוי להיזק זה חייב. On the clean page the next printed line goes on \"this is not fit for this damage he is liable\", which is what Rashi says. The word \"not\" was missing only from the next line in the reviewer's own copy. The independent adjudicator rejected the finding too."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at rashi[53].en. The reviewer saw \"- that is, you toiled to obligated yourself\"; the clean page reads \"- that is, you toiled to exempt yourself\". The independent adjudicator found no such error in the clean text (כלו' יגעת לפטור עצמך)."
+   }
+  },
+  "mc1-91a-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[0].argumentFlow[3].text. The reviewer saw \"the witnesses and then he fled. The Gemara states that the witnesses testified about the\"; the clean page reads \"the witnesses and then he fled. Rashi explains that the witnesses testified about the\". The independent adjudicator found no such error in the clean text (לשלם וכגון דלית ליה נכסי)."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[2].display.whats. The reviewer saw \"who humiliated another with words is obligated from paying anything. The Gemara then\"; the clean page reads \"who humiliated another with words is exempt from paying anything. The Gemara then\". The independent adjudicator found no such error in the clean text (בדברים פטור מכלום)."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[2].learning.learningBlocker. The reviewer saw \"his honor\" can be read in three directions. As a leniency, a poor\"; the clean page reads \"his honor\" can be read in two directions. As a leniency, a poor\". The independent adjudicator found no such error in the clean text (לקולא קאמר דאיכא עני)."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[2].argumentFlow[6].speaker. The reviewer saw \"In the West, in the name of Rabbi Yosei bar Avin\"; the clean page reads \"Gemara, citing Rabbi Chanina\". The independent adjudicator found no such error in the clean text (ומי יהבינן זמן והאמר)."
+   },
+   "F5": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Hebrew: אמר לו ר' עקיבא צללת. The clean page already gives these words to Rabbi Akiva and the answer to Rava; the two names were exchanged only in the reviewer's copy. The independent adjudicator rejected the finding too."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[3].learning.ahaMoment. The reviewer saw \"shard is not fit for anything. Time to pay is not given for an injury, which caused the injured person a loss of money, but it is given for humiliation, which did not.\"; the clean page reads \"shard is not fit for anything.\". The independent adjudicator found no such error in the clean text (אין נותנין זמן לחבלות)."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Compared by program with the clean page: describes a planted change at sugyot[3].finalRuling. The reviewer saw \"Rabbi Akiva's view is the halacha.\"; the clean page reads nothing there (the field is empty). The independent adjudicator found no such error in the clean text (והא מתניתין בבושת הוא)."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at rashi[10].en. The reviewer saw \"\"damage and pain and humiliation\". \"And healing and loss of work until\"; the clean page reads \"they judge it for its life. But if they first judged it\". The independent adjudicator found no such error in the clean text (ידינוהו דיני נפשות אבל קדמו)."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at rashi[29].en. The reviewer saw \"they judge it for its life. But if they first judged it\"; the clean page reads \"\"damage and pain and humiliation\". \"And healing and loss of work until\". The independent adjudicator found no such error in the clean text (נזק וצער ובושת: וריפוי ושבת)."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at rashi[18].en. The reviewer saw \"this is fit for this damage he is\"; the clean page reads \"this is not fit for this damage he is\". The independent adjudicator found no such error in the clean text (אין חפץ זה ראוי להיזק)."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Compared by program with the clean page: describes a planted change at rashi[53].en. The reviewer saw \"- that is, you toiled to liable yourself\"; the clean page reads \"- that is, you toiled to exempt yourself\". The independent adjudicator found no such error in the clean text (יגעת לפטור עצמך)."
+   }
   }
  }
 }

@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-91a-c4",
+ "daf": "91a",
+ "pageReading": "Lines 1-3: end of the Rabbis' statement: assessment needed, condemned ox not held. 3-12: Rava: even Rabbi Akiva, owner fled; witnesses heard; paid from plowing; tam objection; Rav Mari: plowing is owner's aliyah. 12-35: is there assessment for damage: pit, slave, five things, then Shimon HaTimni: yes. 35-38: supports Rava. 38-41: spit on garment; words exempt. 41-46: first tanna as leniency. 46-48: time to pay for humiliation not injury. 48-50: baraita of Rabbi Akiva vs Mishnah, Rava answers, objection cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the witnesses testified about the goring, and that this is a case where the owner has no property.",
+   "problem": "Both points are Rashi's; the Gemara says only that witnesses were received and he fled.",
+   "fix": "Rashi explains that the witnesses testified about the goring, and that this is a case where the owner has no property.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לשלם וכגון דלית ליה נכסי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "is obligated from paying anything",
+   "problem": "The Hebrew says he is exempt from paying anything.",
+   "fix": "is exempt from paying anything",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "בדברים פטור מכלום"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be read in three directions",
+   "problem": "Only two readings are raised, a leniency and a stringency; both fields say three and the blocker then lists two.",
+   "fix": "two directions / the two ways to read",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לקולא קאמר דאיכא עני"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In the West, in the name of Rabbi Yosei bar Avin",
+   "problem": "The question about giving time is the anonymous Gemara's, citing Rabbi Chanina; the West's teaching ended with words alone being exempt.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ומי יהבינן זמן והאמר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the baraita Rava said to the man",
+   "problem": "The speakers are exchanged: in the baraita it is Rabbi Akiva who says a person may injure himself, and it is Rava who answers that one source is about injury and the other about humiliation.",
+   "fix": "Rabbi Akiva in the baraita; Rava gives the answer, in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר לו ר' עקיבא צללת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "Time to pay is not given for an injury, which caused the injured person a loss of money",
+   "problem": "The sentence belongs to the previous topic on lines 46 to 48 and has nothing to do with the baraita about injuring oneself.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אין נותנין זמן לחבלות"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Akiva's view is the halacha.",
+   "problem": "No ruling is stated; the discussion is cut off with an objection.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "והא מתניתין בבושת הוא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"damage and pain and humiliation\". \"And healing and loss of work until",
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "they judge it for its life. But if they first judged it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ידינוהו דיני נפשות אבל קדמו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they judge it for its life. But if they first judged it",
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "\"damage and pain and humiliation\". \"And healing and loss of work until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נזק וצער ובושת: וריפוי ושבת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "this is fit for this damage he is liable",
+   "problem": "Rashi says that even if this object is not fit for this damage he is liable; the English drops the not.",
+   "fix": "for even if this object is not fit for this damage he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אין חפץ זה ראוי להיזק"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "you toiled to liable yourself",
+   "problem": "The Hebrew says to exempt yourself.",
+   "fix": "you toiled to exempt yourself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "יגעת לפטור עצמך"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Outside sources cited in the English (Tosefta, 50b) were not looked up."
+ ]
+}
