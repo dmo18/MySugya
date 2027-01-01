@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-24b-c3",
+ "daf": "24b",
+ "pageReading": "L1-3 end of the Gemara's argument from 24a: if the testimony is to warn the man, the first witnesses can say they did not know others would come after three days. L3-8 Rav Ashi reports Rav Kahana: making the ox mu'ad is difficult too, the last witnesses can say they came only for half damage. L8 answer: they were hinting. L8-9 Rav Ashi: they came in succession. L9-10 Ravina: they know the owner and not the ox. L10-12 how then is he warned? Guard the whole herd. L12-17 question: one who incites another's dog; inciter exempt, owner? L17-19 Rabbi Zeira's proof from the tam that children touch. L19-21 Abaye rejects. L21-23 proof from inciting a dog or snake, rejected: even the inciter. L24-27 Rava: against himself, exempt, and his reason. L27-31 Rav Pappa brings Reish Lakish's two cows. L31-34 Rava would rule liable for kicking. L34-37 Mishnah: ox on the injured party's property, Rabbi Tarfon full, Sages half. L38-43 Rabbi Tarfon's argument. L43-44 the Sages: it is enough. L44-45 his reply, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Ravina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבינא אמר במכירין בעל השור"
+   },
+   "problem": "Ravina only gives one of three answers that say what case is meant. Nothing on the page rules the halacha like Ravina.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three difficulties come from opposite ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולייעודי תורא מי ניחא"
+   },
+   "problem": "There are two difficulties: the first about warning the man (line 1), the second about making the ox mu'ad (line 4). Likewise Rashi says that making the ox mu'ad works well on two of the answers, hinting (13) and succession (18), not \"on three of them\".",
+   "fix": "The two difficulties; Rashi explains, on two of them,"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye brings a proof from the teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "אמר רבי זירא ת\"ש ותם שיהו התינוקות"
+   },
+   "problem": "The two speakers are exchanged throughout. Rabbi Zeira brings the proof; Abaye rejects it (\"does it teach: if it gored he is liable?\").",
+   "fix": "Rabbi Zeira brings the proof; Abaye answers."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa, citing Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מאי טעמא כל המשנה ובא אחר"
+   },
+   "problem": "This reason is part of Rava's own statement. Rav Pappa speaks only after it (line 27).",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who then acts abnormally toward him is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כל המשנה ובא אחר ושינה בו פטור"
+   },
+   "problem": "The rule is that the second one is exempt. The answer says the opposite and explains nothing.",
+   "fix": "one who then acts abnormally toward him is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "ברשות הרבים משלם חצי נזק"
+   },
+   "problem": "This ruling is in the Mishnah that opens on line 34 (מתני'), not in a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "As Rashi explains the three answers, each describes a case that shows that the last witnesses came to make the ox mu'ad.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב אשי אמר כשבאו רצופים"
+   },
+   "problem": "This sentence belongs to the first topic, about witnesses (lines 8 to 10). It has nothing to do with the Mishnah and its lines are outside this topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "given that they do know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כיון דאין מכירים את השור"
+   },
+   "problem": "Rashi says that they do not know the ox. The negative was dropped, which destroys the reason.",
+   "fix": "given that they do not know"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "have lain down in the public domain, and whenever one acts abnormally",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ודאי פטור דגרמא בנזקין הוא"
+   },
+   "problem": "The English of Rashi lines 35 and 44 is exchanged: 35 says \"certainly exempt, for it is indirect damage\", 44 that the cow should not have lain down in the public domain.",
+   "fix": "Exchange the English of the two lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "the other is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ובא אחר ושינה בו פטור"
+   },
+   "problem": "Rashi says that the other is exempt.",
+   "fix": "the other is exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-024b-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "two layers named for one source",
+   "quote": "nevertheless the mishna holds the owner liable",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-024b-l17",
+    "quote": "ותם שיהו התינוקות ממשמשין בו"
+   },
+   "problem": "The same explanation calls this source a baraita four times and once \"the mishna\". The source cannot be both; the page alone does not show which.",
+   "fix": "nevertheless the baraita holds the owner liable",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 67,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the teaching about children touching the ox is a baraita or the Mishnah: its source is not in the packet"
+ ]
+}

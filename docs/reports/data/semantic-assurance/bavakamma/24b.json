@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "24b",
- "candidateFingerprint": "be01077598922dd51f45bfbfa79c9aa4915b01d8a15a9d419727a521cfe34e10",
+ "candidateFingerprint": "dab1af1dad6cccfdfd8538f7cf2b13307d72d375826ae56f8575da92833ff336",
  "layerFingerprints": {
-  "writeup": "370b2188f1307634dfbf5e67ecbf89d31a4e7701260ada2c2bb873ec6134586a",
+  "writeup": "f78de84f2ad80a7d132315d34e6831c3efeb7b601b5a7080e2073d4d64fbedfe",
   "rashiEn": "be56d8bc384fd19d4161dc7b4ab0de16e1c619bd241b4ccf553303792fef8c7d",
   "rashiLink": "59fd15579f59c1728a5958e3eb08eb1a9c9b94b353a3b5686b48df67cce4d568",
   "segmentEn": "90cf1a3020679fc62111fcd303bc82239ea5be9dd8fc482812815adf367845d8",
@@ -78,18 +78,87 @@
     "handback": "1d06b9b4ffc0303b94c26370558fcded5c2d4399186f5dbdb9b79df85054f9b7"
    },
    "ledgerEntries": 274,
-   "ledgerClaims": 420,
+   "ledgerClaims": 420
+  },
+  {
+   "reviewId": "mc1-24b-c3",
+   "contextId": "a0487ca51282821f5",
+   "role": "confirmation",
+   "candidateFingerprint": "dab1af1dad6cccfdfd8538f7cf2b13307d72d375826ae56f8575da92833ff336",
+   "reviewerModel": "opus",
+   "agentId": "a0487ca51282821f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "9ac79d5ff184e57ab2d94815f4bfece49db7526d16ac1aafd90ca95f4ed36d2c",
+    "handback": "37c821b1623762b3586d83dbdac2d423fd5694bf25db1fd58c7d9deeccd4b6c3",
+    "key": "b63aba096e3f211da83279050d73b9cdfc6242b9fbc3b04eb0d533cbd4fcf2fe"
+   }
+  },
+  {
+   "reviewId": "mc1-24b-c4",
+   "contextId": "a13ada71248722223",
+   "role": "confirmation",
+   "candidateFingerprint": "dab1af1dad6cccfdfd8538f7cf2b13307d72d375826ae56f8575da92833ff336",
+   "reviewerModel": "sonnet",
+   "agentId": "a13ada71248722223",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7bbd15beffd1d030b0438392ad51a9cef8bfbbb679c0b33223a04e43ca92f9b0",
+    "handback": "0e0f88e47627ac7d2f920058619a8d12ffc1bb79357cdee26f17e71f23a955bd",
+    "key": "3d57e7454a59a88a2e2428f1fa1c07fb4f0cdf450cc3ba98029962d246185de9"
+   }
+  },
+  {
+   "reviewId": "mc1-24b-l2",
+   "contextId": "af6dbc47c40a71e85",
+   "role": "ledger",
+   "candidateFingerprint": "dab1af1dad6cccfdfd8538f7cf2b13307d72d375826ae56f8575da92833ff336",
+   "reviewerModel": "sonnet",
+   "agentId": "af6dbc47c40a71e85",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "8a73c4bc5d45822918bd3ac5d0772d7827a81775fa443450adceba07756660cc",
+    "handback": "eaf220dc53e5b6098002c8c194ce936b8feb91d669b37de2ebb4d12de37ac551"
+   },
+   "ledgerEntries": 274,
+   "ledgerClaims": 340,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0cc9128ac89634d9acb78353f9c2efe65dbdf997ef28f57cf41b8a2cafdc8d45",
- "independentRulingsSha256": "56a4f9f54a85fe39b1ad9c58c8b42eb68407e08af325aa9c47694bd429d26a23",
+ "adjudicationSha256": "3149a85ec74f602ebc6478231c361987afaa5c994535337da38055cbeb5bbed7",
+ "independentRulingsSha256": "0515f28c73d9b7d70925e93e1d427ab67e79168df9993008238018aeae927b16",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 2
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-24b-c3 F11 (S3), segments[bavakamma-024b-l17].en: Hebrew: ותם שיהו התינוקות ממשמשין בו. Sefaria's English calls one source both a baraita and a mishna; the law does not change. Owner's layer; logged."
+ ],
  "limitations": [
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -100,6 +169,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the last witnesses can claim, whose liability each ruling is about, and what the cases of keren, shen and regel are."
  ]
 }
