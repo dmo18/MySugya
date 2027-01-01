@@ -13011,14 +13011,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can chuppah itself acquire?",
-          whats: "The amud opens with the end of an argument: chuppah, the wedding canopy, completes, so is it not right that it should acquire? The Gemara tests this by looking for something special about money, and then about intercourse. It answers with what the two share: they acquire elsewhere and they acquire here, so chuppah, which acquires elsewhere, should acquire here too. It then objects that the benefit of both is great. A document is brought in reply, and the argument comes round again to what money, intercourse and a document share. A last objection is that all of these exist against her will. For Rav Huna the reply is that money, at least in marriage, is not found against her will.",
+          whats: "The amud opens with the end of an argument: chuppah, the wedding canopy, completes the marriage, so is it not right that it should also acquire her, without a betrothal before it? The Gemara tests this by looking for something special about money, and then about intercourse. It answers with what the two share: they acquire elsewhere and they acquire here, so chuppah, which acquires elsewhere, should acquire here too. It then objects that the benefit of both is great. A document is brought in reply, and the argument comes round again to what money, intercourse and a document share. A last objection is that all of these exist against her will. For Rav Huna the reply is that money, at least in marriage, is not found against her will elsewhere, as Rashi explains, and even so it acquires here.",
           hint: "If money, intercourse and a document each have a special power, can what they share still teach about chuppah?"
         },
         learning: {
           learnerQuestion: "Can we learn from money, intercourse and a document that chuppah also acquires here?",
           coreTension: "Chuppah completes, which seems to make it strong enough to acquire. But each mode it is compared to has a feature of its own that is raised as an objection.",
           coreMove: "When a feature of one mode is raised as an objection, another mode is brought to answer it. The argument then rests on what the modes share: they acquire elsewhere and they acquire here.",
-          resolution: "The last objection is that all of them exist against her will. The reply given for Rav Huna is that money, at least in marriage, is not found against her will. These lines state no ruling.",
+          resolution: "The last objection is that all of them exist against her will. The reply given for Rav Huna is that money, at least in marriage, is not found against her will. Rashi explains that this means elsewhere, and that even so money acquires here. These lines state no ruling.",
           takeaway: {
             type: "derivation_principle",
             text: "Money, intercourse and a document are not like one another, but they share this: they acquire elsewhere and acquire here. The argument here brings in chuppah through that shared point."
@@ -13050,7 +13050,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Chuppah completes",
             speaker: "Gemara (continued from 5a)",
-            text: "Chuppah, which completes: is it not right that it should acquire?",
+            text: "Chuppah, which completes the marriage: is it not right that it should also acquire her, without a betrothal before it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13065,7 +13065,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Money redeems",
             speaker: "Gemara",
-            text: "What is special about money? One redeems consecrated property and second tithe with it.",
+            text: "What is special about money? One redeems consecrated property and second tithe with it. The objection is that this may be why money acquires, so it cannot teach about chuppah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13086,7 +13086,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Intercourse will show it",
             speaker: "Gemara",
-            text: "Intercourse will show otherwise.",
+            text: "Intercourse will show otherwise. It does not have that feature of money, and it acquires.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13158,7 +13158,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A document will show it",
             speaker: "Gemara",
-            text: "A document will show otherwise.",
+            text: "A document will show otherwise. It is brought as something that acquires without great benefit.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13173,7 +13173,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A document releases",
             speaker: "Gemara",
-            text: "What is special about a document? It releases a Jewish woman.",
+            text: "What is special about a document? It releases a Jewish woman, in divorce.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13221,7 +13221,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Against her will",
             speaker: "Gemara",
-            text: "What is special about what they share? They exist against her will. Rashi explains where: intercourse with a yevamah, a document in divorce, and money with a Hebrew maidservant.",
+            text: "What is special about what they share? They exist against her will. Rashi explains where: intercourse with a yevamah, a document in divorce, and money with a Hebrew maidservant. The objection is that chuppah is not like them in this.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13236,7 +13236,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Not money in marriage",
             speaker: "Gemara, for Rav Huna",
-            text: "And Rav Huna? Money, at least in marriage, we have not found against her will. Rashi explains that money still acquires here, even against her will, as when a father accepts betrothal for his minor daughter, and so chuppah can be brought in too.",
+            text: "And Rav Huna? Money, at least in marriage, we have not found against her will. Rashi explains that this means elsewhere: in marriage we do not find money acquiring elsewhere against her will. Even so, money acquires here, in betrothal, and here it works even against her will, as when a father accepts betrothal for his minor daughter. So chuppah too can be brought in.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13290,7 +13290,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How is the objection that all of these modes exist against her will answered for Rav Huna?",
-            answer: "Money, at least in marriage, is not found against her will.",
+            answer: "Money, at least in marriage, is not found against her will. Rashi explains that this means elsewhere, and that even so money acquires here.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13366,7 +13366,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Three and not four",
             speaker: "Rava",
-            text: "There are two refutations of the matter. One is that we learned \"three\" and did not learn \"four\". Rashi explains that the matter is the statement that chuppah acquires without money.",
+            text: "There are two refutations of the matter. One is that we learned \"three\" and did not learn \"four\". Rashi explains that the matter is the statement that chuppah acquires without money. If chuppah acquired in this way, it would be a fourth.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13387,7 +13387,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Chuppah comes by way of kiddushin",
             speaker: "Rava",
-            text: "And further, does chuppah complete except by way of kiddushin? Do we learn chuppah that is not by way of kiddushin from chuppah that is by way of kiddushin?",
+            text: "And further, against the argument that chuppah completes and so should acquire: does chuppah complete except by way of kiddushin? Do we learn chuppah that is not by way of kiddushin from chuppah that is by way of kiddushin?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13414,7 +13414,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "What is written explicitly",
             speaker: "Abaye, to Rava",
-            text: "As for what you said, that we learned \"three\" and did not learn \"four\": the tanna teaches a matter that is written explicitly, and does not teach a matter that is not written explicitly.",
+            text: "As for what you said, that we learned \"three\" and did not learn \"four\": the tanna teaches a matter that is written explicitly, and does not teach a matter that is not written explicitly. Chuppah is a matter that is not written explicitly, so its absence from the count does not refute Rav Huna.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13627,7 +13627,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The two clauses conflict",
             speaker: "Rav Pappa",
-            text: "The reason is that he gave and he spoke; so if he gave and she spoke, she is not betrothed. Now say the second clause: if she gave him and she spoke, it is not a betrothal. The reason is that she gave and she spoke; so if he gave and she spoke, it is a betrothal.",
+            text: "The reason is that he gave and he spoke; so if he gave and she spoke, she is not betrothed. Now say the second clause: if she gave him and she spoke, it is not a betrothal. The reason is that she gave and she spoke; so if he gave and she spoke, it is a betrothal. So the two clauses give opposite answers about a case where he gave and she spoke.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13690,7 +13690,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "As if she gave",
             speaker: "Gemara",
-            text: "Rather, this is what it says: if he gave and he spoke, it is obvious that it is a betrothal. If he gave and she spoke, it is as if she gave and she spoke, and it is not a betrothal. Rashi explains that we need \"when a man takes\".",
+            text: "Rather, this is what it says: if he gave and he spoke, it is obvious that it is a betrothal. If he gave and she spoke, it is as if she gave and she spoke, and it is not a betrothal. Rashi explains that the second clause means any change from the first, such as where he gave and she spoke. She is not betrothed, because the verse requires \"when a man takes\", and when she speaks it is as if she had also given.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13717,7 +13717,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "It is uncertain",
             speaker: "Gemara",
-            text: "If you wish, say: if he gave and he spoke, she is betrothed. If she gave and she spoke, she is not betrothed. If he gave and she spoke, it is uncertain, and we are concerned by rabbinic law. Rashi explains that if another man then betrothed her, she needs a get (bill of divorce) from both.",
+            text: "If you wish, say: if he gave and he spoke, she is betrothed. If she gave and she spoke, she is not betrothed. If he gave and she spoke, it is uncertain, and we are concerned by rabbinic law. Rashi explains the two sides: that he gave is like \"when a man takes\", but that she spoke is like a woman taking herself to a man. So if another man then betrothed her, she needs a get (bill of divorce) from both, since perhaps the first betrothal was valid and perhaps the second was.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13828,7 +13828,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Shmuel: words that work in betrothal and divorce",
-          whats: "Shmuel lists what a man can say when he gives money or something worth money. Words about her, such as \"You are hereby betrothed\", betroth her. Words about himself, such as \"I am hereby your husband\", leave no room for concern. He says the same of divorce: \"You are hereby divorced\" works, and \"I am not your husband\" does not. Rav Pappa asks Abaye whether Shmuel then holds that unclear \"handles\", partial wordings, count as handles. This would conflict with what Shmuel said about someone who says \"I will be\" and becomes a nazir. The answer is that here he said \"to me\". The Gemara then asks what Shmuel is teaching us, and the sentence that follows is cut off at the foot of the amud.",
+          whats: "Shmuel lists what a man can say when he gives money or something worth money. Words about her, such as \"You are hereby betrothed\", betroth her. Words about himself, such as \"I am hereby your husband\", leave no room for concern. He says the same of divorce: \"You are hereby divorced\" works, and \"I am not your husband\" does not. Rav Pappa asks Abaye whether Shmuel then holds that unclear \"handles\", partial wordings, count as handles. This would conflict with what Shmuel said about someone who says \"I will be\": he becomes a nazir only if a nazir was passing before him. The answer is that here he said \"to me\". The Gemara then asks what Shmuel is teaching us, and the sentence that follows is cut off at the foot of the amud.",
           hint: "If a man says \"You are hereby betrothed\" but not to whom, has he said enough?"
         },
         learning: {
@@ -13842,7 +13842,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "In both of Shmuel's lists, the wordings that work speak about her, and those that do not work speak about him.",
           learningBlocker: "A \"handle\" here is a way of speaking. Rashi explains it as a grip on the matter that is not a full expression, such as \"You are hereby betrothed\" without saying to whom.",
-          memoryAnchor: "\"You are hereby betrothed\" works; \"I am hereby your husband\" does not."
+          memoryAnchor: "\"You are hereby betrothed to me\" works; \"I am hereby your husband\" does not."
         },
         lines: [
           { id: "kiddushin-005b-l39", kind: "gemara", he: "אָמַר שְׁמוּאֵל: בְּקִידּוּשִׁין, נָתַן לָהּ כֶּסֶף וְשָׁוֶה כֶּסֶף וְאָמַר לָהּ: ״הֲרֵי אַתְּ\nמְקוּדֶּשֶׁת״, ״הֲרֵי אַתְּ מְאוֹרֶסֶת״, ״הֲרֵי אַתְּ (לִי) לְאִינְתּוּ״ – הֲרֵי זוֹ מְקוּדֶּשֶׁת. ״הֲרֵינִי אִישֵּׁךְ״,\n״הֲרֵינִי בַּעְלֵיךְ״, ״הֲרֵינִי אֲרוּסֵיךְ״ – אֵין כָּאן בֵּית מֵיחוֹשׁ.",
@@ -13933,7 +13933,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Do unclear handles count?",
             speaker: "Rav Pappa, to Abaye",
-            text: "Is this to say that Shmuel holds that handles that are not clear are handles? Rashi explains that he said \"You are hereby betrothed\" and did not say to whom.",
+            text: "Is this to say that Shmuel holds that handles that are not clear are handles? Rashi explains that a handle is a grip on the matter without full wording. Here the man said \"You are hereby betrothed\" and did not say to whom, and yet Shmuel says that he betrothed her to himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13948,7 +13948,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"I will be\" and the nazir",
             speaker: "Rav Pappa, to Abaye",
-            text: "But we learned: one who says \"I will be\" is a nazir. We discussed it: perhaps he means \"I will be in a fast\"? And Shmuel said: that is when a nazir was passing before him. The reason is that a nazir was passing before him; if not, no.",
+            text: "But we learned: one who says \"I will be\" is a nazir. We discussed it: perhaps he means \"I will be in a fast\"? And Shmuel said: that is when a nazir was passing before him. The reason is that a nazir was passing before him; if not, no. Rashi explains that with a nazir passing, he is certainly saying \"I too will be like this one\". We see from this that a clear indication is needed, which goes against accepting unclear handles.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -13975,7 +13975,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He said \"to me\"",
             speaker: "Gemara",
-            text: "Here we are dealing with a case where he said \"to me\".",
+            text: "Here we are dealing with a case where he said \"to me\". So Shmuel's words about betrothal do not show that unclear handles count.",
             sourceRefs: [
               {
                 sourceType: "gemara",
