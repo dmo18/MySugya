@@ -355900,7 +355900,7 @@ const DAF_CONTENT = {
   "100b": {
     canonicalRef: "Bava Kamma 100b",
     daf: "100b",
-    summary: "The amud opens in the middle of a baraita about a partition that broke open: he is told to repair it, and told again if it breaks open again, and if he gave up on it and did not repair it, he has made it forbidden and is liable. A new Mishnah then discusses wool given to a dyer. If the cauldron burned it, the dyer gives the value of the wool. If he dyed it in an ugly way, he is given the expense or the gain in the wool's value, whichever is smaller. If he dyed it black instead of red, or red instead of black, Rabbi Meir says that he gives the value of the wool, and Rabbi Yehuda says that he is given the smaller of the expense and the gain. The Gemara begins to explain the word ka'ur, dyed in an ugly way, and is cut off at the foot of the amud.",
+    summary: "The amud opens in the middle of a baraita about a partition that broke open: a person is told to repair it (the background to the first topic tells who he is), and told again if it breaks open again, and if he gave up on it and did not repair it, he has made it forbidden and is liable. A new Mishnah then discusses wool given to a dyer. If the cauldron burned it, the dyer gives the value of the wool. If he dyed it in an ugly way, the owner gives the dyer the expense or the gain in the wool's value, whichever is smaller. If he dyed it black instead of red, or red instead of black, Rabbi Meir says that the dyer gives the value of the wool, and Rabbi Yehuda says that the dyer is given the smaller of the expense and the gain. The Gemara begins to explain the word ka'ur, dyed in an ugly way, and is cut off at the foot of the amud.",
     sugyot: [
       {
         id: "bavakamma-100b-s01",
@@ -355915,7 +355915,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The partition that broke open again and was not repaired",
-          whats: "The amud opens in the middle of a baraita about a partition that broke open. He is told, \"Repair it\". If it breaks open again, he is told again, \"Repair it\". If he gave up on it and did not repair it, he has made it forbidden and is liable for it. Rashi explains that what becomes forbidden is the grain: while the partition was broken, one part of its two hundred grew in a forbidden way, and only 199 permitted parts are left against it.",
+          whats: "The amud opens in the middle of a baraita about a partition that broke open. A person is told, \"Repair it\". The background to this topic tells who he is and which partition this is. If it breaks open again, he is told again, \"Repair it\". If he gave up on it and did not repair it, he has made it forbidden and is liable for it. Rashi explains that what becomes forbidden is the grain: while the partition was broken, one part of its two hundred grew in a forbidden way, and only 199 permitted parts are left against it.",
           hint: "When a partition breaks open twice and is then left unrepaired, who is liable for what became forbidden?"
         },
         learning: {
@@ -355942,7 +355942,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "\"Repair it\"",
             speaker: "Baraita (continued from 100a)",
-            text: "He is told, \"Repair it\". Rashi explains the reason: so that the grain should not add one part in two hundred while the partition is broken, and become forbidden.",
+            text: "He is told, \"Repair it\". Rashi explains the reason: so that the grain should not add one part in two hundred while the partition is broken, and become forbidden. The background to this topic tells who he is and which partition this is.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -356007,7 +356007,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (100a): the Gemara was looking for the statement of Rabbi Meir that shows that he judges cases of indirectly caused damage (dina degarmi). It set aside several statements because in them the person acted with his own hands, and then began a baraita about the partition of a vineyard that broke open."
+          "Background from the previous amud (100a): the Gemara was looking for the statement of Rabbi Meir that shows that he judges cases of indirectly caused damage (dina degarmi). It set aside several statements because in them the person acted with his own hands, and one of these was about a person who spread his vine over another person's grain, made it forbidden and is liable. Then it began a baraita about the partition of a vineyard that broke open, as a case where he is liable without acting with his own hands. The one who is told \"Repair it\" is the owner of the vineyard."
         ],
         misconceptions: [
           {
@@ -356085,7 +356085,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Wool given to a dyer: burned, dyed in an ugly way, or dyed the wrong color",
-          whats: "The Mishnah brings three cases of wool given to a dyer. If the cauldron burned it, the dyer gives the owner the value of his wool. If he dyed it in an ugly way (ka'ur), the dyer is paid the smaller amount: his expense if the gain in the wool's value is more than the expense, and the gain if the expense is more. If he was to dye it red and dyed it black, or black and dyed it red, Rabbi Meir says that he gives the owner the value of his wool, and Rabbi Yehuda says that the dyer is paid the smaller of the expense and the gain. The Gemara then asks what ka'ur means. Rav Nachman, in the name of Rabbah bar bar Chana, says kalbos, and the explanation of that word by Rabbah bar Shmuel is cut off at the foot of the amud.",
+          whats: "The Mishnah brings three cases of wool given to a dyer. If the cauldron burned it, the dyer gives the owner the value of his wool. If he dyed it in an ugly way (ka'ur), which Rashi explains as dyeing with leftovers of dye and doing damage on purpose, the dyer is paid the smaller amount: his expense if the gain in the wool's value is more than the expense, and the gain if the expense is more. If he was to dye it red and dyed it black, or black and dyed it red, Rabbi Meir says that he gives the owner the value of his wool, and Rabbi Yehuda says that the dyer is paid the smaller of the expense and the gain. The Gemara then asks what ka'ur means. Rav Nachman, in the name of Rabbah bar bar Chana, says kalbos, and the explanation of that word by Rabbah bar Shmuel is cut off at the foot of the amud.",
           hint: "If a dyer was asked for red and dyed the wool black, does he pay for the wool, or is he paid something for his work?"
         },
         learning: {
@@ -356121,7 +356121,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "The cauldron burned it",
             speaker: "Mishnah",
-            text: "If one gives wool to a dyer and the cauldron burned it, he gives him the value of his wool. Rashi explains that here there is no gain at all, since the wool was completely burned.",
+            text: "If one gives wool to a dyer and the cauldron burned it, the dyer gives the owner the value of his wool. Rashi explains that here there is no gain at all, since the wool was completely burned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -356142,7 +356142,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Dyed in an ugly way",
             speaker: "Mishnah",
-            text: "If he dyed it in an ugly way (ka'ur): if the gain is more than the expense, he gives him the expense, and if the expense is more than the gain, he gives him the gain. Rashi explains that the owner gives the dyer the expense and not a full wage, and receives his wool.",
+            text: "If he dyed it in an ugly way (ka'ur): if the gain in the wool's value is more than the dyer's expense, the owner gives him the expense, and if the expense is more than the gain, the owner gives him the gain. Rashi explains that he dyed it with leftovers of dye and does damage on purpose, so he gets the smaller amount. Rashi adds that the owner does not give a full wage, and that he receives his wool. In Rashi's explanation the dyer does not acquire the gain by paying for the wool, because he used the dye they had agreed on, and there is no change by which he would acquire it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -356169,7 +356169,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "Red dyed black, black dyed red",
             speaker: "Mishnah",
-            text: "He was to dye it red for him and dyed it black, or black and dyed it red.",
+            text: "The dyer was to dye it red for the owner and dyed it black, or black and dyed it red.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -356184,7 +356184,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "The value of the wool",
             speaker: "Rabbi Meir",
-            text: "He gives him the value of his wool. Rashi explains that the dyer acquires it through the change and does not give the value of the gain, or else the owner gives the dyer's full wage and takes the wool.",
+            text: "The dyer gives the owner the value of his wool. Rashi explains that the dyer acquires it through the change and does not give the value of the gain, or else the owner gives the dyer's full wage and takes the wool.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -356199,7 +356199,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "The smaller amount",
             speaker: "Rabbi Yehuda",
-            text: "If the gain is more than the expense, he gives him the expense, and if the expense is more than the gain, he gives him the gain. Rashi explains that Rabbi Yehuda penalizes the dyer for making a change.",
+            text: "If the gain is more than the expense, the owner gives the dyer the expense, and if the expense is more than the gain, the owner gives him the gain. Rashi explains that Rabbi Yehuda penalizes the dyer for making a change.",
             sourceRefs: [
               {
                 sourceType: "gemara",
