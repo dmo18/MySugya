@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-64a-c3",
+ "daf": "64a",
+ "pageReading": "1-2: end of the baraita from 63b: believed for vows, charamim, hekdesh, arachin, not for lashes or punishments. 2-7 Mishnah: a father is believed on betrothal, or betrothal and divorce as a minor, if she is a minor now; not if grown now; never on captivity. 7-8 Gemara: in his power or not. 8-12 objection chalal, answer Rabbi Dostai. 12-14 mamzer, answer Rabbi Akiva. 14-18 widow to High Priest like Rabbi Simai. 18-20 answer Rabbi Yeshevav. 21-23 fine if his own reasoning; if only excluding Rabbi Simai, those liable for a positive commandment remain. 23-25 Rav Ashi's two questions. 25-28 Rav Ashi: the Torah believed him, like Rav Huna in Rav's name; marriage, not captivity. 28-29 Mishnah: children believed, brothers not. 29-33 Gemara: not like Rabbi Natan? Baraita, Rabbi and Rabbi Natan. 33-36 Rava: he retracts; Abaye: all the more so. 36-38 Abaye: Mishnah where neither is established; baraita, cut off. 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "the baraita's first clause and its last clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מאי שנא רישא ומאי שנא סיפא"
+   },
+   "problem": "The clauses asked about are those of the Mishnah on lines 2 to 7, not of a baraita. The topic's first step says Mishnah.",
+   "fix": "The Gemara asks what is different between the Mishnah's first clause and its last clause."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Simai, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והרי בידו להשיאה לממזר"
+   },
+   "problem": "The mamzer objection is the anonymous Gemara's. Rabbi Simai's baraita is quoted only on line 15, for the next objection.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "Whoever has no forbidden relations in Israel, the child is a mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "כל שאין לו ביאה בישראל הולד ממזר"
+   },
+   "problem": "The statement is about one who has no permitted relations; Rashi says שאין ביאתו מותרת. 'No forbidden relations' reverses it, and contradicts the topic's own overview.",
+   "fix": "Whoever has no permitted relations in Israel, the child is a mamzer"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא אמר רב אשי רישא רחמנא הימניה כרב הונא"
+   },
+   "problem": "The two names are exchanged throughout the topic. Rav Ashi raises the two questions and says the Torah believed the father; Rav Huna is the one who cites the derivation in the name of Rav.",
+   "fix": "Exchange the names: Rav Ashi asks and answers; Rav Huna, in the name of Rav, gives the derivation."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "In this Mishnah a man who says at the time of his death \"I have children\" is believed, and one who says \"I have brothers\" is not believed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "יש לי בנים נאמן יש לי אחים אינו נאמן"
+   },
+   "problem": "This sentence states the next Mishnah, which belongs to the next topic. This topic is about Rav Ashi and the father's trust.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Huna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "כרב הונא דאמר רב הונא אמר רב"
+   },
+   "problem": "No line on the page rules the halacha. Rav Ashi explains the Mishnah in line with Rav Huna's statement; that is not a halachic decision.",
+   "fix": "Leave empty, or state only Rav's rule that a father is believed by Torah law to forbid his daughter, named as his."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "יש לי בנים נאמן יש לי אחים אינו נאמן"
+   },
+   "problem": "The Mishnah has two statements, about children and about brothers. The fields say three statements, three speech bubbles and three paths, yet list two.",
+   "fix": "two statements; two speech bubbles; two paths"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "so it is in the father's power to marry her except",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דאין ביד האב להשיאה אלא"
+   },
+   "problem": "The Hebrew says it is NOT in the father's power to marry her except to one whose betrothal takes hold. The negative is missing.",
+   "fix": "so it is not in the father's power to marry her except"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that are in transgression, the child is a mamzer. Then we have answered our Mishnah well",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ולא יחלל זרעו בעמיו דמשמע חללין הוא עושה זרעו"
+   },
+   "problem": "The English belongs to Rashi line 56. This line quotes the verse 'he shall not profane his offspring' and infers chalalim and not mamzerim.",
+   "fix": "\"And he shall not profane his offspring among his people\" [21:15], which implies that he makes his offspring chalalim ... and does not make mamzerim ... he holds that betrothal"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "which implies that he makes his offspring chalalim, profaned from the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "שהיא בעבירה הולד ממזר ושפיר מתרצינן למתני'"
+   },
+   "problem": "The English belongs to Rashi line 51. This line says that from relations in transgression the child is a mamzer, so the Mishnah is well answered.",
+   "fix": "that are in transgression, the child is a mamzer. Then we have answered our Mishnah well, for betrothal in transgression is not betrothal ... \"But if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "has no [forbidden] relations in Israel, the child is a mamzer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "כל איש בישראל שאין ביאתו מותרת באשה"
+   },
+   "problem": "The bracketed word reverses the sense: Rashi explains it as a man whose relations with the woman are not permitted.",
+   "fix": "has no [permitted] relations in Israel, the child is a mamzer"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 733,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

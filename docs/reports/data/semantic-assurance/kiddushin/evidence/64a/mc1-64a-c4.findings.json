@@ -1,0 +1,404 @@
+{
+ "reviewId": "mc1-64a-c4",
+ "daf": "64a",
+ "pageReading": "Lines 1-2 end of baraita: believed for vows and dedications, not lashes. Mishnah 2-7: father on daughter's betrothal, divorce, captivity. Gemara 7-23: in his power? chalal (Rabbi Dostai), mamzer (Rabbi Akiva), widow to High Priest per Rabbi Simai, answered by Rabbi Yeshevav; whether Yeshevav states his own view or only excludes Simai, leaving positive-commandment cases. 23-28 Rav Ashi: the Torah believed him (Rav Huna in the name of Rav), not for captivity. Mishnah 28-29: children believed, brothers not. Gemara 29-39: to permit not forbid; Rabbi Natan; Rava; Abaye objects and explains; baraita sentence cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Mishnah is like Rabbi Yeshevav, who says: Betrothal does not take hold with those who are liable for violating a prohibition.",
+   "problem": "The answer to the mamzer objection is Rabbi Akiva, who says betrothal does not take hold where there is a prohibition; Rabbi Yeshevav is not named there. The summary in display.whats and the step label repeat the error.",
+   "fix": "The Mishnah is like Rabbi Akiva, who says: Betrothal does not take hold with those who are liable for violating a prohibition.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "עקיבא דאמר אין קדושין תופסין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Simai, in a baraita",
+   "problem": "The mamzer objection is raised by the anonymous Gemara; Rabbi Simai is first brought at lines 14-15.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והרי בידו להשיאה לממזר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "since Rabbi Simai says that there even Rabbi Yeshevav does not make the child a mamzer",
+   "problem": "Rabbi Simai speaks of Rabbi Akiva's view, not Rabbi Yeshevav's.",
+   "fix": "since Rabbi Simai says that there even Rabbi Akiva does not make the child a mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מן הכל עושה ר' עקיבא ממזר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "he can do this even according to Rabbi Yeshevav",
+   "problem": "Rashi says even according to Rabbi Akiva.",
+   "fix": "he can do this even according to Rabbi Akiva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "להשיאה לכ\"ג ואפי' לר\"ע"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yeshevav makes the child a mamzer, except for a widow to a High Priest",
+   "problem": "The baraita says Rabbi Akiva makes the child a mamzer, not Rabbi Yeshevav.",
+   "fix": "Rabbi Akiva makes the child a mamzer, except for a widow to a High Priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מן הכל עושה ר' עקיבא ממזר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Mishnah is like Rabbi Akiva, who says: Come, let us cry out about Akiva ben Yosef",
+   "problem": "The speaker of the cry is Rabbi Yeshevav, reporting Akiva's view. The write-up reverses the two, also in the step label, in 'Rabbi Akiva's report of Rabbi Yeshevav' and in 'Rabbi Akiva's version of Rabbi Yeshevav's view'.",
+   "fix": "The Mishnah is like Rabbi Yeshevav, who says: Come, let us cry out about Akiva ben Yosef, who would say...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כר' ישבב דאמר בואו ונצווח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "This is fine for Rabbi Akiva if he states a reasoning of his own.",
+   "problem": "The Gemara asks whether Rabbi Yeshevav states his own reasoning or only excludes Rabbi Simai. Every listed field gives this to Rabbi Akiva.",
+   "fix": "This is fine for Rabbi Yeshevav if he states a reasoning of his own (and 'Rabbi Yeshevav' in the other listed fields).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "הניחא לר' ישבב אי לטעמיה דנפשיה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Simai says that Rabbi Yeshevav makes an exception for a widow to a High Priest. Rabbi Akiva reports Rabbi Yeshevav's words",
+   "problem": "Reversed: Rabbi Simai describes Rabbi Akiva's view, and it is Rabbi Yeshevav who reports Akiva's words.",
+   "fix": "Rabbi Simai says that Rabbi Akiva makes an exception for a widow to a High Priest. Rabbi Yeshevav reports Akiva's view as covering whoever has no permitted relations in Israel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מן הכל עושה ר' עקיבא ממזר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 misattribution",
+   "quote": "The first three roads have a gate with a name: Rabbi Dostai ben Yehuda, Rabbi Yeshevav, Rabbi Akiva.",
+   "problem": "In this order the mamzer road is given to Rabbi Yeshevav and the High Priest road to Rabbi Akiva; the Gemara has them the other way round.",
+   "fix": "Rabbi Dostai ben Yehuda, Rabbi Akiva, Rabbi Yeshevav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "כר' ישבב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Dostai.",
+   "problem": "The page only places the Mishnah in Rabbi Dostai's view; no line rules that the halacha follows him.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כרבי דוסתאי בן יהודה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "and that she is forbidden to a priest",
+   "problem": "Rashi says she is permitted to a priest.",
+   "fix": "and that she is permitted to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אינו נאמן ומותרת לכהן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "The Gemara tests the explanation \"it is in his power\" by looking for marriages",
+   "problem": "This belongs to the Gemara's discussion in the next topic, not to the Mishnah topic (lines 2-7).",
+   "fix": "Remove the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "והרי בידו להשיאה לחלל"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three questions does Rav Ashi ask",
+   "problem": "The answer and the text give two questions: can he divorce her, and can he betroth her against the man's will.",
+   "fix": "What two questions does Rav Ashi ask",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בידו לגרשה ועוד"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "is read as three acts: he forbids her and then permits her",
+   "problem": "The derivation reads two acts, forbidding and permitting.",
+   "fix": "is read as two acts: he forbids her and then permits her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לאיש אסרה הזה התירה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 number",
+   "quote": "A father speaking in three moments.",
+   "problem": "Only two moments are described.",
+   "fix": "A father speaking in two moments."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object",
+   "quote": "Shall we say that our baraita is not like Rabbi Natan",
+   "problem": "The question is whether the Mishnah is not like Rabbi Natan; the baraita is where Rabbi Natan is quoted.",
+   "fix": "Shall we say that our Mishnah is not like Rabbi Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "נימא מתניתין דלא כר' נתן"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "has no [permitted] relations in Israel, the child is a mamzer.",
+   "problem": "The English belongs to a different line (it and rashi[54].en are exchanged).",
+   "fix": "purified his offspring. And since his daughter is fit,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "טהרה את זרעו וכיון דבתו כשרה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "purified his offspring. And since his daughter is fit,",
+   "problem": "The English belongs to rashi[25]; this line speaks of one with no permitted relations, whose child is a mamzer.",
+   "fix": "has no [permitted] relations in Israel, the child is a mamzer. Any man in Israel whose relations with the woman he comes to are not permitted, the child born from those relations is a mamzer. \"This is fine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "שאין לו ביאה בישראל הולד ממזר"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "those exempt for a prohibition of the priesthood",
+   "problem": "חייבי means those liable, not exempt.",
+   "fix": "those liable for a prohibition of the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אלא אחייבי לאוין דכהונה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "so that she should worry about yibum",
+   "problem": "The Hebrew says so that she should not worry.",
+   "fix": "so that she should not worry about yibum",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "כדי שלא תדאג מן הייבום"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": []
+}
