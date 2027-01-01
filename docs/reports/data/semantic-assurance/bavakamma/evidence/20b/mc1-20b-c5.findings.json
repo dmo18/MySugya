@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-20b-c5",
+ "daf": "20b",
+ "pageReading": "L1-3: Rav Chisda finishes the question of 20a (\"you had benefit\"); Rami bar Chama says it is the mishna, has Rav Chisda fold his scarf, and quotes \"if it benefited it pays\". L3-7: Rava marvels that Rav Chisda accepted this, since the mishna has a loss and the courtyard has none. L7-8: Rami bar Chama holds that produce in the public domain is ownerless. L8-13: mishna of the surrounded field; the fourth side suggests liable; rejected, extra fencing. L13-18: Rabbi Yosei suggests exempt; rejected, a zuz fence is enough. L18-24: fallen house and upper story suggests exempt; rejected, the house is bound to the upper story. L24-28: Rabbi Yehuda suggests liable; rejected, blackened walls. L28-33: Rabbi Ami (what loss?), Rabbi Chiyya bar Abba has no answer. L33-36: Rav Kahana and Rabbi Abbahu give opposite reports of Rabbi Yochanan. L36-46: Rav Pappa: the second was inferred from silence over the mishna of the consecrated beam. L47-48: Rabbah on consecrated property, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אמר רבא כמה לא חלי"
+   },
+   "problem": "The names are swapped through this topic. The remark \"how little is a man troubled\" and the distinction between the cases are said by Rava, not Rav Chisda.",
+   "fix": "Rava (in every one of these fields)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person, P8 and P15",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "קיבלה רב חסדא מיניה"
+   },
+   "problem": "The man who raised the question, folded the scarf and accepted the answer is Rav Chisda (Rashi: \"he accepted it - Rav Chisda\"; 20a line 41 also has Rav Chisda speaking to Rami bar Chama). The write-up gives Rava.",
+   "fix": "Rav Chisda (in every one of these fields); first step: \"Rav Chisda (continued from 20a)\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     7
+    ],
+    "quote": "אמר רבא כמה לא חלי"
+   },
+   "problem": "No ruling is stated on these lines; Rava only says the cases differ, and the Gemara defends Rami bar Chama.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three owners",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מארבע רוחות של שמעון"
+   },
+   "problem": "There are two owners, Reuven whose fields surround and Shimon in the middle, as the same field goes on to say.",
+   "fix": "There are two owners"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Rava distinguishes a case where one benefits and the other loses from a case where one benefits and the other does not lose.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "זה נהנה וזה חסר"
+   },
+   "problem": "Rava does not speak on lines 18 to 28. This sentence belongs to the first topic (lines 3 to 7).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed conclusion",
+   "quote": "when this one benefits and that one does not lose, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "זה נהנה וזה לא חסר חייב"
+   },
+   "problem": "From Rabbi Yehuda the Gemara infers that he is liable. The step label and the source note also say liable.",
+   "fix": "when this one benefits and that one does not lose, he is liable"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דתנן נטל אבן"
+   },
+   "problem": "The words about the stone or beam are a mishna, opened by דתנן. Shmuel only qualifies it and Rabbi Abbahu draws his inference afterwards.",
+   "fix": "Mishna (quoted by Rav Pappa)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the man in the mishna is liable when he lives under it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "מדקתני דכי דר תחתיה חייב"
+   },
+   "problem": "This explanation of \"this shows\" is Rashi, not the Gemara.",
+   "fix": "Rashi explains that the man in the mishna is liable when he lives under it"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "bought another, fourth field next to Shimon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כשתשמשני שימוש אחד אומר לך"
+   },
+   "problem": "The English belongs to Rashi line 34. This line says \"when you do me one service, I will tell you\" and \"he folded\".",
+   "fix": "me\" - when you do me one service, I will tell you. \"He folded a scarf for him\" - he folded for him"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "when you do me one service, I will tell you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "מקיף עוד שדה רביעית"
+   },
+   "problem": "The English belongs to Rashi line 2. This line says that the one who surrounds bought another, fourth field next to Shimon.",
+   "fix": "bought another, fourth field next to Shimon"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "the one who benefits is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "פטור הנהנה"
+   },
+   "problem": "Rashi says the one who benefits is exempt.",
+   "fix": "the one who benefits is exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "the treasurer, into his house, he has misused it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "גזבר בתוך ביתו לא מעל"
+   },
+   "problem": "The Hebrew is negative: he has not misused it. The next Rashi line says so too.",
+   "fix": "the treasurer, into his house, he has not misused it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 481,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The figure Rashi refers to on line 13 is not in the packet."
+ ]
+}
