@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "65a",
- "candidateFingerprint": "e4cc866961f91e53ddbf6635f81f455be8ab0eeacc63473022d14987d1b42842",
+ "candidateFingerprint": "34221d04de0893f6dfd6923b7237ed007a857ed19ab2c70a931c201a223a52f9",
  "topics": [
   {
    "sugyaId": "yoma-065a-s01",
@@ -9,94 +9,94 @@
     "startVilnaLine": 1,
     "endVilnaLine": 19
    },
-   "dafEndState": "MID_ARGUMENT",
+   "dafEndState": "MID_SENTENCE",
    "continuity": {
     "continuesFromPreviousAmud": true,
     "previousAmud": "64b",
-    "startVilnaLine": 4,
-    "endVilnaLine": 21,
-    "justification": "Line 1 is the statement R. Abba gave in Rav's name, whose speaker formula stands at 64b line 21, and the two pairs background stands on 64b lines 4 to 7."
+    "startVilnaLine": 18,
+    "endVilnaLine": 22,
+    "justification": "64b lines 18-22 set up the inference from the communal sin-offering and open R. Abba's statement in Rav's name, which 65a line 1 completes."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Checked every authored field against the Hebrew of the topic's lines and found no leftover error."
+     "note": "Rule, guarantee objection and R. Yehuda test read against l1-19; no old error seen"
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked step speakers against the names on the lines and the 64b formula for the opening step."
+     "note": "R. Abba for Rav, R. Oshaya, Rava, R. Yosei, R. Yehuda, R. Yochanan as on l1-19 and 64b"
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers in steps, summary, whats and quizzes; they agree."
+     "note": "No saying moved between Rav and R. Yochanan"
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor, glossary and visual items with the steps."
+     "note": "takeaway and memoryAnchor agree with the answers given"
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked that difficult and unanswered points are presented as open."
+     "note": "resolution in takeaway keeps R. Yochanan difficult as at l19"
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared with the first lines of 65b; nothing of the reply to Abaye is stated."
+     "note": "Nothing from 65b used"
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Traced each claim to Gemara or Rashi on this amud, apart from the marked background."
+     "note": "Claims traced to l1-19, Rashi 1-50 and 64b for background"
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read all quiz questions and answers against their lines."
+     "note": "Three quiz answers match l5-18"
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "The bottom line is empty and no field states a ruling of its own."
+     "note": "No finalRuling field among entries"
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the page summary and whats sentence by sentence against the lines."
+     "note": "dafLevel summary compared with whole amud"
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read aha moment, anchor, question, tension, move, takeaway and blocker."
+     "note": "aha, move, tension, blocker checked for first and second pair"
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read each misconception and correction and checked the cited line numbers."
+     "note": "Both misconceptions checked against l3-5 and l12-14"
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "No related topic descriptions are present."
+     "note": "No related-topic descriptions in this topic's entries"
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read each visual item against the lines it pictures."
+     "note": "Diagram and contrast items match the goats and cases"
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked step and quiz source line numbers fall in the segment carrying the words."
+     "note": "Step ids fall on the lines described"
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Checked claims and line mentions stay inside the topic's line range."
+     "note": "Topic claims within l1-19; 64b only in background and speaker"
     }
    ],
    "entries": [
@@ -106,14 +106,14 @@
      "value": "The scapegoat, literally the one sent away.",
      "claims": [
       {
-       "claim": "scapegoat is the one sent",
+       "claim": "scapegoat, the one sent away",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "מת המשתלח ישפך הדם"
+        "quote": "המשתלח מת המשתלח ישפך הדם"
        }
       }
      ],
@@ -126,14 +126,14 @@
      "value": "מִשְׁתַּלֵּחַ",
      "claims": [
       {
-       "claim": "the term for the scapegoat",
+       "claim": "headword mishtaleach",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "המשתלח"
+        "quote": "מת המשתלח"
        }
       }
      ],
@@ -146,14 +146,14 @@
      "value": "mishtaleach",
      "claims": [
       {
-       "claim": "transliteration of the term",
+       "claim": "transliterated mishtaleach",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
-         16
+         21,
+         21
         ],
-        "quote": "המשתלח"
+        "quote": "ימות המשתלח"
        }
       }
      ],
@@ -166,25 +166,25 @@
      "value": "A pair of goats. The page speaks of a first pair and a second pair, and of the second goat in each.",
      "claims": [
       {
-       "claim": "first pair and second goat",
+       "claim": "first pair and second pair with a second goat in each",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         9
+         10,
+         10
         ],
-        "quote": "שני שבזוג ראשון"
+        "quote": "מתכפר בשני שבזוג שני"
        }
       },
       {
-       "claim": "second goat of second pair",
+       "claim": "first pair",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
-         11
+         14,
+         14
         ],
-        "quote": "שני שבזוג שני"
+        "quote": "אשני שבזוג ראשון קאי"
        }
       }
      ],
@@ -197,12 +197,12 @@
      "value": "זוּג",
      "claims": [
       {
-       "claim": "the term pair",
+       "claim": "headword zug",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         14,
+         14
         ],
         "quote": "שבזוג ראשון"
        }
@@ -217,14 +217,14 @@
      "value": "zug",
      "claims": [
       {
-       "claim": "transliteration of pair",
+       "claim": "transliterated zug",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         13,
+         13
         ],
-        "quote": "שבזוג ראשון"
+        "quote": "שבזוג שני"
        }
       }
      ],
@@ -237,25 +237,14 @@
      "value": "It shall graze. R. Eliezer and R. Shimon spell this out for the lost animals listed in Abaye's objection: they graze until they become blemished, are sold, and their money goes to a freewill offering.",
      "claims": [
       {
-       "claim": "yireh means graze",
+       "claim": "graze until blemished, sold, to freewill offering",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
-        ],
-        "quote": "ראשון ירעה"
-       }
-      },
-      {
-       "claim": "they graze until blemished, sold, money to freewill offering",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         40,
+         39,
          41
         ],
-        "quote": "ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
        }
       }
      ],
@@ -268,14 +257,14 @@
      "value": "יִרְעֶה",
      "claims": [
       {
-       "claim": "the term shall graze",
+       "claim": "headword yir'eh",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "ראשון ירעה"
+        "quote": "שבזוג ראשון ירעה"
        }
       }
      ],
@@ -288,14 +277,14 @@
      "value": "yir'eh",
      "claims": [
       {
-       "claim": "transliteration of shall graze",
+       "claim": "transliterated yir'eh",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         11,
+         11
         ],
-        "quote": "ראשון ירעה"
+        "quote": "שבזוג שני ירעה"
        }
       }
      ],
@@ -308,36 +297,25 @@
      "value": "A communal sin-offering. R. Eliezer and R. Shimon say it does not die; R. Yehuda says the lost animals listed in Abaye's objection all die.",
      "claims": [
       {
-       "claim": "communal sin-offering does not die",
+       "claim": "R. Eliezer and R. Shimon: a communal sin-offering does not die",
        "hebrew": {
         "src": "g",
         "lines": [
          41,
          41
         ],
-        "quote": "שאין חטאת צבור מתה"
+        "quote": "לנדבה שאין חטאת צבור מתה"
        }
       },
       {
-       "claim": "R. Eliezer and R. Shimon say they graze",
+       "claim": "R. Yehuda: all die",
        "hebrew": {
         "src": "g",
         "lines": [
-         39,
-         41
-        ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
-       }
-      },
-      {
-       "claim": "R. Yehuda says the listed animals die",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       }
      ],
@@ -350,14 +328,14 @@
      "value": "חַטַּאת צִבּוּר",
      "claims": [
       {
-       "claim": "the term communal sin-offering",
+       "claim": "headword chatat tzibbur",
        "hebrew": {
         "src": "g",
         "lines": [
-         41,
-         41
+         17,
+         17
         ],
-        "quote": "שאין חטאת צבור מתה"
+        "quote": "בחטאת צבור"
        }
       }
      ],
@@ -370,14 +348,14 @@
      "value": "chatat tzibbur",
      "claims": [
       {
-       "claim": "transliteration of the term",
+       "claim": "transliterated chatat tzibbur",
        "hebrew": {
         "src": "g",
         "lines": [
          41,
          41
         ],
-        "quote": "שאין חטאת צבור מתה"
+        "quote": "חטאת צבור"
        }
       }
      ],
@@ -390,18 +368,18 @@
      "value": "Shekels that townspeople send to the Temple; the page asks whether recovered ones count for the next year.",
      "claims": [
       {
-       "claim": "townspeople send shekels",
+       "claim": "townspeople's shekels",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          27
         ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
+        "quote": "בני העיר ששלחו את שקליהן"
        }
       },
       {
-       "claim": "whether recovered shekels count next year",
+       "claim": "whether they count next year",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -421,14 +399,14 @@
      "value": "שְׁקָלִים",
      "claims": [
       {
-       "claim": "the term shekels",
+       "claim": "headword shekalim",
        "hebrew": {
         "src": "g",
         "lines": [
-         31,
-         31
+         27,
+         27
         ],
-        "quote": "שקלים הם"
+        "quote": "את שקליהן"
        }
       }
      ],
@@ -441,7 +419,7 @@
      "value": "shekalim",
      "claims": [
       {
-       "claim": "transliteration of shekels",
+       "claim": "transliterated shekalim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -461,18 +439,18 @@
      "value": "The amud opens with an agreed rule: if he gained atonement with the animal that was not lost, the lost one dies. The Gemara asks how Rav can fit this, since his case resembles setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes; it answers from Rava's words that Rav holds like R. Yosei, 'the mitzvah is with the first', so the second is from the outset like one set aside for loss. R. Yehuda's 'it shall die' is then tested against R. Yochanan and Rav, and the answer is that R. Yehuda speaks of the second goat of the first pair. A second version turns R. Yehuda's 'and furthermore' into a question on R. Yochanan and ends 'it is difficult'. The next topic asks why, if the scapegoat dies, the blood of its fellow is spilled; the house of R. Yannai answer that the scapegoat must be alive until that blood is applied. A Mishnah on a town's stolen or lost shekels follows: R. Yehuda says recovered shekels count for the next year, and Rava explains that he holds this year's obligations are offered next year. Abaye objects from the lost bull and goat of Yom Kippur and the lost goats for idol worship, which R. Yehuda says all die, while R. Eliezer and R. Shimon say they graze; the reply is cut off at the foot of the amud.",
      "claims": [
       {
-       "claim": "agreed rule: the lost one dies",
+       "claim": "agreed rule: lost one dies",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "שאם נתכפר בשאינה אבודה אבודה מתה"
+        "quote": "הכל מודים שאם נתכפר בשאינה אבודה אבודה מתה"
        }
       },
       {
-       "claim": "Rav's case resembles two guarantee sin-offerings",
+       "claim": "Rav's case like two guarantees",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -483,51 +461,18 @@
        }
       },
       {
-       "claim": "R. Oshaya: one atones, second grazes",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         5
-        ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
-       }
-      },
-      {
-       "claim": "answered from Rava: Rav holds like R. Yosei",
+       "claim": "answered by R. Yosei",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         6
-        ],
-        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
-       }
-      },
-      {
-       "claim": "second is from outset like set aside for loss",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
          7
         ],
-        "quote": "מעיקרא כמפריש לאיבוד דמי"
+        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי דאמר מצוה בראשון מעיקרא כמפריש לאיבוד דמי"
        }
       },
       {
-       "claim": "R. Yehuda says it shall die, tested",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         8
-        ],
-        "quote": "תנן רבי יהודה אומר תמות"
-       }
-      },
-      {
-       "claim": "R. Yehuda speaks of second of first pair",
+       "claim": "R. Yehuda on the first pair's second",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -538,18 +483,7 @@
        }
       },
       {
-       "claim": "second version from 'and furthermore'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         15
-        ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
-       }
-      },
-      {
-       "claim": "question on R. Yochanan ends difficult",
+       "claim": "'and furthermore' on R. Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -560,62 +494,40 @@
        }
       },
       {
-       "claim": "why blood spilled if scapegoat dies",
+       "claim": "scapegoat alive until blood",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
-         23
-        ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
-       }
-      },
-      {
-       "claim": "scapegoat alive until blood applied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
+         24,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "יעמד חי לפני ה' לכפר עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
        }
       },
       {
-       "claim": "Mishnah on town's shekels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         27
-        ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
-       }
-      },
-      {
-       "claim": "R. Yehuda: they count next year",
+       "claim": "recovered shekels count for R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
+        "quote": "ר' יהודה אומר עולין"
        }
       },
       {
-       "claim": "Rava: this year's obligations offered next year",
+       "claim": "Rava's reason",
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         34,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "חובות של שנה זו קריבות לשנה הבאה"
        }
       },
       {
-       "claim": "Abaye objects from lost bull and goat",
+       "claim": "Abaye's objection",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -626,29 +538,18 @@
        }
       },
       {
-       "claim": "R. Yehuda: all die, including idol goats",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         39
-        ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
-       }
-      },
-      {
-       "claim": "R. Eliezer and R. Shimon: graze",
+       "claim": "R. Eliezer and R. Shimon graze",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
-         41
+         40
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו"
        }
       },
       {
-       "claim": "reply opens and is cut off",
+       "claim": "reply cut off",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -668,7 +569,7 @@
      "value": "The agreed rule about a lost animal",
      "claims": [
       {
-       "claim": "agreed rule about lost animal",
+       "claim": "rule on the lost animal",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -688,14 +589,14 @@
      "value": "R. Abba in the name of Rav (continued from 64b)",
      "claims": [
       {
-       "claim": "R. Abba in the name of Rav, continued from 64b",
+       "claim": "R. Abba in Rav's name, from 64b",
        "hebrew": {
         "src": "p",
         "lines": [
          21,
-         21
+         22
         ],
-        "quote": "רבי אבא אמר רב"
+        "quote": "דאמר רבי אבא אמר רב הכל"
        },
        "previousAmudContext": true
       }
@@ -706,28 +607,17 @@
     {
      "path": "argumentFlow[yoma-065a-l01].text",
      "class": "SEMANTIC",
-     "value": "All agree that if he gained atonement with the one that was not lost, the lost one dies.",
+     "value": "All agree that if someone gained atonement with the animal that was not lost, the lost one dies.",
      "claims": [
       {
-       "claim": "all agree",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "הכל מודים"
-       }
-      },
-      {
-       "claim": "atoned with the not lost one, lost one dies",
+       "claim": "agreed: atoned with the other, lost one dies",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "שאם נתכפר בשאינה אבודה אבודה מתה"
+        "quote": "הכל מודים שאם נתכפר בשאינה אבודה אבודה מתה"
        }
       }
      ],
@@ -740,7 +630,7 @@
      "value": "premise",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 1 and 2 state the agreed rule that the following objection starts from, so premise fits."
+     "note": "This statement is laid down as the starting rule that the Gemara then tests."
     },
     {
      "path": "argumentFlow[yoma-065a-l02].label",
@@ -748,7 +638,7 @@
      "value": "But for Rav this is a guarantee case",
      "claims": [
       {
-       "claim": "for Rav a guarantee case",
+       "claim": "for Rav it resembles a guarantee",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -768,14 +658,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "anonymous Gemara objects",
+       "claim": "anonymous Gemara raises it",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         3
+         2
         ],
-        "quote": "אלא לרב הוה ליה כמפריש שתי חטאות לאחריות"
+        "quote": "אלא לרב"
        }
       }
      ],
@@ -785,21 +675,21 @@
     {
      "path": "argumentFlow[yoma-065a-l02].text",
      "class": "SEMANTIC",
-     "value": "But according to Rav, it is like setting aside two sin-offerings as a guarantee, and R. Oshaya said: if he set aside two sin-offerings as a guarantee, he gains atonement with one of them and the second shall graze. Rashi: why, then, should an individual's animal in such a case die, when the second was not set aside to replace a lost one?",
+     "value": "But according to Rav, it is like setting aside two sin-offerings as a guarantee, and R. Oshaya said: if he set aside two sin-offerings as a guarantee, he gains atonement with one of them and the second shall graze. Rashi: for Rav, atonement comes through the surviving goat of the first pair, and the goat left over is the second of the second pair. Why, then, should an individual's animal in such a case die, when the second was not set aside to replace a lost one?",
      "claims": [
       {
-       "claim": "for Rav it is like guarantee offerings",
+       "claim": "like two for a guarantee",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          3
         ],
-        "quote": "אלא לרב הוה ליה כמפריש שתי חטאות לאחריות"
+        "quote": "כמפריש שתי חטאות לאחריות"
        }
       },
       {
-       "claim": "R. Oshaya's rule",
+       "claim": "R. Oshaya's ruling",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -810,25 +700,36 @@
        }
       },
       {
-       "claim": "Rashi: why should an individual's die",
+       "claim": "Rashi: atonement through the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ובראשון שנדחה"
+       }
+      },
+      {
+       "claim": "Rashi: why should the individual's die",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "יתכפר אמאי הא דיחיד תמות"
+        "quote": "הא דיחיד תמות לא מיבעי"
        }
       },
       {
-       "claim": "Rashi: not set aside to replace a lost one",
+       "claim": "not set aside to replace a lost one",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
          4
         ],
-        "quote": "לר' לא מתה שהרי לא הופרש לתשלומי אבוד"
+        "quote": "שהרי לא הופרש לתשלומי אבוד"
        }
       }
      ],
@@ -841,7 +742,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 2 to 5 object to Rav from R. Oshaya's rule, which is a challenge."
+     "note": "It presents a difficulty for Rav, a challenge."
     },
     {
      "path": "argumentFlow[yoma-065a-l05].label",
@@ -849,25 +750,14 @@
      "value": "Rav holds like R. Yosei: the mitzvah is with the first",
      "claims": [
       {
-       "claim": "Rav holds like R. Yosei",
+       "claim": "Rav follows R. Yosei",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          6
         ],
-        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
-       }
-      },
-      {
-       "claim": "mitzvah with the first",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר מצוה בראשון"
+        "quote": "רב סבר לה כרבי יוסי דאמר מצוה בראשון"
        }
       }
      ],
@@ -880,14 +770,14 @@
      "value": "Gemara, citing Rava",
      "claims": [
       {
-       "claim": "Gemara cites Rava",
+       "claim": "Rava's words are cited",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         6
+         5
         ],
-        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
+        "quote": "כיון דאמר רבא"
        }
       }
      ],
@@ -897,32 +787,21 @@
     {
      "path": "argumentFlow[yoma-065a-l05].text",
      "class": "SEMANTIC",
-     "value": "Since Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first, the second is from the outset like one set aside for loss. Rashi: when the second one is set aside, it is set aside with loss in mind, and it is no worse than one set aside for a lost animal.",
+     "value": "Since Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first, the second is from the outset like one set aside for loss. Rashi: when the second one is set aside, it is set aside with loss in mind, and it is no worse than one set aside for a lost animal. So an individual's animal in such a case does die, and the objection to Rav is answered.",
      "claims": [
       {
-       "claim": "Rava: Rav holds like R. Yosei",
+       "claim": "Rava: Rav like R. Yosei",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          6
         ],
-        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
+        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי דאמר מצוה בראשון"
        }
       },
       {
-       "claim": "R. Yosei: mitzvah with the first",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר מצוה בראשון"
-       }
-      },
-      {
-       "claim": "from outset like set aside for loss",
+       "claim": "like set aside for loss",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -937,21 +816,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         13,
+         14,
          14
         ],
-        "quote": "כי אפרשינן להאי שני אדעתא דאיבוד אפרשינן"
-       }
-      },
-      {
-       "claim": "Rashi: no worse than set aside for lost",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         14,
-         15
-        ],
-        "quote": "ולא גרע ממפריש לאבוד"
+        "quote": "אדעתא דאיבוד אפרשינן ולא גרע"
        }
       }
      ],
@@ -964,7 +832,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 5 to 7 resolve the objection through Rava's account of Rav, which is an answer."
+     "note": "It resolves the difficulty for Rav."
     },
     {
      "path": "argumentFlow[yoma-065a-l07].label",
@@ -972,25 +840,14 @@
      "value": "R. Yehuda says it shall die: this fits R. Yochanan",
      "claims": [
       {
-       "claim": "R. Yehuda says it shall die",
+       "claim": "R. Yehuda says it shall die, fits R. Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
          8
         ],
-        "quote": "תנן רבי יהודה אומר תמות"
-       }
-      },
-      {
-       "claim": "fits R. Yochanan",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         9
-        ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
+        "quote": "רבי יהודה אומר תמות בשלמא לרבי יוחנן"
        }
       }
      ],
@@ -1003,14 +860,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "anonymous Gemara",
+       "claim": "anonymous Gemara argues",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
-         9
+         8
         ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
+        "quote": "בשלמא לרבי יוחנן"
        }
       }
      ],
@@ -1023,7 +880,7 @@
      "value": "We learned: R. Yehuda says, it shall die. This is fine for R. Yochanan, who said the second of the first pair shall graze: for R. Yehuda that one dies, and he gains atonement with the second of the second pair.",
      "claims": [
       {
-       "claim": "R. Yehuda says it shall die",
+       "claim": "R. Yehuda says die",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1034,25 +891,25 @@
        }
       },
       {
-       "claim": "fine for R. Yochanan: second of first pair grazes",
+       "claim": "R. Yochanan: first pair's second grazes",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
+        "quote": "דאמר שני שבזוג ראשון ירעה לרבי יהודה ימות"
        }
       },
       {
-       "claim": "that one dies; atones with second of second pair",
+       "claim": "atones with second pair's second",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "לרבי יהודה ימות מתכפר בשני שבזוג שני"
+        "quote": "מתכפר בשני שבזוג שני"
        }
       }
      ],
@@ -1065,7 +922,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 7 to 10 open the inquiry from R. Yehuda's words that leads to the question on Rav, so question fits."
+     "note": "It is the opening of a two sided inquiry that tests both views."
     },
     {
      "path": "argumentFlow[yoma-065a-l10].label",
@@ -1073,14 +930,14 @@
      "value": "For Rav, what is left to atone?",
      "claims": [
       {
-       "claim": "what is left to atone",
+       "claim": "for Rav what is left",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         10,
          12
         ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
+        "quote": "אלא לרב דאמר שני שבזוג שני ירעה לרבי יהודה ימות לרבי יהודה במאי מיכפר"
        }
       }
      ],
@@ -1093,14 +950,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "anonymous Gemara turns to Rav",
+       "claim": "anonymous Gemara",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
-         11
+         12,
+         12
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "במאי מיכפר"
        }
       }
      ],
@@ -1110,32 +967,32 @@
     {
      "path": "argumentFlow[yoma-065a-l10].text",
      "class": "SEMANTIC",
-     "value": "But for Rav, who said the second of the second pair shall graze, for R. Yehuda that one dies. With what, then, does he gain atonement according to R. Yehuda? Rashi: he cannot do so with the first, since R. Yehuda says living animals are rejected.",
+     "value": "But for Rav, who said the second of the second pair shall graze, for R. Yehuda that one dies. With what, then, does he gain atonement according to R. Yehuda? Rashi: he cannot do so with the first, since R. Yehuda says living animals are rejected. 'The first' is the goat of the first pair that was still alive when the scapegoat died, the same goat that is called 'the second of the first pair'. 'Rejected' means that it can no longer be offered, even though it is alive.",
      "claims": [
       {
-       "claim": "Rav: second of second pair grazes",
+       "claim": "Rav: second pair's second grazes, dies for R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "אלא לרב דאמר שני שבזוג שני ירעה לרבי יהודה ימות"
        }
       },
       {
-       "claim": "with what does he atone per R. Yehuda",
+       "claim": "what atones",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         12,
          12
         ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
+        "quote": "לרבי יהודה במאי מיכפר"
        }
       },
       {
-       "claim": "Rashi: cannot atone with first",
+       "claim": "Rashi: not through the first, living are rejected",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1146,7 +1003,7 @@
        }
       },
       {
-       "claim": "Rashi: living animals rejected",
+       "claim": "rejected",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1154,6 +1011,17 @@
          29
         ],
         "quote": "דהאמר בעלי חיין נדחין"
+       }
+      },
+      {
+       "claim": "first goat still existing when scapegoat died",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ראשון קיים ובשביל המשתלח שמת"
        }
       }
      ],
@@ -1166,7 +1034,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 10 to 12 ask with what he can atone according to Rav, which challenges Rav."
+     "note": "It is the difficulty raised against Rav."
     },
     {
      "path": "argumentFlow[yoma-065a-l12].label",
@@ -1174,7 +1042,7 @@
      "value": "R. Yehuda means the second of the first pair",
      "claims": [
       {
-       "claim": "R. Yehuda means second of first pair",
+       "claim": "R. Yehuda means the first pair's second",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1194,14 +1062,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "anonymous Gemara answers",
+       "claim": "anonymous Gemara",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         13
+         12
         ],
-        "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי"
+        "quote": "מי סברת"
        }
       }
      ],
@@ -1211,10 +1079,10 @@
     {
      "path": "argumentFlow[yoma-065a-l12].text",
      "class": "SEMANTIC",
-     "value": "Do you think R. Yehuda refers to the second of the second pair? R. Yehuda refers to the second of the first pair.",
+     "value": "Do you think R. Yehuda refers to the second of the second pair? R. Yehuda refers to the second of the first pair. That one dies, and a goat of the second pair is left to atone.",
      "claims": [
       {
-       "claim": "do you think second of second pair",
+       "claim": "do you think the second pair's",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1225,7 +1093,7 @@
        }
       },
       {
-       "claim": "he refers to second of first pair",
+       "claim": "he refers to the first pair's",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1245,7 +1113,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 12 to 14 reject the assumed reading and answer the question."
+     "note": "It removes the difficulty by identifying the goat."
     },
     {
      "path": "argumentFlow[yoma-065a-l14].label",
@@ -1253,14 +1121,14 @@
      "value": "The question raised from 'and furthermore'",
      "claims": [
       {
-       "claim": "question raised from 'and furthermore'",
+       "claim": "question from and furthermore",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
+        "quote": "ואיכא דקא מותיב הכי ועוד אמר ר' יהודה"
        }
       }
      ],
@@ -1278,9 +1146,9 @@
         "src": "g",
         "lines": [
          14,
-         15
+         14
         ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
+        "quote": "ואיכא דקא מותיב"
        }
       }
      ],
@@ -1293,36 +1161,25 @@
      "value": "Some raise the objection this way, from R. Yehuda's other words: 'And furthermore R. Yehuda said: if the blood spilled, the scapegoat shall die; if the scapegoat died, the blood shall be spilled.' Rashi: this version directs the question at R. Yochanan from the start.",
      "claims": [
       {
-       "claim": "some raise the objection this way",
+       "claim": "some object from and furthermore",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
-         15
-        ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
-       }
-      },
-      {
-       "claim": "R. Yehuda's words quoted",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
          16
         ],
-        "quote": "ועוד אמר ר' יהודה נשפך הדם ימות המשתלח מת המשתלח ישפך הדם"
+        "quote": "ואיכא דקא מותיב הכי ועוד אמר ר' יהודה נשפך הדם ימות המשתלח מת המשתלח ישפך הדם"
        }
       },
       {
-       "claim": "Rashi: directed at R. Yochanan from the start",
+       "claim": "Rashi: aimed at R. Yochanan from start",
        "hebrew": {
         "src": "r",
         "lines": [
-         34,
+         35,
          35
         ],
-        "quote": "איכא דמותיב לה מעיקרא לרבי יוחנן"
+        "quote": "לה מעיקרא לרבי יוחנן"
        }
       }
      ],
@@ -1335,7 +1192,7 @@
      "value": "alternative",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 14 to 16 introduce another way of raising the objection, so alternative fits."
+     "note": "A second way of presenting the challenge is an alternative version."
     },
     {
      "path": "argumentFlow[yoma-065a-l16].label",
@@ -1343,7 +1200,7 @@
      "value": "For Rav, two clauses and two disputes",
      "claims": [
       {
-       "claim": "two clauses, two disputes for Rav",
+       "claim": "two clauses, two disputes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1368,9 +1225,9 @@
         "src": "g",
         "lines": [
          16,
-         18
+         16
         ],
-        "quote": "בשלמא לרב רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
+        "quote": "בשלמא"
        }
       }
      ],
@@ -1383,47 +1240,47 @@
      "value": "This is fine for Rav: in the first clause they disagree about a communal sin-offering, and in the latter clause they disagree about living animals. Rashi: about the communal sin-offering, the Rabbis say it grazes and R. Yehuda says it dies; about living animals, the Rabbis say they are not rejected and atonement comes through the first, and R. Yehuda says that one dies and the second is offered.",
      "claims": [
       {
-       "claim": "first clause communal sin-offering, latter living animals",
+       "claim": "first clause communal, latter living animals",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         17,
          18
         ],
-        "quote": "בשלמא לרב רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
+        "quote": "רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
        }
       },
       {
-       "claim": "Rashi: Rabbis say communal one grazes",
+       "claim": "Rashi: communal graze or die",
        "hebrew": {
         "src": "r",
         "lines": [
-         43,
-         44
-        ],
-        "quote": "ובתרתי אתא לאפלוגי ברישא פליג אחטאת צבור דקאמרי רבנן ירעה"
-       }
-      },
-      {
-       "claim": "Rashi: R. Yehuda says it dies",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         45,
+         44,
          45
         ],
-        "quote": "ואמר [רבי יהודה] ימות"
+        "quote": "אחטאת צבור דקאמרי רבנן ירעה ואמר [רבי יהודה] ימות"
        }
       },
       {
-       "claim": "Rashi: Rabbis not rejected, atone with first; R. Yehuda second offered",
+       "claim": "Rashi: living not rejected, first atones",
        "hebrew": {
         "src": "r",
         "lines": [
          46,
+         47
+        ],
+        "quote": "דקאמרי רבנן אין נדחין ויתכפר בראשון"
+       }
+      },
+      {
+       "claim": "R. Yehuda: die, second offered",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
          48
         ],
-        "quote": "מיפליג בבעלי חיין דקאמרי רבנן אין נדחין ויתכפר בראשון ואתא איהו למימר הוא ימות והשני יקרב"
+        "quote": "למימר הוא ימות והשני יקרב"
        }
       }
      ],
@@ -1436,7 +1293,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 16 to 18 explain how both clauses work for Rav."
+     "note": "It explains how the clauses fit Rav's view."
     },
     {
      "path": "argumentFlow[yoma-065a-l18].label",
@@ -1444,7 +1301,7 @@
      "value": "For R. Yochanan, 'and furthermore' is difficult",
      "claims": [
       {
-       "claim": "R. Yochanan: 'and furthermore' difficult",
+       "claim": "for R. Yochanan difficult",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1469,9 +1326,9 @@
         "src": "g",
         "lines": [
          18,
-         19
+         18
         ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "אלא לרבי יוחנן מאי"
        }
       }
      ],
@@ -1481,17 +1338,17 @@
     {
      "path": "argumentFlow[yoma-065a-l18].text",
      "class": "SEMANTIC",
-     "value": "But for R. Yochanan, what is 'and furthermore'? Rashi: on his reading the Rabbis too say the first is rejected. The Gemara ends: it is difficult.",
+     "value": "But for R. Yochanan, what is 'and furthermore'? Rashi: on his reading the Rabbis too say the first is rejected, so these words add no further dispute. The Gemara ends: it is difficult.",
      "claims": [
       {
-       "claim": "what is 'and furthermore' for R. Yochanan; difficult",
+       "claim": "what is and furthermore for R. Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
          19
         ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "אלא לרבי יוחנן מאי ועוד"
        }
       },
       {
@@ -1504,6 +1361,17 @@
         ],
         "quote": "הא רבנן נמי אמרי ראשון ידחה"
        }
+      },
+      {
+       "claim": "it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קשיא"
+       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -1515,7 +1383,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 18 and 19 press R. Yochanan on 'and furthermore' and leave it difficult, which is a challenge."
+     "note": "It presents a difficulty against R. Yochanan."
     },
     {
      "path": "difficulty",
@@ -1523,7 +1391,7 @@
      "value": "advanced",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Advanced fits two near identical goats traced through two amoraic readings and an unresolved difficulty."
+     "note": "Several pairs, two opinions and two versions make this advanced."
     },
     {
      "path": "display.hint",
@@ -1531,36 +1399,14 @@
      "value": "When R. Yehuda says 'it shall die', which goat of which pair does he mean, and does that leave a goat to atone with according to Rav and according to R. Yochanan?",
      "claims": [
       {
-       "claim": "R. Yehuda says it shall die",
+       "claim": "which goat does R. Yehuda mean",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         8
+         12,
+         14
         ],
-        "quote": "תנן רבי יהודה אומר תמות"
-       }
-      },
-      {
-       "claim": "is there a goat left to atone",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         12
-        ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
-       }
-      },
-      {
-       "claim": "asked also per R. Yochanan",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         19
-        ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "במאי מיכפר מי סברת רבי יהודה אשני שבזוג שני קאי"
        }
       }
      ],
@@ -1573,25 +1419,25 @@
      "value": "Which goat grazes and which one dies: testing Rav and R. Yochanan",
      "claims": [
       {
-       "claim": "which goat grazes for Rav",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
-       }
-      },
-      {
-       "claim": "R. Yochanan's grazing goat",
+       "claim": "which grazes and dies",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
+        "quote": "שבזוג ראשון ירעה לרבי יהודה ימות"
+       }
+      },
+      {
+       "claim": "Rav's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "לרב דאמר שני שבזוג שני ירעה"
        }
       }
      ],
@@ -1601,7 +1447,7 @@
     {
      "path": "display.whats",
      "class": "SEMANTIC",
-     "value": "All agree that if he gained atonement with the animal that was not lost, the lost one dies. But for Rav, the Gemara objects, the case is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes. The answer: Rava said Rav holds like R. Yosei, that the mitzvah is with the first, so the second is from the outset like one set aside for loss. Next, R. Yehuda's 'it shall die' is tested. By R. Yochanan's account of the two pairs, the goat that R. Yehuda says dies is the second of the first pair, and the second of the second pair atones. For Rav, who says the second of the second pair grazes, what is left to atone if R. Yehuda says that one dies? The answer: R. Yehuda speaks of the second of the first pair. Some raise the point differently, from R. Yehuda's 'and furthermore': for Rav the two clauses hold two disputes, but for R. Yochanan what does 'and furthermore' mean? It is difficult.",
+     "value": "All agree that if someone gained atonement with the animal that was not lost, the lost one dies. But for Rav, the Gemara objects, why should an individual's animal in such a case die (Rashi)? It is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes and does not die. The answer: Rava said Rav holds like R. Yosei, that the mitzvah is with the first, so the second is from the outset like one set aside for loss, and an individual's animal would indeed die. Next, R. Yehuda's 'it shall die' is tested. By R. Yochanan's account of the two pairs, the goat that R. Yehuda says dies is the second of the first pair, and the second of the second pair atones. For Rav, who says the second of the second pair grazes, what is left to atone if R. Yehuda says that one dies? The answer: R. Yehuda speaks of the second of the first pair. Some raise the point differently, from R. Yehuda's 'and furthermore': for Rav the two clauses hold two disputes, but for R. Yochanan what does 'and furthermore' mean? It is difficult.",
      "claims": [
       {
        "claim": "agreed rule",
@@ -1611,51 +1457,29 @@
          1,
          2
         ],
-        "quote": "שאם נתכפר בשאינה אבודה אבודה מתה"
+        "quote": "הכל מודים שאם נתכפר בשאינה אבודה אבודה מתה"
        }
       },
       {
-       "claim": "for Rav a guarantee case",
+       "claim": "guarantee objection",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         3
+         5
         ],
         "quote": "אלא לרב הוה ליה כמפריש שתי חטאות לאחריות"
        }
       },
       {
-       "claim": "R. Oshaya: one atones, second grazes",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         5
-        ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
-       }
-      },
-      {
-       "claim": "Rava: Rav holds like R. Yosei",
+       "claim": "R. Yosei answer",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         6
-        ],
-        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
-       }
-      },
-      {
-       "claim": "second set aside for loss from outset",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
          7
         ],
-        "quote": "מעיקרא כמפריש לאיבוד דמי"
+        "quote": "כרבי יוסי דאמר מצוה בראשון מעיקרא כמפריש לאיבוד"
        }
       },
       {
@@ -1664,86 +1488,53 @@
         "src": "g",
         "lines": [
          8,
-         9
-        ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
-       }
-      },
-      {
-       "claim": "second of second pair atones",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
          10
         ],
-        "quote": "לרבי יהודה ימות מתכפר בשני שבזוג שני"
+        "quote": "שבזוג ראשון ירעה לרבי יהודה ימות מתכפר בשני שבזוג שני"
        }
       },
       {
-       "claim": "Rav: second of second grazes",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
-       }
-      },
-      {
-       "claim": "what is left to atone",
+       "claim": "Rav's problem",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          12
         ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
+        "quote": "במאי מיכפר"
        }
       },
       {
-       "claim": "R. Yehuda speaks of second of first",
+       "claim": "answer",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "אשני שבזוג ראשון קאי"
        }
       },
       {
-       "claim": "some raise it from 'and furthermore'",
+       "claim": "and furthermore",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
+        "quote": "ועוד אמר ר' יהודה"
        }
       },
       {
-       "claim": "two disputes for Rav",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         18
-        ],
-        "quote": "בשלמא לרב רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
-       }
-      },
-      {
-       "claim": "difficult for R. Yochanan",
+       "claim": "difficult",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
          19
         ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "מאי ועוד קשיא"
        }
       }
      ],
@@ -1756,25 +1547,25 @@
      "value": "Two sin-offerings set aside as a guarantee. Rashi: so that if one of them is lost, he offers the other.",
      "claims": [
       {
-       "claim": "two sin-offerings as guarantee",
+       "claim": "two for guarantee",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          3
         ],
-        "quote": "אלא לרב הוה ליה כמפריש שתי חטאות לאחריות"
+        "quote": "שתי חטאות לאחריות"
        }
       },
       {
-       "claim": "Rashi: if one lost offer the other",
+       "claim": "Rashi: if one lost offer other",
        "hebrew": {
         "src": "r",
         "lines": [
          9,
          10
         ],
-        "quote": "לאחריות שאם יאבד אחד מהן יקריב את חבירו"
+        "quote": "שאם יאבד אחד מהן יקריב את חבירו"
        }
       }
      ],
@@ -1787,7 +1578,7 @@
      "value": "שְׁתֵּי חַטָּאוֹת לְאַחְרָיוּת",
      "claims": [
       {
-       "claim": "the phrase",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1807,12 +1598,12 @@
      "value": "shtei chataot le'achrayut",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
-         3
+         4,
+         4
         ],
         "quote": "שתי חטאות לאחריות"
        }
@@ -1827,7 +1618,7 @@
      "value": "Setting aside for loss: the Gemara says Rav's second goat is like this from the outset. Rashi: it is set aside with loss in mind, and is no worse than one set aside for a lost animal.",
      "claims": [
       {
-       "claim": "Rav's second goat is like set aside for loss",
+       "claim": "like setting aside for loss",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1838,14 +1629,14 @@
        }
       },
       {
-       "claim": "Rashi: with loss in mind, no worse",
+       "claim": "Rashi: with loss in mind",
        "hebrew": {
         "src": "r",
         "lines": [
          14,
-         15
+         14
         ],
-        "quote": "אדעתא דאיבוד אפרשינן ולא גרע ממפריש לאבוד"
+        "quote": "אדעתא דאיבוד אפרשינן ולא גרע"
        }
       }
      ],
@@ -1858,7 +1649,7 @@
      "value": "מַפְרִישׁ לְאִיבּוּד",
      "claims": [
       {
-       "claim": "the phrase",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1878,7 +1669,7 @@
      "value": "mafrish le'ibud",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1898,7 +1689,7 @@
      "value": "The second goat of the first pair: the one R. Yochanan says grazes, and the one R. Yehuda's 'it shall die' refers to.",
      "claims": [
       {
-       "claim": "R. Yochanan says it grazes",
+       "claim": "second of first pair grazes per R. Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1909,7 +1700,7 @@
        }
       },
       {
-       "claim": "R. Yehuda's die refers to it",
+       "claim": "R. Yehuda refers to it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1929,14 +1720,14 @@
      "value": "שֵׁנִי שֶׁבְּזוּג רִאשׁוֹן",
      "claims": [
       {
-       "claim": "the phrase",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         9
+         14,
+         14
         ],
-        "quote": "שני שבזוג ראשון"
+        "quote": "אשני שבזוג ראשון"
        }
       }
      ],
@@ -1949,14 +1740,14 @@
      "value": "sheni shebezug rishon",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         9
+         14,
+         14
         ],
-        "quote": "שני שבזוג ראשון"
+        "quote": "אשני שבזוג ראשון"
        }
       }
      ],
@@ -1969,14 +1760,14 @@
      "value": "The second goat of the second pair: the one Rav says grazes.",
      "claims": [
       {
-       "claim": "Rav says the second of second pair grazes",
+       "claim": "second of second pair grazes per Rav",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "לרב דאמר שני שבזוג שני ירעה"
        }
       }
      ],
@@ -1989,14 +1780,14 @@
      "value": "שֵׁנִי שֶׁבְּזוּג שֵׁנִי",
      "claims": [
       {
-       "claim": "the phrase",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
-         11
+         13,
+         13
         ],
-        "quote": "שני שבזוג שני"
+        "quote": "אשני שבזוג שני"
        }
       }
      ],
@@ -2009,14 +1800,14 @@
      "value": "sheni shebezug sheni",
      "claims": [
       {
-       "claim": "transliteration of the phrase",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
-         11
+         10,
+         10
         ],
-        "quote": "שני שבזוג שני"
+        "quote": "בשני שבזוג שני"
        }
       }
      ],
@@ -2029,7 +1820,7 @@
      "value": "It is difficult: the closing word on the question to R. Yochanan about 'and furthermore'.",
      "claims": [
       {
-       "claim": "kashya closes the question on R. Yochanan",
+       "claim": "closing word on R. Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2049,7 +1840,7 @@
      "value": "קַשְׁיָא",
      "claims": [
       {
-       "claim": "the term",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2069,7 +1860,7 @@
      "value": "kashya",
      "claims": [
       {
-       "claim": "transliteration of the term",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2096,29 +1887,29 @@
          12,
          13
         ],
-        "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי"
+        "quote": "רבי יהודה אשני שבזוג שני קאי"
        }
       },
       {
-       "claim": "Rav's grazing goat is second of second",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
-       }
-      },
-      {
-       "claim": "R. Yehuda's dying goat is second of first",
+       "claim": "moved to first pair's",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "אשני שבזוג ראשון קאי"
+       }
+      },
+      {
+       "claim": "Rav's grazer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שני שבזוג שני ירעה"
        }
       }
      ],
@@ -2131,73 +1922,62 @@
      "value": "First an objection to Rav is answered: his two goats look like two sin-offerings set aside as a guarantee, where the second grazes, but since Rav holds like R. Yosei that the mitzvah is with the first, the second is from the outset like one set aside for loss. Then R. Yehuda's 'it shall die' seems to leave Rav with no goat to atone, and the Gemara answers that R. Yehuda means the second goat of the first pair. In the other version the question falls on R. Yochanan: for Rav, the first clause is a dispute about a communal sin-offering and the latter clause a dispute about living animals, but for R. Yochanan 'and furthermore' is left difficult.",
      "claims": [
       {
-       "claim": "objection to Rav: guarantee case",
+       "claim": "objection answered",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          3
         ],
-        "quote": "אלא לרב הוה ליה כמפריש שתי חטאות לאחריות"
+        "quote": "הוה ליה כמפריש שתי חטאות לאחריות"
        }
       },
       {
-       "claim": "there the second grazes",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         5
-        ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
-       }
-      },
-      {
-       "claim": "answered: like set aside for loss",
+       "claim": "R. Yosei",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         7
+         6
         ],
-        "quote": "מעיקרא כמפריש לאיבוד דמי"
+        "quote": "כרבי יוסי דאמר מצוה בראשון"
        }
       },
       {
-       "claim": "R. Yehuda seems to leave no goat",
+       "claim": "no goat for Rav",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         12,
          12
         ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
+        "quote": "במאי מיכפר"
        }
       },
       {
-       "claim": "answer: second of first pair",
+       "claim": "answer",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         14,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "אשני שבזוג ראשון קאי"
        }
       },
       {
-       "claim": "for Rav two disputes",
+       "claim": "Rav's two disputes",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         17,
          18
         ],
-        "quote": "בשלמא לרב רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
+        "quote": "רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
        }
       },
       {
-       "claim": "for R. Yochanan left difficult",
+       "claim": "R. Yochanan difficult",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2217,18 +1997,18 @@
      "value": "Rav says the second goat of the second pair grazes, and R. Yochanan says it is the second goat of the first pair. Each reading has to leave R. Yehuda a goat that can atone, and has to explain why R. Yehuda goes on to say 'and furthermore'.",
      "claims": [
       {
-       "claim": "Rav: second of second grazes",
+       "claim": "Rav's view",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "לרב דאמר שני שבזוג שני ירעה"
        }
       },
       {
-       "claim": "R. Yochanan: second of first grazes",
+       "claim": "R. Yochanan's",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2239,25 +2019,14 @@
        }
       },
       {
-       "claim": "R. Yehuda needs a goat that atones",
+       "claim": "both must explain and furthermore",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
-         12
+         15,
+         15
         ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
-       }
-      },
-      {
-       "claim": "must explain 'and furthermore'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         19
-        ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "ועוד אמר ר' יהודה"
        }
       }
      ],
@@ -2270,25 +2039,25 @@
      "value": "Do R. Yehuda's words, 'it shall die' and 'and furthermore', fit Rav's reading and R. Yochanan's reading of which goat grazes?",
      "claims": [
       {
-       "claim": "'it shall die'",
+       "claim": "do the words fit each reading",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         8
+         7
         ],
-        "quote": "תנן רבי יהודה אומר תמות"
+        "quote": "רבי יהודה אומר"
        }
       },
       {
-       "claim": "'and furthermore' against readings",
+       "claim": "it shall die and furthermore",
        "hebrew": {
         "src": "g",
         "lines": [
-         18,
-         19
+         15,
+         15
         ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "ועוד אמר ר' יהודה נשפך הדם ימות"
        }
       }
      ],
@@ -2301,25 +2070,25 @@
      "value": "Two goats are each called 'the second': the second of the first pair and the second of the second pair. The passage cannot be followed without asking each time which pair is meant.",
      "claims": [
       {
-       "claim": "second of second pair",
+       "claim": "two goats called second",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         13
+         9,
+         9
         ],
-        "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי"
+        "quote": "שבזוג ראשון"
        }
       },
       {
-       "claim": "second of first pair",
+       "claim": "the other",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         14
+         10,
+         10
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "בשני שבזוג שני"
        }
       }
      ],
@@ -2332,36 +2101,36 @@
      "value": "Grazes: for Rav, the second of the second pair; for R. Yochanan, the second of the first pair. R. Yehuda's 'it shall die': the second of the first pair.",
      "claims": [
       {
-       "claim": "grazes for Rav: second of second",
+       "claim": "Rav second pair",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "שני שבזוג שני ירעה"
        }
       },
       {
-       "claim": "grazes for R. Yochanan: second of first",
+       "claim": "R. Yochanan first",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
+        "quote": "שני שבזוג ראשון ירעה"
        }
       },
       {
-       "claim": "R. Yehuda's die: second of first",
+       "claim": "R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         14,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "אשני שבזוג ראשון קאי"
        }
       }
      ],
@@ -2374,40 +2143,18 @@
      "value": "In this passage both objections to Rav are answered, while in the version that begins 'some raise it this way' the question on R. Yochanan, what 'and furthermore' means, ends with 'it is difficult'.",
      "claims": [
       {
-       "claim": "first objection to Rav answered",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "מעיקרא כמפריש לאיבוד דמי"
-       }
-      },
-      {
-       "claim": "second objection to Rav answered",
+       "claim": "Rav answered",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "אשני שבזוג ראשון קאי"
        }
       },
       {
-       "claim": "version 'some raise it this way'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         15
-        ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
-       }
-      },
-      {
-       "claim": "question on R. Yochanan ends difficult",
+       "claim": "R. Yochanan left difficult",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2415,6 +2162,17 @@
          19
         ],
         "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+       }
+      },
+      {
+       "claim": "opened as some raise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ואיכא דקא מותיב"
        }
       }
      ],
@@ -2427,7 +2185,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 1 to 19 work out which goat each view means without any ruling, so conceptual fits."
+     "note": "The takeaway reports how two readings of the Mishnah hold up, a conceptual point."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2435,36 +2193,14 @@
      "value": "The Gemara rejects this. Rav's grazing goat is the second of the second pair, and R. Yehuda refers to the second of the first pair (lines 12 to 14).",
      "claims": [
       {
-       "claim": "Gemara rejects same goat",
+       "claim": "rejected: different goat",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         13
-        ],
-        "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי"
-       }
-      },
-      {
-       "claim": "Rav's grazing goat is second of second",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
-       }
-      },
-      {
-       "claim": "R. Yehuda refers to second of first",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי רבי יהודה אשני שבזוג ראשון קאי"
        }
       }
      ],
@@ -2477,14 +2213,14 @@
      "value": "According to the Gemara's answer, R. Yehuda's 'it shall die' is about the same goat that Rav says shall graze.",
      "claims": [
       {
-       "claim": "the rejected assumption of one goat",
+       "claim": "Rav's goat is second pair's, R. Yehuda's first",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         13
+         10,
+         11
         ],
-        "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי"
+        "quote": "לרב דאמר שני שבזוג שני ירעה"
        }
       }
      ],
@@ -2497,14 +2233,14 @@
      "value": "R. Oshaya says he gains atonement with one of them and the second shall graze (lines 3 to 5).",
      "claims": [
       {
-       "claim": "R. Oshaya: atones with one, second grazes",
+       "claim": "R. Oshaya: one atones, second grazes",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          5
         ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
+        "quote": "וא\"ר אושעי' הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
        }
       }
      ],
@@ -2517,14 +2253,14 @@
      "value": "R. Oshaya says that when two sin-offerings are set aside as a guarantee, the one not used dies.",
      "claims": [
       {
-       "claim": "R. Oshaya's actual rule shows the error",
+       "claim": "second grazes, not dies",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
+         5,
          5
         ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
+        "quote": "והשניה תרעה"
        }
       }
      ],
@@ -2537,38 +2273,38 @@
      "value": "Background from 64b: the Gemara there quotes 'for a communal sin-offering does not die' and infers that an individual's sin-offering in such a case would die. It says this is understandable for R. Yochanan, in line with what R. Abba said in the name of Rav; the words of that statement are the first line of 65a.",
      "claims": [
       {
-       "claim": "quotes communal sin-offering does not die, infers individual's dies",
+       "claim": "64b quotes communal does not die and infers the individual's dies",
        "hebrew": {
         "src": "p",
         "lines": [
-         19,
+         18,
          19
         ],
-        "quote": "שאין חטאת צבור מתה הא דיחיד כי האי"
+        "quote": "תנן שאין חטאת צבור מתה הא דיחיד כי האי"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "understandable for R. Yochanan per R. Abba in name of Rav",
+       "claim": "fine for R. Yochanan per R. Abba",
        "hebrew": {
         "src": "p",
         "lines": [
          20,
          21
         ],
-        "quote": "בשלמא לרבי יוחנן כדרבי אבא אמר רב"
+        "quote": "מתה בשלמא לרבי יוחנן כדרבי אבא אמר רב"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "words of the statement open 65a",
+       "claim": "the words open 65a",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
-         2
+         1
         ],
-        "quote": "שאם נתכפר בשאינה אבודה אבודה מתה"
+        "quote": "הכל מודים"
        }
       }
      ],
@@ -2581,28 +2317,26 @@
      "value": "Background: the case is one in which one goat of the pair died and another pair was brought, so there is a first pair and a second pair of goats.",
      "claims": [
       {
-       "claim": "one goat died",
+       "claim": "one goat died and another pair brought",
        "hebrew": {
-        "src": "p",
+        "src": "r",
         "lines": [
-         4,
-         4
+         5,
+         6
         ],
-        "quote": "שם מת זה שעלה עליו הגורל לשם"
-       },
-       "previousAmudContext": true
+        "quote": "ובשביל המשתלח שמת הוצרך להביא שנים"
+       }
       },
       {
-       "claim": "first and second pair",
+       "claim": "first and second pairs",
        "hebrew": {
-        "src": "p",
+        "src": "g",
         "lines": [
-         6,
-         7
+         10,
+         10
         ],
-        "quote": "שני איני יודע אם שני שבזוג ראשון אם שני שבזוג שני"
-       },
-       "previousAmudContext": true
+        "quote": "בשני שבזוג שני"
+       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -2614,25 +2348,14 @@
      "value": "Rava said that Rav holds like R. Yosei, who said the mitzvah is with the first. The second is therefore from the outset like one set aside for loss.",
      "claims": [
       {
-       "claim": "Rava: Rav like R. Yosei",
+       "claim": "Rava: Rav holds like R. Yosei",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          6
         ],
-        "quote": "כיון דאמר רבא רב סבר לה כרבי יוסי"
-       }
-      },
-      {
-       "claim": "mitzvah with the first",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר מצוה בראשון"
+        "quote": "דאמר רבא רב סבר לה כרבי יוסי דאמר מצוה בראשון"
        }
       },
       {
@@ -2656,25 +2379,14 @@
      "value": "Rav's case looks like setting aside two sin-offerings as a guarantee, where the second grazes. How does the Gemara answer?",
      "claims": [
       {
-       "claim": "Rav's case looks like guarantee",
+       "claim": "the guarantee problem",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          3
         ],
-        "quote": "אלא לרב הוה ליה כמפריש שתי חטאות לאחריות"
-       }
-      },
-      {
-       "claim": "second grazes",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         5
-        ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
+        "quote": "כמפריש שתי חטאות לאחריות"
        }
       }
      ],
@@ -2687,14 +2399,14 @@
      "value": "Rav says the second goat of the second pair grazes. If R. Yehuda says that this same goat dies, there is nothing with which to gain atonement. The Gemara answers that R. Yehuda refers to the second goat of the first pair.",
      "claims": [
       {
-       "claim": "Rav: second of second grazes",
+       "claim": "Rav's goat grazes",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "לרב דאמר שני שבזוג שני ירעה"
        }
       },
       {
@@ -2702,14 +2414,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         12,
          12
         ],
-        "quote": "לרבי יהודה ימות לרבי יהודה במאי מיכפר"
+        "quote": "במאי מיכפר"
        }
       },
       {
-       "claim": "R. Yehuda refers to second of first",
+       "claim": "answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2729,7 +2441,7 @@
      "value": "If R. Yehuda says 'it shall die', what is the problem for Rav, and how is it solved?",
      "claims": [
       {
-       "claim": "R. Yehuda's die poses a problem for Rav",
+       "claim": "R. Yehuda's die and Rav",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2749,18 +2461,18 @@
      "value": "For Rav, the first clause is a dispute about a communal sin-offering and the latter clause a dispute about living animals. For R. Yochanan the Gemara asks what 'and furthermore' means (Rashi: on his reading the Rabbis too say the first is rejected) and ends 'it is difficult'.",
      "claims": [
       {
-       "claim": "Rav: two disputes",
+       "claim": "two disputes for Rav",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         17,
          18
         ],
-        "quote": "בשלמא לרב רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
+        "quote": "רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
        }
       },
       {
-       "claim": "R. Yochanan: difficult",
+       "claim": "R. Yochanan difficult",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2771,7 +2483,7 @@
        }
       },
       {
-       "claim": "Rashi: Rabbis too say first rejected",
+       "claim": "Rashi",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2791,25 +2503,14 @@
      "value": "In the version that begins from 'and furthermore', why is Rav's view fine while R. Yochanan's is left difficult?",
      "claims": [
       {
-       "claim": "version from 'and furthermore'",
+       "claim": "version from and furthermore",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "ואיכא דקא מותיב הכי ועוד אמר"
-       }
-      },
-      {
-       "claim": "R. Yochanan left difficult",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         19
-        ],
-        "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+        "quote": "ואיכא דקא מותיב הכי ועוד אמר ר' יהודה"
        }
       }
      ],
@@ -2822,36 +2523,36 @@
      "value": "Two pairs of goats: the second of the first pair (grazes for R. Yochanan; the one R. Yehuda says dies) and the second of the second pair (grazes for Rav)",
      "claims": [
       {
-       "claim": "second of first grazes for R. Yochanan",
+       "claim": "two pairs and their second goats",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "לרבי יוחנן דאמר שני שבזוג ראשון ירעה"
+        "quote": "שבזוג ראשון ירעה"
        }
       },
       {
-       "claim": "it is the one R. Yehuda says dies",
+       "claim": "R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         14,
          14
         ],
-        "quote": "רבי יהודה אשני שבזוג ראשון קאי"
+        "quote": "אשני שבזוג ראשון קאי"
        }
       },
       {
-       "claim": "second of second grazes for Rav",
+       "claim": "Rav's grazer",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "אלא לרב דאמר שני שבזוג שני ירעה"
+        "quote": "שני שבזוג שני ירעה"
        }
       }
      ],
@@ -2864,7 +2565,7 @@
      "value": "diagram",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two pairs of goats with their fates on lines 8 to 14 lend themselves to a diagram."
+     "note": "Four goats in two pairs with differing fates are shown best as a diagram."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2883,14 +2584,14 @@
        }
       },
       {
-       "claim": "guarantee: one atones, second grazes",
+       "claim": "guarantee second grazes",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          5
         ],
-        "quote": "הפריש שתי חטאות לאחריות מתכפר באחת מהם והשניה תרעה"
+        "quote": "מתכפר באחת מהם והשניה תרעה"
        }
       }
      ],
@@ -2903,7 +2604,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The two cases on lines 1 to 5 are set against each other, a contrast."
+     "note": "Two cases with opposite outcomes form a contrast."
     }
    ]
   },
@@ -2913,88 +2614,88 @@
     "startVilnaLine": 19,
     "endVilnaLine": 41
    },
-   "dafEndState": "MID_ARGUMENT",
+   "dafEndState": "MID_SENTENCE",
    "continuity": null,
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Checked every authored field against the Hebrew of the topic's lines and found no leftover error."
+     "note": "Scapegoat question, Mishnah and Abaye's objection read against l19-41; no old error seen"
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked step speakers against the names on the lines and the 64b formula for the opening step."
+     "note": "R. Yehuda, house of R. Yannai, Rava, Abaye, R. Eliezer and R. Shimon as on l19-41"
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers in steps, summary, whats and quizzes; they agree."
+     "note": "No saying given to two speakers"
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor, glossary and visual items with the steps."
+     "note": "takeaway says the objection still stands at the cut"
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked that difficult and unanswered points are presented as open."
+     "note": "Reply to Abaye left unstated, no closure"
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared with the first lines of 65b; nothing of the reply to Abaye is stated."
+     "note": "Reply on 65b not used"
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Traced each claim to Gemara or Rashi on this amud, apart from the marked background."
+     "note": "Claims traced to l19-41 and Rashi 51-73"
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Read all quiz questions and answers against their lines."
+     "note": "Three quiz answers match l24-39"
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "The bottom line is empty and no field states a ruling of its own."
+     "note": "No finalRuling field among entries"
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read the page summary and whats sentence by sentence against the lines."
+     "note": "dafLevel summary's later sentences match l19-41"
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read aha moment, anchor, question, tension, move, takeaway and blocker."
+     "note": "aha, move, tension, blocker checked with Rashi 53-58"
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Read each misconception and correction and checked the cited line numbers."
+     "note": "Three misconceptions checked against l22-26 and l31-41"
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "No related topic descriptions are present."
+     "note": "No related-topic descriptions in this topic's entries"
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Read each visual item against the lines it pictures."
+     "note": "Scene, flowchart and contrast items match the text"
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked step and quiz source line numbers fall in the segment carrying the words."
+     "note": "Step ids fall on the lines described"
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Checked claims and line mentions stay inside the topic's line range."
+     "note": "All quotes within l19-41"
     }
    ],
    "entries": [
@@ -3011,7 +2712,7 @@
          19,
          20
         ],
-        "quote": "ועוד אמר רבי יהודה נשפך הדם ימות המשתלח"
+        "quote": "נשפך הדם ימות המשתלח"
        }
       }
      ],
@@ -3024,14 +2725,14 @@
      "value": "R. Yehuda",
      "claims": [
       {
-       "claim": "R. Yehuda's words",
+       "claim": "R. Yehuda's saying",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         20
+         19
         ],
-        "quote": "ועוד אמר רבי יהודה נשפך הדם ימות המשתלח"
+        "quote": "ועוד אמר רבי יהודה"
        }
       }
      ],
@@ -3044,7 +2745,7 @@
      "value": "And furthermore R. Yehuda said: if the blood spilled, the scapegoat shall die.",
      "claims": [
       {
-       "claim": "and furthermore: scapegoat dies",
+       "claim": "and furthermore he said",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3064,7 +2765,7 @@
      "value": "statement",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 19 and 20 quote R. Yehuda's statement about spilled blood."
+     "note": "It quotes a teaching as a statement of a sage."
     },
     {
      "path": "argumentFlow[yoma-065a-l20].label",
@@ -3072,14 +2773,14 @@
      "value": "The first case is understandable",
      "claims": [
       {
-       "claim": "first case understandable",
+       "claim": "fine for spilled blood",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         22
+         21
         ],
-        "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה"
+        "quote": "בשלמא נשפך הדם ימות המשתלח"
        }
       }
      ],
@@ -3097,9 +2798,9 @@
         "src": "g",
         "lines": [
          20,
-         22
+         20
         ],
-        "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה"
+        "quote": "בשלמא נשפך הדם"
        }
       }
      ],
@@ -3112,7 +2813,7 @@
      "value": "It is fine that if the blood spilled the scapegoat dies, since its mitzvah has not yet been performed. Rashi: this is the mitzvah of the blood; other blood must be brought, which is impossible without a lottery, and since R. Yehuda holds that living animals are rejected, the first scapegoat dies.",
      "claims": [
       {
-       "claim": "mitzvah not yet performed",
+       "claim": "fine since not yet performed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3123,36 +2824,36 @@
        }
       },
       {
-       "claim": "Rashi: mitzvah of the blood",
+       "claim": "Rashi: blood's mitzvah",
        "hebrew": {
         "src": "r",
         "lines": [
          53,
          53
         ],
-        "quote": "איתעביד מצותיה. דדם"
+        "quote": "איתעביד מצותיה. דדם וחוקה"
        }
       },
       {
-       "claim": "Rashi: other blood needed, needs lottery",
+       "claim": "other blood needs lottery",
        "hebrew": {
         "src": "r",
         "lines": [
          54,
-         55
+         54
         ],
-        "quote": "וצריך להביא דם אחר ואי אפשר בלא הגרלה"
+        "quote": "וצריך להביא דם אחר ואי אפשר בלא"
        }
       },
       {
-       "claim": "Rashi: living animals rejected, first scapegoat dies",
+       "claim": "living animals rejected",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
          55
         ],
-        "quote": "וכיון דאית ליה בעלי חיים נדחים ימות המשתלח הראשון"
+        "quote": "בעלי חיים נדחים ימות המשתלח הראשון"
        }
       }
      ],
@@ -3165,7 +2866,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 20 to 22 explain why the spilled blood case is understandable."
+     "note": "It accounts for one half of the teaching."
     },
     {
      "path": "argumentFlow[yoma-065a-l22].label",
@@ -3173,14 +2874,14 @@
      "value": "Why spill the blood if the scapegoat died?",
      "claims": [
       {
-       "claim": "why spill blood",
+       "claim": "why spill blood if scapegoat died",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          23
         ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
+        "quote": "אלא מת המשתלח אמאי ישפך הדם"
        }
       }
      ],
@@ -3198,9 +2899,9 @@
         "src": "g",
         "lines": [
          22,
-         23
+         22
         ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
+        "quote": "אלא מת המשתלח"
        }
       }
      ],
@@ -3213,7 +2914,7 @@
      "value": "But if the scapegoat died, why should the blood be spilled? Its mitzvah has been performed. Rashi: the only thing indispensable for the scapegoat is the lottery.",
      "claims": [
       {
-       "claim": "why blood spilled when mitzvah performed",
+       "claim": "its mitzvah was performed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3228,10 +2929,10 @@
        "hebrew": {
         "src": "r",
         "lines": [
-         57,
+         58,
          58
         ],
-        "quote": "הא איתעביד מצותיה דשעיר המשתלח כל דבר המעכב בו אינו אלא הגרלה בלבד"
+        "quote": "המעכב בו אינו אלא הגרלה בלבד"
        }
       }
      ],
@@ -3244,7 +2945,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 22 and 23 ask why the blood is spilled when the scapegoat dies."
+     "note": "It asks why, a question."
     },
     {
      "path": "argumentFlow[yoma-065a-l23].label",
@@ -3259,7 +2960,7 @@
          25,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "להיות חי עד שעת מתן דמים של חבירו"
        }
       }
      ],
@@ -3279,7 +2980,7 @@
          23,
          24
         ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
+        "quote": "אמרי דבי ר' ינאי"
        }
       }
      ],
@@ -3292,18 +2993,18 @@
      "value": "The verse says, 'shall be stood alive before the Lord to atone.' Until when must it be alive? Until the time the blood of its fellow is applied. Rashi: if it died before then, the atonement of the blood is nothing.",
      "claims": [
       {
-       "claim": "the verse",
+       "claim": "verse stood alive to atone",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
+         24,
          24
         ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
+        "quote": "אמר קרא יעמד חי לפני ה' לכפר"
        }
       },
       {
-       "claim": "until blood of fellow applied",
+       "claim": "until when",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3314,14 +3015,14 @@
        }
       },
       {
-       "claim": "Rashi: died before, atonement of blood nothing",
+       "claim": "Rashi: earlier death voids atonement",
        "hebrew": {
         "src": "r",
         "lines": [
          62,
          62
         ],
-        "quote": "הא אם מת קודם לכן אין כפרת הדם כלום"
+        "quote": "אם מת קודם לכן אין כפרת הדם כלום"
        }
       }
      ],
@@ -3334,7 +3035,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 23 to 26 answer that question from a verse."
+     "note": "It resolves the question with a verse."
     },
     {
      "path": "argumentFlow[yoma-065a-l26].label",
@@ -3342,25 +3043,14 @@
      "value": "Shekels stolen or lost after the terumah was collected",
      "claims": [
       {
-       "claim": "terumah collected case",
+       "claim": "shekels stolen or lost after collection",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          28
         ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
-       }
-      },
-      {
-       "claim": "stolen or lost shekels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         27
-        ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
+        "quote": "ונגנבו או שאבדו אם נתרמה תרומה"
        }
       }
      ],
@@ -3373,7 +3063,7 @@
      "value": "Mishnah, cited by the Gemara",
      "claims": [
       {
-       "claim": "Mishnah cited",
+       "claim": "cited with we learned there",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3390,10 +3080,10 @@
     {
      "path": "argumentFlow[yoma-065a-l26].text",
      "class": "SEMANTIC",
-     "value": "We learned there: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected, an oath is taken to the treasurers. Rashi: the messengers swear the oath of bailees, and the loss falls on the Temple treasury, since the owners need not give shekels again.",
+     "value": "We learned there: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected (Rashi: the three baskets of shekels, before it was known that these were lost), an oath is taken to the treasurers. Rashi: the messengers swear the oath of bailees, and the loss falls on the Temple treasury, since the owners need not give shekels again: the terumah is collected also on behalf of what was lost and is not yet known to be lost.",
      "claims": [
       {
-       "claim": "townspeople sent shekels, stolen or lost",
+       "claim": "townspeople sent shekels",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3408,32 +3098,54 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         27,
+         28,
          28
         ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
+        "quote": "נתרמה תרומה נשבעין לגזברין"
        }
       },
       {
-       "claim": "Rashi: messengers swear bailees' oath",
+       "claim": "Rashi: three baskets",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         65,
+         65
+        ],
+        "quote": "ג' קופות קודם שנודע"
+       }
+      },
+      {
+       "claim": "bailees' oath",
        "hebrew": {
         "src": "r",
         "lines": [
          66,
          66
         ],
-        "quote": "השלוחין שבועת שומרין לגזברין"
+        "quote": "נשבעין. השלוחין שבועת שומרין לגזברין"
        }
       },
       {
-       "claim": "Rashi: loss on the Temple, owners need not give again",
+       "claim": "owners need not give again",
        "hebrew": {
         "src": "r",
         "lines": [
-         66,
+         67,
          67
         ],
-        "quote": "שהרי ההפסד להקדש שאין הבעלים חייבים לשקול עוד"
+        "quote": "שאין הבעלים חייבים לשקול עוד"
+       }
+      },
+      {
+       "claim": "levy covers unknown losses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         68,
+         68
+        ],
+        "quote": "תורמין על האבוד שלא נודע"
        }
       }
      ],
@@ -3446,7 +3158,7 @@
      "value": "teaching",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 26 to 28 quote a taught law from a Mishnah, so teaching fits."
+     "note": "It quotes a Mishnah's rule as source material."
     },
     {
      "path": "argumentFlow[yoma-065a-l28].label",
@@ -3454,14 +3166,14 @@
      "value": "If the terumah was not yet collected",
      "claims": [
       {
-       "claim": "terumah not yet collected",
+       "claim": "if not yet collected",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         30
+         29
         ],
-        "quote": "ואם לאו נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן"
+        "quote": "ואם לאו נשבעין לבני העיר"
        }
       }
      ],
@@ -3474,14 +3186,14 @@
      "value": "Mishnah, cited by the Gemara",
      "claims": [
       {
-       "claim": "continuation of the cited Mishnah",
+       "claim": "same Mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
-         30
+         26,
+         26
         ],
-        "quote": "ואם לאו נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן"
+        "quote": "תנן התם"
        }
       }
      ],
@@ -3494,7 +3206,7 @@
      "value": "If not, an oath is taken to the townspeople, and the townspeople give other shekels in their place. Rashi: here the loss falls on the owners.",
      "claims": [
       {
-       "claim": "oath to townspeople, they give other shekels",
+       "claim": "oath to townspeople who give others",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3525,7 +3237,7 @@
      "value": "teaching",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 28 to 30 continue the taught law for the other case."
+     "note": "This is the other branch of the Mishnah's rule."
     },
     {
      "path": "argumentFlow[yoma-065a-l30].label",
@@ -3533,7 +3245,7 @@
      "value": "Do recovered shekels count for next year?",
      "claims": [
       {
-       "claim": "do recovered count",
+       "claim": "whether recovered count",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3541,17 +3253,6 @@
          32
         ],
         "quote": "ואין עולין להן לשנה הבאה"
-       }
-      },
-      {
-       "claim": "R. Yehuda: count",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         33
-        ],
-        "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
        }
       }
      ],
@@ -3564,25 +3265,14 @@
      "value": "Mishnah, cited by the Gemara: first opinion and R. Yehuda",
      "claims": [
       {
-       "claim": "first opinion",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
-         32
-        ],
-        "quote": "ואין עולין להן לשנה הבאה"
-       }
-      },
-      {
-       "claim": "R. Yehuda",
+       "claim": "first opinion and R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
+        "quote": "ר' יהודה אומר עולין"
        }
       }
      ],
@@ -3592,10 +3282,10 @@
     {
      "path": "argumentFlow[yoma-065a-l30].text",
      "class": "SEMANTIC",
-     "value": "If the shekels were found or the thieves returned them, both these and those are shekels, and they do not count for them for the next year. R. Yehuda says: they do count for them for the next year.",
+     "value": "If the shekels were found or the thieves returned them, both these and those are shekels, and they do not count for them for the next year. R. Yehuda says: they do count for them for the next year. Rashi: 'for them' means for the owners; in the first opinion they must give shekels again the next year.",
      "claims": [
       {
-       "claim": "found or returned, both are shekels",
+       "claim": "found or returned",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3606,18 +3296,18 @@
        }
       },
       {
-       "claim": "do not count next year",
+       "claim": "do not count",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
-         32
+         33
         ],
         "quote": "ואין עולין להן לשנה הבאה"
        }
       },
       {
-       "claim": "R. Yehuda: they count",
+       "claim": "R. Yehuda says count",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3625,6 +3315,17 @@
          33
         ],
         "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
+       }
+      },
+      {
+       "claim": "Rashi: for the owners who give again",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         71,
+         71
+        ],
+        "quote": "לבעלים וצריכין לשקול לשנה הבאה"
        }
       }
      ],
@@ -3637,7 +3338,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 30 to 33 record the first opinion and R. Yehuda disagreeing."
+     "note": "Two opinions are set out, a dispute."
     },
     {
      "path": "argumentFlow[yoma-065a-l33].label",
@@ -3650,9 +3351,9 @@
         "src": "g",
         "lines": [
          33,
-         35
+         33
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "מ\"ט דר' יהודה אמר רבא"
        }
       }
      ],
@@ -3665,14 +3366,14 @@
      "value": "Rava",
      "claims": [
       {
-       "claim": "Rava",
+       "claim": "Rava named",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         35
+         33
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "אמר רבא"
        }
       }
      ],
@@ -3685,7 +3386,7 @@
      "value": "What is R. Yehuda's reason? Rava said: R. Yehuda holds that the obligations of this year are offered next year.",
      "claims": [
       {
-       "claim": "this year's obligations offered next year",
+       "claim": "obligations of this year offered next year",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3705,7 +3406,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 33 to 35 give Rava's reason for R. Yehuda."
+     "note": "It gives the ground for R. Yehuda's ruling."
     },
     {
      "path": "argumentFlow[yoma-065a-l35].label",
@@ -3720,7 +3421,7 @@
          35,
          36
         ],
-        "quote": "איתיביה אביי פר ושעיר של יום הכפורים שאבדו"
+        "quote": "פר ושעיר של יום הכפורים שאבדו"
        }
       }
      ],
@@ -3733,14 +3434,14 @@
      "value": "Abaye",
      "claims": [
       {
-       "claim": "Abaye",
+       "claim": "Abaye objects",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
-         36
+         35
         ],
-        "quote": "איתיביה אביי פר ושעיר של יום הכפורים שאבדו"
+        "quote": "איתיביה אביי"
        }
       }
      ],
@@ -3750,50 +3451,50 @@
     {
      "path": "argumentFlow[yoma-065a-l35].text",
      "class": "SEMANTIC",
-     "value": "Abaye objected to him: if the bull and goat of Yom Kippur were lost and he set aside others in their place, and likewise if the goats for idol worship were lost and he set aside others in their place, they shall all die; these are the words of R. Yehuda. Rashi: this is when the first ones were then found, and we do not say they should be offered next year.",
+     "value": "Abaye objected to Rava: if the bull and goat of Yom Kippur were lost and he set aside others in their place, and likewise if the goats for idol worship were lost and he set aside others in their place, they shall all die; these are the words of R. Yehuda. Rashi: this is when the first ones were then found, and we do not say they should be offered next year. This goes against Rava's explanation that for R. Yehuda this year's obligations are offered next year.",
      "claims": [
       {
-       "claim": "Abaye objects; bull and goat lost",
+       "claim": "bull and goat lost, others set aside",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
-         36
+         37
         ],
-        "quote": "איתיביה אביי פר ושעיר של יום הכפורים שאבדו"
+        "quote": "פר ושעיר של יום הכפורים שאבדו והפריש אחרים תחתיהן"
        }
       },
       {
-       "claim": "also idol goats; all die; R. Yehuda",
+       "claim": "idol goats likewise",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         37,
+         38
+        ],
+        "quote": "וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן"
+       }
+      },
+      {
+       "claim": "all die per R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       },
       {
-       "claim": "Rashi: originals then found",
+       "claim": "Rashi: when first found",
        "hebrew": {
         "src": "r",
         "lines": [
          72,
          72
         ],
-        "quote": "ונמצאו הראשונים"
-       }
-      },
-      {
-       "claim": "Rashi: not offered next year",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         72,
-         72
-        ],
-        "quote": "כולן ימותו. ולא אמרינן יקרבו לשנה הבאה"
+        "quote": "ונמצאו הראשונים: כולן ימותו. ולא אמרינן יקרבו לשנה הבאה"
        }
       }
      ],
@@ -3806,7 +3507,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 35 to 39 open with איתיביה, an objection by Abaye."
+     "note": "It attacks Rava's explanation, an objection."
     },
     {
      "path": "argumentFlow[yoma-065a-l39].label",
@@ -3814,14 +3515,14 @@
      "value": "They graze and are sold",
      "claims": [
       {
-       "claim": "they graze and are sold",
+       "claim": "graze and are sold",
        "hebrew": {
         "src": "g",
         "lines": [
-         39,
-         41
+         40,
+         40
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "ירעו עד שיסתאבו וימכרו"
        }
       }
      ],
@@ -3839,9 +3540,9 @@
         "src": "g",
         "lines": [
          39,
-         41
+         39
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "רבי אליעזר ורבי שמעון אומרים"
        }
       }
      ],
@@ -3854,18 +3555,18 @@
      "value": "R. Eliezer and R. Shimon say: they graze until they become blemished, are sold, and their money goes to a freewill offering, since a communal sin-offering does not die.",
      "claims": [
       {
-       "claim": "graze, sold, freewill offering",
+       "claim": "graze, sold, freewill",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
          41
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
        }
       },
       {
-       "claim": "communal sin-offering does not die",
+       "claim": "communal does not die",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3885,7 +3586,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 39 to 41 give the opposing view inside the cited teaching, so dispute fits."
+     "note": "It records the opposing opinion in the cited teaching."
     },
     {
      "path": "argumentFlow[yoma-065a-l41].label",
@@ -3913,7 +3614,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "narrating formula",
+       "claim": "anonymous continuation",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3933,14 +3634,14 @@
      "value": "'He said to him': the words that open the next speech; what is said continues on the next amud.",
      "claims": [
       {
-       "claim": "'he said to him' opens the next speech",
+       "claim": "words that open the next speech",
        "hebrew": {
         "src": "g",
         "lines": [
          41,
          41
         ],
-        "quote": "מתה א\"ל"
+        "quote": "חטאת צבור מתה א\"ל"
        }
       }
      ],
@@ -3953,7 +3654,7 @@
      "value": "transition",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 41 only turns to the reply with the words he said to him, a transition."
+     "note": "It only leads into the reply on the next amud."
     },
     {
      "path": "difficulty",
@@ -3961,7 +3662,7 @@
      "value": "advanced",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Advanced fits a verse based answer followed by a Mishnah, its reason and an objection left open on this amud."
+     "note": "A Mishnah, Rava's reason and a long objection make this advanced."
     },
     {
      "path": "display.hint",
@@ -3969,36 +3670,25 @@
      "value": "Why does the scapegoat's death affect the blood of its fellow, and how does Abaye challenge Rava's reason for R. Yehuda's view on the recovered shekels?",
      "claims": [
       {
-       "claim": "scapegoat's death and the blood",
+       "claim": "scapegoat's death and fellow's blood",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
-         26
+         22,
+         23
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "אלא מת המשתלח אמאי ישפך הדם"
        }
       },
       {
-       "claim": "Abaye challenges",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         35,
-         36
-        ],
-        "quote": "איתיביה אביי פר ושעיר של יום הכפורים שאבדו"
-       }
-      },
-      {
-       "claim": "Rava's reason on recovered shekels",
+       "claim": "Abaye against Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה איתיביה אביי"
        }
       }
      ],
@@ -4011,25 +3701,25 @@
      "value": "The scapegoat that died and the shekels that were found",
      "claims": [
       {
-       "claim": "scapegoat that died",
+       "claim": "title: dead scapegoat, found shekels",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
-         23
+         22
         ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
+        "quote": "מת המשתלח"
        }
       },
       {
-       "claim": "shekels found",
+       "claim": "found shekels",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
-         31
+         30
         ],
-        "quote": "נמצאו או שהחזירום הגנבים אלו ואלו שקלים הם"
+        "quote": "נמצאו או שהחזירום"
        }
       }
      ],
@@ -4042,172 +3732,117 @@
      "value": "R. Yehuda said that if the blood spilled, the scapegoat dies. The Gemara accepts this, since the mitzvah of the blood was not yet performed, but asks why, if the scapegoat died, the blood is spilled, since its mitzvah was performed. The house of R. Yannai answer from 'shall be stood alive before the Lord to atone': the scapegoat must be alive until the blood of its fellow is applied. The Gemara then quotes a Mishnah: townspeople sent their shekels and they were stolen or lost. If the terumah was already collected, an oath is taken to the treasurers; if not, to the townspeople, who give other shekels in their place. If the first ones are found or the thieves return them, both sets are shekels and do not count for the next year; R. Yehuda says they do. Rava explains: R. Yehuda holds that this year's obligations are offered next year. Abaye objects from the lost bull and goat of Yom Kippur and the lost goats for idol worship, which R. Yehuda says must all die, while R. Eliezer and R. Shimon say they graze. The reply is cut off at the foot of the amud.",
      "claims": [
       {
-       "claim": "blood spilled, scapegoat dies",
+       "claim": "blood spilled",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "ועוד אמר רבי יהודה נשפך הדם ימות המשתלח"
+        "quote": "נשפך הדם ימות המשתלח"
        }
       },
       {
-       "claim": "accepted: mitzvah not performed",
+       "claim": "mitzvah not performed",
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
+         21,
          22
         ],
-        "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה"
+        "quote": "דאכתי לא איתעביד מצותיה"
        }
       },
       {
-       "claim": "asks why blood spilled",
+       "claim": "why spill",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          23
         ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
+        "quote": "אמאי ישפך הדם"
        }
       },
       {
-       "claim": "house of R. Yannai verse",
+       "claim": "house of R. Yannai",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         24
-        ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
-       }
-      },
-      {
-       "claim": "alive until blood applied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "דבי ר' ינאי אמר קרא יעמד חי"
        }
       },
       {
-       "claim": "Mishnah on shekels",
+       "claim": "Mishnah shekels",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          27
         ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
+        "quote": "ששלחו את שקליהן"
        }
       },
       {
-       "claim": "oath to treasurers",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         27,
-         28
-        ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
-       }
-      },
-      {
-       "claim": "oath to townspeople",
+       "claim": "oaths",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         30
+         29
         ],
-        "quote": "ואם לאו נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן"
+        "quote": "נשבעין לגזברין ואם לאו נשבעין לבני העיר"
        }
       },
       {
-       "claim": "both sets are shekels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         31
-        ],
-        "quote": "נמצאו או שהחזירום הגנבים אלו ואלו שקלים הם"
-       }
-      },
-      {
-       "claim": "do not count",
+       "claim": "recovered",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
-         32
-        ],
-        "quote": "ואין עולין להן לשנה הבאה"
-       }
-      },
-      {
-       "claim": "R. Yehuda: they do",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
          33
         ],
-        "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
+        "quote": "אלו ואלו שקלים הם ואין עולין להן לשנה הבאה"
        }
       },
       {
-       "claim": "Rava's explanation",
+       "claim": "Rava",
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         34,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "חובות של שנה זו קריבות לשנה הבאה"
        }
       },
       {
-       "claim": "Abaye objects",
+       "claim": "Abaye",
        "hebrew": {
         "src": "g",
         "lines": [
-         35,
-         36
-        ],
-        "quote": "איתיביה אביי פר ושעיר של יום הכפורים שאבדו"
-       }
-      },
-      {
-       "claim": "R. Yehuda: all die",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       },
       {
-       "claim": "others: graze",
+       "claim": "graze",
        "hebrew": {
         "src": "g",
         "lines": [
-         39,
-         41
+         40,
+         40
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "ירעו עד שיסתאבו"
        }
       },
       {
-       "claim": "reply cut off",
+       "claim": "cut off",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4227,25 +3862,14 @@
      "value": "The scapegoat, literally the one sent away; it must be alive until the blood of its fellow is applied.",
      "claims": [
       {
-       "claim": "scapegoat is the one sent",
+       "claim": "scapegoat, alive until blood",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
-         22
-        ],
-        "quote": "מת המשתלח"
-       }
-      },
-      {
-       "claim": "alive until blood applied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
+         24,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "יעמד חי לפני ה' לכפר עד מתי יהא זקוק להיות חי עד שעת מתן דמים"
        }
       }
      ],
@@ -4258,14 +3882,14 @@
      "value": "מִשְׁתַּלֵּחַ",
      "claims": [
       {
-       "claim": "the term",
+       "claim": "headword mishtaleach",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          22
         ],
-        "quote": "המשתלח"
+        "quote": "מת המשתלח"
        }
       }
      ],
@@ -4278,14 +3902,14 @@
      "value": "mishtaleach",
      "claims": [
       {
-       "claim": "transliteration",
+       "claim": "transliterated mishtaleach",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
-         22
+         21,
+         21
         ],
-        "quote": "המשתלח"
+        "quote": "ימות המשתלח"
        }
       }
      ],
@@ -4302,21 +3926,32 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         27,
+         28,
          28
         ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
+        "quote": "נתרמה תרומה"
        }
       },
       {
-       "claim": "Rashi: three baskets before it was known",
+       "claim": "Rashi: three baskets",
        "hebrew": {
         "src": "r",
         "lines": [
          65,
          65
         ],
-        "quote": "אם נתרמה תרומה. ג' קופות קודם שנודע"
+        "quote": "ג' קופות קודם שנודע"
+       }
+      },
+      {
+       "claim": "before known lost",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         66,
+         66
+        ],
+        "quote": "שאבדו: נשבעין"
        }
       }
      ],
@@ -4329,7 +3964,7 @@
      "value": "נִתְרְמָה תְּרוּמָה",
      "claims": [
       {
-       "claim": "the phrase",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4349,7 +3984,7 @@
      "value": "nitremah terumah",
      "claims": [
       {
-       "claim": "transliteration",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4369,14 +4004,14 @@
      "value": "The treasurers, to whom the oath is taken if the terumah was already collected.",
      "claims": [
       {
-       "claim": "oath to treasurers if collected",
+       "claim": "oath to treasurers",
        "hebrew": {
         "src": "g",
         "lines": [
-         27,
+         28,
          28
         ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
+        "quote": "נשבעין לגזברין"
        }
       }
      ],
@@ -4389,14 +4024,14 @@
      "value": "גִּזְבָּרִין",
      "claims": [
       {
-       "claim": "the term",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לגזברין"
+        "quote": "לגזברין ואם"
        }
       }
      ],
@@ -4409,14 +4044,14 @@
      "value": "gizbarin",
      "claims": [
       {
-       "claim": "transliteration",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לגזברין"
+        "quote": "נשבעין לגזברין"
        }
       }
      ],
@@ -4429,25 +4064,14 @@
      "value": "The goats for idol worship. Rashi: when the community sinned in idol worship through a ruling of the court, it brings a bull as a burnt-offering and a goat as a sin-offering.",
      "claims": [
       {
-       "claim": "Rashi: community sinned by court ruling",
+       "claim": "idol goats, Rashi on community",
        "hebrew": {
         "src": "r",
         "lines": [
          71,
-         71
-        ],
-        "quote": "צבור שחטאו בע\"ז בהוראת"
-       }
-      },
-      {
-       "claim": "Rashi: bull burnt-offering, goat sin-offering",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         72,
          72
         ],
-        "quote": "ב\"ד מביאין פר לעולה ושעיר לחטאת"
+        "quote": "צבור שחטאו בע\"ז בהוראת ב\"ד מביאין פר לעולה ושעיר לחטאת"
        }
       }
      ],
@@ -4460,7 +4084,7 @@
      "value": "שְׂעִירֵי עֲבוֹדָה זָרָה",
      "claims": [
       {
-       "claim": "the phrase",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4480,14 +4104,14 @@
      "value": "se'irei avodah zarah",
      "claims": [
       {
-       "claim": "transliteration",
+       "claim": "transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
          37
         ],
-        "quote": "שעירי ע\"ז"
+        "quote": "שעירי ע\"ז שאבדו"
        }
       }
      ],
@@ -4500,14 +4124,14 @@
      "value": "They become blemished; R. Eliezer and R. Shimon say the lost animals graze until then and are sold.",
      "claims": [
       {
-       "claim": "graze until blemished and sold",
+       "claim": "graze until blemished then sold",
        "hebrew": {
         "src": "g",
         "lines": [
-         39,
-         41
+         40,
+         40
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "עד שיסתאבו וימכרו"
        }
       }
      ],
@@ -4520,14 +4144,14 @@
      "value": "יִסְתָּאֲבוּ",
      "claims": [
       {
-       "claim": "the term",
+       "claim": "headword yista'avu",
        "hebrew": {
         "src": "g",
         "lines": [
          40,
          40
         ],
-        "quote": "עד שיסתאבו"
+        "quote": "שיסתאבו וימכרו"
        }
       }
      ],
@@ -4540,7 +4164,7 @@
      "value": "yista'avu",
      "claims": [
       {
-       "claim": "transliteration",
+       "claim": "transliterated yista'avu",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4560,25 +4184,14 @@
      "value": "The verse about the scapegoat, 'shall be stood alive before the Lord to atone', gives a time limit: the scapegoat has to be alive until the blood of the other goat is applied. That is why its earlier death affects the blood.",
      "claims": [
       {
-       "claim": "the verse",
+       "claim": "verse gives a time limit",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
-         24
-        ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
-       }
-      },
-      {
-       "claim": "time limit; death affects blood",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
+         24,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "יעמד חי לפני ה' לכפר עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
        }
       }
      ],
@@ -4591,84 +4204,73 @@
      "value": "The Gemara first separates R. Yehuda's two cases. Spilled blood is understandable, because its mitzvah was not performed; the dead scapegoat is a question, because its mitzvah was performed. The house of R. Yannai answer from the verse. The Gemara then quotes the Mishnah of the lost shekels, asks for R. Yehuda's reason and brings Rava's explanation. Abaye objects from a teaching in which R. Yehuda says that all the lost animals die, and R. Eliezer and R. Shimon say they graze until they become blemished, are sold, and their money goes to a freewill offering, since a communal sin-offering does not die. The answer to Abaye begins but is not on this amud.",
      "claims": [
       {
-       "claim": "spilled blood understandable",
+       "claim": "two cases separated",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          22
         ],
-        "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה"
+        "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה אלא מת המשתלח"
        }
       },
       {
-       "claim": "dead scapegoat is a question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         23
-        ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
-       }
-      },
-      {
-       "claim": "house of R. Yannai answer",
+       "claim": "R. Yannai house",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
+        "quote": "אמרי דבי ר' ינאי"
        }
       },
       {
-       "claim": "Mishnah of lost shekels",
+       "claim": "Mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         27
+         26
         ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
+        "quote": "תנן התם"
        }
       },
       {
-       "claim": "asks reason, Rava",
+       "claim": "Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         35
+         33
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "אמר רבא"
        }
       },
       {
-       "claim": "R. Yehuda: all die",
+       "claim": "Abaye's teaching",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       },
       {
-       "claim": "others: graze, sold",
+       "claim": "graze, sold",
        "hebrew": {
         "src": "g",
         "lines": [
-         39,
+         40,
          41
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "וימכרו ויפלו דמיהם לנדבה"
        }
       },
       {
-       "claim": "communal sin-offering does not die",
+       "claim": "communal does not die",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4679,7 +4281,7 @@
        }
       },
       {
-       "claim": "answer begins, not on this amud",
+       "claim": "reply begins",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4703,21 +4305,21 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         34,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "קריבות לשנה הבאה"
        }
       },
       {
-       "claim": "R. Yehuda: lost bull and goat die",
+       "claim": "Abaye's report of all dying",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
-         39
+         38,
+         38
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו"
        }
       },
       {
@@ -4728,7 +4330,7 @@
          72,
          72
         ],
-        "quote": "כולן ימותו. ולא אמרינן יקרבו לשנה הבאה"
+        "quote": "ולא אמרינן יקרבו לשנה הבאה"
        }
       }
      ],
@@ -4741,36 +4343,25 @@
      "value": "Why is the blood spilled if the scapegoat dies, and does R. Yehuda hold that what was set aside for this year may be offered next year?",
      "claims": [
       {
-       "claim": "why blood spilled",
+       "claim": "why spill the blood",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          23
         ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
+        "quote": "אמאי ישפך הדם"
        }
       },
       {
-       "claim": "this year's offered next year",
+       "claim": "next year",
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         34,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
-       }
-      },
-      {
-       "claim": "Rashi: set aside for this year's obligation",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         71,
-         71
-        ],
-        "quote": "שהופרשו לחובת שנה זו"
+        "quote": "חובות של שנה זו קריבות לשנה הבאה"
        }
       }
      ],
@@ -4783,29 +4374,7 @@
      "value": "The word 'mitzvah' refers to different things in the two halves of the question. Rashi explains that when the blood spilled, what is missing is the blood; when the scapegoat died, what was already performed is the lottery, the only thing indispensable for the scapegoat.",
      "claims": [
       {
-       "claim": "mitzvah in first half",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         22
-        ],
-        "quote": "בשלמא נשפך הדם ימות המשתלח דאכתי לא איתעביד מצותיה"
-       }
-      },
-      {
-       "claim": "mitzvah in second half",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         23
-        ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
-       }
-      },
-      {
-       "claim": "Rashi: blood's mitzvah",
+       "claim": "mitzvah of the blood",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4816,14 +4385,14 @@
        }
       },
       {
-       "claim": "Rashi: lottery only indispensable",
+       "claim": "scapegoat's lottery done",
        "hebrew": {
         "src": "r",
         "lines": [
          57,
          58
         ],
-        "quote": "הא איתעביד מצותיה דשעיר המשתלח כל דבר המעכב בו אינו אלא הגרלה בלבד"
+        "quote": "הא איתעביד מצותיה דשעיר המשתלח כל דבר המעכב בו אינו אלא הגרלה"
        }
       }
      ],
@@ -4836,36 +4405,36 @@
      "value": "Scapegoat: alive until its fellow's blood is applied. Shekels: R. Yehuda says they count for next year. Lost bull and goat: R. Yehuda says they all die.",
      "claims": [
       {
-       "claim": "alive until blood applied",
+       "claim": "alive until blood",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "עד שעת מתן דמים של חבירו"
        }
       },
       {
-       "claim": "shekels count",
+       "claim": "count next year",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
+        "quote": "ר' יהודה אומר עולין"
        }
       },
       {
-       "claim": "lost bull and goat die",
+       "claim": "all die",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
-         39
+         38,
+         38
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו"
        }
       }
      ],
@@ -4878,25 +4447,14 @@
      "value": "The house of R. Yannai learn from the verse that the scapegoat must be alive until the blood of its fellow is applied. Rava's reason for R. Yehuda, that this year's obligations are offered next year, is still under Abaye's objection when the amud ends.",
      "claims": [
       {
-       "claim": "learn from verse",
+       "claim": "house of R. Yannai teach alive until blood",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         24
-        ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
-       }
-      },
-      {
-       "claim": "alive until blood applied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי"
        }
       },
       {
@@ -4904,14 +4462,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         34,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "קסבר רבי יהודה חובות של שנה זו"
        }
       },
       {
-       "claim": "objection unanswered at amud end",
+       "claim": "objection standing when cut",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4931,7 +4489,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 19 to 41 explore reasons and leave an objection open without a ruling, so conceptual fits."
+     "note": "The takeaway states a verse rule and an open challenge, a conceptual point."
     },
     {
      "path": "misconceptions[0].correction",
@@ -4939,36 +4497,25 @@
      "value": "That is the assumption behind the Gemara's question, as Rashi explains it. The house of R. Yannai answer that the verse requires the scapegoat to be alive until its fellow's blood is applied.",
      "claims": [
       {
-       "claim": "assumption behind the question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         23
-        ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
-       }
-      },
-      {
-       "claim": "Rashi explains",
+       "claim": "question assumes lottery suffices",
        "hebrew": {
         "src": "r",
         "lines": [
          57,
          58
         ],
-        "quote": "הא איתעביד מצותיה דשעיר המשתלח כל דבר המעכב בו אינו אלא הגרלה בלבד"
+        "quote": "הא איתעביד מצותיה דשעיר המשתלח"
        }
       },
       {
-       "claim": "verse requires alive until blood applied",
+       "claim": "answered by verse",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
-         26
+         24,
+         24
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "אמר קרא יעמד חי"
        }
       }
      ],
@@ -4981,14 +4528,14 @@
      "value": "Once the lottery is done, the scapegoat's death makes no difference to the blood of the other goat.",
      "claims": [
       {
-       "claim": "the error: death does matter",
+       "claim": "misread: death makes no difference",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "יהא זקוק להיות חי עד שעת מתן דמים"
        }
       }
      ],
@@ -5001,25 +4548,14 @@
      "value": "It says both these and those are shekels; what it denies is that they count for the next year (lines 31 and 32).",
      "claims": [
       {
-       "claim": "both are shekels",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         31
-        ],
-        "quote": "נמצאו או שהחזירום הגנבים אלו ואלו שקלים הם"
-       }
-      },
-      {
-       "claim": "do not count",
+       "claim": "both are shekels, not counted",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          32
         ],
-        "quote": "ואין עולין להן לשנה הבאה"
+        "quote": "אלו ואלו שקלים הם ואין עולין להן"
        }
       }
      ],
@@ -5032,14 +4568,14 @@
      "value": "The first opinion in the Mishnah says that recovered shekels are no longer shekels.",
      "claims": [
       {
-       "claim": "they remain shekels",
+       "claim": "the first view calls them shekels",
        "hebrew": {
         "src": "g",
         "lines": [
-         30,
+         31,
          31
         ],
-        "quote": "נמצאו או שהחזירום הגנבים אלו ואלו שקלים הם"
+        "quote": "שקלים הם"
        }
       }
      ],
@@ -5056,25 +4592,25 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       },
       {
-       "claim": "others say graze and sold",
+       "claim": "others graze",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
-         41
+         40
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "ורבי שמעון אומרים ירעו עד שיסתאבו"
        }
       },
       {
-       "claim": "communal sin-offering does not die",
+       "claim": "communal does not die",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5094,14 +4630,14 @@
      "value": "Everyone agrees that the lost bull and goat of Yom Kippur must die.",
      "claims": [
       {
-       "claim": "disputed by R. Eliezer and R. Shimon",
+       "claim": "not everyone agrees",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
-         41
+         39
         ],
-        "quote": "רבי אליעזר ורבי שמעון אומרים ירעו עד שיסתאבו וימכרו ויפלו דמיהם לנדבה"
+        "quote": "רבי אליעזר ורבי שמעון אומרים"
        }
       }
      ],
@@ -5114,18 +4650,18 @@
      "value": "The Yom Kippur service has two goats: the blood of one is applied, and the other, the scapegoat, is sent away.",
      "claims": [
       {
-       "claim": "blood of one is applied",
+       "claim": "two goats, blood of one and the other sent",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
+         25,
          26
         ],
-        "quote": "מתן דמים של חבירו"
+        "quote": "עד שעת מתן דמים של חבירו"
        }
       },
       {
-       "claim": "the other is the scapegoat sent away",
+       "claim": "scapegoat",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5152,29 +4688,18 @@
          26,
          27
         ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
+        "quote": "בני העיר ששלחו את שקליהן"
        }
       },
       {
-       "claim": "Rashi: through a messenger, to Jerusalem",
+       "claim": "Rashi: by messenger to Jerusalem",
        "hebrew": {
         "src": "r",
         "lines": [
          64,
-         64
-        ],
-        "quote": "בני העיר ששלחו. ע\"י שליח"
-       }
-      },
-      {
-       "claim": "to Jerusalem",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         65,
          65
         ],
-        "quote": "שקליהן לירושלים למקדש"
+        "quote": "ע\"י שליח שקליהן לירושלים"
        }
       }
      ],
@@ -5187,25 +4712,14 @@
      "value": "The verse says the scapegoat 'shall be stood alive before the Lord to atone', which means it must be alive until the blood of its fellow is applied.",
      "claims": [
       {
-       "claim": "verse",
+       "claim": "verse and time",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
-         24
-        ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
-       }
-      },
-      {
-       "claim": "alive until blood applied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
+         24,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "יעמד חי לפני ה' לכפר עד מתי יהא זקוק להיות חי"
        }
       }
      ],
@@ -5218,25 +4732,14 @@
      "value": "Why is the blood spilled if the scapegoat died, according to the house of R. Yannai?",
      "claims": [
       {
-       "claim": "why blood spilled",
+       "claim": "why spill if died",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          23
         ],
-        "quote": "אלא מת המשתלח אמאי ישפך הדם הא איתעביד ליה מצותיה"
-       }
-      },
-      {
-       "claim": "house of R. Yannai",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         24
-        ],
-        "quote": "אמרי דבי ר' ינאי אמר קרא יעמד חי לפני ה' לכפר"
+        "quote": "אלא מת המשתלח אמאי ישפך הדם"
        }
       }
      ],
@@ -5249,25 +4752,14 @@
      "value": "If the terumah was already collected, to the treasurers. If not, to the townspeople, who then give other shekels in their place.",
      "claims": [
       {
-       "claim": "treasurers",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         27,
-         28
-        ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
-       }
-      },
-      {
-       "claim": "townspeople give other shekels",
+       "claim": "treasurers or townspeople",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "ואם לאו נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן"
+        "quote": "נשבעין לגזברין ואם לאו נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן"
        }
       }
      ],
@@ -5280,14 +4772,14 @@
      "value": "Shekels were stolen or lost on the way. To whom is the oath taken?",
      "claims": [
       {
-       "claim": "stolen or lost",
+       "claim": "oath question on lost shekels",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
+         27,
          27
         ],
-        "quote": "בני העיר ששלחו את שקליהן ונגנבו או שאבדו"
+        "quote": "ונגנבו או שאבדו"
        }
       }
      ],
@@ -5300,36 +4792,36 @@
      "value": "Rava says R. Yehuda holds that this year's obligations are offered next year. Abaye quotes R. Yehuda as saying that the lost bull and goat of Yom Kippur all die; as Rashi notes, we do not say they should be offered next year.",
      "claims": [
       {
-       "claim": "Rava's explanation",
+       "claim": "Rava's view",
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         34,
          35
         ],
-        "quote": "מ\"ט דר' יהודה אמר רבא קסבר רבי יהודה חובות של שנה זו קריבות לשנה הבאה"
+        "quote": "חובות של שנה זו קריבות לשנה הבאה"
        }
       },
       {
-       "claim": "lost animals die",
+       "claim": "Abaye's teaching",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       },
       {
-       "claim": "Rashi: not offered next year",
+       "claim": "Rashi",
        "hebrew": {
         "src": "r",
         "lines": [
          72,
          72
         ],
-        "quote": "כולן ימותו. ולא אמרינן יקרבו לשנה הבאה"
+        "quote": "ולא אמרינן יקרבו לשנה הבאה"
        }
       }
      ],
@@ -5342,14 +4834,14 @@
      "value": "How does Abaye's objection challenge Rava's explanation of R. Yehuda?",
      "claims": [
       {
-       "claim": "Abaye objects to Rava",
+       "claim": "Abaye challenges Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
-         36
+         35
         ],
-        "quote": "איתיביה אביי פר ושעיר של יום הכפורים שאבדו"
+        "quote": "איתיביה אביי"
        }
       }
      ],
@@ -5369,7 +4861,7 @@
          25,
          26
         ],
-        "quote": "עד מתי יהא זקוק להיות חי עד שעת מתן דמים של חבירו"
+        "quote": "להיות חי עד שעת מתן דמים של חבירו"
        }
       }
      ],
@@ -5382,7 +4874,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The verse on lines 24 to 26 pictures a goat standing alive until the blood is applied, a scene."
+     "note": "A single moment with a standing goat is a scene."
     },
     {
      "path": "visualizableElements[1].item",
@@ -5390,25 +4882,14 @@
      "value": "Two branches for stolen or lost shekels: terumah collected, oath to the treasurers; terumah not collected, oath to the townspeople, who give other shekels",
      "claims": [
       {
-       "claim": "collected: treasurers",
+       "claim": "two oath branches",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
-         28
-        ],
-        "quote": "אם נתרמה תרומה נשבעין לגזברין"
-       }
-      },
-      {
-       "claim": "not collected: townspeople",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
          30
         ],
-        "quote": "ואם לאו נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן"
+        "quote": "אם נתרמה תרומה נשבעין לגזברין ואם לאו נשבעין לבני העיר"
        }
       }
      ],
@@ -5421,7 +4902,7 @@
      "value": "flowchart",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 27 to 30 branch on whether the terumah was collected, a flowchart."
+     "note": "A branching rule on one condition fits a flowchart."
     },
     {
      "path": "visualizableElements[2].item",
@@ -5429,14 +4910,14 @@
      "value": "R. Yehuda on two cases: recovered shekels count for the next year, while the lost bull and goat of Yom Kippur die",
      "claims": [
       {
-       "claim": "shekels count",
+       "claim": "recovered shekels count for R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "ר' יהודה אומר עולין להן לשנה הבאה"
+        "quote": "ר' יהודה אומר עולין"
        }
       },
       {
@@ -5444,10 +4925,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         38,
          39
         ],
-        "quote": "והפריש אחרים תחתיהן וכן שעירי ע\"ז שאבדו והפריש אחרים תחתיהן כולן ימותו דברי רבי יהודה"
+        "quote": "כולן ימותו דברי רבי יהודה"
        }
       }
      ],
@@ -5460,7 +4941,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "R. Yehuda's two rulings on lines 32 to 39 are set side by side, a contrast."
+     "note": "Two rulings of one sage are set against each other, a contrast."
     }
    ]
   }

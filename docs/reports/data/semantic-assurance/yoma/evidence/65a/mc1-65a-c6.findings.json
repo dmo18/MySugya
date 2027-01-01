@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-65a-c6",
+ "daf": "65a",
+ "pageReading": "Lines 1-7: end of R. Abba/Rav's statement from 64b (atonement through the one not lost, the lost one dies); objection that for Rav it is like two sin-offerings set aside as a guarantee (R. Oshaya: second grazes); answered by Rava: Rav holds like R. Yosei, mitzvah with the first. Lines 7-14: Mishnah R. Yehuda 'it shall die' fits R. Yochanan; for Rav, R. Yehuda refers to the second of the first pair. Lines 14-19: other version from 'and furthermore': fine for Rav, difficult for R. Yochanan. Lines 19-26: spilled blood vs dead scapegoat; house of R. Yannai from the verse. Lines 26-35: Mishnah Shekalim; Rava explains R. Yehuda. Lines 35-41: Abaye objects from lost bull and goat of Yom Kippur and idol-worship goats; reply begins; line 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "תנן רבי יהודה אומר"
+   },
+   "problem": "The tanna of 'it shall die' and 'and furthermore' on this page is Rabbi Yehuda, not R. Abba (R. Abba is the amora of 64b).",
+   "fix": "Read 'R. Yehuda' for 'R. Abba'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ועוד אמר ר' יהודה"
+   },
+   "problem": "The tanna of 'it shall die' and 'and furthermore' on this page is Rabbi Yehuda, not R. Abba (R. Abba is the amora of 64b).",
+   "fix": "Read 'R. Yehuda' for 'R. Abba'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רבי יהודה אשני שבזוג שני"
+   },
+   "problem": "The tanna of 'it shall die' and 'and furthermore' on this page is Rabbi Yehuda, not R. Abba (R. Abba is the amora of 64b).",
+   "fix": "Read 'R. Yehuda' for 'R. Abba'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P15)",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דאמר רבי אבא אמר רב"
+   },
+   "problem": "The statement 'all agree...' begun on 64b is R. Abba's in the name of Rav, not R. Yehuda's.",
+   "fix": "R. Abba in the name of Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Abba in the name of Rav (continued from 64b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בשלמא לרב רישא פליגי"
+   },
+   "problem": "This is the anonymous Gemara's analysis within the second version, not a statement of R. Abba continued from 64b.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "an communal's animal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הא דיחיד תמות"
+   },
+   "problem": "The question is why an individual's animal should die; a communal sin-offering does not die at all.",
+   "fix": "an individual's animal"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "according to Rabbi, it should die here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לר' לא מתה"
+   },
+   "problem": "Rashi says that even according to Rabbi it does not die.",
+   "fix": "according to Rabbi, it does not die"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and pour out the first blood? The mitzvah of the goat to be sent away has already been performed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ממפריש לאבוד ומתני"
+   },
+   "problem": "The English belongs to another line (entry 57).",
+   "fix": "than one that is set aside for a lost animal; and the Mishnah is Rabbi's view, and so"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "than one that is set aside for a lost animal; and the Mishnah is Rabbi's view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "ולשפוך דם הראשון"
+   },
+   "problem": "The English belongs to another line (entry 15).",
+   "fix": "and pour out the first blood? The mitzvah of the goat to be sent away has already been performed; anything"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it is still invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "לא התודה כשר"
+   },
+   "problem": "כשר means valid.",
+   "fix": "it is still valid"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source/layer",
+   "quote": "The house of R. Yannai answer from the Mishnah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ינאי אמר קרא יעמד חי"
+   },
+   "problem": "They answer from the verse (Leviticus 16:10), not from a Mishnah.",
+   "fix": "The house of R. Yannai answer from the verse."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "תנן התם בני העיר"
+   },
+   "problem": "תנן התם introduces a Mishnah (Shekalim), as the next two steps say.",
+   "fix": "Mishnah, cited by the Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In this passage both objections to Rav are answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "אלא לרבי יוחנן מאי ועוד קשיא"
+   },
+   "problem": "These sentences about Rav and R. Yochanan belong to lines 1 to 19, not to this topic about the scapegoat and shekels.",
+   "fix": "Delete from 'In this passage' to the end."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שאין חטאת צבור מתה א\"ל"
+   },
+   "problem": "The page states no ruling; Rava's reply to Abaye is only beginning.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Line by line letter check against a printed Vilna page"
+ ]
+}
