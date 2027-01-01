@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-53b-c1",
+ "daf": "53b",
+ "pageReading": "Lines 1-2: end of the tithe discussion: is terumah not understood by itself to be holy to the Lord? Ravin the Elder before Rav: \"hu\", as it is it shall be. 3-5: Mishnah: consecrated property, Rabbi Meir: on purpose betrothed, in error not; Rabbi Yehuda the reverse. 5-9: Rabbi Yaakov heard two things from Rabbi Yochanan: error with tithe (R. Yehuda) and with consecrated property (R. Meir), not betrothed, one because she does not want it, one because both do not; he does not know which is which. 9-13 Rabbi Yirmeya: tithe she alone, consecrated property both. 14-20 Rabbi Yaakov: the opposite is more reasonable. 20-23 Rava asks Rav Chisda whether the money becomes ordinary; how would it? 23-24 Rav Chiyya bar Avin asks about a sale: he did not acquire either. 25-32 he objects from the storekeeper dispute, all agree spending is misuse; answer: Rabbi Meir spoke on Rabbi Yehuda's view. 32-33 Rav begins; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Which word of the Mishnah does Ravin the Elder point to",
+   "problem": "The word \"hu\" is in the verse (\"the verse says\"), not in the Mishnah.",
+   "fix": "Which word of the verse does Ravin the Elder point to, and how does he read it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר קרא הוא בהוייתו יהא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "I heard three things from Rabbi Yochanan",
+   "problem": "Rabbi Yaakov heard two things, about two cases of two Sages (tithe for Rabbi Yehuda, consecrated property for Rabbi Meir), not three.",
+   "fix": "I heard two things from Rabbi Yochanan (and likewise two cases, two reasons, two Sages, two clauses)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "שמעית מינה דר' יוחנן תרתי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three of them",
+   "problem": "The reason is that the two of them, the man and the woman, do not want it. There is no third person.",
+   "fix": "the two of them (and in the quiz: which of the two people)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וחדא לפי שאין שניהם רוצים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations.",
+   "problem": "Rashi gives two explanations: the risk is on him, or else it is not on him but he does not want her to be sad. The step itself lists only two.",
+   "fix": "Rashi gives two explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "א\"נ לא רמי אחריות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "Here Ravin the Elder reads the word \"hu\" in the verse to mean",
+   "problem": "This sentence belongs to the previous topic (lines 1-2) and has nothing to do with Rabbi Yirmeya and Rabbi Yaakov on lines 3-20.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תרגמה רבין סבא קמיה דרב אמר קרא הוא בהוייתו יהא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite word",
+   "quote": "Rashi explains that this is a permitted thing",
+   "problem": "Rashi says the opposite: it is a forbidden thing, and that is why both are displeased.",
+   "fix": "Rashi explains that this is a forbidden thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שהוא דבר איסור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "problem": "The Mishnah quotes a dispute and the page decides no halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דברי ר\"מ ר\"י אומר בשוגג קידש"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chiyya bar Avin",
+   "problem": "The names of the two askers are exchanged: Rava asks about the woman and the money, and Rav Chiyya bar Avin asks about a sale (lines 23-24). The summary and the source notes have it right.",
+   "fix": "Rava asks about the betrothal money; Rav Chiyya bar Avin asks about a sale.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא אשה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "problem": "The objection follows on the question about a sale, whose asker is Rav Chiyya bar Avin, not Rava.",
+   "fix": "Rav Chiyya bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "בעא מינה רב חייא בר אבין מרב חסדא במכר מאי אמר ליה אף במכר לא קנה איתיביה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, explaining Rabbi Yehuda",
+   "problem": "The step is the opening of a statement by Rav, and is no part of the explanation of Rabbi Yehuda.",
+   "fix": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the consecrated property, through them\" - for it is a forbidden thing,",
+   "problem": "This English belongs to Rashi 28. Line 19 says what comes out of the distinction.",
+   "fix": "what comes out of this is that in the case for which Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דנפקא מינה דבההיא דפריש בה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "what comes out of this is that in the case for which Rabbi",
+   "problem": "This English belongs to Rashi 19. Line 28 says that it is a forbidden thing.",
+   "fix": "the consecrated property, through them\" - for it is a forbidden thing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הקדש על ידייהו שהוא דבר איסור"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "\"And I do know",
+   "problem": "The negative is dropped: he does not know which is which.",
+   "fix": "\"And I do not know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ולא ידענא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite, P7",
+   "quote": "to betroth her in a forbidden way, with his own.",
+   "problem": "בהיתר means in a permitted way.",
+   "fix": "to betroth her in a permitted way, with his own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לקדשה בהיתר משלו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 423,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna."
+ ]
+}

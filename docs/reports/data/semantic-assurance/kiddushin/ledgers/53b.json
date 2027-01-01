@@ -1,7 +1,7 @@
 {
  "module": "kiddushin",
  "daf": "53b",
- "candidateFingerprint": "511df31062a295a66b6427f94bc3e0cc9a5e78c530f3ddebcf17ec050cb5035e",
+ "candidateFingerprint": "754fa23eb0f1f35b6cd8a9b205de3428f499c569682cd5631a027e0b95f63a48",
  "topics": [
   {
    "sugyaId": "kiddushin-053b-s01",
@@ -15,88 +15,88 @@
     "previousAmud": "53a",
     "startVilnaLine": 35,
     "endVilnaLine": 42,
-    "justification": "The discussion of the verse about tithe begins on 53a line 35, and its last word there (ve-lav, line 42) is the first word of the question on 53b line 1."
+    "justification": "The discussion of the tithe verse that ends 53a is still running when 53b opens."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read title, whats, steps and learning against lines 1-2 and Rashi 1-3; none carries a reading they contradict."
+     "note": "Read the verse topic fields against lines 1-2 for leftover errors."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked the three step speakers: the question is the Gemara's, the answer is Ravin the Elder's before Rav."
+     "note": "Checked speakers on the verse topic: continuation from 53a and Ravin the Elder."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared the speakers in whats, coreMove, takeaway, quiz and steps; all name Ravin the Elder for the word hu."
+     "note": "Compared step speakers and prose on the verse topic; they agree."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Checked ahaMoment, memoryAnchor, misconception and quiz; all repeat only 'as it is, it shall be'."
+     "note": "Compared takeaway, anchor and quiz of the verse topic with the resolution."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "The resolution reports the answer that line 2 gives and Rashi's reference to tithe; no further law is claimed."
+     "note": "Checked how the verse topic closes: it ends with the answer."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The topic ends on line 2; no field uses the words that open 54a."
+     "note": "Compared the verse topic with the 54a opening lines; nothing from them is used."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Each claim beyond the Gemara's words is marked as Rashi's and found in Rashi 1-3; background is marked as 53a."
+     "note": "Matched each the verse topic statement to lines 1-2 and the Rashi under them."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz pairs checked: the word hu on line 2, and the terumah inference in Rashi 1-2."
+     "note": "Rechecked quiz items on the word hu and Rashi."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits a reading of a verse."
+     "note": "finalRuling is empty on this topic, which fits an open or analytical passage."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "The first two sentences of the page summary match lines 1-2 and Rashi 3."
+     "note": "Read the page summary sentences on the verse question."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "All learning fields read against lines 1-2; the two verses are kept apart as Rashi has them."
+     "note": "Read the learning fields of the verse topic."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The misconception puts hu in the Israel verse; Rashi 3 places it at tithe, so the correction holds."
+     "note": "Read the misconception pairs of the verse topic."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "This topic lists no related sugyot."
+     "note": "Related-topic text of the verse topic: none listed."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The one item, the word hu marked in the verse, matches line 2."
+     "note": "Read the visual elements of the verse topic."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "The source links go to line 1 for the question and Ravin, and line 2 for hu and its reading."
+     "note": "Checked notes on lines 1 and 2."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Every source link is to line 1 or 2, inside the range 1-2."
+     "note": "All line refs of the verse topic lie within 1-2."
     }
    ],
    "entries": [
@@ -106,18 +106,7 @@
      "value": "Consecrated property.",
      "claims": [
       {
-       "claim": "hekdesh is property under the Temple's possession",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         31,
-         31
-        ],
-        "quote": "מרשות גבוה"
-       }
-      },
-      {
-       "claim": "the term names consecrated property used for betrothal",
+       "claim": "hekdesh is consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -137,18 +126,58 @@
      "value": "הקדש",
      "claims": [
       {
+       "claim": "The term stands in the Mishnah quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שגגת הקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "hekdesh",
+     "claims": [
+      {
+       "claim": "hekdesh transliterates it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אלא הקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The trouble of the road. Rashi: bringing the tithe up to Jerusalem.",
+     "claims": [
+      {
        "claim": "the trouble of the road",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
-         16
+         11,
+         11
         ],
-        "quote": "משום טירחא דאורחא"
+        "quote": "משום טרחא דאורחא"
        }
       },
       {
-       "claim": "Rashi: she must bring the tithe up to Jerusalem",
+       "claim": "Rashi: bringing it up to Jerusalem",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -163,19 +192,19 @@
      "note": ""
     },
     {
-     "path": "dafLevel.glossary[0].translit",
+     "path": "dafLevel.glossary[1].he",
      "class": "SEMANTIC",
-     "value": "hekdesh",
+     "value": "טירחא דאורחא",
      "claims": [
       {
-       "claim": "the term stands on the page in this spelling",
+       "claim": "The phrase is on the page",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "טירחא דאורחא"
+        "quote": "משום טירחא דאורחא"
        }
       }
      ],
@@ -183,19 +212,19 @@
      "note": ""
     },
     {
-     "path": "dafLevel.glossary[1].en",
+     "path": "dafLevel.glossary[1].translit",
      "class": "SEMANTIC",
-     "value": "The trouble of the road. Rashi: bringing the tithe up to Jerusalem.",
+     "value": "tircha de'orcha",
      "claims": [
       {
-       "claim": "the pointed word is hekdesh",
+       "claim": "tircha de'orcha transliterates it",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         12
+         16,
+         16
         ],
-        "quote": "הקדש תרוייהו"
+        "quote": "משום טירחא דאורחא"
        }
       }
      ],
@@ -203,9 +232,9 @@
      "note": ""
     },
     {
-     "path": "dafLevel.glossary[1].he",
+     "path": "dafLevel.glossary[2].en",
      "class": "SEMANTIC",
-     "value": "טירחא דאורחא",
+     "value": "A mishap on the road.",
      "claims": [
       {
        "claim": "a mishap on the road",
@@ -223,59 +252,19 @@
      "note": ""
     },
     {
-     "path": "dafLevel.glossary[1].translit",
-     "class": "SEMANTIC",
-     "value": "tircha de'orcha",
-     "claims": [
-      {
-       "claim": "the transliteration follows tircha de'orcha",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "משום טירחא דאורחא איהו"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "dafLevel.glossary[2].en",
-     "class": "SEMANTIC",
-     "value": "A mishap on the road.",
-     "claims": [
-      {
-       "claim": "a mishap that happens on the road",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "אונסא דאורחא"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
      "path": "dafLevel.glossary[2].he",
      "class": "SEMANTIC",
      "value": "אונסא דאורחא",
      "claims": [
       {
-       "claim": "the printed term",
+       "claim": "The phrase is on the page",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "אונסא דאורחא"
+        "quote": "משום אונסא דאורחא"
        }
       }
      ],
@@ -288,14 +277,14 @@
      "value": "unsa de'orcha",
      "claims": [
       {
-       "claim": "the transliteration follows unsa de'orcha",
+       "claim": "unsa de'orcha transliterates it",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "משום אונסא דאורחא אלא"
+        "quote": "משום אונסא דאורחא"
        }
       }
      ],
@@ -308,25 +297,25 @@
      "value": "By itself. Rashi, on acquiring a wife this way: for free, without trouble.",
      "claims": [
       {
-       "claim": "he acquires a wife by itself",
+       "claim": "by itself",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         12
+         20,
+         20
         ],
-        "quote": "דניקני איתתא ממילא"
+        "quote": "ממילא בעא מיניה"
        }
       },
       {
-       "claim": "Rashi: for free, without trouble",
+       "claim": "Rashi: for free without trouble",
        "hebrew": {
         "src": "r",
         "lines": [
          27,
          27
         ],
-        "quote": "ממילא. בחנם בלא טורח"
+        "quote": "בחנם בלא טורח"
        }
       }
      ],
@@ -339,14 +328,14 @@
      "value": "ממילא",
      "claims": [
       {
-       "claim": "the printed word",
+       "claim": "The word is on the page",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          12
         ],
-        "quote": "ממילא"
+        "quote": "דניקני איתתא ממילא"
        }
       }
      ],
@@ -359,7 +348,7 @@
      "value": "mimeila",
      "claims": [
       {
-       "claim": "the transliteration follows mimeila",
+       "claim": "mimeila transliterates it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -379,25 +368,14 @@
      "value": "That it should become ordinary, no longer consecrated.",
      "claims": [
       {
-       "claim": "that the money should become ordinary",
+       "claim": "that it should become ordinary",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
-         21
+         22,
+         23
         ],
-        "quote": "מעות מהו שיצאו לחולין"
-       }
-      },
-      {
-       "claim": "no longer consecrated: it leaves the Temple's possession",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         53,
-         53
-        ],
-        "quote": "במה יצאו מרשות הקדש"
+        "quote": "היאך יצאו לחולין"
        }
       }
      ],
@@ -410,14 +388,14 @@
      "value": "שיצאו לחולין",
      "claims": [
       {
-       "claim": "the printed term",
+       "claim": "The phrase is on the page",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "שיצאו לחולין"
+        "quote": "מהו שיצאו לחולין"
        }
       }
      ],
@@ -430,14 +408,14 @@
      "value": "sheyetze'u lechullin",
      "claims": [
       {
-       "claim": "the transliteration follows sheyetze'u lechullin",
+       "claim": "sheyetze'u lechullin transliterates it",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "מהו שיצאו לחולין אמר"
+        "quote": "שיצאו לחולין"
        }
       }
      ],
@@ -459,17 +437,6 @@
         ],
         "quote": "אם הוציא מעל"
        }
-      },
-      {
-       "claim": "the misuse is with consecrated property",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         63,
-         63
-        ],
-        "quote": "המוציא מעות הקדש מעל אחד מהם"
-       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -481,7 +448,7 @@
      "value": "מעל",
      "claims": [
       {
-       "claim": "the printed word",
+       "claim": "The verb is on the page",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -501,14 +468,14 @@
      "value": "ma'al",
      "claims": [
       {
-       "claim": "the transliteration follows ma'al",
+       "claim": "ma'al transliterates it",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "נמי לא מעל"
+        "quote": "לא מעל"
        }
       }
      ],
@@ -518,21 +485,10 @@
     {
      "path": "dafLevel.summary",
      "class": "SEMANTIC",
-     "value": "The amud opens with a question about a verse, and Ravin the Elder answers it before Rav from the word \"hu\": as it is, it shall be. Rashi explains that this word is said about tithe. The Gemara then quotes the dispute of Rabbi Meir and Rabbi Yehuda about betrothal with consecrated property, on purpose or in error. Rabbi Yaakov heard from Rabbi Yochanan two reasons for cases of error in which a woman is not betrothed, and Rabbi Yirmeya and Rabbi Yaakov match the reasons to tithe and consecrated property in opposite ways. Rava asks whether the money becomes ordinary when the woman is not betrothed, and Rav Chisda answers: how would it? He says that in a sale, too, he did not acquire, and an objection from the dispute about the storekeeper is answered. A statement of Rav begins at the foot of the amud.",
+     "value": "The amud opens with a question about a verse, and Ravin the Elder answers it before Rav from the word \"hu\": as it is, it shall be. Rashi explains that this word is said about tithe. The Gemara then quotes the dispute of Rabbi Meir and Rabbi Yehuda about betrothal with consecrated property, on purpose or in error. Rabbi Yaakov heard from Rabbi Yochanan two reasons for cases of error in which a woman is not betrothed, and Rabbi Yirmeya and Rabbi Yaakov match the reasons to tithe and consecrated property in opposite ways. Rava asks whether the money becomes ordinary when the woman is not betrothed, and Rav Chisda answers: how would it? He says that in a sale, too, the buyer did not acquire, and an objection from the dispute about the storekeeper is answered. A statement of Rav begins at the foot of the amud.",
      "claims": [
       {
-       "claim": "the amud opens with a question about a verse",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "ולאו ממילא שמעת מינה"
-       }
-      },
-      {
-       "claim": "Ravin the Elder answers it before Rav",
+       "claim": "Opens with the verse question answered by Ravin the Elder before Rav",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -543,18 +499,18 @@
        }
       },
       {
-       "claim": "the answer is from the word hu, as it is it shall be",
+       "claim": "from the word hu, as it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "אמר קרא הוא בהוייתו יהא"
+        "quote": "הוא בהוייתו יהא"
        }
       },
       {
-       "claim": "Rashi: the word is said about tithe",
+       "claim": "Rashi: said of tithe",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -565,62 +521,51 @@
        }
       },
       {
-       "claim": "Rabbi Meir on betrothal with consecrated property, on purpose or in error",
+       "claim": "dispute of Meir and Yehuda about consecrated property in purpose or error",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          4
         ],
-        "quote": "ובהקדש במזיד קידש בשוגג לא קידש דברי ר\"מ"
+        "quote": "ובהקדש במזיד קידש בשוגג לא קידש"
        }
       },
       {
-       "claim": "Rabbi Yehuda disagrees",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         5
-        ],
-        "quote": "ר\"י אומר בשוגג קידש במזיד לא קידש"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov heard two things from Rabbi Yochanan",
+       "claim": "Rabbi Yaakov heard two reasons from Rabbi Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          6
         ],
-        "quote": "א\"ר יעקב שמעית מינה דר' יוחנן תרתי"
+        "quote": "שמעית מינה דר' יוחנן תרתי"
        }
       },
       {
-       "claim": "they are two reasons for cases of error",
+       "claim": "two reasons of who does not want",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "חדא לפי שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
+        "quote": "חדא לפי שאין אשה רוצה וחדא לפי שאין"
        }
       },
       {
-       "claim": "Rabbi Yirmeya matches the reasons to the cases",
+       "claim": "Yirmeya matches one way",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
+         10,
          10
         ],
-        "quote": "אמר ר' ירמיה ניחזי אנן מעשר"
+        "quote": "ר' ירמיה ניחזי אנן"
        }
       },
       {
-       "claim": "Rabbi Yaakov matches them the opposite way",
+       "claim": "Yaakov the opposite",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -635,21 +580,21 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
+         21,
          21
         ],
-        "quote": "בעא מיניה רבא מרב חסדא אשה אין מתקדשת מעות מהו שיצאו לחולין"
+        "quote": "מעות מהו שיצאו לחולין"
        }
       },
       {
-       "claim": "Rav Chisda answers how would it",
+       "claim": "Rav Chisda: how would it",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
-         23
+         22
         ],
-        "quote": "מעות היאך יצאו לחולין"
+        "quote": "היאך יצאו"
        }
       },
       {
@@ -664,29 +609,18 @@
        }
       },
       {
-       "claim": "an objection from the storekeeper dispute",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "איתיביה חנוני כבעל הבית"
-       }
-      },
-      {
-       "claim": "the objection is answered",
+       "claim": "objection from the storekeeper is answered",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         30
+         29
         ],
-        "quote": "רבי מאיר לדבריו דר' יהודה קאמר"
+        "quote": "רבי מאיר לדבריו דר' יהודה"
        }
       },
       {
-       "claim": "a statement of Rav begins at the foot",
+       "claim": "Rav's statement begins at the foot",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -706,7 +640,7 @@
      "value": "Is it not understood by itself?",
      "claims": [
       {
-       "claim": "the question is whether it is understood by itself",
+       "claim": "Is it not understood by itself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -726,14 +660,14 @@
      "value": "Is it not understood by itself?",
      "claims": [
       {
-       "claim": "line 1 carries the question",
+       "claim": "Line 1 holds it",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "ולאו ממילא שמעת"
+        "quote": "ממילא שמעת מינה"
        }
       }
      ],
@@ -746,18 +680,19 @@
      "value": "Gemara (continued from 53a)",
      "claims": [
       {
-       "claim": "the Gemara's own question, asked in wonder",
+       "claim": "The question continues from 53a's discussion",
        "hebrew": {
-        "src": "r",
+        "src": "p",
         "lines": [
-         1,
-         1
+         41,
+         41
         ],
-        "quote": "ולאו ממילא שמעת מינה. בתמיה"
-       }
+        "quote": "ההוא בישראל כתיב"
+       },
+       "previousAmudContext": true
       },
       {
-       "claim": "the question began with the last word of 53a, printed again here",
+       "claim": "it opens with and not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -774,10 +709,10 @@
     {
      "path": "argumentFlow[s01-step-01].text",
      "class": "SEMANTIC",
-     "value": "Is it not understood from it by itself? Rashi explains: it is written \"Israel is holy to the Lord, the first of His produce\". They are to Him like terumah, so understand from it that terumah too is holy to the Lord.",
+     "value": "Is it not understood from it by itself? Rashi explains: it is written \"Israel is holy to the Lord, the first of His produce\". They are to Him like terumah, so understand from it that terumah too is holy to the Lord. The background to this topic tells which answer is being challenged.",
      "claims": [
       {
-       "claim": "is it not understood from it by itself",
+       "claim": "The question",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -788,36 +723,25 @@
        }
       },
       {
-       "claim": "Rashi: the verse Israel is holy to the Lord, the first of His produce",
+       "claim": "Rashi quotes the verse",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
-         2
+         1
         ],
-        "quote": "מדכתיב קדש ישראל לה' ראשית תבואתו"
+        "quote": "קדש ישראל לה' ראשית"
        }
       },
       {
-       "claim": "they are to Him like terumah",
+       "claim": "terumah is holy",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "כתרומה הם לו"
-       }
-      },
-      {
-       "claim": "so terumah too is holy to the Lord",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "תרומה נמי הויא קדש לה'"
+        "quote": "תרומה נמי הויא קדש"
        }
       }
      ],
@@ -830,7 +754,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 1 asks \"is it not understood by itself\", and Rashi says it is said in wonder, so the step is a question."
+     "note": "It raises a difficulty in the form of a question."
     },
     {
      "path": "argumentFlow[s01-step-02].label",
@@ -838,7 +762,7 @@
      "value": "The verse says \"hu\"",
      "claims": [
       {
-       "claim": "the verse says hu",
+       "claim": "The verse says hu",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -858,7 +782,7 @@
      "value": "Ravin the Elder explained it",
      "claims": [
       {
-       "claim": "Ravin the Elder explained it, on line 1",
+       "claim": "Ravin the Elder explained it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -878,14 +802,14 @@
      "value": "The verse says \"hu\"",
      "claims": [
       {
-       "claim": "line 2 has the verse's word hu",
+       "claim": "Line 2 holds hu",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "קרא הוא"
+        "quote": "קרא הוא בהוייתו"
        }
       }
      ],
@@ -898,7 +822,7 @@
      "value": "Ravin the Elder, before Rav",
      "claims": [
       {
-       "claim": "the explanation is Ravin the Elder's, given before Rav",
+       "claim": "Ravin the Elder before Rav",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -918,7 +842,7 @@
      "value": "The verse says \"it is\" (hu). Rashi explains that this is said about tithe.",
      "claims": [
       {
-       "claim": "the verse says it is (hu)",
+       "claim": "The verse says it is",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -929,14 +853,14 @@
        }
       },
       {
-       "claim": "Rashi: this is said about tithe",
+       "claim": "Rashi: about tithe",
        "hebrew": {
         "src": "r",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "אמר קרא. גבי מעשר"
+        "quote": "גבי מעשר לה' הוא"
        }
       }
      ],
@@ -949,7 +873,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Ravin the Elder's explanation on lines 1-2 replies to the question of line 1, so the step is an answer."
+     "note": "It answers the question."
     },
     {
      "path": "argumentFlow[s01-step-03].label",
@@ -957,14 +881,14 @@
      "value": "As it is, it shall be",
      "claims": [
       {
-       "claim": "as it is, it shall be",
+       "claim": "As it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "הוא בהוייתו יהא"
+        "quote": "בהוייתו יהא"
        }
       }
      ],
@@ -977,7 +901,7 @@
      "value": "As it is, it shall be",
      "claims": [
       {
-       "claim": "line 2 has as it is, it shall be",
+       "claim": "Line 2 has the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -997,7 +921,7 @@
      "value": "Ravin the Elder, before Rav",
      "claims": [
       {
-       "claim": "the reading belongs to Ravin the Elder, before Rav",
+       "claim": "Ravin the Elder before Rav",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1014,10 +938,10 @@
     {
      "path": "argumentFlow[s01-step-03].text",
      "class": "SEMANTIC",
-     "value": "The word teaches: as it is, it shall be. Rashi explains: as it is, it shall be to the Lord.",
+     "value": "The word teaches: as it is, it shall be. Rashi explains: as it is, it shall be to the Lord. So tithe is set apart by this word, even if terumah too is holy to the Lord.",
      "claims": [
       {
-       "claim": "the word teaches as it is, it shall be",
+       "claim": "The word teaches as it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1028,7 +952,7 @@
        }
       },
       {
-       "claim": "Rashi: it shall be to the Lord",
+       "claim": "Rashi: to the Lord",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1048,7 +972,7 @@
      "value": "derivation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 2 draws a teaching out of one word of the verse (hu), which is a derivation."
+     "note": "A lesson is derived from the word."
     },
     {
      "path": "difficulty",
@@ -1056,7 +980,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two short lines, but the learner needs two verses and Rashi to follow the question, so intermediate fits."
+     "note": "A short verse question resting on Rashi's background is intermediate."
     },
     {
      "path": "display.hint",
@@ -1064,38 +988,7 @@
      "value": "What does the small word \"hu\" (it is) add in the verse about tithe?",
      "claims": [
       {
-       "claim": "the word hu adds something in the verse",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "קרא הוא בהוייתו יהא"
-       }
-      },
-      {
-       "claim": "the verse is about tithe",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "גבי מעשר לה' הוא"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "display.title",
-     "class": "SEMANTIC",
-     "value": "\"It is\": as it is, it shall be",
-     "claims": [
-      {
-       "claim": "as it is, it shall be",
+       "claim": "The word hu teaches as it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1110,12 +1003,32 @@
      "note": ""
     },
     {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "\"It is\": as it is, it shall be",
+     "claims": [
+      {
+       "claim": "'It is' teaches as it is it shall be",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמר קרא הוא בהוייתו יהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "display.whats",
      "class": "SEMANTIC",
      "value": "The Gemara asks, about a verse, \"Is it not understood from it by itself?\" Rashi explains that the verse \"Israel is holy to the Lord, the first of His produce\" compares Israel to terumah, so one can understand that terumah too is \"holy to the Lord\". Ravin the Elder gave the explanation before Rav: the verse says \"it is\" (hu), which teaches \"as it is, it shall be\". Rashi explains that this word is said about tithe: as it is, it shall be to the Lord.",
      "claims": [
       {
-       "claim": "the Gemara asks is it not understood by itself",
+       "claim": "The question of whether it is not understood by itself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1126,29 +1039,29 @@
        }
       },
       {
-       "claim": "Rashi: the verse compares Israel to terumah",
+       "claim": "Rashi: Israel holy to the Lord like terumah",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
-         2
+         1
         ],
-        "quote": "קדש ישראל לה' ראשית תבואתו כתרומה הם לו"
+        "quote": "מדכתיב קדש ישראל לה' ראשית"
        }
       },
       {
-       "claim": "terumah too can be understood to be holy to the Lord",
+       "claim": "so terumah too is holy",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "וש\"מ תרומה נמי הויא קדש לה'"
+        "quote": "תרומה נמי הויא קדש לה'"
        }
       },
       {
-       "claim": "Ravin the Elder explained it before Rav",
+       "claim": "Ravin the Elder explained before Rav",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1159,7 +1072,7 @@
        }
       },
       {
-       "claim": "the verse says hu, as it is it shall be",
+       "claim": "the verse says hu",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1170,14 +1083,14 @@
        }
       },
       {
-       "claim": "Rashi: said about tithe, it shall be to the Lord",
+       "claim": "Rashi: said of tithe",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "גבי מעשר לה' הוא בהווייתו יהא לה'"
+        "quote": "גבי מעשר לה' הוא בהווייתו"
        }
       }
      ],
@@ -1190,14 +1103,14 @@
      "value": "The answer rests on one short word in the verse, \"hu\".",
      "claims": [
       {
-       "claim": "the answer rests on the word hu",
+       "claim": "The answer rests on one word",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "אמר קרא הוא בהוייתו"
+        "quote": "אמר קרא הוא"
        }
       }
      ],
@@ -1210,25 +1123,14 @@
      "value": "Ravin the Elder points to one word, \"it is\" (hu), and reads it as \"as it is, it shall be\".",
      "claims": [
       {
-       "claim": "Ravin the Elder points to the verse's word",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         2
-        ],
-        "quote": "רבין סבא קמיה דרב אמר קרא הוא"
-       }
-      },
-      {
-       "claim": "he reads it as it is, it shall be",
+       "claim": "Ravin points to hu and reads it as it is",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "בהוייתו יהא"
+        "quote": "הוא בהוייתו יהא"
        }
       }
      ],
@@ -1241,25 +1143,14 @@
      "value": "Rashi explains that the verse \"Israel is holy to the Lord, the first of His produce\" lets us understand that terumah too is holy to the Lord.",
      "claims": [
       {
-       "claim": "Rashi quotes the verse about Israel",
+       "claim": "Rashi: the Israel verse lets us understand terumah is holy too",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          2
         ],
-        "quote": "קדש ישראל לה' ראשית תבואתו"
-       }
-      },
-      {
-       "claim": "from it terumah too is holy to the Lord",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "תרומה נמי הויא קדש לה'"
+        "quote": "כתרומה הם לו"
        }
       }
      ],
@@ -1272,25 +1163,25 @@
      "value": "If terumah can also be called \"holy to the Lord\", as Rashi explains the question, what is special in the verse about tithe?",
      "claims": [
       {
-       "claim": "Rashi's question: terumah too is holy to the Lord",
+       "claim": "What is special in the tithe verse given terumah is also holy",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "וש\"מ תרומה נמי הויא קדש"
+        "quote": "תרומה נמי הויא קדש לה'"
        }
       },
       {
-       "claim": "the special word in the verse about tithe",
+       "claim": "the answer is about tithe",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "קרא. גבי מעשר לה' הוא"
+        "quote": "גבי מעשר לה'"
        }
       }
      ],
@@ -1303,25 +1194,25 @@
      "value": "Two verses are in play. Rashi explains that the question comes from \"Israel is holy to the Lord\", and that the answer comes from the verse about tithe.",
      "claims": [
       {
-       "claim": "the question comes from Israel is holy to the Lord",
+       "claim": "The question comes from the Israel verse",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "בתמיה מדכתיב קדש ישראל לה'"
+        "quote": "מדכתיב קדש ישראל"
        }
       },
       {
-       "claim": "the answer comes from the verse about tithe",
+       "claim": "the answer from the tithe verse",
        "hebrew": {
         "src": "r",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "אמר קרא. גבי מעשר"
+        "quote": "גבי מעשר"
        }
       }
      ],
@@ -1334,7 +1225,7 @@
      "value": "\"Hu\": as it is, it shall be.",
      "claims": [
       {
-       "claim": "hu, as it is, it shall be",
+       "claim": "hu: as it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1351,28 +1242,28 @@
     {
      "path": "learning.resolution",
      "class": "SEMANTIC",
-     "value": "The answer is the word \"hu\": as it is, it shall be. Rashi explains that it is said about tithe.",
+     "value": "The answer is the word \"hu\" in the verse: as it is, it shall be. Rashi explains that this is said about tithe, which shall stay the Lord's. So even if terumah too is holy to the Lord, this word sets tithe apart. The background to this topic tells what this decides about betrothal.",
      "claims": [
       {
-       "claim": "the answer is the word hu",
+       "claim": "The word hu gives the answer",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "אמר קרא הוא בהוייתו יהא"
+        "quote": "קרא הוא בהוייתו יהא"
        }
       },
       {
-       "claim": "Rashi: it is said about tithe",
+       "claim": "said of tithe, which stays the Lord's",
        "hebrew": {
         "src": "r",
         "lines": [
          3,
          3
         ],
-        "quote": "גבי מעשר לה'"
+        "quote": "בהווייתו יהא לה'"
        }
       }
      ],
@@ -1385,25 +1276,14 @@
      "value": "Here Ravin the Elder reads the word \"hu\" in the verse to mean \"as it is, it shall be\".",
      "claims": [
       {
-       "claim": "Ravin the Elder is the one who reads it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "תרגמה רבין סבא"
-       }
-      },
-      {
-       "claim": "hu means as it is, it shall be",
+       "claim": "Ravin reads hu as it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "קרא הוא בהוייתו יהא"
+        "quote": "הוא בהוייתו יהא"
        }
       }
      ],
@@ -1416,7 +1296,7 @@
      "value": "derivation_principle",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway states how one word of the verse is read on line 2, which is a derivation."
+     "note": "A lesson is drawn from one word of a verse, a derivation principle."
     },
     {
      "path": "misconceptions[0].correction",
@@ -1424,7 +1304,7 @@
      "value": "Rashi explains that the word \"hu\" is said about tithe. The verse about Israel is the source of the question.",
      "claims": [
       {
-       "claim": "Rashi: hu is said about tithe",
+       "claim": "hu is said of tithe",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1435,14 +1315,14 @@
        }
       },
       {
-       "claim": "the verse about Israel is the source of the question",
+       "claim": "the Israel verse is the source of the question",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "מדכתיב קדש ישראל לה' ראשית"
+        "quote": "מדכתיב קדש ישראל"
        }
       }
      ],
@@ -1455,14 +1335,14 @@
      "value": "The word \"hu\" that Ravin the Elder explains is in the verse \"Israel is holy to the Lord\".",
      "claims": [
       {
-       "claim": "the error: hu belongs to the Israel verse, while Rashi puts it at tithe",
+       "claim": "The mistake would place hu in the Israel verse",
        "hebrew": {
         "src": "r",
         "lines": [
-         2,
-         3
+         1,
+         1
         ],
-        "quote": "אמר קרא. גבי מעשר לה' הוא"
+        "quote": "קדש ישראל לה'"
        }
       }
      ],
@@ -1475,55 +1355,31 @@
      "value": "Background from the previous amud (53a): the verse \"And all the tithe of the land ... is to the Lord, it is holy to the Lord\" was read to mean that tithe is to the Lord, and not for betrothing a woman with it. The Gemara asked about terumah, with which one can betroth, although \"Israel is holy to the Lord, the first of His produce\" is written. It answered that this verse is written about Israel, and then began the question that opens this amud.",
      "claims": [
       {
-       "claim": "the verse about all the tithe of the land",
+       "claim": "53a reads the tithe verse as to the Lord and not for betrothal",
        "hebrew": {
         "src": "p",
         "lines": [
          35,
          36
         ],
-        "quote": "וכל מעשר הארץ מזרע הארץ מפרי העץ לה' הוא קדש לה'"
+        "quote": "לה' לה' הוא ולא לקדש בו אשה"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "tithe is to the Lord and not for betrothing a woman",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "לה' הוא ולא לקדש בו אשה"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "terumah was asked about, from Israel is holy to the Lord, the first of His produce",
+       "claim": "the terumah problem is raised from the Israel verse",
        "hebrew": {
         "src": "p",
         "lines": [
          40,
-         41
+         40
         ],
-        "quote": "והרי תרומה דכתיב קדש ישראל לה' ראשית תבואתו"
+        "quote": "והרי תרומה דכתיב קדש ישראל לה'"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "one can betroth with terumah",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         41,
-         41
-        ],
-        "quote": "ותנן המקדש בתרומה מקודשת"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "the answer: that verse is written about Israel",
+       "claim": "the answer that it is written of Israel",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -1535,7 +1391,7 @@
        "previousAmudContext": true
       },
       {
-       "claim": "the question then began",
+       "claim": "the next question begins at the foot",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -1556,7 +1412,7 @@
      "value": "The word \"hu\" (it is), which he reads as \"as it is, it shall be\".",
      "claims": [
       {
-       "claim": "the word is hu, read as it is, it shall be",
+       "claim": "hu, read as it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1576,14 +1432,14 @@
      "value": "Which word of the verse does Ravin the Elder point to, and how does he read it?",
      "claims": [
       {
-       "claim": "Ravin the Elder points to a word of the verse",
+       "claim": "Which word Ravin points to",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
+         2,
          2
         ],
-        "quote": "רבין סבא קמיה דרב אמר קרא הוא"
+        "quote": "אמר קרא הוא"
        }
       }
      ],
@@ -1596,14 +1452,14 @@
      "value": "\"Hu\": as it is, it shall be",
      "claims": [
       {
-       "claim": "line 2: hu, as it is, it shall be",
+       "claim": "Line 2 holds the word",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "קרא הוא בהוייתו יהא"
+        "quote": "הוא בהוייתו יהא"
        }
       }
      ],
@@ -1616,18 +1472,7 @@
      "value": "Since Israel is called holy to the Lord and is compared to terumah, terumah too is holy to the Lord.",
      "claims": [
       {
-       "claim": "Israel is called holy to the Lord",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מדכתיב קדש ישראל לה'"
-       }
-      },
-      {
-       "claim": "Israel is compared to terumah",
+       "claim": "Israel is holy and compared to terumah",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1638,7 +1483,7 @@
        }
       },
       {
-       "claim": "terumah too is holy to the Lord",
+       "claim": "so terumah is holy",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1658,14 +1503,14 @@
      "value": "How does Rashi explain what is \"understood by itself\"?",
      "claims": [
       {
-       "claim": "Rashi explains the words understood by itself",
+       "claim": "What Rashi says is understood by itself",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "ולאו ממילא שמעת מינה. בתמיה"
+        "quote": "ולאו ממילא שמעת מינה"
        }
       }
      ],
@@ -1678,7 +1523,7 @@
      "value": "Is it not understood by itself?",
      "claims": [
       {
-       "claim": "line 1 has the question",
+       "claim": "Line 1 holds the question",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1698,25 +1543,14 @@
      "value": "The word \"hu\" marked in the verse, with the words \"as it is, it shall be\" beside it",
      "claims": [
       {
-       "claim": "the word hu stands in the verse",
+       "claim": "The word hu with as it is it shall be",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "אמר קרא הוא"
-       }
-      },
-      {
-       "claim": "as it is, it shall be",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "בהוייתו יהא"
+        "quote": "הוא בהוייתו יהא"
        }
       }
      ],
@@ -1729,7 +1563,7 @@
      "value": "text",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The picture is one word of a verse marked beside its reading on line 2, so the type text fits."
+     "note": "The picture shows words of a verse, so a text type fits."
     }
    ]
   },
@@ -1745,82 +1579,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read all fields against lines 3-20 and Rashi 3-50; which person is pleased in each case is right throughout."
+     "note": "Read the tithe and consecrated topic fields against lines 3-20 for leftover errors."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked nine step speakers: Mishnah, Rabbi Yaakov, Rabbi Yirmeya from line 9, Rabbi Yaakov from line 14, and Rashi."
+     "note": "Checked speakers on the tithe and consecrated topic: Yaakov, Yirmeya and Rashi."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers in whats, ahaMoment, quiz and steps; Rabbi Yirmeya and Rabbi Yaakov are never exchanged."
+     "note": "Compared step speakers and prose on the tithe and consecrated topic; they agree."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Checked memoryAnchor, visual items and quiz; the mishap is given only to Rabbi Yaakov, as on line 17."
+     "note": "Compared takeaway, anchor and quiz of the tithe and consecrated topic with the resolution."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "The resolution says these lines do not decide between the two; no field picks a winner."
+     "note": "Checked how the tithe and consecrated topic closes: the two matchings stay open and are said so."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "The topic ends on line 20; nothing from 54a appears in it."
+     "note": "Compared the tithe and consecrated topic with the 54a opening lines; nothing from them is used."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Rashi's additions (Jerusalem, perutah, paying the Temple) are marked as Rashi and found in Rashi 26, 36-50."
+     "note": "Matched each the tithe and consecrated topic statement to lines 3-20 and the Rashi under them."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz answers checked for the man and the woman against lines 10-13 and 15-20."
+     "note": "Rechecked quiz items on who is pleased."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits an undecided matching of reasons."
+     "note": "finalRuling is empty on this topic, which fits an open or analytical passage."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "The summary's sentences on the dispute and the two opposite matchings agree with lines 3-20."
+     "note": "Read the page summary sentences on the two reasons."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "learningBlocker checked: tithe is Rabbi Yehuda's and consecrated property Rabbi Meir's on lines 6-7."
+     "note": "Read the learning fields of the tithe and consecrated topic."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Both corrections checked: 'I do not know' on line 9, and Rabbi Yehuda's 'in error he betrothed' on line 4."
+     "note": "Read the misconception pairs of the tithe and consecrated topic."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The related topic s03 is described by Rava's question on lines 20-21, which is right."
+     "note": "Related-topic text of the tithe and consecrated topic: checked against the linked lines."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The road picture and the table agree with lines 10-19 and Rashi 26."
+     "note": "Read the visual elements of the tithe and consecrated topic."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each linked line from 3 to 19 was read and carries the words its note names."
+     "note": "Checked notes on lines 3 to 19."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All links fall on lines 3-19, inside the range 3-20."
+     "note": "All line refs of the tithe and consecrated topic lie within 3-20."
     }
    ],
    "entries": [
@@ -1830,14 +1664,14 @@
      "value": "On purpose or in error",
      "claims": [
       {
-       "claim": "on purpose or in error",
+       "claim": "On purpose or in error",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "במזיד קידש בשוגג לא קידש"
+        "quote": "ובהקדש במזיד קידש בשוגג"
        }
       }
      ],
@@ -1850,7 +1684,7 @@
      "value": "Consecrated property",
      "claims": [
       {
-       "claim": "line 3 speaks of consecrated property",
+       "claim": "Line 3 names consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1870,7 +1704,7 @@
      "value": "Rabbi Yehuda says",
      "claims": [
       {
-       "claim": "line 4 brings Rabbi Yehuda",
+       "claim": "Line 4 has Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1890,36 +1724,14 @@
      "value": "Mishnah: Rabbi Meir and Rabbi Yehuda",
      "claims": [
       {
-       "claim": "Rabbi Meir's words",
+       "claim": "Meir and Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          4
         ],
-        "quote": "דברי ר\"מ"
-       }
-      },
-      {
-       "claim": "Rabbi Yehuda's words",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "ר\"י אומר בשוגג קידש"
-       }
-      },
-      {
-       "claim": "Rashi calls these clauses our Mishnah",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "בבי דמתני' דקתני בה בשוגג לא קידש"
+        "quote": "דברי ר\"מ ר\"י אומר"
        }
       }
      ],
@@ -1932,25 +1744,25 @@
      "value": "With consecrated property, on purpose he betrothed her and in error he did not betroth her; these are the words of Rabbi Meir. Rabbi Yehuda says: in error he betrothed her, on purpose he did not betroth her.",
      "claims": [
       {
-       "claim": "with consecrated property on purpose he betrothed, in error he did not: Rabbi Meir",
+       "claim": "Meir's view",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         4
+         3
         ],
-        "quote": "ובהקדש במזיד קידש בשוגג לא קידש דברי ר\"מ"
+        "quote": "במזיד קידש בשוגג לא קידש"
        }
       },
       {
-       "claim": "Rabbi Yehuda: in error he betrothed, on purpose he did not",
+       "claim": "Yehuda's view",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          5
         ],
-        "quote": "ר\"י אומר בשוגג קידש במזיד לא קידש"
+        "quote": "בשוגג קידש במזיד לא קידש"
        }
       }
      ],
@@ -1963,7 +1775,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 3-5 repeat the words of the Mishnah before discussing them, so quotation fits."
+     "note": "It quotes the Mishnah, a quotation."
     },
     {
      "path": "argumentFlow[s02-step-02].label",
@@ -1971,14 +1783,14 @@
      "value": "Two things from Rabbi Yochanan",
      "claims": [
       {
-       "claim": "two things from Rabbi Yochanan",
+       "claim": "Two things from Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          6
         ],
-        "quote": "מינה דר' יוחנן תרתי"
+        "quote": "דר' יוחנן תרתי"
        }
       }
      ],
@@ -1991,7 +1803,7 @@
      "value": "Rabbi Yaakov heard from him",
      "claims": [
       {
-       "claim": "line 5: Rabbi Yaakov heard from him",
+       "claim": "Line 5 Yaakov heard from him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2011,7 +1823,7 @@
      "value": "The two errors",
      "claims": [
       {
-       "claim": "line 6: the error of tithe and the error of consecrated property",
+       "claim": "Line 6 the two errors",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2031,7 +1843,7 @@
      "value": "A woman is not betrothed with them",
      "claims": [
       {
-       "claim": "line 7: a woman is not betrothed with them",
+       "claim": "Line 7 woman not betrothed with them",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2051,7 +1863,159 @@
      "value": "Rabbi Yaakov",
      "claims": [
       {
-       "claim": "Rabbi Yaakov speaks",
+       "claim": "Rabbi Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ר יעקב שמעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "I heard two things from Rabbi Yochanan: the error with tithe of Rabbi Yehuda and the error with consecrated property of Rabbi Meir. In both of them a woman is not betrothed with them. Rashi explains that he heard the reason for these two clauses of the Mishnah. He also explains why they need a reason. Rabbi Yehuda holds that tithe is an ordinary person's property, so why is she not betrothed in error? And Rabbi Meir holds that with consecrated property on purpose he betrothed her, so why is error different?",
+     "claims": [
+      {
+       "claim": "Two errors",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שגגת מעשר דר' יהודה שגגת הקדש דר\"מ"
+       }
+      },
+      {
+       "claim": "not betrothed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אין אשה מתקדשת בהם"
+       }
+      },
+      {
+       "claim": "Rashi: he heard reason for two clauses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "טעמא דמתרתי בבי דמתני'"
+       }
+      },
+      {
+       "claim": "Yehuda holds tithe is ordinary property",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "ליה מעשר ממון הדיוט הוא"
+       }
+      },
+      {
+       "claim": "Meir: on purpose betrothed so why error differs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "במזיד קידש שוגג מאי שנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "position",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Yaakov states what he received, a position."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "One reason each",
+     "claims": [
+      {
+       "claim": "One reason each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "חדא לפי שאין אשה רוצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The woman does not want it",
+     "claims": [
+      {
+       "claim": "Line 8 woman does not want",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שאין אשה רוצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The two of them do not want it",
+     "claims": [
+      {
+       "claim": "Line 9 both do not want",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שאין שניהם רוצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yaakov",
+     "claims": [
+      {
+       "claim": "Rabbi Yaakov continues",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2066,52 +2030,52 @@
      "note": ""
     },
     {
-     "path": "argumentFlow[s02-step-02].text",
+     "path": "argumentFlow[s02-step-03].text",
      "class": "SEMANTIC",
-     "value": "I heard two things from Rabbi Yochanan: the error with tithe of Rabbi Yehuda and the error with consecrated property of Rabbi Meir. In both of them a woman is not betrothed with them. Rashi explains that he heard the reason for these two clauses of the Mishnah.",
+     "value": "One is because the woman does not want it, and one is because the two of them do not want it. Rashi explains the first: if she had known that it is so, she would not have accepted it for betrothal, so it is a betrothal made in error. He also explains what depends on this. Where the reason is the woman alone, if she says that she does not mind, we do not need to check with the man, for presumably he is pleased.",
      "claims": [
       {
-       "claim": "I heard two things from Rabbi Yochanan",
+       "claim": "Reasons",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
-         6
+         8,
+         9
         ],
-        "quote": "שמעית מינה דר' יוחנן תרתי"
+        "quote": "חדא לפי שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
        }
       },
       {
-       "claim": "the error with tithe of Rabbi Yehuda and with consecrated property of Rabbi Meir",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "שגגת מעשר דר' יהודה שגגת הקדש דר\"מ"
-       }
-      },
-      {
-       "claim": "in both a woman is not betrothed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "שניהם אין אשה מתקדשת בהם"
-       }
-      },
-      {
-       "claim": "Rashi: he heard the reason for two clauses of the Mishnah",
+       "claim": "Rashi: had she known she would not accept",
        "hebrew": {
         "src": "r",
         "lines": [
-         11,
-         11
+         15,
+         17
         ],
-        "quote": "טעמא דתרתי בבי דמתני'"
+        "quote": "אם היתה יודעת שהוא כן לא קבלתו"
+       }
+      },
+      {
+       "claim": "if she does not mind no need to check with him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אין אנו צריכין לבדוק אותו"
+       }
+      },
+      {
+       "claim": "presumably pleased",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דמסתמא מינח ניחא ליה"
        }
       }
      ],
@@ -2119,67 +2083,27 @@
      "note": ""
     },
     {
-     "path": "argumentFlow[s02-step-02].type",
+     "path": "argumentFlow[s02-step-03].type",
      "class": "METADATA",
-     "value": "position",
+     "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Yaakov lays down on lines 5-7 the two teachings he received, which the discussion then works on, so position fits."
+     "note": "These are the grounds given, a reason."
     },
     {
-     "path": "argumentFlow[s02-step-03].label",
+     "path": "argumentFlow[s02-step-04].label",
      "class": "SEMANTIC",
-     "value": "One reason each",
+     "value": "Which is which?",
      "claims": [
       {
-       "claim": "one reason for each case",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "חדא לפי שאין אשה רוצה וחדא"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
-     "class": "SEMANTIC",
-     "value": "The woman does not want it",
-     "claims": [
-      {
-       "claim": "line 8: the woman does not want it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "לפי שאין אשה רוצה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
-     "class": "SEMANTIC",
-     "value": "The two of them do not want it",
-     "claims": [
-      {
-       "claim": "line 9: the two of them do not want it",
+       "claim": "Which is which",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          9
         ],
-        "quote": "שניהם רוצים"
+        "quote": "ולא ידענא הי מינייהו"
        }
       }
      ],
@@ -2187,23 +2111,32 @@
      "note": ""
     },
     {
-     "path": "argumentFlow[s02-step-03].speaker",
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "I do not know which",
+     "claims": [
+      {
+       "claim": "Line 9 says he does not know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ולא ידענא הי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
      "class": "SEMANTIC",
      "value": "Rabbi Yaakov",
      "claims": [
       {
-       "claim": "Rabbi Yaakov is still reporting what he heard",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "א\"ר יעקב שמעית"
-       }
-      },
-      {
-       "claim": "the same speaker goes on to say I do not know",
+       "claim": "Yaakov's own words",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2218,133 +2151,12 @@
      "note": ""
     },
     {
-     "path": "argumentFlow[s02-step-03].text",
-     "class": "SEMANTIC",
-     "value": "One is because the woman does not want it, and one is because the two of them do not want it. Rashi explains the first: if she had known that it is so, she would not have accepted it for betrothal, so it is a betrothal made in error.",
-     "claims": [
-      {
-       "claim": "one because the woman does not want it, one because the two do not",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         9
-        ],
-        "quote": "חדא לפי שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
-       }
-      },
-      {
-       "claim": "Rashi: had she known it is so she would not have accepted it for betrothal",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         15,
-         17
-        ],
-        "quote": "אם היתה יודעת שהוא כן לא קבלתו לשם קידושין"
-       }
-      },
-      {
-       "claim": "so it is a betrothal in error",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "והוו להו קידושי טעות"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-03].type",
-     "class": "METADATA",
-     "value": "reason",
-     "claims": [],
-     "importsNextDafConclusion": false,
-     "note": "Lines 8-9 give the \"because\" (lefi) for each of the two cases, so reason fits."
-    },
-    {
-     "path": "argumentFlow[s02-step-04].label",
-     "class": "SEMANTIC",
-     "value": "Which is which?",
-     "claims": [
-      {
-       "claim": "which of them is which",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "הי מינייהו"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
-     "class": "SEMANTIC",
-     "value": "I do not know which",
-     "claims": [
-      {
-       "claim": "line 9: I do not know which",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "ולא ידענא הי מינייהו"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-04].speaker",
-     "class": "SEMANTIC",
-     "value": "Rabbi Yaakov",
-     "claims": [
-      {
-       "claim": "the one who heard the reasons says he does not know",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "ולא ידענא הי מינייהו"
-       }
-      },
-      {
-       "claim": "Rashi names Rabbi Yaakov as the one who says we do not know",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         32,
-         33
-        ],
-        "quote": "ור' יעקב. דאמר לא ידעינן הי מינייהו"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
      "path": "argumentFlow[s02-step-04].text",
      "class": "SEMANTIC",
      "value": "I do not know which of them is which. Rashi explains: in which case he made it depend on the woman, and in which on both of them.",
      "claims": [
       {
-       "claim": "I do not know which of them is which",
+       "claim": "I do not know which",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2355,25 +2167,14 @@
        }
       },
       {
-       "claim": "Rashi: in which he made it depend on the woman",
+       "claim": "Rashi: which on the woman and which on both",
        "hebrew": {
         "src": "r",
         "lines": [
          24,
-         24
-        ],
-        "quote": "באיזה מהן תלה באשה"
-       }
-      },
-      {
-       "claim": "and in which on both of them",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         25,
          25
         ],
-        "quote": "ואיזו תלה בשניהם"
+        "quote": "באיזה מהן תלה באשה"
        }
       }
      ],
@@ -2386,7 +2187,7 @@
      "value": "clarification",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 9 makes clear how far the report goes: the matching of reason to case is not known; clarification fits."
+     "note": "It adds a limit to what was heard, a clarification."
     },
     {
      "path": "argumentFlow[s02-step-05].label",
@@ -2394,7 +2195,7 @@
      "value": "Tithe: she does not want it",
      "claims": [
       {
-       "claim": "with tithe she is not pleased",
+       "claim": "Tithe she does not want",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2414,14 +2215,14 @@
      "value": "Rabbi Yirmeya: let us see",
      "claims": [
       {
-       "claim": "line 10: Rabbi Yirmeya says let us see",
+       "claim": "Line 10 Yirmeya",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "ר' ירמיה ניחזי אנן"
+        "quote": "ר' ירמיה ניחזי"
        }
       }
      ],
@@ -2434,7 +2235,7 @@
      "value": "The trouble of the road",
      "claims": [
       {
-       "claim": "line 11: the trouble of the road",
+       "claim": "Line 11 trouble of road",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2454,7 +2255,7 @@
      "value": "He acquires a wife by itself",
      "claims": [
       {
-       "claim": "line 12: he acquires a wife by itself",
+       "claim": "Line 12 he acquires by itself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2474,7 +2275,7 @@
      "value": "Rabbi Yirmeya",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya speaks",
+       "claim": "Rabbi Yirmeya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2494,51 +2295,29 @@
      "value": "Let us see. With tithe, she is not pleased, because of the trouble of the road, but he is pleased to acquire a wife by itself. Rashi explains that the trouble is bringing it up to Jerusalem, and that \"by itself\" means for free, without trouble.",
      "claims": [
       {
-       "claim": "let us see",
+       "claim": "She is not pleased due to the road, he is pleased",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
-         10
-        ],
-        "quote": "ניחזי אנן"
-       }
-      },
-      {
-       "claim": "with tithe she is not pleased because of the trouble of the road",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "מעשר איהי לא ניחא לה משום טרחא דאורחא"
-       }
-      },
-      {
-       "claim": "he is pleased to acquire a wife by itself",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
          12
         ],
-        "quote": "איהו ניחא ליה דניקני איתתא ממילא"
+        "quote": "איהי לא ניחא לה משום טרחא דאורחא איהו ניחא ליה"
        }
       },
       {
-       "claim": "Rashi: the trouble is bringing it up to Jerusalem",
+       "claim": "Rashi: to Jerusalem",
        "hebrew": {
         "src": "r",
         "lines": [
          26,
          26
         ],
-        "quote": "להצריכה להעלותו לירושלים"
+        "quote": "להעלותו לירושלים"
        }
       },
       {
-       "claim": "Rashi: by itself means for free, without trouble",
+       "claim": "by itself means free",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2558,7 +2337,7 @@
      "value": "proposal",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Yirmeya opens on line 10 with \"let us see\" and offers a matching for tithe, so proposal fits."
+     "note": "It offers a matching of reasons, a proposal."
     },
     {
      "path": "argumentFlow[s02-step-06].label",
@@ -2566,7 +2345,7 @@
      "value": "Consecrated property: neither wants it",
      "claims": [
       {
-       "claim": "with consecrated property neither is pleased",
+       "claim": "Consecrated: neither wants",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2586,7 +2365,7 @@
      "value": "Consecrated property: both",
      "claims": [
       {
-       "claim": "line 12: consecrated property, both of them",
+       "claim": "Line 12 both",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2606,14 +2385,14 @@
      "value": "Through them",
      "claims": [
       {
-       "claim": "line 13: through them",
+       "claim": "Line 13 through them",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
          13
         ],
-        "quote": "הקדש על ידייהו"
+        "quote": "על ידייהו"
        }
       }
      ],
@@ -2626,25 +2405,14 @@
      "value": "Rabbi Yirmeya",
      "claims": [
       {
-       "claim": "the words continue Rabbi Yirmeya's let us see",
+       "claim": "Yirmeya continuing",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "ר' ירמיה ניחזי אנן"
-       }
-      },
-      {
-       "claim": "they end before Rabbi Yaakov answers",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "ור' יעקב אמר"
+        "quote": "ר' ירמיה ניחזי"
        }
       }
      ],
@@ -2654,28 +2422,28 @@
     {
      "path": "argumentFlow[s02-step-06].text",
      "class": "SEMANTIC",
-     "value": "But with consecrated property, both of them are not pleased that it should become ordinary through them. Rashi explains that this is a forbidden thing.",
+     "value": "But with consecrated property, both of them are not pleased that it should become ordinary through them. Rashi explains that this is a forbidden thing: if it is a betrothal, the property has become ordinary, because he took it out of the Temple's possession and gave it to her.",
      "claims": [
       {
-       "claim": "both are not pleased that it should become ordinary through them",
+       "claim": "Both not pleased it become ordinary through them",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "הקדש תרוייהו לא ניחא להו דנתחיל הקדש על ידייהו"
+        "quote": "תרוייהו לא ניחא להו דנתחיל הקדש על ידייהו"
        }
       },
       {
-       "claim": "Rashi: it is a forbidden thing",
+       "claim": "Rashi: forbidden, taken from Temple possession",
        "hebrew": {
         "src": "r",
         "lines": [
          28,
-         28
+         32
         ],
-        "quote": "שהוא דבר איסור"
+        "quote": "וקראן הכתוב מועלי מעל"
        }
       }
      ],
@@ -2688,7 +2456,7 @@
      "value": "distinction",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "With \"but consecrated property\" on line 12 Rabbi Yirmeya sets the second case apart from tithe, so distinction fits."
+     "note": "It marks how consecrated property differs, a distinction."
     },
     {
      "path": "argumentFlow[s02-step-07].label",
@@ -2696,23 +2464,12 @@
      "value": "Tithe: neither wants it",
      "claims": [
       {
-       "claim": "she is not pleased with tithe",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "מעשר איהי לא ניחא לה"
-       }
-      },
-      {
-       "claim": "he is not pleased either",
+       "claim": "Tithe: neither wants",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         16
+         17
         ],
         "quote": "איהו לא ניחא ליה"
        }
@@ -2727,7 +2484,7 @@
      "value": "The opposite is more reasonable",
      "claims": [
       {
-       "claim": "line 14: the opposite is more reasonable",
+       "claim": "Line 14 opposite more reasonable",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2747,7 +2504,7 @@
      "value": "The trouble of the road",
      "claims": [
       {
-       "claim": "line 16: the trouble of the road",
+       "claim": "Line 16 trouble of road",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2767,7 +2524,7 @@
      "value": "A mishap on the road",
      "claims": [
       {
-       "claim": "line 17: a mishap on the road",
+       "claim": "Line 17 mishap",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2787,7 +2544,7 @@
      "value": "Rabbi Yaakov",
      "claims": [
       {
-       "claim": "Rabbi Yaakov speaks",
+       "claim": "Rabbi Yaakov",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2807,29 +2564,18 @@
      "value": "The opposite is more reasonable. Can one not say that with tithe she is not pleased because of the trouble of the road, and he is not pleased because of a mishap on the road?",
      "claims": [
       {
-       "claim": "the opposite is more reasonable",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "איפכא מסתברא"
-       }
-      },
-      {
-       "claim": "can one not say she is not pleased because of the trouble of the road",
+       "claim": "Opposite reasonable",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          16
         ],
-        "quote": "מי לא איכא למימר מעשר איהי לא ניחא לה משום טירחא דאורחא"
+        "quote": "איפכא מסתברא מי לא איכא למימר מעשר איהי לא ניחא לה משום טירחא דאורחא"
        }
       },
       {
-       "claim": "he is not pleased because of a mishap on the road",
+       "claim": "he not pleased for mishap",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2849,7 +2595,7 @@
      "value": "alternative",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "On line 14 Rabbi Yaakov says \"the opposite\" and gives the other matching for tithe, so alternative fits."
+     "note": "It proposes the reverse matching, an alternative."
     },
     {
      "path": "argumentFlow[s02-step-08].label",
@@ -2857,14 +2603,14 @@
      "value": "Why a mishap troubles him",
      "claims": [
       {
-       "claim": "the mishap is why he is not pleased",
+       "claim": "Why mishap troubles him",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         17,
          17
         ],
-        "quote": "איהו לא ניחא ליה משום אונסא דאורחא"
+        "quote": "אונסא דאורחא"
        }
       }
      ],
@@ -2877,7 +2623,7 @@
      "value": "A mishap on the road",
      "claims": [
       {
-       "claim": "line 17 has the words Rashi explains",
+       "claim": "Line 17 mishap",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2897,7 +2643,7 @@
      "value": "Rashi",
      "claims": [
       {
-       "claim": "the explanation is Rashi's comment on these words",
+       "claim": "The explanation is Rashi's",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2914,21 +2660,32 @@
     {
      "path": "argumentFlow[s02-step-08].text",
      "class": "SEMANTIC",
-     "value": "Rashi gives two explanations. Tithe is not worth a perutah (a small coin) until it is in Jerusalem, so the risk of the road would be on him. Or the risk is not on him, but he does not want her to lose it and say, \"You betrothed me with something from which I did not benefit\".",
+     "value": "Rashi gives two explanations. Betrothal needs something worth a perutah (a small coin). Tithe may be spent only in Jerusalem, so here it does not have that worth, and the risk of the road would be on him. Had he known that it was tithe, he would not have betrothed her with it. Or the risk is not on him, but he does not want her to lose it and say, \"You betrothed me with something from which I did not benefit\".",
      "claims": [
       {
-       "claim": "first: the tithe is not worth a perutah here, only in Jerusalem",
+       "claim": "A perutah is needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "וקידושיה צריכין שיהו שוה פרוטה"
+       }
+      },
+      {
+       "claim": "tithe spent only in Jerusalem so no worth here",
        "hebrew": {
         "src": "r",
         "lines": [
          38,
          40
         ],
-        "quote": "שהמעשר אין בו כאן שוה פרוטה שלא ניתן להוציאו אלא בירושלים"
+        "quote": "שלא ניתן להוציאו אלא בירושלים"
        }
       },
       {
-       "claim": "so the risk of the road is on him",
+       "claim": "risk on him",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2939,36 +2696,25 @@
        }
       },
       {
-       "claim": "second: or the risk is not on him",
+       "claim": "would not have used it had he known",
        "hebrew": {
         "src": "r",
         "lines": [
-         45,
-         46
+         42,
+         44
         ],
-        "quote": "א\"נ לא רמי אחריות עליה"
+        "quote": "אי הוה ידע מעיקרא דמעשר הוא"
        }
       },
       {
-       "claim": "but he does not want her to lose it",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         46,
-         46
-        ],
-        "quote": "לא ניחא ליה דליתניס מינה"
-       }
-      },
-      {
-       "claim": "lest she say you betrothed me with something I did not benefit from",
+       "claim": "or not on him but she may complain",
        "hebrew": {
         "src": "r",
         "lines": [
          46,
          47
         ],
-        "quote": "ותאמר לו קידשתני בדבר שלא נהניתי בו"
+        "quote": "פן תיעצב ותאמר לו קידשתני בדבר שלא נהניתי בו"
        }
       }
      ],
@@ -2981,7 +2727,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The step gives only Rashi's two accounts of the phrase on line 17, so explanation fits."
+     "note": "It spells out the reason, an explanation."
     },
     {
      "path": "argumentFlow[s02-step-09].label",
@@ -2989,27 +2735,7 @@
      "value": "Consecrated property: she does not want it",
      "claims": [
       {
-       "claim": "with consecrated property she is not pleased",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         18
-        ],
-        "quote": "הקדש בשלמא איהי לא ניחא לה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-09].sourceRefs[0].note",
-     "class": "SEMANTIC",
-     "value": "She is not pleased",
-     "claims": [
-      {
-       "claim": "line 18: she is not pleased",
+       "claim": "Consecrated: she does not want",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3024,19 +2750,39 @@
      "note": ""
     },
     {
+     "path": "argumentFlow[s02-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "She is not pleased",
+     "claims": [
+      {
+       "claim": "Line 18 she is not pleased",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "איהי לא ניחא לה דנתחיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "argumentFlow[s02-step-09].sourceRefs[1].note",
      "class": "SEMANTIC",
      "value": "Is he not pleased?",
      "claims": [
       {
-       "claim": "line 19: is he not pleased",
+       "claim": "Line 19 is he not pleased",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          19
         ],
-        "quote": "איהו מי לא ניחא ליה"
+        "quote": "מי לא ניחא ליה"
        }
       }
      ],
@@ -3049,14 +2795,14 @@
      "value": "Rabbi Yaakov",
      "claims": [
       {
-       "claim": "Rabbi Yaakov's words go on to consecrated property",
+       "claim": "Yaakov continuing",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "ור' יעקב אמר איפכא מסתברא"
+        "quote": "ור' יעקב אמר"
        }
       }
      ],
@@ -3066,50 +2812,39 @@
     {
      "path": "argumentFlow[s02-step-09].text",
      "class": "SEMANTIC",
-     "value": "But with consecrated property, granted that she is not pleased that it should become ordinary through her; but is he not pleased to acquire a wife by itself? Rashi explains that although he must pay the Temple, for now he is pleased, since perhaps he has nothing of his own at the moment.",
+     "value": "But with consecrated property, granted that she is not pleased that it should become ordinary through her; but is he not pleased to acquire a wife by itself? Rashi explains that she has no benefit from its becoming ordinary, for if she refuses it he will need to betroth her with something of his own. And although he must pay the Temple, for now he is pleased, since perhaps he has nothing of his own at the moment.",
      "claims": [
       {
-       "claim": "granted she is not pleased that it becomes ordinary through her",
+       "claim": "Granted she is not, but he",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
-         18
+         19
         ],
-        "quote": "בשלמא איהי לא ניחא לה דנתחיל הקדש על ידה"
+        "quote": "אלא הקדש בשלמא איהי לא ניחא לה דנתחיל הקדש על ידה אלא איהו מי לא ניחא ליה"
        }
       },
       {
-       "claim": "but is he not pleased to acquire a wife by itself",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         20
-        ],
-        "quote": "אלא איהו מי לא ניחא ליה דניקני איתתא ממילא"
-       }
-      },
-      {
-       "claim": "Rashi: although he must pay the Temple, for now he is pleased",
+       "claim": "Rashi: she gains nothing",
        "hebrew": {
         "src": "r",
         "lines": [
-         49,
-         50
+         48,
+         49
         ],
-        "quote": "ואע\"פ שעליו לשלם להקדש השתא מיהא ניחא ליה"
+        "quote": "דמה הנאה יש לה בחילולו"
        }
       },
       {
-       "claim": "Rashi: perhaps he has nothing of his own now",
+       "claim": "he must pay but is pleased for now",
        "hebrew": {
         "src": "r",
         "lines": [
          50,
          50
         ],
-        "quote": "שמא אין לו משלו עכשיו כלום"
+        "quote": "להקדש השתא מיהא ניחא ליה"
        }
       }
      ],
@@ -3122,7 +2857,7 @@
      "value": "distinction",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "With \"granted she ... but he\" on lines 17-19 Rabbi Yaakov separates the woman from the man in this case, so distinction fits."
+     "note": "It separates her wish from his, a distinction."
     },
     {
      "path": "difficulty",
@@ -3130,7 +2865,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The learner must hold two cases, two people and two opposite matchings at once, so intermediate fits."
+     "note": "Matching two reasons to two cases with competing readings is intermediate."
     },
     {
      "path": "display.hint",
@@ -3138,25 +2873,14 @@
      "value": "If the two of them had known what was being given, which of them would not have wanted it?",
      "claims": [
       {
-       "claim": "who does not want it: the woman, or both",
+       "claim": "The question is which of the two would not want it",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
-       }
-      },
-      {
-       "claim": "the question of what she would do had she known",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         15,
-         16
-        ],
-        "quote": "אם היתה יודעת שהוא כן"
+        "quote": "לפי שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
        }
       }
      ],
@@ -3169,25 +2893,14 @@
      "value": "Betrothal in error with tithe or consecrated property: who does not want it?",
      "claims": [
       {
-       "claim": "error with tithe or consecrated property",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "שגגת מעשר דר' יהודה שגגת הקדש"
-       }
-      },
-      {
-       "claim": "who does not want it",
+       "claim": "Who does not want a betrothal given in error with tithe or consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "לפי שאין אשה רוצה"
+        "quote": "שאין אשה רוצה"
        }
       }
      ],
@@ -3200,7 +2913,7 @@
      "value": "The Mishnah is quoted: with consecrated property, Rabbi Meir says that on purpose he betrothed her and in error he did not, and Rabbi Yehuda says the reverse. Rabbi Yaakov heard two things from Rabbi Yochanan, about an error with tithe for Rabbi Yehuda and an error with consecrated property for Rabbi Meir, where a woman is not betrothed. One is because the woman does not want it, and one is because the two of them do not want it, but Rabbi Yaakov does not know which is which. Rabbi Yirmeya reasons that with tithe she alone does not want it, and with consecrated property neither of them does. Rabbi Yaakov says that the opposite is more reasonable: with tithe neither wants it, and with consecrated property she alone does not. Rashi explains his point: the opposite, too, can be explained.",
      "claims": [
       {
-       "claim": "Rabbi Meir: on purpose he betrothed her, in error he did not",
+       "claim": "The Mishnah on consecrated property is quoted",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3211,7 +2924,7 @@
        }
       },
       {
-       "claim": "Rabbi Yehuda says the reverse",
+       "claim": "Yehuda says the reverse",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3222,51 +2935,51 @@
        }
       },
       {
-       "claim": "the Mishnah is what is quoted",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "דתרתי בבי דמתני'"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov heard two things from Rabbi Yochanan",
+       "claim": "two things heard from Yochanan",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          6
         ],
-        "quote": "א\"ר יעקב שמעית מינה דר' יוחנן תרתי"
+        "quote": "דר' יוחנן תרתי"
        }
       },
       {
-       "claim": "the two errors, where a woman is not betrothed",
+       "claim": "tithe error for Yehuda and consecrated for Meir",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "שגגת מעשר דר' יהודה שגגת הקדש דר\"מ שניהם אין אשה מתקדשת בהם"
+        "quote": "שגגת הקדש דר\"מ"
        }
       },
       {
-       "claim": "one because she does not want it, one because both do not",
+       "claim": "woman not betrothed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אין אשה מתקדשת בהם"
+       }
+      },
+      {
+       "claim": "one for the woman, one for both",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "חדא לפי שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
+        "quote": "וחדא לפי שאין שניהם רוצים"
        }
       },
       {
-       "claim": "Rabbi Yaakov does not know which is which",
+       "claim": "he does not know which",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3277,69 +2990,47 @@
        }
       },
       {
-       "claim": "Rabbi Yirmeya: with tithe she does not want it but he does",
+       "claim": "Yirmeya: tithe she alone",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "מעשר איהי לא ניחא לה משום טרחא דאורחא איהו ניחא ליה"
+        "quote": "מעשר איהי לא ניחא לה"
        }
       },
       {
-       "claim": "Rabbi Yirmeya: with consecrated property neither does",
+       "claim": "consecrated neither",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "אלא הקדש תרוייהו לא ניחא להו"
+        "quote": "הקדש תרוייהו לא ניחא להו"
        }
       },
       {
-       "claim": "Rabbi Yaakov: the opposite is more reasonable",
+       "claim": "Yaakov: opposite more reasonable",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "ור' יעקב אמר איפכא מסתברא"
+        "quote": "איפכא מסתברא"
        }
       },
       {
-       "claim": "with tithe he too is not pleased",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         17
-        ],
-        "quote": "איהו לא ניחא ליה משום אונסא דאורחא"
-       }
-      },
-      {
-       "claim": "with consecrated property only she is not pleased",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "אלא איהו מי לא ניחא ליה"
-       }
-      },
-      {
-       "claim": "Rashi: the opposite too can be explained",
+       "claim": "Rashi: the opposite can also be explained",
        "hebrew": {
         "src": "r",
         "lines": [
-         33,
+         34,
          34
         ],
-        "quote": "אטו איפכא נמי מי ליכא לפרושי"
+        "quote": "מי ליכא לפרושי"
        }
       }
      ],
@@ -3352,51 +3043,29 @@
      "value": "Rabbi Yirmeya and Rabbi Yaakov agree about the woman in both cases: she is not pleased with the tithe or with the consecrated property. They differ about the man.",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya: she is not pleased with tithe",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         11
-        ],
-        "quote": "מעשר איהי לא ניחא לה"
-       }
-      },
-      {
-       "claim": "Rabbi Yirmeya: both are not pleased with consecrated property",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         13
-        ],
-        "quote": "תרוייהו לא ניחא להו"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov: she is not pleased with tithe",
+       "claim": "Both say she is not pleased with tithe",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          15
         ],
-        "quote": "מעשר איהי לא ניחא לה"
+        "quote": "איהי לא ניחא לה"
        }
       },
       {
-       "claim": "Rabbi Yaakov: she is not pleased with consecrated property",
+       "claim": "and with consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
          18
         ],
-        "quote": "איהי לא ניחא לה דנתחיל הקדש על ידה"
+        "quote": "איהי לא ניחא לה דנתחיל"
        }
       },
       {
-       "claim": "they differ about the man: Rabbi Yirmeya has him pleased with tithe",
+       "claim": "the man: Yirmeya says pleased with tithe",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3407,7 +3076,7 @@
        }
       },
       {
-       "claim": "Rabbi Yaakov has him displeased with tithe",
+       "claim": "Yaakov says not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3427,36 +3096,25 @@
      "value": "Rabbi Yirmeya and Rabbi Yaakov go through each case and ask what she would want and what he would want.",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya asks case by case",
+       "claim": "Yirmeya asks about each side's wish",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "ר' ירמיה ניחזי אנן מעשר איהי"
+        "quote": "ניחזי אנן מעשר איהי לא ניחא"
        }
       },
       {
-       "claim": "Rabbi Yaakov does the same",
+       "claim": "Yaakov does so too",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         18
+         15,
+         15
         ],
-        "quote": "אלא הקדש בשלמא איהי לא ניחא לה"
-       }
-      },
-      {
-       "claim": "what he would want is also asked",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "אלא איהו מי לא ניחא ליה"
+        "quote": "מעשר איהי לא ניחא לה"
        }
       }
      ],
@@ -3469,29 +3127,18 @@
      "value": "There are two cases and two reasons: the woman does not want it, or neither of them wants it. Rabbi Yaakov does not know which reason belongs to which case.",
      "claims": [
       {
-       "claim": "two cases",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "שגגת מעשר דר' יהודה שגגת הקדש דר\"מ"
-       }
-      },
-      {
-       "claim": "two reasons",
+       "claim": "Two reasons",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "חדא לפי שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
+        "quote": "חדא לפי שאין אשה רוצה"
        }
       },
       {
-       "claim": "Rabbi Yaakov does not know which belongs to which",
+       "claim": "which belongs where is unknown",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3511,25 +3158,14 @@
      "value": "Why is a woman not betrothed by an error with tithe for Rabbi Yehuda, or by an error with consecrated property for Rabbi Meir?",
      "claims": [
       {
-       "claim": "not betrothed by an error with tithe for Rabbi Yehuda",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "שגגת מעשר דר' יהודה"
-       }
-      },
-      {
-       "claim": "nor with consecrated property for Rabbi Meir",
+       "claim": "Why not betrothed with tithe for Yehuda or consecrated for Meir",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "שגגת הקדש דר\"מ שניהם אין אשה מתקדשת"
+        "quote": "שגגת מעשר דר' יהודה שגגת הקדש דר\"מ"
        }
       }
      ],
@@ -3542,36 +3178,25 @@
      "value": "The two cases belong to two different Sages: the error with tithe is Rabbi Yehuda's, and the error with consecrated property is Rabbi Meir's. For consecrated property given in error, Rabbi Yehuda himself says that he betrothed her.",
      "claims": [
       {
-       "claim": "the error with tithe is Rabbi Yehuda's",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "מעשר דר' יהודה"
-       }
-      },
-      {
-       "claim": "the error with consecrated property is Rabbi Meir's",
+       "claim": "The tithe error is Yehuda's and consecrated is Meir's",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "שגגת הקדש דר\"מ"
+        "quote": "שגגת מעשר דר' יהודה שגגת הקדש דר\"מ"
        }
       },
       {
-       "claim": "Rabbi Yehuda himself: with consecrated property in error he betrothed her",
+       "claim": "for Yehuda consecrated in error does betroth",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "ר\"י אומר בשוגג קידש"
+        "quote": "בשוגג קידש"
        }
       }
      ],
@@ -3584,25 +3209,25 @@
      "value": "Tithe: the trouble of the road for her, and for Rabbi Yaakov also a mishap on the road for him.",
      "claims": [
       {
-       "claim": "tithe: the trouble of the road for her",
+       "claim": "Trouble of the road for her",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
-         16
+         10,
+         11
         ],
-        "quote": "מעשר איהי לא ניחא לה משום טירחא דאורחא"
+        "quote": "לא ניחא לה משום טרחא דאורחא"
        }
       },
       {
-       "claim": "for Rabbi Yaakov also a mishap on the road for him",
+       "claim": "mishap for him per Yaakov",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          17
         ],
-        "quote": "איהו לא ניחא ליה משום אונסא דאורחא"
+        "quote": "איהו לא ניחא ליה משום אונסא"
        }
       }
      ],
@@ -3615,7 +3240,7 @@
      "value": "Rabbi Yirmeya and Rabbi Yaakov match the reasons to the cases in opposite ways, and these lines do not decide between them. Rashi describes Rabbi Yaakov here as the one who says that we do not know which is which.",
      "claims": [
       {
-       "claim": "they match the reasons in opposite ways",
+       "claim": "The two match reasons oppositely",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3626,36 +3251,14 @@
        }
       },
       {
-       "claim": "Rabbi Yirmeya's matching stands beside it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "אמר ר' ירמיה ניחזי אנן"
-       }
-      },
-      {
-       "claim": "the topic ends on Rabbi Yaakov's question with no decision",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         20
-        ],
-        "quote": "מי לא ניחא ליה דניקני איתתא ממילא"
-       }
-      },
-      {
-       "claim": "Rashi: Rabbi Yaakov is the one who says we do not know which is which",
+       "claim": "Rashi calls Yaakov the one who said not known which",
        "hebrew": {
         "src": "r",
         "lines": [
          32,
          33
         ],
-        "quote": "ור' יעקב. דאמר לא ידעינן הי מינייהו"
+        "quote": "דאמר לא ידעינן"
        }
       }
      ],
@@ -3668,36 +3271,14 @@
      "value": "Both reasons that Rabbi Yaakov heard from Rabbi Yochanan look at what people want: the woman does not want it, or the two of them do not want it.",
      "claims": [
       {
-       "claim": "Rabbi Yaakov heard both from Rabbi Yochanan",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         6
-        ],
-        "quote": "שמעית מינה דר' יוחנן תרתי"
-       }
-      },
-      {
-       "claim": "the woman does not want it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "לפי שאין אשה רוצה"
-       }
-      },
-      {
-       "claim": "or the two of them do not",
+       "claim": "Both reasons concern wishes",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          9
         ],
-        "quote": "לפי שאין שניהם רוצים"
+        "quote": "שאין אשה רוצה וחדא לפי שאין שניהם רוצים"
        }
       }
      ],
@@ -3710,7 +3291,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway names the idea shared by both reasons on lines 8-9, what people want, so conceptual fits."
+     "note": "The takeaway is about what the reasons rest on, a conceptual point."
     },
     {
      "path": "misconceptions[0].correction",
@@ -3718,7 +3299,7 @@
      "value": "He says \"I do not know which of them is which\". Matching the reasons to the cases is the discussion between Rabbi Yirmeya and Rabbi Yaakov.",
      "claims": [
       {
-       "claim": "he says I do not know which of them is which",
+       "claim": "He does not know which is which",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3729,18 +3310,7 @@
        }
       },
       {
-       "claim": "Rabbi Yirmeya matches them",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "אמר ר' ירמיה ניחזי אנן"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov discusses it with him",
+       "claim": "the matching is discussed by Yirmeya and Yaakov",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3760,14 +3330,14 @@
      "value": "Rabbi Yaakov received from Rabbi Yochanan which reason belongs to tithe and which to consecrated property.",
      "claims": [
       {
-       "claim": "the error: he received the matching, while he says he does not know it",
+       "claim": "One might think Yaakov received the matching",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
+         5,
+         5
         ],
-        "quote": "ולא ידענא הי מינייהו"
+        "quote": "שמעית מינה דר' יוחנן"
        }
       }
      ],
@@ -3780,25 +3350,25 @@
      "value": "Rabbi Meir says that in error he did not betroth her. Rabbi Yehuda says that in error he did.",
      "claims": [
       {
-       "claim": "Rabbi Meir: in error he did not betroth her",
+       "claim": "Meir: error did not betroth",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         4
+         3
         ],
-        "quote": "בשוגג לא קידש דברי ר\"מ"
+        "quote": "בשוגג לא קידש דברי"
        }
       },
       {
-       "claim": "Rabbi Yehuda: in error he did",
+       "claim": "Yehuda: error did",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "אומר בשוגג קידש"
+        "quote": "בשוגג קידש"
        }
       }
      ],
@@ -3811,14 +3381,14 @@
      "value": "Rabbi Yehuda and Rabbi Meir agree that consecrated property given in error does not betroth.",
      "claims": [
       {
-       "claim": "the error: that they agree, while Rabbi Yehuda says he betrothed her",
+       "claim": "One might think both Sages agree on consecrated error",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
-         4
+         3,
+         3
         ],
-        "quote": "ר\"י אומר בשוגג קידש"
+        "quote": "בשוגג לא קידש"
        }
       }
      ],
@@ -3831,18 +3401,7 @@
      "value": "Consecrated property (hekdesh) here is property that belongs to the Temple.",
      "claims": [
       {
-       "claim": "hekdesh is the topic's property",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ובהקדש במזיד קידש"
-       }
-      },
-      {
-       "claim": "it is in the Temple's possession",
+       "claim": "hekdesh here is Temple property",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3862,7 +3421,7 @@
      "value": "Rabbi Yirmeya says that he is pleased to acquire a wife by itself. Rabbi Yaakov says that he is not pleased, because of a mishap on the road.",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya: he is pleased to acquire a wife by itself",
+       "claim": "Yirmeya: pleased to acquire",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3873,7 +3432,7 @@
        }
       },
       {
-       "claim": "Rabbi Yaakov: he is not pleased because of a mishap on the road",
+       "claim": "Yaakov: not, mishap",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3893,7 +3452,7 @@
      "value": "With tithe, what does Rabbi Yirmeya say about the man, and what does Rabbi Yaakov say?",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya speaks of the man with tithe",
+       "claim": "What each says about the man with tithe",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3901,17 +3460,6 @@
          11
         ],
         "quote": "איהו ניחא ליה"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov speaks of the man with tithe",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "איהו לא ניחא ליה"
        }
       }
      ],
@@ -3924,7 +3472,7 @@
      "value": "He is pleased",
      "claims": [
       {
-       "claim": "line 11: he is pleased",
+       "claim": "Line 11 has him pleased",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3944,7 +3492,7 @@
      "value": "A mishap on the road",
      "claims": [
       {
-       "claim": "line 17: a mishap on the road",
+       "claim": "Line 17 has mishap",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3964,36 +3512,36 @@
      "value": "For Rabbi Yirmeya, neither the man nor the woman is pleased. For Rabbi Yaakov, the woman is not pleased, but the man is.",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya: neither is pleased",
+       "claim": "Yirmeya: neither",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
          13
         ],
-        "quote": "הקדש תרוייהו לא ניחא להו"
+        "quote": "תרוייהו לא ניחא להו"
        }
       },
       {
-       "claim": "Rabbi Yaakov: the woman is not pleased",
+       "claim": "Yaakov: she is not",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
+         18,
          18
         ],
-        "quote": "הקדש בשלמא איהי לא ניחא לה"
+        "quote": "איהי לא ניחא לה"
        }
       },
       {
-       "claim": "Rabbi Yaakov: the man is, asked as is he not pleased",
+       "claim": "he is",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          19
         ],
-        "quote": "איהו מי לא ניחא ליה דניקני איתתא"
+        "quote": "מי לא ניחא ליה"
        }
       }
      ],
@@ -4006,7 +3554,7 @@
      "value": "With consecrated property, which of the two people is not pleased according to Rabbi Yirmeya, and which according to Rabbi Yaakov?",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya's words on consecrated property",
+       "claim": "Who is not pleased with consecrated property",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4014,17 +3562,6 @@
          12
         ],
         "quote": "אלא הקדש תרוייהו"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov's words on consecrated property",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         18
-        ],
-        "quote": "אלא הקדש בשלמא איהי"
        }
       }
      ],
@@ -4037,7 +3574,7 @@
      "value": "Both of them",
      "claims": [
       {
-       "claim": "line 12: both of them",
+       "claim": "Line 12 has both of them",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4057,7 +3594,7 @@
      "value": "Is he not pleased?",
      "claims": [
       {
-       "claim": "line 19: is he not pleased",
+       "claim": "Line 19 asks is he not pleased",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4077,25 +3614,25 @@
      "value": "It asks what happens to the consecrated money when the woman is not betrothed.",
      "claims": [
       {
-       "claim": "the next topic is Rava's question to Rav Chisda",
+       "claim": "The next topic starts where the woman is not betrothed with consecrated property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אין אשה מתקדשת בהם"
+       }
+      },
+      {
+       "claim": "and Rava then asks about it",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          20
         ],
-        "quote": "בעא מיניה רבא מרב חסדא אשה"
-       }
-      },
-      {
-       "claim": "Rashi: what becomes of the money when she is not betrothed",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         51,
-         52
-        ],
-        "quote": "דאינה מקודשת בשגגת הקדש לרבי מאיר: מעות מהו שיצאו לחולין"
+        "quote": "בעא מיניה רבא"
        }
       }
      ],
@@ -4108,7 +3645,7 @@
      "value": "The road with the tithe (Rashi: up to Jerusalem). For Rabbi Yaakov, the trouble of the road is what displeases the woman, and a mishap on the road is what displeases the man",
      "claims": [
       {
-       "claim": "Rashi: the road is up to Jerusalem",
+       "claim": "The road with tithe is to Jerusalem",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4119,25 +3656,25 @@
        }
       },
       {
-       "claim": "Rabbi Yaakov: the trouble displeases the woman",
+       "claim": "trouble displeases her",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          16
         ],
-        "quote": "לא ניחא לה משום טירחא דאורחא"
+        "quote": "משום טירחא דאורחא"
        }
       },
       {
-       "claim": "Rabbi Yaakov: a mishap displeases the man",
+       "claim": "mishap displeases him",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         17,
          17
         ],
-        "quote": "לא ניחא ליה משום אונסא דאורחא"
+        "quote": "משום אונסא דאורחא"
        }
       }
      ],
@@ -4150,7 +3687,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item sets the woman's reason beside the man's reason on lines 15-17, so contrast fits."
+     "note": "Two different complaints about one journey make a contrast."
     },
     {
      "path": "visualizableElements[1].item",
@@ -4158,47 +3695,25 @@
      "value": "A table of tithe and consecrated property, showing who is pleased and who is not for Rabbi Yirmeya and for Rabbi Yaakov",
      "claims": [
       {
-       "claim": "Rabbi Yirmeya on tithe",
+       "claim": "A table of who is pleased for Yirmeya",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
-         11
+         10
         ],
-        "quote": "מעשר איהי לא ניחא לה משום טרחא דאורחא איהו ניחא ליה"
+        "quote": "ניחזי אנן מעשר"
        }
       },
       {
-       "claim": "Rabbi Yirmeya on consecrated property",
+       "claim": "and for Yaakov",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
-         13
+         14,
+         14
         ],
-        "quote": "הקדש תרוייהו לא ניחא להו"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov on tithe",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         17
-        ],
-        "quote": "איהו לא ניחא ליה משום אונסא"
-       }
-      },
-      {
-       "claim": "Rabbi Yaakov on consecrated property",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         19
-        ],
-        "quote": "בשלמא איהי לא ניחא לה דנתחיל הקדש על ידה אלא איהו מי לא ניחא ליה"
+        "quote": "ור' יעקב אמר איפכא"
        }
       }
      ],
@@ -4211,7 +3726,7 @@
      "value": "chart",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Two cases by two people by two speakers fall into rows and columns, so chart fits."
+     "note": "A grid of cases against people is a chart."
     }
    ]
   },
@@ -4227,82 +3742,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read all fields against lines 20-33 and Rashi 50-65; the direction of question, objection and answer is right."
+     "note": "Read the money topic fields against lines 20-33 for leftover errors."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked nine step speakers: Rava, Rav Chisda, Rav Chiyya bar Avin, the Gemara's explanation, and Rav."
+     "note": "Checked speakers on the money topic: Rava, Chisda, Chiyya bar Avin, Rav."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared whats, steps and quiz: the sale question is always Rav Chiyya bar Avin's and the money question Rava's."
+     "note": "Compared step speakers and prose on the money topic; they agree."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Checked ahaMoment, misconception and quiz; none leaves Rabbi Meir holding that spending money is misuse."
+     "note": "Compared takeaway, anchor and quiz of the money topic with the resolution."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "The resolution closes only the storekeeper objection and says Rav's statement continues."
+     "note": "Checked how the money topic closes: Rav starts speaking at the foot and it is said to continue."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Step 9 and the resolution say only that Rav's statement continues; its content on 54a is not told."
+     "note": "Compared the money topic with the 54a opening lines; nothing from them is used."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "The rules for the money changer and householder are marked as Rashi's and found in Rashi 58-61."
+     "note": "Matched each the money topic statement to lines 20-33 and the Rashi under them."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz pairs checked against line 24 and lines 29-32."
+     "note": "Rechecked quiz items on the sale and storekeeper."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits a topic that ends with a statement cut off."
+     "note": "finalRuling is empty on this topic, which fits an open or analytical passage."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "The summary's last three sentences agree with lines 20-32."
+     "note": "Read the page summary sentences on money and sale."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "coreTension and learningBlocker checked against lines 24-29 and Rashi 58-63."
+     "note": "Read the learning fields of the money topic."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The correction rests on 'for me, even if he spent it there is no misuse' on line 30."
+     "note": "Read the misconception pairs of the money topic."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The related topic s02 is described by its subject on lines 6-9, which is right."
+     "note": "Related-topic text of the money topic: checked against the linked lines."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The storekeeper item matches lines 25-28 and the coins item matches lines 21-22."
+     "note": "Read the visual elements of the money topic."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each linked line from 20 to 32 was read and carries the words its note names."
+     "note": "Checked notes on lines 20 to 32."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All links fall on lines 20-32, inside the range 20-33."
+     "note": "All line refs of the money topic lie within 20-33."
     }
    ],
    "entries": [
@@ -4312,14 +3827,14 @@
      "value": "What about the money?",
      "claims": [
       {
-       "claim": "what about the money",
+       "claim": "What about the money",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "מעות מהו שיצאו לחולין"
+        "quote": "מעות מהו"
        }
       }
      ],
@@ -4332,14 +3847,14 @@
      "value": "Rava asked Rav Chisda",
      "claims": [
       {
-       "claim": "line 20: Rava asked Rav Chisda",
+       "claim": "Line 20 Rava asked",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          20
         ],
-        "quote": "בעא מיניה רבא מרב חסדא"
+        "quote": "בעא מיניה רבא"
        }
       }
      ],
@@ -4352,14 +3867,14 @@
      "value": "Does the money become ordinary?",
      "claims": [
       {
-       "claim": "line 21: does the money become ordinary",
+       "claim": "Line 21 ordinary",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "מעות מהו שיצאו לחולין"
+        "quote": "שיצאו לחולין"
        }
       }
      ],
@@ -4372,14 +3887,14 @@
      "value": "Rava, to Rav Chisda",
      "claims": [
       {
-       "claim": "Rava asks Rav Chisda",
+       "claim": "Rava to Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          20
         ],
-        "quote": "מיניה רבא מרב חסדא"
+        "quote": "רבא מרב חסדא"
        }
       }
      ],
@@ -4392,45 +3907,34 @@
      "value": "A woman is not betrothed. What about the money: does it become ordinary? Rashi explains that this is about an error with consecrated property according to Rabbi Meir, and that the question is whether one may benefit from the money now and an offering for misuse is owed.",
      "claims": [
       {
-       "claim": "a woman is not betrothed",
+       "claim": "Money becomes ordinary?",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "אשה אין מתקדשת"
+        "quote": "אשה אין מתקדשת מעות מהו שיצאו לחולין"
        }
       },
       {
-       "claim": "does the money become ordinary",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         21
-        ],
-        "quote": "מעות מהו שיצאו לחולין"
-       }
-      },
-      {
-       "claim": "Rashi: an error with consecrated property according to Rabbi Meir",
+       "claim": "Rashi: error per Meir",
        "hebrew": {
         "src": "r",
         "lines": [
          51,
          51
         ],
-        "quote": "דאינה מקודשת בשגגת הקדש לרבי מאיר"
+        "quote": "בשגגת הקדש לרבי מאיר"
        }
       },
       {
-       "claim": "Rashi: to benefit from it now, and an offering for misuse is owed",
+       "claim": "benefit and offering",
        "hebrew": {
         "src": "r",
         "lines": [
          52,
-         52
+         53
         ],
         "quote": "להנות מהן עתה וזה יתחייב בהן קרבן מעילה"
        }
@@ -4445,7 +3949,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 20-21 say \"he asked him\" and \"what about\", so the step is a question."
+     "note": "Rava puts a new question about the money to Rav Chisda."
     },
     {
      "path": "argumentFlow[s03-step-02].label",
@@ -4453,14 +3957,14 @@
      "value": "How would it become ordinary?",
      "claims": [
       {
-       "claim": "how would it become ordinary",
+       "claim": "How would it",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
-         23
+         22
         ],
-        "quote": "היאך יצאו לחולין"
+        "quote": "היאך יצאו"
        }
       }
      ],
@@ -4473,7 +3977,7 @@
      "value": "How would the money become ordinary?",
      "claims": [
       {
-       "claim": "line 22: how would the money become ordinary",
+       "claim": "Line 22 answer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4493,14 +3997,14 @@
      "value": "Rav Chisda",
      "claims": [
       {
-       "claim": "Rav Chisda, who was asked, replies",
+       "claim": "Rav Chisda replies",
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
+         21,
          22
         ],
-        "quote": "מרב חסדא אשה אין מתקדשת מעות מהו שיצאו לחולין אמר ליה"
+        "quote": "אמר ליה אשה אין מתקדשת"
        }
       }
      ],
@@ -4513,7 +4017,7 @@
      "value": "A woman is not betrothed; how would the money become ordinary? Rashi explains: by what would it leave the Temple's possession, since their words do not stand?",
      "claims": [
       {
-       "claim": "a woman is not betrothed, how would the money become ordinary",
+       "claim": "Woman not betrothed so how",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4524,7 +4028,7 @@
        }
       },
       {
-       "claim": "Rashi: by what would it leave the Temple's possession",
+       "claim": "Rashi: leaving Temple possession",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4532,17 +4036,6 @@
          53
         ],
         "quote": "במה יצאו מרשות הקדש"
-       }
-      },
-      {
-       "claim": "Rashi: since their words do not stand",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         53,
-         53
-        ],
-        "quote": "אחרי שאין דבריהם קיימין"
        }
       }
      ],
@@ -4555,7 +4048,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "\"He said to him\" on lines 21-22 opens Rav Chisda's reply to Rava, so the step is an answer."
+     "note": "It answers Rava."
     },
     {
      "path": "argumentFlow[s03-step-03].label",
@@ -4563,7 +4056,7 @@
      "value": "What about a sale?",
      "claims": [
       {
-       "claim": "what about a sale",
+       "claim": "A sale",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4583,14 +4076,14 @@
      "value": "Rav Chiyya bar Avin asked",
      "claims": [
       {
-       "claim": "line 23: Rav Chiyya bar Avin asked",
+       "claim": "Line 23 Chiyya asked",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          23
         ],
-        "quote": "בעא מינה רב חייא בר אבין"
+        "quote": "רב חייא בר אבין"
        }
       }
      ],
@@ -4603,7 +4096,7 @@
      "value": "In a sale, what?",
      "claims": [
       {
-       "claim": "line 24: in a sale, what",
+       "claim": "Line 24 in a sale",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4623,14 +4116,14 @@
      "value": "Rav Chiyya bar Avin, to Rav Chisda",
      "claims": [
       {
-       "claim": "Rav Chiyya bar Avin asks Rav Chisda",
+       "claim": "Rav Chiyya bar Avin to Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "רב חייא בר אבין מרב חסדא"
+        "quote": "בעא מינה רב חייא בר אבין מרב חסדא"
        }
       }
      ],
@@ -4643,7 +4136,7 @@
      "value": "In a sale, what is the law? Rashi explains: if someone bought an object with consecrated money in error, according to Rabbi Meir, did he acquire it or not?",
      "claims": [
       {
-       "claim": "in a sale, what is the law",
+       "claim": "Sale law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4654,25 +4147,14 @@
        }
       },
       {
-       "claim": "Rashi: he bought an object with consecrated money in error, for Rabbi Meir",
+       "claim": "Rashi: bought object with consecrated money in error per Meir",
        "hebrew": {
         "src": "r",
         "lines": [
          54,
          54
         ],
-        "quote": "לקח החפץ במעות הקדש בשוגג לרבי מאיר"
-       }
-      },
-      {
-       "claim": "Rashi: did he acquire it or not",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         54,
-         54
-        ],
-        "quote": "קנה או לא קנה"
+        "quote": "לקח החפץ במעות הקדש בשוגג"
        }
       }
      ],
@@ -4685,7 +4167,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 23 says \"he asked him\" and line 24 \"in a sale, what\", so the step is a question."
+     "note": "A further question."
     },
     {
      "path": "argumentFlow[s03-step-04].label",
@@ -4693,14 +4175,14 @@
      "value": "A sale, too",
      "claims": [
       {
-       "claim": "in a sale too",
+       "claim": "A sale too",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "אף במכר לא קנה"
+        "quote": "אף במכר"
        }
       }
      ],
@@ -4713,7 +4195,7 @@
      "value": "In a sale, too, he did not acquire",
      "claims": [
       {
-       "claim": "line 24: in a sale too he did not acquire",
+       "claim": "Line 24 did not acquire",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4733,14 +4215,14 @@
      "value": "Rav Chisda",
      "claims": [
       {
-       "claim": "Rav Chisda replies to Rav Chiyya bar Avin",
+       "claim": "Chisda replies",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
+         24,
          24
         ],
-        "quote": "מרב חסדא במכר מאי אמר ליה"
+        "quote": "אמר ליה אף"
        }
       }
      ],
@@ -4750,21 +4232,21 @@
     {
      "path": "argumentFlow[s03-step-04].text",
      "class": "SEMANTIC",
-     "value": "In a sale, too, he did not acquire. Rashi explains that the money did not become ordinary, and that for Rabbi Meir there is misuse only when one eats consecrated food, and not when one spends consecrated money.",
+     "value": "In a sale, too, the buyer did not acquire. Rashi explains that the money did not become ordinary, and that for Rabbi Meir there is misuse only when one eats consecrated food, and not when one spends consecrated money.",
      "claims": [
       {
-       "claim": "in a sale too he did not acquire",
+       "claim": "Buyer did not acquire",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "אמר ליה אף במכר לא קנה"
+        "quote": "אף במכר לא קנה"
        }
       },
       {
-       "claim": "Rashi: the money did not become ordinary",
+       "claim": "Rashi: money not ordinary",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4775,25 +4257,14 @@
        }
       },
       {
-       "claim": "Rashi: for Rabbi Meir misuse is only with one who eats consecrated food",
+       "claim": "misuse only by eating",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
          56
         ],
-        "quote": "ואין מעילה לרבי מאיר בהקדשות אלא באוכל אוכלי הקדש"
-       }
-      },
-      {
-       "claim": "Rashi: not with one who spends consecrated money",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         56,
-         56
-        ],
-        "quote": "המוציא מעות הקדש אין לו מעילה"
+        "quote": "מעילה לרבי מאיר בהקדשות אלא"
        }
       }
      ],
@@ -4806,7 +4277,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rav Chisda's \"in a sale, too\" on line 24 replies to the question about a sale, so answer fits."
+     "note": "It answers the sale question."
     },
     {
      "path": "argumentFlow[s03-step-05].label",
@@ -4814,14 +4285,14 @@
      "value": "The storekeeper",
      "claims": [
       {
-       "claim": "the objection is about a storekeeper",
+       "claim": "Storekeeper",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "איתיביה חנוני"
+        "quote": "חנוני כבעל הבית"
        }
       }
      ],
@@ -4834,7 +4305,7 @@
      "value": "Like a householder: Rabbi Meir",
      "claims": [
       {
-       "claim": "line 25: like a householder, Rabbi Meir",
+       "claim": "Line 25 Meir",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4854,14 +4325,14 @@
      "value": "Like a money changer: Rabbi Yehuda",
      "claims": [
       {
-       "claim": "line 26: like a money changer, Rabbi Yehuda",
+       "claim": "Line 26 Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          26
         ],
-        "quote": "יהודה אומר חנוני כשולחני"
+        "quote": "חנוני כשולחני"
        }
       }
      ],
@@ -4874,36 +4345,14 @@
      "value": "Rav Chiyya bar Avin, citing Rabbi Meir and Rabbi Yehuda",
      "claims": [
       {
-       "claim": "he objected to him: the asker of the line before is Rav Chiyya bar Avin",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         24
-        ],
-        "quote": "בעא מינה רב חייא בר אבין מרב חסדא"
-       }
-      },
-      {
-       "claim": "the objection follows directly",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         25
-        ],
-        "quote": "לא קנה איתיביה"
-       }
-      },
-      {
-       "claim": "he cites Rabbi Meir and Rabbi Yehuda",
+       "claim": "Chiyya objects from Meir and Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
-         26
+         25
         ],
-        "quote": "דברי ר\"מ ר' יהודה אומר"
+        "quote": "איתיביה חנוני"
        }
       }
      ],
@@ -4913,44 +4362,60 @@
     {
      "path": "argumentFlow[s03-step-05].text",
      "class": "SEMANTIC",
-     "value": "He raised an objection to him: a storekeeper is like a householder; these are the words of Rabbi Meir. Rabbi Yehuda says: a storekeeper is like a money changer. Rashi explains that this is a Mishnah about consecrated money that the Temple treasurer left with someone.",
+     "value": "He raised an objection to him: a storekeeper is like a householder; these are the words of Rabbi Meir. Rabbi Yehuda says: a storekeeper is like a money changer. Rashi explains that this is a Mishnah about consecrated money that the Temple treasurer left with someone. The dispute decides who committed misuse if the storekeeper spent it. Rashi explains that if he is like a householder, he did and not the treasurer, and if he is like a money changer, the treasurer did.",
      "claims": [
       {
-       "claim": "he raised an objection: like a householder, Rabbi Meir",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "איתיביה חנוני כבעל הבית דברי ר\"מ"
-       }
-      },
-      {
-       "claim": "Rabbi Yehuda: like a money changer",
+       "claim": "The dispute",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          26
         ],
-        "quote": "ר' יהודה אומר חנוני כשולחני"
+        "quote": "חנוני כבעל הבית דברי ר\"מ ר' יהודה אומר חנוני כשולחני"
        }
       },
       {
-       "claim": "Rashi: this is a Mishnah about the treasurer who leaves money with someone",
+       "claim": "Rashi: treasurer's money deposited",
        "hebrew": {
         "src": "r",
         "lines": [
          57,
          58
         ],
-        "quote": "משנה היא במעילה גזבר המפקיד מעות"
+        "quote": "גזבר המפקיד מעות"
+       }
+      },
+      {
+       "claim": "householder: he and not treasurer",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "מעל בעה\"ב ולא"
+       }
+      },
+      {
+       "claim": "money changer: treasurer",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         65,
+         65
+        ],
+        "quote": "כשולחני הוא ומעל גזבר"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "",
+     "defect": "S3: 'if he is like a money changer, the treasurer did' holds only for loose money (Rashi: tied money makes the money changer liable), and the step does not say the money is loose.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Hebrew: חנוני כשולחני. The step does not add that the rule about a money changer is for loose money; the topic's learning blocker mentions it. Logged."
+     }
     },
     {
      "path": "argumentFlow[s03-step-05].type",
@@ -4958,7 +4423,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Line 25 opens with \"he raised an objection to him\", so objection fits."
+     "note": "It raises an objection."
     },
     {
      "path": "argumentFlow[s03-step-06].label",
@@ -4966,7 +4431,7 @@
      "value": "If he spent it, there is misuse",
      "claims": [
       {
-       "claim": "if he spent it there is misuse",
+       "claim": "If spent there is misuse",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4986,14 +4451,14 @@
      "value": "They disagree only about this",
      "claims": [
       {
-       "claim": "line 27: they disagree only about this",
+       "claim": "Line 27 only about this",
        "hebrew": {
         "src": "g",
         "lines": [
-         27,
+         26,
          27
         ],
-        "quote": "מיפלגי אלא דמר סבר"
+        "quote": "עד כאן לא קא מיפלגי"
        }
       }
      ],
@@ -5006,7 +4471,7 @@
      "value": "But for everyone",
      "claims": [
       {
-       "claim": "line 28: but for everyone",
+       "claim": "Line 28 for everyone",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5026,7 +4491,7 @@
      "value": "If he spent it, there is misuse",
      "claims": [
       {
-       "claim": "line 29: if he spent it there is misuse",
+       "claim": "Line 29 if spent misuse",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5046,25 +4511,14 @@
      "value": "Rav Chiyya bar Avin",
      "claims": [
       {
-       "claim": "the inference continues the objection he raised",
+       "claim": "Part of Chiyya's objection",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
          25
         ],
-        "quote": "איתיביה חנוני"
-       }
-      },
-      {
-       "claim": "the objector is the one who asked about a sale",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "רב חייא בר אבין"
+        "quote": "איתיביה"
        }
       }
      ],
@@ -5077,56 +4531,34 @@
      "value": "They disagree only about whether a storekeeper is like a money changer or like a householder. But for everyone, if he spent it there is misuse. Rashi explains: one of them committed misuse, so for Rabbi Meir the sale took effect, for if he did not acquire, how did the money become ordinary?",
      "claims": [
       {
-       "claim": "they disagree only about money changer or householder",
+       "claim": "Dispute only on this",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
          28
         ],
-        "quote": "עד כאן לא קא מיפלגי אלא דמר סבר חנוני כשולחני ומר סבר חנוני כבעל הבית"
+        "quote": "עד כאן לא קא מיפלגי אלא דמר סבר חנוני כשולחני"
        }
       },
       {
-       "claim": "for everyone if he spent it there is misuse",
+       "claim": "for all misuse",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          29
         ],
-        "quote": "אבל דכולי עלמא אם הוציא מעל"
+        "quote": "דכולי עלמא אם הוציא מעל"
        }
       },
       {
-       "claim": "Rashi: one of them committed misuse",
+       "claim": "Rashi: sale took effect else how ordinary",
        "hebrew": {
         "src": "r",
         "lines": [
          63,
-         63
-        ],
-        "quote": "מעל אחד מהם"
-       }
-      },
-      {
-       "claim": "Rashi: so in a sale for Rabbi Meir he acquired",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         63,
-         63
-        ],
-        "quote": "אלמא במכר לר' מאיר קנה"
-       }
-      },
-      {
-       "claim": "Rashi: if he did not acquire, how did the money become ordinary",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         63,
-         63
+         64
         ],
         "quote": "דאם לא קנה היאך יצאו מעות לחולין"
        }
@@ -5141,7 +4573,7 @@
      "value": "inference",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "\"They disagree only ... but for everyone\" on lines 26-29 draws an agreed point out of the dispute, so inference fits."
+     "note": "It draws a conclusion from the dispute, an inference."
     },
     {
      "path": "argumentFlow[s03-step-07].label",
@@ -5149,14 +4581,14 @@
      "value": "Speaking according to Rabbi Yehuda",
      "claims": [
       {
-       "claim": "speaking according to Rabbi Yehuda",
+       "claim": "Per Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         30
+         29
         ],
-        "quote": "לדבריו דר' יהודה קאמר"
+        "quote": "לדבריו דר' יהודה"
        }
       }
      ],
@@ -5169,7 +4601,7 @@
      "value": "According to Rabbi Yehuda",
      "claims": [
       {
-       "claim": "line 29: according to Rabbi Yehuda",
+       "claim": "Line 29 per Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5189,14 +4621,14 @@
      "value": "For me, there is no misuse",
      "claims": [
       {
-       "claim": "line 30: for me there is no misuse",
+       "claim": "Line 30 no misuse for me",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
+        "quote": "נמי לא מעל"
        }
       }
      ],
@@ -5209,14 +4641,14 @@
      "value": "Concede to me",
      "claims": [
       {
-       "claim": "line 31: concede to me",
+       "claim": "Line 31 concede",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          31
         ],
-        "quote": "אודי לי מיהא"
+        "quote": "אודי לי"
        }
       }
      ],
@@ -5229,7 +4661,7 @@
      "value": "Gemara, explaining Rabbi Meir",
      "claims": [
       {
-       "claim": "the Gemara explains how Rabbi Meir spoke",
+       "claim": "The Gemara explains Meir",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5246,39 +4678,28 @@
     {
      "path": "argumentFlow[s03-step-07].text",
      "class": "SEMANTIC",
-     "value": "Rabbi Meir spoke according to the words of Rabbi Yehuda: \"For me, even if he spent it there is no misuse. But for you, at least concede to me that a storekeeper is like a householder\".",
+     "value": "Rabbi Meir spoke according to the words of Rabbi Yehuda: \"For me, even if he spent it there is no misuse. But for you, at least concede to me that a storekeeper is like a householder\". Rashi explains that for Rabbi Meir himself there is misuse only with food and not with money. So his words about the storekeeper do not show that for him a sale takes effect.",
      "claims": [
       {
-       "claim": "Rabbi Meir spoke according to Rabbi Yehuda",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         30
-        ],
-        "quote": "רבי מאיר לדבריו דר' יהודה קאמר"
-       }
-      },
-      {
-       "claim": "for me even if he spent it there is no misuse",
+       "claim": "For me no misuse, concede householder",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
-         30
+         32
         ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
+        "quote": "לדידי אם הוציא נמי לא מעל אלא לדידך אודי לי מיהא דחנוני כבעל"
        }
       },
       {
-       "claim": "for you, at least concede that a storekeeper is like a householder",
+       "claim": "Rashi: misuse only food",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         31,
-         32
+         64,
+         64
         ],
-        "quote": "אלא לדידך אודי לי מיהא דחנוני כבעל הבית"
+        "quote": "שאין מעילה במעות אלא באוכלין"
        }
       }
      ],
@@ -5291,7 +4712,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Lines 29-32 remove the objection by re-reading Rabbi Meir's words, so answer fits."
+     "note": "It answers the objection."
     },
     {
      "path": "argumentFlow[s03-step-08].label",
@@ -5299,7 +4720,7 @@
      "value": "No, like a money changer",
      "claims": [
       {
-       "claim": "no, like a money changer",
+       "claim": "No, money changer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5319,14 +4740,14 @@
      "value": "No, like a money changer",
      "claims": [
       {
-       "claim": "line 32: no, like a money changer",
+       "claim": "Line 32 no",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          32
         ],
-        "quote": "ליה לא כשולחני"
+        "quote": "ואמר ליה לא כשולחני"
        }
       }
      ],
@@ -5339,25 +4760,14 @@
      "value": "Gemara, explaining Rabbi Yehuda",
      "claims": [
       {
-       "claim": "Rabbi Yehuda's reply, as the Gemara sets it out",
+       "claim": "Gemara voicing Yehuda's reply",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          32
         ],
-        "quote": "ואמר ליה לא כשולחני"
-       }
-      },
-      {
-       "claim": "Rashi names Rabbi Yehuda as the one who replies",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         65,
-         65
-        ],
-        "quote": "וא\"ל ר' יהודה לא מודינא לך"
+        "quote": "ואמר ליה"
        }
       }
      ],
@@ -5370,7 +4780,7 @@
      "value": "And Rabbi Yehuda said to Rabbi Meir: \"No, like a money changer\". Rashi explains that the treasurer is then the one who committed misuse, because he knows that a storekeeper constantly needs money to buy goods.",
      "claims": [
       {
-       "claim": "he said to him no, like a money changer",
+       "claim": "Yehuda: no, like money changer",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5381,36 +4791,14 @@
        }
       },
       {
-       "claim": "the speaker is Rabbi Yehuda",
+       "claim": "Rashi: treasurer misused knowing storekeeper needs money",
        "hebrew": {
         "src": "r",
         "lines": [
          65,
          65
         ],
-        "quote": "וא\"ל ר' יהודה"
-       }
-      },
-      {
-       "claim": "Rashi: the treasurer committed misuse",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         65,
-         65
-        ],
-        "quote": "כשולחני הוא ומעל גזבר"
-       }
-      },
-      {
-       "claim": "Rashi: he knows that the storekeeper constantly needs money to buy goods",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         65,
-         65
-        ],
-        "quote": "דמידע ידע דצריך תמיד למעות לקנות סחורה"
+        "quote": "ומעל גזבר דמידע ידע דצריך תמיד למעות"
        }
       }
      ],
@@ -5423,7 +4811,7 @@
      "value": "rejection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rabbi Yehuda says \"no\" on line 32 to the concession Rabbi Meir asked for, so rejection fits."
+     "note": "Yehuda refuses the concession, a rejection."
     },
     {
      "path": "argumentFlow[s03-step-09].label",
@@ -5431,7 +4819,7 @@
      "value": "Rav begins",
      "claims": [
       {
-       "claim": "Rav begins to speak",
+       "claim": "Rav begins",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5451,7 +4839,7 @@
      "value": "Rav said",
      "claims": [
       {
-       "claim": "line 32: Rav said",
+       "claim": "Line 32 Rav said",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5471,14 +4859,14 @@
      "value": "Rav",
      "claims": [
       {
-       "claim": "the speaker is Rav",
+       "claim": "Rav",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
-         33
+         32
         ],
-        "quote": "אמר רב חזרנו"
+        "quote": "אמר רב"
        }
       }
      ],
@@ -5491,215 +4879,7 @@
      "value": "Rav said: his statement begins here and continues on the next amud.",
      "claims": [
       {
-       "claim": "Rav said, and his statement begins here",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         32
-        ],
-        "quote": "כשולחני אמר רב"
-       }
-      },
-      {
-       "claim": "only its catchword follows, so it continues on the next amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         33
-        ],
-        "quote": "רב חזרנו"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s03-step-09].type",
-     "class": "METADATA",
-     "value": "transition",
-     "claims": [],
-     "importsNextDafConclusion": false,
-     "note": "Line 32 leaves the storekeeper dispute and only opens Rav's statement, so transition fits."
-    },
-    {
-     "path": "difficulty",
-     "class": "METADATA",
-     "value": "advanced",
-     "claims": [],
-     "importsNextDafConclusion": false,
-     "note": "The objection needs a Mishnah known only from Rashi and an argument made on the other side's view, so advanced fits."
-    },
-    {
-     "path": "display.hint",
-     "class": "SEMANTIC",
-     "value": "If consecrated money is handed over and the betrothal or the sale does not work, has anything changed about the money?",
-     "claims": [
-      {
-       "claim": "the betrothal does not work",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         21
-        ],
-        "quote": "אשה אין מתקדשת מעות מהו"
-       }
-      },
-      {
-       "claim": "the sale does not work",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "אף במכר לא קנה"
-       }
-      },
-      {
-       "claim": "has the money changed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
-         23
-        ],
-        "quote": "היאך יצאו לחולין"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "display.title",
-     "class": "SEMANTIC",
-     "value": "If the betrothal fails, does the consecrated money become ordinary?",
-     "claims": [
-      {
-       "claim": "if the betrothal fails does the money become ordinary",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         21
-        ],
-        "quote": "אשה אין מתקדשת מעות מהו שיצאו לחולין"
-       }
-      },
-      {
-       "claim": "the money is consecrated money",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         51,
-         51
-        ],
-        "quote": "דאינה מקודשת בשגגת הקדש"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "display.whats",
-     "class": "SEMANTIC",
-     "value": "Rava asks Rav Chisda: a woman is not betrothed, but does the money become ordinary? Rav Chisda answers: if the woman is not betrothed, how would the money become ordinary? Rav Chiyya bar Avin asks him about a sale, and he answers that in a sale, too, he did not acquire. An objection is raised from a dispute about whether a storekeeper is like a householder or like a money changer: everyone there seems to agree that if he spent the money, there is misuse of consecrated property. The Gemara answers that Rabbi Meir was speaking according to Rabbi Yehuda's view, and that for himself there is no misuse even if he spent it. The amud ends as a statement of Rav begins.",
-     "claims": [
-      {
-       "claim": "Rava asks Rav Chisda whether the money becomes ordinary",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         21
-        ],
-        "quote": "בעא מיניה רבא מרב חסדא אשה אין מתקדשת מעות מהו שיצאו לחולין"
-       }
-      },
-      {
-       "claim": "Rav Chisda: how would it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         23
-        ],
-        "quote": "אמר ליה אשה אין מתקדשת מעות היאך יצאו לחולין"
-       }
-      },
-      {
-       "claim": "Rav Chiyya bar Avin asks about a sale",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         24
-        ],
-        "quote": "בעא מינה רב חייא בר אבין מרב חסדא במכר מאי"
-       }
-      },
-      {
-       "claim": "in a sale too he did not acquire",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "אף במכר לא קנה"
-       }
-      },
-      {
-       "claim": "objection from the storekeeper dispute",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         26
-        ],
-        "quote": "איתיביה חנוני כבעל הבית דברי ר\"מ ר' יהודה אומר חנוני כשולחני"
-       }
-      },
-      {
-       "claim": "everyone agrees that if he spent it there is misuse",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         29
-        ],
-        "quote": "אבל דכולי עלמא אם הוציא מעל"
-       }
-      },
-      {
-       "claim": "Rabbi Meir spoke according to Rabbi Yehuda's view",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         30
-        ],
-        "quote": "רבי מאיר לדבריו דר' יהודה קאמר"
-       }
-      },
-      {
-       "claim": "for himself there is no misuse even if he spent it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
-       }
-      },
-      {
-       "claim": "a statement of Rav begins at the end",
+       "claim": "His statement starts and continues",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5714,30 +4894,35 @@
      "note": ""
     },
     {
-     "path": "learning.ahaMoment",
+     "path": "argumentFlow[s03-step-09].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A new statement starts, a transition."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A question chain with an objection from a Mishnah and a two-sided resolution is advanced."
+    },
+    {
+     "path": "display.hint",
      "class": "SEMANTIC",
-     "value": "Rabbi Meir's words about the storekeeper are read as said for Rabbi Yehuda's view and not for his own.",
+     "value": "If consecrated money is handed over and the betrothal or the sale does not work, has anything changed about the money?",
      "claims": [
       {
-       "claim": "Rabbi Meir spoke for Rabbi Yehuda's view",
+       "claim": "The money stays as it was since nothing took effect",
        "hebrew": {
         "src": "g",
         "lines": [
-         29,
-         29
+         22,
+         22
         ],
-        "quote": "רבי מאיר לדבריו דר' יהודה"
-       }
-      },
-      {
-       "claim": "it is not his own view",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
+        "quote": "אשה אין מתקדשת מעות היאך יצאו"
        }
       }
      ],
@@ -5745,107 +4930,12 @@
      "note": ""
     },
     {
-     "path": "learning.coreMove",
+     "path": "display.title",
      "class": "SEMANTIC",
-     "value": "The Gemara reads Rabbi Meir's words as an argument within Rabbi Yehuda's view: \"For me, even if he spent it there is no misuse; but for you, at least concede to me that a storekeeper is like a householder\".",
+     "value": "If the betrothal fails, does the consecrated money become ordinary?",
      "claims": [
       {
-       "claim": "an argument within Rabbi Yehuda's view",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         30
-        ],
-        "quote": "לדבריו דר' יהודה קאמר"
-       }
-      },
-      {
-       "claim": "for me even if he spent it there is no misuse",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
-       }
-      },
-      {
-       "claim": "for you, concede that a storekeeper is like a householder",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
-         32
-        ],
-        "quote": "לדידך אודי לי מיהא דחנוני כבעל הבית"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "learning.coreTension",
-     "class": "SEMANTIC",
-     "value": "Rav Chisda says that a sale, too, does not take effect. But in the dispute about the storekeeper, everyone seems to agree that spending the money is misuse, and Rashi explains that this shows that for Rabbi Meir the sale does take effect.",
-     "claims": [
-      {
-       "claim": "Rav Chisda: a sale too does not take effect",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "אף במכר לא קנה"
-       }
-      },
-      {
-       "claim": "everyone agrees that spending is misuse",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         29
-        ],
-        "quote": "דכולי עלמא אם הוציא מעל"
-       }
-      },
-      {
-       "claim": "Rashi: so for Rabbi Meir the sale takes effect",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         63,
-         63
-        ],
-        "quote": "אלמא במכר לר' מאיר קנה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "learning.learnerQuestion",
-     "class": "SEMANTIC",
-     "value": "When consecrated money is given in error and the act it was given for has no effect, does the money stop being consecrated?",
-     "claims": [
-      {
-       "claim": "the money was given in error",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         51,
-         51
-        ],
-        "quote": "בשגגת הקדש לרבי מאיר"
-       }
-      },
-      {
-       "claim": "the act has no effect; does the money become ordinary",
+       "claim": "Does consecrated money become ordinary if betrothal fails",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5860,23 +4950,233 @@
      "note": ""
     },
     {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rava asks Rav Chisda: a woman is not betrothed, but does the money become ordinary? Rav Chisda answers: if the woman is not betrothed, how would the money become ordinary? Rav Chiyya bar Avin asks him about a sale, and he answers that in a sale, too, the buyer did not acquire. An objection is raised from a dispute about whether a storekeeper is like a householder or like a money changer: everyone there seems to agree that if he spent the money, there is misuse of consecrated property. The Gemara answers that Rabbi Meir was speaking according to Rabbi Yehuda's view, and that for himself there is no misuse even if he spent it. The amud ends as a statement of Rav begins.",
+     "claims": [
+      {
+       "claim": "Rava asks Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "בעא מיניה רבא מרב חסדא"
+       }
+      },
+      {
+       "claim": "woman not betrothed, does money become ordinary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מעות מהו שיצאו לחולין"
+       }
+      },
+      {
+       "claim": "how would it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "היאך יצאו"
+       }
+      },
+      {
+       "claim": "Chiyya bar Avin asks about a sale",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "במכר מאי"
+       }
+      },
+      {
+       "claim": "did not acquire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אף במכר לא קנה"
+       }
+      },
+      {
+       "claim": "storekeeper dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חנוני כבעל הבית דברי ר\"מ"
+       }
+      },
+      {
+       "claim": "all agree spending is misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דכולי עלמא אם הוציא מעל"
+       }
+      },
+      {
+       "claim": "Meir spoke per Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לדבריו דר' יהודה קאמר"
+       }
+      },
+      {
+       "claim": "for himself no misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "לדידי אם הוציא נמי לא מעל"
+       }
+      },
+      {
+       "claim": "Rav's statement begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir's words about the storekeeper are read as said for Rabbi Yehuda's view and not for his own.",
+     "claims": [
+      {
+       "claim": "Meir's words are for Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לדבריו דר' יהודה קאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara reads Rabbi Meir's words as an argument within Rabbi Yehuda's view: \"For me, even if he spent it there is no misuse; but for you, at least concede to me that a storekeeper is like a householder\".",
+     "claims": [
+      {
+       "claim": "Meir argues within Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לדבריו דר' יהודה קאמר לדידי אם הוציא נמי לא מעל אלא לדידך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda says that a sale, too, does not take effect. But in the dispute about the storekeeper, everyone seems to agree that spending the money is misuse, and Rashi explains that this shows that for Rabbi Meir the sale does take effect.",
+     "claims": [
+      {
+       "claim": "Sale too fails per Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אף במכר לא קנה"
+       }
+      },
+      {
+       "claim": "storekeeper dispute implies misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אבל דכולי עלמא אם הוציא מעל"
+       }
+      },
+      {
+       "claim": "Rashi: so sale takes effect for Meir",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         64
+        ],
+        "quote": "אלמא במכר לר' מאיר קנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When consecrated money is given in error and the act it was given for has no effect, does the money stop being consecrated?",
+     "claims": [
+      {
+       "claim": "Does failed act leave money consecrated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מהו שיצאו לחולין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "learning.learningBlocker",
      "class": "SEMANTIC",
      "value": "These lines do not explain the cases of the money changer and the householder. Rashi explains them: a money changer may use loose money left with him, and a householder may not use money left with him either way.",
      "claims": [
       {
-       "claim": "the lines only name the householder and the money changer",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         27,
-         28
-        ],
-        "quote": "חנוני כשולחני ומר סבר חנוני כבעל הבית"
-       }
-      },
-      {
-       "claim": "Rashi: a money changer may use loose money",
+       "claim": "Rashi explains loose money for money changer",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5887,14 +5187,14 @@
        }
       },
       {
-       "claim": "Rashi: a householder may not use it either way",
+       "claim": "householder may not either way",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "בעה\"ב בין כך ובין כך לא ישתמש בהן"
+        "quote": "בין כך ובין כך לא ישתמש"
        }
       }
      ],
@@ -5907,14 +5207,14 @@
      "value": "\"The woman is not betrothed; how would the money become ordinary?\"",
      "claims": [
       {
-       "claim": "the woman is not betrothed, how would the money become ordinary",
+       "claim": "How would money become ordinary",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
-         23
+         22
         ],
-        "quote": "אשה אין מתקדשת מעות היאך יצאו לחולין"
+        "quote": "אין מתקדשת מעות היאך"
        }
       }
      ],
@@ -5927,29 +5227,18 @@
      "value": "The objection is answered: Rabbi Meir was speaking according to Rabbi Yehuda. Rav's statement, which begins on the last line, continues on the next amud.",
      "claims": [
       {
-       "claim": "Rabbi Meir was speaking according to Rabbi Yehuda",
+       "claim": "Answered: speaking per Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         30
+         29
         ],
-        "quote": "רבי מאיר לדבריו דר' יהודה קאמר"
+        "quote": "רבי מאיר לדבריו"
        }
       },
       {
-       "claim": "Rav's statement begins on the last line",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         32
-        ],
-        "quote": "אמר רב"
-       }
-      },
-      {
-       "claim": "the catchword shows it continues",
+       "claim": "Rav's statement continues",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5969,25 +5258,14 @@
      "value": "For Rav Chisda, the money depends on the betrothal: if the woman is not betrothed, the money does not become ordinary.",
      "claims": [
       {
-       "claim": "Rav Chisda: no betrothal, so the money does not become ordinary",
+       "claim": "Money depends on betrothal",
        "hebrew": {
         "src": "g",
         "lines": [
-         22,
-         23
+         21,
+         22
         ],
-        "quote": "אשה אין מתקדשת מעות היאך יצאו לחולין"
-       }
-      },
-      {
-       "claim": "Rashi: nothing takes it out of the Temple's possession",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         53,
-         53
-        ],
-        "quote": "במה יצאו מרשות הקדש אחרי שאין דבריהם קיימין"
+        "quote": "אשה אין מתקדשת מעות היאך"
        }
       }
      ],
@@ -6000,7 +5278,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The takeaway states the principle behind Rav Chisda's reply on line 22, that the money follows the betrothal, so conceptual fits."
+     "note": "It is about how a transfer relates to its purpose, a conceptual point."
     },
     {
      "path": "misconceptions[0].correction",
@@ -6008,18 +5286,18 @@
      "value": "The Gemara answers that he spoke according to Rabbi Yehuda. For himself, even if the storekeeper spent it there is no misuse.",
      "claims": [
       {
-       "claim": "he spoke according to Rabbi Yehuda",
+       "claim": "He spoke per Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         30
+         29
         ],
-        "quote": "מאיר לדבריו דר' יהודה קאמר"
+        "quote": "לדבריו דר' יהודה"
        }
       },
       {
-       "claim": "for himself even if he spent it there is no misuse",
+       "claim": "for himself no misuse even if spent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6039,7 +5317,7 @@
      "value": "Rabbi Meir's statement that a storekeeper is like a householder shows that in his own view spending consecrated money is misuse.",
      "claims": [
       {
-       "claim": "Rabbi Meir says a storekeeper is like a householder",
+       "claim": "Meir's householder statement could seem to imply misuse for him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6047,17 +5325,6 @@
          25
         ],
         "quote": "חנוני כבעל הבית דברי ר\"מ"
-       }
-      },
-      {
-       "claim": "the error: that this shows his own view, against his words for me",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
        }
       }
      ],
@@ -6070,23 +5337,23 @@
      "value": "Misuse (me'ilah) is the wrong use of consecrated property. Rashi speaks of an offering that is brought for it.",
      "claims": [
       {
-       "claim": "misuse is spoken of when consecrated money is spent",
+       "claim": "Misuse is wrongful use of consecrated property",
        "hebrew": {
         "src": "r",
         "lines": [
-         63,
-         63
+         55,
+         56
         ],
-        "quote": "המוציא מעות הקדש מעל"
+        "quote": "מעילה לרבי מאיר בהקדשות"
        }
       },
       {
-       "claim": "Rashi: an offering is brought for it",
+       "claim": "Rashi mentions an offering",
        "hebrew": {
         "src": "r",
         "lines": [
          52,
-         52
+         53
         ],
         "quote": "יתחייב בהן קרבן מעילה"
        }
@@ -6098,10 +5365,10 @@
     {
      "path": "quizSeeds[0].answer",
      "class": "SEMANTIC",
-     "value": "In a sale, too, he did not acquire.",
+     "value": "In a sale, too, the buyer did not acquire.",
      "claims": [
       {
-       "claim": "in a sale too he did not acquire",
+       "claim": "Did not acquire",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6121,25 +5388,14 @@
      "value": "What does Rav Chisda answer about someone who buys with consecrated money?",
      "claims": [
       {
-       "claim": "Rav Chisda is asked about a sale",
+       "claim": "Chisda on buying with consecrated money",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "מרב חסדא במכר מאי"
-       }
-      },
-      {
-       "claim": "Rashi: buying with consecrated money",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         54,
-         54
-        ],
-        "quote": "לקח החפץ במעות הקדש"
+        "quote": "במכר מאי"
        }
       }
      ],
@@ -6152,14 +5408,14 @@
      "value": "In a sale, too, he did not acquire",
      "claims": [
       {
-       "claim": "line 24: in a sale too he did not acquire",
+       "claim": "Line 24 has the answer",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "במכר לא קנה"
+        "quote": "אף במכר לא קנה"
        }
       }
      ],
@@ -6172,18 +5428,18 @@
      "value": "He was speaking according to Rabbi Yehuda's view, asking him at least to concede that a storekeeper is like a householder.",
      "claims": [
       {
-       "claim": "he was speaking according to Rabbi Yehuda's view",
+       "claim": "Per Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         30
+         29
         ],
-        "quote": "לדבריו דר' יהודה קאמר"
+        "quote": "לדבריו דר' יהודה"
        }
       },
       {
-       "claim": "he asks him to concede at least this",
+       "claim": "concede storekeeper like householder",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6203,25 +5459,14 @@
      "value": "How does the Gemara explain that Rabbi Meir argued about the storekeeper if he himself holds that there is no misuse when the money is spent?",
      "claims": [
       {
-       "claim": "he himself holds there is no misuse when it is spent",
+       "claim": "How Meir argued though holds no misuse",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "לדידי אם הוציא נמי לא מעל"
-       }
-      },
-      {
-       "claim": "he argued about the storekeeper",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "חנוני כבעל הבית דברי ר\"מ"
+        "quote": "לדידי אם הוציא"
        }
       }
      ],
@@ -6234,7 +5479,7 @@
      "value": "According to Rabbi Yehuda",
      "claims": [
       {
-       "claim": "line 29: according to Rabbi Yehuda",
+       "claim": "Line 29 according to Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6254,7 +5499,7 @@
      "value": "Concede to me",
      "claims": [
       {
-       "claim": "line 31: concede to me",
+       "claim": "Line 31 concede to me",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6274,25 +5519,25 @@
      "value": "It discusses the reason that a woman is not betrothed by an error with consecrated property for Rabbi Meir.",
      "claims": [
       {
-       "claim": "the starting point shared with that topic: a woman is not betrothed",
+       "claim": "The earlier topic treats why she is not betrothed, which this one assumes",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "רבא מרב חסדא אשה אין מתקדשת"
+        "quote": "אשה אין מתקדשת"
        }
       },
       {
-       "claim": "Rashi: by an error with consecrated property, for Rabbi Meir",
+       "claim": "under Meir for an error with consecrated property",
        "hebrew": {
         "src": "r",
         "lines": [
          51,
          51
         ],
-        "quote": "דאינה מקודשת בשגגת הקדש לרבי מאיר"
+        "quote": "בשגגת הקדש לרבי מאיר"
        }
       }
      ],
@@ -6305,25 +5550,14 @@
      "value": "A storekeeper between a householder and a money changer, with the question of which one he is like",
      "claims": [
       {
-       "claim": "a storekeeper like a householder",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "חנוני כבעל הבית"
-       }
-      },
-      {
-       "claim": "or like a money changer",
+       "claim": "A storekeeper between householder and money changer",
        "hebrew": {
         "src": "g",
         "lines": [
          26,
-         26
+         28
         ],
-        "quote": "חנוני כשולחני"
+        "quote": "דמר סבר חנוני כשולחני ומר סבר חנוני כבעל הבית"
        }
       }
      ],
@@ -6336,7 +5570,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item places the storekeeper between the two he is compared with on lines 25-28, so contrast fits."
+     "note": "Two comparisons for one man make a contrast."
     },
     {
      "path": "visualizableElements[1].item",
@@ -6344,36 +5578,14 @@
      "value": "Consecrated coins handed to a woman, with the question whether they have become ordinary coins",
      "claims": [
       {
-       "claim": "coins given for a betrothal that failed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         21
-        ],
-        "quote": "אשה אין מתקדשת מעות"
-       }
-      },
-      {
-       "claim": "have they become ordinary",
+       "claim": "Consecrated coins and the question whether ordinary",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
          21
         ],
-        "quote": "מהו שיצאו לחולין"
-       }
-      },
-      {
-       "claim": "they are consecrated",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         51,
-         51
-        ],
-        "quote": "בשגגת הקדש"
+        "quote": "מעות מהו שיצאו לחולין"
        }
       }
      ],
@@ -6386,7 +5598,7 @@
      "value": "object",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item pictures the coins (ma'ot) that lines 21-22 ask about, so object fits."
+     "note": "Coins are a physical thing, so an object."
     }
    ]
   }
