@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-8a-c8",
+ "daf": "8a",
+ "pageReading": "Lines 1-4: the kal v'chomer from the tzitz (one Name) to tefillin (many) is completed. 4-6: for R. Shimon, what of 'al mitzcho v'nasa'? To fix its place. 6-8: R. Yehuda learns the place from 'al mitzcho', and so can R. Shimon. 8-11: then 'al mitzcho v'nasa' teaches fit for the forehead, excluding a broken tzitz. 11-13: R. Yehuda learns that from metzach/mitzcho; R. Shimon does not. 14-21: baraita on sprinkling: R. Meir all seven for both priests, R. Yosei third and seventh for both, R. Chanina Segan splits. 21-26: dechuya versus hutra proposed and rejected. 26-35: immersion at its time proposed and rejected from the baraita on the Name written on the flesh. 35-36: R. Meir compares sprinkling to immersion, R. Yosei does not. 36-39: R. Chanina does not compare; the parah priest is an added stringency. 39-41: whose view is the baraita 'there is no difference'; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2, claim resting on lines outside the topic range",
+   "quote": "In this sugya the sprinkling dispute is not about dechuya vs. hutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+   },
+   "problem": "The sprinkling dispute is the next topic (lines 14 to 41). This topic (lines 1 to 13) is about the verses for the tzitz and has no sprinkling in it.",
+   "fix": "Delete the sentence about the sprinkling dispute from both fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rav Huna (statement begun on 7b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ההוא לקבוע לו מקום הוא דאתא"
+   },
+   "problem": "This is the Gemara's own answer to its question about R. Shimon. Rabbah bar Rav Huna's statement ended with 'all the more so' on line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three tanaim disagree here about whether a broken tzitz atones",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לאפוקי נשבר הציץ דלא מרצה ולר' יהודה נשבר הציץ מנא ליה"
+   },
+   "problem": "Only two tanaim, R. Shimon and R. Yehuda, are discussed here; the field's next sentence says 'both'.",
+   "fix": "the two tanaim disagree here about whether a broken tzitz atones"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states R. Yosei: sprinkling at its time is not a mitzva.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לא מקשינן. הזאה בזמנה לאו מצוה היא וכי כתיב שלישי ושביעי שלא"
+   },
+   "problem": "The Gemara says only that R. Yosei does not compare sprinkling to immersion. That sprinkling at its time is therefore not a mitzva, and what 'third and seventh' means, is Rashi's explanation.",
+   "fix": "Rashi explains R. Yosei: sprinkling at its time is not a mitzva."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversing word accepts / rejects",
+   "quote": "the Gemara accepts the dechuya/hutra explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "ותסברא אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+   },
+   "problem": "The Gemara rejects that explanation for the very reason the sentence gives.",
+   "fix": "the Gemara rejects the dechuya/hutra explanation"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לעולם לא מקיש וכהן השורף את הפרה מעלה בעלמא"
+   },
+   "problem": "No halacha is stated on this amud, R. Shimon is not a party to the sprinkling dispute, and the topic's own resolution says that no halachic ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversing word permitted / forbidden",
+   "quote": "it is forbidden (hetter) for the community",
+   "hebrew": {
+    "src": "r",
+    "lines": 7,
+    "quote": "יוסי סבר היתר היא בציבור"
+   },
+   "problem": "'Hetter' means permitted. The English says the opposite.",
+   "fix": "it is permitted (hetter) for the community"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and that he wait between sprinkling and sprinkling",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "בזמנה מצוה. דכתי' [במדבר יט] וחטאו"
+   },
+   "problem": "This is the English of Rashi line 32. The line says: 'at its time is a mitzvah', as it is written (Numbers 19) 'and he shall purify him'.",
+   "fix": "at its time is a mitzvah' - as it is written [Numbers 19]: 'and he shall purify him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at its time is a mitzvah' - as it is written [Numbers 19]: 'and he shall purify him",
+   "hebrew": {
+    "src": "r",
+    "lines": 32,
+    "quote": "יקדים וישהה בין הזאה להזאה"
+   },
+   "problem": "This is the English of Rashi line 11. The line says that he wait between one sprinkling and the next. As it stands, the comment on R. Yosei appears to say the sprinkling is a mitzvah at its time.",
+   "fix": "and that he wait between sprinkling and sprinkling"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "We do say immersion at its time",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "לא אמרינן טבילה בזמנה"
+   },
+   "problem": "The Hebrew quotes 'we do not say'. The English says the opposite.",
+   "fix": "'We do not say immersion at its time"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-008a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, bold word not in the Hebrew",
+   "quote": "then <b>descends and immerses,</b> allowing the water to penetrate",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-008a-l28",
+    "quote": "כּוֹרֵךְ עָלָיו גֶּמִי וְטוֹבֵל"
+   },
+   "problem": "The Hebrew of the first tanna says only 'and immerses'; 'descends' stands only in R. Yosei's words, yet it is bold here as if translated.",
+   "fix": "and then <b>immerses,</b>"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-008a-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, bold words not in the Hebrew",
+   "quote": "Actually, Rabbi Ḥanina, the deputy</b> High <b>Priest, does not equate",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-008a-l38",
+    "quote": "לְעוֹלָם לָא מַקֵּישׁ"
+   },
+   "problem": "The Hebrew does not name him here; the name is a correct clarification but is bold as if translated.",
+   "fix": "<b>Actually,</b> Rabbi Ḥanina, the deputy High Priest, <b>does not equate</b>"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 322,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's outside references (Kiddushin 62a, Shabbat 120b) were not looked up."
+ ]
+}

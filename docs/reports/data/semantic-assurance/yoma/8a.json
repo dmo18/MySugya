@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "8a",
- "candidateFingerprint": "a8c4fcc06f913b7b6a407993659e04bcac3bdfd1fce397dfaff391e8222b8299",
+ "candidateFingerprint": "e5f9ae9ed61664a37c6a564eddc39bd063dd1adfeaf166b7a3e91ed5fe46a2b2",
  "layerFingerprints": {
-  "writeup": "60ddf8c3697b5fc3e71f6d3a7f97d8a8b63c000706ebda9b55ef784215989b3f",
+  "writeup": "49868bd7a684328cea76140f8629f91da1f323e7f613dce8e64560003024a314",
   "rashiEn": "4459c437224014910da5136964f70c199ac8326a46a7cc5a4b250015118cb090",
   "rashiLink": "3eb2f06fc23887509d706205a39f017a84cb246377dbece2824a130247e70587",
   "segmentEn": "c6aa9dcd3541e88e032735f07ec477f21c0372ca349311841f778c9b98dc7bfe",
@@ -251,8 +251,7 @@
     "handback": "761bd6d1a37eeeb2d408c7c0960b90f6f5b678ff69d7ebe3f31c810c9045c7e7"
    },
    "ledgerEntries": 178,
-   "ledgerClaims": 346,
-   "ledgerCheck": "PASS"
+   "ledgerClaims": 346
   },
   {
    "reviewId": "mc1-8a-l4",
@@ -275,17 +274,88 @@
     "handback": "841fd952d825ff832ccae6c60a91bae6e9076ee138a4bc7b6f3194302bcd6f99"
    },
    "ledgerEntries": 178,
-   "ledgerClaims": 314,
+   "ledgerClaims": 314
+  },
+  {
+   "reviewId": "mc1-8a-c8",
+   "contextId": "a5de1ce3358877da9",
+   "role": "confirmation",
+   "candidateFingerprint": "e5f9ae9ed61664a37c6a564eddc39bd063dd1adfeaf166b7a3e91ed5fe46a2b2",
+   "reviewerModel": "opus",
+   "agentId": "a5de1ce3358877da9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "e8a4ccc2dbdba958e5a7588f16e0b3eb65074bf3939a3ad1b9f83df6242e8df1",
+    "handback": "185fe2b75d4d90f8b4a2e763b1fac386afad2e2e0536451118ee10f31821d2a9",
+    "key": "9f8b7471711dea65868cf0f1d10a6e4de76fb38da7edf9b9d3111f9d9c753069"
+   }
+  },
+  {
+   "reviewId": "mc1-8a-c9",
+   "contextId": "a54fc2c7b412f23d4",
+   "role": "confirmation",
+   "candidateFingerprint": "e5f9ae9ed61664a37c6a564eddc39bd063dd1adfeaf166b7a3e91ed5fe46a2b2",
+   "reviewerModel": "sonnet",
+   "agentId": "a54fc2c7b412f23d4",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "e0e458a02d7d5c05037ed63beb875fe762cfb8abb696fd7da3bdc8f837af7595",
+    "handback": "dbfb29cc4897900392ae2541be3777fd96fe01fa496a3cdacba1965f2f80e782",
+    "key": "332b0973fcc45a95f83cb9a5ff9c8ae47384a9539d04a08d474410ddddb3c557"
+   }
+  },
+  {
+   "reviewId": "mc1-8a-l6",
+   "contextId": "a17368fe8f65963b9",
+   "role": "ledger",
+   "candidateFingerprint": "e5f9ae9ed61664a37c6a564eddc39bd063dd1adfeaf166b7a3e91ed5fe46a2b2",
+   "reviewerModel": "sonnet",
+   "agentId": "a17368fe8f65963b9",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "9fb49d4db5e4b437718f764855819d5b3e81b48796bd5caed1acb3589e533e79",
+    "handback": "dff0d844c0bbd927a62e576ac92412da66ba34324d03be044a16eb2e37ebc43b"
+   },
+   "ledgerEntries": 179,
+   "ledgerClaims": 258,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0eda65433aa75d83c358ad6360aa5ecfd2d9d5af0766548f300884fc191e80c4",
- "independentRulingsSha256": "e61ad855dcb40f657f7e2f8d2a0f306e46f3ee1b7b1c7f3e0d5e6054557a916a",
+ "adjudicationSha256": "e258d3d06c7775c8d21a2c0254ed0b6a47becedd3ec829614c31245d186be37a",
+ "independentRulingsSha256": "7fc3fae0651840516526162af2fd8307e2a33bd19252d47ce9e7e39ff22169a7",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 3
  },
+ "ownerLayerFlags": [
+  "mc1-8a-c8 F11 (S3), segments[yoma-008a-l28].en: Hebrew: כורך עליו גמי וטובל. Sefaria's English sets true added words in bold. Owner's layer; logged.",
+  "mc1-8a-c8 F12 (S3), segments[yoma-008a-l38].en: Hebrew: לעולם לא מקיש. Sefaria's English sets true added words in bold. Owner's layer; logged."
+ ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -297,7 +367,8 @@
   "No discovery round was run under the measured process: the page had been repaired earlier after an independent audit, and the two seeded reviews here were run on the page exactly as it stands. Neither confirmed an S1 or S2, so the page was not changed.",
   "mc1-8a-l4 marked two relatedSugyot[1].reason quotes from lines 14 and 15 (the next topic) as context; ledger-check allows that for related-topic fields, and the final audit marks them as a cross-reference (tooling fix, PR 888). mc1-8a-l5, a second audit of the final page, recorded the same reason as an S3 without the flag; the independent adjudicator mc1-8a-i4 rejected it as not an error.",
   "mc1-8a-L, the standard 1.1 claim ledger of the page as found (listed in the record withdrawn on 2026-12-17), is not listed here: standard 1.2 requires each listed ledger audit to keep its own copy and verbatim hand-back, which 1.1 did not keep. Its file stays in the repository history at the commit of that record. The owner approved leaving it out on 2026-12-17 (decision card cmsg_01S9Qp6SdGLURg9CpaL7vX2KU5tXLhhcPi17Luj39xwfPE); 8b was re-measured the same way.",
-  "Lead rulings on mc1-8a-c6 and mc1-8a-c7: every finding matches a planted error; mc1-8a-i3 ruled each independently."
+  "Lead rulings on mc1-8a-c6 and mc1-8a-c7: every finding matches a planted error; mc1-8a-i3 ruled each independently.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added the view of each tanna about the tzitz, what chataot, dechuya and hutra mean, and what the two disputes share."
  ],
  "roundLimitWaiver": {
   "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KXybsFgazUyFBHFrmDpDpa8",
