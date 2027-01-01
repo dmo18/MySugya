@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-44b-c4",
+ "daf": "44b",
+ "pageReading": "Lines 1-20: further difference in withdrawal, Rava: one category; source for blood presentations (Rabbi Pedat, atonement); Rav Acha bar Ahava: levels are Torah law, rejected since the outer altar separates; Rava: Hall and Sanctuary one sanctity, rejected. 20-23: silver to spare money; one gold pan for the High Priest's weakness. 23-33: one kav vs two kav scattered; one fits Rabbis, two: Rav Chisda (R. Yishmael b. R. Yochanan b. Beroka) or Rav Ashi (R. Yosei, desert se'a). 33-39: heavy/light, thick/soft, short/long, niashtik. 39-43: Rav Chisda's seven golds, cut off at mufaz; 44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One kav scattered or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני חדא קב ותניא"
+   },
+   "problem": "The second baraita says kabayim, two kav, and Rabbi Yishmael son of Rabbi Yochanan ben Beroka brings in with a two-kav pan (line 30, בשל קביים). The topic repeatedly says three scattered and a three-kav pan, with wrong arithmetic (5 less 3 leaves 3).",
+   "fix": "Read two kav scattered, and a pan of two kav for Rabbi Yishmael ben Beroka; 4 less 2 is 2, 5 less 3 is 2."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three ways to reach three kav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     33
+    ],
+    "quote": "אמר רב חסדא רבי ישמעאל"
+   },
+   "problem": "The Gemara gives only two answers, Rav Chisda's and Rav Ashi's, and the amount is two kav.",
+   "fix": "The Gemara gives two ways to reach two kav."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני חדא קב ותניא"
+   },
+   "problem": "The contrast of the two baraitot is stated anonymously; Rav Ashi speaks only at line 31.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "The Gemara accepts the argument.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כיון דלא מפסיק"
+   },
+   "problem": "The Gemara rejects the proof: the distinction can be explained even if the levels are rabbinic. It does not accept it.",
+   "fix": "The Gemara rejects the argument."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "from between the Entrance Hall and the Altar as a separation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "וההיכל מבין האולם ולמזבח דאורייתא"
+   },
+   "problem": "This line says the Sanctuary is holier than the area between the Hall and the altar, and that these are Torah law; the English is that of line 34.",
+   "fix": "and the Sanctuary more than the area between the Entrance Hall and the Altar, are from the Torah,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and the Sanctuary more than the area between the Entrance Hall and the Altar - these are from the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "מבין האולם ולמזבח פרישה"
+   },
+   "problem": "The line says only separation from between the Entrance Hall and the altar; the English is that of line 13.",
+   "fix": "from between the Entrance Hall and the Altar, a separation"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "since it is all one single decree. 'Learn from this' - since it was decreed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מועד ואתו רבנן וגזור"
+   },
+   "problem": "The line ends the verse (Tent of Meeting) and says the Rabbis came and decreed about between the Hall; the English is that of line 30.",
+   "fix": "Meeting'; and the Sages came and decreed concerning between the Entrance Hall"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Meeting'; and the Sages came and decreed concerning between the Entrance Hall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "דהא כולה חדא גזירה"
+   },
+   "problem": "The line says 'since it is all one decree. Learn from this: since it was decreed'; the English is that of line 18.",
+   "fix": "since it is all one single decree. 'Learn from this' - since it was decreed"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it is a strain to pour from one vessel into another.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "שטורח הוא לערות"
+   },
+   "problem": "The Gemara says only 'because of the weakness of the High Priest'; the strain of pouring is Rashi's explanation.",
+   "fix": "Rashi explains that it is a strain to pour from one vessel into another."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states it as a ring at the top of the pan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "טבעת בראשה שמקשקש"
+   },
+   "problem": "The ring, its rattling and the verse are Rashi's; the Gemara says only niashtik.",
+   "fix": "Rashi explains it as a ring at the top of the pan..."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "שבעה זהבים הן"
+   },
+   "problem": "No line states a ruling; the passage is a list of kinds of gold.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 471,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

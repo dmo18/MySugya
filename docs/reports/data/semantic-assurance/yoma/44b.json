@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "44b",
- "candidateFingerprint": "0dd04fcb0fc84b199b3fbd39c97ba7aeb33dc4b134391db2ae948d094efea718",
+ "candidateFingerprint": "751a41019078803bcb305cc64265bc36c97e28ec86e3ad80c7ffefd5098fa211",
  "layerFingerprints": {
-  "writeup": "e45f79537e4fd038f7272d5d7010420ccad332472f9a52fc46272c523ee5abb1",
+  "writeup": "ccf93b6305a7325c20c3372aafcdbc596674dca446d9a7329c386894015e49cb",
   "rashiEn": "220eb00ea58426106c8d55a6e63d32faf6809d53254e047d7a300866598c13ae",
   "rashiLink": "3208e624aa4fbf93b14aecd82c69e6669327d24e9feb1076940b4f60c695f723",
   "segmentEn": "ef1e090fd23286d7ddd99ae7ff42e17d6eecf460fa6bc7f722bdf8552620f745",
@@ -122,16 +122,83 @@
     "handback": "aee43210589f1e81317eb6f958b1915bc19dfcb85793ca7a480699610cb0ccd5"
    },
    "ledgerEntries": 280,
-   "ledgerClaims": 532,
+   "ledgerClaims": 532
+  },
+  {
+   "reviewId": "mc1-44b-c3",
+   "contextId": "a5de1ce3358877da9",
+   "role": "confirmation",
+   "candidateFingerprint": "751a41019078803bcb305cc64265bc36c97e28ec86e3ad80c7ffefd5098fa211",
+   "reviewerModel": "opus",
+   "agentId": "a5de1ce3358877da9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "0fe7c9569ab72e95fe0890b3942e388cfbef85ef4dbb3989861f329dc0b592aa",
+    "handback": "185fe2b75d4d90f8b4a2e763b1fac386afad2e2e0536451118ee10f31821d2a9",
+    "key": "fa332ffdd3a771e557c304cfef2942410f1faaca63384024f025cd694da393ea"
+   }
+  },
+  {
+   "reviewId": "mc1-44b-c4",
+   "contextId": "a54fc2c7b412f23d4",
+   "role": "confirmation",
+   "candidateFingerprint": "751a41019078803bcb305cc64265bc36c97e28ec86e3ad80c7ffefd5098fa211",
+   "reviewerModel": "sonnet",
+   "agentId": "a54fc2c7b412f23d4",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "75139d914036e986d53907c7f30e5b09023f6c188ae3a0b321345e830b1a771b",
+    "handback": "dbfb29cc4897900392ae2541be3777fd96fe01fa496a3cdacba1965f2f80e782",
+    "key": "636cc3442fd03b661ea8ff1d228da922bfc4ef57b1b0c26bf8ce48226b2d3f11"
+   }
+  },
+  {
+   "reviewId": "mc1-44b-l2",
+   "contextId": "a17368fe8f65963b9",
+   "role": "ledger",
+   "candidateFingerprint": "751a41019078803bcb305cc64265bc36c97e28ec86e3ad80c7ffefd5098fa211",
+   "reviewerModel": "sonnet",
+   "agentId": "a17368fe8f65963b9",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "9b5ece70f1478b5a7d2e999e1d65370203336d35997fcd98585b4e409806585b",
+    "handback": "7165db70c5b1cd06598a0a786fc9cde2c2b5c03a9bd4fa15956424b990e2b6d3"
+   },
+   "ledgerEntries": 280,
+   "ledgerClaims": 429,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "575d6ca77ec3fed2ff4106d2782b0cf70950278cb20ea93f80fbba78e81d9187",
- "independentRulingsSha256": "a6f8f568a9b87d85c340ba790df21a1579a2d9de5d672ff3ad961468796f8662",
+ "adjudicationSha256": "acf63262e6197ef124fc89ca9116f4749ac0e4eb3459b4fd2f9d8730b0542a11",
+ "independentRulingsSha256": "9e4039a5738c41fcafefa373b36885ebe87e351259180540db2326fc1ca0354f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 8
+  "S3": 3
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -144,6 +211,7 @@
  "notes": [
   "The page as found largely described material that is not on this amud; it was rewritten from the Hebrew before the first repaired version was reviewed.",
   "The Rashi helper English of 41a to 50b was corrected in one batch pull request (docs/reports/rashi-step6-batch-measured-41a-50b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md)."
+  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the decree protects against, which statement the first objection attacks, why Rava's answer works, and the pan sizes behind one and two kav."
  ]
 }

@@ -1,0 +1,396 @@
+{
+ "reviewId": "mc1-44b-c3",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: the quotation from 44a ends; the Gemara objects that there is another difference (from the Sanctuary they withdraw for its own and the innermost sanctification, from between the Entrance Hall and the altar only for the Sanctuary's); Rava: one category. 5-8: source for withdrawal at the blood presentations, Rabbi Pedat, atonement-atonement from Yom Kippur. 8-15: Rav Acha bar Ahava infers the levels are Torah law; rejected, the outer altar separates the courtyard. 15-20: Rava infers that the Entrance Hall and Sanctuary are one sanctity; rejected. 20-22: silver, the Torah spared Israel's money. 22-23: one gold pan, the High Priest's weakness. 23-33: a kav scattered; one baraita one kav, another two; Rav Chisda: Rabbi Yishmael son of Rabbi Yochanan ben Beroka, two-kav pan; Rav Ashi: Rabbi Yosei with a desert se'a. 33-39: heavy/light, thick/soft, short/long for the arm, niashtik per the son of the Deputy. 39-44: Rav Chisda's seven golds, cut off at mufaz.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Ahava: it is one category of withdrawal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רבא שם פרישה אחת היא"
+   },
+   "problem": "The answer 'it is one category of withdrawal' is Rava's, not Rav Acha bar Ahava's. The page summary and the shown English also say Rava.",
+   "fix": "Rava: it is one category of withdrawal (Rava in all listed fields)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava: learn from this that the levels are Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "אמר רב אחא בר אהבה שמע מינה מעלות דאורייתא"
+   },
+   "problem": "The inference that the levels are Torah law, with its proof 'if you think they are rabbinic', is Rav Acha bar Ahava's, not Rava's. learningBlocker even names Rava and then Rav Acha for the same claim.",
+   "fix": "Rav Acha bar Ahava: learn from this that the levels are Torah law (Rav Acha bar Ahava in all listed fields)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Ahava: learn from this that the sanctity of the Entrance Hall and of the Sanctuary is one matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "אמר רבא ש\"מ קדושת אולם והיכל חדא מילתא היא"
+   },
+   "problem": "The inference that the Entrance Hall and the Sanctuary are one sanctity, and the 'decree upon a decree' argument, are Rava's, not Rav Acha bar Ahava's.",
+   "fix": "Rava: learn from this that the sanctity of the Entrance Hall and of the Sanctuary is one matter (Rava in all listed fields)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversing word communal / individual",
+   "quote": "the bull for a individual unwitting sin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ופר העלם דבר של צבור"
+   },
+   "problem": "The bull is for an unwitting sin of the community, not of an individual.",
+   "fix": "the bull for a communal unwitting sin"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2, claim resting on lines outside the topic range",
+   "quote": "On Yom Kippur one gold pan serves both for scooping and for bringing in because of the High Priest's weakness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "משום חולשא דכ\"ג"
+   },
+   "problem": "This sentence belongs to the gold pan topic (lines 22 to 23). It has nothing to do with the withdrawal topic, lines 1 to 20.",
+   "fix": "Delete the sentence about the gold pan and the Rashi about pouring."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One baraita teaches one kav and another teaches three kav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "תני חדא קב ותניא אידך קביים"
+   },
+   "problem": "The second baraita says two kav (kabayim), not three. The whole topic discusses whose view the two-kav baraita is; three scattered kav is only what Rashi says Rabbi Yosei would yield at first sight. 'Five less three is three' is also false arithmetic.",
+   "fix": "One baraita teaches one kav and another teaches two kav; two kav scattered throughout the topic (keep three only for the receiving pan and for Rashi on Rabbi Yosei)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he would bring in with a pan of three kav",
+   "hebrew": {
+    "src": "g",
+    "lines": 30,
+    "quote": "בשל קביים היה מכניס"
+   },
+   "problem": "Rabbi Yishmael son of Rabbi Yochanan ben Beroka says he brought in with a pan of two kav. With four less two, two kav are scattered; a pan of three would be the view of the Rabbis.",
+   "fix": "he would bring in with a pan of two kav"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "who says he brought in with a pan of three kav",
+   "hebrew": {
+    "src": "g",
+    "lines": 30,
+    "quote": "בשל קביים היה מכניס"
+   },
+   "problem": "The same wrong number in the topic overview: the pan is of two kav. In the same field the unexplained baraita is called three kav and then two.",
+   "fix": "who says he brought in with a pan of two kav"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Ashi's three measures differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "בשל סאה מדברית ומערה לתוך שלשת קבין ירושלמיות"
+   },
+   "problem": "There are two measures (desert and Jerusalem), two pans and two answers (Rav Chisda's and Rav Ashi's), not three.",
+   "fix": "Rav Ashi's two measures differ; the difference between the two pans; the Gemara gives two ways."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "רב אשי אמר אפילו תימא רבי יוסי"
+   },
+   "problem": "This answer is said by Rav Ashi by name; it is not a cited teaching.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this implies there is also plain gold",
+   "hebrew": {
+    "src": "r",
+    "lines": 59,
+    "quote": "מכלל דאיכא זהב סתמא"
+   },
+   "problem": "The Gemara only cites the verse. That it implies there is also plain gold is said by Rashi, as the other fields of this topic say.",
+   "fix": "Rashi says that this implies there is also plain gold."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Chisda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "א\"ר חסדא שבעה זהבים הן"
+   },
+   "problem": "The page gives no ruling here. This is a list of kinds of gold, and its explanation is cut off at the end of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and [the separation from] between the Entrance Hall and the Altar is itself a decree,",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "בשביל מתן דמים ומבין האולם ולמזבח לא [פרשי] בשביל לפני לפנים"
+   },
+   "problem": "This is the English of Rashi line 23. The line says: for the giving of blood, whereas from between the Entrance Hall and the altar they do not withdraw on account of the innermost sanctuary.",
+   "fix": "for the giving of blood, whereas from between the Entrance Hall and the Altar they do not separate for the innermost sanctuary"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "on account of the burning of the innermost sanctuary they do separate",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "דמשום הקטרה דלפני ולפנים לא פרשי"
+   },
+   "problem": "The Hebrew says they do not separate on account of the burning in the innermost sanctuary. The English says the opposite.",
+   "fix": "on account of the burning of the innermost sanctuary they do not separate, it was not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for the giving of blood, whereas from between the Entrance Hall and the Altar they do not separate for the innermost sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": 23,
+    "quote": "ובין האולם למזבח גופה גזירה"
+   },
+   "problem": "This is the English of Rashi line 3. The line says that the withdrawal from between the Entrance Hall and the altar is itself a decree.",
+   "fix": "and [the separation from] between the Entrance Hall and the Altar is itself a decree,"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "between the Entrance Hall [and the Altar] was drawn into that same decree.",
+   "hebrew": {
+    "src": "r",
+    "lines": 26,
+    "quote": "דרבנן נינהו אבל מדאורייתא בין"
+   },
+   "problem": "This is the English of Rashi line 39. The line says: are rabbinic, but from the Torah between.",
+   "fix": "are merely rabbinic, but from the Torah between"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "are merely rabbinic, but from the Torah between",
+   "hebrew": {
+    "src": "r",
+    "lines": 39,
+    "quote": "דבין האולם בההיא גזירה: חסה"
+   },
+   "problem": "This is the English of Rashi line 26. The line says that the space between the Entrance Hall [and the altar] was drawn into that decree, and then opens the comment 'spared'.",
+   "fix": "between the Entrance Hall [and the Altar] was drawn into that same decree. '[The Torah] spared"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[25].links",
+    "rashi[26].links",
+    "rashi[27].links"
+   ],
+   "severity": "S3",
+   "rule": "S3, link to the neighbouring segment",
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואי סלקא דעתך מעלות דקתני התם דרבנן נינהו"
+   },
+   "problem": "These lines explain the words 'if you think they are rabbinic', which stand in segment l10 (line 10), but they show only under l08. Rashi 28, the end of the same sentence, is linked to l10.",
+   "fix": "Add segment yoma-044b-l10 to the links of Rashi 25 to 27.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 550,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the sources cited only in the shown English (Tamid 33a) are right beyond what the packet shows."
+ ]
+}
