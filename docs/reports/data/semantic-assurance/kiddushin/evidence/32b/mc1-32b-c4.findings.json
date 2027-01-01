@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-32b-c4",
+ "daf": "32b",
+ "pageReading": "Lines 1-2 end of Rava's answer and his reversal: the Torah is his. 3-11 challenges from Rava's and Rav Pappa's sons' weddings; answer: some honor still needed. 11-13 Rav Ashi on a Nasi; 14-19 objection: Rabban Gamliel serves, Rabbi Eliezer refuses, Rabbi Yehoshua accepts; 19-26 Yehoshua from Abraham; 26-32 Rabbi Tzadok from God; 32-36 restated: Nasi may, king may not. 36-50 baraita on standing before an elder (Rabbi Yosei HaGelili, limits, Rabbi Shimon ben Elazar, Isi ben Yehuda). 50-55 young and wise; reasons; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Tzadok accepted it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "נתנו לר' יהושע וקיבלו"
+   },
+   "problem": "Rabbi Yehoshua accepted the cup, not Rabbi Tzadok.",
+   "fix": "Rabbi Yehoshua accepted it (in argumentFlow[1]: 'He gave it to Rabbi Yehoshua, who accepted it')"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tzadok",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אמר לו רבי אליעזר מה זה יהושע"
+   },
+   "problem": "The answer from Abraham is Rabbi Yehoshua's reply to Rabbi Eliezer; Rabbi Tzadok speaks only afterwards.",
+   "fix": "Rabbi Yehoshua"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "אמר להם רבי צדוק עד מתי"
+   },
+   "problem": "The argument from the Holy One is Rabbi Tzadok's, not Rabbi Yehoshua's.",
+   "fix": "Rabbi Tzadok"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tzadok",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "אמר רב אשי אפילו למ\"ד נשיא"
+   },
+   "problem": "The verse about setting a king belongs to Rav Ashi's restated statement; Rabbi Tzadok does not say it.",
+   "fix": "Gemara, citing Rav Ashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Rav Ashi says that when a king forgoes his honor, it is not forgone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "מלך שמחל על"
+   },
+   "problem": "This is the restated statement at lines 33 to 36, in the second topic; topic 1 ends at line 11.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A baraita explains the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ת\"ר מפני שיבה תקום"
+   },
+   "problem": "The words explained are a verse of the Torah (Leviticus 19:32), not a Mishnah.",
+   "fix": "A baraita explains the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "used for four different lessons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     47
+    ],
+    "quote": "לא אמרתי קימה אלא במקום שיש הידור"
+   },
+   "problem": "The words teach three lessons: distance, money, and the lavatory and bathhouse.",
+   "fix": "used for three different lessons"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "יכול יעצים עיניו כמי שלא ראהו"
+   },
+   "problem": "The baraita rejects closing one's eyes; the correction says it accepts it.",
+   "fix": "The baraita rejects this"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rabbi Yosei's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "איכא בינייהו יניק וחכים"
+   },
+   "problem": "No line of the page rules for Rabbi Yosei HaGelili, and the topic says the Gemara does not decide.",
+   "fix": ""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "to Him, and He knows about you that to undo and cancel His commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "שלא עמדתם מפני ורבנן חביריכם"
+   },
+   "problem": "The English belongs to another line (34). The Hebrew says: that you did not stand before me, and the Sages your colleagues.",
+   "fix": "so that you did not stand before me, and are the Sages, your colleagues"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "so that you did not stand before me, and are the Sages, your colleagues",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ויודע בך שלסתור ולבטל מצותו"
+   },
+   "problem": "The English belongs to another line (5). The Hebrew says: to Him, and He knows about you that to undo and cancel His commandment.",
+   "fix": "to Him, and He knows about you that to undo and cancel His commandment"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "so that he does make the public stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שלא יעמיד את הציבור"
+   },
+   "problem": "Rashi says so that he does not make the public stand.",
+   "fix": "so that he does not make the public stand."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "Rabbi Yosei agrees about an ashmai elder too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "אזקן אשמאי נמי פליג"
+   },
+   "problem": "פליג means disagrees, not agrees.",
+   "fix": "Rabbi Yosei disagrees about an ashmai elder too, for if"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 280,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Vilna letters against a printed edition"
+ ]
+}

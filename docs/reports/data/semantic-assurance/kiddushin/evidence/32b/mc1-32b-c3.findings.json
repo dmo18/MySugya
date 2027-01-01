@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-32b-c3",
+ "daf": "32b",
+ "pageReading": "Lines 1-3: Rava asks (continued) whether the Torah is the rabbi's, then says it is, from 'in his Torah he meditates'. 3-11: challenge from Rava, angry at Rav Mari and Rav Pinchas son of Rav Chisda, and Rav Pappa, angry at Rabbi Yitzchak son of Rav Yehuda; answer: even so some honor is needed. 11-14: Rav Ashi: a Nasi cannot forgo. 14-32: objection from Rabban Gamliel serving: Rabbi Eliezer refuses, Rabbi Yehoshua accepts and cites Abraham, Rabbi Tzadok cites the Holy One. 32-36: restated about a king. 36-50: baraita on the hoary head: an elder is a wise man, Rabbi Yosei HaGelili one who acquired wisdom; distance, money, lavatory and bathhouse, closing the eyes; Rabbi Shimon ben Elazar: not to trouble others; Isi ben Yehuda: every hoary head. 50-55: the first tanna and Rabbi Yosei HaGelili differ on young and wise; reason of Rabbi Yosei, reply, and the first tanna's reason, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "is saying: An elder is none other than an old man who is wise,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ראהו או לאו לפי שיכול להשמט"
+   },
+   "problem": "The line says he knows whether he saw him or not, since he can slip away from people's eyes. The English belongs to Rashi 41.",
+   "fix": "he saw him or not. Since he can slip away from the eyes"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not this line; P7",
+   "quote": "he saw him or not. Since he can slip away from the eyes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אין זקן אלא זקן שהוא חכם"
+   },
+   "problem": "The line gives the first tanna's meaning: an elder is none other than an old man who is wise. The English belongs to Rashi 30.",
+   "fix": "is saying: An elder is none other than an old man who is wise,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "so that they will take him to be wicked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שלא יחזיקוהו כרשע"
+   },
+   "problem": "Rashi says so that people will NOT take him to be wicked; they judge him favorably.",
+   "fix": "so that they will not take him to be wicked"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rabbi Yosei agrees about an ashmai elder too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אזקן אשמאי נמי פליג"
+   },
+   "problem": "פליג means disagrees. It cannot be said that Rabbi Yosei disagrees about an ashmai elder too, for then he would be the same as Isi ben Yehuda.",
+   "fix": "Rabbi Yosei disagrees about an ashmai elder too"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rav Pinchas son of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ודלי ליה כסא לר' יצחק בריה דרב יהודה"
+   },
+   "problem": "The guest who did not stand for Rav Pappa was Rabbi Yitzchak son of Rav Yehuda.",
+   "fix": "Rabbi Yitzchak son of Rav Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rabbi Yitzchak son of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ולרב פנחס בריה דרב חסדא"
+   },
+   "problem": "The guest who did not stand for Rava, with Rav Mari, was Rav Pinchas son of Rav Chisda.",
+   "fix": "Rav Pinchas son of Rav Chisda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is said in astonishment: the honor depends on the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "בתמיה הכבוד תלוי בתורה"
+   },
+   "problem": "The Gemara has only the question. The astonishment and the explanation are Rashi's.",
+   "fix": "Rashi explains that this is said in astonishment: the honor depends on the Torah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "The first tanna and Rabbi Yosei HaGelili differ about someone young and wise, and each has an explanation of why the verse separates \"hoary head\" from \"elder\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "רבי יוסי הגלילי היינו תנא קמא"
+   },
+   "problem": "This dispute stands on lines 50 to 55, in another topic. It has nothing to do with the Nasi, the king or Rabbi Tzadok.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; contradicts learning.resolution",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבי יוסי הגלילי אומר אין זקן אלא מי שקנה חכמה"
+   },
+   "problem": "No line of the amud rules for Rabbi Yosei HaGelili; the topic's resolution says more than one opinion is left.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are used for four different lessons: distance, money, and the lavatory and bathhouse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מבית הכסא ומבית המרחץ ת\"ל תקום והדרת"
+   },
+   "problem": "The words are expounded three times: distance, money, and the lavatory with the bathhouse (one lesson). The list itself has three.",
+   "fix": "are used for three different lessons"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבי יוסי הגלילי אומר אין זקן אלא מי שקנה חכמה"
+   },
+   "problem": "These words are Rabbi Yosei HaGelili's own, against the opening opinion of the baraita.",
+   "fix": "Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The baraita accepts this from the words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "יכול יעצים עיניו כמי שלא ראהו ת\"ל תקום ויראת"
+   },
+   "problem": "The baraita rejects the idea that one may shut his eyes; it does not accept it.",
+   "fix": "The baraita rejects this from the words"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "P8 title",
+   "quote": "and he poured a cup for Rav Yitzḥak, son of Rav Yehuda",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032b-l08",
+    "quote": "לְרַבִּי יִצְחָק"
+   },
+   "problem": "The Hebrew shown and the print title him Rabbi Yitzchak; the English says Rav, and our write-up follows the Hebrew.",
+   "fix": "and he poured a cup for Rabbi Yitzḥak, son of Rav Yehuda",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 582,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's reference to Bava Metzia 86b was not looked up."
+ ]
+}
