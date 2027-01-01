@@ -185652,7 +185652,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Looking for the source that words in the heart are not words",
-          whats: "The Gemara looks for a source that words in the heart are not words. A person is forced to bring his offering until he says \"I want to\", but perhaps that is because we can testify that he is content to have atonement. The same is done with a get and with freeing slaves, but perhaps that is because it is a mitzvah to listen to the words of the Sages. Rav Yosef brings the case of a man who says he was mistaken about the woman he betrothed, and Abaye answers that perhaps it is a stringency. Abaye brings the case of a woman who says \"it was in my heart\", and the Gemara answers that perhaps she cannot uproot the man's condition. Rav Chiyya bar Avin brings the case of a sender who says that he had a different place in his heart, and has still committed misuse of consecrated property. The Gemara asks whether he is refused because he wants to escape an offering, and answers that he had another claim he could have made.",
+          whats: "The Gemara looks for a source that words in the heart are not words. A person is forced to bring his offering until he says \"I want to\", but perhaps that is because we can testify that he is content to have atonement. The same is done with a get and with freeing slaves, but perhaps that is because it is a mitzvah to listen to the words of the Sages. Rav Yosef brings the case of a man who says he was mistaken about the woman he betrothed, and Abaye answers that perhaps it is a stringency. Abaye brings the case of a woman who says \"it was in my heart\", and the Gemara answers that perhaps she cannot uproot the man's condition. Rav Chiyya bar Avin brings the case of a sender who says that he had a different one in his heart, and has still committed misuse of consecrated property. The Gemara asks whether he is refused because he wants to escape an offering, and answers that he had another claim he could have made.",
           hint: "If a person says one thing and later tells us that something else was in their heart, which one counts?"
         },
         learning: {
@@ -185702,8 +185702,8 @@ const DAF_CONTENT = {
             id: "s01-step-01",
             type: "quotation",
             label: "\"He shall offer it\"",
-            speaker: "Gemara (continued from 49b)",
-            text: "\"He shall offer it\" teaches that he is forced. Could it be against his will? The verse says \"by his will\". Rashi explains that he is forced to fulfill his vow.",
+            speaker: "Mishnah, quoted by the Gemara (continued from 49b)",
+            text: "\"He shall offer it\" teaches that a person who vowed an offering is forced to bring it. Could it be against his will? The verse says \"by his will\". Rashi explains that he is forced to fulfill his vow.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185766,7 +185766,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "A get and freeing slaves",
             speaker: "Gemara",
-            text: "Rather, the proof is from the last part: \"And so you find with a get for women and with freeing slaves: he is forced until he says 'I want to'.\" But in his heart he is not content. Is it not because words in the heart are not words?",
+            text: "Rather, the proof is from the last part: \"And so you find with a get for women and with freeing slaves: he is forced until he says 'I want to'.\" Here the one who is forced is the husband, or the slave's owner. But in his heart he is not content. Is it not because words in the heart are not words?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185850,7 +185850,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "\"It was in my heart\"",
             speaker: "Abaye",
-            text: "The proof is from here: in all of them, even though she said \"it was in my heart to become betrothed to him\", even so she is not betrothed. But why? She says \"it was in my heart\"!",
+            text: "The proof is from here: in all of them (the background to this topic tells which cases), even though she said \"it was in my heart to become betrothed to him\", even so she is not betrothed. But why? She says \"it was in my heart\"! Rashi notes that \"not betrothed\" is a leniency. So the answer \"as a stringency\" cannot be given here.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185892,7 +185892,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "From the window or from the box",
             speaker: "Rav Chiyya bar Avin",
-            text: "A case came up in Rav Chisda's study hall, and Rav Chisda was in Rav Huna's study hall, and they resolved it from this: one says to his agent, \"Bring me from the window or from the box\", and he brings it. Even though the owner says \"I had only this [other] one in my heart\", once he brought it to him from this [first] one, the owner has committed misuse. Is it not because words in the heart are not words?",
+            text: "A case came up in Rav Chisda's study hall, and Rav Chisda was in Rav Huna's study hall, and they resolved it from this: one says to his agent, \"Bring me from the window or from the box\", and he brings it. Rashi explains that there was consecrated money there, and the owner mistakenly thought that it was ordinary money. Even though the owner says \"I had only this [other] one in my heart\", once he brought it to him from this [first] one, the owner has committed misuse. Is it not because words in the heart are not words? Rashi explains that when an agent carries out his mission, the misuse is the owner's. If what the owner had in his heart counted, the agent would not have carried out his mission.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185919,7 +185919,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "To escape an offering",
             speaker: "Gemara",
-            text: "Perhaps it is different there, because he comes to exempt himself from an offering. Rashi explains that he is lying.",
+            text: "Perhaps it is different there, because the owner comes to exempt himself from an offering. Rashi explains that he is lying. Rashi contrasts him with the man who sold his property: we see that the seller took the trouble to go up to Eretz Yisrael and was prevented.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185934,7 +185934,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"It was deliberate\"",
             speaker: "Gemara",
-            text: "But he could have said that it was deliberate!",
+            text: "But the owner could have said that it was deliberate! Rashi explains that this was another way to exempt himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -185964,7 +185964,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"I remembered\"",
             speaker: "Gemara",
-            text: "He could have said \"I remembered\", as we learned: if the owner remembered and the agent did not remember, the agent has committed misuse. Rashi explains that he remembered that the money was consecrated before the agent spent it, and that the owner is then exempt.",
+            text: "The owner could have said \"I remembered\", as we learned: if the owner remembered and the agent did not remember, the agent has committed misuse. Rashi explains that he remembered that the money was consecrated before the agent spent it, and that the owner is then exempt. So if he only wanted to escape the offering, he had this claim to use. This answers the suggestion that he is refused because he is lying, and the proof that words in the heart are not words is left standing here.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -186134,7 +186134,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "He intended to go up",
             speaker: "Gemara, another version",
-            text: "Some say: his intention was to go up, and he did go up.",
+            text: "Some say: his intention was to go up, and he did go up. So in this version, what he intended did happen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -186376,7 +186376,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The same about a get",
             speaker: "Gemara",
-            text: "We also learned this about a get: if one says \"Give this get to my wife in such and such a place\", and they gave it to her in a different place, it is invalid. If he said \"she is in such and such a place\", and they gave it to her in a different place, it is valid.",
+            text: "We also learned this about a get: if one says \"Give this get to my wife in such and such a place\", and it was given to her in a different place, it is invalid. If he said \"she is in such and such a place\", and it was given to her in a different place, it is valid.",
             sourceRefs: [
               {
                 sourceType: "gemara",
