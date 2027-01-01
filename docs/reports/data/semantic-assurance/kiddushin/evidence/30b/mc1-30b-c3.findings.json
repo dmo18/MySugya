@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-30b-c3",
+ "daf": "30b",
+ "pageReading": "1-7: the baraita begun on 30a continues its chain of verses (wisdom as a sister, bind them, arrows, the full quiver). 8-13: what are enemies in the gate? Rabbi Chiya bar Abba: even father and son, teacher and student, become enemies in study and leave only when they love each other, from \"et vahev besufa\". 13-25: baraita, sam tam, the parable of the bandage, the Torah as a remedy for the evil inclination, proofs from Genesis 4:7. 25-30: a second baraita, Rav Yitzchak, Rabbi Shimon ben Levi. 30-33: the school of Rabbi Yishmael, pull it to the study hall. 33-36: source for marrying off a son; the daughter. 36-39: Chizkiyah's source for a trade. 39-40: swimming. 40-41: Rabbi Yehuda on robbery; the difference is a father who taught business. 41-46: \"all mitzvot of the father upon the son\": rejected as the father's duties; Rav Yehuda: what falls on the son to do for his father; supporting baraita from \"tira'u\"; Rav Idi bar Avin in the name of Rav: if divorced, both are equal. 46-50: baraita comparing honor, fear and cursing of parents with those of God, striking excluded, three partners. 50-51: three partners in a person. 52-53: Rabbi's statement is cut off; 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "The baraita compares the honor and fear of parents to the honor and fear of God, and says that this is right because the three of them are partners in the person.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     50
+    ],
+    "quote": "השוה הכתוב כבוד אב ואם לכבוד המקום"
+   },
+   "problem": "This is the baraita of the last topic (lines 46-50); nothing like it stands on lines 1-13.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ואומר כחצים ביד גבור"
+   },
+   "problem": "The verse about arrows is one link in the baraita's chain of proofs (lines 1-7). Rabbi Chiya bar Abba first speaks at line 8, on the phrase \"enemies in the gate\".",
+   "fix": "Baraita (continued from 30a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"this disgusting one\" is the evil inclination provoking you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מנוול זה. יצר הרע מתגרה בך"
+   },
+   "problem": "This identification is Rashi's comment; the Gemara only says \"this disgusting one\".",
+   "fix": "Rashi explains that ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ליסטות ס\"ד אלא כאילו מלמדו ליסטות"
+   },
+   "problem": "The Gemara rejects the literal reading (\"can you think that?\") and replaces it with \"as if\".",
+   "fix": "The Gemara rejects this reading"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, ruling the page does not give",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מאי בינייהו איכא בינייהו דאגמריה עיסקא"
+   },
+   "problem": "The Gemara only states the difference between the two opinions and rules for neither; the topic's own resolution says it does not decide.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Idi bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רב יהודה הכי קאמר כל מצות האב"
+   },
+   "problem": "The explanation of the Mishnah's phrase as what falls on the son to do for his father is Rav Yehuda's, as the page summary and the step's own source note say.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רב אידי בר אבין אמר רב נתגרשה שניהם שוים"
+   },
+   "problem": "The statement about a divorced woman is said by Rav Idi bar Avin in the name of Rav.",
+   "fix": "Rav Idi bar Avin"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three of the three partners in that person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "שלשה שותפין הן באדם הקב\"ה ואביו ואמו"
+   },
+   "problem": "A father and a mother are two of the three partners; the third is God. As written the picture leaves God out of the three.",
+   "fix": "two of the three partners in that person"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "this one does accept the words of that one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ואין זה מקבל דברי זה"
+   },
+   "problem": "Rashi says this one does not accept the words of that one; that is why they become enemies.",
+   "fix": "this one does not accept the words of that one"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a person is exempt to marry him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שחייב אדם להשיאו אשה"
+   },
+   "problem": "Rashi says a person is obligated to marry him to a woman.",
+   "fix": "a person is obligated to marry him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Catchword: 'she coaxes him'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "למיעבד לברא. כגון למולו ולפדותו"
+   },
+   "problem": "This is not the catchword; the line ends the lemma \"that a father is obligated to do for his son\" and gives circumcising and redeeming as examples. Its English stands at Rashi line 49.",
+   "fix": "to do for his son\" - such as to circumcise him and to redeem him,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to do for his son\" - such as to circumcise him and to redeem him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "משדלתו"
+   },
+   "problem": "This line is only the catchword \"she coaxes him\"; the English belongs to Rashi line 34.",
+   "fix": "Catchword: 'she coaxes him' - printed at the foot of the page to show how the next amud begins."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 821,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The shown English cites \"Honor your father and your mother\" as Exodus 20:11; editions number this verse 11 or 12, so it is not filed."
+ ]
+}

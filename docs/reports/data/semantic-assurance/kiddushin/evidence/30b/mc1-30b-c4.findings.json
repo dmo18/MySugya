@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-30b-c4",
+ "daf": "30b",
+ "pageReading": "1-7 verses continuing the baraita from 30a; 8-13 enemies in the gate (Rabbi Chiya bar Abba). 13-33 Torah as remedy for the evil inclination, sayings of Rav Yitzchak, Reish Lakish, school of Rabbi Yishmael. 33-41 marrying a son, trade, swimming, Rabbi Yehuda. 41-46 mitzvot of the father on the son (Rav Yehuda), man and woman, divorced (Rav Idi bar Avin in Rav's name). 46-53 honoring parents and God, three partners, Rabbi on mother, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "your sister is permitted to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כאחותך שאסורה לך"
+   },
+   "problem": "Rashi says forbidden.",
+   "fix": "as [you know] that your sister is forbidden to you"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "your sister is permitted to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כאחותך שאסורה לך"
+   },
+   "problem": "Rashi says forbidden; display.whats says forbidden.",
+   "fix": "your sister is forbidden to you"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped 'not')",
+   "quote": "this one does accept the words of that one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ואין זה מקבל דברי זה"
+   },
+   "problem": "Rashi says one does not accept the other's words.",
+   "fix": "this one does not accept the words of that one"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "and fear that are upon the son",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "מיני מתיקה שקשים למכה"
+   },
+   "problem": "Line 10 carries line 43's English.",
+   "fix": "and all kinds of sweets, which are bad for a wound. \"Nomei\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "and all kinds of sweets, which are bad for a wound",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "ומורא על הבן"
+   },
+   "problem": "Line 43 carries line 10's English.",
+   "fix": "and fear that are upon the son, for they too are partners"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line in an aggadic topic",
+   "quote": "The halacha is in accordance with Rabbi Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רבי חייא בר אבא"
+   },
+   "problem": "The topic is aggadic and the page states no ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ת\"ר קשה יצר הרע"
+   },
+   "problem": "This is an anonymous baraita (tanu rabbanan), not the school of Rabbi Yishmael.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the question: can he bring men to marry her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "כלום יכול להרגיל לה"
+   },
+   "problem": "These words are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains the question: can he bring men to marry her?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic",
+   "quote": "God created the evil inclination and also created the Torah as a spice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בראתי יצר הרע"
+   },
+   "problem": "A sentence from the previous topic (lines 13-33) stands in this topic.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Idi bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רב יהודה הכי קאמר"
+   },
+   "problem": "The reinterpretation of the Mishnah is Rav Yehuda's.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רב אידי בר אבין אמר רב"
+   },
+   "problem": "The divorced-woman ruling is Rav Idi bar Avin's in Rav's name.",
+   "fix": "Rav Idi bar Avin in the name of Rav"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "three of the three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "שלשה שותפין הן"
+   },
+   "problem": "Father and mother are two of the three partners; the third is God.",
+   "fix": "two of the three partners",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-030b-l46].en"
+   ],
+   "severity": "S2",
+   "rule": "wrong verse number",
+   "quote": "(Exodus 20:11)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-030b-l46",
+    "quote": "״כַּבֵּד אֶת אָבִיךָ"
+   },
+   "problem": "Honor your father and your mother is Exodus 20:12.",
+   "fix": "(Exodus 20:12)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Wording against outside editions"
+ ]
+}
