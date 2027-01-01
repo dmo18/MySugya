@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "73b",
- "candidateFingerprint": "0f804b87c6b1813a99840ca3777bd98043f53c1044bebe0786d04fcd282a6c4f",
+ "candidateFingerprint": "549942f3b6409345cee096e05fb7830a823c0b56f234703d9e6e0ff89e3567cc",
  "layerFingerprints": {
-  "writeup": "724031ce135ff46caa92d7a86b037b56f6abe0c8b54f1c26e9870236ed77eaee",
+  "writeup": "cec86197afb67d6eef6b3ba73f5f0604f06232dfe200e7b4b14d49bc25711fc0",
   "rashiEn": "6efc041c769f3ef1070f1a045ea95934916c472c988e4a09699d1458420a8532",
   "rashiLink": "578bc698c53d53da61cf0b516c5452d22bdbc5574356e6a225ee1886a26fba1d",
   "segmentEn": "e0c29d36c8e99a67047bddf200518eeba099cb94be406dc33722d1a5463dc5d5",
@@ -191,18 +191,88 @@
     "handback": "a9ed660d0cd1284d49132107d74ffeab415ac96fe9d150ba1ef3d62d44eb0ea3"
    },
    "ledgerEntries": 223,
-   "ledgerClaims": 507,
+   "ledgerClaims": 507
+  },
+  {
+   "reviewId": "mc1-73b-c5",
+   "contextId": "a97354559799b0531",
+   "role": "confirmation",
+   "candidateFingerprint": "549942f3b6409345cee096e05fb7830a823c0b56f234703d9e6e0ff89e3567cc",
+   "reviewerModel": "opus",
+   "agentId": "a97354559799b0531",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "99b32d385de7c2a425bee629d2b94befeb322f8d113f196feac5abb4b8537c74",
+    "handback": "14f2a7a47e21e6c8b8407f58222b7ebc2ed665cd5f840d40add2fa2746958c1d",
+    "key": "62b33a8f15362b9d40b5a3468d902547ca0b73ed466a9ab98b530decb396aba1"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-c6",
+   "contextId": "a29e42dc5bfc63912",
+   "role": "confirmation",
+   "candidateFingerprint": "549942f3b6409345cee096e05fb7830a823c0b56f234703d9e6e0ff89e3567cc",
+   "reviewerModel": "sonnet",
+   "agentId": "a29e42dc5bfc63912",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a94b0290b8a9059117c2fd7025b871296148f61ed1849bbb97fd3a2e0151fe0d",
+    "handback": "8801f52f71d33ae9b5e244ef4e868d8250486edd92cee423e5e6e6b96a076ad1",
+    "key": "a266909e992eaa262ec5082538836506a40e9b4e25ef140179714d3c751846f5"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-l3",
+   "contextId": "a7efe4845d972f490",
+   "role": "ledger",
+   "candidateFingerprint": "549942f3b6409345cee096e05fb7830a823c0b56f234703d9e6e0ff89e3567cc",
+   "reviewerModel": "sonnet",
+   "agentId": "a7efe4845d972f490",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f4ff9b8bee0399182de81bcafe170f9fb17cf1c539ebb0b6100a4ee2120c15d1",
+    "handback": "a6366761415d31dda0a558ad2e42955128c3f8b44d3117d0ca9286bf6ce5c165"
+   },
+   "ledgerEntries": 223,
+   "ledgerClaims": 357,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "b309a4e1e44ae70cb788cb36e65aef3666f4fa3653ae88d4eee70167f46d25c7",
- "independentRulingsSha256": "b7fbb45e1da2d0b82c794152a78d8309beda66b12be743709117fd852203fa51",
+ "adjudicationSha256": "5de42500d71ffa47c1e3ff043ee486f9fa69c9697afc6da3c4fdd54d8575c7c7",
+ "independentRulingsSha256": "05c18e9fc588c81b1536139a1bb168691095005227597fea86f7bbc713317615",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 1
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-73b-c6 F12 (S3), segments[yoma-073b-l19a].en: Hebrew: סיועי הוה מסייע בהדייהו. Sefaria's English makes the Divine Spirit the helper and Rashi the priest. Owner's layer; logged."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -215,6 +285,7 @@
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
-  "Version 3 repaired what the audits and the independent rulings confirmed on version 2, and was then measured in full by new reviewers."
+  "Version 3 repaired what the audits and the independent rulings confirmed on version 2, and was then measured in full by new reviewers.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what the story of Evyatar proves, what the quoted words of the rule open, and what each objection about a half-measure attacks. The bottom line no longer reads as if only a king may be inquired for."
  ]
 }
