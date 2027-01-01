@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-36a-c3",
+ "daf": "36a",
+ "pageReading": "L1: 'is one' ends 35b. L1-3 Abaye: Isi learns korchah-korchah from the sons of Aaron, women exempt. L3-7 why the gezerah shavah, a kal vachomer would do? L7-8 otherwise I would say hifsik ha'inyan. L8-10 say so now; and the gezerah shavah is needed for a baraita. L10-23 baraita: liable per bald spot; whole head like between the eyes; Israel learned from priests and 'over the dead' from Israel. L23-24 kerach/korchah, learn two. L24-26 Rava: 'between your eyes' from tefillin. L26-28 Rava does not accept kerach/korchah. L28-31 Abaye: tefillin themselves are learned from baldness. L31-36 what do both do with 'You are sons'? Baraita, R. Yehuda: only when you behave as sons. L36-40 R. Meir: either way, four verses. L40-44 need for each verse. L45-47 Mishnah: eight acts for men, except the waving of a sota and a female nazir. L47-54 sources one by one; receiving is cut off at 'and the Master said'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[11].label",
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two names swapped)",
+   "quote": "Rava compares \"baldness\" and Abaye compares \"between your eyes\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי דיליף בין עיניכם מתפילין"
+   },
+   "problem": "Abaye (line 1) learns from \"baldness\" and the sons of Aaron; Rava (line 24) learns from \"between your eyes\" and tefillin. The whole topic has the two names exchanged, against the page summary and the Hebrew.",
+   "fix": "Exchange the names Abaye and Rava in every listed field: Abaye \"baldness\", Rava \"between your eyes\"; Rava rejects kerach/korchah, and Abaye says that tefillin are learned from here."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "from which women are liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מתפילין מה להלן נשים פטורות"
+   },
+   "problem": "Women are exempt from tefillin; that is the whole basis of the comparison.",
+   "fix": "from which women are exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that \"baldness\" makes him liable for each and every one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "לכדתניא לא יקרחו"
+   },
+   "problem": "The teaching is a baraita, as the misconception itself and steps 6 to 8 say.",
+   "fix": "The baraita says that ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In these lines \"sons of Israel\" is read as sons and not daughters for laying hands and waving, and \"sons of Aaron\" is read the same way for bringing near, taking a handful and burning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "בני ישראל סומכים ואין בנות ישראל סומכות"
+   },
+   "problem": "This belongs to the Mishnah topic (lines 45 to 54), not to lines 31 to 44.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דברי ר' יהודה רבי מאיר אומר בין כך ובין כך"
+   },
+   "problem": "The page does not decide the dispute, as the topic's resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "nine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הסמיכות והתנופות וההגשות והקמיצות והקטרות והמליקות והקבלות והזאות"
+   },
+   "problem": "The Mishnah lists eight acts, as step 1 and the list in the same sentence show.",
+   "fix": "eight"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "קמיצות דכתיב והביאה אל בני אהרן וקמץ"
+   },
+   "problem": "The source verse is brought by the Gemara (after גמ' on line 47), not by the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "this is idol worship, as it is written (Deuteronomy 4)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דהיינו על פדחתו אלא יליף מבין"
+   },
+   "problem": "This is the English of Rashi line 23. Line 13 explains that \"between your eyes\" taken literally would be on the forehead.",
+   "fix": "which is on his forehead. Rather, it is learned from \"between"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "which is on his forehead. Rather, it is learned from \"between",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "דהיינו עבודה זרה כדכתיב"
+   },
+   "problem": "This is the English of Rashi line 13. Line 23 explains \"corrupt\" as idol worship.",
+   "fix": "this is idol worship, as it is written (Deuteronomy 4),"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "a place of hair you do find baldness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דבלאו מקום שער לא משכחת קרחה"
+   },
+   "problem": "Without hair you do NOT find baldness; the \"not\" is missing.",
+   "fix": "a place of hair you do not find baldness, and that is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (P7)",
+   "quote": "invalid through her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אין העבודה כשרה בה"
+   },
+   "problem": "With line 29 (\"the service is not\") the English says the service is not invalid, the opposite of Rashi.",
+   "fix": "valid through her: to bring a meal-offering near at the"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 536,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "References to Sota checked only against the page numbers Rashi prints."
+ ]
+}
