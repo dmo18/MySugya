@@ -340205,8 +340205,8 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can the purchaser ask the creditor for a piece of the land?",
-          whats: "The amud opens with an answer that separates two cases: a debt as large as the land and its gain in value together, and a debt only as large as the land. An objection follows. If a purchaser who has money cannot use it to remove the creditor from the land, all is well. But if he can, let him say: if I had money I would remove you from all the land, so now give me a piece of land worth my gain. The answer is that the case is one where the debtor made this land a designated repayment, saying \"you shall have no repayment except from this\". Rashi explains that then the purchaser could not remove the creditor even if he had money.",
-          hint: "If the purchaser could have kept the whole field by paying money, why can he not keep a piece of it worth his gain?"
+          whats: "The amud opens with an answer that separates two cases: a debt as large as the land and its gain in value together, and a debt only as large as the land. In the first the creditor collects the gain too, and in the second he does not. An objection follows. If a purchaser who has money cannot use it to remove the creditor from the land, all is well. But if he can, let him say: if I had money I would remove you from all the land, so now give me a piece of land worth my gain. The answer is that the case is one where the debtor made this land a designated repayment, saying \"you shall have no repayment except from this\". Rashi explains that then the purchaser could not remove the creditor even if he had money.",
+          hint: "If one holds that a purchaser with money can remove the creditor from the land, may a purchaser without money at least keep a piece of it worth his gain?"
         },
         learning: {
           learnerQuestion: "When a creditor takes land from a purchaser who improved it, can the purchaser insist on keeping a piece of the land for his gain?",
@@ -340238,7 +340238,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two sizes of debt",
             speaker: "Rav Ashi (continued from 95b)",
-            text: "One is a case where the creditor is owed as much as the land and its gain in value. The other is a case where he is owed only as much as the land.",
+            text: "One is a case where the creditor is owed as much as the land and its gain in value. The other is a case where he is owed only as much as the land. In the first case the creditor collects the gain together with the land. In the second he does not collect the gain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340259,7 +340259,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "One view has no difficulty",
             speaker: "Ravina (continued from 95b)",
-            text: "This is well for the one who says that even if the purchaser has money, he cannot remove the creditor.",
+            text: "It is well that the purchaser is paid for his gain and gets no land, for the one who says that even if the purchaser has money, he cannot remove the creditor.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340280,7 +340280,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"Give me a piece of land\"",
             speaker: "Ravina (continued from 95b)",
-            text: "But for the one who says that a purchaser with money can remove the creditor, let the purchaser say to him: If I had money, I would remove you from all the land. Now give me a griva (a measure) of land, the amount of my gain.",
+            text: "But for the one who says that a purchaser with money can remove the creditor, let the purchaser say to the creditor: If I had money, I would remove you from all the land. Now give me a griva (a measure) of land, the amount of my gain.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340307,7 +340307,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "The land was designated for the debt",
             speaker: "Rav Ashi (continued from 95b)",
-            text: "Here we are dealing with a case where the debtor made the land a designated repayment for the creditor, saying to him: You shall have no repayment except from this. Rashi explains that even if the purchaser had money, he could not remove the creditor.",
+            text: "Here we are dealing with a case where the debtor made the land a designated repayment for the creditor, saying to him: You shall have no repayment except from this. Rashi explains that even if the purchaser had money, he could not remove the creditor. So here he cannot argue that with money he would have kept all the land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340412,7 +340412,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Who has the gain when a stolen thing is sold or inherited?",
-          whats: "Rava says that if a robber improved what he stole and then sold it or left it to his heirs, he sold or left them the gain he made. Rava then asks about a purchaser who made the gain himself, and answers that the first sold the second every right that would come into his hand. Rava next asks about a non-Jew who made the gain. Rav Acha of Difti asks Ravina in surprise whether an ordinance should be made for a non-Jew, and Ravina answers that the question is about a non-Jew who sold it to a Jew. That is met with the point that one who comes by way of a non-Jew is like a non-Jew. So the question is placed in another case: a Jew robbed and sold to a non-Jew, the non-Jew made the gain, and then he sold it to a Jew. This question is left standing.",
+          whats: "Rava says that if a robber improved what he stole and then sold it or left it to his heirs, he sold or left them the gain he made. Rava then asks about a purchaser who made the gain himself, and answers that the first sold the second every right that would come into his hand. Rashi explains that a robber's purchaser or heir has a share in the gain, or all of it, because of the ordinance for penitents. Rava next asks about a non-Jew who made the gain. Rav Acha of Difti asks Ravina in surprise whether such an ordinance should be made for a non-Jew, and Ravina answers that the question is about a non-Jew who sold it to a Jew. That is met with the point that one who comes by way of a non-Jew is like a non-Jew. So the question is placed in another case: a Jew robbed and sold to a non-Jew, the non-Jew made the gain, and then he sold it to a Jew. This question is left standing.",
           hint: "When a stolen thing passes from a Jew to a non-Jew and back to a Jew, does the ordinance still apply to the gain the non-Jew made?"
         },
         learning: {
@@ -340475,7 +340475,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The purchaser made the gain",
             speaker: "Rava",
-            text: "What is the law if the purchaser made the gain?",
+            text: "What is the law if the purchaser made the gain himself? Does he have a right to it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340490,7 +340490,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Every right was sold",
             speaker: "Rava",
-            text: "After he asked it, he answered it: What did the first sell to the second? Every right that would come into his hand. Rashi explains that just as the robber would have taken a half, a third or a quarter of the gain had he made it, so the purchaser takes a half, a third or a quarter when he makes the gain, and that this follows Rabbi Shimon.",
+            text: "After he asked it, he answered it: What did the first, the robber, sell to the second, the purchaser? Every right that would come into his hand. Rashi explains that just as the robber would have taken a half, a third or a quarter of the gain had he made it, so the purchaser takes a half, a third or a quarter when he makes the gain, and that this follows Rabbi Shimon.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340505,7 +340505,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A non-Jew made the gain",
             speaker: "Rava",
-            text: "What is the law if a non-Jew made the gain?",
+            text: "What is the law if a non-Jew who bought the stolen thing made the gain? The question is whether the ordinance, which gives a right to the gain, applies here too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340556,7 +340556,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "He is like the non-Jew",
             speaker: "Gemara",
-            text: "In the end, one who comes by way of a non-Jew is like a non-Jew.",
+            text: "In the end, one who comes by way of a non-Jew is like a non-Jew. So the Jew who bought from him should have no more right than he has.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340688,13 +340688,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "When does changing a stolen palm make it the robber's?",
-          whats: "Rav Pappa goes through changes to a stolen palm tree. Cutting it down does not make it the robber's, since it is still called a palm tree, and neither does making it into logs, since they are called palm logs. Making logs into beams does, making large beams into small beams does not, and making them into boards does. Rava does the same for a palm frond: leaves made from a frond and a broom made from leaves become the robber's, but a rope made from a broom does not, since it can be undone and be a broom again. Rav Pappa then asks what the law is if the twin-leaf was split. The Gemara brings Rabbi Matun's statement in the name of Rabbi Yehoshua ben Levi that if the twin-leaf was removed, it is unfit, and the discussion is cut off at the foot of the amud.",
+          whats: "Rav Pappa goes through changes to a stolen palm tree. Cutting it down does not make it the robber's, since it is still called a palm tree, and neither does making it into logs, since they are called palm logs. Making logs into beams does, making large beams into small beams does not, and making them into boards does. Rava does the same for a palm frond: leaves made from a frond and a broom made from leaves become the robber's, but a rope made from a broom does not, since it can be undone and be a broom again. Rav Pappa then asks what the law is if the twin-leaf of a palm frond was split: is that a change by which the robber acquires it? The Gemara brings Rabbi Matun's statement in the name of Rabbi Yehoshua ben Levi that if the twin-leaf was removed, the palm frond (lulav) is unfit for its mitzvah, and the discussion is cut off at the foot of the amud.",
           hint: "If a robber cuts down the palm tree he stole and throws it onto his own land, is it now his?"
         },
         learning: {
           learnerQuestion: "How much must a robber change a stolen palm tree or palm frond before it becomes his?",
           coreTension: "In each of the rulings the robber did something to the stolen thing, yet in some cases it becomes his and in others it does not.",
-          coreMove: "The reasons given compare what the thing was called at first with what it is called now. For the rope, Rava adds that it can be undone and be a broom again.",
+          coreMove: "The reasons given compare what the thing was called at first with what it is called now. For the rope, the reason Rava gives is that it can be undone and be a broom again.",
           resolution: "Rav Pappa and Rava each say which changes make the thing the robber's. Rav Pappa's question about a split twin-leaf is still being discussed when the amud ends.",
           takeaway: {
             type: "conceptual",
@@ -340841,7 +340841,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "From a broom to a rope",
             speaker: "Rava",
-            text: "If he made a broom into a rope, he did not acquire it. What is the reason? He can go back and undo it, and it is a broom.",
+            text: "If he made a broom into a rope, he did not acquire it. What is the reason? The robber can go back and undo it, and it is a broom.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340862,7 +340862,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The twin-leaf was split",
             speaker: "Rav Pappa",
-            text: "What is the law if the twin-leaf was split? Rashi explains that the twin-leaf is the middle, topmost palm leaf.",
+            text: "What is the law if the twin-leaf was split? Rashi explains that the twin-leaf is the middle, topmost palm leaf. The question comes after rulings about a stolen palm frond: is the split a change by which the robber acquires it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340877,7 +340877,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "A statement about a removed twin-leaf",
             speaker: "Gemara, citing Rabbi Matun in the name of Rabbi Yehoshua ben Levi",
-            text: "Come and hear: if the twin-leaf was removed, it is unfit. The discussion of this statement is cut off at the end of the amud.",
+            text: "Come and hear: if the twin-leaf was removed, it is unfit, that is, the lulav (palm frond) is unfit for its mitzvah. This is brought to answer the question about the robber, but it speaks of a twin-leaf that was removed, and he asked about one that was split. The discussion of this statement is cut off at the end of the amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -340985,7 +340985,7 @@ const DAF_CONTENT = {
       {
         he: "תקנתא",
         translit: "takkanta",
-        en: "An ordinance made by the Sages."
+        en: "An ordinance made by the Sages. Here it is the ordinance for penitents, because of which, Rashi explains, the robber's purchaser or heir has a right to the gain."
       },
       {
         he: "תיקו",
