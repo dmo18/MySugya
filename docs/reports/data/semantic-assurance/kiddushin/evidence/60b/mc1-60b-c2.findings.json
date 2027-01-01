@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-60b-c2",
+ "daf": "60b",
+ "pageReading": "L1-3: torn/lost get, Rav Huna vs Rav Yehuda. L3-9: need for both disputes. L9-22: baraitot against Rav Yehuda; answered by Rabbi's view. L22-37: Rav Huna in Rabbi's name; R. Zeira: Babylonia vs R. Asi/R. Yochanan; why baraita states that case. L38-44: Gemara on money clauses. L44-47: Mishnah land. L47-54: Gemara on land; begins Arakhin mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira HaNasi",
+   "problem": "The statement Rav Huna reports, and the opinion in the baraita, are Rabbi's (Rabbi Yehuda HaNasi); there is no Rabbi Zeira HaNasi.",
+   "fix": "Rabbi Yehuda HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רב הונא אמר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "problem": "The one who reports what was said in Babylonia and found Rabbi Asi in Eretz Yisrael is Rabbi Zeira, not Rabbi Yehuda.",
+   "fix": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר רבי זירא כי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rav Huna too permits her to marry before she pays",
+   "problem": "Rashi says that according to Rav Huna too she is forbidden to marry until she pays.",
+   "fix": "Rav Huna too forbids her to marry before she pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נמי אסורה לינשא עד שתתן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "Giving the money to the relatives is Rabban Shimon ben Gamliel's opinion in the baraita, disputed by the first view; it is shown as the Gemara's own unattributed ruling.",
+   "fix": "Speaker: Rabban Shimon ben Gamliel, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "רשב\"ג אומר נותנת לאחיו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Huna.",
+   "problem": "The amud states no ruling between Rav Huna and Rav Yehuda.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לרב הונא הוי גט"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "If the get was torn or lost, it is a get for Rav Huna and not a get for Rav Yehuda.",
+   "problem": "The takeaway of the second topic appends the first topic's content, which is on lines 1 to 22.",
+   "fix": "Delete the appended two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שנתקרע הגט או שאבד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it is said calmly, as a plain statement",
+   "problem": "It is Rashi, not the Gemara, who says that the words are a calm statement.",
+   "fix": "Rashi explains that it is said calmly, as a plain statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בניחותא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara calls three clauses obvious here",
+   "problem": "In this topic the Gemara says \"obvious\" of two clauses only (the named place and the valley).",
+   "fix": "two clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "פשיטא מהו דתימא אמר לה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three were taught side by side",
+   "problem": "Two cases, land and money, were taught side by side.",
+   "fix": "the two were taught side by side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "מדתננהו גבי הדדי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and it is there that, if we see that he has it, it is definite",
+   "problem": "The line says a person does not hurry to distance his wife and opens \"In that\"; the English is line 51's (swapped).",
+   "fix": "a person does not hurry to distance his wife. \"In that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אדם ממהר לרחק את אשתו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a person does not hurry to distance his wife",
+   "problem": "The line says that there, if we see that he has it, it is betrothal; the English is line 5's.",
+   "fix": "and it is there that, if we see that he has it, it is definite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והתם הוא דחזינא אי יש לו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "is obligated from chalitzah",
+   "problem": "Rashi says she is exempt from chalitzah.",
+   "fix": "is exempt from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ופטורה מן החליצה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "and she is particular about thirty days",
+   "problem": "Hebrew says she is not particular about the thirty days.",
+   "fix": "and she is not particular about thirty days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ולא קפדה אשלשים יום"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-060b-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "who hold that it is not a valid bill of divorce even in that case",
+   "problem": "The Rabbis hold that \"on condition\" is not like \"from now\", not that such a get is simply invalid.",
+   "fix": "who hold that it does not take effect from now even in that case",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-060b-l35",
+    "quote": "להודיעך כח דרבנן"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 23
+ },
+ "notChecked": []
+}
