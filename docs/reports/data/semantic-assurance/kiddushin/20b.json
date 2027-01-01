@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "20b",
- "candidateFingerprint": "5be3756e46e44e9440b942ec3cc0682e07dbb42605334ee4945d93a23857f2ac",
+ "candidateFingerprint": "d17cc26cf969cd29cad93e5be3f9576e7b941c2ed6e491d614fb3884d897b78f",
  "layerFingerprints": {
-  "writeup": "9218b3190455631faa753fce51f63eadfa6d8f82a5988719ae4f483f7a40c810",
+  "writeup": "420c069035724dd57b0accf0a9197c269c88494c74a01775677f0cf38c71120f",
   "rashiEn": "4842d717810f1cdadc361b1b31b0bb1ae24d1e28c85f95a9baafd5082e42c46d",
   "rashiLink": "2ad0252ec019ae5925e9efcf4fe4e65c6c6354bfd8515b319755c07fc17e7106",
   "segmentEn": "55913526fb710f0c2ca3dd62c5745b6dbb00223eba5ac8e054268e27b0a99e62",
@@ -132,16 +132,83 @@
     "handback": "9e576b6988d9b8fa4f2b4d0bdfcd566f4f00e386711400db9fa229f7046ce3e5"
    },
    "ledgerEntries": 319,
-   "ledgerClaims": 532,
+   "ledgerClaims": 532
+  },
+  {
+   "reviewId": "mc1-20b-c3",
+   "contextId": "afe362cb9c4435bd9",
+   "role": "confirmation",
+   "candidateFingerprint": "d17cc26cf969cd29cad93e5be3f9576e7b941c2ed6e491d614fb3884d897b78f",
+   "reviewerModel": "opus",
+   "agentId": "afe362cb9c4435bd9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "96caf481e8c69e38359e5fffc2a1626acd2b3fb2a48caf8605673329ae25bd67",
+    "handback": "d403715b306a505fdc4a638190c6a457ccf3ac1511e9cf6bf6b22adfe8cd5846",
+    "key": "af0c6fe0cc2d5d8a8dbebc0b01f81354bfdf29271be6e31944789dea27a6b5ac"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-c4",
+   "contextId": "adf2deb57d75587fa",
+   "role": "confirmation",
+   "candidateFingerprint": "d17cc26cf969cd29cad93e5be3f9576e7b941c2ed6e491d614fb3884d897b78f",
+   "reviewerModel": "sonnet",
+   "agentId": "adf2deb57d75587fa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "dd768ba2b6864aa76168355e1e68a1f00259e32b9d580e0bb5fd2d0060fdf0f1",
+    "handback": "16c93dbccc296aeb7a6aaf9f0278c5ee683699fe92f7ec12c753064b89a13923",
+    "key": "12fd66a43bda5ebb628fec0572c640bc70b9b0fd5ac7ae941ab6acc60261a17c"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-l2",
+   "contextId": "a0f7ed8d46b460d15",
+   "role": "ledger",
+   "candidateFingerprint": "d17cc26cf969cd29cad93e5be3f9576e7b941c2ed6e491d614fb3884d897b78f",
+   "reviewerModel": "sonnet",
+   "agentId": "a0f7ed8d46b460d15",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "88bacbda7e47e8a1bf134f7d03167b0c6dfffcb1446413aeacacdf5f8d135485",
+    "handback": "b6c3b132ffd0c8270a5ac002a05e5fc01ec7a31fd514982e6adaabe281ead1c7"
+   },
+   "ledgerEntries": 319,
+   "ledgerClaims": 385,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7ce28dc80ccc4b205096c2c436d764399e9f2b42a5d8954b9403b01f3f2bbaf8",
- "independentRulingsSha256": "fb7b48c427d85f7cd8668f7cea18ffdaced9e5e9a2503020a7c204894057429d",
+ "adjudicationSha256": "bf04d8e6a4b98daf83acf8b0188c502111dee596ab95205e570032f5fbe14e13",
+ "independentRulingsSha256": "bdf544de5402cd4a7d114c2e9f04922054f2e6a93502b28923db3450a34f91e2",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-20b-d1 F17",
@@ -162,6 +229,7 @@
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
  "notes": [
-  "Versions without a claim ledger are named by the digest of their stored packet."
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what each verse decides for the slave when his value rose or fell, why a field and a slave differ, how the two reckonings of halves work, and what each objection attacks."
  ]
 }

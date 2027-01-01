@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-20b-c3",
+ "daf": "20b",
+ "pageReading": "1: end of 20a's statement, sold to idol worship itself. 1-6: Abaye's reply, the verse brings him back; school of R. Yishmael. 6-9: perhaps strict in redemption. 9-13: Rav Nachman bar Yitzchak, two verses, value rose or fell. 13-20: only number of years? rejected from 'in the years'; Rav Yosef's praise. 20-25: Rav Huna bar Chinana asks Rav Sheshet on halves for a slave; answer, all and not half. 26-33: Abaye, lenient case and strict case, with the objection on a risen value. 33-36: same question on a walled city house. 36-43: Rav Sheshet from Rabbi Shimon's reason. 44-50: objection from a baraita, kal vachomer, refutation, the house will prove it. 50-51: not difficult, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "תרי קראי כתיבי"
+   },
+   "problem": "Rav Nachman bar Yitzchak speaks of two verses, one about many and one about few; the step on the same screen also says two.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "where he served three and four are left, let the slave give for four \"from the money of his purchase\"; where he served four and three are left, let him give for three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "היכא דעבד תרי ופש ליה ד"
+   },
+   "problem": "The Hebrew has: served TWO and four are left; served four and TWO are left, and he gives for two. The numbers given add up to seven years instead of six.",
+   "fix": "where he served two and four are left, let the slave give for four ...; where he served four and two are left, let him give for two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": 20,
+    "quote": "אמר רב יוסף דרשינהו רב נחמן"
+   },
+   "problem": "Rav Yosef says this, about Rav Nachman bar Yitzchak.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "He asked Rav Huna bar Chinana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     25
+    ],
+    "quote": "בעא מיניה רב הונא בר חיננא מרב ששת"
+   },
+   "problem": "Rav Huna bar Chinana asks and Rav Sheshet answers ('all of him and not half'). The topic swaps the two throughout, against the page summary and the English shown.",
+   "fix": "Exchange the names in every listed field: Rav Huna bar Chinana asks Rav Sheshet, and Rav Sheshet answers."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "this can be stringent and can be strict",
+   "hebrew": {
+    "src": "g",
+    "lines": 26,
+    "quote": "משכחת לה לקולא ולחומרא"
+   },
+   "problem": "לקולא is to be lenient; the sentence as written loses the leniency that Abaye's first case shows.",
+   "fix": "this can be lenient and can be strict"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": 26,
+    "quote": "אם תימצי לומר נגאל לחצאין"
+   },
+   "problem": "Abaye only works out what follows 'if you say' he is redeemed by halves. No ruling is stated.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: it is revealed in the words",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "היכא דגלי בכדי גאולתו למימרא דכולה גאולה בעינן"
+   },
+   "problem": "The Gemara says only 'where it revealed, it revealed'. That this is the word 'enough' is Rashi's explanation.",
+   "fix": "Rashi explains: it is revealed in the words"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic range",
+   "quote": "From the words \"in the years\", the verses are read as speaking of a value that rose or fell during the years, and not only of the number of years left.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מאי בשנים נתרבה כספו בשנים"
+   },
+   "problem": "This belongs to the first topic (lines 1-20) on the slave's price. The objection from the walled city house, lines 44-51, says nothing of it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "[a way] to be stringent and [a way] to be strict",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דגאולת חצאין יש בה להקל ולהחמיר"
+   },
+   "problem": "להקל is to be lenient. The English makes both sides strict.",
+   "fix": "[a way] to be lenient and [a way] to be strict"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "according to everyone he is sold",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "לדברי הכל אינו נמכר"
+   },
+   "problem": "אינו נמכר: he is NOT sold, which is the whole proof for 'all of him and not half'.",
+   "fix": "according to everyone he is not sold"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "which is not so for one who sells an ancestral field,",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "הויא גאולה כי אייקר תו לא ברשות"
+   },
+   "problem": "The English is that of another line (Rashi 53). This line says that if it is a redemption, then when he rose in price it was no longer in the possession of his master.",
+   "fix": "that it is a redemption, then when he rose in price afterward, it was not in the possession"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that it is a redemption, then when he rose in price afterward, it was not in the possession",
+   "hebrew": {
+    "src": "r",
+    "lines": 53,
+    "quote": "מה שאין כן מוכר בשדה אחוזה"
+   },
+   "problem": "The English is that of another line (Rashi 25). This line contrasts one who sells an ancestral field.",
+   "fix": "which is not so for one who sells an ancestral field,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 521,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; sources quoted from outside the packet"
+ ]
+}
