@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-51b-c3",
+ "daf": "51b",
+ "pageReading": "Lines 1-13: the Gemara asks whether the baraita \"all liable\" is Rabbi and \"the last is liable\" the Rabbis. Rav Zevid: both are the Rabbis, who make only the last liable when the first had not made a lethal measure; the plastering case is answered by lack of lethal fumes (5-8). Second version: both are Rabbi, and the pit lacked fumes even for injuries (9-13). Lines 13-21: Rava, a stone at the mouth completing to ten is the dispute of Rabbi and the Rabbis; \"obvious\" and its answer; Rava's two-sided question on undoing the addition, teiku. Lines 21-30: Rabba bar bar Chana for Shmuel bar Marta, eight with two of water is liable; nine with one and seven with three, teiku. 30-37: Rav Sheizvi asks Rabbah about widening; Rav Ashi in two versions. 37-40: depth equal to width, two reports in Rabbi Mani's name. 40-50: when the first is exempt; two reports, parallel to a tannaitic dispute (first opinion and Rabbi Eliezer ben Yaakov), explained by bereirah; Ravina links the Mishnah of partners who vowed. 50-53: Rabbi Elazar on selling a pit by handing the bucket; by chazakah, the bucket replaces \"go, take possession and acquire\". 53-54: Rabbi Yehoshua ben Levi on selling a house, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.learningBlocker",
+    "sugyot[1].authored.quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "מי אמרינן מאי דעבד שקליה או דלמא נסתלקו"
+   },
+   "problem": "Rava's question has two sides, not three, and they leave two different people liable. The same field and the quiz answer list only two.",
+   "fix": "The two sides of the last question leave two different people liable / What are the two sides"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "you might have said that the last is obligated according to both Rabbi and the Rabbis",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "בין לרבי בין לרבנן אחרון פטור"
+   },
+   "problem": "Rashi says the last would be exempt according to both, not obligated.",
+   "fix": "you might have said that the last is exempt according to both Rabbi and the Rabbis"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In the sale of a pit by chazakah, handing the buyer the bucket is like telling him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "וכיון שמסר לו דליו כמאן דאמ' ליה לך חזק וקני"
+   },
+   "problem": "This sentence is about the sale of a pit on lines 50-53, outside this topic (lines 21-40), and has nothing to do with fumes.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah and Rav Yosef, both reporting Rabbah bar bar Chana in the name of Rabbi Mani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "כתנאי המדלה מים מן הבור ובא חבירו ואמר לו"
+   },
+   "problem": "The step quotes the first opinion of a baraita brought as a parallel dispute of Tannaim; it is not a statement of Rabbah and Rav Yosef.",
+   "fix": "The first opinion in a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Mani.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "דאמר משמיה דרבי מני חד אמר משמניחו משתמש וחד אמר משימסור לו דליו"
+   },
+   "problem": "The page states no such ruling. Both conflicting reports are in Rabbi Mani's name, and the resolution field says the dispute is undecided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.display.whats",
+    "sugyot[4].authored.learning.learningBlocker",
+    "sugyot[4].authored.argumentFlow[0].speaker",
+    "sugyot[4].authored.quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "א\"ר אלעזר המוכר בור לחבירו"
+   },
+   "problem": "The statement about selling a pit is by Rabbi Elazar, as the page summary also says, not Rabbi Yehoshua.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.display.whats",
+    "sugyot[4].authored.argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "א\"ר יהושע בן לוי המוכר בית לחבירו"
+   },
+   "problem": "The statement about selling a house is by Rabbi Yehoshua ben Levi.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that chazakah is from when he uses it, for land is acquired by money, by a document and by chazakah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "משנשתמש בו שהרי קרקע נקנית בכסף בשטר ובחזקה"
+   },
+   "problem": "This is Rashi's explanation; the Gemara here does not say it.",
+   "fix": "Rashi explains that chazakah is from when he uses it, ..."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "to answer that it did have fumes even for injuries",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לשנויי שלא היה בו הבל אפי' לנזקין"
+   },
+   "problem": "The negation is missing: the answer is that the pit did not have fumes even for injuries.",
+   "fix": "to answer that it did not have fumes even for injuries"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "of both of them. \"Into his own\" - wherever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שבתחילה: וראשון מאימת מיפטר"
+   },
+   "problem": "The English belongs to another Rashi line (63). This line says \"that was there at first. And the first, from when is he exempt\".",
+   "fix": "that was there at first. \"And the first, from when is he exempt\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "that was there at first. \"And the first, from when is he exempt\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "של שניהן: לתוך שלו. כל היכא"
+   },
+   "problem": "The English belongs to another Rashi line (49). This line says the courtyard is of both of them, and opens the comment \"into his own\".",
+   "fix": "of both of them. \"Into his own\" - wherever"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "both of them are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אם הזיק שניהם חייבין"
+   },
+   "problem": "Rashi says both are liable.",
+   "fix": "both of them are liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 670,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": []
+}

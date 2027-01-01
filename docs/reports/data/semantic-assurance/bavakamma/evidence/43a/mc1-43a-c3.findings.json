@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-43a-c3",
+ "daf": "43a",
+ "pageReading": "L1: end of a baraita from 42b: if she was a convert he gains. L1-2: Rabbah, and likewise Rav Nachman, set the baraita at a divorced woman. L2-3: then she should share in the payment for offspring. L3-5: Rav Pappa: the Torah gave it to the man even outside marriage, from \"husband of the woman\". L6-7: why not explain it by their own views (Rabbah, money collected; Rav Nachman, land collected)? L7-9: their dispute. L9-10: that was for the people of the West according to the Rabbis; here they speak according to Rabbi. L10-16: Rabbi Shimon ben Lakish: an ox that killed a slave unintentionally, owner exempt from thirty shekels, tied to the stoning. L16-21: Rabbah: the same for a free person and kofer. L21-23: Abaye objects from the owner who admits; is it not kofer? No, value. L24-26: then why not for a slave? L26-29: Rabbah could say value and then fine but refuses a forced answer; both are value, and the sentence is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וכן אמר ר\"נ"
+   },
+   "problem": "The names are swapped through this topic. The one who agrees with Rabbah that the baraita is about a divorced woman is Rav Nachman.",
+   "fix": "Rav Nachman also said that it is about a divorced woman (and so in every one of these fields)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רב פפא התורה זכתה"
+   },
+   "problem": "The statement that the Torah gave the payment for the offspring to the husband is said by Rav Pappa, not Rav Nachman.",
+   "fix": "Rav Pappa (in every one of these fields)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The words \"the husband of the woman\" are given as the source that the payment for the offspring goes to the man, even if he had relations with her outside marriage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "כאשר ישית עליו בעל האשה"
+   },
+   "problem": "This sentence rests on lines 3 to 5, in the first topic. Nothing on lines 6 to 10 says it.",
+   "fix": "Delete the sentence; keep the first one."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the owner is obligated from thirty shekels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "פטור משלשים שקלים"
+   },
+   "problem": "Rabbi Shimon ben Lakish says he is exempt.",
+   "fix": "the owner is exempt from thirty shekels"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבה שור שהמית בן חורין"
+   },
+   "problem": "The statement about a free person and kofer is said by Rabbah.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "ר\"ש בן לקיש שור שהמית את העבד"
+   },
+   "problem": "No halacha is decided on these lines, and \"Rabbi Shimon\" alone names another sage.",
+   "fix": "Leave empty, or state only what Rabbi Shimon ben Lakish and Rabbah each rule, in their names."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     66
+    ],
+    "quote": "שנוייא דחיקא בתרי טעמא"
+   },
+   "problem": "Rashi says the answer is forced because it has two reasons, one for each of the two parts.",
+   "fix": "it needs two reasons / it gives two different reasons, one for each part"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the thirty shekels for a slave are a fine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "דשלשים של עבד קנס הן"
+   },
+   "problem": "This reason is given by Rashi on \"he does not pay on his own word\". The Gemara only mentions a fine in an answer Rabbah declines to give.",
+   "fix": "Rashi explains that the thirty shekels for a slave are a fine"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in the gain in value that the property gained after the death of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "בשור שנגח את הפרה"
+   },
+   "problem": "The English belongs to Rashi line 37. This line names the chapter \"An ox that gored the cow\" (49a).",
+   "fix": "in [the chapter] \"An ox that gored the cow\" (daf 49a),"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in [the chapter] \"An ox that gored the cow\" (daf 49a),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "בשבח ששבחו נכסים לאחר מיתת"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says in what the firstborn takes no double share: the gain in value after the father's death.",
+   "fix": "in the gain in value that the property gained after the death of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "They collected money, he does have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "גבו מעות אין לו"
+   },
+   "problem": "The Hebrew says he does not have it; the next lines explain why.",
+   "fix": "\"They collected money, he does not have\" - a double"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "is obligated from death and liable for kofer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "פטור ממיתה וחייב בכופר"
+   },
+   "problem": "Rashi says the mu'ad is exempt from death and liable for kofer.",
+   "fix": "is exempt from death and liable for kofer"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 408,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Mishnah and Gemara passages Rashi cites from 41b, 44a, 49a and Bava Batra were not looked up outside the packet."
+ ]
+}

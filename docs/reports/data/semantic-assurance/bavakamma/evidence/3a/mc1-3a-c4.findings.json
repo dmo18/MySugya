@@ -1,0 +1,197 @@
+{
+ "reviewId": "mc1-3a-c4",
+ "daf": "3a",
+ "pageReading": "L1: end of the tooth verse. L1-7: why a verse for sending as foot; both could be tooth (complete or incomplete). L7-11: tooth incomplete learned from foot. L11-17: same for consume as tooth; both could be foot. L17-21: foot going by itself learned from tooth. L21-27: let sends suffice; could mean only one. L27-30: equal, so needed for going by itself. L30-35: toladot of tooth like tooth. L35-42: toladot of foot like foot; Pappa meant pit. L42-46: ten and nine; verse and tradition. L46-47: each primary. L47-50: stone, knife, load; if ownerless it is pit; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "מכדי שקולין הן ויבאו שניהם"
+   },
+   "problem": "Only two kinds are weighed as equal, the foot and the tooth (and two phrases are in question, not three).",
+   "fix": "two / both"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that it knocked the wall down, or rolled on the produce as horses and donkeys do.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שנתגלגלה עליהן כדרך"
+   },
+   "problem": "The Gemara says only that it rubbed or dirtied for its pleasure. Knocking down the wall and rolling like horses and donkeys are Rashi's explanation.",
+   "fix": "Rashi explains that it knocked the wall down, or rolled on the produce as horses and donkeys do."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from lines outside the topic's range",
+   "quote": "The extra phrase \"and it consumes\" teaches that the owner is liable even where the animal goes by itself.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אבל אזלא ממילא לא"
+   },
+   "problem": "This is the third topic's conclusion (lines 27-30). The first topic (lines 1-11) deals with complete and incomplete destruction.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the tooth is exempt either way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דהא לא כתיב ביה"
+   },
+   "problem": "The tooth is liable either way, whether sent or going by itself.",
+   "fix": "the tooth is liable either way"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from lines outside the topic's range",
+   "quote": "A pit of ten is the primary category for death and a pit of nine is the primary category for injury.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "זה אב למיתה וזה אב לנזקין"
+   },
+   "problem": "This belongs to the next topic (lines 42-50); the fourth topic ends at line 42.",
+   "fix": "Delete it from this topic."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "בין לרב ובין לשמואל היינו בור"
+   },
+   "problem": "The page states no ruling; here Rav and Shmuel agree, and the discussion is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ומת פטור בעל הבור"
+   },
+   "problem": "The Hebrew says that if the ox died, the owner of the pit is exempt (the word closes line 46 and line 47 completes it); the English says he is obligated.",
+   "fix": "is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "with less than that he is liable for death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "במיתה לא חייב"
+   },
+   "problem": "Rashi says that with less than ten he is not liable for death.",
+   "fix": "so with less than that he is not liable for death, but"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "it did not die because of the pit, since the pit is not deep enough to kill.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דנפקא לן שן דממילא מובער"
+   },
+   "problem": "The English of Rashi lines 31 and 60 is swapped.",
+   "fix": "Swap the two English lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 277,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Text against outside editions (not permitted)"
+ ]
+}

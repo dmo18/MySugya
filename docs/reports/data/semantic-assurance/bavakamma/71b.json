@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "71b",
- "candidateFingerprint": "052745e49ebf166d73c5309dbe72376545b7190c7732ef17e003b7c769576843",
+ "candidateFingerprint": "589c4a44c26f0e5bd0905c2bde50db981faff165a04fb1f7a297e3c21ac78f53",
  "layerFingerprints": {
-  "writeup": "cd3966544e20d5a9f3dc0a93f4b26e1f91aa34c50d6425f6d55f7b5fd7a47ed5",
+  "writeup": "1061a1879e1c3dd91564022210d064b9ab2b0a637210615acaf384cc739d6859",
   "rashiEn": "8c50f790a972bfe509fe35a3bf3a929f39019d9ecad9081ee07edac669ce7b35",
   "rashiLink": "54680f361fa96015425994f32dea734e8f5766883a20849e29a43e9cfed19995",
   "segmentEn": "2c39554ce574a0d9673f27bcd4d08d28b477a95c0cb5c5492323712fd5a1dd4c",
@@ -145,12 +145,80 @@
     "handback": "cdeffaaa5c22b07015a983bad1344eb5aad064618b4a35842f7c06777501ac61"
    },
    "ledgerEntries": 255,
-   "ledgerClaims": 377,
+   "ledgerClaims": 377
+  },
+  {
+   "reviewId": "mc1-71b-c5",
+   "contextId": "a747b92819f2788ba",
+   "role": "confirmation",
+   "candidateFingerprint": "589c4a44c26f0e5bd0905c2bde50db981faff165a04fb1f7a297e3c21ac78f53",
+   "reviewerModel": "opus",
+   "agentId": "a747b92819f2788ba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 2
+   },
+   "evidence": {
+    "findings": "98c8ee933179d04bf24d1aaa453f0648aee0b21b1ee0e957237fc2303f021048",
+    "handback": "b5d9650715f5ed3d4d60e2019c9257a130442ed25b70501bbfbf8c235663eecf",
+    "key": "a4446df7fb0a7e1d288d9cd0fce75a9b75c49161fc2697f7a414f52cb5ba51f3"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-c6",
+   "contextId": "a371a5099740d2962",
+   "role": "confirmation",
+   "candidateFingerprint": "589c4a44c26f0e5bd0905c2bde50db981faff165a04fb1f7a297e3c21ac78f53",
+   "reviewerModel": "sonnet",
+   "agentId": "a371a5099740d2962",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "542bd59555d45b5e7568a99a835909c110f37bb7572ec9f2513d709e3ad77f8c",
+    "handback": "0d46eb02c33808e1a85eb46e69a4d7d7593fdcb37bee8a50c6662a856b17aa72",
+    "key": "a63c9730f0cf93b6ca11e7081c206a663016b7c62c428d5c75fea66dbd28ae5a"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-l3",
+   "contextId": "afb1df0b10090b622",
+   "role": "ledger",
+   "candidateFingerprint": "589c4a44c26f0e5bd0905c2bde50db981faff165a04fb1f7a297e3c21ac78f53",
+   "reviewerModel": "sonnet",
+   "agentId": "afb1df0b10090b622",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "933f5e149c1ed0e3de673eacaeffa39069cd8303db2d301de2e2ce3b6e5e0b04",
+    "handback": "5c59167cc155778cf108eb7c57bba34a051b979d14cdc40abf6e1f73ccea578c"
+   },
+   "ledgerEntries": 255,
+   "ledgerClaims": 309,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "e58a57be2bd69af9960600eca3efd040593c5e2c48a985bfdde3d0d02f73fb6e",
- "independentRulingsSha256": "5dbb9c63ddd21cb05f077d84872dec1639fb2911c4de4d5865635204e291bb8d",
+ "adjudicationSha256": "35424504c7927a0ce9ec743d3a5fdab2326ef602c9a22316d486e6424b188f92",
+ "independentRulingsSha256": "200eedd6648ccd0c84994b2886cd51a921d0ab07361d68060c7ddffced52bb7a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -171,6 +239,7 @@
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
   "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
-  "Second version: a background sentence no longer credits the Gemara's own answer to Rabbi Yochanan."
+  "Second version: a background sentence no longer credits the Gemara's own answer to Rabbi Yochanan.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added in the background what the rabbinic law is about, why an ox that causes money counts as money, and why the father's court case matters."
  ]
 }

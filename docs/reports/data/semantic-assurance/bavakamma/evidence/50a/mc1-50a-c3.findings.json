@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-50a-c3",
+ "daf": "50a",
+ "pageReading": "1-6: Rabbah (from 49b): the dispute is a pit on his own property; Rabbi Akiva liable, \"the owner of the pit\"; Rabbi Yishmael, the one responsible for the hazard; \"this is\" of Rabbi Akiva = first for payment. 6-20: Rav Yosef: all agree on private property; dispute about the public domain; Rabbi Yishmael from opening and digging, Rabbi Akiva needs both for covering; \"this is\" of Rabbi Yishmael = first for damages. 21-32: baraita against them; Rav Yosef: he made nothing ownerless; Rav Ashi for Rabbah: all Rabbi Yishmael, he widened the pit. 32-36: second baraita; foundations. 36-39: giving over to the public, Nechunya, \"this halakha too\" (Gemara). 39-50: his daughter, Rabbi Chanina ben Dosa; his son died of thirst; God exact with those around Him; one who says He gives way; last statement cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ור' ישמעאל סבר בעל התקלה"
+   },
+   "problem": "The names are swapped through this topic. The tanna who disagrees with Rabbi Akiva (the one responsible for the hazard; \"if he opens\" and \"if he digs\"; \"this is the pit\") is Rabbi Yishmael. Rav Yosef is the amora who explains the dispute.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ורב יוסף אמר בבור ברה\"י כולי עלמא לא פליגי"
+   },
+   "problem": "The names are swapped through this topic. The one who explains, against Rabbah, that all agree about private property and the dispute is about the public domain is Rav Yosef, not Rabbi Yishmael.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Yosef says that one who digs a pit on private property and opens it into the public domain is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בתורה דקאמר ר' ישמעאל זהו בור"
+   },
+   "problem": "In the baraita this is Rabbi Yishmael's view (49b line 40, and this page line 20 credits him with \"this is the pit stated in the Torah\").",
+   "fix": "Rabbi Yishmael says that one who digs a pit on private property and opens it into the public domain is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כי פליגי בבור ברה\"ר רבי ישמעאל סבר"
+   },
+   "problem": "The page states no halacha; the dispute is left undecided, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "even though he is not forbidden to do so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואף על פי שאינו רשאי לעשות כן"
+   },
+   "problem": "The baraita says that he is NOT permitted to do so.",
+   "fix": "even though he is not permitted to do so"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five handbreadths away",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דריסת רגלי בהמה ארבעה טפחים"
+   },
+   "problem": "The distance is four handbreadths.",
+   "fix": "four handbreadths away"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he says to the people of his town that the pit he dug is given over to them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "דאמר לבני עירו הבור זה שחפרתי"
+   },
+   "problem": "This description is Rashi's; the Gemara says only \"gave it over to the public\".",
+   "fix": "Rashi explains that he says to the people of his town that the pit he dug is given over to them."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הלכה זו ותו לא אלא אימא אף הלכה זו"
+   },
+   "problem": "\"Rather, say: this halakha too\" is the Gemara correcting the wording of the baraita, in answer to its own question. The Sages do not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "A clause that seems to fit neither Sage is explained by limiting its case: the digger made neither his property nor his pit ownerless, or he dug for foundations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שלא הפקיר לא רשותו ולא בורו"
+   },
+   "problem": "This is the lesson of the second topic (lines 21 to 36). Nothing on lines 39 to 50 deals with it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and he did make his pit ownerless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דנקט ולא הפקיר בורו"
+   },
+   "problem": "The negative is missing: the words quoted are \"and he did not make his pit ownerless\".",
+   "fix": "and he did not make his pit ownerless"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a pit in the public domain, and therefore the reason is that it is for foundations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "תחלה כשדבר בנזקו ונפל שמה שור"
+   },
+   "problem": "The English belongs to entry 55. This line says: first, when it spoke of its damage, \"and there falls into it an ox\".",
+   "fix": "first, when it spoke of its damage: \"and there falls into it an ox"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "first, when it spoke of its damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "בור ברה\"ר והלכך טעמא דלאושין"
+   },
+   "problem": "The English belongs to entry 21. This line says: a pit in the public domain, and therefore the reason is that it is for foundations.",
+   "fix": "a pit in the public domain, and therefore the reason is that it is for foundations,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "if it is not for foundations, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "הא לאו לאושין חייב"
+   },
+   "problem": "The Hebrew says that he is liable.",
+   "fix": "but if it is not for foundations, he is liable"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-050a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "<b>dug or opened</b> a well <b>and transferred</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-050a-l36",
+    "quote": "חפר ופתח ומסר לרבים"
+   },
+   "problem": "The Hebrew joins the acts, \"dug and opened\", and the same segment later renders it \"dig, open, and transfer\".",
+   "fix": "dug and opened a well and transferred",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 601,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 24
+ },
+ "notChecked": []
+}

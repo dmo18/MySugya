@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-118a-c7",
+ "daf": "118a",
+ "pageReading": "L1-2: end of Rav Pappa: the cow lying in the field, Rabbi Elazar and the Rabbis each follow their reasoning. L2-5 Mishnah: returning in the wilderness. L5-14 Gemara: contradiction, Abaye; condition case. L14-18 Mishnah: unsure whether returned / whether borrowed. L18-31: dispute on maneh li beyadcha; challenge from Mishnah; duty to Heaven; Rabbi Chiyya bar Abba. L32-35 Mishnah: stolen lamb returned. L35-44: Rav, Shmuel, Rabbi Yochanan, Rav Chisda. L44-45: Rava begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Rabbi Elazar (continued from 117b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דר' אלעזר לטעמיה ורבנן לטעמייהו"
+   },
+   "problem": "The opening words speak ABOUT Rabbi Elazar; they are the end of Rav Pappa's statement begun on 117b (context: אמר רב פפא).",
+   "fix": "Rav Pappa (continued from 117b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולר\"א דאמר שדה נגזלת"
+   },
+   "problem": "The dispute is between Rabbi Elazar and the Rabbis; it is Rabbi Elazar who holds that a field can be taken by robbery, not Rav Pappa.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 swapped names",
+   "quote": "Rabbi Elazar explains that the case of the cow is where he robbed another of a field",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דר' אלעזר לטעמיה"
+   },
+   "problem": "The names are swapped: the field dispute on 117b is Rabbi Elazar's with the Sages, and Rav Pappa is the one who explains the cow case (context lines).",
+   "fix": "Rabbi Elazar and the Sages dispute ...; Rav Pappa explains that the case of the cow is ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 sentence belonging to the previous topic",
+   "quote": "Rabbi Elazar and the Rabbis each follow their own reasoning in the case of the cow lying in the field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לטעמיה ורבנן לטעמייהו"
+   },
+   "problem": "This sentence about the cow belongs to the first topic and has nothing to do with the Mishnah about the wilderness.",
+   "fix": "Delete it from this topic."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer/speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא צריכא דא\"ל ליהוי האי פקדון"
+   },
+   "problem": "The conversation between the two is the Gemara's answer to its own question, not the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "Why do Rav Nachman and Rabbi Yochanan liable the one who says \"I do not know\"?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ור\"נ ור' יוחנן אמרי פטור"
+   },
+   "problem": "They exempt him; the question says liable.",
+   "fix": "Why do Rav Nachman and Rabbi Yochanan exempt the one who says \"I do not know\"?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Each Sage separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לדעת צריך דעת שלא לדעת מנין פוטר"
+   },
+   "problem": "Each Sage separates two cases: the owners knew, or did not know.",
+   "fix": "Each Sage separates two cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לדעת צריך דעת"
+   },
+   "problem": "Only two phrases are contrasted, so they are two different things.",
+   "fix": "are two different things"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts its own columns",
+   "quote": "Four Sages in rows and three columns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לדעת צריך דעת שלא לדעת"
+   },
+   "problem": "Only two columns are named and the page has only two cases.",
+   "fix": "two columns"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that without a count he is liable in both cases.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אבל מנו את הצאן והיא שלימה פטור"
+   },
+   "problem": "The Gemara does not say this; it is Rashi's reconstruction of the Mishnah for Shmuel.",
+   "fix": "Rashi explains that without a count he is liable in both cases."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ושמואל אמר בין לדעת"
+   },
+   "problem": "No line on the amud rules like Shmuel; the four views are left undecided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "It was also stated\" - that where he comes to fulfill his duty to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אתמר נמי דהיכא דבא לצאת ידי"
+   },
+   "problem": "The English of entries 29 and 60 is swapped: 29 shows the Mishnah explanation of 60, and 60 shows the text of 29.",
+   "fix": "Exchange the English of rashi 29 and rashi 60."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negation",
+   "quote": "the first case as one where he did claim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דאוקמה רישא בדלא תבע"
+   },
+   "problem": "בדלא תבע means where he did not claim.",
+   "fix": "the first case as one where he did not claim"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "he is obligated, but if they knew, a count does not help.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "פטור אבל ידעו לא מהני מנין"
+   },
+   "problem": "פטור means he is exempt.",
+   "fix": "he is exempt, but if they knew, a count does not help."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": []
+}

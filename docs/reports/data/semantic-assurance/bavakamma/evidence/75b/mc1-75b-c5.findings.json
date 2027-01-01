@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-75b-c5",
+ "daf": "75b",
+ "pageReading": "Lines 1-9: end of Rav Ashi's inference from the Mishnah (theft by two witnesses, slaughter by one or by his own word: later witnesses make him liable; not so where his word obligated him for the principal). 9-16: inference from the baraita that admission of slaughter alone is no admission. 16-19: rejected; the baraita teaches its own case, five and not four or three payments. 19-23: suggested tannaitic dispute, baraita with Sumakhos. 23-26: he fits neither clause. 26-33: another case, they dispute the admission of slaughter. 33-40: Rav Acha son of Rav Ika: all agree it is no admission, they dispute testimony that cannot be made conspiring. 40-42: objection and answer. 42-44: why double, when he owes the principal; Rabbi Elazar in the name of Rav begins an answer, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "גנב על פי שנים וטבח"
+   },
+   "problem": "The theft is established by two witnesses, not three; the source-link note on the same step says two.",
+   "fix": "two witnesses / by the word of two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Ashi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לא היא גופה קמ\"ל"
+   },
+   "problem": "No line of the page rules like Rav Ashi; the Gemara in fact rejects his proof from the baraita. No halacha is stated here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that for the Rabbis they pay it to the thief, and he pays it to the owner.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תשלומי כפל לגנב והגנב לבעלים"
+   },
+   "problem": "The Gemara says only that for the Rabbis he is exempt. That the first witnesses pay the thief and he pays the owner is said by Rashi.",
+   "fix": "Rashi explains that for the Rabbis they pay it to the thief, and he pays it to the owner."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "he is liable from the fourfold and fivefold payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "הודאה היא ופטור"
+   },
+   "problem": "For the Rabbis the thief is exempt, not liable.",
+   "fix": "he is exempt from the fourfold and fivefold payment"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rabbi Elazar son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אחא בריה דרב איקא"
+   },
+   "problem": "The speaker is Rav Acha son of Rav Ika. Rabbi Elazar is a different sage, who speaks at line 43 in the name of Rav.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Acha, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבי אלעזר משמיה דרב"
+   },
+   "problem": "The answer is given by Rabbi Elazar in the name of Rav, not by Rav Acha.",
+   "fix": "Rabbi Elazar, in the name of Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Acha's answer in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבי אלעזר משמיה דרב"
+   },
+   "problem": "The answer is given by Rabbi Elazar in the name of Rav, not by Rav Acha.",
+   "fix": "Rabbi Elazar's answer in the name of Rav"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rav Ika, explaining the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר מר הן משלמין תשלומי כפל"
+   },
+   "problem": "The question on \"they pay the double payment\" is the Gemara's own, and it is about Sumakhos's words, not the Rabbis'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page; same screen contradiction",
+   "quote": "They differ over whether the admission of the slaughter still counts.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לא דכולי עלמא הודאה דטביחה לאו הודאה היא"
+   },
+   "problem": "In this topic (Rav Acha's explanation) everyone agrees that the admission of slaughter does not count; they differ over testimony that cannot be shown to be conspiring. The last two sentences belong to the previous topic.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to obligated him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בקרן לפוטרו"
+   },
+   "problem": "לפוטרו means to exempt him; the English says the opposite.",
+   "fix": "to exempt him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even though he did obligate himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שלא חייב עצמו"
+   },
+   "problem": "The negative is missing: he did not obligate himself for the principal.",
+   "fix": "even though he did not obligate himself"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "testimony that you cannot show to be conspiring is testimony",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הודאה שגנבתי כמאן דאמר לא גנבתי"
+   },
+   "problem": "The English belongs to entry 60. This line says that the admission \"that I stole\" is like one who said \"I did not steal\".",
+   "fix": "admission \"that I stole\" is like one who said \"I did not steal\","
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "admission \"that I stole\" is like one who said \"I did not steal\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "וסבר עדות שאי אתה יכול להזימה עדות היא"
+   },
+   "problem": "The English belongs to entry 44. This line says that Sumakhos holds such testimony is testimony, that the conspiring witnesses pay the double payment to the owner in place of the thief, and he pays three.",
+   "fix": "and he holds: testimony that you cannot show to be conspiring is testimony, and the witnesses who were found to be conspiring pay the double payment to the owner in place of the thief, and he pays three"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-075b-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of gloss",
+   "quote": "supporting</b> their testimony, which renders it more credible",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-075b-l40",
+    "quote": "סיועי הוא דקא מסייעי ליה"
+   },
+   "problem": "The verb is plural with a singular object: the witnesses support him, not he them. The point of the answer is the same either way.",
+   "fix": "But here they are supporting him.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 486,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": []
+}

@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-102b-c6",
+ "daf": "102b",
+ "pageReading": "L1-4 agent told wheat bought barley or reverse; two baraitot on profit (to him / shared), loss his. L5-7 R. Yohanan: R. Meir vs R. Yehuda (does change acquire). L7-11 R. Elazar: maybe R. Meir only for own use; both are R. Meir: eating vs trade. L11-15 West laughed: who told the seller; R. Shmuel b. Sasrati: then even wheat for wheat. L15-25 R. Abbahu: agent on errand is like owner; proof from mishna of consecrating (wife's clothes), dyer. L25-35 R. Abba: no, no intent; R. Zeira (tefillin), Abaye answers; R. Oshaya (pledge); R. Abba: as if transferred at start. L36-45 baraita buying field in another's name; R. Sheshet: Exilarch; question from West answered (informed); sefa difficult; Abaye: new reading, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "The Exilarch explanation, which the following steps question, is Rav Sheshet's, not Abaye's. (The learningBlocker and coreMove use the same wrong name.)",
+   "fix": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר רב ששת ה\"ק"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "The explanation tested in two places is Rav Sheshet's, not Abaye's.",
+   "fix": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר רב ששת ה\"ק"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "problem": "The new explanation that is cut off at the foot of the amud is Abaye's, not Rav Sheshet's.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אלא אמר אביי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says \"he\"",
+   "problem": "The text under discussion is a baraita, not a Mishnah.",
+   "fix": "The baraita says \"he\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "תנו רבנן הלוקח שדה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha follows Rabbi Meir.",
+   "problem": "The page rules for no one; Rabbi Meir's view is only used to explain the baraitot.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הא והא ר' מאיר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rabbi Abba accepts this support",
+   "problem": "Rabbi Abba rejects the support (\"No\").",
+   "fix": "Rabbi Abba rejects this support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "א\"ר אבא לא כל המקדיש"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's range",
+   "quote": "For Rabbi Elazar, Rabbi Meir's view depends here on whether the grain was meant for eating or for trade.",
+   "problem": "This belongs to the first topic; it is not part of the exchange about who told the seller (apart from the shared line 11, which the sentence does not concern).",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "כאן לאכילה כאן לסחורה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Abba gives three different reasons",
+   "problem": "Rabbi Abba gives two reasons: intent, and then as if transferred from the start.",
+   "fix": "two different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רבי אבא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Oshaya",
+   "problem": "The question about the dyer is part of Rabbi Abbahu's support; Rav Oshaya enters only after Rabbi Abba and Rabbi Zeira.",
+   "fix": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אבהו שאני חטין וחטין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "So it does not depend on what he has in mind.",
+   "problem": "This English belongs to rashi 27. The line says: [pleased] with it, and when they gained it is not a change.",
+   "fix": "his will. And when there was a gain, it is not a change.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לאו שינוי הוא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and when there was a gain, it is not a change.",
+   "problem": "This English belongs to rashi 5. The line says: against his will; so it is not because of his intent.",
+   "fix": "against his will. So it does not depend on what he has in mind.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לאו משום דעתו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"one who valuates himself\". \"A pledge is taken\" - against",
+   "problem": "This English belongs to rashi 26. The line says: for the valuation; and so too for one who consecrates, they were not",
+   "fix": "for the valuation. And so too with one who consecrates: they were not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בשביל הערך"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for the valuation. And so too with one who consecrates: they were not",
+   "problem": "This English belongs to rashi 17. The line says: one who valuates himself. 'A pledge is taken' - against",
+   "fix": "\"one who valuates himself\". \"A pledge is taken\" - against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "המעריך את עצמו"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "\"The Exilarch is compelled\" - to go back",
+   "problem": "The lemma says the Exilarch is NOT compelled.",
+   "fix": "\"The Exilarch is not compelled\" - to go back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אין כופין ריש גלותא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}

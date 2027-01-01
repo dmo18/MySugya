@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "50a",
- "candidateFingerprint": "85fb041e2f3d1e3de9b912f946aa0975b2ef72cc2ede77b20f807bdf29037790",
+ "candidateFingerprint": "e34c5ebbbce7efa6d330a61734fc96fb877100eea9be4b477a04d75e846dd6aa",
  "layerFingerprints": {
-  "writeup": "6ec21d7906564ec3da39b5905dd3d4ad7fc0ff9721a1297ccb50ab6f12490c85",
+  "writeup": "dd819656b3066dcd9f33b41942267a87916bd1a156ed30bb1d4c5fee376cafba",
   "rashiEn": "e5faf203f97c8251a624f3b5a3cb78af3b5dca9c9bd2d8adb9ab9f5c2b07686c",
   "rashiLink": "1abe07b5fcbb1909121aa05bc89f5806185552999fe1f6393a99b55689b1861d",
   "segmentEn": "4edb16ed94a687e5d5fb36547d7c665756b81d1224dd4f3fbed2592bedd41444",
@@ -78,18 +78,88 @@
     "handback": "bf3c90ce1acbd7330f2aefde017a12e17b1feab2341cd2950a366c08af630a00"
    },
    "ledgerEntries": 322,
-   "ledgerClaims": 500,
+   "ledgerClaims": 500
+  },
+  {
+   "reviewId": "mc1-50a-c3",
+   "contextId": "af5e7972f95e182f5",
+   "role": "confirmation",
+   "candidateFingerprint": "e34c5ebbbce7efa6d330a61734fc96fb877100eea9be4b477a04d75e846dd6aa",
+   "reviewerModel": "opus",
+   "agentId": "af5e7972f95e182f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a0cecea64a7e661a477ca91e7603a2987a7490d14385289a4beb24324cd529e8",
+    "handback": "902625448beb19e1b91b7ef34ba3e8b4eddf69893d08a9743ed189e52e545b49",
+    "key": "9c969ebf4479dde6ad752f13094efb33d3220db54dd3f1fc518eb7baa48143a0"
+   }
+  },
+  {
+   "reviewId": "mc1-50a-c4",
+   "contextId": "a831f10465feb07cf",
+   "role": "confirmation",
+   "candidateFingerprint": "e34c5ebbbce7efa6d330a61734fc96fb877100eea9be4b477a04d75e846dd6aa",
+   "reviewerModel": "sonnet",
+   "agentId": "a831f10465feb07cf",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fdb606c3a22aed6bb92e54b3a34662e1a6f1672eb4046b32b105b7799e2336a6",
+    "handback": "04469ec5af80cd1ed974ce955c8ff830459c2c74bb283e82900f5c3da67cb9f1",
+    "key": "c765347863cc9c93f5e95680a74e6b3990ddc489de11251a245f8fb8e4e37416"
+   }
+  },
+  {
+   "reviewId": "mc1-50a-l2",
+   "contextId": "abf69b86c8e30be70",
+   "role": "ledger",
+   "candidateFingerprint": "e34c5ebbbce7efa6d330a61734fc96fb877100eea9be4b477a04d75e846dd6aa",
+   "reviewerModel": "sonnet",
+   "agentId": "abf69b86c8e30be70",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "03c495ce7e4f2a9b67a0e062b7fba1a40250d42d60f3990c94c21dc34173b8d1",
+    "handback": "a3554f2468ea7713e42f562b91a810fc4e0f23ea0adaa5b7ab30125620f096ef"
+   },
+   "ledgerEntries": 322,
+   "ledgerClaims": 395,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "03d9d33c713919a191caf665f688b1a0f6991b4298df9863be9f4f05a702b81d",
- "independentRulingsSha256": "7340df4c932513a6f41c5f8c017a4f2b03be4172272d5766c11ba2c49c89f98c",
+ "adjudicationSha256": "d78ea36af87fbebaf7bc083ee9d1b2bbb7b7afde28bd99d6a2694e3c520bd8d7",
+ "independentRulingsSha256": "634c2f114ede32a106082bf0951cf75263fe06c77b0373bd888976927b8b5dc1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 2
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-50a-c3 F14 (S3), segments[bavakamma-050a-l36].en: Hebrew: חפר ופתח ומסר לרבים. Sefaria's English has or for and; the same line later has it right. Owner's layer; logged.",
+  "mc1-50a-c4 F11 (S3), segments[bavakamma-050a-l36].en: Hebrew: חפר ופתח ומסר לרבים. Sefaria's English has or for and; the same line later has it right. Owner's layer; logged."
+ ],
  "limitations": [
   "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
   "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
@@ -98,6 +168,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added to whom Rabbi Akiva replies, why the act makes him liable, and why the baraita fits neither Sage for Rav Yosef."
  ]
 }

@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-20b-c6",
+ "daf": "20b",
+ "pageReading": "L1-2 'you benefited'; Rami: it is our mishna, after you serve me; scarf; mishna 'if it benefited it pays'. L3-7 Rava: not alike (benefit with loss vs without); Rami: produce in public domain is abandoned. L8-18 mishna of surrounded field: three sides exempt, fourth implies liability; different (extra fencing); R. Yosei implies exemption; different (a zuz of protection suffices). L18-28 house and upper story mishna implies exemption; different (house is bound); R. Yehuda implies liability; different (blackened walls). L28-33 sent to R. Ami: what loss? R. Hiyya bar Abba: let us consider; no reason found. L33-35 R. Kahana vs R. Abbahu in R. Yohanan's name. L36-47 R. Pappa: R. Abbahu's is inferred: mishna of consecrated beam, Shmuel over a skylight, R. Abbahu said before R. Yohanan in Shmuel's name, silence taken as assent but he ignored it, as Rabba: consecrated without knowledge... cut off; L48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "problem": "The question is sent to Rabbi Ami and it is Rabbi Ami who answers; the write-up says Rabbi Abbahu.",
+   "fix": "Rabbi Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שלחוה בי רבי אמי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ami",
+   "problem": "The one who reports that rent is owed, whose report Rav Pappa explains and who sat before Rabbi Yochanan, is Rabbi Abbahu, not Rabbi Ami.",
+   "fix": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אבהו אמר רבי יוחנן צריך"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and did raise any objection to him",
+   "problem": "The Hebrew says he did NOT raise any objection.",
+   "fix": "and did not raise any objection to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ולא אותביה מידי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he disagrees with the first tanna",
+   "problem": "This English belongs to rashi 49. The line says: [did not] cause any loss, since it was going to be lost in the end. 'On three",
+   "fix": "make him lose anything, since it was going to be lost in the end. \"On three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "חיסר מידי דהא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "make him lose anything, since it was going to be lost in the end",
+   "problem": "This English belongs to rashi 7. The line says: says, and so on. He disagrees with the first tanna, that the owner of",
+   "fix": "says\" and so on - he disagrees with the first tanna, [and holds] that the owner of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "אומר כו'. אתנא קמא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "the one who benefits is liable",
+   "problem": "The Hebrew says the one who benefits is exempt.",
+   "fix": "the one who benefits is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "פטור הנהנה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "Rav Chisda's view is the halacha.",
+   "problem": "No line rules here, and Rav Chisda states no view; the question is left open.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "זה נהנה וזה חסר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's range",
+   "quote": "Rava distinguishes a case where one benefits and the other loses",
+   "problem": "Rava's distinction stands on lines 3-7, outside this topic (lines 8-18), and is not part of the fence discussion.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "זה נהנה וזה חסר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three owners",
+   "problem": "There are two people: the one who surrounds and the one surrounded (Reuven and Shimon).",
+   "fix": "There are two owners",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ראובן את הראשונה סמוך לשדה שמעון"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Conclude from this that when this one benefits and that one does not lose, he is exempt.",
+   "problem": "The inference from the fourth side is that he is liable, not exempt.",
+   "fix": "... he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "וזה לא חסר חייב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "The words of this step are the mishna that the Gemara quotes (Bava Metzia 117a), not the Gemara's own.",
+   "fix": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ת\"ש הבית והעלייה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the house must bear the upper story",
+   "problem": "This explanation is Rashi's; the Gemara says only that the house is bound to the upper story.",
+   "fix": "Rashi explains that the house must bear the upper story...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שעל הבית לסבול העלייה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 attribution",
+   "quote": "Rashi names Rami bar Chama and Rav Chisda as the two people in this exchange.",
+   "problem": "Rashi names them only in the comment on Rava's remark, not at this exchange.",
+   "fix": "Delete, or say the previous amud names them."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": []
+}

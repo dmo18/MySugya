@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "118a",
- "candidateFingerprint": "8ede30b8dc493ab5b61444debb527c6ed5ba73cc045c6c1514129a4c5cb06020",
+ "candidateFingerprint": "2c231550c118a0aedbb77dd5842f7b5a8e368c1d30aa8844cdcd795063f43ddf",
  "layerFingerprints": {
-  "writeup": "8f97c552f14d47336c20b5a5840f59128c4dfd1562d0d1b0a691ff9c475b9996",
+  "writeup": "7f79c55ee9d1802b34a1a8d539571392d7b1b336045971192d20e7971e584cb3",
   "rashiEn": "badeb81668b6c16a4760d000d000f798ae89cab27b3f023be7acecc357028be5",
   "rashiLink": "c2111d2c59a4d7f3f2232c19a09544d2aa8346d00b6b69ff2e78b10936d5e40f",
   "segmentEn": "9b97e5868d82e00edc1e3461d95e925ec6ac7692a37bd89498d88e7ef16fbf5b",
@@ -145,16 +145,83 @@
     "handback": "804de6e01004f88b7181fe1f32b39e98a2df1020e3b5cc7e0ff0cd4e149d110b"
    },
    "ledgerEntries": 279,
-   "ledgerClaims": 427,
+   "ledgerClaims": 427
+  },
+  {
+   "reviewId": "mc1-118a-c6",
+   "contextId": "a747b92819f2788ba",
+   "role": "confirmation",
+   "candidateFingerprint": "2c231550c118a0aedbb77dd5842f7b5a8e368c1d30aa8844cdcd795063f43ddf",
+   "reviewerModel": "opus",
+   "agentId": "a747b92819f2788ba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "e599b65e4ca7d1e07ce1eeffa1208d2a52378fa2672098bcf016e1d2e8cdc56c",
+    "handback": "b5d9650715f5ed3d4d60e2019c9257a130442ed25b70501bbfbf8c235663eecf",
+    "key": "b92f7774d7f6ba74a51f11369d004aec822a9243ca60ef1661f86052776cdc58"
+   }
+  },
+  {
+   "reviewId": "mc1-118a-c7",
+   "contextId": "a371a5099740d2962",
+   "role": "confirmation",
+   "candidateFingerprint": "2c231550c118a0aedbb77dd5842f7b5a8e368c1d30aa8844cdcd795063f43ddf",
+   "reviewerModel": "sonnet",
+   "agentId": "a371a5099740d2962",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "cb5206a22725c935c9fccc72e9aa9fb05c1fb7fb1b61e13ed2f55ad34ac65d4f",
+    "handback": "0d46eb02c33808e1a85eb46e69a4d7d7593fdcb37bee8a50c6662a856b17aa72",
+    "key": "3fa322c909abbf69b5bc3c87e18fbb089ce11922137d2614a3598000707b5f12"
+   }
+  },
+  {
+   "reviewId": "mc1-118a-l4",
+   "contextId": "afb1df0b10090b622",
+   "role": "ledger",
+   "candidateFingerprint": "2c231550c118a0aedbb77dd5842f7b5a8e368c1d30aa8844cdcd795063f43ddf",
+   "reviewerModel": "sonnet",
+   "agentId": "afb1df0b10090b622",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5a2e2305e8efb12e3a1bd195711e181be6ea64639e6750f9dc257df2bb9aa6bd",
+    "handback": "ae65fa879d3050b5c2c04183b1fe068ef6d93d5deee272d72c40424c8e000a6d"
+   },
+   "ledgerEntries": 279,
+   "ledgerClaims": 358,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6620cb04e3b692c5911d496dc89d00227e3562447d1d9fcd7b64568fe236223f",
- "independentRulingsSha256": "9dc765d4c3bec40fff05a6ea870f76df166253f28994664b3949a0c11186fc5d",
+ "adjudicationSha256": "2c0a039828ffd1bedd3bae24a3e3187cf7635403fb21c803dd38038832e453f7",
+ "independentRulingsSha256": "b6acc9ec3e9b2ce59b780ff5316000cdc93f2c7c52bf611db91bc28bf0de961d",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -168,6 +235,7 @@
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
-  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator."
+  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added in whose possession the money stays, whom the objections attack, and which case the words about counting belong to for each Sage."
  ]
 }

@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-63a-c3",
+ "daf": "63a",
+ "pageReading": "L1-2 (continuing 62b): each specific word is expounded as general and specific by itself, and birds are out. L2-3: then one specific word would do. L3-7: which one? ox alone gives altar animals; donkey alone gives those sacred as firstborn. L7-8: then ox and donkey suffice, so sheep includes birds. L9-12: perhaps only kosher birds, which make garments impure when swallowed? No, kol is an including word. L13-20: but at the tithe kol is expounded as general and specific, in a baraita (produce from produce, grown from the ground). L20-22: two answers: bakol is general and kol includes; or kol is general but this one includes. L22-29: the passage already opens with general, specific, general (Exodus 22:6), so the specific words could have been put there; hence kol here includes. L29-35: why the specific words? To exclude land, slaves, documents; garment excludes an item without marks; \"every lost item\" is for Rabbi Chiya bar Abba in the name of Rabbi Yochanan, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: a verse called a Mishnah",
+   "quote": "each specific word in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "נכתוב רחמנא חד פרטא"
+   },
+   "problem": "The specific words are those the Torah wrote (the Merciful One), in the verse about double payment. No Mishnah is being expounded.",
+   "fix": "each specific word in the verse"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Even with \"every\" as an including word, the Gemara uses the specific words of this verse to exclude land, slaves, documents and an item that is not distinctive.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "חד למעוטי קרקע"
+   },
+   "problem": "This topic covers lines 1 to 12. The exclusions stand on lines 30 to 32 and belong to the third topic; nothing here shows them.",
+   "fix": "Keep the first sentence and add instead that \"every\" as an including word brings in non-kosher birds too."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ואיבעית אימא כל כללא הוא"
+   },
+   "problem": "The Gemara gives two answers: bakol against kol, and \"if you wish, say\" that this kol is different. What follows explains the second.",
+   "fix": "The Gemara gives two answers"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The second answer rejects that kol is a general term",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "כל כללא הוא"
+   },
+   "problem": "The second answer grants that kol is a general term and makes an exception for the kol written here.",
+   "fix": "The second answer accepts that kol is a general term"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three features does the baraita find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "פרי מפרי וגידולי קרקע"
+   },
+   "problem": "The baraita names two features, produce from produce and grown from the ground, as the quiz answer itself says.",
+   "fix": "What two features does the baraita find"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "השתא דאמרת כל ריבויא"
+   },
+   "problem": "The question why the specific words are needed is asked by the Gemara. Rabbi Chiya bar Abba is quoted only from line 33.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "חייא בר אבא אמר ר' יוחנן"
+   },
+   "problem": "The names are swapped. Rabbi Chiya bar Abba says the teaching in the name of Rabbi Yochanan; there is no Rabbi Yochanan bar Abba here.",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר ר' יוחנן הטוען טענת גנב"
+   },
+   "problem": "No ruling is stated. The statement of Rabbi Yochanan is cut off at the foot of the amud and no halacha is decided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "because of \"do not eat a non-kosher creature\". \"Produce from produce\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "כולהו בהדי הדדי דליהוי כעין הפרט"
+   },
+   "problem": "The English belongs to another Rashi line (33). This line says that we do not expound them all together so as to be like the specific term, so that \"garment\" would include living creatures.",
+   "fix": "all of them together with one another to be \"like the specific term\", so that \"garment\" would include living creatures"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "all of them together with one another to be \"like the specific term\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "משום בל תאכל טמא"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says \"because of 'do not eat a non-kosher creature'\" and opens the comment \"Produce from produce\".",
+   "fix": "because of \"do not eat a non-kosher creature\". \"Produce from produce\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "so that if it is needed for its own subject",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "דאם אינו ענין לו"
+   },
+   "problem": "The Hebrew is negative: if it is not needed for its own subject, apply it to another. The English drops the negation.",
+   "fix": "so that if it is not needed for its own subject, apply it to one that is not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "for it is obligated from kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "שפטור מכפל"
+   },
+   "problem": "Rashi says such an item is exempt from double payment.",
+   "fix": "for it is exempt from kefel"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 359,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Passages Rashi cites from Chullin 100b, Bava Metzia and the school of Chizkiyah were not looked up outside the packet."
+ ]
+}

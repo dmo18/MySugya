@@ -1,0 +1,207 @@
+{
+ "reviewId": "mc1-100b-c4",
+ "daf": "100b",
+ "pageReading": "L1-2: end of the baraita about a broken vineyard partition: told to repair, again, gave up, made forbidden and liable. L3-10: Mishnah of wool given to a dyer: burned (value of wool), dyed ugly (smaller of expense and gain), wrong color (Rabbi Meir: value of wool; Rabbi Yehuda: smaller amount). L11-13: Gemara: what is ka'ur; Rav Nachman: kalbos; Rabbah bar Shmuel's explanation begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he has made it permitted and is liable for it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ה\"ז קידש וחייב באחריותו"
+   },
+   "problem": "קידש means he made it forbidden, not permitted.",
+   "fix": "he has made it forbidden and is liable for it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that what becomes forbidden is the grain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שלא יוסיף התבואה אחד ממאתים"
+   },
+   "problem": "The count of two hundred and 199 and the grain explanation are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that what becomes forbidden is the grain"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "נפרצה אומר לו גדור"
+   },
+   "problem": "These words are part of the baraita, not Rashi.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "צבעו כאור אם השבח יתר"
+   },
+   "problem": "The rule for wool dyed in an ugly way is the anonymous Mishnah; Rabbi Yehuda speaks only about the wrong color (line 8).",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "gives the dyer the smaller of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אם השבח יתר על היציאה נותן לו את היציאה"
+   },
+   "problem": "There are only two amounts, the gain and the expense.",
+   "fix": "the smaller of the two"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "One who gave up on the broken partition and did not repair it is liable for what became forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ממנה ולא גדרה"
+   },
+   "problem": "This belongs to the baraita at lines 1 to 2, outside this topic (lines 3 to 13) about the dyer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Meir's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבי מאיר אומר נותן לו דמי צמרו"
+   },
+   "problem": "The page records a dispute and states no ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "and become permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ותאסר"
+   },
+   "problem": "ותאסר means it would become forbidden.",
+   "fix": "and become forbidden"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "he wants to give his [the dyer's] wage, such as when the gain is more than the wage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ירצה לתת את שכרו"
+   },
+   "problem": "The English of entries 3 and 24 is swapped.",
+   "fix": "Exchange the English of rashi 3 and rashi 24."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "it did say that he [the dyer] should give",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לא אמר דניתיב"
+   },
+   "problem": "The Hebrew says it did NOT say that he should give.",
+   "fix": "it did not say that he [the dyer] should give"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 5
+ },
+ "notChecked": []
+}

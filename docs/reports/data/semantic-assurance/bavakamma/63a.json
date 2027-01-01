@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "63a",
- "candidateFingerprint": "692190cce2b76786867c9348da39f46c83dc91b6575b4ce7225119e65218b49c",
+ "candidateFingerprint": "7cea35ad2c24477120ac1b20269f540fe987c7dc7e9bc671559feca404a28bde",
  "layerFingerprints": {
-  "writeup": "374adbf4aae7b5773dea3255dd5d893fa8ee4b39a7b824bd595903dad2af5326",
+  "writeup": "176e17255b470e441d61cbb9eb6ea6a0e08f998cfa78c7367a8926fe72a909c3",
   "rashiEn": "d2f65d8bb292d5b3b4b6d654517b2e902c2a0a79a7047ef3cbb93449d8eb0efe",
   "rashiLink": "d6ae033b05bb4a1724afcf719f0128ff1f97eda0bcf1395bb5e67696e9ae5b1a",
   "segmentEn": "630cbc3d2633d7799d6fac8cc2d812f3d9f52a7e9e839e65f097e90b19c32271",
@@ -78,16 +78,83 @@
     "handback": "16861d66b75b86aa3de62c5c421937fcfe08d33c9322e57e75530d863bcb1b9a"
    },
    "ledgerEntries": 215,
-   "ledgerClaims": 297,
+   "ledgerClaims": 297
+  },
+  {
+   "reviewId": "mc1-63a-c3",
+   "contextId": "a365fbe0ae043f6e1",
+   "role": "confirmation",
+   "candidateFingerprint": "7cea35ad2c24477120ac1b20269f540fe987c7dc7e9bc671559feca404a28bde",
+   "reviewerModel": "opus",
+   "agentId": "a365fbe0ae043f6e1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f05e5cb2ee613d444035195fa84a567e8ec1bb5bf83b2ecbea82b041ff40f5fc",
+    "handback": "bcaf8d9a77ad4bfbcc541966222544cce8357871686b1da99674f413f1ab4c08",
+    "key": "27e3b40bc94481f0c880bbb3c2e9f8b5107e9f586a738d4382abbb86efe852ce"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-c4",
+   "contextId": "a62920a26736343b6",
+   "role": "confirmation",
+   "candidateFingerprint": "7cea35ad2c24477120ac1b20269f540fe987c7dc7e9bc671559feca404a28bde",
+   "reviewerModel": "sonnet",
+   "agentId": "a62920a26736343b6",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ba0d433921c2b95ff0258dac828e56d5683becd9c574cf86ed5ef8e84842f448",
+    "handback": "caa7cd19fb9b71bb9f743fc236ad881085fd8ce1dd8466ff5ff2976d8ff2437c",
+    "key": "fc5b4de86ce7e0e52db98e439cdf3a6233b881e5bdba2496673f01d8f493e52b"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-l2",
+   "contextId": "af14dfacf864ec31d",
+   "role": "ledger",
+   "candidateFingerprint": "7cea35ad2c24477120ac1b20269f540fe987c7dc7e9bc671559feca404a28bde",
+   "reviewerModel": "sonnet",
+   "agentId": "af14dfacf864ec31d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "5d9713e458ee8e452f3c907e7796b49336a4ed679cbb6eee2afc3a463ed8576f",
+    "handback": "baac02ce9cf65d5b6e100faf58d77eda95e25eec0a446d6706ffdeeebbac8d9c"
+   },
+   "ledgerEntries": 215,
+   "ledgerClaims": 282,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "301674b64ead081510bf23ab471667b53877f04de6d1d07b64cc9bb5ec71de34",
- "independentRulingsSha256": "512b698932e7fe2c491ae10da1b2f0ffabf3cf2182fab7d9fa5475a85e1b21f1",
+ "adjudicationSha256": "41565c502772a5d90296177900e20e8f8ca54b64563537046054e81c1d6fa014",
+ "independentRulingsSha256": "2f775f3c063203ef5cb6a3fdbb5feb4367e545280d18ae237665a316361d065b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
  "ownerLayerFlags": [
   "mc1-63a-c2 F14 Sefaria's shown English, minor: line l02, a gloss gives the conclusion before the Gemara reaches it."
@@ -102,6 +169,7 @@
   "New page: written from the Hebrew, then read in full a second time before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added that non-kosher birds are included too, why the extra words include more, and which word excludes what."
  ]
 }

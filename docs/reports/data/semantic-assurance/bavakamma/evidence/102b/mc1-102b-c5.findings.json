@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-102b-c5",
+ "daf": "102b",
+ "pageReading": "L1-4 (continuing 102a): an agent sent for wheat buys barley or the reverse; loss is his in both baraitot, profit his in one and to the middle in the other. L5-7: Rabbi Yochanan: Rabbi Meir (a change acquires) and Rabbi Yehuda (it does not). L7-11: Rabbi Elazar: both Rabbi Meir, eating and trade. L11-14: in the West they laughed: who told the seller to transfer to the owner of the money? L14-15: Rav Shmuel bar Sasrati: then even wheat for wheat fails. L15-25: Rabbi Abbahu: there he does his errand and is like the householder; proof from the mishnah on the clothing of wife and children. L25-26: Rabbi Abba: he does not have the clothing in mind. L26-31: Rabbi Zeira from tefillin; Abaye answers. L31-34: Rav Oshaya from those who owe valuations. L34-35: Rabbi Abba: as if transferred from the start. L36-39: baraita on buying in another name; Rav Sheshet: in the name of the Exilarch. L39-42: does it disagree with the West? He informed the owner and witnesses. L42-44: why compel the Exilarch? L44-45: Abaye begins another reading, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב ששת"
+   },
+   "problem": "The names are swapped through this topic. The explanation that the field was bought in the name of the Exilarch, who is or is not compelled, is given by Rav Sheshet.",
+   "fix": "Rav Sheshet (in every one of these fields)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אלא אמר אביי"
+   },
+   "problem": "The new explanation that is cut off at the foot of the amud is given by Abaye, as the page summary and the source note on that step say.",
+   "fix": "Abaye (in every one of these fields)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "this agrees with the people of the West",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "לימא פליגא דבני מערבא"
+   },
+   "problem": "The Gemara asks whether this disagrees with the people of the West. The next step answers that it does not disagree.",
+   "fix": "this disagrees with the people of the West"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "For Rabbi Abbahu, an agent who buys what he was sent to buy is like the householder, even though nobody told the seller.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "שאני חטין וחטין דשליחותיה"
+   },
+   "problem": "Rabbi Abbahu speaks on lines 15 to 17, in the second topic. Nothing on lines 1 to 11 says this.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Abba gives three different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כמי שהקנה להן כסות אשתו"
+   },
+   "problem": "Rabbi Abba gives two reasons: first that the man does not have the clothing in mind (lines 25 to 26), then that it is as if he had transferred it. The field itself lists only two.",
+   "fix": "Rabbi Abba gives two different reasons"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah in which the profit goes to the middle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "ותני חדא אם פחתו פחתו לו"
+   },
+   "problem": "The text in which the profit goes to the middle is a baraita (ותני חדא), not a Mishnah.",
+   "fix": "the baraita in which the profit goes to the middle"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The people of the West",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רבי אבהו שאני חטין"
+   },
+   "problem": "The distinction that wheat for wheat is different is said by Rabbi Abbahu.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Zeira's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "מתקיף לה רבי זירא"
+   },
+   "problem": "No halacha is decided here. Rabbi Zeira only raises an objection, and Abaye answers it.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "since he did send him to do harm to his interests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דלאו לעוותיה שדריה"
+   },
+   "problem": "The Hebrew is negative: he did not send him to harm his interests, which is why the loss is the agent's.",
+   "fix": "since he did not send him to do harm to his interests"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"one who valuates himself\". \"A pledge is taken\" - against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "ולא הוי שליחות ומיהו שינוי לא"
+   },
+   "problem": "The English belongs to Rashi line 26. This line says it is not agency, and yet a change does not acquire.",
+   "fix": "and it is not agency, and yet a change does not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and it is not agency, and yet a change does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "המעריך את עצמו ממשכנין"
+   },
+   "problem": "The English belongs to Rashi line 13. This line quotes \"one who valuates himself\" and opens \"a pledge is taken\".",
+   "fix": "\"one who valuates himself\". \"A pledge is taken\" - against"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to my name, another deed, the Exilarch is compelled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מעלין לו תפילין ולוה המעות"
+   },
+   "problem": "The English belongs to Rashi line 37. This line says that his tefillin are appraised for him, and he borrows the money and gives it.",
+   "fix": "\"His tefillin are appraised for him\" - and he borrows the money and gives it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"His tefillin are appraised for him\" - and he borrows the money and gives it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "לשמי שטר אחר כופין ריש גלותא"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says \"to my name, another deed, the Exilarch is compelled\".",
+   "fix": "to my name, another deed, the Exilarch is compelled"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 414,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Arakhin mishnayot and the Tosefta cited in the English were not looked up outside the packet."
+ ]
+}

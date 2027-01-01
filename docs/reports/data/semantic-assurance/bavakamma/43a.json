@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "43a",
- "candidateFingerprint": "e41ea0589adebd95781e4c6e4d8e06fd45c42dc62d6665a1685a10d17dd5822f",
+ "candidateFingerprint": "c2ab78de423b0101cc84112e712a6489f7e06ade366b6b3177e38eb949e84389",
  "layerFingerprints": {
-  "writeup": "4a13c2827881db9fe6af7ff391fd0682513cca1e303eb23217c017d985511c99",
+  "writeup": "18f28ff7d7dcd3047ba9611fc300794e1f438496e3c4857d48a6e8c8b808d71d",
   "rashiEn": "8c9aeb7bfc69ee6fcaf97513a93ccc8e8e5a448cbbf66b5ef8d40de292e09a48",
   "rashiLink": "c30941e40441668c1c449cbe64bebb03e024055d4d9197e335e6bc8361386e43",
   "segmentEn": "76bc91d7a92a57f92fba2220cf31ed23a320870bf86bef1a44e0e285fe8570b4",
@@ -78,12 +78,79 @@
     "handback": "3d1cafecf9d6b85614bca8d9877e88318782352b91e157725a49b7bc4bb14cf6"
    },
    "ledgerEntries": 249,
-   "ledgerClaims": 366,
+   "ledgerClaims": 366
+  },
+  {
+   "reviewId": "mc1-43a-c3",
+   "contextId": "a365fbe0ae043f6e1",
+   "role": "confirmation",
+   "candidateFingerprint": "c2ab78de423b0101cc84112e712a6489f7e06ade366b6b3177e38eb949e84389",
+   "reviewerModel": "opus",
+   "agentId": "a365fbe0ae043f6e1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a52588b0e686ab9d8016ee1c9207bab0b4cfa2b52d5765825a08e5c0c388ab16",
+    "handback": "bcaf8d9a77ad4bfbcc541966222544cce8357871686b1da99674f413f1ab4c08",
+    "key": "6eeee090190f9dabe6691028933cfa60b40d19b767afbdf5fff81b0e500af388"
+   }
+  },
+  {
+   "reviewId": "mc1-43a-c4",
+   "contextId": "a62920a26736343b6",
+   "role": "confirmation",
+   "candidateFingerprint": "c2ab78de423b0101cc84112e712a6489f7e06ade366b6b3177e38eb949e84389",
+   "reviewerModel": "sonnet",
+   "agentId": "a62920a26736343b6",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "74a47b409bc49ebcba1eaab792d0774e44ac6f572609e971142de42020a0e3c8",
+    "handback": "caa7cd19fb9b71bb9f743fc236ad881085fd8ce1dd8466ff5ff2976d8ff2437c",
+    "key": "d29a768e13a3dd058766a19edc583311588b964bcd5210af32693d8b42573594"
+   }
+  },
+  {
+   "reviewId": "mc1-43a-l2",
+   "contextId": "af14dfacf864ec31d",
+   "role": "ledger",
+   "candidateFingerprint": "c2ab78de423b0101cc84112e712a6489f7e06ade366b6b3177e38eb949e84389",
+   "reviewerModel": "sonnet",
+   "agentId": "af14dfacf864ec31d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "1b9c7bd3ede03ef93ad7f410c4c1cef32d11b4a32ba82e74a4f3366466f67989",
+    "handback": "baac02ce9cf65d5b6e100faf58d77eda95e25eec0a446d6706ffdeeebbac8d9c"
+   },
+   "ledgerEntries": 249,
+   "ledgerClaims": 318,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "4af8d583b312ab072971e73459751009d6b0b68f65a2d6945de286c5c10fa3d6",
- "independentRulingsSha256": "4fdc9d0addf78facf09e67c4903a7ef6b53a2fc56ec90d251b94e4ac15374d99",
+ "adjudicationSha256": "fa031c56e2d5177d14ff77a19961a75c5d35194e9d789456c6c1a0f546047cd1",
+ "independentRulingsSha256": "fb8f02ca99bc35897585541c0254a87fad7074bf1966040ee1c35277cb84805e",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why a divorce had to be stated, what Abaye attacks, and why the answer he refuses is a forced one."
  ]
 }

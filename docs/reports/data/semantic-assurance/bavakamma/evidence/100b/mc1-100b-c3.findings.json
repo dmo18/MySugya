@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-100b-c3",
+ "daf": "100b",
+ "pageReading": "Lines 1-2: end of a baraita on a broken vineyard partition: told to repair it, told again when it breaks again; once he gave up and did not repair it he has made the grain forbidden and is liable. Rashi: one part in two hundred grew in a forbidden way, leaving 199 permitted against it. 3-10 Mishnah: wool burned by the cauldron, the dyer gives the value of the wool; dyed ka'ur, the owner gives the smaller of expense and gain; wrong color, Rabbi Meir: value of the wool, Rabbi Yehuda: the smaller of expense and gain. 11-13 Gemara: what is ka'ur; Rav Nachman in the name of Rabbah bar bar Chana: kalbos; the Gemara asks what kalbos is; Rabbah bar Shmuel begins to answer, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats",
+    "sugyot[0].authored.argumentFlow[0].text",
+    "sugyot[0].authored.argumentFlow[3].text",
+    "sugyot[0].authored.quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואין בטל אלא באחד ומאתים"
+   },
+   "problem": "Rashi speaks of one part in two hundred, nullified only against two hundred permitted parts; that is why 199 are not enough.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "is exempt for what became forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נתייאש ממנה ולא גדרה ה\"ז קידש וחייב באחריותו"
+   },
+   "problem": "The baraita says he is liable.",
+   "fix": "is liable for what became forbidden"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P17",
+   "quote": "The Mishnah says \"he has made it forbidden\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ה\"ז קידש וחייב באחריותו: מתני' הנותן צמר לצבע"
+   },
+   "problem": "These words are the end of a baraita; the Mishnah begins only after them, on line 3, about the dyer.",
+   "fix": "The baraita says \"he has made it forbidden\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "One who gave up on the broken partition and did not repair it is liable for what became forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נתייאש ממנה ולא גדרה"
+   },
+   "problem": "This belongs to the first topic (lines 1-2), not to the dyer topic (lines 3-13).",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel, in the name of Rabbah bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר ר\"נ אמר רבה בר בר חנה כלבוס"
+   },
+   "problem": "The speaker is Rav Nachman, in the name of Rabbah bar bar Chana.",
+   "fix": "Rav Nachman, in the name of Rabbah bar bar Chana"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.argumentFlow[8].speaker",
+    "sugyot[1].authored.argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מאי כלבוס אמר רבה בר שמואל"
+   },
+   "problem": "The one who begins to explain kalbos is Rabbah bar Shmuel.",
+   "fix": "Rabbah bar Shmuel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "כלבוס מאי כלבוס אמר רבה בר שמואל"
+   },
+   "problem": "The question is the Gemara's own. Rabbi Yehuda is a speaker in the Mishnah only.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבי מאיר אומר נותן לו דמי צמרו ר' יהודה אומר"
+   },
+   "problem": "The Mishnah brings a dispute and does not decide it, as the resolution field says.",
+   "fix": "Leave empty, or give only the undisputed Mishnah rulings."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "its gain. Or this one [the owner] gives his [the dyer's] full wage and takes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ותאסר: נתייאש ולא גדרה. ובתוך כך הוציא הזרע אחד מן"
+   },
+   "problem": "The English belongs to Rashi line 20.",
+   "fix": "and become forbidden. \"He gave up on it and did not repair it\" - and in the meantime the seed grew by one part in"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "and become forbidden. \"He gave up on it and did not repair it\" - and in the meantime the seed grew by one part in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שבחו או זה יתן שכרו משלם ויקח"
+   },
+   "problem": "The English belongs to Rashi line 2.",
+   "fix": "its gain. Or this one [the owner] gives his [the dyer's] full wage and takes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "he does benefit from the gain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "התחתונה ולא נתהני משבחא"
+   },
+   "problem": "The negation is missing: the dyer does not benefit from the gain.",
+   "fix": "he does not benefit from the gain"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 265,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 5
+ },
+ "notChecked": []
+}

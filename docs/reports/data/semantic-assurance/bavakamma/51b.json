@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "51b",
- "candidateFingerprint": "b78d439b7db7deb12e2224f5ca19933ea16b4728afa7ecd349a405e7750ff5da",
+ "candidateFingerprint": "70a8f6ae7331d462257908a6df657215fe22ecca7b941c6855c9f72f77fcfe93",
  "layerFingerprints": {
-  "writeup": "7c99717c64a23cc32a51a7c95809fb0b1d0baaeb5f13782cbbf5cda04389c80e",
+  "writeup": "5c44528b0f196f5b6ca66250aee05ba23948e9b2fd4f4f53f37faaa90209f049",
   "rashiEn": "76836599651250d7aa1c4bc26edd640e3567e343d9cc26d0b3759f4fdf7a01b7",
   "rashiLink": "2ab06ed033d5cb0e9b23269a6a773b4b26cd6f16bab3cc935d122d38e59e9e35",
   "segmentEn": "b66c31e067383581491b5b3f65855285d688580157c680965b96bbb00f722cbb",
@@ -78,16 +78,83 @@
     "handback": "7b6881f85264be9cd714e9b9f98fb0129b9fc360922aa014f7ab530ff259097f"
    },
    "ledgerEntries": 347,
-   "ledgerClaims": 634,
+   "ledgerClaims": 634
+  },
+  {
+   "reviewId": "mc1-51b-c3",
+   "contextId": "a747b92819f2788ba",
+   "role": "confirmation",
+   "candidateFingerprint": "70a8f6ae7331d462257908a6df657215fe22ecca7b941c6855c9f72f77fcfe93",
+   "reviewerModel": "opus",
+   "agentId": "a747b92819f2788ba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "abc238b7af752b77e1454e8baaeb303e2905a0de7ac105e94be3e5da2a2694ab",
+    "handback": "b5d9650715f5ed3d4d60e2019c9257a130442ed25b70501bbfbf8c235663eecf",
+    "key": "6d1dacf9407c2297319c8d77d1b25c08da4c5306e77dbb0c10430ed13fd53b0c"
+   }
+  },
+  {
+   "reviewId": "mc1-51b-c4",
+   "contextId": "a371a5099740d2962",
+   "role": "confirmation",
+   "candidateFingerprint": "70a8f6ae7331d462257908a6df657215fe22ecca7b941c6855c9f72f77fcfe93",
+   "reviewerModel": "sonnet",
+   "agentId": "a371a5099740d2962",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ce06d4e911382ca9f1a136929f6e272f0278cf0682be277c0298347b49c2cbb9",
+    "handback": "0d46eb02c33808e1a85eb46e69a4d7d7593fdcb37bee8a50c6662a856b17aa72",
+    "key": "cb1fcce7c237f9c3ff6b542aa59833a0d26d891b74eee934336f08294ea1e22d"
+   }
+  },
+  {
+   "reviewId": "mc1-51b-l2",
+   "contextId": "afb1df0b10090b622",
+   "role": "ledger",
+   "candidateFingerprint": "70a8f6ae7331d462257908a6df657215fe22ecca7b941c6855c9f72f77fcfe93",
+   "reviewerModel": "sonnet",
+   "agentId": "afb1df0b10090b622",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "2299f89c154be088a20292d895dadacc882022fb2e2df7c63427ebbceb71e513",
+    "handback": "5c59167cc155778cf108eb7c57bba34a051b979d14cdc40abf6e1f73ccea578c"
+   },
+   "ledgerEntries": 347,
+   "ledgerClaims": 442,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "b5bef946dc14e7de9e9d707c5510d21ccd46343db83691fcc7cc127772cecbcb",
- "independentRulingsSha256": "4f7d0113cf80813133bfaca587d9335e59fd068b595645ba77a2883f4b5fe5be",
+ "adjudicationSha256": "6fce71b8db7327322a49641e0d841756ea2068b65ca4b8175aefa35e4d465739",
+ "independentRulingsSha256": "3bc4495a27a9fea5c6a8ea0446c417da91e17432905d4ace23858233d2dbdf10",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -98,6 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Opened again on 2027-01-01: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added why eight handbreadths with two of water count as ten, why the first user is exempt without bereirah, and how the partners' vow follows."
  ]
 }

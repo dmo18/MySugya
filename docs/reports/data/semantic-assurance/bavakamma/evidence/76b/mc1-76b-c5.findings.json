@@ -1,0 +1,207 @@
+{
+ "reviewId": "mc1-76b-c5",
+ "daf": "76b",
+ "pageReading": "Lines 1: Reish Lakish: the case is slaughtering blemished animals outside. 2-4: Rabbi Elazar objects: for Rabbi Yochanan the sprinkling permits, for Reish Lakish the redemption permits. 4-6: Rabbi Shimon's statement escaped him: what stands to be sprinkled or redeemed is as if done. 6-11: baraita of Rabbi Shimon on leftover meat and food impurity, before and after sprinkling. 11-19: Gemara: before/after means before/after it was fit for sprinkling, decided by whether there was time in the day; so what stands to be sprinkled is as sprinkled. 19-21: the baraita for redemption begins and is cut off; פרה is the next amud's word.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מודה: יש נותר"
+   },
+   "problem": "Rashi says מודה, he concedes (about an animal blemished from the start); the English says the opposite.",
+   "fix": "he concedes."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and one cannot say that it is considered as sprinkled, to make it food.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לאחרים או לנכרי"
+   },
+   "problem": "The English of this line belongs to another Rashi line; the Hebrew says 'to others, whether to a non-Jew or to a Jew, is called'.",
+   "fix": "to others, whether to a non-Jew or to a Jew, is called"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to others, whether to a non-Jew or to a Jew, is called",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דליכא למימר כזרוק"
+   },
+   "problem": "The English of this line belongs to another Rashi line; the Hebrew says one cannot say it is as sprinkled so as to make it food, then opens 'it stayed overnight after it was fit'.",
+   "fix": "for one cannot say it is considered as sprinkled, to make it food. \"It stayed overnight after it was fit"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "so that it was standing to be sprinkled that day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דלאו עומד לזרוק"
+   },
+   "problem": "Rashi says it was not standing to be sprinkled that day (דלאו); the English drops the negation.",
+   "fix": "so that it was not standing to be sprinkled that day,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "Rashi explains that their slaughter outside is forbidden.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שחיטתן היתר בחוץ"
+   },
+   "problem": "Rashi says slaughtering blemished animals outside is permitted, not forbidden.",
+   "fix": "Rashi explains that their slaughter outside is permitted."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "What does Rabbi Elazar say forbids",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "זריקה מתרת"
+   },
+   "problem": "Rabbi Elazar asks what permits the meat (מתרת), not what forbids; the question also contradicts its own answer.",
+   "fix": "What does Rabbi Elazar say permits in Rabbi Yochanan's case, and what in Reish Lakish's case?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on these lines",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אישתמיטתיה הא"
+   },
+   "problem": "No line of this topic states any ruling for Rabbi Yochanan; the lines only answer Rabbi Elazar's questions.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לן לפני זריקה"
+   },
+   "problem": "The baraita gives two cases, staying overnight before and after sprinkling, not three.",
+   "fix": "The line between the two cases is then whether there was time in the day to sprinkle."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the first case: the blood was not sprinkled and the meat was not permitted for eating.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא נזרק דמן ולא ניתר באכילה"
+   },
+   "problem": "This description is Rashi's explanation; the Gemara says only that it stayed overnight before sprinkling.",
+   "fix": "Rashi explains the first case: the blood was not sprinkled and the meat was not permitted for eating."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דהויא שהות ביום למזרקיה"
+   },
+   "problem": "The explanation that there was time in the day to sprinkle is the anonymous Gemara's, not words of Rabbi Shimon's baraita.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Outside references (Menaḥot 101b, Bekhorot 9b, Temurah 32b) were not looked up."
+ ]
+}

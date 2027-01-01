@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-3a-c3",
+ "daf": "3a",
+ "pageReading": "Line 1: end of the verse for the tooth. 1-11: \"he sends\" is the foot; without the verse both phrases might be the tooth, complete and incomplete destruction; the tooth is then compared to the foot. 11-21: the same for \"it consumes\", both might be the foot, by itself or sent; the foot is compared to the tooth. 21-30: why not write only \"he sends\"; they are equal and both come in, so the extra phrase is for an animal going by itself. 30-35: subcategories of the tooth are like it. 35-42: of the foot too; Rav Pappa meant the pit. 42-47: ten and nine rejected, each is primary. 47-50: stone, knife, load; if ownerless it is the pit for Rav and Shmuel; the other side is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three are equal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "שקולין הן ויבאו שניהם"
+   },
+   "problem": "Two things are weighed here, the foot and the tooth (\"let both come\"), not three.",
+   "fix": "the two are equal"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ושילח ולא בעי וביער דמשמע רגל ומשמע שן"
+   },
+   "problem": "There are two phrases (\"he sends\", \"it consumes\") and two kinds of damage (foot and tooth), not three.",
+   "fix": "two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 2b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "איצטריך סד\"א אידי ואידי"
+   },
+   "problem": "The answer \"it was needed, you might have thought\" is the Gemara's own, explaining the baraita; it is not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the second half of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר מר ובער זו השן"
+   },
+   "problem": "\"And it consumes is the tooth\" is quoted from the baraita (as this topic's own first step says), not from a Mishnah.",
+   "fix": "the second half of the baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The tooth is like the foot: it makes no difference whether what was damaged is destroyed completely or not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "אף שן לא שנא מכליא קרנא ולא שנא לא מכליא קרנא"
+   },
+   "problem": "This is the lesson of the first topic (lines 8 to 11). Nothing on lines 30 to 42 speaks of complete destruction.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "A pit of ten is the primary category for death and a pit of nine is the primary category for injury. What a subcategory of the pit is remains open on this amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "זה אב למיתה וזה אב לנזקין"
+   },
+   "problem": "The pits of ten and nine are discussed on lines 42 to 47, in the next topic, not in this one (lines 30 to 42).",
+   "fix": "Delete these two sentences."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "וכי קאמר רב פפא אתולדה דבור"
+   },
+   "problem": "The page only asks which category Rav Pappa meant. It rules nothing.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts the suggestion anyway",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "סוף סוף זה אב למיתה וזה אב לנזקין"
+   },
+   "problem": "The Gemara rejects the suggestion that nine is a subcategory: each is a primary category.",
+   "fix": "The Gemara rejects the suggestion anyway"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of horses and donkeys, and this is similar to the tooth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דלא מיכליא דליחייב וכ\"ש היכא דכליא"
+   },
+   "problem": "The English belongs to entry 35. This line says: where it is not destroyed completely, that he is liable, and all the more so where it is destroyed.",
+   "fix": "it is not destroyed completely, that he is liable, and all the more so where it is destroyed?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is not destroyed completely, that he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "סוסים וחמורים דהיינו דומיא דשן"
+   },
+   "problem": "The English belongs to entry 11. This line says: [as is the way] of horses and donkeys, and this is similar to the tooth.",
+   "fix": "of horses and donkeys, and this is similar to the tooth,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it does intend to do damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ואין כוונתו להזיק"
+   },
+   "problem": "The negative is missing: the animal does not intend to do damage.",
+   "fix": "it does not intend to do damage"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is obligated, but if it was injured",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ומת פטור בעל הבור"
+   },
+   "problem": "If the ox died in a pit of nine the owner of the pit is exempt.",
+   "fix": "is exempt, but if it was injured, he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 604,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 23
+ },
+ "notChecked": []
+}
