@@ -45796,14 +45796,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Two things from the words \"the shoe\"",
-          whats: "The amud opens with the words \"the mesulyam, which has no heel\". Rashi explains that it is worn away and has no heel. The Gemara then answers with \"if so\": the verse should have written \"shoe\". It asks why the verse says \"the shoe\". It concludes that two things are learned from it. These lines do not spell out what the two things are.",
+          whats: "The amud opens with the words \"the mesulyam, which has no heel\". Rashi explains that it is worn away and has no heel. The Gemara then answers with \"if so\": the verse should have written \"shoe\". It asks why the verse says \"the shoe\". It concludes that two things are learned from it. These lines do not list the two; the background from the previous amud gives them.",
           hint: "What could it matter whether a verse says a word with \"the\" or without it?"
         },
         learning: {
           learnerQuestion: "Can the words \"the shoe\" in a verse teach more than one thing?",
           coreTension: "If the verse had only one thing to teach here, the word \"shoe\" would have been enough. But the verse says \"the shoe\".",
           coreMove: "The Gemara compares what the verse says, \"the shoe\", with the shorter wording it could have used, \"shoe\".",
-          resolution: "The Gemara concludes that two things are learned from the words \"the shoe\". It does not list the two in these lines.",
+          resolution: "The Gemara concludes that two things are learned from the words \"the shoe\". It does not list the two in these lines. The background of this topic gives them.",
           takeaway: {
             type: "derivation_principle",
             text: "Here the Gemara learns two things from the verse because it says \"the shoe\" and not just \"shoe\"."
@@ -45873,7 +45873,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (14a): The Gemara read the word \"shoe\" in a verse to mean a shoe and nothing else. It then asked: that word is needed for a baraita. The baraita learns from \"shoe, shoe\" that any person's shoe is included, and from \"his shoe\" that it must be one fit for him, which leaves out one too big to walk in, one too small to cover most of his foot, and the mesulyam."
+          "Background from the previous amud (14a): The subject is chalitzah, the removal of a shoe that releases a yevama (the widow of a man who died without children). The Gemara read the word \"shoe\" in a verse to mean a shoe and nothing else. It then asked: that word is needed for a baraita. The baraita learns from \"shoe, shoe\" that any person's shoe is included, and from \"his shoe\" that it must be one fit for him, which leaves out one too big to walk in, one too small to cover most of his foot, and the mesulyam. So the two things in question are that only a shoe will do, and that it may be any person's shoe that is fit for him."
         ],
         misconceptions: [
           {
@@ -46213,7 +46213,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Perhaps only when sold to a non-Jew",
             speaker: "Gemara",
-            text: "We have found this for a Hebrew slave sold to a non-Jew, since all his acquisition is with money. Rashi explains that \"his\" means the non-Jew's. From where do we know it for one sold to a Jew?",
+            text: "We have found this for a Hebrew slave sold to a non-Jew, since all his acquisition is with money. Rashi explains that \"his\" means the non-Jew's. From where do we know it for one sold to a Jew? Rashi explains that for a non-Jew money is enough, because acquiring by pulling was not said about him. About a Jew it is written \"from the hand of your fellow\", which means not until he pulls it from hand to hand. So the case of the non-Jew does not prove that money works for a Jew.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46282,7 +46282,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "A Hebrew man or a Hebrew woman",
             speaker: "Gemara",
-            text: "The verse says, \"If your brother, a Hebrew man or a Hebrew woman, is sold to you, he shall serve you six years.\" It compares a Hebrew man to a Hebrew woman.",
+            text: "The verse says, \"If your brother, a Hebrew man or a Hebrew woman, is sold to you, he shall serve you six years.\" It compares a Hebrew man to a Hebrew woman. So he too is acquired with money, as she is.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46303,7 +46303,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Perhaps only one sold by the court",
             speaker: "Gemara",
-            text: "We have found this for one whom the court sold, since he is sold against his will. From where do we know it for one who sells himself?",
+            text: "We have found this for one whom the court sold, since he is sold against his will. Rashi explains that this is a lenient side to him: because he can be sold without his consent, reason dictates that money is enough to acquire him, without an act of taking possession. From where do we know it for one who sells himself?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46324,7 +46324,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "\"Hired worker\", \"hired worker\"",
             speaker: "Gemara",
-            text: "It is derived from \"hired worker\" and \"hired worker\". Rashi explains that this word is said about one who sells himself and also about one sold by the court.",
+            text: "It is derived from \"hired worker\" and \"hired worker\". Rashi explains that this word is said about one who sells himself and also about one sold by the court. The shared word links the two, so one who sells himself is also acquired with money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46366,7 +46366,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "\"And if\": the upper from the lower",
             speaker: "Gemara",
-            text: "The verse says, \"and if he prospers\" (Rashi quotes more of the verse, which speaks of a stranger and settler). This adds to the first matter, and the upper is to be learned from the lower. Rashi explains that this passage, about one who sells himself to a non-Jew, stands next to the passage of one who sells himself to a Jew, so one sold to a Jew is learned from one sold to a non-Jew.",
+            text: "The verse says, \"and if he prospers\" (Rashi quotes more of the verse, which speaks of a stranger and settler). This adds to the first matter, and the upper is to be learned from the lower. Rashi explains that this passage, about one who sells himself to a non-Jew, stands next to the passage of one who sells himself to a Jew, so one sold to a Jew is learned from one sold to a non-Jew. About the one sold to a non-Jew it is written \"from the money of his purchase\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46591,7 +46591,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "Both are the same",
             speaker: "Rabbi Elazar, in the baraita",
-            text: "This one and that one are sold only for six, are pierced, are given a severance gift, and the master may give each of them a Canaanite maidservant.",
+            text: "One who sells himself and one whom the court sold are both sold only for six, are pierced, are given a severance gift, and the master may give each of them a Canaanite maidservant.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46618,7 +46618,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Is this not their dispute?",
             speaker: "Gemara",
-            text: "Is it not that they disagree about this: the first tanna does not derive from \"hired worker\" and \"hired worker\", and Rabbi Elazar does?",
+            text: "Is it not that they disagree about this: the first tanna does not derive from \"hired worker\" and \"hired worker\", and Rabbi Elazar does? Rashi explains that without this link, what is not written about one who sells himself does not apply to him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46639,7 +46639,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Everyone derives it",
             speaker: "Rav Tavyumei, in the name of Abaye",
-            text: "Everyone derives from \"hired worker\" and \"hired worker\", and here they disagree about this verse.",
+            text: "Everyone derives from \"hired worker\" and \"hired worker\", and here they disagree about this verse. Rashi explains how the first tanna can accept the link and still separate the two slaves: the link serves for other matters, but in these laws the exclusions are written explicitly, and the link does not help against them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46660,7 +46660,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "This one, and not one who sells himself",
             speaker: "Rav Tavyumei, in the name of Abaye",
-            text: "Why does the first tanna say that one who sells himself is sold for six and for more than six? The Torah made an exclusion about one whom the court sold: \"he shall serve you six years\", this one and not one who sells himself.",
+            text: "Why does the first tanna say that one who sells himself is sold for six and for more than six? The Torah made an exclusion about one whom the court sold: \"he shall serve you six years\", this one, whom the court sold, and not one who sells himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46681,7 +46681,7 @@ const DAF_CONTENT = {
             type: "interpretation",
             label: "You, and not an heir",
             speaker: "Gemara, for the other side",
-            text: "And the other? \"He shall serve you\" means you, and not an heir. Rashi explains that he does not serve a daughter or a brother if the master has no son, but he does serve the son.",
+            text: "And the other, Rabbi Elazar, what does he learn from this verse? \"He shall serve you\" means you, and not an heir. Rashi explains that he does not serve a daughter or a brother if the master has no son, but he does serve the son.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46702,7 +46702,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Another \"he shall serve you\"",
             speaker: "Gemara, for the first tanna",
-            text: "And the other? Another \"he shall serve you\" is written.",
+            text: "And the other, the first tanna, from where does he know that an heir is left out? Another \"he shall serve you\" is written. Rashi points to the verse \"for double the wage of a hired worker he has served you\" (Deuteronomy 15:18).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46723,7 +46723,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "To appease the master",
             speaker: "Gemara, for the other side",
-            text: "And the other? That one comes to appease the master. Rashi explains: to make him accept giving the severance gift, so that it should not be hard in his eyes.",
+            text: "And the other, Rabbi Elazar, what does he do with that second verse? That one comes to appease the master. Rashi explains: to make him accept giving the severance gift, so that it should not be hard in his eyes. This is what the verse itself explains, when it says that the slave has served him for double the wage of a hired worker.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46738,7 +46738,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "His ear, and not another's",
             speaker: "Gemara, for the first tanna",
-            text: "Why does the first tanna say that one who sells himself is not pierced? Because the Torah made an exclusion about one whom the court sold: \"and his master shall pierce his ear with the awl\", his ear and not the ear of one who sells himself.",
+            text: "Why does the first tanna say that one who sells himself is not pierced? Because the Torah made an exclusion about one whom the court sold: \"and his master shall pierce his ear with the awl\", his ear and not the ear of one who sells himself. Rashi explains that this verse is extra and comes to teach an exclusion, since it is already written \"and you shall put it in his ear\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -46769,7 +46769,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "Rabbi Elazar agrees that one who sells himself may be sold for more than six years.",
-            correction: "He says that this one and that one are sold only for six."
+            correction: "He says that both one who sells himself and one whom the court sold are sold only for six."
           },
           {
             misconception: "The first tanna says that one sold by the court does not get a severance gift.",
