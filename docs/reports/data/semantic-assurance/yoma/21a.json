@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "21a",
- "candidateFingerprint": "0eceda15aa289bd63aceadc2f818d5c0dd9fb8483c0bdf0144c7b07583d15feb",
+ "candidateFingerprint": "ce240d0c2a73626f18342713eb1c98ac6ffddbfd90551bba32fb2e39334c9441",
  "layerFingerprints": {
-  "writeup": "b3fb5e74965aeeccd6a146e2fc8288e61c3b71adcc1c4fbcf451e1190db38b8e",
+  "writeup": "38b4f9ba0a601abf2ec56bc2b8f252586458bd12cea3befe0aa116277f944476",
   "rashiEn": "4215bb4f86ff043df04354bd674bb5581f7d1f6dd4ebe046a370f18aa19a08b4",
   "rashiLink": "17c8f7167a8cda5036bddef395a62c50826789151165a3781ec7044a07e0300c",
   "segmentEn": "5ef56d420ec80e63cf85943ed756f9bdf8c038915de83372e56b10ff2678fb37",
@@ -122,18 +122,95 @@
     "handback": "ced59f2641a8925e52b544a90625ef34496f7ac34d858263b7d4bf0cf6971952"
    },
    "ledgerEntries": 142,
-   "ledgerClaims": 470,
+   "ledgerClaims": 470
+  },
+  {
+   "reviewId": "mc1-21a-c3",
+   "contextId": "a6f978a0c021bc60f",
+   "role": "confirmation",
+   "candidateFingerprint": "ce240d0c2a73626f18342713eb1c98ac6ffddbfd90551bba32fb2e39334c9441",
+   "reviewerModel": "opus",
+   "agentId": "a6f978a0c021bc60f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "4f51e496fee754f7d2ba7000acaec9045ecf5e043e7d8030f62309a9a4c2c2fe",
+    "handback": "71db271ddbad4d15a3e44c0dcbfe3ac53e3e7d3616078ac615d8973fea35af03",
+    "key": "41dc2b78d4fb0bcea4008da44105242be7c669acd7cbf62c34e14d46cdf65c66"
+   }
+  },
+  {
+   "reviewId": "mc1-21a-c4",
+   "contextId": "a28ea213838bd3bd7",
+   "role": "confirmation",
+   "candidateFingerprint": "ce240d0c2a73626f18342713eb1c98ac6ffddbfd90551bba32fb2e39334c9441",
+   "reviewerModel": "sonnet",
+   "agentId": "a28ea213838bd3bd7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "987c42918ee384f41d3562f701b80b0f47fe5022f2935ca0f255d1fafabc7e4f",
+    "handback": "ea884013a1d9e23adfdd81e0e72ac0ee738b425a82a58253ad9426cdd0c10dd5",
+    "key": "54c1b248f49a4d9c55130913c1d6f1be0a9430a443bb5efb00acf8251dffb898"
+   }
+  },
+  {
+   "reviewId": "mc1-21a-l2",
+   "contextId": "a1188478401681aee",
+   "role": "ledger",
+   "candidateFingerprint": "ce240d0c2a73626f18342713eb1c98ac6ffddbfd90551bba32fb2e39334c9441",
+   "reviewerModel": "sonnet",
+   "agentId": "a1188478401681aee",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ab1a6d54efa682d4ae36a81499973e2ff4fdfd3f8d55bba5ec6e7220cb874796",
+    "handback": "53b48fef8eccbe33a4f98357ddafe40924c8416d9fb199710ed13c4156f4a5a1"
+   },
+   "ledgerEntries": 142,
+   "ledgerClaims": 298,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "f14a8bd1c19788090f573eeabadda1a3dcbe1d8441ffea9778b63f98e46cab3e",
- "independentRulingsSha256": "736732cc047dd1b9efc0a7ba40f548e48dd9788f5db29c5ce9adfebc89cc9671",
+ "adjudicationSha256": "90597027a73f3744c25b1d1cb392c0676053fd703a27f3ac2e939c920eb9b8e1",
+ "independentRulingsSha256": "e1863ca9540eb33331606ae981680a94c9664a80f43305717644aef4db2ca187",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 3
  },
- "ownerLayerFlags": [],
+ "ownerFlaggedFindings": [
+  "mc1-21a-c3 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-21a-c3 F14 (S2), segments[yoma-021a-l03].en: Hebrew: בתרנגול בינוני. The gloss makes the rooster medium in size; Rashi explains that it is medium in the time of its call. Sefaria's English, owner layer. Flagged, and the line carries the \"Translation in doubt\" label. Our own text follows Rashi.",
+  "mc1-21a-c3 F15 (S3), segments[yoma-021a-l01].en: Hebrew: ויש אומרים אף רידייא. The gloss speaks of the earlier baraita about the crier without naming it. Sefaria's English, owner layer. Unclear and not false; logged."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -143,6 +220,7 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md)."
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what \"it\" is that the Sages abolished, that the rooster is medium in the time of its call, what each question attacks in the count of the ten miracles, and why the Ark and the cherubs are left out."
  ]
 }

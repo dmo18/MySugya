@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "21a",
- "candidateFingerprint": "0eceda15aa289bd63aceadc2f818d5c0dd9fb8483c0bdf0144c7b07583d15feb",
+ "candidateFingerprint": "ce240d0c2a73626f18342713eb1c98ac6ffddbfd90551bba32fb2e39334c9441",
  "topics": [
   {
    "sugyaId": "yoma-021a-s01",
@@ -9,94 +9,94 @@
     "startVilnaLine": 1,
     "endVilnaLine": 6
    },
-   "dafEndState": "COMPLETE",
+   "dafEndState": "MID_ARGUMENT",
    "continuity": {
     "continuesFromPreviousAmud": true,
     "previousAmud": "20b",
     "startVilnaLine": 11,
     "endVilnaLine": 45,
-    "justification": "The topic opens at line 1 with a continuation of the previous amud's list of sounds (20b lines 42-45, ending on the word ויש), and the background item rests on 20b lines 11-12, 24 and 42-45."
+    "justification": "The amud opens inside a some-say begun on 20b, so the background item rests on the 20b lines about keriat hagever and the three sounds."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every s01 field against lines 1-6 and Rashi 1-11; no leftover wrong speaker, number or term found."
+     "note": "All s01 fields against lines 1-6."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked R. Sheila, R. Yoshiya, 'some say' and the Sages against lines 1-6; each attribution matches."
+     "note": "Label names the Sages baraita continued; R. Sheila, R. Yoshiya and some-say match lines 3-5."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared title, whats, coreMove, quiz and misconception speakers; none disagree."
+     "note": "Speakers agree across fields."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Checked resolution, takeaway, ahaMoment and memoryAnchor against the baraita; no earlier conclusion remains."
+     "note": "No dropped conclusion kept."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution says nothing further weighs the baraita, which is all lines 1-6 show; no closure invented."
+     "note": "Nothing closed beyond according with R. Sheila."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Searched for next-amud content in s01; none, only the previous amud in the background item."
+     "note": "Nothing from 21b."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim quoted from lines 1-6 or Rashi 1-11; none lacks support."
+     "note": "Summary, whats, step text and coreMove reread: no list of sounds or abolished sound remains outside the background item."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz seeds checked against lines 1-6 and Rashi 1-11; answers match."
+     "note": "Both quiz items match lines 3-6 and Rashi."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "No finalRuling shown among the authored fields for the topic; nothing stale."
+     "note": "finalRuling empty."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Summary sentences for lines 1-6 checked; they match."
+     "note": "New summary drops the sounds frame and says only what lines 1-2 show."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Checked all learning.* fields against lines 3-6; none contradict."
+     "note": "New coreMove and memoryAnchor checked against lines 1-6."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Three misconceptions checked against line 5 and Rashi 4, 8; corrections match."
+     "note": "Three misconceptions checked against lines 4-5 and Rashi 4, 8, 9."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "No related-sugya field in the template for s01; nothing to check."
+     "note": "Related links to 20b have no prose."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Both elements checked against Rashi 1-3 and lines 3-6."
+     "note": "Ridya and rooster pictures match Rashi."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Step ids l01 and l03 start at lines 1 and 3, inside the range 1-6."
+     "note": "Refs land on lines 1-6."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All quoted Gemara lines are 1-6 and Rashi 1-11; the previous-amud background is marked as such."
+     "note": "The 20b content now sits only in the background item."
     }
    ],
    "entries": [
@@ -106,51 +106,7 @@
      "value": "Named in the 'some say' at the top of the amud. Rashi: the angel appointed over watering the earth, who calls to the waters above and the deep below; it resembles a calf, and the name comes from the Aramaic for plowing.",
      "claims": [
       {
-       "claim": "Rashi: Ridya is the angel appointed over watering the earth",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מלאך הממונה על השקות הארץ ממטר השמים"
-       }
-      },
-      {
-       "claim": "Rashi: it calls to the waters above and the deep below",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "ממעל ומן התהום מתחת וקורא להן שנאמר תהום אל תהום קורא"
-       }
-      },
-      {
-       "claim": "Rashi: it resembles a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ואמרינן התם דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Rashi: the name comes from the language of a plowing ox",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "ולכך נקרא רידייא לשון שור החורש"
-       }
-      },
-      {
-       "claim": "Ridya is named in the 'some say' at the top of the amud",
+       "claim": "named in the some-say at the top",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -158,6 +114,50 @@
          1
         ],
         "quote": "ויש אומרים אף רידייא"
+       }
+      },
+      {
+       "claim": "Rashi: angel over watering the earth",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מלאך הממונה על השקות הארץ"
+       }
+      },
+      {
+       "claim": "calls to waters above and deep below",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ממעל ומן התהום מתחת וקורא להן"
+       }
+      },
+      {
+       "claim": "resembles a calf",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דדמי לעגלא"
+       }
+      },
+      {
+       "claim": "name from Aramaic for plowing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לשון שור החורש"
        }
       }
      ],
@@ -170,7 +170,7 @@
      "value": "רִידְיָיא",
      "claims": [
       {
-       "claim": "The term Ridya stands at the head of line 1",
+       "claim": "Ridya as printed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -190,14 +190,14 @@
      "value": "Ridya",
      "claims": [
       {
-       "claim": "Ridya transliterates the word printed in line 1",
+       "claim": "Ridya",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "רידייא"
+        "quote": "אף רידייא"
        }
       }
      ],
@@ -210,18 +210,18 @@
      "value": "The call that marks a time of night. Rashi on this amud: R. Sheila reads it as the rooster's call, and a baraita here accords with him.",
      "claims": [
       {
-       "claim": "The baraita sets keriat hagever as the time marker for setting out",
+       "claim": "the call marking a time of night",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "קריאת הגבר דמו בראשו"
+        "quote": "היוצא לדרך קודם קריאת הגבר"
        }
       },
       {
-       "claim": "Rashi: R. Sheila says keriat hagever is the rooster's call",
+       "claim": "Rashi: R. Sheila reads it as rooster call",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -232,7 +232,7 @@
        }
       },
       {
-       "claim": "A baraita is taught in accordance with R. Sheila",
+       "claim": "baraita accords with him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -252,7 +252,7 @@
      "value": "קְרִיאַת הַגֶּבֶר",
      "claims": [
       {
-       "claim": "The term keriat hagever is printed in line 4",
+       "claim": "the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -272,14 +272,14 @@
      "value": "keriat hagever",
      "claims": [
       {
-       "claim": "keriat hagever transliterates the printed term",
+       "claim": "keriat hagever",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         4,
-         4
+         6,
+         6
         ],
-        "quote": "קריאת הגבר"
+        "quote": "קרות הגבר"
        }
       }
      ],
@@ -292,36 +292,14 @@
      "value": "The Hall of the Ark Cover; Rav says the crowds of pilgrims extended eleven cubits behind it.",
      "claims": [
       {
-       "claim": "The Hall of the Ark Cover is named in line 10 (beit hakaporet)",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "הכפורת"
-       }
-      },
-      {
-       "claim": "Rav Yehuda cites Rav on the pilgrims going up",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "יהודה אמר רב בשעה שישראל עולין"
-       }
-      },
-      {
-       "claim": "The crowd extends eleven cubits behind the Hall",
+       "claim": "crowds extended eleven cubits behind it",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
-         9
+         10
         ],
-        "quote": "ונמשכין אחת עשרה אמה אחורי בית"
+        "quote": "ונמשכין אחת עשרה אמה אחורי בית הכפורת"
        }
       }
      ],
@@ -334,25 +312,14 @@
      "value": "בֵּית הַכַּפּוֹרֶת",
      "claims": [
       {
-       "claim": "Line 11 prints the construct beit before hakaporet on the next line",
+       "claim": "the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         11
-        ],
-        "quote": "אחורי בית"
-       }
-      },
-      {
-       "claim": "hakaporet stands at the head of line 12",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
          12
         ],
-        "quote": "הכפורת ועומדים צפופין"
+        "quote": "בית הכפורת ועומדים"
        }
       }
      ],
@@ -365,14 +332,14 @@
      "value": "beit hakaporet",
      "claims": [
       {
-       "claim": "beit hakaporet transliterates the printed Hall of the Ark Cover",
+       "claim": "beit hakaporet",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         12,
-         12
+         20,
+         20
         ],
-        "quote": "הכפורת"
+        "quote": "אחורי בית הכפורת"
        }
       }
      ],
@@ -385,36 +352,25 @@
      "value": "The ten miracles performed in the Temple, listed in the Mishnah the Gemara cites; the Gemara then works out how the list reaches ten.",
      "claims": [
       {
-       "claim": "The Mishnah cited speaks of ten miracles performed",
+       "claim": "ten miracles in the Temple from the Mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
-         14
+         15
         ],
-        "quote": "עשרה נסים נעשו"
+        "quote": "דתנן עשרה נסים נעשו בבית המקדש"
        }
       },
       {
-       "claim": "The ten are cited from a Mishnah (dtanan)",
+       "claim": "Gemara works the count",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
-         14
+         29,
+         30
         ],
-        "quote": "שנעשו במקדש דתנן"
-       }
-      },
-      {
-       "claim": "The Gemara then works out how the list reaches ten (two more in the Temple)",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
+        "quote": "אפיק תרי ועייל תרי"
        }
       }
      ],
@@ -427,7 +383,7 @@
      "value": "עֲשָׂרָה נִסִּים",
      "claims": [
       {
-       "claim": "The phrase ten miracles stands in line 14",
+       "claim": "the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -447,7 +403,7 @@
      "value": "asara nissim",
      "claims": [
       {
-       "claim": "asara nissim transliterates the printed phrase",
+       "claim": "asara nissim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -467,36 +423,25 @@
      "value": "Swallowed in their place: said of the shards of earthenware vessels (Rav Shemaya) and of the crop, feathers and the ashes of the inner altar and the candelabrum (Abaye).",
      "claims": [
       {
-       "claim": "Rav Shemaya: shards of earthenware vessels are swallowed in their place",
+       "claim": "shards swallowed in place, Rav Shemaya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שברי כלי חרס נבלעין במקומן"
+       }
+      },
+      {
+       "claim": "crop, feathers, ashes, Abaye",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
-        ],
-        "quote": "כלי חרס נבלעין במקומן"
-       }
-      },
-      {
-       "claim": "Abaye: crop, feathers and the ashes of the inner altar",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "ואמר אביי מוראה ונוצה ודישון מזבח הפנימי"
-       }
-      },
-      {
-       "claim": "Abaye: the ashes of the candelabrum also swallowed in their place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
          29
         ],
-        "quote": "ודישון המנורה נבלעין במקומן"
+        "quote": "ואמר אביי מוראה ונוצה ודישון מזבח הפנימי ודישון המנורה נבלעין במקומן"
        }
       }
      ],
@@ -509,7 +454,7 @@
      "value": "נִבְלָעִין בִּמְקוֹמָן",
      "claims": [
       {
-       "claim": "The phrase is printed in line 28",
+       "claim": "the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -529,7 +474,7 @@
      "value": "nivla'in bimkoman",
      "claims": [
       {
-       "claim": "nivla'in bimkoman transliterates the printed phrase",
+       "claim": "nivla'in bimkoman",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -549,7 +494,7 @@
      "value": "Outside miracles, the only ones the list counts. Rashi: outside, in the Courtyard, miracles known to all.",
      "claims": [
       {
-       "claim": "The list counts outside miracles, not inside ones",
+       "claim": "list counts outside miracles only",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -560,14 +505,14 @@
        }
       },
       {
-       "claim": "Rashi: outside, in the Courtyard, miracles known to all",
+       "claim": "Rashi: in the Courtyard, known to all",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "דבראי. מבחוץ בעזרה נסים הידועים לכל"
+        "quote": "מבחוץ בעזרה נסים הידועים לכל"
        }
       }
      ],
@@ -580,7 +525,7 @@
      "value": "נִיסֵּי דְבָרַאי",
      "claims": [
       {
-       "claim": "The term is printed in line 34",
+       "claim": "the phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -600,14 +545,14 @@
      "value": "nisei devarai",
      "claims": [
       {
-       "claim": "nisei devarai transliterates the printed term",
+       "claim": "nisei devarai",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
          35
         ],
-        "quote": "ניסי דבראי הוא"
+        "quote": "ניסי דבראי"
        }
       }
      ],
@@ -620,7 +565,7 @@
      "value": "The amud opens with the words 'and some say: also Ridya' (Rashi: the angel appointed over watering the earth, who calls to the waters above and the deep below, and resembles a calf, so named from the Aramaic for plowing); then the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it. A baraita accords with R. Sheila (Rashi: who reads keriat hagever as the rooster's call): one who sets out on the road before keriat hagever, his blood is on his head; R. Yoshiya says until it repeats, some say until a third time; and the rooster meant is a medium one. Rav Yehuda citing Rav: when Israel go up for the Festival they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. The Gemara explains that even though they extend that far and stand crowded, they bow spaced, one of the ten miracles performed in the Temple, and cites the Mishnah that lists them: no miscarriage from the aroma of sacrificial meat, the meat never putrefied, no fly in the slaughterhouse, no seminal emission for the High Priest on Yom Kippur, no disqualification in the omer, the two loaves or the shewbread, standing crowded and bowing spaced, no snake or scorpion harmed in Jerusalem, and no one said there was no room to lodge in Jerusalem. The Gemara then works the count: the list opens in the Temple and ends in Jerusalem, so a baraita supplies two more Temple miracles (rain never put out the altar wood fire; no wind moved its smoke); Rav Shemaya's shards and Abaye's crop, feathers and ashes, all swallowed in their place, are brought in by counting the three disqualifications as one; counting the swallowings as one leaves the list one short, filled by R. Yehoshua ben Levi's shewbread, as hot at its removal as at its arrangement. R. Levi's Ark that took no space and Rabbenai citing Shmuel's cherubs that stood by a miracle are left out because only outside miracles are counted. The shewbread too is called an outside miracle, and Reish Lakish's teaching on 'the pure table' begins at the foot of the amud and continues on the next amud.",
      "claims": [
       {
-       "claim": "Amud opens with 'and some say: also Ridya'",
+       "claim": "opens with some say also Ridya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -631,62 +576,40 @@
        }
       },
       {
-       "claim": "Rashi: Ridya is the angel over watering the earth",
+       "claim": "Rashi: angel over watering",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "מלאך הממונה על השקות הארץ ממטר השמים"
+        "quote": "מלאך הממונה על השקות הארץ"
        }
       },
       {
-       "claim": "Rashi: calls to the waters above and the deep below",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "ממעל ומן התהום מתחת וקורא להן"
-       }
-      },
-      {
-       "claim": "Rashi: resembles a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ואמרינן התם דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Rashi: named from the Aramaic for plowing",
+       "claim": "plowing name",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
          4
         ],
-        "quote": "לשון שור החורש מתרגמינן לא תחרוש"
+        "quote": "לשון שור החורש"
        }
       },
       {
-       "claim": "The Sages asked mercy concerning the soul leaving the body and abolished it",
+       "claim": "Sages asked mercy about the departing soul and abolished it",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         1,
          2
         ],
-        "quote": "בשעה שיוצאה מן הגוף ובטלוה"
+        "quote": "ובעו רבנן רחמי אנשמה בשעה שיוצאה מן הגוף ובטלוה"
        }
       },
       {
-       "claim": "A baraita accords with R. Sheila",
+       "claim": "baraita accords with R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -697,315 +620,139 @@
        }
       },
       {
-       "claim": "Rashi: R. Sheila reads keriat hagever as the rooster's call",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
-       }
-      },
-      {
-       "claim": "One who sets out on the road before keriat hagever",
+       "claim": "blood on his head before call",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
+         4
         ],
-        "quote": "היוצא לדרך קודם"
+        "quote": "היוצא לדרך קודם קריאת הגבר דמו בראשו"
        }
       },
       {
-       "claim": "His blood is on his head; R. Yoshiya says",
+       "claim": "R. Yoshiya, third time, medium rooster",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
-         4
-        ],
-        "quote": "דמו בראשו רבי יאשיה אומר"
-       }
-      },
-      {
-       "claim": "Until it repeats; some say until a third time",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
+         6
         ],
         "quote": "עד שישנה ויש אומרים עד שישלש"
        }
       },
       {
-       "claim": "The rooster meant is a medium one",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "Rav Yehuda citing Rav on Israel going up for the Festival",
+       "claim": "Rav Yehuda citing Rav crowded and spaced",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         7
-        ],
-        "quote": "יהודה אמר רב בשעה שישראל עולין"
-       }
-      },
-      {
-       "claim": "They stand crowded and bow spaced",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
          8
         ],
-        "quote": "לרגל עומדין צפופין ומשתחוים רווחים"
+        "quote": "בשעה שישראל עולין לרגל עומדין צפופין ומשתחוים רווחים"
        }
       },
       {
-       "claim": "They extend eleven cubits behind the Hall of the Ark Cover",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         9
-        ],
-        "quote": "ונמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "Even so they bow spaced, one of the ten miracles",
+       "claim": "one of ten miracles",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "משתחוין רווחים וזה אחד מעשרה נסים"
-       }
-      },
-      {
-       "claim": "The Mishnah cited lists the ten miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "עשרה נסים נעשו"
+        "quote": "וזה אחד מעשרה נסים שנעשו במקדש"
        }
       },
       {
-       "claim": "No miscarriage from the aroma of the meat",
+       "claim": "Mishnah list",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
-        ],
-        "quote": "לא הפילה אשה מריח בשר"
-       }
-      },
-      {
-       "claim": "The sacrificial meat never putrefied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "ולא הסריח בשר הקדש מעולם"
-       }
-      },
-      {
-       "claim": "No fly in the slaughterhouse",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "ולא נראה זבוב בבית המטבחים"
-       }
-      },
-      {
-       "claim": "No seminal emission for the High Priest on Yom Kippur",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         18
-        ],
-        "quote": "קרי לכהן גדול ביום הכפורים"
-       }
-      },
-      {
-       "claim": "No disqualification in the omer, two loaves or shewbread",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "פסול בעומר ובשתי הלחם ובלחם הפנים"
+        "quote": "לא הפילה אשה מריח בשר הקדש"
        }
       },
       {
-       "claim": "Standing crowded and bowing spaced is on the list",
+       "claim": "snake, lodging",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         20
+         22
         ],
-        "quote": "עומדים צפופים ומשתחוים רווחים"
+        "quote": "ולא הזיק נחש ועקרב בירושלים מעולם ולא אמר אדם"
        }
       },
       {
-       "claim": "No snake or scorpion harmed in Jerusalem",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         21
-        ],
-        "quote": "נחש ועקרב בירושלים מעולם"
-       }
-      },
-      {
-       "claim": "No one said there was no room to lodge in Jerusalem",
+       "claim": "opened in Temple ended in Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
-         22
-        ],
-        "quote": "לחברו צר לי המקום שאלין בירושלים"
-       }
-      },
-      {
-       "claim": "The list opens in the Temple and ends in Jerusalem; two more Temple miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
          23
         ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
+        "quote": "פתח במקדש וסיים בירושלים"
        }
       },
       {
-       "claim": "Rain never put out the altar wood fire; the smoke of the arrangement",
+       "claim": "rain and smoke",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
+         24,
          25
         ],
-        "quote": "גשמים אש של עצי המערכה ועשן המערכה"
+        "quote": "מעולם לא כבו גשמים אש של עצי המערכה"
        }
       },
       {
-       "claim": "No wind moved its smoke",
+       "claim": "shards and Abaye items",
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
-       }
-      },
-      {
-       "claim": "Rav Shemaya's shards and Abaye's items swallowed in their place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "כלי חרס נבלעין במקומן ואמר אביי"
+        "quote": "רב שמעיה בקלנבו שברי כלי חרס"
        }
       },
       {
-       "claim": "Count the three disqualifications as one",
+       "claim": "disqualifications as one",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד אפיק תרי"
+        "quote": "פסולי תלתא הוו חשבינהו בחד"
        }
       },
       {
-       "claim": "Counting the swallowings as one leaves the list one short",
+       "claim": "swallowings as one leaves short, shewbread",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
-         30
+         31
         ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד חסרו להו"
+        "quote": "חסרו להו איכא נמי אחריתי"
        }
       },
       {
-       "claim": "R. Yehoshua ben Levi's shewbread miracle",
+       "claim": "hot at removal",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
-         31
-        ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
-       }
-      },
-      {
-       "claim": "As hot at removal as at arrangement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
          32
         ],
-        "quote": "כסדורו שנאמר לשום לחם חום ביום הלקחו"
+        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו כסדורו"
        }
       },
       {
-       "claim": "R. Levi's tradition that the Ark's place is not of the measure",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "זה מסורת בידינו מאבותינו מקום ארון אינו מן המדה"
-       }
-      },
-      {
-       "claim": "Rabbenai citing Shmuel: cherubs stood by a miracle",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "שמואל כרובים בנס היו עומדין"
-       }
-      },
-      {
-       "claim": "Only outside miracles are counted",
+       "claim": "Ark and cherubs left out",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1016,36 +763,14 @@
        }
       },
       {
-       "claim": "The shewbread is called an outside miracle",
+       "claim": "shewbread called outside, Reish Lakish begins",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
-         35
-        ],
-        "quote": "לחם הפנים ניסי דבראי הוא דאמר"
-       }
-      },
-      {
-       "claim": "Reish Lakish on the pure table begins at the foot of the amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
          36
         ],
-        "quote": "ריש לקיש מאי דכתיב על השלחן הטהור"
-       }
-      },
-      {
-       "claim": "The catchword printed at the foot shows the teaching continues on the next amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "טהור מכלל שהוא טמא"
+        "quote": "לחם הפנים ניסי דבראי הוא דאמר ריש לקיש"
        }
       }
      ],
@@ -1058,7 +783,7 @@
      "value": "The Sages' baraita (continued from 20b): some say also Ridya",
      "claims": [
       {
-       "claim": "Some say also Ridya",
+       "claim": "baraita list continues with some say Ridya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1066,17 +791,6 @@
          1
         ],
         "quote": "ויש אומרים אף רידייא"
-       }
-      },
-      {
-       "claim": "The words open the amud as the continuation of a 'some say' list",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "ויש אומרים"
        }
       }
      ],
@@ -1086,21 +800,21 @@
     {
      "path": "argumentFlow[yoma-021a-l01].text",
      "class": "SEMANTIC",
-     "value": "And some say: also Ridya. Rashi: the angel appointed over watering the earth from the rain of the heavens above and from the deep below, which calls to them, as it is said 'deep calls to deep'; citing Ta'anit, Rashi says it resembles a calf, and so it is called Ridya, from the Aramaic for an ox that plows (the Targum renders 'you shall not plow' as lo tirdi). Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it.",
+     "value": "And some say: also Ridya. Rashi: Ridya is the angel appointed over watering the earth from the rain of the heavens above and from the deep below, which calls to them, as it is said 'deep calls to deep'; citing Ta'anit, Rashi says it resembles a calf, and so it is called Ridya, from the Aramaic for an ox that plows (the Targum renders 'you shall not plow' as lo tirdi). Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it. The background of this topic tells what 'it' is.",
      "claims": [
       {
-       "claim": "And some say: also Ridya",
+       "claim": "also Ridya",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "ויש אומרים אף רידייא"
+        "quote": "אף רידייא"
        }
       },
       {
-       "claim": "Rashi: angel appointed over watering the earth",
+       "claim": "Rashi: angel watering from rain and deep",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1111,18 +825,18 @@
        }
       },
       {
-       "claim": "Rashi: it calls to them, 'deep calls to deep'",
+       "claim": "calls, deep calls to deep",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "וקורא להן שנאמר תהום אל תהום קורא"
+        "quote": "שנאמר תהום אל תהום קורא"
        }
       },
       {
-       "claim": "Rashi citing Ta'anit: it resembles a calf",
+       "claim": "resembles a calf, citing Ta'anit",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1133,18 +847,7 @@
        }
       },
       {
-       "claim": "Rashi: so it is called Ridya, from the ox that plows",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "ולכך נקרא רידייא לשון שור החורש"
-       }
-      },
-      {
-       "claim": "Rashi: the Targum renders 'you shall not plow' as lo tirdi",
+       "claim": "named from the plowing ox, Targum",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1155,14 +858,14 @@
        }
       },
       {
-       "claim": "The Sages asked mercy concerning the soul leaving the body and abolished it",
+       "claim": "Sages asked mercy about the departing soul and abolished it",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         1,
          2
         ],
-        "quote": "בשעה שיוצאה מן הגוף ובטלוה"
+        "quote": "ובעו רבנן רחמי אנשמה בשעה שיוצאה מן הגוף ובטלוה"
        }
       }
      ],
@@ -1175,7 +878,7 @@
      "value": "teaching",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "teaching: the lines present a statement (also Ridya) and its Rashi explanation, a report of what is taught rather than a challenge or answer."
+     "note": "A continuation of a teaching that names another item and a related prayer of the Sages."
     },
     {
      "path": "argumentFlow[yoma-021a-l03].label",
@@ -1183,7 +886,7 @@
      "value": "A baraita in accordance with R. Sheila",
      "claims": [
       {
-       "claim": "A baraita taught in accordance with R. Sheila",
+       "claim": "baraita accords with R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1200,10 +903,10 @@
     {
      "path": "argumentFlow[yoma-021a-l03].text",
      "class": "SEMANTIC",
-     "value": "A baraita accords with R. Sheila (Rashi: who says keriat hagever means the rooster crowed): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: one who goes out alone, because of the demons; the guilt of his death is on him, for he has killed himself). R. Yoshiya says: until it repeats; and some say: until a third time. With which rooster did they say this? With a medium rooster (Rashi: one that neither hastens nor delays its call).",
+     "value": "A baraita accords with R. Sheila (Rashi: who says keriat hagever means the rooster crowed): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: one who goes out alone, because of the demons; the guilt of his death is on him, for he has killed himself). R. Yoshiya says: until it repeats; and some say: until a third time. With which rooster did they say this? With a medium rooster (Rashi: one that neither hastens nor delays its call). So keriat hagever in this baraita is a rooster's call, as R. Sheila says.",
      "claims": [
       {
-       "claim": "A baraita accords with R. Sheila",
+       "claim": "accords with R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1214,62 +917,40 @@
        }
       },
       {
-       "claim": "Rashi: R. Sheila says keriat hagever is the rooster crowing",
+       "claim": "Rashi: rooster crowed",
        "hebrew": {
         "src": "r",
         "lines": [
          6,
          6
         ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
+        "quote": "קרות הגבר קרא תרנגולא"
        }
       },
       {
-       "claim": "One who sets out on the road before keriat hagever",
+       "claim": "one who sets out before",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
-        ],
-        "quote": "היוצא לדרך קודם"
-       }
-      },
-      {
-       "claim": "His blood is on his head; R. Yoshiya says",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
          4
         ],
-        "quote": "דמו בראשו רבי יאשיה אומר"
+        "quote": "היוצא לדרך קודם קריאת הגבר דמו בראשו"
        }
       },
       {
-       "claim": "Rashi: one who goes out alone",
+       "claim": "Rashi: alone, demons",
        "hebrew": {
         "src": "r",
         "lines": [
          7,
-         7
+         8
         ],
         "quote": "היוצא יחידי לדרך דמו בראשו"
        }
       },
       {
-       "claim": "Rashi: because of the demons",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "מפני המזיקין"
-       }
-      },
-      {
-       "claim": "Rashi: the guilt of his death is on him",
+       "claim": "guilt is on him",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1280,58 +961,36 @@
        }
       },
       {
-       "claim": "Until it repeats; some say until a third time",
+       "claim": "R. Yoshiya repeats, some say third",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "עד שישנה ויש אומרים עד שישלש"
+        "quote": "רבי יאשיה אומר עד שישנה ויש אומרים עד שישלש"
        }
       },
       {
-       "claim": "With which rooster (line 5-6)",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "ובאיזה"
-       }
-      },
-      {
-       "claim": "With a medium rooster",
+       "claim": "medium rooster",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "בתרנגול בינוני"
+        "quote": "תרנגול אמרו בתרנגול בינוני"
        }
       },
       {
-       "claim": "Rashi: one that does not hasten",
+       "claim": "Rashi: not early or late",
        "hebrew": {
         "src": "r",
         "lines": [
          10,
-         10
-        ],
-        "quote": "שאינו ממהר"
-       }
-      },
-      {
-       "claim": "Rashi: and does not delay its call",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         11,
          11
         ],
-        "quote": "קריאתו ולא מאחר"
+        "quote": "שאינו ממהר"
        }
       }
      ],
@@ -1344,7 +1003,7 @@
      "value": "proof",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "proof: the baraita is brought as support for R. Sheila by showing that its sages speak of a rooster, so it fits a step that backs a view with a source."
+     "note": "The baraita is brought as support for one of two readings, which is a proof."
     },
     {
      "path": "difficulty",
@@ -1352,7 +1011,7 @@
      "value": "intro",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "intro: the topic is six lines, an opening 'some say' and one baraita whose point is a single rooster, with no layered argument."
+     "note": "Short lines with one Rashi-explained term and one baraita are introductory."
     },
     {
      "path": "display.hint",
@@ -1360,36 +1019,14 @@
      "value": "What in the baraita about setting out on the road shows that keriat hagever is a rooster's call?",
      "claims": [
       {
-       "claim": "The baraita sets keriat hagever as the time before which one may not set out",
+       "claim": "asks what shows the rooster reading",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
-         4
-        ],
-        "quote": "קריאת הגבר דמו בראשו"
-       }
-      },
-      {
-       "claim": "The baraita names the rooster it means",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
+         5,
          6
         ],
-        "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "The baraita is in accordance with R. Sheila",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "תניא כוותיה דר' שילא"
+        "quote": "ובאיזה תרנגול אמרו בתרנגול בינוני"
        }
       }
      ],
@@ -1402,7 +1039,7 @@
      "value": "'Also Ridya', and a baraita for R. Sheila: the medium rooster",
      "claims": [
       {
-       "claim": "Also Ridya heads the topic",
+       "claim": "also Ridya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1413,18 +1050,7 @@
        }
       },
       {
-       "claim": "A baraita for R. Sheila",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "תניא כוותיה דר' שילא"
-       }
-      },
-      {
-       "claim": "The medium rooster",
+       "claim": "baraita for R. Sheila, medium rooster",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1444,7 +1070,7 @@
      "value": "The amud opens with the words 'and some say: also Ridya'. Rashi: Ridya is the angel appointed over watering the earth from the rain above and the deep below; it calls to them ('deep calls to deep'), it resembles a calf, and it is named from the Aramaic for plowing. Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it. A baraita accords with R. Sheila (Rashi: who says keriat hagever is the rooster's call): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: alone, because of the demons; he has killed himself). R. Yoshiya says: until it repeats; some say: until a third time. Which rooster did they mean? A medium one (Rashi: one that neither hastens nor delays its call).",
      "claims": [
       {
-       "claim": "The amud opens with 'and some say: also Ridya'",
+       "claim": "opens some say Ridya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1455,62 +1081,29 @@
        }
       },
       {
-       "claim": "Rashi: angel over watering the earth from the rain above",
+       "claim": "Rashi on Ridya",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "מלאך הממונה על השקות הארץ ממטר השמים"
+        "quote": "מלאך הממונה על השקות הארץ"
        }
       },
       {
-       "claim": "Rashi: the deep below, it calls ('deep calls to deep')",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "ומן התהום מתחת וקורא להן שנאמר תהום אל תהום קורא"
-       }
-      },
-      {
-       "claim": "Rashi: it resembles a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ואמרינן התם דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Rashi: named from plowing",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "ולכך נקרא רידייא לשון שור החורש"
-       }
-      },
-      {
-       "claim": "The Sages asked mercy for the soul at its departure and abolished it",
+       "claim": "Sages abolished after asking mercy",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "בשעה שיוצאה מן הגוף ובטלוה"
+        "quote": "אנשמה בשעה שיוצאה מן הגוף ובטלוה"
        }
       },
       {
-       "claim": "A baraita accords with R. Sheila",
+       "claim": "baraita for R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1521,51 +1114,18 @@
        }
       },
       {
-       "claim": "Rashi: R. Sheila says keriat hagever is the rooster",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
-       }
-      },
-      {
-       "claim": "His blood is on his head; R. Yoshiya says",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "דמו בראשו רבי יאשיה אומר"
-       }
-      },
-      {
-       "claim": "Rashi: alone, because of the demons",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "מפני המזיקין"
-       }
-      },
-      {
-       "claim": "Rashi: he has killed himself",
+       "claim": "Rashi: killed himself",
        "hebrew": {
         "src": "r",
         "lines": [
          9,
-         9
+         10
         ],
-        "quote": "מותו על ראשו מוטל שהוא המית"
+        "quote": "שהוא המית"
        }
       },
       {
-       "claim": "Until it repeats; some say a third time",
+       "claim": "R. Yoshiya and third time",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1576,7 +1136,7 @@
        }
       },
       {
-       "claim": "A medium rooster",
+       "claim": "medium rooster",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1584,28 +1144,6 @@
          6
         ],
         "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "Rashi: neither hastens",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "שאינו ממהר"
-       }
-      },
-      {
-       "claim": "Rashi: nor delays its call",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "קריאתו ולא מאחר"
        }
       }
      ],
@@ -1618,7 +1156,7 @@
      "value": "Rashi: the angel appointed over watering the earth, who calls to the waters above and the deep below; it resembles a calf, and its name comes from the Aramaic for plowing.",
      "claims": [
       {
-       "claim": "Rashi: angel appointed over watering the earth",
+       "claim": "Rashi: angel over watering",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1629,36 +1167,25 @@
        }
       },
       {
-       "claim": "Rashi: calls to the waters above and the deep below",
+       "claim": "calls above and below",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "וקורא להן שנאמר תהום אל תהום קורא"
+        "quote": "ומן התהום מתחת וקורא להן"
        }
       },
       {
-       "claim": "Rashi: resembles a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Rashi: name comes from the plowing ox",
+       "claim": "calf, plowing",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
          4
         ],
-        "quote": "נקרא רידייא לשון שור החורש"
+        "quote": "ולכך נקרא רידייא לשון שור החורש"
        }
       }
      ],
@@ -1671,27 +1198,7 @@
      "value": "רִידְיָיא",
      "claims": [
       {
-       "claim": "Ridya as printed at the amud's head",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "אף רידייא"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "glossary[0].translit",
-     "class": "SEMANTIC",
-     "value": "Ridya",
-     "claims": [
-      {
-       "claim": "Ridya transliterates the printed word",
+       "claim": "headword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1706,41 +1213,50 @@
      "note": ""
     },
     {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Ridya",
+     "claims": [
+      {
+       "claim": "Ridya",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "נקרא רידייא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "glossary[1].en",
      "class": "SEMANTIC",
      "value": "His blood is on his head; said of one who sets out on the road before keriat hagever. Rashi: the guilt of his death is on him, for he has killed himself.",
      "claims": [
       {
-       "claim": "His blood is on his head said of setting out before keriat hagever",
+       "claim": "blood on head of one setting out early",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "קריאת הגבר דמו בראשו"
+        "quote": "היוצא לדרך קודם קריאת הגבר דמו בראשו"
        }
       },
       {
-       "claim": "Rashi: the guilt of his death is on him",
+       "claim": "Rashi: guilt on him, killed himself",
        "hebrew": {
         "src": "r",
         "lines": [
          9,
-         9
-        ],
-        "quote": "מותו על ראשו מוטל שהוא המית"
-       }
-      },
-      {
-       "claim": "Rashi: for he has killed himself",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         10,
          10
         ],
-        "quote": "עצמו: בתרנגול"
+        "quote": "מותו על ראשו מוטל שהוא המית"
        }
       }
      ],
@@ -1753,7 +1269,7 @@
      "value": "דָּמוֹ בְּרֹאשׁוֹ",
      "claims": [
       {
-       "claim": "damo berosho is printed in line 4",
+       "claim": "phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1773,12 +1289,12 @@
      "value": "damo berosho",
      "claims": [
       {
-       "claim": "damo berosho transliterates the printed phrase",
+       "claim": "damo berosho",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         4,
-         4
+         8,
+         8
         ],
         "quote": "דמו בראשו"
        }
@@ -1793,7 +1309,7 @@
      "value": "A medium rooster, the one the baraita means. Rashi: one that neither hastens nor delays its call.",
      "claims": [
       {
-       "claim": "The baraita's rooster is a medium one",
+       "claim": "medium rooster of the baraita",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1804,25 +1320,14 @@
        }
       },
       {
-       "claim": "Rashi: neither hastens",
+       "claim": "Rashi: neither early nor late",
        "hebrew": {
         "src": "r",
         "lines": [
          10,
-         10
-        ],
-        "quote": "שאינו ממהר"
-       }
-      },
-      {
-       "claim": "Rashi: nor delays its call",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         11,
          11
         ],
-        "quote": "קריאתו ולא מאחר"
+        "quote": "שאינו ממהר"
        }
       }
      ],
@@ -1835,7 +1340,7 @@
      "value": "תַּרְנְגוֹל בֵּינוֹנִי",
      "claims": [
       {
-       "claim": "The phrase is printed in line 6",
+       "claim": "phrase",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1855,14 +1360,14 @@
      "value": "tarnegol beinoni",
      "claims": [
       {
-       "claim": "tarnegol beinoni transliterates the printed rooster",
+       "claim": "tarnegol beinoni",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         6,
-         6
+         10,
+         10
         ],
-        "quote": "תרנגול"
+        "quote": "בתרנגול בינוני"
        }
       }
      ],
@@ -1875,47 +1380,14 @@
      "value": "The baraita's last question, which rooster they meant, answers itself as a medium rooster, and that one word shows the baraita reads keriat hagever as a rooster's call.",
      "claims": [
       {
-       "claim": "The baraita asks which rooster they said it with",
+       "claim": "last question names a medium rooster",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
-         5
-        ],
-        "quote": "ובאיזה"
-       }
-      },
-      {
-       "claim": "The answer is a medium rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
          6
         ],
-        "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "The baraita is in accordance with R. Sheila, who reads a rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "תניא כוותיה דר' שילא"
-       }
-      },
-      {
-       "claim": "Rashi: R. Sheila's reading is the rooster",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
+        "quote": "ובאיזה תרנגול אמרו בתרנגול בינוני"
        }
       }
      ],
@@ -1928,29 +1400,18 @@
      "value": "The baraita warns that one who sets out before keriat hagever is responsible for his own death (Rashi: because of the demons), gives R. Yoshiya's view that one waits until it repeats and another view of a third time, and then asks which rooster is meant: a medium one. A call that repeats and is measured by a medium rooster is a rooster's call, which is R. Sheila's reading (Rashi: R. Sheila says keriat hagever is the rooster crowing). Before this, the amud opens with a 'some say' that adds Ridya, which Rashi explains as the angel over watering the earth, and a line that the Sages asked for mercy concerning the soul leaving the body and abolished it.",
      "claims": [
       {
-       "claim": "The baraita: one who sets out before keriat hagever",
+       "claim": "setting out before the call",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
-        ],
-        "quote": "היוצא לדרך קודם"
-       }
-      },
-      {
-       "claim": "His blood is on his head; R. Yoshiya says",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
          4
         ],
-        "quote": "דמו בראשו רבי יאשיה אומר"
+        "quote": "היוצא לדרך קודם קריאת הגבר דמו בראשו"
        }
       },
       {
-       "claim": "Rashi: because of the demons",
+       "claim": "Rashi: demons",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1961,7 +1422,7 @@
        }
       },
       {
-       "claim": "Until it repeats; some say a third time",
+       "claim": "R. Yoshiya and third",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1972,29 +1433,29 @@
        }
       },
       {
-       "claim": "Which rooster: a medium one",
+       "claim": "which rooster",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          6
         ],
-        "quote": "בתרנגול בינוני"
+        "quote": "תרנגול אמרו בתרנגול בינוני"
        }
       },
       {
-       "claim": "Rashi: R. Sheila's reading of keriat hagever as the rooster",
+       "claim": "Rashi: rooster crowed",
        "hebrew": {
         "src": "r",
         "lines": [
          6,
          6
         ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
+        "quote": "קרא תרנגולא"
        }
       },
       {
-       "claim": "The amud opens with a 'some say' adding Ridya",
+       "claim": "some-say adds Ridya",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2005,25 +1466,14 @@
        }
       },
       {
-       "claim": "Rashi: the angel over watering the earth",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מלאך הממונה על השקות הארץ"
-       }
-      },
-      {
-       "claim": "The Sages asked mercy for the soul leaving the body and abolished it",
+       "claim": "mercy concerning the soul, abolished",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         1,
          2
         ],
-        "quote": "בשעה שיוצאה מן הגוף ובטלוה"
+        "quote": "ובעו רבנן רחמי אנשמה"
        }
       }
      ],
@@ -2036,29 +1486,29 @@
      "value": "The baraita speaks of keriat hagever as the time before which one should not set out on the road; the Gemara says it accords with R. Sheila, who, Rashi says, reads keriat hagever as the rooster's call.",
      "claims": [
       {
-       "claim": "The baraita speaks of keriat hagever as the time before which one should not set out",
+       "claim": "time before which one should not set out",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "קריאת הגבר דמו בראשו"
+        "quote": "קודם קריאת הגבר"
        }
       },
       {
-       "claim": "The baraita accords with R. Sheila",
+       "claim": "accords with R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "תניא כוותיה דר' שילא"
+        "quote": "כוותיה דר' שילא"
        }
       },
       {
-       "claim": "Rashi: R. Sheila reads the rooster's call",
+       "claim": "Rashi: R. Sheila says rooster",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2078,36 +1528,14 @@
      "value": "How does a baraita about travelling at night show that keriat hagever means the rooster's call?",
      "claims": [
       {
-       "claim": "The baraita is about one who sets out on the road",
+       "claim": "travel baraita shows rooster call",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
-        ],
-        "quote": "היוצא לדרך קודם"
-       }
-      },
-      {
-       "claim": "The baraita's rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
          6
         ],
-        "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "Rashi: R. Sheila's keriat hagever as the rooster",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
+        "quote": "היוצא לדרך קודם קריאת הגבר"
        }
       }
      ],
@@ -2120,7 +1548,7 @@
      "value": "Learners take Ridya for a new topic the Gemara raises with a question. No question is asked: the words 'and some say: also Ridya' stand at the head of the amud, and Rashi explains who Ridya is.",
      "claims": [
       {
-       "claim": "The words stand at the head of the amud as a 'some say', with no question word",
+       "claim": "no question, only some-say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2131,25 +1559,14 @@
        }
       },
       {
-       "claim": "Rashi explains who Ridya is",
+       "claim": "Rashi explains Ridya",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "מלאך הממונה על השקות הארץ"
-       }
-      },
-      {
-       "claim": "The text after it states the Sages' mercy and abolishing, with no question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         2,
-         2
-        ],
-        "quote": "בשעה שיוצאה מן הגוף ובטלוה"
+        "quote": "אף רידייא. מלאך"
        }
       }
      ],
@@ -2159,32 +1576,10 @@
     {
      "path": "learning.memoryAnchor",
      "class": "SEMANTIC",
-     "value": "Ridya: angel over the waters, like a calf, named for plowing (Rashi). The road at night: wait for the medium rooster, twice or three times.",
+     "value": "Ridya: angel over the waters, like a calf, named for plowing (Rashi). The road at night: wait for the medium rooster: once, twice or three times.",
      "claims": [
       {
-       "claim": "Ridya: angel over the waters",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מלאך הממונה על השקות הארץ"
-       }
-      },
-      {
-       "claim": "Like a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Named for plowing",
+       "claim": "Rashi: calf and plowing",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2195,7 +1590,18 @@
        }
       },
       {
-       "claim": "Wait until it repeats, or a third time",
+       "claim": "once: before the first call",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "היוצא לדרך קודם קריאת הגבר"
+       }
+      },
+      {
+       "claim": "twice or three times",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2206,7 +1612,7 @@
        }
       },
       {
-       "claim": "The medium rooster",
+       "claim": "the medium rooster",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2226,7 +1632,7 @@
      "value": "The baraita is cited as according with R. Sheila; nothing further on this amud weighs it.",
      "claims": [
       {
-       "claim": "The baraita is cited as according with R. Sheila",
+       "claim": "baraita cited as according with R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2234,17 +1640,6 @@
          3
         ],
         "quote": "תניא כוותיה דר' שילא"
-       }
-      },
-      {
-       "claim": "The topic's last words are the rooster answer, with nothing further weighing it in lines 1-6",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "בתרנגול בינוני"
        }
       }
      ],
@@ -2254,50 +1649,39 @@
     {
      "path": "learning.takeaway.text",
      "class": "SEMANTIC",
-     "value": "The baraita on the road speaks of keriat hagever in terms of a rooster, one that repeats its call and is of medium size, so the Gemara says it accords with R. Sheila.",
+     "value": "The baraita on the road speaks of keriat hagever in terms of a rooster, one that repeats its call and is medium in when it calls (Rashi: neither early nor late), so the Gemara says it accords with R. Sheila.",
      "claims": [
       {
-       "claim": "The baraita accords with R. Sheila",
+       "claim": "rooster repeats and is medium",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ויש אומרים עד שישלש ובאיזה תרנגול"
+       }
+      },
+      {
+       "claim": "Rashi: neither early nor late",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שאינו ממהר"
+       }
+      },
+      {
+       "claim": "accords with R. Sheila",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "תניא כוותיה דר' שילא"
-       }
-      },
-      {
-       "claim": "It repeats its call; some say a third time",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "עד שישנה ויש אומרים עד שישלש"
-       }
-      },
-      {
-       "claim": "Medium-sized rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "Rashi: R. Sheila's rooster reading",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "דאמר קרות הגבר קרא תרנגולא"
+        "quote": "כוותיה דר' שילא"
        }
       }
      ],
@@ -2310,7 +1694,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "conceptual: the takeaway states what the baraita's wording shows about what keriat hagever means, a point of understanding rather than a ruling or procedure."
+     "note": "The point is what a phrase means as shown by the baraita, which is conceptual."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2318,29 +1702,7 @@
      "value": "Rashi derives it from plowing: Ridya resembles a calf, and the Targum renders 'you shall not plow' as lo tirdi (לשון שור החורש).",
      "claims": [
       {
-       "claim": "Rashi derives the name from the plowing ox",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "ולכך נקרא רידייא לשון שור החורש"
-       }
-      },
-      {
-       "claim": "Rashi: it resembles a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Rashi: the Targum renders 'you shall not plow' as lo tirdi",
+       "claim": "plowing, not rain; Targum",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2348,6 +1710,17 @@
          4
         ],
         "quote": "מתרגמינן לא תחרוש לא תירדי"
+       }
+      },
+      {
+       "claim": "resembles calf",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דדמי לעגלא"
        }
       }
      ],
@@ -2360,25 +1733,14 @@
      "value": "Rashi says the name Ridya comes from the running of the rain.",
      "claims": [
       {
-       "claim": "Rashi gives plowing, not rain running, as the source of the name Ridya",
+       "claim": "confusion about the name source",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
          4
         ],
-        "quote": "ולכך נקרא רידייא לשון שור החורש"
-       }
-      },
-      {
-       "claim": "Rain is only what Ridya waters from, not the name's source",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "ממטר השמים"
+        "quote": "לשון שור החורש"
        }
       }
      ],
@@ -2391,18 +1753,18 @@
      "value": "The baraita says only that his blood is on his head; Rashi gives the reason as the demons (מפני המזיקין), and says the guilt of his death is on him, for he has killed himself.",
      "claims": [
       {
-       "claim": "The baraita says only his blood is on his head",
+       "claim": "only blood on head in baraita",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "קריאת הגבר דמו בראשו"
+        "quote": "דמו בראשו"
        }
       },
       {
-       "claim": "Rashi gives the reason: the demons",
+       "claim": "Rashi: demons",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2413,36 +1775,14 @@
        }
       },
       {
-       "claim": "Rashi: his blood is on his own head, the guilt",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "דמו בראשו. עון"
-       }
-      },
-      {
-       "claim": "The guilt of his death is on him",
+       "claim": "Rashi: killed himself",
        "hebrew": {
         "src": "r",
         "lines": [
          9,
-         9
-        ],
-        "quote": "מותו על ראשו מוטל שהוא המית"
-       }
-      },
-      {
-       "claim": "He has killed himself",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         10,
          10
         ],
-        "quote": "עצמו"
+        "quote": "שהוא המית"
        }
       }
      ],
@@ -2455,18 +1795,7 @@
      "value": "The baraita says one who sets out before keriat hagever is killed by robbers.",
      "claims": [
       {
-       "claim": "The baraita's words are 'his blood is on his head', not that robbers kill him",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "דמו בראשו"
-       }
-      },
-      {
-       "claim": "Rashi names demons, not robbers",
+       "claim": "who kills him",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2486,25 +1815,14 @@
      "value": "R. Yoshiya says until it repeats (עד שישנה); the view of a third time is given as 'and some say' (ויש אומרים עד שישלש).",
      "claims": [
       {
-       "claim": "R. Yoshiya says until it repeats (line 5)",
+       "claim": "repeats versus some say third",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         4,
          5
         ],
-        "quote": "עד שישנה"
-       }
-      },
-      {
-       "claim": "The view of a third time is given as 'and some say'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "ויש אומרים עד שישלש"
+        "quote": "רבי יאשיה אומר עד שישנה ויש אומרים עד שישלש"
        }
       }
      ],
@@ -2517,25 +1835,14 @@
      "value": "R. Yoshiya requires waiting until the rooster calls a third time.",
      "claims": [
       {
-       "claim": "R. Yoshiya is named in line 4",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "רבי יאשיה אומר"
-       }
-      },
-      {
-       "claim": "His view is 'until it repeats', not a third time",
+       "claim": "R. Yoshiya threshold",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "עד שישנה ויש אומרים עד שישלש"
+        "quote": "עד שישנה"
        }
       }
      ],
@@ -2545,34 +1852,22 @@
     {
      "path": "prerequisiteKnowledge[0]",
      "class": "SEMANTIC",
-     "value": "Background from the previous amud (20b): Rav read keriat hagever as 'the man called' and R. Sheila as 'the rooster called', and the Gemara said a baraita accords with each. The Sages also taught there that three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth; the amud ended as another 'some say' began.",
+     "value": "Background from the previous amud (20b): Rav read keriat hagever as 'the man called' and R. Sheila as 'the rooster called', and the Gemara said a baraita accords with each. The Sages also taught there that three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth; the amud ended as another 'some say' began. The first words of this amud add Ridya to these sounds. What the Sages asked mercy about, and abolished, is the sound of the soul leaving the body.",
      "claims": [
       {
-       "claim": "The previous amud asks what keriat hagever is; Rav answers",
+       "claim": "Rav: man called; R. Sheila: rooster called",
        "hebrew": {
         "src": "p",
         "lines": [
          11,
-         11
-        ],
-        "quote": "מאי קריאת הגבר רב"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "Rav: the man called; R. Sheila: the rooster called",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         12,
          12
         ],
-        "quote": "אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+        "quote": "מאי קריאת הגבר רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "The Gemara says a baraita accords with each",
+       "claim": "a baraita accords with each",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -2584,38 +1879,72 @@
        "previousAmudContext": true
       },
       {
-       "claim": "The three sounds include Rome's tumult and the soul's departure",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         44,
-         44
-        ],
-        "quote": "וקול המונה של רומי וקול נשמה"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "Three sounds travel from one end of the world to the other",
+       "claim": "three sounds travel world over",
        "hebrew": {
         "src": "p",
         "lines": [
          42,
-         42
+         43
         ],
-        "quote": "שלש קולות הולכין"
+        "quote": "שלש קולות הולכין מסוף העולם ועד סופו"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "And some say also birth; the previous amud ends on the word ויש (line 45) as another 'some say' begins",
+       "claim": "sun, Rome, departing soul, some say birth",
        "hebrew": {
         "src": "p",
         "lines": [
          44,
          44
         ],
-        "quote": "וי\"א אף לידה"
+        "quote": "וקול המונה של רומי וקול נשמה בשעה שיוצאה מן הגוף וי\"א אף לידה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "amud ended with another some say",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ויש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the first words of this amud add Ridya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ויש אומרים אף רידייא"
+       }
+      },
+      {
+       "claim": "what was abolished concerns the departing soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אנשמה בשעה שיוצאה מן הגוף ובטלוה"
+       }
+      },
+      {
+       "claim": "it is the sound of the soul leaving",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וקול נשמה בשעה שיוצאה מן הגוף"
        },
        "previousAmudContext": true
       }
@@ -2629,58 +1958,36 @@
      "value": "The angel appointed over watering the earth from the rain above and the deep below, which calls to them ('deep calls to deep'). It resembles a calf, so it is named from the Aramaic for plowing: the Targum renders 'you shall not plow' as lo tirdi.",
      "claims": [
       {
-       "claim": "Rashi: angel appointed over watering the earth from the rain above",
+       "claim": "angel over watering",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "מלאך הממונה על השקות הארץ ממטר השמים"
+        "quote": "מלאך הממונה על השקות הארץ"
        }
       },
       {
-       "claim": "Rashi: and the deep below, which calls ('deep calls to deep')",
+       "claim": "deep calls to deep",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
          2
         ],
-        "quote": "ומן התהום מתחת וקורא להן שנאמר תהום אל תהום קורא"
+        "quote": "תהום אל תהום קורא"
        }
       },
       {
-       "claim": "Rashi: resembles a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Rashi: named from the plowing ox",
+       "claim": "calf and Targum",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
          4
         ],
-        "quote": "נקרא רידייא לשון שור החורש"
-       }
-      },
-      {
-       "claim": "Rashi: lo tirdi",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "מתרגמינן לא תחרוש לא תירדי"
+        "quote": "לא תחרוש לא תירדי"
        }
       }
      ],
@@ -2693,18 +2000,7 @@
      "value": "According to Rashi, what is Ridya, and why is it called by that name?",
      "claims": [
       {
-       "claim": "The question asks about Ridya named in line 1",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "אף רידייא"
-       }
-      },
-      {
-       "claim": "Rashi explains why it is called Ridya",
+       "claim": "asks what Ridya is and why named",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2724,40 +2020,18 @@
      "value": "One who sets out before keriat hagever, his blood is on his head (Rashi: because of the demons); R. Yoshiya says until it repeats, and some say until a third time. The rooster meant is a medium one, which Rashi explains as one that neither hastens nor delays its call.",
      "claims": [
       {
-       "claim": "One who sets out on the road before keriat hagever",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "היוצא לדרך קודם"
-       }
-      },
-      {
-       "claim": "His blood is on his head; R. Yoshiya says",
+       "claim": "blood on head",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "דמו בראשו רבי יאשיה אומר"
+        "quote": "דמו בראשו"
        }
       },
       {
-       "claim": "Rashi: because of the demons",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "מפני המזיקין"
-       }
-      },
-      {
-       "claim": "Until it repeats; some say a third time",
+       "claim": "R. Yoshiya, third",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2768,36 +2042,14 @@
        }
       },
       {
-       "claim": "A medium rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "בתרנגול בינוני"
-       }
-      },
-      {
-       "claim": "Rashi: neither hastens",
+       "claim": "medium, Rashi",
        "hebrew": {
         "src": "r",
         "lines": [
          10,
-         10
-        ],
-        "quote": "שאינו ממהר"
-       }
-      },
-      {
-       "claim": "Rashi: nor delays",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         11,
          11
         ],
-        "quote": "קריאתו ולא מאחר"
+        "quote": "שאינו ממהר"
        }
       }
      ],
@@ -2810,36 +2062,14 @@
      "value": "What does the baraita for R. Sheila say about one who sets out on the road, and which rooster does it mean?",
      "claims": [
       {
-       "claim": "The baraita for R. Sheila",
+       "claim": "asks about setting out and which rooster",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
+         4
         ],
-        "quote": "תניא כוותיה דר' שילא"
-       }
-      },
-      {
-       "claim": "Which rooster does it mean (line 5-6)",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "ובאיזה"
-       }
-      },
-      {
-       "claim": "They said it of a medium rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "אמרו בתרנגול בינוני"
+        "quote": "היוצא לדרך קודם קריאת הגבר"
        }
       }
      ],
@@ -2852,36 +2082,14 @@
      "value": "Ridya as Rashi describes it: an angel resembling a calf, calling to the waters above and the deep below to water the earth",
      "claims": [
       {
-       "claim": "Rashi: angel over watering the earth",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "מלאך הממונה על השקות הארץ"
-       }
-      },
-      {
-       "claim": "Resembling a calf",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "דדמי לעגלא"
-       }
-      },
-      {
-       "claim": "Calling to the waters above and the deep below",
+       "claim": "calf-like angel calling to the deep",
        "hebrew": {
         "src": "r",
         "lines": [
          2,
-         2
+         3
         ],
-        "quote": "וקורא להן שנאמר תהום אל תהום קורא"
+        "quote": "ומן התהום מתחת"
        }
       }
      ],
@@ -2894,7 +2102,7 @@
      "value": "person",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "person: the item is a single figure, the angel Ridya as Rashi describes it, so a person-type element fits."
+     "note": "It pictures a single angelic figure described by Rashi."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2902,36 +2110,14 @@
      "value": "A traveller waiting on the road at night until a medium rooster calls, once, twice or three times by the views in the baraita",
      "claims": [
       {
-       "claim": "A traveller on the road before keriat hagever",
+       "claim": "traveller waiting for a medium rooster once twice thrice",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
-         3
-        ],
-        "quote": "היוצא לדרך קודם"
-       }
-      },
-      {
-       "claim": "Once, twice or three times by the views",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         5
-        ],
-        "quote": "עד שישנה ויש אומרים עד שישלש"
-       }
-      },
-      {
-       "claim": "A medium rooster",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
+         4,
          6
         ],
-        "quote": "בתרנגול בינוני"
+        "quote": "עד שישנה ויש אומרים עד שישלש"
        }
       }
      ],
@@ -2944,7 +2130,7 @@
      "value": "sequence",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "sequence: the item shows waiting through one, two or three crows in order, a time sequence."
+     "note": "The crows come in order, one, two, three, so a sequence is apt."
     }
    ]
   },
@@ -2954,88 +2140,88 @@
     "startVilnaLine": 6,
     "endVilnaLine": 36
    },
-   "dafEndState": "MID_PROOF",
+   "dafEndState": "MID_ARGUMENT",
    "continuity": null,
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read every s02 field against lines 6-36 and Rashi 11-62; no leftover wrong number, speaker or term found."
+     "note": "All s02 fields against lines 6-36."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked Rav Yehuda citing Rav, Rav Shemaya, Abaye, R. Yehoshua ben Levi, R. Levi, Rabbenai citing Shmuel, Reish Lakish against lines 7-36; all match."
+     "note": "Rav, Rav Shemaya, Abaye, R. Yehoshua ben Levi, R. Levi, Rabbenai, Reish Lakish checked."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared steps, misconception 3, glossary and summary on who taught the shards and the crop; they agree."
+     "note": "Same speakers in steps, misconceptions and glossary."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Checked resolution, coreMove, takeaway and ahaMoment against lines 29-36; each states the same count."
+     "note": "No old conclusion in secondary fields."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution says the answer on the shewbread rests on Reish Lakish's teaching, cut off at line 36 with the catchword; no closure invented."
+     "note": "Count closes at shewbread; outside rule and Reish Lakish opening shown as open."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Searched for what follows 'מכלל שהוא טמא'; the write-up only says it continues on the next amud and states nothing from it (P1)."
+     "note": "Reish Lakish left at pure implies impure; 21b not stated."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim quoted from lines 6-36 or Rashi 11-62; none lacks support."
+     "note": "Each claim checked on the Gemara and Rashi lines."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Three quiz seeds checked against lines 22-34; answers match."
+     "note": "Three quiz items match lines 22-34."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "No finalRuling among the authored fields for the topic; the resolution is unresolved on this amud, as P3 needs."
+     "note": "finalRuling empty."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Summary and display.whats checked sentence by sentence against lines 7-37."
+     "note": "Summary of the count matches lines 6-36."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Checked every learning.* field against lines 22-37; none contradict."
+     "note": "Learning fields match the count."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Four misconceptions checked against lines 9-13, 22-23, 27-29, 33-34; corrections match."
+     "note": "Four misconceptions checked."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "No related-sugya field in the template for s02; nothing to check."
+     "note": "No related sugyot listed."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Three elements checked against lines 8, 23-31, 34 and Rashi 14-17, 59."
+     "note": "Three pictures match Rashi and the count."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Step ids l06 to l35 start at lines 6 to 35, inside the range 6-36."
+     "note": "Step refs land on their words."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All quoted Gemara lines are within 6-36 and Rashi entries 11-62 are shown under those lines; no reference leaves the range."
+     "note": "Claims stay within 6-36."
     }
    ],
    "entries": [
@@ -3045,25 +2231,14 @@
      "value": "Rav Yehuda citing Rav: crowded standing, spaced bowing",
      "claims": [
       {
-       "claim": "Rav Yehuda citing Rav",
+       "claim": "Rav Yehuda cites Rav crowded standing spaced bowing",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         7
-        ],
-        "quote": "יהודה אמר רב בשעה שישראל עולין"
-       }
-      },
-      {
-       "claim": "Crowded standing, spaced bowing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
+         6,
          8
         ],
-        "quote": "עומדין צפופין ומשתחוים רווחים"
+        "quote": "אמר רב יהודה אמר רב בשעה שישראל עולין לרגל עומדין צפופין ומשתחוים רווחים"
        }
       }
      ],
@@ -3073,127 +2248,72 @@
     {
      "path": "argumentFlow[yoma-021a-l06].text",
      "class": "SEMANTIC",
-     "value": "Rav Yehuda said that Rav said: when Israel go up for the Festival, they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. Rashi: 'crowded' is from 'floating', so pressed that their feet were lifted off the ground; when they bowed, a miracle widened the place until there were four cubits between them, so that no one would hear his fellow's confession and be shamed.",
+     "value": "Rav Yehuda said that Rav said: when Israel go up for the Festival, they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover (the room where the Ark stood). Rashi: 'crowded' is from 'floating', so pressed that their feet were lifted off the ground; when they bowed, a miracle widened the place until there were four cubits between them, so that no one would hear his fellow's confession and be shamed.",
      "claims": [
       {
-       "claim": "Rav Yehuda said that Rav said: when Israel go up",
+       "claim": "pilgrims crowded and spaced",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         7
-        ],
-        "quote": "יהודה אמר רב בשעה שישראל עולין"
-       }
-      },
-      {
-       "claim": "For the Festival they stand crowded and bow spaced",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
          8
         ],
-        "quote": "לרגל עומדין צפופין ומשתחוים רווחים"
+        "quote": "עומדין צפופין ומשתחוים רווחים"
        }
       },
       {
-       "claim": "They extend eleven cubits behind the Hall",
+       "claim": "extend eleven cubits behind",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
-         9
-        ],
-        "quote": "ונמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "The Hall of the Ark Cover completes the phrase",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
          10
         ],
-        "quote": "הכפורת"
+        "quote": "ונמשכין אחת עשרה אמה אחורי בית הכפורת"
        }
       },
       {
-       "claim": "Rashi: crowded from floating, pressed one against another",
+       "claim": "Rashi: crowded from floating",
        "hebrew": {
         "src": "r",
         "lines": [
-         12,
+         11,
          12
         ],
-        "quote": "צף מרוב העם היו נדחקים איש"
+        "quote": "צפופים. לשון צף"
        }
       },
       {
-       "claim": "Rashi: even their feet...",
+       "claim": "feet lifted",
        "hebrew": {
         "src": "r",
         "lines": [
          14,
-         14
-        ],
-        "quote": "לכאן ולכאן וזקוף כקורה אף רגליו"
-       }
-      },
-      {
-       "claim": "Rashi: lifted off the ground",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         15,
          15
         ],
-        "quote": "ניטלים מעל הארץ"
+        "quote": "אף רגליו ניטלים מעל הארץ"
        }
       },
       {
-       "claim": "Rashi: when they bowed a miracle was done",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "וכשמשתחוים ונופלים נעשה להם נס"
-       }
-      },
-      {
-       "claim": "Rashi: the place widened to four cubits between them",
+       "claim": "widened to four cubits",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         17
+         18
         ],
-        "quote": "והמקום מרחיב עד שיש ביניהן ארבע"
+        "quote": "והמקום מרחיב עד שיש ביניהן ארבע אמות"
        }
       },
       {
-       "claim": "Rashi: so no one hears his fellow's confession",
+       "claim": "no one hears confession, shamed",
        "hebrew": {
         "src": "r",
         "lines": [
          18,
-         18
-        ],
-        "quote": "אמות שלא ישמע איש וידוי של חבירו"
-       }
-      },
-      {
-       "claim": "Rashi: so he not be shamed",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         19,
          19
         ],
-        "quote": "שלא יכלם"
+        "quote": "שלא ישמע איש וידוי של חבירו שלא יכלם"
        }
       }
      ],
@@ -3206,7 +2326,7 @@
      "value": "teaching",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "teaching: the segment reports Rav's statement of what happens to the pilgrims, a statement of fact rather than a question or objection."
+     "note": "It reports a teaching of Rav as relayed by Rav Yehuda."
     },
     {
      "path": "argumentFlow[yoma-021a-l10].label",
@@ -3214,7 +2334,7 @@
      "value": "What does he mean? One of the ten miracles",
      "claims": [
       {
-       "claim": "What does he mean? This is what he means",
+       "claim": "what is he saying; one of ten",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3225,7 +2345,7 @@
        }
       },
       {
-       "claim": "One of the ten miracles",
+       "claim": "one of ten miracles",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3245,124 +2365,69 @@
      "value": "The Gemara asks what Rav is saying (Rashi: if the place widened by a miracle, why must they extend behind the Hall of the Ark Cover?). It explains: even though they extend eleven cubits behind the Hall of the Ark Cover and stand crowded, when they bow they bow spaced, and this is one of the ten miracles performed in the Temple. Rashi: the extending refers to before the bowing; when they bowed they came to the east of the altar and bowed before the Sanctuary with room.",
      "claims": [
       {
-       "claim": "The Gemara asks what Rav is saying and explains",
+       "claim": "what is Rav saying",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          10
         ],
-        "quote": "מאי קאמר הכי קאמר"
+        "quote": "מאי קאמר"
        }
       },
       {
-       "claim": "Rashi: since...",
+       "claim": "Rashi: why extend if widened",
        "hebrew": {
         "src": "r",
         "lines": [
-         31,
-         31
-        ],
-        "quote": "מאחר"
-       }
-      },
-      {
-       "claim": "Rashi: if the place widened by a miracle, why must they be drawn out?",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "על ידי הנס אתה מזקיקו לימשך"
-       }
-      },
-      {
-       "claim": "Rashi: and spread out behind the Hall of the Ark Cover",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         34,
+         32,
          34
         ],
-        "quote": "ולהתפשט אחורי בית הכפורת"
+        "quote": "ונתרווח המקום על ידי הנס אתה מזקיקו לימשך"
        }
       },
       {
-       "claim": "Even though they extend eleven cubits behind",
+       "claim": "even though they extend and stand crowded they bow spaced",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         11
+         13
         ],
-        "quote": "שנמשכין אחת עשרה אמה אחורי בית"
+        "quote": "שנמשכין אחת עשרה אמה אחורי בית הכפורת ועומדים צפופין כשהן משתחוין משתחוין רווחים"
        }
       },
       {
-       "claim": "And stand crowded, when they bow",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "ועומדים צפופין כשהן משתחוין"
-       }
-      },
-      {
-       "claim": "They bow spaced, and this is one of the ten miracles",
+       "claim": "one of ten",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "משתחוין רווחים וזה אחד מעשרה נסים"
-       }
-      },
-      {
-       "claim": "Performed in the Temple",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "שנעשו במקדש"
+        "quote": "וזה אחד מעשרה נסים שנעשו במקדש"
        }
       },
       {
-       "claim": "Rashi: the extending refers to before the bowing",
+       "claim": "Rashi: extending precedes bowing",
        "hebrew": {
         "src": "r",
         "lines": [
-         36,
+         35,
          36
         ],
         "quote": "ארישא קאי קודם השתחואה"
        }
       },
       {
-       "claim": "Rashi: when they bowed they came to the east of the altar",
+       "claim": "bow east of altar before Sanctuary with room",
        "hebrew": {
         "src": "r",
         "lines": [
          40,
-         40
-        ],
-        "quote": "משתחוים באים למזרח המזבח מתוך"
-       }
-      },
-      {
-       "claim": "Rashi: bowed before the Sanctuary with room",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         41,
          41
         ],
-        "quote": "ומשתחוים לפני ההיכל ובריוח"
+        "quote": "משתחוים באים למזרח המזבח מתוך העזרה ומשתחוים לפני ההיכל ובריוח"
        }
       }
      ],
@@ -3375,7 +2440,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "explanation: the Gemara answers its own 'what does he mean' by restating Rav's words with 'even though', which is an explanation of an earlier statement."
+     "note": "The Gemara clarifies what Rav meant, an explanation."
     },
     {
      "path": "argumentFlow[yoma-021a-l14].label",
@@ -3383,25 +2448,14 @@
      "value": "The Mishnah: ten miracles in the Temple",
      "claims": [
       {
-       "claim": "Ten miracles were performed",
+       "claim": "Mishnah: ten miracles",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          14
         ],
-        "quote": "עשרה נסים נעשו"
-       }
-      },
-      {
-       "claim": "In the Temple, as the Mishnah teaches",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "שנעשו במקדש דתנן"
+        "quote": "דתנן עשרה נסים נעשו"
        }
       }
      ],
@@ -3414,29 +2468,18 @@
      "value": "As the Mishnah teaches: ten miracles were performed in the Temple. No woman miscarried from the aroma of the sacrificial meat; the sacrificial meat never putrefied; no fly was seen in the slaughterhouse; no seminal emission befell the High Priest on Yom Kippur; no disqualification was found in the omer, the two loaves or the shewbread (Rashi: if one was disqualified there was no other to bring in its place); they stood crowded and bowed spaced; no snake or scorpion ever harmed anyone in Jerusalem; and no one said to his fellow, 'The place is too tight for me to lodge in Jerusalem.'",
      "claims": [
       {
-       "claim": "As the Mishnah teaches: ten miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "דתנן עשרה נסים נעשו"
-       }
-      },
-      {
-       "claim": "No woman miscarried from the aroma",
+       "claim": "no miscarriage from aroma",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         16
         ],
-        "quote": "לא הפילה אשה מריח בשר"
+        "quote": "לא הפילה אשה מריח בשר הקדש"
        }
       },
       {
-       "claim": "The sacrificial meat never putrefied",
+       "claim": "meat never putrefied",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3447,7 +2490,7 @@
        }
       },
       {
-       "claim": "No fly in the slaughterhouse",
+       "claim": "no fly in slaughterhouse",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3458,40 +2501,40 @@
        }
       },
       {
-       "claim": "No seminal emission for the High Priest on Yom Kippur",
+       "claim": "no seminal emission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ולא אירע קרי לכהן גדול ביום הכפורים"
+       }
+      },
+      {
+       "claim": "no disqualification in omer, loaves, shewbread",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "קרי לכהן גדול ביום הכפורים"
-       }
-      },
-      {
-       "claim": "No disqualification in the omer, the two loaves or the shewbread",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          19
         ],
-        "quote": "פסול בעומר ובשתי הלחם ובלחם הפנים"
+        "quote": "ולא נמצא פסול בעומר ובשתי הלחם ובלחם הפנים"
        }
       },
       {
-       "claim": "Rashi: no other to bring in its place",
+       "claim": "Rashi: no replacement",
        "hebrew": {
         "src": "r",
         "lines": [
          46,
          46
         ],
-        "quote": "פסול אין אחר להביא תחתיו שהוא"
+        "quote": "פסול אין אחר להביא תחתיו"
        }
       },
       {
-       "claim": "They stood crowded and bowed spaced",
+       "claim": "crowded and spaced",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3502,25 +2545,25 @@
        }
       },
       {
-       "claim": "No snake or scorpion ever harmed in Jerusalem",
+       "claim": "no snake or scorpion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ולא הזיק נחש ועקרב בירושלים מעולם"
+       }
+      },
+      {
+       "claim": "no lodging complaint",
        "hebrew": {
         "src": "g",
         "lines": [
          21,
-         21
-        ],
-        "quote": "נחש ועקרב בירושלים מעולם"
-       }
-      },
-      {
-       "claim": "No one said the place is too tight to lodge in Jerusalem",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
          22
         ],
-        "quote": "לחברו צר לי המקום שאלין בירושלים"
+        "quote": "צר לי המקום שאלין בירושלים"
        }
       }
      ],
@@ -3533,7 +2576,7 @@
      "value": "proof",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "proof: the Mishnah is cited to support Rav's words by listing the miracle of crowded standing and spaced bowing among the ten."
+     "note": "A Mishnah is cited to support that this was one of ten miracles."
     },
     {
      "path": "argumentFlow[yoma-021a-l22].label",
@@ -3541,25 +2584,25 @@
      "value": "Opened in the Temple, ended in Jerusalem; two more Temple miracles",
      "claims": [
       {
-       "claim": "Opened in the Temple and ended in Jerusalem; two more",
+       "claim": "opened in Temple ended Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "פתח במקדש וסיים בירושלים"
+       }
+      },
+      {
+       "claim": "two more Temple miracles",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
-       }
-      },
-      {
-       "claim": "Two other miracles in the Temple",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
          24
         ],
-        "quote": "אחרנייתא במקדש"
+        "quote": "איכא תרתי אחרנייתא במקדש"
        }
       }
      ],
@@ -3569,83 +2612,50 @@
     {
      "path": "argumentFlow[yoma-021a-l22].text",
      "class": "SEMANTIC",
-     "value": "The Gemara objects: the list opened with the Temple and ended with Jerusalem. It answers that there are two other miracles in the Temple, as a baraita teaches: rain never put out the fire of the wood arrangement, and the smoke of the arrangement, even if all the winds in the world came and blew on it, they did not move it from its place.",
+     "value": "The Gemara objects: the list opened with the Temple and ended with Jerusalem, so its last two miracles were not in the Temple. It answers that there are two other miracles in the Temple, as a baraita teaches: rain never put out the fire of the wood arrangement, and the smoke of the arrangement, even if all the winds in the world came and blew on it, they did not move it from its place.",
      "claims": [
       {
-       "claim": "The list opened with the Temple and ended with Jerusalem",
+       "claim": "objection on list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "פתח במקדש וסיים בירושלים"
+       }
+      },
+      {
+       "claim": "two others in Temple from a baraita",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
+         24
         ],
-        "quote": "במקדש וסיים בירושלים"
+        "quote": "איכא תרתי אחרנייתא במקדש דתניא"
        }
       },
       {
-       "claim": "There are two others",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "איכא תרתי"
-       }
-      },
-      {
-       "claim": "Two other miracles in the Temple, as a baraita teaches",
+       "claim": "rain never extinguished",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
+         25
         ],
-        "quote": "אחרנייתא במקדש דתניא"
+        "quote": "מעולם לא כבו גשמים אש של עצי המערכה"
        }
       },
       {
-       "claim": "Rain never put out the fire of the wood arrangement",
+       "claim": "winds cannot move smoke",
        "hebrew": {
         "src": "g",
         "lines": [
          25,
-         25
-        ],
-        "quote": "גשמים אש של עצי המערכה"
-       }
-      },
-      {
-       "claim": "And the smoke of the arrangement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "ועשן המערכה"
-       }
-      },
-      {
-       "claim": "Even all the winds of the world blowing on it",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
-       }
-      },
-      {
-       "claim": "They do not move it from its place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         27,
          27
         ],
-        "quote": "בו אין מזיזות אותו ממקומו"
+        "quote": "ועשן המערכה אפי' כל הרוחות שבעולם באות ומנשבות בו אין מזיזות אותו ממקומו"
        }
       }
      ],
@@ -3658,7 +2668,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "objection: the step opens with the Gemara's complaint that the list starts in the Temple and ends in Jerusalem, and then answers it."
+     "note": "The Gemara challenges the list and then answers, opening with an objection."
     },
     {
      "path": "argumentFlow[yoma-021a-l27].label",
@@ -3666,25 +2676,14 @@
      "value": "And no more? Things swallowed in their place",
      "claims": [
       {
-       "claim": "And no more? But it was taught",
+       "claim": "and no more; swallowed things",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
-         27
-        ],
-        "quote": "ותו ליכא והתניא"
-       }
-      },
-      {
-       "claim": "Swallowed in their place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
          28
         ],
-        "quote": "נבלעין במקומן"
+        "quote": "ותו ליכא והתניא רב שמעיה בקלנבו שברי כלי חרס נבלעין במקומן"
        }
       }
      ],
@@ -3694,32 +2693,32 @@
     {
      "path": "argumentFlow[yoma-021a-l27].text",
      "class": "SEMANTIC",
-     "value": "And are there no more? Rav Shemaya taught in Kalnevo: shards of earthenware vessels were swallowed in their place (Rashi: vessels in which offerings of the highest sanctity were cooked, which had to be broken; otherwise heaps of shards would have piled up in the Courtyard). And Abaye said: the crop and feathers, the ashes of the inner altar and the ashes of the candelabrum were swallowed in their place.",
+     "value": "The Gemara asks against the count of ten: and are there no more Temple miracles? Rav Shemaya taught in Kalnevo: shards of earthenware vessels were swallowed in their place (Rashi: vessels in which offerings of the highest sanctity were cooked, which had to be broken; otherwise heaps of shards would have piled up in the Courtyard). And Abaye said: the crop and feathers, the ashes of the inner altar and the ashes of the candelabrum were swallowed in their place.",
      "claims": [
       {
-       "claim": "And no more? Rav Shemaya taught in Kalnevo",
+       "claim": "are there no more",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "ותו ליכא והתניא רב שמעיה בקלנבו"
+        "quote": "ותו ליכא"
        }
       },
       {
-       "claim": "Shards of earthenware vessels swallowed in their place",
+       "claim": "shards swallowed, Rav Shemaya",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         27,
          28
         ],
-        "quote": "כלי חרס נבלעין במקומן"
+        "quote": "רב שמעיה בקלנבו שברי כלי חרס נבלעין במקומן"
        }
       },
       {
-       "claim": "Rashi: vessels in which offerings of the highest sanctity are cooked",
+       "claim": "Rashi: vessels of most holy cooking, broken",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3730,47 +2729,25 @@
        }
       },
       {
-       "claim": "Rashi: if not swallowed, heaps would pile up",
+       "claim": "Rashi: heaps otherwise",
        "hebrew": {
         "src": "r",
         "lines": [
          51,
-         51
-        ],
-        "quote": "ואם אין נבלעין נמצאו אשפתות"
-       }
-      },
-      {
-       "claim": "Rashi: of shards in the Courtyard",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         52,
          52
         ],
-        "quote": "של שברים בעזרה"
+        "quote": "נמצאו אשפתות של שברים בעזרה"
        }
       },
       {
-       "claim": "And Abaye said: the crop, feathers and the ashes of the inner altar",
+       "claim": "Abaye: crop, feathers, ashes",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
-        ],
-        "quote": "ואמר אביי מוראה ונוצה ודישון מזבח הפנימי"
-       }
-      },
-      {
-       "claim": "The ashes of the candelabrum swallowed in their place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
          29
         ],
-        "quote": "ודישון המנורה נבלעין במקומן"
+        "quote": "ואמר אביי מוראה ונוצה ודישון מזבח הפנימי ודישון המנורה נבלעין במקומן"
        }
       }
      ],
@@ -3783,7 +2760,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "objection: 'And no more? But it was taught' challenges the count by pointing to further swallowed items."
+     "note": "It raises further miracles against the count of ten, an objection."
     },
     {
      "path": "argumentFlow[yoma-021a-l29].label",
@@ -3791,7 +2768,7 @@
      "value": "Count the three disqualifications as one",
      "claims": [
       {
-       "claim": "The three disqualifications counted as one",
+       "claim": "count disqualifications as one",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3808,50 +2785,39 @@
     {
      "path": "argumentFlow[yoma-021a-l29].text",
      "class": "SEMANTIC",
-     "value": "The disqualifications were three (Rashi: the omer, the two loaves and the shewbread, counted as three miracles): count them as one, take out two and bring in two.",
+     "value": "The disqualifications were three (Rashi: the omer, the two loaves and the shewbread, counted as three miracles): count them as one, take out two and bring in two, the shards and the things Abaye named.",
      "claims": [
       {
-       "claim": "The disqualifications were three; count them as one",
+       "claim": "three disqualifications",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד"
+        "quote": "פסולי תלתא הוו"
        }
       },
       {
-       "claim": "Rashi: omer, two loaves and shewbread counted as three miracles",
+       "claim": "Rashi: omer, loaves, shewbread as three",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
          55
         ],
-        "quote": "פסול עומר ושתי הלחם ולחם הפנים תלת ניסי חשבתינהו"
+        "quote": "פסול עומר ושתי הלחם ולחם הפנים"
        }
       },
       {
-       "claim": "Take out two",
+       "claim": "one, take out two bring two",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         29
-        ],
-        "quote": "אפיק תרי"
-       }
-      },
-      {
-       "claim": "And bring in two",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
          30
         ],
-        "quote": "ועייל תרי"
+        "quote": "חשבינהו בחד אפיק תרי ועייל תרי"
        }
       }
      ],
@@ -3864,7 +2830,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "answer: the segment is the Gemara's solution to the swallowed-items problem, merging three disqualifications into one."
+     "note": "It resolves the preceding objection by merging items, an answer."
     },
     {
      "path": "argumentFlow[yoma-021a-l30].label",
@@ -3872,7 +2838,38 @@
      "value": "Swallowings as one leaves a gap: the hot shewbread",
      "claims": [
       {
-       "claim": "Swallowings as one leaves the list short",
+       "claim": "swallowings as one leaves gap",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי הכי בלועין נמי תרי הוו חשבינהו בחד חסרו להו"
+       }
+      },
+      {
+       "claim": "shewbread fills",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בלחם הפנים סלוקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021a-l30].text",
+     "class": "SEMANTIC",
+     "value": "If so, the swallowings are also two (Rashi: the shards are one, and the crop and feathers with everything placed there are one): count them as one, and the list is one short. There is another: R. Yehoshua ben Levi said, a great miracle was performed with the shewbread: its removal was like its arrangement (Rashi: when removed it was still hot), as it is said, 'to put hot bread on the day it was taken' (Rashi: a verse in the Book of Samuel about the shewbread).",
+     "claims": [
+      {
+       "claim": "swallowings two, count as one, short",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3883,115 +2880,62 @@
        }
       },
       {
-       "claim": "The shewbread miracle",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
-         31
-        ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[yoma-021a-l30].text",
-     "class": "SEMANTIC",
-     "value": "If so, the swallowings are also two (Rashi: the shards are one, and the crop and feathers with everything placed there are one): count them as one, and the list is short. There is another: R. Yehoshua ben Levi said, a great miracle was performed with the shewbread: its removal was like its arrangement (Rashi: when removed it was still hot), as it is said, 'to put hot bread on the day it was taken' (Rashi: a verse in the Book of Samuel about the shewbread).",
-     "claims": [
-      {
-       "claim": "If so the swallowings are also two",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "אי הכי בלועין נמי תרי הוו"
-       }
-      },
-      {
-       "claim": "Rashi: the shards are one, the crop and feathers...",
+       "claim": "Rashi: shards one, crop etc one",
        "hebrew": {
         "src": "r",
         "lines": [
          55,
-         55
+         56
         ],
-        "quote": "בלועין תרי הוו. דשברי כלי חרס הוה חד ומוראה ונוצה"
+        "quote": "ומוראה ונוצה"
        }
       },
       {
-       "claim": "Rashi: and everything placed there is one",
+       "claim": "there is another, R. Yehoshua ben Levi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "איכא נמי אחריתי דאמר רבי יהושע בן לוי"
+       }
+      },
+      {
+       "claim": "removal like arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו כסדורו"
+       }
+      },
+      {
+       "claim": "Rashi: still hot",
        "hebrew": {
         "src": "r",
         "lines": [
          56,
          56
         ],
-        "quote": "וכל הניתנים שם חד הוה"
+        "quote": "כשמסלקין אותו עדיין הוא חם"
        }
       },
       {
-       "claim": "Count them as one and the list is short",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "חשבינהו בחד חסרו להו"
-       }
-      },
-      {
-       "claim": "There is another",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "איכא נמי"
-       }
-      },
-      {
-       "claim": "R. Yehoshua ben Levi: a great miracle was performed with the shewbread",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
-         31
-        ],
-        "quote": "דאמר רבי יהושע בן לוי נס גדול היה נעשה בלחם הפנים"
-       }
-      },
-      {
-       "claim": "Its removal like its arrangement, as it is said 'to put hot bread on the day it was taken'",
+       "claim": "verse hot bread on day taken",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          32
         ],
-        "quote": "כסדורו שנאמר לשום לחם חום ביום הלקחו"
+        "quote": "לשום לחם חום ביום הלקחו"
        }
       },
       {
-       "claim": "Rashi: when removed it was still hot",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         56,
-         56
-        ],
-        "quote": "סילוקו כסידורו. כשמסלקין אותו עדיין הוא חם"
-       }
-      },
-      {
-       "claim": "Rashi: the verse is about the shewbread in the Book of Samuel",
+       "claim": "Rashi: Book of Samuel",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4011,7 +2955,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "answer: the step ends by supplying the missing miracle (the hot shewbread), so it answers the shortfall it has just raised."
+     "note": "It answers the objection by supplying a further miracle."
     },
     {
      "path": "argumentFlow[yoma-021a-l32].label",
@@ -4019,36 +2963,25 @@
      "value": "And no more? The Ark and the cherubs",
      "claims": [
       {
-       "claim": "And no more? But R. Levi said",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         32
-        ],
-        "quote": "ותו ליכא והאמר ר' לוי"
-       }
-      },
-      {
-       "claim": "The Ark's place is not of the measure",
+       "claim": "Ark and cherubs",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         33
+         34
         ],
         "quote": "מקום ארון אינו מן המדה"
        }
       },
       {
-       "claim": "The cherubs stood by a miracle",
+       "claim": "cherubs by miracle",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "שמואל כרובים בנס היו עומדין"
+        "quote": "כרובים בנס היו עומדין"
        }
       }
      ],
@@ -4058,98 +2991,65 @@
     {
      "path": "argumentFlow[yoma-021a-l32].text",
      "class": "SEMANTIC",
-     "value": "And are there no more? R. Levi said: this is a tradition in our hands from our fathers, the place of the Ark is not of the measure (Rashi: with ten cubits of space on every side in a room only twenty by twenty, it took up nothing). And Rabbenai said that Shmuel said: the cherubs stood by a miracle (Rashi: their wings, twenty cubits, spread from wall to wall, so their bodies took up no part of the measure).",
+     "value": "The Gemara asks again against the count: and are there no more? R. Levi said: this is a tradition in our hands from our fathers, the place of the Ark is not of the measure (Rashi: with ten cubits of space on every side in a room only twenty by twenty, it took up nothing). And Rabbenai said that Shmuel said: the cherubs stood by a miracle (Rashi: their wings, twenty cubits, spread from wall to wall, so their bodies took up no part of the measure).",
      "claims": [
       {
-       "claim": "And are there no more? R. Levi said",
+       "claim": "are there no more",
        "hebrew": {
         "src": "g",
         "lines": [
          32,
          32
         ],
-        "quote": "ותו ליכא והאמר ר' לוי"
+        "quote": "ותו ליכא"
        }
       },
       {
-       "claim": "This is a tradition in our hands from our fathers",
+       "claim": "R. Levi tradition of fathers",
        "hebrew": {
         "src": "g",
         "lines": [
-         33,
+         32,
          33
         ],
-        "quote": "זה מסורת בידינו מאבותינו"
+        "quote": "והאמר ר' לוי דבר זה מסורת בידינו מאבותינו מקום ארון אינו מן המדה"
        }
       },
       {
-       "claim": "The place of the Ark is not of the measure",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "מקום ארון אינו מן המדה"
-       }
-      },
-      {
-       "claim": "Rashi: ten cubits of space on every side in the middle",
+       "claim": "Rashi: ten cubits each side",
        "hebrew": {
         "src": "r",
         "lines": [
          58,
          58
         ],
-        "quote": "יש לו עשר אמות אויר לכל רוח כשניתן באמצע בית הכפורת"
+        "quote": "יש לו עשר אמות אויר לכל רוח"
        }
       },
       {
-       "claim": "Rashi: the space was twenty by twenty",
+       "claim": "room twenty by twenty",
        "hebrew": {
         "src": "r",
         "lines": [
-         59,
-         59
+         58,
+         58
         ],
-        "quote": "עשרים אמה אורך ועשרים אמה רוחב"
+        "quote": "כל החלל לא היה אלא כ' על כ'"
        }
       },
       {
-       "claim": "Rashi: it took up nothing",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         59,
-         59
-        ],
-        "quote": "נמצא שאין מקום הארון ממעט כלום"
-       }
-      },
-      {
-       "claim": "And Rabbenai said that Shmuel said",
+       "claim": "Rabbenai in name of Shmuel",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         33
-        ],
-        "quote": "ואמר רבנאי אמר"
-       }
-      },
-      {
-       "claim": "The cherubs stood by a miracle",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
          34
         ],
-        "quote": "שמואל כרובים בנס היו עומדין"
+        "quote": "ואמר רבנאי אמר שמואל כרובים בנס היו עומדין"
        }
       },
       {
-       "claim": "Rashi: their wings, twenty cubits, spread from wall to wall",
+       "claim": "Rashi: wings wall to wall",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -4160,14 +3060,14 @@
        }
       },
       {
-       "claim": "Rashi: so their bodies took up no part of the measure",
+       "claim": "bodies took no space",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "נמצא עובי הגוף אינו מן המדה"
+        "quote": "עובי הגוף אינו מן המדה"
        }
       }
      ],
@@ -4180,7 +3080,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "objection: the Gemara again asks 'and no more?' and cites R. Levi and Rabbenai as further miracles that challenge the count."
+     "note": "It presses the count with two more miracles, an objection."
     },
     {
      "path": "argumentFlow[yoma-021a-l34].label",
@@ -4188,7 +3088,7 @@
      "value": "Outside miracles are counted, inside ones are not",
      "claims": [
       {
-       "claim": "Outside miracles counted, inside ones not",
+       "claim": "outside counted not inside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4205,39 +3105,28 @@
     {
      "path": "argumentFlow[yoma-021a-l34].text",
      "class": "SEMANTIC",
-     "value": "The list counts outside miracles and does not count inside miracles. Rashi: outside, in the Courtyard, miracles known to all.",
+     "value": "The list counts outside miracles and does not count inside miracles, so the Ark and the cherubs are left out. Rashi: outside, in the Courtyard, miracles known to all.",
      "claims": [
       {
-       "claim": "The list counts outside miracles",
+       "claim": "outside counted",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "ניסי דבראי קא חשיב"
+        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
        }
       },
       {
-       "claim": "And does not count inside miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "ניסי דגואי לא קא חשיב"
-       }
-      },
-      {
-       "claim": "Rashi: outside, in the Courtyard, miracles known to all",
+       "claim": "Rashi: in Courtyard known to all",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "דבראי. מבחוץ בעזרה נסים הידועים לכל"
+        "quote": "מבחוץ בעזרה נסים הידועים לכל"
        }
       }
      ],
@@ -4250,7 +3139,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "answer: this segment answers the Ark and cherubs challenge with a rule for what the list counts."
+     "note": "A rule is given that dissolves the objection, an answer."
     },
     {
      "path": "argumentFlow[yoma-021a-l35].label",
@@ -4258,25 +3147,25 @@
      "value": "Is the shewbread not an inside miracle? Reish Lakish begins",
      "claims": [
       {
-       "claim": "If so, the shewbread is also an inside miracle",
+       "claim": "is shewbread inside",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
          35
         ],
-        "quote": "אי הכי לחם הפנים נמי ניסי דגואי הוא"
+        "quote": "לחם הפנים נמי ניסי דגואי הוא"
        }
       },
       {
-       "claim": "Reish Lakish: what is 'on the pure table'",
+       "claim": "Reish Lakish begins",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         35,
          36
         ],
-        "quote": "ריש לקיש מאי דכתיב על השלחן הטהור"
+        "quote": "דאמר ריש לקיש"
        }
       }
      ],
@@ -4286,10 +3175,10 @@
     {
      "path": "argumentFlow[yoma-021a-l35].text",
      "class": "SEMANTIC",
-     "value": "If so, the shewbread is also an inside miracle! The Gemara answers that the shewbread is an outside miracle, as Reish Lakish said: what is meant by 'on the pure table'? 'Pure' implies that it is impure (Rashi: that it can receive impurity). His teaching is cut off at the foot of the amud and continues on the next amud.",
+     "value": "If so, the shewbread is also an inside miracle! The Gemara answers that the shewbread is an outside miracle, as Reish Lakish said: what is meant by 'on the pure table'? 'Pure' implies that the table can be impure (Rashi: that it can receive impurity). His teaching is cut off at the foot of the amud and continues on the next amud.",
      "claims": [
       {
-       "claim": "If so, the shewbread is also an inside miracle",
+       "claim": "shewbread also inside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4300,29 +3189,29 @@
        }
       },
       {
-       "claim": "The shewbread is an outside miracle, as said",
+       "claim": "answered: outside",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
          35
         ],
-        "quote": "לחם הפנים ניסי דבראי הוא דאמר"
+        "quote": "לחם הפנים ניסי דבראי הוא"
        }
       },
       {
-       "claim": "Reish Lakish: what is meant by 'on the pure table'",
+       "claim": "Reish Lakish on pure table",
        "hebrew": {
         "src": "g",
         "lines": [
-         36,
+         35,
          36
         ],
-        "quote": "ריש לקיש מאי דכתיב על השלחן הטהור"
+        "quote": "דאמר ריש לקיש מאי דכתיב על השלחן הטהור"
        }
       },
       {
-       "claim": "'Pure' implies that it is impure",
+       "claim": "pure implies impure",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4333,25 +3222,14 @@
        }
       },
       {
-       "claim": "Rashi: that it receives impurity",
+       "claim": "Rashi: receives impurity",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "מכלל שהוא טמא. שמקבל טומאה"
-       }
-      },
-      {
-       "claim": "The catchword at the foot of the amud: the teaching continues next amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "טהור מכלל שהוא טמא"
+        "quote": "שמקבל טומאה"
        }
       }
      ],
@@ -4364,7 +3242,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "objection: the step opens 'if so, the shewbread is also an inside miracle', an objection, and then gives the answer begun with Reish Lakish."
+     "note": "The lines open with a challenge about the shewbread, so objection is a fair label."
     },
     {
      "path": "difficulty",
@@ -4372,7 +3250,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "intermediate: thirty lines with a chain of objections and recounts of the ten miracles, which needs holding several moving counts at once."
+     "note": "Counting and recounting a list through several steps is intermediate."
     },
     {
      "path": "display.hint",
@@ -4380,36 +3258,25 @@
      "value": "If the Mishnah's list of Temple miracles ends with two miracles in Jerusalem, how does the Gemara still reach ten miracles in the Temple?",
      "claims": [
       {
-       "claim": "The list opens in the Temple and ends in Jerusalem; two more are supplied",
+       "claim": "two miracles in Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
+         22,
          23
         ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
+        "quote": "פתח במקדש וסיים בירושלים"
        }
       },
       {
-       "claim": "The last miracles listed are in Jerusalem",
+       "claim": "how to reach ten",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
-         21
+         29,
+         30
         ],
-        "quote": "נחש ועקרב בירושלים מעולם ולא אמר אדם"
-       }
-      },
-      {
-       "claim": "The Mishnah's ten miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "עשרה נסים נעשו"
+        "quote": "אפיק תרי ועייל תרי"
        }
       }
      ],
@@ -4422,36 +3289,25 @@
      "value": "Standing crowded and bowing spaced: how the Temple's ten miracles are counted",
      "claims": [
       {
-       "claim": "Standing crowded and bowing spaced",
+       "claim": "crowded standing spaced bowing",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         8
+         20,
+         20
         ],
-        "quote": "עומדין צפופין ומשתחוים רווחים"
+        "quote": "עומדים צפופים ומשתחוים רווחים"
        }
       },
       {
-       "claim": "The Temple's ten miracles",
+       "claim": "ten miracles count",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "עשרה נסים נעשו"
-       }
-      },
-      {
-       "claim": "How they are counted",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
-         29
-        ],
-        "quote": "חשבינהו בחד"
+        "quote": "מעשרה נסים שנעשו במקדש"
        }
       }
      ],
@@ -4464,212 +3320,124 @@
      "value": "Rav Yehuda citing Rav: when Israel go up for the Festival they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. The Gemara asks what he means and explains: even though they extend that far and stand crowded, when they bow they bow spaced, and this is one of the ten miracles performed in the Temple. The Mishnah lists them: no woman miscarried from the aroma of sacrificial meat; the meat never putrefied; no fly was seen in the slaughterhouse; no seminal emission befell the High Priest on Yom Kippur; no disqualification was found in the omer, the two loaves or the shewbread; they stood crowded and bowed spaced; no snake or scorpion harmed in Jerusalem; no one said there was no room to lodge in Jerusalem. The Gemara objects that the list opens in the Temple and ends in Jerusalem, and supplies two Temple miracles from a baraita: rain never put out the fire of the wood arrangement, and no wind moved its smoke. It then fits in the things swallowed in their place (Rav Shemaya, Abaye) by counting the three disqualifications as one, and, when the swallowings too are counted as one, fills the gap with R. Yehoshua ben Levi's shewbread, hot at its removal as at its arrangement. The Ark that took no space (R. Levi) and the cherubs that stood by a miracle (Rabbenai citing Shmuel) are not counted, because only outside miracles are. The shewbread is called an outside miracle, and Reish Lakish's teaching on 'the pure table' begins at the foot of the amud and continues on the next amud.",
      "claims": [
       {
-       "claim": "Rav Yehuda citing Rav",
+       "claim": "Rav via Rav Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         7
+         6,
+         8
         ],
-        "quote": "יהודה אמר רב בשעה שישראל עולין"
+        "quote": "אמר רב בשעה שישראל עולין לרגל"
        }
       },
       {
-       "claim": "Eleven cubits behind the Hall of the Ark Cover",
+       "claim": "explanation even though extend",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
-        ],
-        "quote": "ונמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "The Gemara asks what he means and explains",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מאי קאמר הכי קאמר"
-       }
-      },
-      {
-       "claim": "One of the ten miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
+         11,
          13
         ],
-        "quote": "וזה אחד מעשרה נסים"
+        "quote": "אחורי בית הכפורת ועומדים צפופין כשהן משתחוין משתחוין רווחים"
        }
       },
       {
-       "claim": "The Mishnah's list begins: no miscarriage",
+       "claim": "list: miscarriage, meat, fly",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         15
+         17
         ],
-        "quote": "לא הפילה אשה מריח בשר"
+        "quote": "ולא הסריח בשר הקדש מעולם ולא נראה זבוב"
        }
       },
       {
-       "claim": "No seminal emission for the High Priest",
+       "claim": "emission, disqualification",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         19
         ],
-        "quote": "קרי לכהן גדול ביום הכפורים"
+        "quote": "קרי לכהן גדול ביום הכפורים ולא נמצא פסול"
        }
       },
       {
-       "claim": "No snake or scorpion in Jerusalem",
+       "claim": "snake and lodging",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
-         21
+         20,
+         22
         ],
-        "quote": "נחש ועקרב בירושלים מעולם"
+        "quote": "ולא אמר אדם לחברו צר לי המקום"
        }
       },
       {
-       "claim": "The list opens in the Temple and ends in Jerusalem; two Temple miracles from a baraita",
+       "claim": "objection opened closed",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          23
         ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
+        "quote": "במקדש וסיים בירושלים"
        }
       },
       {
-       "claim": "Rain never put out the altar wood fire",
+       "claim": "rain and smoke",
        "hebrew": {
         "src": "g",
         "lines": [
-         25,
+         24,
          25
         ],
-        "quote": "גשמים אש של עצי המערכה"
+        "quote": "כבו גשמים אש של עצי המערכה ועשן המערכה"
        }
       },
       {
-       "claim": "No wind moved the smoke",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
-       }
-      },
-      {
-       "claim": "Things swallowed in their place (Rav Shemaya, Abaye)",
+       "claim": "swallowings via one disqualification",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
-        ],
-        "quote": "כלי חרס נבלעין במקומן ואמר אביי"
-       }
-      },
-      {
-       "claim": "Counting the three disqualifications as one",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד"
+        "quote": "נבלעין במקומן פסולי תלתא הוו"
        }
       },
       {
-       "claim": "Counting the swallowings as one leaves a gap",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד חסרו להו"
-       }
-      },
-      {
-       "claim": "R. Yehoshua ben Levi's shewbread",
+       "claim": "shewbread hot",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
-         31
+         32
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
+        "quote": "סלוקו כסדורו"
        }
       },
       {
-       "claim": "R. Levi's Ark that took no space",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "מקום ארון אינו מן המדה"
-       }
-      },
-      {
-       "claim": "Rabbenai citing Shmuel's cherubs",
+       "claim": "Ark, cherubs not counted",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "שמואל כרובים בנס היו עומדין"
+        "quote": "ניסי דגואי לא קא חשיב"
        }
       },
       {
-       "claim": "Only outside miracles counted",
+       "claim": "shewbread outside, Reish Lakish begins",
        "hebrew": {
         "src": "g",
         "lines": [
-         34,
-         34
-        ],
-        "quote": "ניסי דבראי קא חשיב"
-       }
-      },
-      {
-       "claim": "Reish Lakish on the pure table",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
+         35,
          36
         ],
-        "quote": "ריש לקיש מאי דכתיב על השלחן הטהור"
-       }
-      },
-      {
-       "claim": "The catchword shows it continues on the next amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "טהור מכלל שהוא טמא"
+        "quote": "על השלחן הטהור טהור"
        }
       }
      ],
@@ -4682,47 +3450,25 @@
      "value": "Crowded. Rashi: from 'floating', so pressed that their feet were lifted off the ground.",
      "claims": [
       {
-       "claim": "Crowded: standing crowded",
+       "claim": "crowded",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         8
+         20,
+         20
         ],
-        "quote": "עומדין צפופין"
+        "quote": "עומדים צפופים"
        }
       },
       {
-       "claim": "Rashi: from floating, the multitude pressed",
+       "claim": "Rashi: floating, feet lifted",
        "hebrew": {
         "src": "r",
         "lines": [
          12,
-         12
-        ],
-        "quote": "צף מרוב העם היו נדחקים איש"
-       }
-      },
-      {
-       "claim": "Rashi: upright as a beam, even their feet",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "וזקוף כקורה אף רגליו"
-       }
-      },
-      {
-       "claim": "Rashi: lifted off the ground",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         15,
          15
         ],
-        "quote": "ניטלים מעל הארץ"
+        "quote": "מרוב העם היו נדחקים"
        }
       }
      ],
@@ -4735,14 +3481,14 @@
      "value": "צְפוּפִין",
      "claims": [
       {
-       "claim": "The word is printed in line 8",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          8
         ],
-        "quote": "צפופין"
+        "quote": "צפופין ומשתחוים"
        }
       }
      ],
@@ -4755,14 +3501,14 @@
      "value": "tzefufin",
      "claims": [
       {
-       "claim": "tzefufin transliterates the Mishnah's form",
+       "claim": "tzefufin",
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
-         20
+         12,
+         12
         ],
-        "quote": "צפופים"
+        "quote": "צפופין"
        }
       }
      ],
@@ -4775,36 +3521,25 @@
      "value": "Spaced. Rashi: when they bowed the place widened until there were four cubits between them, so that no one heard his fellow's confession.",
      "claims": [
       {
-       "claim": "Spaced: bowing spaced",
+       "claim": "spaced",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         8
+         13,
+         13
         ],
-        "quote": "ומשתחוים רווחים"
+        "quote": "משתחוין רווחים"
        }
       },
       {
-       "claim": "Rashi: the place widened to four cubits between them",
+       "claim": "Rashi: four cubits, confession",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         17
-        ],
-        "quote": "והמקום מרחיב עד שיש ביניהן ארבע"
-       }
-      },
-      {
-       "claim": "Rashi: so no one hears his fellow's confession",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         18,
          18
         ],
-        "quote": "אמות שלא ישמע איש וידוי של חבירו"
+        "quote": "ארבע אמות שלא ישמע איש וידוי של חבירו"
        }
       }
      ],
@@ -4817,14 +3552,14 @@
      "value": "רְווֹחִים",
      "claims": [
       {
-       "claim": "The word is printed in line 13",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
-         13
+         8,
+         8
         ],
-        "quote": "משתחוין רווחים"
+        "quote": "ומשתחוים רווחים"
        }
       }
      ],
@@ -4837,14 +3572,14 @@
      "value": "revochim",
      "claims": [
       {
-       "claim": "revochim transliterates the printed word",
+       "claim": "revochim",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
-         8
+         20,
+         20
         ],
-        "quote": "רווחים"
+        "quote": "ומשתחוים רווחים"
        }
       }
      ],
@@ -4857,36 +3592,25 @@
      "value": "Swallowed in their place: the shards of earthenware vessels (Rav Shemaya) and the crop, feathers and the ashes of the inner altar and the candelabrum (Abaye).",
      "claims": [
       {
-       "claim": "The shards of earthenware vessels (Rav Shemaya)",
+       "claim": "shards, Rav Shemaya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שברי כלי חרס נבלעין במקומן"
+       }
+      },
+      {
+       "claim": "Abaye items",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
-        ],
-        "quote": "כלי חרס נבלעין במקומן"
-       }
-      },
-      {
-       "claim": "Crop, feathers and ashes of the inner altar (Abaye)",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "מוראה ונוצה ודישון מזבח הפנימי"
-       }
-      },
-      {
-       "claim": "And the ashes of the candelabrum",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
          29
         ],
-        "quote": "ודישון המנורה נבלעין במקומן"
+        "quote": "מוראה ונוצה ודישון מזבח הפנימי ודישון המנורה"
        }
       }
      ],
@@ -4899,7 +3623,7 @@
      "value": "נִבְלָעִין בִּמְקוֹמָן",
      "claims": [
       {
-       "claim": "The phrase is printed in line 29",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4919,7 +3643,7 @@
      "value": "nivla'in bimkoman",
      "claims": [
       {
-       "claim": "nivla'in bimkoman transliterates the printed phrase",
+       "claim": "nivla'in bimkoman",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4939,7 +3663,7 @@
      "value": "Its removal like its arrangement: R. Yehoshua ben Levi's miracle of the shewbread. Rashi: when it was removed it was still hot.",
      "claims": [
       {
-       "claim": "R. Yehoshua ben Levi's miracle of the shewbread",
+       "claim": "R. Yehoshua ben Levi miracle",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4950,25 +3674,14 @@
        }
       },
       {
-       "claim": "Its removal like its arrangement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         32
-        ],
-        "quote": "כסדורו שנאמר"
-       }
-      },
-      {
-       "claim": "Rashi: when removed it was still hot",
+       "claim": "Rashi: still hot",
        "hebrew": {
         "src": "r",
         "lines": [
          56,
          56
         ],
-        "quote": "סילוקו כסידורו. כשמסלקין אותו עדיין הוא חם"
+        "quote": "עדיין הוא חם"
        }
       }
      ],
@@ -4981,25 +3694,14 @@
      "value": "סִלּוּקוֹ כְּסִדּוּרוֹ",
      "claims": [
       {
-       "claim": "סילוקו is printed at the end of line 31",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
-         31
-        ],
-        "quote": "סלוקו"
-       }
-      },
-      {
-       "claim": "כסדורו begins line 32",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
          32
         ],
-        "quote": "כסדורו"
+        "quote": "סלוקו כסדורו"
        }
       }
      ],
@@ -5012,14 +3714,14 @@
      "value": "silluko kesidduro",
      "claims": [
       {
-       "claim": "silluko kesidduro transliterates the printed phrase (line 31-32)",
+       "claim": "silluko kesidduro",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         31,
-         31
+         56,
+         56
         ],
-        "quote": "בלחם הפנים סלוקו"
+        "quote": "סילוקו כסידורו"
        }
       }
      ],
@@ -5032,25 +3734,25 @@
      "value": "Outside miracles, the only ones the list counts. Rashi: outside, in the Courtyard, miracles known to all.",
      "claims": [
       {
-       "claim": "The list counts outside miracles",
+       "claim": "outside miracles counted",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
+        "quote": "ניסי דבראי קא חשיב"
        }
       },
       {
-       "claim": "Rashi: outside, in the Courtyard, known to all",
+       "claim": "Rashi: courtyard, known",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "דבראי. מבחוץ בעזרה נסים הידועים לכל"
+        "quote": "בעזרה נסים הידועים לכל"
        }
       }
      ],
@@ -5063,27 +3765,7 @@
      "value": "נִיסֵּי דְבָרַאי",
      "claims": [
       {
-       "claim": "The term is printed in line 35",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         35,
-         35
-        ],
-        "quote": "ניסי דבראי הוא"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "glossary[4].translit",
-     "class": "SEMANTIC",
-     "value": "nisei devarai",
-     "claims": [
-      {
-       "claim": "nisei devarai transliterates the printed term",
+       "claim": "term",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5098,41 +3780,50 @@
      "note": ""
     },
     {
+     "path": "glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "nisei devarai",
+     "claims": [
+      {
+       "claim": "nisei devarai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ניסי דבראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "learning.ahaMoment",
      "class": "SEMANTIC",
      "value": "Each new miracle the Gemara brings in forces another change in how the old ones are counted: the swallowings come in by merging the disqualifications, and merging the swallowings in turn leaves room for the shewbread.",
      "claims": [
       {
-       "claim": "Merging the three disqualifications brings in the swallowings",
+       "claim": "swallowings come in by merging disqualifications",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         29
+         30
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד אפיק תרי"
+        "quote": "חשבינהו בחד אפיק תרי ועייל תרי"
        }
       },
       {
-       "claim": "Merging the swallowings leaves the list short",
+       "claim": "merging swallowings makes room for shewbread",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
-         30
-        ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד חסרו להו"
-       }
-      },
-      {
-       "claim": "The shewbread fills the gap",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
          31
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
+        "quote": "חשבינהו בחד חסרו להו איכא נמי אחריתי"
        }
       }
      ],
@@ -5145,157 +3836,80 @@
      "value": "The Gemara adjusts the count step by step. A baraita gives two Temple miracles, rain never putting out the altar fire and wind never moving its smoke, in place of the two in Jerusalem. To fit the shards (Rav Shemaya) and the crop, feathers and ashes (Abaye), all swallowed in their place, it counts the disqualifications of the omer, the two loaves and the shewbread as one, taking out two and bringing in two. Counting the two swallowings as one in turn leaves the list one short, and R. Yehoshua ben Levi's shewbread, as hot at its removal as at its arrangement, fills it. The Ark that took no space and the cherubs that stood by a miracle are left out with a rule: the list counts outside miracles, not inside ones (Rashi: outside, in the Courtyard, known to all). When the shewbread is objected to as an inside miracle, the Gemara calls it an outside one and begins Reish Lakish's teaching on 'the pure table', which continues on the next amud.",
      "claims": [
       {
-       "claim": "The Gemara supplies two Temple miracles",
+       "claim": "rain and smoke replace Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
+         24
         ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
+        "quote": "תרתי אחרנייתא במקדש"
        }
       },
       {
-       "claim": "Rain never putting out the altar fire",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "גשמים אש של עצי המערכה"
-       }
-      },
-      {
-       "claim": "Wind never moving the smoke",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
-       }
-      },
-      {
-       "claim": "Shards and Abaye's items swallowed in their place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "כלי חרס נבלעין במקומן ואמר אביי"
-       }
-      },
-      {
-       "claim": "Disqualifications as one, take out two and bring in two",
+       "claim": "merge disqualifications",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד אפיק תרי"
+        "quote": "פסולי תלתא הוו"
        }
       },
       {
-       "claim": "Swallowings as one leaves the list short",
+       "claim": "swallowings merged short",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד חסרו להו"
+        "quote": "חסרו להו"
        }
       },
       {
-       "claim": "R. Yehoshua ben Levi's shewbread fills it",
+       "claim": "shewbread",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          31
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
+        "quote": "בלחם הפנים"
        }
       },
       {
-       "claim": "The Ark that took no space",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "מקום ארון אינו מן המדה"
-       }
-      },
-      {
-       "claim": "The cherubs stood by a miracle",
+       "claim": "outside rule",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "שמואל כרובים בנס היו עומדין"
+        "quote": "ניסי דבראי קא חשיב"
        }
       },
       {
-       "claim": "The list counts outside, not inside, miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
-       }
-      },
-      {
-       "claim": "Rashi: outside, in the Courtyard, known to all",
+       "claim": "Rashi: in courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "דבראי. מבחוץ בעזרה נסים הידועים לכל"
+        "quote": "מבחוץ בעזרה"
        }
       },
       {
-       "claim": "The shewbread objected to as inside",
+       "claim": "Reish Lakish begins",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
-         35
-        ],
-        "quote": "אי הכי לחם הפנים נמי ניסי דגואי הוא"
-       }
-      },
-      {
-       "claim": "Reish Lakish on the pure table begins",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
          36
         ],
-        "quote": "ריש לקיש מאי דכתיב על השלחן הטהור"
-       }
-      },
-      {
-       "claim": "The catchword: it continues on the next amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "טהור מכלל שהוא טמא"
+        "quote": "דאמר ריש לקיש מאי דכתיב"
        }
       }
      ],
@@ -5308,58 +3922,47 @@
      "value": "The Mishnah says ten miracles were performed in the Temple, but its last two are in Jerusalem, and other teachers name further Temple miracles (things swallowed in their place, the hot shewbread, the Ark and the cherubs) that the list does not include.",
      "claims": [
       {
-       "claim": "The Mishnah says ten miracles were performed in the Temple",
+       "claim": "ten in Temple",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
-         14
+         15
         ],
-        "quote": "עשרה נסים נעשו"
+        "quote": "עשרה נסים נעשו בבית המקדש"
        }
       },
       {
-       "claim": "Its last miracles are in Jerusalem",
+       "claim": "two in Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
-         21
-        ],
-        "quote": "נחש ועקרב בירושלים מעולם"
-       }
-      },
-      {
-       "claim": "The Gemara notes it opened in the Temple and ended in Jerusalem",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
+         22,
          23
         ],
-        "quote": "במקדש וסיים בירושלים"
+        "quote": "וסיים בירושלים"
        }
       },
       {
-       "claim": "Others name further Temple miracles",
+       "claim": "further miracles named",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
          27
         ],
-        "quote": "ותו ליכא והתניא רב שמעיה בקלנבו"
+        "quote": "ותו ליכא והתניא"
        }
       },
       {
-       "claim": "R. Levi and Rabbenai raise the Ark and the cherubs",
+       "claim": "Ark",
        "hebrew": {
         "src": "g",
         "lines": [
-         32,
-         32
+         33,
+         33
         ],
-        "quote": "ותו ליכא והאמר ר' לוי"
+        "quote": "מקום ארון אינו מן המדה"
        }
       }
      ],
@@ -5372,47 +3975,14 @@
      "value": "The Gemara, explaining Rav, calls standing crowded and bowing spaced one of the ten miracles performed in the Temple; how does the Gemara make the Mishnah's list come out to exactly ten Temple miracles?",
      "claims": [
       {
-       "claim": "The Gemara explains Rav",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         10,
-         10
-        ],
-        "quote": "מאי קאמר הכי קאמר"
-       }
-      },
-      {
-       "claim": "It calls it one of the ten miracles",
+       "claim": "one of ten",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "וזה אחד מעשרה נסים"
-       }
-      },
-      {
-       "claim": "The Mishnah's ten",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "עשרה נסים נעשו"
-       }
-      },
-      {
-       "claim": "How the count reaches ten Temple miracles",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים"
+        "quote": "וזה אחד מעשרה נסים שנעשו במקדש"
        }
       }
      ],
@@ -5425,58 +3995,25 @@
      "value": "Learners read Rav's 'eleven cubits behind the Hall of the Ark Cover' as the place where they bowed. The Gemara's explanation (and Rashi) reads it as where they stood crowded before bowing; even so, when they bowed, they bowed spaced.",
      "claims": [
       {
-       "claim": "Rav's eleven cubits behind the Hall",
+       "claim": "even though extend, bow spaced",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         9
-        ],
-        "quote": "ונמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "The Gemara restates it as 'even though they extend'",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         11
-        ],
-        "quote": "שנמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "And stand crowded when they bow",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "ועומדים צפופין כשהן משתחוין"
-       }
-      },
-      {
-       "claim": "They bow spaced",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
+         10,
          13
         ],
-        "quote": "משתחוין רווחים"
+        "quote": "הכי קאמר אף על פי שנמשכין אחת עשרה אמה"
        }
       },
       {
-       "claim": "Rashi: the extending refers to before the bowing",
+       "claim": "Rashi: before bowing",
        "hebrew": {
         "src": "r",
         "lines": [
          36,
          36
         ],
-        "quote": "ארישא קאי קודם השתחואה"
+        "quote": "קודם השתחואה"
        }
       }
      ],
@@ -5489,80 +4026,47 @@
      "value": "Ten Temple miracles: swap Jerusalem's two for rain and smoke; merge the three disqualifications to let in the swallowed things; merge the swallowings and add the hot shewbread; count only outside miracles.",
      "claims": [
       {
-       "claim": "Swap Jerusalem's two",
+       "claim": "rain and smoke",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
-       }
-      },
-      {
-       "claim": "For rain",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
+         24,
          25
         ],
-        "quote": "גשמים אש של עצי המערכה"
+        "quote": "לא כבו גשמים"
        }
       },
       {
-       "claim": "And smoke",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
-       }
-      },
-      {
-       "claim": "Merge the three disqualifications",
+       "claim": "merge disqualifications",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד"
+        "quote": "חשבינהו בחד אפיק תרי"
        }
       },
       {
-       "claim": "Merge the swallowings",
+       "claim": "merge swallowings, shewbread",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
-         30
-        ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד"
-       }
-      },
-      {
-       "claim": "Add the hot shewbread",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
          31
         ],
-        "quote": "סלוקו"
+        "quote": "איכא נמי אחריתי"
        }
       },
       {
-       "claim": "Count only outside miracles",
+       "claim": "outside only",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "ניסי דבראי קא חשיב"
+        "quote": "ניסי דגואי לא קא חשיב"
        }
       }
      ],
@@ -5575,51 +4079,29 @@
      "value": "The count reaches ten with the hot shewbread, and the Ark and cherubs are excluded as inside miracles. The answer that the shewbread is an outside miracle rests on Reish Lakish's teaching, which is cut off at the foot of the amud and continues on the next amud.",
      "claims": [
       {
-       "claim": "The hot shewbread fills the count",
+       "claim": "shewbread hot reaches ten",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
-         31
+         32
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
+        "quote": "בלחם הפנים סלוקו כסדורו"
        }
       },
       {
-       "claim": "The Ark and cherubs are excluded as inside miracles",
+       "claim": "Ark and cherubs excluded as inside",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
+        "quote": "ניסי דגואי לא קא חשיב"
        }
       },
       {
-       "claim": "The shewbread is outside, as Reish Lakish said",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         35,
-         35
-        ],
-        "quote": "לחם הפנים ניסי דבראי הוא דאמר"
-       }
-      },
-      {
-       "claim": "The teaching is cut off at the foot of the amud",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "טהור מכלל שהוא טמא"
-       }
-      },
-      {
-       "claim": "The catchword shows it continues on the next amud",
+       "claim": "Reish Lakish cut off",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5639,62 +4121,40 @@
      "value": "On this amud the Mishnah's ten Temple miracles are reached by trading the two Jerusalem miracles for two from a baraita, counting the three disqualifications as one and the swallowings as one, adding the hot shewbread, and counting only outside miracles.",
      "claims": [
       {
-       "claim": "Two Jerusalem miracles traded for two Temple miracles",
+       "claim": "trade two",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
-       }
-      },
-      {
-       "claim": "From a baraita",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
          24
         ],
-        "quote": "אחרנייתא במקדש דתניא"
+        "quote": "תרתי אחרנייתא במקדש"
        }
       },
       {
-       "claim": "The three disqualifications as one",
+       "claim": "merge",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד"
+        "quote": "חשבינהו בחד"
        }
       },
       {
-       "claim": "The swallowings as one",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד"
-       }
-      },
-      {
-       "claim": "Adding the hot shewbread",
+       "claim": "shewbread",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          31
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
+        "quote": "בלחם הפנים"
        }
       },
       {
-       "claim": "Counting only outside miracles",
+       "claim": "outside",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5714,7 +4174,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "conceptual: the takeaway explains how the count of ten works through merging and substituting miracles, an understanding of the sugya's logic rather than a rule to practise."
+     "note": "It summarizes how a count is built, a conceptual point."
     },
     {
      "path": "misconceptions[0].correction",
@@ -5722,47 +4182,36 @@
      "value": "Its last two, no snake or scorpion harming and no one lacking room to lodge, are in Jerusalem; the Gemara objects 'it opened with the Temple and ended with Jerusalem' (פתח במקדש וסיים בירושלים) and replaces them with two Temple miracles from a baraita.",
      "claims": [
       {
-       "claim": "The list's snake and scorpion miracle is in Jerusalem",
+       "claim": "last two in Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
-         21,
-         21
+         20,
+         22
         ],
-        "quote": "נחש ועקרב בירושלים מעולם"
+        "quote": "בירושלים מעולם ולא אמר אדם"
        }
       },
       {
-       "claim": "No-room-to-lodge miracle is in Jerusalem",
+       "claim": "objection wording",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
-         22
+         23
         ],
-        "quote": "לחברו צר לי המקום שאלין בירושלים"
+        "quote": "פתח במקדש וסיים בירושלים"
        }
       },
       {
-       "claim": "It opened with the Temple and ended with Jerusalem",
+       "claim": "replaced by two",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים"
-       }
-      },
-      {
-       "claim": "Two other miracles in the Temple from a baraita",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
          24
         ],
-        "quote": "אחרנייתא במקדש דתניא"
+        "quote": "תרתי אחרנייתא"
        }
       }
      ],
@@ -5775,25 +4224,14 @@
      "value": "The Mishnah's list of ten miracles names ten miracles in the Temple itself.",
      "claims": [
       {
-       "claim": "The Mishnah says ten miracles were performed in the Temple",
+       "claim": "list mixes places",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
-         14
+         15
         ],
-        "quote": "עשרה נסים נעשו"
-       }
-      },
-      {
-       "claim": "Yet the Gemara notes the list ends with Jerusalem",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים"
+        "quote": "עשרה נסים נעשו בבית המקדש"
        }
       }
      ],
@@ -5806,47 +4244,25 @@
      "value": "The Gemara's explanation reads it as where they stood crowded: even though they extended eleven cubits behind it and stood crowded, when they bowed they bowed spaced. Rashi adds that for the bowing they came to the east of the altar.",
      "claims": [
       {
-       "claim": "Even though they extend eleven cubits behind",
+       "claim": "extended and crowded, bowed spaced",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         11
-        ],
-        "quote": "שנמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "And stand crowded when they bow",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         12,
-         12
-        ],
-        "quote": "ועומדים צפופין כשהן משתחוין"
-       }
-      },
-      {
-       "claim": "When they bow they bow spaced",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         13,
          13
         ],
-        "quote": "משתחוין רווחים"
+        "quote": "ועומדים צפופין כשהן משתחוין משתחוין רווחים"
        }
       },
       {
-       "claim": "Rashi: when they bowed they came to the east of the altar",
+       "claim": "Rashi: east of altar",
        "hebrew": {
         "src": "r",
         "lines": [
          40,
          40
         ],
-        "quote": "משתחוים באים למזרח המזבח מתוך"
+        "quote": "למזרח המזבח"
        }
       }
      ],
@@ -5859,25 +4275,14 @@
      "value": "Rav says the pilgrims bowed eleven cubits behind the Hall of the Ark Cover.",
      "claims": [
       {
-       "claim": "Rav says they extend eleven cubits behind the Hall",
+       "claim": "eleven cubits place of bowing",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
-         9
+         10
         ],
-        "quote": "ונמשכין אחת עשרה אמה אחורי בית"
-       }
-      },
-      {
-       "claim": "They bow spaced, with no statement that they bowed behind the Hall",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "ומשתחוים רווחים"
+        "quote": "ונמשכין אחת עשרה אמה"
        }
       }
      ],
@@ -5887,10 +4292,21 @@
     {
      "path": "misconceptions[2].correction",
      "class": "SEMANTIC",
-     "value": "R. Levi and Rabbenai citing Shmuel call them miracles; the Gemara leaves them out because the list counts outside miracles and not inside ones (ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב).",
+     "value": "Rabbenai citing Shmuel says that the cherubs stood by a miracle, and R. Levi says that the place of the Ark is not part of the measure. The Gemara leaves both out because the list counts outside miracles and not inside ones (ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב).",
      "claims": [
       {
-       "claim": "R. Levi: the place of the Ark is not of the measure",
+       "claim": "cherubs stood by a miracle, Rabbenai citing Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ואמר רבנאי אמר שמואל כרובים בנס היו עומדין"
+       }
+      },
+      {
+       "claim": "R. Levi: place of the Ark not of the measure",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5901,18 +4317,7 @@
        }
       },
       {
-       "claim": "Rabbenai citing Shmuel: the cherubs stood by a miracle",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "שמואל כרובים בנס היו עומדין"
-       }
-      },
-      {
-       "claim": "The list counts outside, not inside, miracles",
+       "claim": "both left out: only outside miracles counted",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5932,29 +4337,7 @@
      "value": "The Ark and the cherubs are left out of the ten because they are not real miracles.",
      "claims": [
       {
-       "claim": "The Ark's place being a miracle",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         33,
-         33
-        ],
-        "quote": "מקום ארון אינו מן המדה"
-       }
-      },
-      {
-       "claim": "The cherubs standing by a miracle: both called miracles, not denied",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "כרובים בנס היו עומדין"
-       }
-      },
-      {
-       "claim": "They are left out as inside miracles",
+       "claim": "they are excluded",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5974,47 +4357,25 @@
      "value": "Rav Shemaya's teaching is about the shards of earthenware vessels; the crop and feathers, with the ashes of the inner altar and the candelabrum, are Abaye's statement.",
      "claims": [
       {
-       "claim": "Rav Shemaya taught shards",
+       "claim": "Rav Shemaya shards",
        "hebrew": {
         "src": "g",
         "lines": [
          27,
-         27
+         28
         ],
-        "quote": "רב שמעיה בקלנבו שברי"
+        "quote": "רב שמעיה בקלנבו שברי כלי חרס"
        }
       },
       {
-       "claim": "Shards of earthenware vessels",
+       "claim": "Abaye crop and ashes",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
-         28
-        ],
-        "quote": "כלי חרס נבלעין במקומן"
-       }
-      },
-      {
-       "claim": "Abaye said the crop, feathers and ashes of the inner altar",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "ואמר אביי מוראה ונוצה ודישון מזבח הפנימי"
-       }
-      },
-      {
-       "claim": "And the ashes of the candelabrum",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         29,
          29
         ],
-        "quote": "ודישון המנורה"
+        "quote": "ואמר אביי מוראה ונוצה"
        }
       }
      ],
@@ -6027,18 +4388,7 @@
      "value": "Rav Shemaya taught that the crop and feathers were swallowed in their place.",
      "claims": [
       {
-       "claim": "Rav Shemaya's teaching is shards",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         27,
-         27
-        ],
-        "quote": "והתניא רב שמעיה בקלנבו שברי"
-       }
-      },
-      {
-       "claim": "The crop and feathers are Abaye's",
+       "claim": "who taught crop",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6058,18 +4408,7 @@
      "value": "Rashi on this amud: if the omer, the two loaves or the shewbread was disqualified, there was no other to bring in its place.",
      "claims": [
       {
-       "claim": "Rashi: no disqualification in the omer, for if one occurred...",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         45,
-         45
-        ],
-        "quote": "נמצא פסול בעומר. שאם יארע בו"
-       }
-      },
-      {
-       "claim": "Rashi: there was no other to bring in its place",
+       "claim": "Rashi: no replacement",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6077,28 +4416,6 @@
          46
         ],
         "quote": "פסול אין אחר להביא תחתיו"
-       }
-      },
-      {
-       "claim": "Rashi: the two loaves, if disqualified, could not be baked again",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         48,
-         48
-        ],
-        "quote": "ואם יפסל לא יאפו אחרת"
-       }
-      },
-      {
-       "claim": "Rashi: the shewbread, if disqualified, had no replacement",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         49,
-         49
-        ],
-        "quote": "ואם יפסל אין חילוף והשלחן עומד ריקם"
        }
       }
      ],
@@ -6111,25 +4428,14 @@
      "value": "Rashi on this amud: the Ark stood in the middle of the Hall of the Ark Cover (beit hakaporet), a space of twenty cubits by twenty.",
      "claims": [
       {
-       "claim": "Rashi: the Ark placed in the middle of the Hall of the Ark Cover",
+       "claim": "Ark placed in middle, twenty by twenty",
        "hebrew": {
         "src": "r",
         "lines": [
          58,
          58
         ],
-        "quote": "כשניתן באמצע בית הכפורת"
-       }
-      },
-      {
-       "claim": "Rashi: twenty cubits by twenty",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         59,
-         59
-        ],
-        "quote": "עשרים אמה אורך ועשרים אמה רוחב"
+        "quote": "כשניתן באמצע בית הכפורת והרי כל החלל לא היה אלא כ' על כ'"
        }
       }
      ],
@@ -6142,69 +4448,25 @@
      "value": "The list opened with the Temple and ended with Jerusalem (no snake or scorpion harmed; no one lacked room to lodge). The Gemara brings a baraita with two other Temple miracles: rain never put out the fire of the wood arrangement, and no wind moved its smoke from its place.",
      "claims": [
       {
-       "claim": "The list opened with the Temple and ended with Jerusalem; two other",
+       "claim": "ended in Jerusalem",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
-         23
-        ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
-       }
-      },
-      {
-       "claim": "No snake or scorpion harmed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         21,
-         21
-        ],
-        "quote": "נחש ועקרב בירושלים מעולם"
-       }
-      },
-      {
-       "claim": "No one lacked room to lodge",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
+         20,
          22
         ],
-        "quote": "לחברו צר לי המקום שאלין בירושלים"
+        "quote": "צר לי המקום שאלין בירושלים"
        }
       },
       {
-       "claim": "A baraita brings two other Temple miracles",
+       "claim": "two Temple miracles",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
-         24
+         27
         ],
-        "quote": "אחרנייתא במקדש דתניא"
-       }
-      },
-      {
-       "claim": "Rain never put out the wood fire",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "גשמים אש של עצי המערכה"
-       }
-      },
-      {
-       "claim": "No wind moved the smoke from its place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
+        "quote": "אין מזיזות אותו ממקומו"
        }
       }
      ],
@@ -6217,25 +4479,14 @@
      "value": "What is the Gemara's objection to the Mishnah's list of ten Temple miracles, and what does it bring to answer it?",
      "claims": [
       {
-       "claim": "The Gemara's objection",
+       "claim": "asks objection and answer",
        "hebrew": {
         "src": "g",
         "lines": [
-         23,
+         22,
          23
         ],
-        "quote": "במקדש וסיים בירושלים"
-       }
-      },
-      {
-       "claim": "What it brings to answer it, a baraita",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         24,
-         24
-        ],
-        "quote": "אחרנייתא במקדש דתניא"
+        "quote": "פתח במקדש וסיים בירושלים"
        }
       }
      ],
@@ -6248,58 +4499,36 @@
      "value": "It counts the disqualifications of the omer, the two loaves and the shewbread as one, taking out two and bringing in two (the two swallowings). But then the swallowings too are counted as one, so the list is one short, and the shewbread that was hot at its removal as at its arrangement fills it.",
      "claims": [
       {
-       "claim": "The disqualifications counted as one, take out two",
+       "claim": "disqualifications as one",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
          29
         ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד אפיק תרי"
+        "quote": "פסולי תלתא הוו חשבינהו בחד"
        }
       },
       {
-       "claim": "And bring in two",
+       "claim": "swallowings as one short",
        "hebrew": {
         "src": "g",
         "lines": [
          30,
          30
         ],
-        "quote": "ועייל תרי"
+        "quote": "חסרו להו"
        }
       },
       {
-       "claim": "The swallowings too counted as one, the list is short",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
-         30
-        ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד חסרו להו"
-       }
-      },
-      {
-       "claim": "The shewbread miracle fills the gap",
+       "claim": "shewbread fills",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          31
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
-       }
-      },
-      {
-       "claim": "Hot at its removal as at its arrangement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         32
-        ],
-        "quote": "כסדורו שנאמר לשום לחם חום ביום הלקחו"
+        "quote": "בלחם הפנים"
        }
       }
      ],
@@ -6312,36 +4541,14 @@
      "value": "How does the Gemara make room for the things swallowed in their place, and why does it then need R. Yehoshua ben Levi's shewbread?",
      "claims": [
       {
-       "claim": "The things swallowed in their place",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         28
-        ],
-        "quote": "נבלעין במקומן"
-       }
-      },
-      {
-       "claim": "How the Gemara makes room",
+       "claim": "asks how room is made",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         29
+         30
         ],
-        "quote": "חשבינהו בחד"
-       }
-      },
-      {
-       "claim": "Why R. Yehoshua ben Levi's shewbread is needed",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         31,
-         31
-        ],
-        "quote": "דאמר רבי יהושע בן לוי נס גדול"
+        "quote": "אפיק תרי ועייל תרי"
        }
       }
      ],
@@ -6354,25 +4561,25 @@
      "value": "The list counts outside miracles and not inside ones; Rashi: outside, in the Courtyard, miracles known to all.",
      "claims": [
       {
-       "claim": "The list counts outside miracles, not inside ones",
+       "claim": "outside only",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
+        "quote": "ניסי דבראי קא חשיב"
        }
       },
       {
-       "claim": "Rashi: outside, in the Courtyard, miracles known to all",
+       "claim": "Rashi",
        "hebrew": {
         "src": "r",
         "lines": [
          61,
          61
         ],
-        "quote": "דבראי. מבחוץ בעזרה נסים הידועים לכל"
+        "quote": "מבחוץ בעזרה נסים הידועים לכל"
        }
       }
      ],
@@ -6385,36 +4592,14 @@
      "value": "Why are the Ark that took no space and the cherubs that stood by a miracle not in the list?",
      "claims": [
       {
-       "claim": "The Ark that took no space",
+       "claim": "asks why Ark, cherubs out",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         33
-        ],
-        "quote": "מקום ארון אינו מן המדה"
-       }
-      },
-      {
-       "claim": "The cherubs stood by a miracle",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
          34
         ],
         "quote": "כרובים בנס היו עומדין"
-       }
-      },
-      {
-       "claim": "Why they are not in the list",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "ניסי דגואי לא קא חשיב"
        }
       }
      ],
@@ -6427,47 +4612,25 @@
      "value": "Pilgrims packed so tightly their feet leave the ground, then bowing with four cubits between each person (Rav, as Rashi explains)",
      "claims": [
       {
-       "claim": "Crowded standing, spaced bowing",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
-         8
-        ],
-        "quote": "עומדין צפופין ומשתחוים רווחים"
-       }
-      },
-      {
-       "claim": "Rashi: even their feet",
+       "claim": "packed, feet lifted",
        "hebrew": {
         "src": "r",
         "lines": [
          14,
-         14
-        ],
-        "quote": "וזקוף כקורה אף רגליו"
-       }
-      },
-      {
-       "claim": "Rashi: lifted off the ground",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         15,
          15
         ],
-        "quote": "ניטלים מעל הארץ"
+        "quote": "אף רגליו ניטלים מעל הארץ"
        }
       },
       {
-       "claim": "Rashi: four cubits between them",
+       "claim": "four cubits when bowing",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
          17
         ],
-        "quote": "והמקום מרחיב עד שיש ביניהן ארבע"
+        "quote": "ארבע"
        }
       }
      ],
@@ -6480,7 +4643,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "contrast: the item sets crowded standing against spaced bowing, two opposed states of the same pilgrims."
+     "note": "Crowding is set against spacing."
     },
     {
      "path": "visualizableElements[1].item",
@@ -6488,69 +4651,36 @@
      "value": "The count of ten Temple miracles as the Gemara adjusts it: two Jerusalem miracles out, rain and smoke in; three disqualifications merged, two swallowings in; swallowings merged, hot shewbread in",
      "claims": [
       {
-       "claim": "Two Jerusalem miracles out, two Temple miracles in",
+       "claim": "two out two in",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
-         23
+         24
         ],
-        "quote": "במקדש וסיים בירושלים איכא תרתי"
+        "quote": "תרתי אחרנייתא במקדש"
        }
       },
       {
-       "claim": "Rain in",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "גשמים אש של עצי המערכה"
-       }
-      },
-      {
-       "claim": "Smoke in",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         26,
-         26
-        ],
-        "quote": "אפי' כל הרוחות שבעולם באות ומנשבות"
-       }
-      },
-      {
-       "claim": "Three disqualifications merged",
+       "claim": "disqualifications merged, swallowings in",
        "hebrew": {
         "src": "g",
         "lines": [
          29,
-         29
-        ],
-        "quote": "פסולי תלתא הוו חשבינהו בחד אפיק תרי"
-       }
-      },
-      {
-       "claim": "Swallowings merged",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         30,
          30
         ],
-        "quote": "בלועין נמי תרי הוו חשבינהו בחד"
+        "quote": "אפיק תרי ועייל תרי"
        }
       },
       {
-       "claim": "Hot shewbread in",
+       "claim": "shewbread in",
        "hebrew": {
         "src": "g",
         "lines": [
          31,
          31
         ],
-        "quote": "נס גדול היה נעשה בלחם הפנים סלוקו"
+        "quote": "בלחם הפנים"
        }
       }
      ],
@@ -6563,7 +4693,7 @@
      "value": "sequence",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "sequence: the item lists the stages of the Gemara's recount in order, one adjustment after another."
+     "note": "The adjustments happen in order, one after another."
     },
     {
      "path": "visualizableElements[2].item",
@@ -6571,47 +4701,25 @@
      "value": "Outside miracles counted against inside miracles not counted: the Ark and the cherubs in the Hall of the Ark Cover",
      "claims": [
       {
-       "claim": "Outside counted, inside not counted",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         34,
-         34
-        ],
-        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
-       }
-      },
-      {
-       "claim": "The Ark",
+       "claim": "outside against inside; Ark and cherubs",
        "hebrew": {
         "src": "g",
         "lines": [
          33,
-         33
+         34
         ],
         "quote": "מקום ארון אינו מן המדה"
        }
       },
       {
-       "claim": "The cherubs",
+       "claim": "rule",
        "hebrew": {
         "src": "g",
         "lines": [
          34,
          34
         ],
-        "quote": "כרובים בנס היו עומדין"
-       }
-      },
-      {
-       "claim": "Rashi: the Ark's place diminished nothing",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         59,
-         59
-        ],
-        "quote": "נמצא שאין מקום הארון ממעט כלום"
+        "quote": "ניסי דגואי"
        }
       }
      ],
@@ -6624,7 +4732,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "contrast: the item opposes outside miracles that are counted to inside miracles that are not, two classes set side by side."
+     "note": "Two classes of miracle are opposed."
     }
    ]
   }

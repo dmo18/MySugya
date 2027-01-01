@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-21a-c4",
+ "daf": "21a",
+ "pageReading": "Lines 1-2 finish 20b's sounds baraita (some say also Ridya; mercy on the soul leaving, abolished). Lines 3-6 baraita like R. Sheila: traveling before keriat hagever; R. Yoshiya until it repeats, some until third; medium rooster. Lines 6-14 Rav Yehuda/Rav: crowded standing, spaced bowing, 11 amot behind the Kaporet, one of ten miracles. 14-22 Mishnah list. 22-27 objection Temple/Jerusalem, two more (rain, smoke). 27-29 Rav Shemaya shards, Abaye crop etc. 29-31 count disqualifications as one, then swallowings as one, one short: R. Yehoshua b. Levi shewbread. 32-34 R. Levi Ark; Rabbenai/Shmuel cherubs; answer: only outside miracles. 34-36 shewbread is outside, Reish Lakish on pure table, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "there was no other to bring in its place, since it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ולכך נקרא רידייא לשון שור החורש"
+   },
+   "problem": "The line says 'and therefore it is called Ridya, a term for a plowing ox'; the English belongs to line 46.",
+   "fix": "and therefore it is called Ridya, the language of an ox that plows; the Targum renders 'you shall not plow' as 'lo tirdi'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and therefore it is called Ridya, the language of an ox that plows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "פסול אין אחר להביא תחתיו"
+   },
+   "problem": "The line says there is no other to bring in its place; the English belongs to line 4.",
+   "fix": "a disqualification, there is no other to bring in its place, since it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "and they would harvest more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ואין מרבין"
+   },
+   "problem": "Rashi says they do NOT harvest more than the required measure.",
+   "fix": "and they would not harvest more"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "their absorbed taste becomes permitted as notar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ובליעתן נאסרת משום נותר"
+   },
+   "problem": "The absorbed taste becomes forbidden as notar, not permitted.",
+   "fix": "their absorbed taste becomes forbidden as notar"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S3",
+   "rule": "loose term for bet hachalifot",
+   "quote": "side chambers between the sides of the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "החליפות בין צידי ההיכל"
+   },
+   "problem": "Bet hachalifot (begun on line 24) is the knife storeroom, not the 'side chambers'.",
+   "fix": "(bet ha)chalifot, the knife chambers, between the sides of the Sanctuary",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "fills the gap with Shmuel's shewbread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דאמר רבי יהושע בן לוי נס גדול"
+   },
+   "problem": "The shewbread miracle is stated by R. Yehoshua ben Levi, not Shmuel (also 'Shmuel said, a great miracle' and 'Shmuel's miracle').",
+   "fix": "R. Yehoshua ben Levi's shewbread"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbenai citing R. Yehoshua ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואמר רבנאי אמר"
+   },
+   "problem": "Rabbenai cites Shmuel on the cherubs, not R. Yehoshua ben Levi.",
+   "fix": "Rabbenai citing Shmuel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "once, twice or four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "עד שישנה ויש אומרים עד שישלש"
+   },
+   "problem": "The later view is until the third call, not four.",
+   "fix": "once, twice or three times"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four sounds travel from one end of the world to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ויש אומרים אף רידייא"
+   },
+   "problem": "The previous amud's baraita (context lines of 20b) says three sounds (shalosh kolot), with birth added only by 'some say'; this 'some say' adds Ridya.",
+   "fix": "three sounds travel from one end of the world to the other"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the one the Mishnah means",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תניא כוותיה דר' שילא"
+   },
+   "problem": "The medium rooster is in a baraita, not a Mishnah.",
+   "fix": "the one the baraita means"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic lines",
+   "quote": "On this amud the Mishnah's ten Temple miracles are reached by trading the two Jerusalem miracles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בתרנגול בינוני"
+   },
+   "problem": "A summary of the second topic's count of miracles is appended to the rooster topic.",
+   "fix": "Delete the appended sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic lines",
+   "quote": "The baraita on the road speaks of keriat hagever in terms of a rooster",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "טהור מכלל שהוא טמא"
+   },
+   "problem": "A sentence about the first topic's rooster baraita is appended to the miracles takeaway.",
+   "fix": "Delete the appended sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "(Rav, as The Gemara states)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אף רגליו ניטלים מעל הארץ"
+   },
+   "problem": "Feet leaving the ground and four cubits between worshippers are Rashi's, not stated by Rav or the Gemara.",
+   "fix": "(Rav, as Rashi explains)"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 / S1 ruling not on page",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ואמר אביי מוראה ונוצה"
+   },
+   "problem": "Abaye only reports what was swallowed; there is no dispute or ruling.",
+   "fix": "(empty)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 314,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The 20b background can only be checked against the context lines shown."
+ ]
+}
