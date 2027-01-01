@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-67a-c6",
+ "daf": "67a",
+ "pageReading": "Lines 1-13: end of an objection from 66b; Rav Yosef says a beam keeps its name (baraita on tzela'ot and ubbim); Rabbi Zeira says a reversible change of name is no change; objection from the duct and a mikveh, answered by drawn water being rabbinic and by vessel status while detached. Lines 14-18: objection from a baraita on thieves' consecration, terumah and tithes, answered by change of name. Lines 18-25: Rav Chisda in Rabbi Yonatan's name derives that change acquires from 'asher gazal'; other version that it does not. Lines 25-26: Ulla derives that ye'ush does not acquire from Malachi; cut off. Line 27 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "it invalidates it, because of drawn water. \"He attached it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "צלעות הבית והעובים"
+   },
+   "problem": "The English of this line belongs to Rashi line 12; the Hebrew is about the verse on the tzela'ot and ubbim.",
+   "fix": "\"The tzela'ot of the house and the ubbim\" - it is a verse, written about the Temple. \"The maltetin\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "it is a verse, written about the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פסלו משום מים שאובין"
+   },
+   "problem": "The English of this line belongs to Rashi line 1; the Hebrew says it is invalid because of drawn water.",
+   "fix": "it invalidates it, because of drawn water. \"He attached it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "it is a vessel; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לאו כלי הוא"
+   },
+   "problem": "Rashi says it is not a vessel.",
+   "fix": "it is not a vessel; rather,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "it is permitted to benefit from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ואסור ליהנות"
+   },
+   "problem": "Rashi says it is forbidden to benefit.",
+   "fix": "and it is forbidden to benefit from it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan, in the name of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רב חסדא א\"ר יונתן"
+   },
+   "problem": "The chain is reversed: Rav Chisda reports it in the name of Rabbi Yonatan.",
+   "fix": "Rav Chisda, in the name of Rabbi Yonatan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda, in the name of Rabbi Yonatan, in another version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "האי אשר גזל מיבעי"
+   },
+   "problem": "This objection to the first derivation is the Gemara's own question, and the other version only begins at ואיכא דאמרי on line 22.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is so even if the father swore falsely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "נשבע אביו לשקר"
+   },
+   "problem": "The point about a father who swore falsely and the liability for the principal is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that this is so even if the father swore falsely, but that the verse does make the son liable for the principal."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 liable/exempt reversed",
+   "quote": "the verse does make him exempt for the principal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אבל אקרן מחייב"
+   },
+   "problem": "Rashi says the verse makes the son liable for the principal.",
+   "fix": "the verse does make him liable for the principal"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rabbi Yonatan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא"
+   },
+   "problem": "The page gives two opposite versions of Rabbi Yonatan's view and rules on neither; the write-up's own resolution says it is not decided.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי"
+   },
+   "problem": "The beam gets two answers, Rav Yosef's and Rabbi Zeira's.",
+   "fix": "there are two answers, Rav Yosef's and Rabbi Zeira's"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three ducts look the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "קבעו ולבסוף חקקו"
+   },
+   "problem": "The baraita has two cases of the duct, not three.",
+   "fix": "The two ducts look the same in the end."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Ulla learns that ye'ush does not acquire from the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר עולא מניין ליאוש"
+   },
+   "problem": "Ulla's teaching is on lines 25-26, outside this topic (lines 14-18), and is not part of this discussion.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 281,
+  "rashiLinesChecked": 24,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

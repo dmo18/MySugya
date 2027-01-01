@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-67a-c5",
+ "daf": "67a",
+ "pageReading": "Lines 1-4: end of the objection from the beam (from 66b); Rav Yosef: a beam keeps its name, with a baraita on Ezekiel; Rabbi Zeira: a reversible change of name is no change. 5-13: objection from the duct baraita (hollowed then attached invalidates a mikveh, attached then hollowed does not); answer: drawn water is rabbinic; the first duct was a vessel while detached. 14-18: baraita that the consecration, terumah and tithes of a thief, robber and forcer are valid, objected (Rashi: shows ye'ush acquires); answer: a change of name. 18-22: Rav Chisda in the name of Rabbi Yonatan: a change acquires, from \"that he robbed\"; that phrase excludes a fifth for the father's robbery; learn two. 22-25: other version, a change does not acquire. 25-27: Ulla, ye'ush does not acquire, from Malachi; robbed like lame, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "it is solid ground. \"Drawn water\" - the rule",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "פתחי חלונות ופתחין ובמקום חורי קיבוע הקורות"
+   },
+   "problem": "The English belongs to another Rashi line (14). This line speaks of the openings of windows and doorways and the holes where the beams are fixed, and opens the lemma about the beams.",
+   "fix": "the openings of windows and doorways, and at the place of the holes where the beams are fixed. \"These are the beams\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the openings of windows and doorways, and at the place of the holes where the beams are fixed",
+   "hebrew": {
+    "src": "r",
+    "lines": 14,
+    "quote": "ארעא סמיכתא היא"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says that the duct is solid ground and opens the lemma on drawn water.",
+   "fix": "it is solid ground. \"Drawn water\" - the rule"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P7",
+   "quote": "this is the reason that it is acquired through a change",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "היינו טעמא דלא מקניא בשינוי"
+   },
+   "problem": "Rashi says the reason it is NOT acquired through a change of name; the \"not\" is missing.",
+   "fix": "this is the reason that it is not acquired through a change"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "it is permitted to benefit from it",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "ואסור ליהנות"
+   },
+   "problem": "Rashi says it is forbidden to benefit from it.",
+   "fix": "and it is forbidden to benefit from it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "For the beam there are three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי"
+   },
+   "problem": "There are two answers for the beam, Rav Yosef's and Rabbi Zeira's, as the sentence itself lists.",
+   "fix": "For the beam there are two answers, Rav Yosef's and Rabbi Zeira's."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three ducts look the same in the end",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "קבעו ולבסוף חקקו אינו"
+   },
+   "problem": "The baraita has two ducts: hollowed out then attached, and attached then hollowed out.",
+   "fix": "The two ducts look the same in the end."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מריש שמו עליו"
+   },
+   "problem": "The answer that a beam keeps its name is Rav Yosef's, not Rabbi Zeira's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ותניא צינור שחקקו ולבסוף קבעו"
+   },
+   "problem": "The source is introduced with ותניא: it is a baraita, as the next step and the other fields say.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Yosef's view is the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אמר רב יוסף מריש שמו עליו"
+   },
+   "problem": "No line on the page rules between Rav Yosef and Rabbi Zeira or states a halacha here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     22
+    ],
+    "quote": "אמר רב חסדא א\"ר יונתן מניין לשנוי"
+   },
+   "problem": "The attribution is reversed: Rav Chisda says it in the name of Rabbi Yonatan, in both versions (the page summary has it right).",
+   "fix": "Rav Chisda, in the name of Rabbi Yonatan (in every one of these fields)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rabbi Zeira says that a change that can go back to its original state, where the change is one of name, is not a change.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי החוזר לברייתו"
+   },
+   "problem": "Rabbi Zeira's statement stands on lines 3-4, in the first topic. It is no part of this derivation on lines 18-25.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "the verse does make him exempt for the principal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אבל אקרן מחייב ליה קרא"
+   },
+   "problem": "Rashi says the verse makes the son liable for the principal. It also contradicts step 3 of the topic.",
+   "fix": "Rashi explains that the verse does make him liable for the principal."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 410,
+  "rashiLinesChecked": 24,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether Rav Yosef is the one whose view on ye'ush is attacked at line 14 (shown English): not on this page."
+ ]
+}

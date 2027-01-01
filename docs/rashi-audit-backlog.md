@@ -24,7 +24,7 @@ from the baseline.
 
 <!-- rashi-status-summary:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit) -->
 - Current VERSION: 15.1019
-- Generated from commit: 0942bd9b (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
+- Generated from commit: aec797df (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
 - Total scaffold-debt entries (all rules, current inventory): 0
 - Unique affected daf: 0
 - Tracked daf in status table: 93 (93 resolved, 0 open)
@@ -64,99 +64,99 @@ Context on the two rule families tracked in the table:
 <!-- scaffold-status-table:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit rows) -->
 | daf | contaminated | total | severity | task recommendation | status | last verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0942bd9b |
-| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0942bd9b |
-| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 0942bd9b |
-| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0942bd9b |
-| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0942bd9b |
-| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0942bd9b |
-| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 0942bd9b |
-| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 0942bd9b |
+| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | aec797df |
+| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | aec797df |
+| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | aec797df |
+| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | aec797df |
+| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | aec797df |
+| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | aec797df |
+| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | aec797df |
+| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | aec797df |
+| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | aec797df |
+| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | aec797df |
+| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | aec797df |
+| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | aec797df |
+| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | aec797df |
+| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | aec797df |
+| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | aec797df |
+| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | aec797df |
+| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | aec797df |
+| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | aec797df |
+| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | aec797df |
+| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | aec797df |
+| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | aec797df |
+| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | aec797df |
+| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | aec797df |
+| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | aec797df |
+| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | aec797df |
+| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | aec797df |
+| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | aec797df |
+| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | aec797df |
+| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | aec797df |
+| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | aec797df |
+| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | aec797df |
+| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | aec797df |
+| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | aec797df |
+| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | aec797df |
+| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | aec797df |
+| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | aec797df |
+| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | aec797df |
+| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | aec797df |
+| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | aec797df |
+| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | aec797df |
+| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | aec797df |
+| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | aec797df |
+| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | aec797df |
+| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | aec797df |
+| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | aec797df |
+| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | aec797df |
+| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | aec797df |
+| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | aec797df |
+| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | aec797df |
+| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | aec797df |
+| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | aec797df |
+| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | aec797df |
+| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | aec797df |
+| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | aec797df |
+| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | aec797df |
+| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | aec797df |
+| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | aec797df |
+| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | aec797df |
+| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | aec797df |
+| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | aec797df |
+| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | aec797df |
+| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | aec797df |
+| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | aec797df |
+| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | aec797df |
+| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | aec797df |
+| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | aec797df |
+| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | aec797df |
+| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | aec797df |
+| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | aec797df |
+| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | aec797df |
+| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | aec797df |
+| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | aec797df |
+| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | aec797df |
+| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | aec797df |
+| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | aec797df |
+| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | aec797df |
+| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | aec797df |
+| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | aec797df |
+| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | aec797df |
+| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | aec797df |
 <!-- scaffold-status-table:end -->
 
 The remediation campaign runs one daf per PR (order and per-batch bounds in
