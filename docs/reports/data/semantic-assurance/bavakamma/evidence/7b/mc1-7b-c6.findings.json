@@ -1,0 +1,359 @@
+{
+ "reviewId": "mc1-7b-c6",
+ "daf": "7b",
+ "pageReading": "L1-6: the Master's case continued: not even a little? Nisan expensive, Tishrei cheap, he needs money, up to half. L6-9: (Abaye) damages: best land at today's price; other land at the later price. L9-13: R. Acha bar Yaakov objects; L13-17: compare to creditor. L17-21: R. Acha son of R. Ika objects (locks door); L21-26: compare to ketubah. L26-30: still difficult; Rava: best of whatever; but 'his field'; R. Pappa and R. Huna: all is best except land. L30-35: R. Shmuel bar Abba asks R. Abba: own or world's; for R. Akiva; he answers. L35-40: objection from baraita on collection, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "Rashi explains that his lands are worth three hundred zuz.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שוות קרקעותיו מאתים"
+   },
+   "problem": "Rashi says two hundred zuz; the field also says he is filled up to three hundred.",
+   "fix": "two hundred zuz, both times"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "his lands are worth three hundred zuz",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שוות קרקעותיו מאתים"
+   },
+   "problem": "Rashi says two hundred zuz.",
+   "fix": "his lands are worth two hundred zuz"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "complete it for him up to three hundred zuz",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "משלימין לו עד מאתים"
+   },
+   "problem": "Rashi says they complete it up to two hundred.",
+   "fix": "up to two hundred zuz"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three hundred zuz decides who is poor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "משלימין לו עד מאתים"
+   },
+   "problem": "The threshold in Rashi is two hundred zuz throughout.",
+   "fix": "two hundred zuz (all four places in the field)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Abaye (continued from 7a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואמר מר עלה לא צריכא"
+   },
+   "problem": "These lines continue the Master's explanation begun on line 2; Abaye's own application starts at 'והכא נמי' on line 6.",
+   "fix": "The Master",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, ruling not on the page",
+   "quote": "The halacha is in accordance with Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מכל מקום קשיא"
+   },
+   "problem": "The page states no ruling; Abaye's explanation is objected to twice and the difficulty is answered another way.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "speakers reversed",
+   "quote": "Rav Acha bar Yaakov said that one who was harmed and asks for middle land takes it only at the later, expensive price. Abaye objects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "The view is Abaye's and Rav Acha bar Yaakov objects to it; the field reverses them, and gives the creditor comparison to Abaye.",
+   "fix": "Abaye said ... Rav Acha bar Yaakov objects ... He (Rav Acha bar Yaakov) compares it to a creditor."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רב אחא בר יעקב אי איכא"
+   },
+   "problem": "The objection and the creditor comparison are Rav Acha bar Yaakov's.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "speakers reversed",
+   "quote": "He objects to Rav Acha bar Yaakov, who said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "Rav Acha bar Yaakov is the objector, not the one objected to.",
+   "fix": "Rav Acha bar Yaakov objects to Abaye's explanation that one who was harmed ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "speakers reversed",
+   "quote": "Abaye agrees with Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "The rule is Abaye's own and Rav Acha bar Yaakov objects to it; the correction says Abaye objects.",
+   "fix": "Misconception: Rav Acha bar Yaakov accepts Abaye's rule for one who was harmed. Correction: he objects ..."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim from outside the topic's range",
+   "quote": "Rabbi Abba says that \"the best\" is measured by the person's own land.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רחמנא אמר מיטב שדהו"
+   },
+   "problem": "The last two sentences belong to lines 30 to 40 (topic 4), not to lines 9 to 26.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim from outside the topic's range",
+   "quote": "Abaye says that today's low price goes with taking what the law gives.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "שקול כדהשתא ואי לא שקיל"
+   },
+   "problem": "The last two sentences restate topic 1 (lines 7 to 9) and are not in lines 30 to 40.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "in the Mishnah?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "איתיביה אין לו אלא"
+   },
+   "problem": "The text is a baraita brought as an objection (and the topic itself calls it a baraita), not a Mishnah.",
+   "fix": "in the baraita?"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "And he is rich, since for everyone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ועשיר לא הוי"
+   },
+   "problem": "Rashi says he is not rich.",
+   "fix": "And he is not rich, since for everyone"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "this does not refer to a poor person but to any person who needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "לא מצי למכפייה"
+   },
+   "problem": "This English belongs to Rashi line 37; line 19 says 'want to give me from the best land, he cannot force him'.",
+   "fix": "want to give me from the best land\", he cannot force him,"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "want to give me from the best land\", he cannot force him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "לאו אעני קאי"
+   },
+   "problem": "This English belongs to Rashi line 19; line 37 says it does not refer to a poor person but to any person who needs.",
+   "fix": "this does not refer to a poor person but to any person who needs"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "we do go by the best of the one who was harmed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "דלא אזלינן בתר מיטב דניזק"
+   },
+   "problem": "Rashi says we do NOT go by the best of the one who was harmed.",
+   "fix": "that we do not go by the best of the one who was harmed"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 391,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "7a beyond the context lines",
+  "Gittin references cited by Rashi"
+ ]
+}
