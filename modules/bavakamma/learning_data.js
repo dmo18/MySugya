@@ -148203,7 +148203,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "\"Like one that killed her\"",
             speaker: "Abaye (continued from 40b)",
-            text: "One might have thought that the ox is like one that killed her. The teaching tells us that this is not so.",
+            text: "One might have thought that the ox is like one that killed her. The teaching tells us that this is not so. Rashi explains that Abaye speaks of an ox that did not kill the woman; if it had killed her, the owner would pay kofer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148430,7 +148430,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Both are liable to death",
             speaker: "Mishnah",
-            text: "This one and that one are liable to death. Rashi explains that for a tam too the verse says \"it shall surely be stoned\".",
+            text: "Both the mu'ad and the tam are liable to death. Rashi explains that for a tam too the verse says \"it shall surely be stoned\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148460,7 +148460,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A slave or a maidservant",
             speaker: "Mishnah",
-            text: "If it gored a slave or a maidservant, he gives thirty sela, whether the slave was worth a hundred maneh or worth only one dinar.",
+            text: "If it gored a slave or a maidservant, the owner of the ox gives thirty sela, whether the slave was worth a hundred maneh or worth only one dinar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148483,7 +148483,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "Since the owner of a tam is exempt, nothing happens to the ox either.",
-            correction: "The exemption is from kofer. The Mishnah says that this one and that one are liable to death."
+            correction: "The exemption is from kofer. The Mishnah says that both the mu'ad and the tam are liable to death."
           }
         ],
         relatedSugyot: [
@@ -148631,7 +148631,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "How can there be a mu'ad?",
             speaker: "Gemara",
-            text: "Since we kill the ox while it is a tam, how can you find a mu'ad?",
+            text: "Since we put an ox to death for killing a person while it is still a tam, how can you find a mu'ad that killed a person?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148715,7 +148715,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "From animals to a person?",
             speaker: "Gemara",
-            text: "Is an ox that is mu'ad for animals mu'ad for a person?",
+            text: "Is an ox that is mu'ad for animals mu'ad for a person? Rashi notes that this is said in astonishment: surely it is not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148787,7 +148787,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "From a tereifah to a healthy person?",
             speaker: "Gemara",
-            text: "Is an ox that is mu'ad for a tereifah mu'ad for a healthy person?",
+            text: "Is an ox that is mu'ad for a tereifah mu'ad for a healthy person? Rashi notes that this too is said in astonishment.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148844,7 +148844,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Warning the ox or the man",
             speaker: "Gemara",
-            text: "This is well if we need to make the ox mu'ad. But if we need to warn the man, he can say, \"I did not know\". The answer: it is a case where they say that each time his ox killed, he was standing by it.",
+            text: "This is well if we need to make the ox mu'ad: Rashi explains that it did gore three times on three days. But if we need to warn the man, the owner can say, \"I did not know\". Rashi explains that he means the first two gorings: the refuting witnesses misled him, so he did not know to guard the ox. The answer: it is a case where those same refuting witnesses say that each time his ox killed, he was standing by it. Rashi explains that they testified that he was standing by it and saw its gorings.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148871,7 +148871,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "They recognize the owner, not the ox",
             speaker: "Ravina",
-            text: "It is a case where they recognize the owner of the ox but do not recognize the ox. Rashi explains that this is why it was not stoned for the first two, and at the third it was recognized.",
+            text: "It is a case where the witnesses recognize the owner of the ox but do not recognize the ox. Rashi explains that this is why it was not stoned for the first two, and at the third it was recognized.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -148892,7 +148892,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Guard the whole herd",
             speaker: "Gemara",
-            text: "What could the owner have done? He is liable because they say to him: you have a goring ox in your herd, and you should have guarded your whole herd.",
+            text: "What could the owner have done? Rashi explains the question: why do you make him liable for kofer? He is liable because they say to him: you have a goring ox in your herd, and you should have guarded your whole herd.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -149164,7 +149164,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps the verse is about a stoned ox",
             speaker: "Gemara",
-            text: "From where do we know that \"its flesh shall not be eaten\" is about an ox slaughtered after its verdict? Say that such an ox may be eaten, and that the verse is about an ox that was stoned, and forbids benefit from it. This would follow Rabbi Abbahu.",
+            text: "From where do we know that \"its flesh shall not be eaten\" is about an ox slaughtered after its verdict? Say that such an ox may be eaten, and that the verse is about an ox that was stoned, and forbids benefit from it. This would follow Rabbi Abbahu. The baraita learned the ban on benefit from \"clear\", but Rashi explains that in this question \"clear\" is needed for another teaching, about half kofer and about payment for unborn children.",
             sourceRefs: [
               {
                 sourceType: "gemara",
