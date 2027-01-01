@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-21b-c4",
+ "daf": "21b",
+ "pageReading": "L1: obligation to redeem. L2-8: baraita \"may redeem him\" thrice; nearest first. L8-12: pierced slave sources. L12-32: implements, earlobe, kelal/ribui, large awl. L32-41: priest slave: blemish, maidservant, Rav vs Shmuel, R. Nachman proof. L41-53: priest and captive, two versions; baraita on the verse, unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel bar Rav Sheila",
+   "problem": "The answer from \"he shall return to his family\" is given by Rabba bar Rav Sheila.",
+   "fix": "Rabba bar Rav Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אמר רבה בר רב שילא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "problem": "The one who forbids, whose house Rav Anan studied in, is Shmuel, not Rabba.",
+   "fix": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רב אמר מותר ושמואל אמר אסור"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "Read as an amplification, a restriction and an amplification, it includes everything except a caustic substance.",
+   "problem": "The redemption topic appends the piercing-tool readings from lines 23 to 30, which are unrelated to it.",
+   "fix": "Delete the two \"Read as\" sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "מאי מיעט מיעט סם"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "after it accepts its first suggestion",
+   "problem": "The Gemara rejects the first suggestion (\"no\").",
+   "fix": "after it rejects its first suggestion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לא בתי חצרים ושדה אחוזה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Nachman bar Yitzchak's view is the halacha.",
+   "problem": "The amud states no such ruling; Rav Nachman only explains what the words teach.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רב נחמן בר יצחק לקרוב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah asks what may be used for piercing",
+   "problem": "This is a baraita (תנו רבנן), not a Mishnah.",
+   "fix": "A baraita asks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "תנו רבנן מרצע אין לי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "problem": "There are two versions of the dispute, not three.",
+   "fix": "two versions; \"Version two: it is about the first.\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "בביאה שניה כ\"ע לא פליגי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Shmuel",
+   "problem": "\"At the time of captivity\" is the baraita's teaching, not Rav and Shmuel's.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ת\"ר וראית בשביה בשעת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"Did you play with game pieces\" - you did not turn",
+   "problem": "The line says \"I have included for you; therefore even had it not generalized again\"; the English is line 48's (swapped).",
+   "fix": "I have included for you. Therefore, even if it had not generalized again,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כללתי לך הילכך אפילו לא חזר וכלל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "I have included for you. Therefore, even if it had not generalized again",
+   "problem": "The line explains \"did you play with game pieces - you did not turn\"; the English is line 32's.",
+   "fix": "\"Did you play with game pieces\" - you did not turn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "באיסקונדרי איטלליתו. לא הטיתם"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "that he may put a caustic substance on his ear",
+   "problem": "Rashi says he may not put a caustic substance on his ear.",
+   "fix": "that he may not put a caustic substance on his ear and make a hole in it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "שלא יתן סם על אזנו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is permitted [to marry] a convert",
+   "problem": "Rashi says a priest is forbidden to marry a convert.",
+   "fix": "he is forbidden [to marry] a convert",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "אסור בגיורת שהיתה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 260,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": []
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "21b",
- "candidateFingerprint": "42a130c513cad10921c42750902feef6f5199aada777ffdbd6d533cfcd124ed0",
+ "candidateFingerprint": "42adce364a2002cbc4f66e8c88a19e91ea5eba1a77ea8a1a4d69c9da332e8a0a",
  "layerFingerprints": {
-  "writeup": "9354448c6870bc03cd3a16a15b8a3adcd6a0b4baa274465c9c5a87af28ca89dd",
+  "writeup": "04be1a60ce02d0b65099c0c4d302ca2e7bce2bd816cb05db0b39e07e91a8b022",
   "rashiEn": "1c8746231a092cdc61960bf92c6c78d5607e6539d7726daf5c8c9adbc1686905",
   "rashiLink": "24415ef98f5d01c240b19be79364b5c5622acf109933ddcbc3fe730b1f7bdf09",
   "segmentEn": "b94a915b84b5f88971ff6f34829f2cec9c277e44930780197e4ba7e8e74c56b5",
@@ -127,16 +127,83 @@
     "handback": "0eb5b45b6ea65524cd8180f4f8203752a443f6268d2d7c9129a6b94b2377fb5b"
    },
    "ledgerEntries": 439,
-   "ledgerClaims": 575,
+   "ledgerClaims": 575
+  },
+  {
+   "reviewId": "mc1-21b-c3",
+   "contextId": "a28cd58cd2c1c86eb",
+   "role": "confirmation",
+   "candidateFingerprint": "42adce364a2002cbc4f66e8c88a19e91ea5eba1a77ea8a1a4d69c9da332e8a0a",
+   "reviewerModel": "opus",
+   "agentId": "a28cd58cd2c1c86eb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "88867b1934838e4f1ed44c0c76f9ab34833b5fdec5061ffafb3bcc588d2cb2cb",
+    "handback": "71664828ba5ee0bf195b98d2c42909528e02403edba06a555b5484ebd349a72b",
+    "key": "9eb1c7c518ae7a615780e95a7d042acdf4491c1b2a095c0ba780c1e67b73b793"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-c4",
+   "contextId": "a2839f01ac68faf95",
+   "role": "confirmation",
+   "candidateFingerprint": "42adce364a2002cbc4f66e8c88a19e91ea5eba1a77ea8a1a4d69c9da332e8a0a",
+   "reviewerModel": "sonnet",
+   "agentId": "a2839f01ac68faf95",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2d8234d1c8552c2ae0a304bd550b62a3e3c4f111953fe8acbc5a8117ac78b41d",
+    "handback": "fb45c547d2b603ca581d2181298e5bbfc1d902513eb3c055da1ffea229d41fdd",
+    "key": "502bfc2e84d2c2ae65b749f836b07b4eb9f6cf607e08c49c18ea14897db8343f"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-l2",
+   "contextId": "adb5114b33816b63e",
+   "role": "ledger",
+   "candidateFingerprint": "42adce364a2002cbc4f66e8c88a19e91ea5eba1a77ea8a1a4d69c9da332e8a0a",
+   "reviewerModel": "sonnet",
+   "agentId": "adb5114b33816b63e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9f6b94a92bd31d83bae3030da5a3c6b1db86ebe4de93bbe8eaab1c70bb5bf5c2",
+    "handback": "1a7bb9cd9f905134cf0eb2b17ff98c26e2e9f4051c1c143bcdb283bd3f9709e1"
+   },
+   "ledgerEntries": 439,
+   "ledgerClaims": 531,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "375c66447da26504ea8de93d25d7dc4f96aa3207057633cd49fdb5e77ff47315",
- "independentRulingsSha256": "a4169f8fc70a30ee4fe08d0d406703ded0b02960a777fcea788dd594a931e204",
+ "adjudicationSha256": "618eb51fd67c000de085ad7758897e06cbce56c3480d42ed0757898e4f2c0185",
+ "independentRulingsSha256": "7e0748f1d087b67c93dbdc09cafa2832a773bb129377539a7d272810db2bf87b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-21b-d1 F14"
@@ -152,6 +219,7 @@
  ],
  "notes": [
   "Versions without a claim ledger are named by the digest of their stored packet.",
-  "The claim ledger auditor said it ran one text search in scripts/measured_cert.py and kept helper files outside its folder."
+  "The claim ledger auditor said it ran one text search in scripts/measured_cert.py and kept helper files outside its folder.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: which redemption the verse makes an obligation, why a priest who was pierced cannot return to his standing, what Rav Nachman's remark means, and Rashi's reasons for each side about a priest and a captive woman."
  ]
 }
