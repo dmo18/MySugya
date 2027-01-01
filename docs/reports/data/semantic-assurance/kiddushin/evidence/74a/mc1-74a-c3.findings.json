@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-74a-c3",
+ "daf": "74a",
+ "pageReading": "Lines 1-3: the Gemara asks about the seller (from 73b): see who paid; answer: he took from both and it is unknown which was willing. 3-6: baraita: a judge is believed who won while the litigants stand before him. 7-8: Gemara: see who holds the verdict; the documents were torn; judge again; it was judges' discretion. 9-12: Rav Nachman: midwife at once, mother seven days, father always, from yakir. 12-15: Rabbi Yehuda extends the father's word to ben gerusha/chalutza; Sages disagree. 15-24: Abba Shaul's beduki: mother examined and believed, like Rabban Gamliel, already taught in the Mishnah (RG and Rabbi Eliezer against Rabbi Yehoshua; Shmuel rules like RG). 24-28: one for her, one for her daughter; good for only one opinion. 28-32: Abba Shaul goes further, even where most are unfit; Rava rules like him. 32-37: Mishnah: those barred may marry each other; Rabbi Yehuda forbids; Rabbi Eliezer permits only definite with definite; doubtful are shetuki, asufi, Kuti. 37-47: who are they, and what does Rabbi Yehuda forbid; not definite with doubtful (that is Rabbi Eliezer's view), not convert with mamzeret; Rav Yehuda begins and the page ends.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "for they have yet left there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שעדיין לא יצאו משם"
+   },
+   "problem": "Rashi says the litigants have NOT yet left; the negative was lost, which reverses the reason the judge remembers.",
+   "fix": "to remember, for they have not yet left there since their case was finished and he says,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses meaning",
+   "quote": "so-and-so is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "איש פלוני חייב"
+   },
+   "problem": "חייב is liable, not exempt.",
+   "fix": "\"So-and-so is in the right, so-and-so is liable.\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another Rashi line",
+   "quote": "Rabban Gamliel, who believed her only about herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "זכותא מאן נקט. ביד איזהו מהם"
+   },
+   "problem": "The line asks which litigant holds the favorable verdict. The English is that of Rashi 34, about Rabban Gamliel and the mother.",
+   "fix": "who is holding the favorable verdict\" - in the hand of which of them is"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another Rashi line",
+   "quote": "who is holding the favorable verdict",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דלא האמינה אלא לעצמה"
+   },
+   "problem": "The line says Rabban Gamliel believed her only about herself. The English is that of Rashi 8, about the judge's verdict.",
+   "fix": "her fit\" - Rabban Gamliel, who believed her only about herself,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 73b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא צריכא דקריע זכותייהו וניהדר ונידיינינהו"
+   },
+   "problem": "\"Let him judge them again\" is the Gemara's Aramaic follow-up question on its own answer, not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that such a judgment does not depend on a reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בדין שאינו תלוי בטעם"
+   },
+   "problem": "The Gemara says only \"shuda dedayanei\". That it does not depend on a reason is Rashi's explanation, as the other fields say.",
+   "fix": "Rashi explains that such a judgment does not depend on a reason"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabban Gamliel and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "רבן גמליאל ור' אליעזר אומרים נאמנת"
+   },
+   "problem": "The Mishnah's two who believe her are Rabban Gamliel and Rabbi Eliezer. Shmuel is the later amora who rules on the dispute.",
+   "fix": "Rabban Gamliel and Rabbi Eliezer"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer rules like Rabban Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ואמר רב יהודה אמר שמואל הלכה כרבן גמליאל"
+   },
+   "problem": "The ruling is Shmuel's, reported by Rav Yehuda. Rabbi Eliezer is a party in the Mishnah.",
+   "fix": "Shmuel rules like Rabban Gamliel"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda, in the name of Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואמר רב יהודה אמר שמואל"
+   },
+   "problem": "Rav Yehuda reports Shmuel, not Rabbi Eliezer.",
+   "fix": "Rav Yehuda, in the name of Shmuel"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content from outside the topic's range",
+   "quote": "A judge is believed to say whom he found in the right while the litigants are standing before him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "נאמן דיין לומר לזה זכיתי"
+   },
+   "problem": "This sentence belongs to topic 1 (lines 3 to 6). Nothing in the Mishnah on lines 32 to 37 speaks of a judge.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "since Rabbi Eliezer is the one who permits definite with doubtful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ודאן בספיקן וספיקן בספיקן אסור"
+   },
+   "problem": "Rabbi Eliezer forbids definite with doubtful; that is why Rabbi Yehuda is taken not to forbid it. \"Permits\" reverses the ruling and the inference.",
+   "fix": "since Rabbi Eliezer is the one who forbids definite with doubtful"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three separate questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ותו ר' יהודה אוסר אהייא"
+   },
+   "problem": "There are two questions: who \"all who are forbidden\" are, and what Rabbi Yehuda forbids. The field itself lists only two.",
+   "fix": "two separate questions"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר רב יהודה הכי"
+   },
+   "problem": "No ruling stands on these lines, and the topic's own resolution says the questions are left open on this page.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-074a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "result from <b>an uncertainty</b> to marry <b>with those</b> with <b>definite</b> flaws, <b>and</b> it is prohibited",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-074a-l40",
+    "quote": "וַדָּאָן בִּסְפֵיקָן, וּסְפֵיקָן בִּסְפֵיקָן"
+   },
+   "problem": "The Gemara's quotation here leaves out \"doubtful with definite\", but the English gives it in bold as translated text. The ruling itself stands in the Mishnah, so the meaning is not affected.",
+   "fix": "Omit the clause or set it without bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 664,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}
