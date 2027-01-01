@@ -220609,14 +220609,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "David would not drink: what do the verses mean for each view?",
-          whats: "The Gemara tests the view that David was asking about something concealed in a fire. Why, on this view, are the verses needed? The answer is that he was asking about something concealed and also about one of the other two questions. Next comes \"and he would not drink them\". On the other two explanations, David was saying that since there is a prohibition, he does not want it. On the view that he asked about something concealed, what he was sent was a tradition, so what did he refuse? The Gemara answers that he did not say the words in their names, since he had received from the court of Shmuel of Ramah that a halacha is not said in the name of anyone who gives himself over to die for words of Torah. Finally, \"and he poured them out to God\" means, on the other two explanations, that he acted for the sake of Heaven, and on this view, that he said the words in the name of the tradition.",
+          whats: "The Gemara tests the view that David was asking about something concealed in a fire. Why, on this view, are the verses needed? The answer is that he was asking about something concealed and also about one of the other two questions. Next comes \"and he would not drink them\". On the other two explanations, David was saying that since there is a prohibition, he does not want it. On the view that he asked about something concealed, what he was sent was a tradition, so what did he refuse? The Gemara answers that he did not say the words in the names of those who gave themselves over for them, since he had received from the court of Shmuel of Ramah that a halacha is not said in the name of anyone who gives himself over to die for words of Torah. Finally, \"and he poured them out to God\" means, on the other two explanations, that he acted for the sake of Heaven, since, as Rashi explains, the prohibition is for an ordinary person. On this view it means that he said the words in the name of the tradition.",
           hint: "If David was sent a tradition of law, what does it mean that he \"would not drink\"?"
         },
         learning: {
           learnerQuestion: "How do the words \"he would not drink them\" and \"he poured them out to God\" fit each explanation of what David asked?",
           coreTension: "If there is a prohibition, David can say that he does not want it. If he was sent a tradition about something concealed in a fire, it is hard to see what he refused.",
           coreMove: "For the view that David asked about something concealed in a fire, the Gemara explains both phrases as being about whose name the words were said in: not in their names, but in the name of the tradition.",
-          resolution: "Each view has its own reading of the verses. On the two other explanations David declined because of the prohibition and acted for the sake of Heaven. On the view of something concealed in a fire, he did not say the words in their names and said them in the name of the tradition.",
+          resolution: "Each view has its own reading of the verses. On the two other explanations David declined because there is a prohibition, and so he acted for the sake of Heaven. Rashi explains that the prohibition is for an ordinary person. On the view of something concealed in a fire, he did not say the words in their names and said them in the name of the tradition.",
           takeaway: {
             type: "conceptual",
             text: "On the view that David asked about something concealed in a fire, \"he would not drink\" and \"he poured them out to God\" describe how he passed on the words: not in their names, but in the name of the tradition."
@@ -220645,7 +220645,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Why are the verses needed?",
             speaker: "Gemara (continued from 60b)",
-            text: "According to the one who says that he was asking about something concealed in a fire, why did he need the verses?",
+            text: "According to the one who says that he was asking about something concealed in a fire, why did he need the verses? The background to this topic tells which verses these are.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -220681,7 +220681,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"He would not drink\" fits these two",
             speaker: "Gemara",
-            text: "According to the one who says these two explanations, this is why it is written, \"and he would not drink them\". He said: since there is a prohibition, it does not please me.",
+            text: "According to the one who says these two explanations, the other two accounts of what David asked, this is why it is written, \"and he would not drink them\". He said: since there is a prohibition, it does not please me.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -220723,7 +220723,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "He did not say it in their names",
             speaker: "Gemara",
-            text: "It means that he did not say the words in their names. He said: this is what I have received from the court of Shmuel of Ramah: whoever gives himself over to die for words of Torah, a halacha is not said in his name.",
+            text: "It means that he did not say the words in the names of those who gave themselves over for them. He said: this is what I have received from the court of Shmuel of Ramah: whoever gives himself over to die for words of Torah, a halacha is not said in his name.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -220800,7 +220800,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from the previous amud (60b): David longed for water from the well of Bethlehem, and three warriors broke through the Philistine camp and drew it. The Gemara asks what question of law David had. Rava, in the name of Rav Nachman, says that he asked about something concealed in a fire. Rav Huna says that he asked whether a person may save himself with another's property, about stacks of barley where Philistines were hiding. A third opinion says that he asked about taking barley of Jews to feed his animals and repaying with lentils of the Philistines. One verse speaks of a field full of lentils and another of a field full of barley."
+          "Background from the previous amud (60b): David longed for water from the well of Bethlehem, and three warriors broke through the Philistine camp and drew it. The Gemara asks what question of law David had. Rava, in the name of Rav Nachman, says that he asked about something concealed in a fire. Rav Huna says that he asked whether a person may save himself with another's property, about stacks of barley where Philistines were hiding. A third opinion says that he asked about taking barley of Jews to feed his animals and repaying with lentils of the Philistines. One verse speaks of a field full of lentils and another of a field full of barley. These are the verses that the first question of this amud is about. On both of the last two questions David was answered that the act is forbidden, but that a king breaks through to make himself a way and no one stops him."
         ],
         misconceptions: [
           {
@@ -220880,7 +220880,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A fire that crossed a fence four cubits high",
-          whats: "The Mishnah teaches that if a fire crossed a fence four cubits high, a public road or a river, he is exempt. The Gemara asks from a baraita, which says that if it crossed a fence four cubits high he is liable. Rav Pappa answers that the two Tannaim count in different directions. Our Tanna counts from above downward: six cubits exempt, five exempt, until four, exempt. The Tanna of the baraita counts from below upward: two cubits liable, three liable, until four, liable. Rashi explains that both agree that at four cubits he is exempt. Rava says that the exemption at four cubits holds even in a field of thorns, and Rav Pappa adds that the four cubits are measured from the top of the thorns upward.",
+          whats: "The Mishnah teaches that if a fire crossed a fence four cubits high, a public road or a river, the one who lit it is exempt. The Gemara asks from a baraita, which says that if it crossed a fence four cubits high he is liable. Rav Pappa answers that the two Tannaim count in different directions. Our Tanna counts from above downward: six cubits exempt, five exempt, until four, exempt. The Tanna of the baraita counts from below upward: two cubits liable, three liable, until four, liable. Rashi explains that both agree that at four cubits he is exempt. Rava says that the exemption at four cubits holds even in a field of thorns, and Rav Pappa adds that the four cubits are measured from the top of the thorns upward.",
           hint: "If the Mishnah says exempt and the baraita says liable for a fence of the same height, can both be right?"
         },
         learning: {
@@ -220916,7 +220916,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Fence, public road or river",
             speaker: "Mishnah",
-            text: "If a fire crossed a fence that is four cubits high, or a public road, or a river, he is exempt. Rashi explains that a public road is sixteen cubits.",
+            text: "If a fire crossed a fence that is four cubits high, or a public road, or a river, the one who lit it is exempt. Rashi explains that a public road is sixteen cubits.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -220958,7 +220958,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Counting down and counting up",
             speaker: "Rav Pappa",
-            text: "Our Tanna counts from above downward: six cubits exempt, five cubits exempt, until four cubits, exempt. The Tanna of the baraita counts from below upward: two cubits liable, three cubits liable, until four cubits, liable. Rashi explains that both agree that at four cubits he is exempt.",
+            text: "Our Tanna counts from above downward: six cubits exempt, five cubits exempt, until four cubits, exempt. The Tanna of the baraita counts from below upward: two cubits liable, three cubits liable, until four cubits, liable. Rashi explains that for our Tanna \"until\" includes the four cubits and for the Tanna of the baraita it does not, so both agree that at four cubits he is exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221101,7 +221101,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A flame that shoots up and a flame that is bent over",
-          whats: "Rav limits the Mishnah: it was taught only when the flame shoots up, but when it is bent over, he is liable even up to a hundred cubits. Shmuel says the reverse: the Mishnah speaks of a flame that is bent over, but when it shoots up, he is exempt even at the smallest distance. Rashi gives two explanations of a flame that is bent over: the wind bends it to the sides and the flame breaks off and leaps, or it is a low fire that travels along in the grass and wood chips on the ground. A baraita is taught in accordance with Rav: when the flame is bent over and there is wood available to it, he is liable even up to a hundred mil. The baraita adds that if it crossed a river or a shelulit that is eight cubits wide, he is exempt.",
+          whats: "The Mishnah exempts the one who lit a fire if it crossed a fence, a public road or a river. Rav limits this: it was taught only when the flame shoots up, but when it is bent over, he is liable even up to a hundred cubits. These cubits are the width that the fire crosses, not the height of a fence: Rashi speaks here of a fire that crossed a very wide public road. Shmuel says the reverse: the Mishnah speaks of a flame that is bent over, but when it shoots up, he is exempt even at the smallest distance. Rashi gives two explanations of a flame that is bent over: the wind bends it to the sides and the flame breaks off and leaps, or it is a low fire that travels along in the grass and wood chips on the ground. A baraita is taught in accordance with Rav: when the flame is bent over and there is wood available to it, he is liable even up to a hundred mil. The baraita adds that if it crossed a river or a shelulit that is eight cubits wide, he is exempt.",
           hint: "Does the Mishnah's exemption speak of a flame that shoots up, or of one that is bent over?"
         },
         learning: {
@@ -221131,7 +221131,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Only when it shoots up",
             speaker: "Rav",
-            text: "It was taught only when the flame shoots up. But when it is bent over, he is liable even up to a hundred cubits.",
+            text: "The Mishnah's exemption was taught only when the flame shoots up. But when it is bent over, he is liable even up to a hundred cubits. Rashi speaks here of a fire that crossed a very wide public road, so the cubits are the width that the fire crosses.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221200,7 +221200,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "A river or shelulit eight cubits wide",
             speaker: "Baraita",
-            text: "If it crossed a river or a shelulit that is eight cubits wide, he is exempt.",
+            text: "If it crossed a river or a shelulit that is eight cubits wide, he is exempt. Rashi notes that the word shelulit is explained further on.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221349,7 +221349,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Who is the Tanna?",
             speaker: "Gemara",
-            text: "\"A public road\": who is the Tanna who taught this?",
+            text: "The Mishnah says that if a fire crossed \"a public road\", the one who lit it is exempt. Who is the Tanna who taught this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221364,7 +221364,7 @@ const DAF_CONTENT = {
             type: "identification",
             label: "It is Rabbi Eliezer",
             speaker: "Rava",
-            text: "It is Rabbi Eliezer, as we learned in a Mishnah: Rabbi Eliezer says, sixteen cubits, like the road of the public domain.",
+            text: "It is Rabbi Eliezer, as we learned in a Mishnah: Rabbi Eliezer says, sixteen cubits, like the road of the public domain. This is the width at which a fire that crosses leaves him exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221415,7 +221415,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Even without water",
             speaker: "Gemara, on Rav's view",
-            text: "The one who says an actual river: this is so even though there is no water in it. Rashi explains that since it is wide, it is like a public road.",
+            text: "The one who says an actual river: a fire that crosses it leaves him exempt even though there is no water in it. Rashi explains that since it is wide, it is like a public road.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221436,7 +221436,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Only with water",
             speaker: "Gemara, on Shmuel's view",
-            text: "And the one who says a channel: if there is water in it, yes. But if there is no water in it, no.",
+            text: "And the one who says a channel: if there is water in it, yes, he is exempt. But if there is no water in it, no.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221544,7 +221544,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "What is a shelulit?",
-          whats: "The Gemara quotes a Mishnah taught elsewhere: these divide a field for pe'ah, the part of the crop left for the poor: the stream, the shelulit, the private road and the public road. Rashi explains that he must leave pe'ah from each part separately. The Gemara asks what a shelulit is. Rav Yehuda says in the name of Shmuel that it is a place where rainwater gathers. Rav Beivai says in the name of Rabbi Yochanan that it is a water channel that distributes spoil to its banks. For the one who says a place where rainwater gathers, all the more so a water channel divides. For the one who says a water channel, a place where rainwater gathers does not divide, and the sentence is cut off at the foot of the amud.",
+          whats: "A baraita above, about a fire that crosses, mentioned a shelulit. To explain the word, the Gemara quotes a Mishnah taught elsewhere: these divide a field for pe'ah, the part of the crop left for the poor: the stream, the shelulit, the private road and the public road. Rashi explains that he must leave pe'ah from each part separately. The Gemara asks what a shelulit is. Rav Yehuda says in the name of Shmuel that it is a place where rainwater gathers. Rav Beivai says in the name of Rabbi Yochanan that it is a water channel that distributes spoil to its banks. For the one who says a place where rainwater gathers, all the more so a water channel divides. For the one who says a water channel, a place where rainwater gathers does not divide, and the sentence is cut off at the foot of the amud.",
           hint: "Is a place where rainwater gathers enough to divide one field into two for pe'ah?"
         },
         learning: {
@@ -221658,7 +221658,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "All the more so a channel",
             speaker: "Gemara",
-            text: "For the one who says a place where rainwater gathers, all the more so a water channel.",
+            text: "For the one who says a place where rainwater gathers, all the more so a water channel divides the field.",
             sourceRefs: [
               {
                 sourceType: "gemara",
