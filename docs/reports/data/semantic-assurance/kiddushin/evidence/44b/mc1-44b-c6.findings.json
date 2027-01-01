@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-44b-c6",
+ "daf": "44b",
+ "pageReading": "1-5 Rava's question (continued from 44a) to Rav Nachman: can a na'arah appoint an agent to receive her get; father's hand or father's courtyard. 6-12 challenge from Rava's ruling on a get in the hand of her sleeping or waking slave: she cannot be like a courtyard. 12-15 the question is whether her hand is as strong as the father's; answer: she appoints no agent. 15-25 objection from the mishna about a minor, answered: no father; challenge from the seifa; the mishna is emended. 26-28 Shmuel: a minor betrothed without her father needs get and mi'un; Karna objects. 29-32 sent to Rav with names switched; Rav: both. 32-36 Rav Acha son of Rav Ika gives the reason. 36-37 Rav Nachman: when they arranged the match. 37-39 Ulla: not even mi'un, two versions. 39-42 Rav Kahana objects from the mishna of co-wives and resolves: orphan in her father's lifetime. 43 Rav Hamnuna objects from selling to relatives, R. Elazar permits; breaks off. 44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מתיב רב כהנא"
+   },
+   "problem": "The first objection to Ulla, and its resolution, are Rav Kahana's, not Rabbi Elazar's.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Rav Kahana they said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "משום ר' אלעזר אמרו"
+   },
+   "problem": "The lenient view about selling to relatives is reported in the name of Rabbi Elazar, not Rav Kahana.",
+   "fix": "in the name of Rabbi Elazar they said"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "who liable their co-wives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ביבמות שפוטרות"
+   },
+   "problem": "The fifteen women exempt their co-wives from levirate marriage and chalitzah; 'liable' is the reverse and ungrammatical.",
+   "fix": "who exempt their co-wives"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Ulla's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב המנונא אין מוכרה"
+   },
+   "problem": "The amud states no ruling; it raises objections to Ulla and breaks off in the middle of the second.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר ר\"נ והוא"
+   },
+   "problem": "The limitation to an arranged match is Rav Nachman's, not Ulla's; Ulla disputes that refusal is needed at all.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that one who sees only a bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "הרואה שהצרכנוה גט סבור"
+   },
+   "problem": "This explanation is Rashi's; the Gemara says only that people will say betrothal does not take hold with her sister.",
+   "fix": "Rashi explains that one who sees only a bill of divorce ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 material that does not belong to the topic",
+   "quote": "A source that seems to contradict a ruling may be speaking of a special case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפכוה שדרוה לקמיה"
+   },
+   "problem": "No source here contradicts a ruling or is explained as a special case; the sentence is the lesson of the next topic.",
+   "fix": "Delete the last sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for he is an agent for receiving, and once the bill of divorce comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מהו שתעשה אחר שליח לקבל"
+   },
+   "problem": "The English belongs to Rashi line 18. This line opens the comment on 'a young woman' and asks whether she can appoint an agent.",
+   "fix": "\"A young woman\" - according to the Rabbis, who say that she receives her bill of divorce, can she appoint another as an agent to receive"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "according to the Rabbis, who say that she receives her bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דשליח לקבלה הויא הוא"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says that he is an agent for receiving, and once the bill of divorce comes.",
+   "fix": "for he is an agent for receiving, and once the bill of divorce comes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "the father was content with her betrothal, and they will say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לא נתרצה האב בקידושיה"
+   },
+   "problem": "The Hebrew says the father was NOT content; the negation is missing.",
+   "fix": "the father was not content with her betrothal, and they will say"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "is liable, and exempts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "פטורה ופוטרת"
+   },
+   "problem": "The forbidden woman is exempt and exempts, not liable.",
+   "fix": "is exempt, and exempts"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "Ulla stated his <i>halakha</i> only in a case where the match was not arranged",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-044b-l37",
+    "quote": "מַאן דְּמַתְנֵי הָא, לָא"
+   },
+   "problem": "The gloss limits Ulla to an unarranged match; Rashi says whoever teaches Ulla's dispute with Shmuel does not teach Rav Nachman's limitation at all, so the limit to unarranged matches is doubtful.",
+   "fix": "Drop the last gloss sentence or say that this version does not know Rav Nachman's limitation.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 430,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot statements about 43b: that amud is not in the packet."
+ ]
+}
