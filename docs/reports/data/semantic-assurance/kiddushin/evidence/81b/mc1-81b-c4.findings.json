@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-81b-c4",
+ "daf": "81b",
+ "pageReading": "1-8: end of Peleimu story, Satan teaches him what to say. 8-16: Rabbi Chiya bar Ashi, his wife as Charuta; 17-26: baraita on the cancelled nazir vow, Rabbi Akiva on two verses, Isi ben Yehuda. 26-39: Rav Asi vs Shmuel on seclusion, Mishnah objection, baraita, tannaim, Rabbi Meir and Rabbi Tarfon, animals, Rava's pairs. 39-45: ages of maturity, Rav Chisda on shame. 45-51: Rav Acha bar Abba and Rav Chisda, Rav (or Rabbi Elazar) and Shmuel cited; cut off at catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Shmuel agrees: he may not be alone",
+   "problem": "Shmuel disagrees with Rav Asi; he forbids what Rav Asi permits.",
+   "fix": "Shmuel disagrees: ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דשמואל אמר אסור להתייחד"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "Rav Acha bar Abba answers one statement of Shmuel with another statement of Shmuel",
+   "problem": "This exchange is at lines 49-50, in the last topic, outside lines 26-39.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "אנא כאידך דשמואל סבירא לי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is said about the girl.",
+   "problem": "That the signs are said of the girl is stated by Rashi; the write-up credits the Gemara with saying it.",
+   "fix": "Rashi explains that this is said about the girl.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "דתינוקת בעינן שדים נכונו בסימני"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "problem": "The statement not to make use of a woman, and the other statement Rav Acha follows, are Shmuel's, not Rabbi Elazar's.",
+   "fix": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אדשמואל דאמר שמואל אין משתמשים באשה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "a ruling of Rav, or some say of Shmuel",
+   "problem": "The alternative attribution of the ruling is Rabbi Elazar, not Shmuel.",
+   "fix": "a ruling of Rav, or some say of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ואיתימא רבי אלעזר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "each of the three say",
+   "problem": "Only two people, Rav Acha bar Abba and Rav Chisda, accuse each other.",
+   "fix": "each of the two say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "מר נמי עבר ליה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rav Chisda.",
+   "problem": "The page states no ruling; the exchange is cut off.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "אנא כאידך דשמואל סבירא לי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "youth, the signs [that are in the breasts]",
+   "problem": "The English belongs to line 60.",
+   "fix": "the evil inclination? \"She adorned herself\" - with her ornaments,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מיצר הרע קשטה נפשה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the evil inclination? \"She adorned herself\"",
+   "problem": "The English belongs to line 6.",
+   "fix": "youth, the signs [that are in the breasts], which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "נערות בסימנין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "even though it is in a forbidden way",
+   "problem": "בהיתר means in a permitted way.",
+   "fix": "even though it is in a permitted way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "ואף על פי שבהיתר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "she has yet put on an inclination",
+   "problem": "The negative is lost: she has not yet put on an inclination.",
+   "fix": "she has not yet put on an inclination",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "עדיין לא לבשה יצר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 683,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}

@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-81b-c3",
+ "daf": "81b",
+ "pageReading": "Lines 1-8: the end of the story of Peleimu and Satan: the cup, the seeming death, the cry, the outhouse, and the wording \"may the Merciful One rebuke Satan\". 8-17: R. Chiya bar Ashi, his prayer, his wife as Charuta, the pomegranate, the oven, \"I meant something forbidden\", he fasts until he dies. 17-19: baraita: \"her husband cancelled them and God will forgive her\". 19-25: R. Akiva cries over this verse and over \"and he did not know\". 25-26: Isi ben Yehuda. 26-28: Mishnah on yichud; Rav Asi permits with a sister and living with mother and daughter; Shmuel forbids all. 28-31: the Mishnah against Shmuel; the baraita requiring witnesses; a dispute of tannaim. 32-34: R. Meir, R. Tarfon and the student. 34-37: animals: Abaye, Rav Sheshet, Rav Kahana. 37-39: Rava on pairs of women and a young girl. 39-43: age of children in two versions, with the signs. 43-45: Rav Chisda on shame. 45-50: Rav Acha bar Abba and Rav Chisda. 51 catchword; Shmuel's other statement is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Peleimu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שקא ומית"
+   },
+   "problem": "These are the narrator's words about Satan, who sinks down and seems to die. Peleimu says nothing here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva bar Ashi would ask to be saved from the evil inclination ... Rabbi Chiya cried over this verse ... Why did Rabbi Akiva bar Ashi still fast ... Rabbi Chiya argues from it to the heavier case ... The two cases from which Rabbi Chiya argues are opposites ... Whenever Rabbi Akiva bar Ashi fell on his face ... Rabbi Akiva bar Ashi's wife ... This supports Rabbi Akiva bar Ashi's answer ... Rabbi Chiya cries ... In Rabbi Chiya's second verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     19
+    ],
+    "quote": "רבי חייא בר אשי הוה רגיל"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The man of the story is Rabbi Chiya bar Ashi (line 8), and the one who cried over the two verses is Rabbi Akiva (lines 19 and 23, רבי עקיבא כי הוה מטי להאי פסוקא הוה בכי). The page summary has it right.",
+   "fix": "Rabbi Chiya bar Ashi in the story; Rabbi Akiva for the one who cries and argues from the verses."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Chiya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "על אחת כמה וכמה"
+   },
+   "problem": "No line of the topic states a ruling. It is a story, a baraita on a verse and what was said in tears over it.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "Shmuel agrees: he may not be alone with anyone the Torah forbids to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דשמואל אמר אסור להתייחד עם כל עריות שבתורה"
+   },
+   "problem": "Shmuel forbids what Rav Asi has just permitted, so he disagrees. \"Agrees\" reverses the dispute and contradicts the rest of the sentence.",
+   "fix": "Shmuel disagrees: he may not be alone with anyone the Torah forbids to him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita permits a man to be alone with his mother and daughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תנן מתייחד אדם עם אמו ועם בתו"
+   },
+   "problem": "The permission is the Mishnah's (תנן, and the heading quoted in line 26). The baraita is the source on the other side, which requires witnesses; as written, two baraitot are set against each other.",
+   "fix": "The Mishnah permits a man to be alone with his mother and daughter"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three versions of the answer ... The three versions seem to differ only in numbers ... What are the three ages given for a boy?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "איכא דאמרי תינוקת בת שתים עשרה שנה ויום אחד"
+   },
+   "problem": "The Gemara gives two versions, a first and an \"some say\", and calls them \"this one and that one\" (וזה וזה). Only two ages are given for a boy, twelve and thirteen, as the quiz answer itself shows.",
+   "fix": "two versions; the two ages given for a boy"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic",
+   "quote": "From \"and God will forgive her\" the baraita learns about a woman who meant to break her vow when it was already cancelled: she still needs forgiveness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אישה הפרם וה' יסלח לה"
+   },
+   "problem": "This sentence belongs to the earlier topic (lines 17 to 19). Lines 45 to 51 have no such baraita.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "\"That he has kept apart from me\" - because of old age, so why does he fear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "היוצאה מן הריאה: נחרו ביה. גערו בו"
+   },
+   "problem": "This is the English of Rashi line 5. Line 2 explains the phlegm, the scolding, \"he sank\" and the cry, all in the story of Satan and Peleimu.",
+   "fix": "that comes out of the lung. \"They scolded him\" - they rebuked him. \"He sank\" - he held himself as if dead. \"He sank\" - he was taken, like [the word] \"shakal\" [took]. \"They heard it said: Peleimu killed a man\" - they made"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "that comes out of the lung. \"They scolded him\" - they rebuked him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דפריש מינאי. מחמת זקנה ומה ירא"
+   },
+   "problem": "This is the English of Rashi line 2. Line 5 explains the words of Rabbi Chiya bar Ashi's wife.",
+   "fix": "\"That he has kept apart from me\" - because of old age, so why does he fear"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "meant to do something permitted, she needs forgiveness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "לאיסור נתכוונה צריכה סליחה"
+   },
+   "problem": "Rashi says she meant to do something forbidden; that is the whole reason she needs forgiveness.",
+   "fix": "meant to do something forbidden, she needs forgiveness."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "she has yet put on an inclination",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "עדיין לא לבשה יצר"
+   },
+   "problem": "The negative is dropped. Rashi says that because of her young age the inclination has not yet come upon her.",
+   "fix": "because of her young age she has not yet put on an inclination;"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 793,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": []
+}

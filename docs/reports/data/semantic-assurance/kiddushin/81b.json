@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "81b",
- "candidateFingerprint": "1b74d57edea774a0ecdbe5113c2f497c18c61e13537343deab60df28bb93baf7",
+ "candidateFingerprint": "2ae57adb5e6f88bc1aa5548d8f097ed5969357b3eafc8e89cd0d149a10418c0e",
  "layerFingerprints": {
-  "writeup": "6adb203902d8d1e44dd1c05c0789fb5bb5de42436bb6798b4a3336fd5320578d",
+  "writeup": "8fcdde21661c2eb69736a3dce332a6dfa082e73648e0a776bee516f6d322880c",
   "rashiEn": "27255bde8cc8083e7b6eb91e6e4bd2f9c9a1463453a87160bbf26b8dba0a14a9",
   "rashiLink": "989f802d5fb5a241db8b22e6c57feaec9a64b2620dce0cd2a6b81547fa52e092",
   "segmentEn": "b916e6aaab88a8353964dfa73b9c2caa1a21fc844ddd7731af4f3ca11d7c2514",
@@ -123,12 +123,79 @@
     "handback": "22da559021bca848d4e8e847919d9f20947c12da3213e7b6c13a981eaa1380d1"
    },
    "ledgerEntries": 410,
-   "ledgerClaims": 560,
+   "ledgerClaims": 560
+  },
+  {
+   "reviewId": "mc1-81b-c3",
+   "contextId": "aa8347a2bae6668b0",
+   "role": "confirmation",
+   "candidateFingerprint": "2ae57adb5e6f88bc1aa5548d8f097ed5969357b3eafc8e89cd0d149a10418c0e",
+   "reviewerModel": "opus",
+   "agentId": "aa8347a2bae6668b0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "20e35434f071895eb45fffe43118f23537b0aa7ce64d26eda071e0ce5cac6d2c",
+    "handback": "f47f5e3c17bd066123be458e7b0647956720bc8590a6ed4dfabe183fedc8ccfc",
+    "key": "ba9ff625f340ec82e9ff39c9c38ce419d484feb372a9dd74893a589bdd970c0d"
+   }
+  },
+  {
+   "reviewId": "mc1-81b-c4",
+   "contextId": "aab83efef02228337",
+   "role": "confirmation",
+   "candidateFingerprint": "2ae57adb5e6f88bc1aa5548d8f097ed5969357b3eafc8e89cd0d149a10418c0e",
+   "reviewerModel": "sonnet",
+   "agentId": "aab83efef02228337",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "681690be582a0e02c559485006fce46912cbb5c46a67fabea7f61bed7b0e936b",
+    "handback": "fbcaaf62ed3a45c006eb880f1411cdbf7333a27d118af1810c0273a8bb757e75",
+    "key": "5a82f18ccce2392c89d6000f9ac4143a00198f8bcdd58a88679e78e9208a1d5b"
+   }
+  },
+  {
+   "reviewId": "mc1-81b-l2",
+   "contextId": "a916210c0c61ca111",
+   "role": "ledger",
+   "candidateFingerprint": "2ae57adb5e6f88bc1aa5548d8f097ed5969357b3eafc8e89cd0d149a10418c0e",
+   "reviewerModel": "sonnet",
+   "agentId": "a916210c0c61ca111",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "67f6e57ad3bf1c96df8ea431de1967e63f9e6db49917e411965ef75e9b6e61ef",
+    "handback": "d9b93fd9e7618560b6f5a99e4b70bd03b46529b0b7500324a50c770c607951b7"
+   },
+   "ledgerEntries": 410,
+   "ledgerClaims": 494,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "5e05c86bf60262d0311cef0bfb7824b63c48cfbedeacb7c2fff80b443adedae2",
- "independentRulingsSha256": "5467c94ee7c54aa8f51003c8d1be8515159b4943bfa84819f17534ebe4c09e1a",
+ "adjudicationSha256": "d054248b6f8ed4d926019a1e139981fede55af589bb00a6efec780ca8ea0aa53",
+ "independentRulingsSha256": "d9ba59ec11bf4a9ac7c3ad16d24ce6ad88f49e89991997eccd954a0d5dbca434",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -143,6 +210,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added Rashi's explanations the steps were missing and who each statement is about."
  ]
 }
