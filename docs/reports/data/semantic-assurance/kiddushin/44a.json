@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "44a",
- "candidateFingerprint": "7509c98839119f4173132096365b0518999ffeeb89b610e56914c2d1db86ddd3",
+ "candidateFingerprint": "829426cdacff7f10955081b7940c8a0fe17562a7ff677d578ea8d2cd10156374",
  "layerFingerprints": {
-  "writeup": "bc6149505cd0f9bd48d7d1eb320fdbaf254826823941601cd1a7d8faccb4745b",
+  "writeup": "46e526237d8097c09ee97419d33c9395da17a27ff781677f2a774661e26f3b9c",
   "rashiEn": "df9f9fe51d06e1ba798e83703f24d99e9cd1ee3e21df8cbd7dd58bf7c56bb98d",
   "rashiLink": "44a2898197244293ff96d5909b144db50f5e05538772cea131e9459675d95561",
   "segmentEn": "b1037139ab953ab5eb57f13c697c1a97d716093ee837208a9793cfe8f06fbacd",
@@ -189,16 +189,84 @@
     "handback": "a498e86fae5ae5d74fda33dd8fd9df05f4c4fb75380c898575f170024c39375e"
    },
    "ledgerEntries": 233,
-   "ledgerClaims": 360,
+   "ledgerClaims": 360
+  },
+  {
+   "reviewId": "mc1-44a-c5",
+   "contextId": "a03921cfd5653e979",
+   "role": "confirmation",
+   "candidateFingerprint": "829426cdacff7f10955081b7940c8a0fe17562a7ff677d578ea8d2cd10156374",
+   "reviewerModel": "opus",
+   "agentId": "a03921cfd5653e979",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "d5d7852e71137f8e02326d3bb79fe744ebba9087e285eceea987d625a01cca03",
+    "handback": "2a7ca2b676fdc8dc289b3937b4e61f31a043811d0bea81466ff4a73441c76cde",
+    "key": "b212e9c45e8f8ec4f67f6d2c2f2b1047846781ee317f758f290e617446098076"
+   }
+  },
+  {
+   "reviewId": "mc1-44a-c6",
+   "contextId": "a55291cfb884cde56",
+   "role": "confirmation",
+   "candidateFingerprint": "829426cdacff7f10955081b7940c8a0fe17562a7ff677d578ea8d2cd10156374",
+   "reviewerModel": "sonnet",
+   "agentId": "a55291cfb884cde56",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "887b65dbc2d750f740e10acac081e4925fa7fe11692f7165110dc3de8d6bb391",
+    "handback": "d9437619a922434a0e3ecc742c66eea205881a4fa4bf73c580e17a7cca98cecc",
+    "key": "761829f6a70599fcd547fa64ef61584047c740ed63c704217b032cdb43d68a05"
+   }
+  },
+  {
+   "reviewId": "mc1-44a-l3",
+   "contextId": "a67d6082c8c8a011d",
+   "role": "ledger",
+   "candidateFingerprint": "829426cdacff7f10955081b7940c8a0fe17562a7ff677d578ea8d2cd10156374",
+   "reviewerModel": "sonnet",
+   "agentId": "a67d6082c8c8a011d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "101b9e701fb9577495a3b8e1bb8d65b34ad0179f767cb0aa97e051351d2201c5",
+    "handback": "e4d6fcdffe542e185d7144f68e983c303c65b65ca89671d6d030a4fc2bb338b9"
+   },
+   "ledgerEntries": 233,
+   "ledgerClaims": 330,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "e2a76305ad84b0f8f7c6c918f543631c93231e5796c3cf751368bd70ad96256e",
- "independentRulingsSha256": "9e1bf2871b3a701e308ca9d0b2a5e894cdebbaf56c992378d1f60a544368c27c",
+ "adjudicationSha256": "ca1f72ff72f78aacac3a1a155bba24c91e1842514515c4a1ce5588860a99e636",
+ "independentRulingsSha256": "ca63775afac40d365ed5c1eee9e06e713aae14a485994e0893b0ec4e7e6e83f1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -210,6 +278,7 @@
  ],
  "notes": [
   "No Rashi helper English of this page was changed.",
-  "The shown English of line l31 was corrected (the mishna is on 46a, not 46b) after two blind outside checkers confirmed it; the last version, with that correction, was measured again in full."
+  "The shown English of line l31 was corrected (the mishna is on 46a, not 46b) after two blind outside checkers confirmed it; the last version, with that correction, was measured again in full.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added what ma'amar is, whose consent betrothal and divorce need, and what each objection is about."
  ]
 }

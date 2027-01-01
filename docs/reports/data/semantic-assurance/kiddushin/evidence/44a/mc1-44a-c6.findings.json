@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-44a-c6",
+ "daf": "44a",
+ "pageReading": "L1-28: ma'amar with minor needs father, with na'arah either; restated reason of R. Yochanan (consent); objection from ma'amar answered: against her will, Rabbi vs Sages; their sources; 'not so in betrothal' supports R. Yochanan; Reish Lakish: R. Yehuda; should say divorce; ma'amar differs as she is bound, which also answers for R. Yochanan. L28-40: mishna against Reish Lakish; R. Yehuda; dates clause is R. Shimon (Rabba); baraita on oaths; whole mishna R. Shimon. L40-46: study hall report, Rabbi Avin. L46-47: Rava's question, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and in Shevuot it explains which is Rabbi Meir's general statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "לרבי יוחנן נמי לטעמיה"
+   },
+   "problem": "The English belongs to another line; this line says 'for Rabbi Yochanan too, by the first reason given'.",
+   "fix": "for Rabbi Yochanan too, for the first reason that"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for Rabbi Yochanan too, for the first reason that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ובשבועות מפרש איזהו כללו"
+   },
+   "problem": "The English belongs to another line; this line is about what Shevuot explains and the oath wording.",
+   "fix": "and in Shevuot it explains which is Rabbi Meir's general statement and which his separate one..."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "that it does count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דלא חשיב"
+   },
+   "problem": "The Hebrew says it does not count.",
+   "fix": "that it does not count"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אינו חייב אלא אחת"
+   },
+   "problem": "The Hebrew says he is liable for only one.",
+   "fix": "he is liable for only one"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "reversed word",
+   "quote": "only her father rejects betrothal and not she",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אין שתי ידים זוכות"
+   },
+   "problem": "The point is that only her father acquires (accepts) the betrothal, not that he rejects it.",
+   "fix": "only her father accepts betrothal and not she"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's range",
+   "quote": "To say that a source follows one sage, every clause of it must fit that sage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ומי מצית מוקמת לה"
+   },
+   "problem": "This principle comes from the next topic's challenge about the dates clause, not from lines 1-28.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's range",
+   "quote": "An act that needs consent and an act that can be done without it need not follow the same rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "קידושין דמדעתה אביה ולא היא"
+   },
+   "problem": "This is the first topic's point about consent (lines 4-28); nothing in lines 28-40 says it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "וכי תימא כולה"
+   },
+   "problem": "'And if you would say' is the anonymous Gemara's proposal, not Rabba's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated",
+   "quote": "The halacha follows Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דברי ר\"מ רבי יהודה אומר"
+   },
+   "problem": "The page only cites Rabbi Meir's view in a baraita; no ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three words that the Torah uses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ויצאה והיתה"
+   },
+   "problem": "The cry quotes two words, 'and she goes out' and 'and she becomes'.",
+   "fix": "two words"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "was arguing from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ויצאה והיתה"
+   },
+   "problem": "Reish Lakish argues from a Torah verse (Deuteronomy 24:2), not from the Mishnah.",
+   "fix": "was arguing from the Torah"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three statements of the same man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "למירמא דידיה אדידיה"
+   },
+   "problem": "The Gemara sets one statement of his against another, two and not three.",
+   "fix": "two statements of the same man"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 400,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi's references to Yevamot 8b and Shevuot were not looked up"
+ ]
+}
