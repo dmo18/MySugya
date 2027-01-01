@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-45a-c6",
+ "daf": "45a",
+ "pageReading": "1-9: agreed rule (continuing Rav Hamnuna's source): widow to High Priest etc.; how a widow if sold; Rav Amram from Rabbi Yitzchak: yiud, per Rabbi Yosei son of Rabbi Yehuda. 9-23: Rav Huna from Rav: refusal for ma'amar not bond; get, chalitzah, refusal; without ma'amar chalitzah only; sister of chalutzah rabbinic (Reish Lakish). 23-28: two drinkers, cup for my son; Ravina begins; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "following Rabbi Yehuda son of Rabbi Yosei",
+   "problem": "The tanna is Rabbi Yosei son of Rabbi Yehuda; the names are reversed, which names a different person.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda (in all listed fields)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ואליבא דר' יוסי בר' יהודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yitzchak's view is the halacha.",
+   "problem": "Rabbi Yitzchak only explains the case; no line rules that the halacha follows him.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר ר' יצחק הכא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 obligated/exempt reversed",
+   "quote": "her sister is obligated, because she is the sister of his divorcee",
+   "problem": "Rashi says she is exempt.",
+   "fix": "her sister is exempt, because she is the sister of his divorcee",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הרי זו פטורה דהויא לה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "With this view Rav Amram, in the name of Rabbi Yitzchak, explains how a father can sell a daughter who is already a widow.",
+   "problem": "The last two sentences belong to the first topic (lines 1-9), not to the cup of wine (lines 23-28).",
+   "fix": "Delete the last two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר ר' יצחק הכא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There were three people who were drinking wine",
+   "problem": "The Gemara says two people.",
+   "fix": "There were two people who were drinking wine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הנהו בי תרי דהוו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One of the three",
+   "problem": "Only two people are present.",
+   "fix": "One of the two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הנהו בי תרי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "One of the two",
+   "problem": "The statement 'even according to the one who says' is Ravina's, not one of the two drinkers'.",
+   "fix": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבינא אפילו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording/layer",
+   "quote": "under willow trees, as The Gemara states tzifei",
+   "problem": "Garbled wording; 'willow trees' is one of Rashi's explanations, not something the Gemara states.",
+   "fix": "under tzifei (willow trees in one of Rashi's explanations)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "chalitzah does require her to make a refusal",
+   "problem": "The Hebrew says that chalitzah does not require her to refuse.",
+   "fix": "chalitzah does not require her to make a refusal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "חליצה אינה זוקקתה להיות ממאנת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "because of the sun. \"Berattaich livri\"",
+   "problem": "This English belongs to rashi[49]; the two lines' translations are exchanged.",
+   "fix": "is a complete betrothal, and that betrothal does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "קידושין גמורים הן ואין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is a complete betrothal, and that betrothal does not",
+   "problem": "This English belongs to rashi[31].",
+   "fix": "because of the sun. \"Berattaich livri\" - \"your daughter to my son\". \"Even according to the one who says\" - that about a daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "מפני החמה: ברתך לברי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "the sister of a chalutzah is permitted only by the words of the Sages",
+   "problem": "The Hebrew says she is forbidden only by the words of the Sages.",
+   "fix": "the sister of a chalutzah is forbidden only by the words of the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אינה אסורה אלא מדברי סופרים"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": []
+}

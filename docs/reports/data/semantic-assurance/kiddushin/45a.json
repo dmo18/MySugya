@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "45a",
- "candidateFingerprint": "d850e94e9937fa4229e88f9da7813449d552d5ac7fe06b639e80fa0cd07b7c9d",
+ "candidateFingerprint": "e2a3a26cab67a0a35caf9b8f4329e67bf114e1ecb7202eed14cff93565ee6873",
  "layerFingerprints": {
-  "writeup": "c694ccd5d61a89f053bdd7a36d7b4258c1cc996222da0ed22b2a86ceb9215a4a",
+  "writeup": "bb3a2d169d6dbbe4484148301b7aba4ace5322a71893cd15344980371e80cfbc",
   "rashiEn": "e00eb903052fe4fe4a1389cb0ea407361ea16212e08b60426f6f461daa90ca21",
   "rashiLink": "09f2ac23aab83d5606cd5a9e8d2484d2ded195066d259eb6d669eaba4a5df286",
   "segmentEn": "a5497e186301c06cf8944b27bb8467f406cb66e5f20aeab8bca3e8309147be9e",
@@ -189,12 +189,79 @@
     "handback": "d997a6cd465490f9bf6c48341effabe3ad8a319edbd04a10d83d3987eb15e06e"
    },
    "ledgerEntries": 210,
-   "ledgerClaims": 322,
+   "ledgerClaims": 322
+  },
+  {
+   "reviewId": "mc1-45a-c5",
+   "contextId": "a497f2b3c1a7104ce",
+   "role": "confirmation",
+   "candidateFingerprint": "e2a3a26cab67a0a35caf9b8f4329e67bf114e1ecb7202eed14cff93565ee6873",
+   "reviewerModel": "opus",
+   "agentId": "a497f2b3c1a7104ce",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7669e6b88ad6858f40e1ea03e1e4c4f5a1a8c0cb3d836a0c395145ca47ed206c",
+    "handback": "219bbd1cc4af8e0db85d67f1bf0f0f02d2147bd39f29837650e0e94de22611e4",
+    "key": "73690cf30b1f0b472621cb1911ebc2d110115dd60b3c0b161f56694ea8ce8d71"
+   }
+  },
+  {
+   "reviewId": "mc1-45a-c6",
+   "contextId": "abd9641793bbd4054",
+   "role": "confirmation",
+   "candidateFingerprint": "e2a3a26cab67a0a35caf9b8f4329e67bf114e1ecb7202eed14cff93565ee6873",
+   "reviewerModel": "sonnet",
+   "agentId": "abd9641793bbd4054",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "80e94b5913e82d098889319751954e2b37dbea569f0102439607cacb354eea92",
+    "handback": "8d20ae8646e998892ae036934ecb4cd07d194136a83320ca63ac4970f1a31a19",
+    "key": "676c57df746676f663723c70679b83c87d615f135a34af61b3b8cb2d8b8e11df"
+   }
+  },
+  {
+   "reviewId": "mc1-45a-l3",
+   "contextId": "ab62a1bf59ee5dc09",
+   "role": "ledger",
+   "candidateFingerprint": "e2a3a26cab67a0a35caf9b8f4329e67bf114e1ecb7202eed14cff93565ee6873",
+   "reviewerModel": "sonnet",
+   "agentId": "ab62a1bf59ee5dc09",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "34b72fd6bf5a1e1d74af7e553e7115da5d071db68625dda83fbf9283ba1719a4",
+    "handback": "33a8699fa0c2b32682f74603bf3315e3d28cb982a76a8290b026e3574c043042"
+   },
+   "ledgerEntries": 210,
+   "ledgerClaims": 292,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9f1d6a8f36bf96598b1f674d08af3395ac86995b7dc5d9d0dccd4c08b32c92c7",
- "independentRulingsSha256": "8d7dea4493e0e8335cae6606af16cefdbcb8917bf71c4b687255f032d9ee8566",
+ "adjudicationSha256": "bdbae7c51b081b6918bc05547e5f2be7f3a55b419686ef5a5678a61c573df8e5",
+ "independentRulingsSha256": "25caffcc3432c6f5b84d63e130f350006ef4cf6227399f699dd850e8b02080c9",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -207,5 +274,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": []
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added which betrothal is meant in each case, what ma'amar and refusal are, and the mishnah from which Reish Lakish learned his rule."
+ ]
 }
