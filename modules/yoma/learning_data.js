@@ -195685,13 +195685,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Sitting in the courtyard: only kings of the House of David",
-          whats: "A rule is quoted: there is no sitting in the Temple courtyard except for kings of the House of David alone, as it is stated, 'And King David came and sat before the Lord'. Rashi adds the verses behind the general rule: they speak of standing to serve and standing before the Lord, and we find no sitting there. The answer comes from Rav Chisda: as he said elsewhere, 'in the women's courtyard', so here too the place was the women's courtyard.",
+          whats: "A rule is quoted: there is no sitting in the Temple courtyard except for kings of the House of David alone, as it is stated, 'And King David came and sat before the Lord'. Rashi adds the verses behind the general rule: they speak of standing to serve and standing before the Lord, and we find no sitting there. The answer comes from Rav Chisda: as he said elsewhere, 'in the women's courtyard', so here too the sitting was in the women's courtyard, where that rule does not apply. The background to this topic tells whose sitting is meant.",
           hint: "If only kings of the House of David may sit in the courtyard, how does Rav Chisda's 'in the women's courtyard' answer the case here?"
         },
         learning: {
           learnerQuestion: "Who may sit in the Temple courtyard, and how does the Gemara square the case here with that rule?",
           coreTension: "The quoted rule allows sitting in the courtyard only to kings of the House of David, and the case under discussion here has to be squared with it.",
-          coreMove: "The Gemara answers by naming the place. Rav Chisda said of another source 'in the women's courtyard', and the Gemara applies the same words here: here too, in the women's courtyard. The rule and its verse about David are left as they are.",
+          coreMove: "The Gemara answers by naming the place. Rav Chisda said of another source 'in the women's courtyard', and the Gemara applies the same words here: here too, in the women's courtyard. The ban on sitting does not apply there, so the rule and its verse about David are left as they are.",
           resolution: "Answered: the case here was in the women's courtyard, as Rav Chisda said elsewhere.",
           takeaway: {
             type: "conceptual",
@@ -195712,7 +195712,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The rule: only kings of the House of David sit in the courtyard",
             speaker: "Gemara (continued from 69a)",
-            text: "There is no sitting in the courtyard except for kings of the House of David alone, as it is stated: 'And King David came and sat before the Lord.' Rashi: the verses speak of standing to serve and standing before the Lord, and we find no sitting there.",
+            text: "This rule is raised as an objection to a case of sitting (the background to this topic tells whose). There is no sitting in the courtyard except for kings of the House of David alone, as it is stated: 'And King David came and sat before the Lord.' Rashi: the verses speak of standing to serve and standing before the Lord, and we find no sitting there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195731,7 +195731,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Here too, in the women's courtyard",
             speaker: "Gemara, citing Rav Chisda",
-            text: "As Rav Chisda said, 'in the women's courtyard'; here too, it was in the women's courtyard.",
+            text: "As Rav Chisda said, 'in the women's courtyard'; here too, it was in the women's courtyard. The ban on sitting does not apply in the women's courtyard, so this case does not break the rule.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195744,7 +195744,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "On 69a the Gemara infers from the words 'and the High Priest stands' that he had been sitting until then, and objects from a rule that begins with the words 'there is no'; the wording of that rule opens 69b."
+          "Background from the previous amud: the Gemara infers from the words 'and the High Priest stands' that he had been sitting until then, and objects from a rule that begins with the words 'there is no'; the wording of that rule opens 69b."
         ],
         misconceptions: [
           {
@@ -195890,7 +195890,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Where was Rav Chisda's statement said?",
             speaker: "Gemara, citing a baraita and Rav Chisda",
-            text: "About this, which was raised as an objection: it was taught, where do they read? In the courtyard. R. Eliezer ben Yaakov says: on the Temple Mount, as it is stated, 'And he read from it before the square that is before the Water Gate'. And Rav Chisda said: in the women's courtyard.",
+            text: "Where did Rav Chisda say 'in the women's courtyard,' the words quoted just before this topic? About this, which was raised as an objection: it was taught, where do they read? In the courtyard. R. Eliezer ben Yaakov says: on the Temple Mount, as it is stated, 'And he read from it before the square that is before the Water Gate'. And Rav Chisda said: in the women's courtyard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195943,7 +195943,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Abaye asks Rav Dimi: perhaps the Explicit Name?",
             speaker: "Abaye; Rav Dimi",
-            text: "Abaye said to Rav Dimi: perhaps it means that he magnified Him with the Explicit Name? He answered: the Explicit Name is not said in the gevulin. Rashi: everything outside the courtyard is called gevulin.",
+            text: "Abaye questions Rav Giddel's reading of 'great' as the words of a blessing. He said to Rav Dimi: perhaps it means that Ezra magnified Him with the Explicit Name? He answered: the Explicit Name is not said in the gevulin. Rashi: everything outside the courtyard is called gevulin. The answer takes it that Ezra was outside the courtyard.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -195962,7 +195962,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But Ezra did so; it was a ruling for that hour",
             speaker: "Gemara, citing Rav Giddel",
-            text: "Is it not? But it is written, 'And Ezra the scribe stood on a wooden tower that they had made for the purpose', and Rav Giddel said that he magnified Him with the Explicit Name. Answer: it was a ruling for that hour.",
+            text: "The Gemara objects to Rav Dimi's words: is it not said there? But it is written, 'And Ezra the scribe stood on a wooden tower that they had made for the purpose', and Rav Giddel said that Ezra magnified Him with the Explicit Name. (This is Rav Giddel's reading in the version taught in the West, given later in this topic, not the one quoted from him above.) Answer: it was a ruling for that hour.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196105,7 +196105,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "Held three days, then blinded and let go",
             speaker: "Gemara",
-            text: "They were warned (the speaker is not named) that if they killed it the world would end; Rashi: there would be no procreation. They held it three days and sought an egg laid that day in all the Land of Israel, and none was found. Kill it? The world would end. Ask for half? Heaven does not give halves. (Rashi: half would mean desire for one's own wife and not for another.) They blinded its eyes and let it go, and it helped, in that a person is not stirred toward his relatives.",
+            text: "They were warned (the speaker is not named) that if they killed it the world would end; Rashi: there would be no procreation. They held it three days and sought an egg laid that day in all the Land of Israel, and none was found. Rashi: the heat inside the body had stopped, so that even eggs already formed in the hens no longer developed. They said: what shall we do? Kill it? The world would end. Ask for half? Heaven does not give halves. (Rashi: half would mean desire for one's own wife and not for another.) They blinded its eyes and let it go, and it helped, in that a person is not stirred toward his relatives.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196211,7 +196211,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "How could they uproot what Moses enacted?",
             speaker: "Gemara; R. Elazar",
-            text: "And the Rabbis (Rashi: Jeremiah and Daniel), how could they do this and uproot an enactment of Moses? R. Elazar: because they know of the Holy One, blessed be He, that He is truthful, they did not speak falsely of Him. Rashi: He agrees with the truth and hates falsehood.",
+            text: "And the Rabbis (Rashi: Jeremiah and Daniel), how could they leave out words and uproot an enactment of Moses? R. Elazar: because they know of the Holy One, blessed be He, that He is truthful, they did not speak falsely of Him. (Jeremiah had asked 'where are His awesome deeds?' and Daniel 'where are His mighty deeds?'. It seems that they left out the words because they did not see such deeds in their days.) Rashi: He agrees with the truth and hates falsehood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196288,7 +196288,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why was the inclination for sin not killed, and what was done instead?",
-            answer: "They were warned that killing it would end the world, and while it was held not even one egg laid that day was found in the Land of Israel. They blinded its eyes and let it go.",
+            answer: "They were warned that killing it would end the world, and while it was held not even one egg laid that day was found in the Land of Israel (Rashi: because the heat inside the body had stopped). They blinded its eyes and let it go.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196304,7 +196304,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Which word did Jeremiah leave out and which did Daniel, and how did the Men of the Great Assembly answer each?",
-            answer: "Jeremiah left out 'awesome' and Daniel left out 'mighty'. They answered that His might is that He conquers His inclination and is patient with the wicked, and His awesome deeds are that one nation survives among the nations.",
+            answer: "Jeremiah left out 'awesome' and Daniel left out 'mighty'. The Men of the Great Assembly answered that His might is that He conquers His inclination and is patient with the wicked, and His awesome deeds are that one nation survives among the nations.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196406,7 +196406,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The two readings against the rule of not skipping",
             speaker: "Gemara",
-            text: "'And he reads \"After the death\" and \"But on the tenth\".' A contradiction is raised: one skips in the Prophets, but one does not skip in the Torah.",
+            text: "'And he reads \"After the death\" and \"But on the tenth\".' These are two passages in the Torah, and to read both, one skips from the first to the second. A contradiction is raised: one skips in the Prophets, but one does not skip in the Torah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196425,7 +196425,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "First answer: will the translator pause?",
             speaker: "Gemara",
-            text: "No difficulty: here, the skip is long enough for the translator to pause; here, it is not. Rashi: in a distant passage the congregation would sit and wait, which is not to its honor; 'But on the tenth' is near 'After the death', so he can roll there before the translator pauses.",
+            text: "No difficulty: here, the skip is long enough for the translator to pause; here, it is not. Rashi: when the next passage is distant, the translator finishes the verse before the scroll has been rolled there, and the congregation would sit and wait, which is not to its honor; 'But on the tenth' is near 'After the death', so the reader can roll there before the translator pauses.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196463,7 +196463,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Abaye: one topic or two",
             speaker: "Abaye",
-            text: "No difficulty: here, it is one topic; here, it is two topics. Rashi: the two passages here both speak of Yom Kippur. Between two topics of the Torah one does not skip even briefly, because its warnings, punishments and commandments must enter the listeners' hearts, and moving from one subject to another makes it hard to take them in.",
+            text: "No difficulty: here, it is one topic; here, it is two topics. Rashi: the two passages here both speak of Yom Kippur, so one skips, as long as the translator does not pause. Between two topics of the Torah one does not skip even briefly, because its warnings, punishments and commandments must enter the listeners' hearts, and moving from one subject to another makes it hard to take them in.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -196594,7 +196594,7 @@ const DAF_CONTENT = {
       {
         he: "תּוּרְגְּמָן",
         translit: "turgeman",
-        en: "The translator, who translates the verse the reader has read (Rashi). A skip must be short enough that he does not pause."
+        en: "The translator, who translates the verse the reader has read (Rashi). A skip must be short enough that he does not pause. To 'pause' here means that he finishes translating the verse before the reader has rolled the scroll to the new place, and the congregation is left sitting and waiting (Rashi)."
       }
     ],
     rashiLines: [
