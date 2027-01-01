@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-32a-c3",
+ "daf": "32a",
+ "pageReading": "1-3: ten sanctifications; for the Rabbis only nine; they answer that the last one is when he removes sacred garments and puts on ordinary ones. 3-7: baraita: Aaron comes only to take out the ladle and fire-pan; the passage is in order except this verse; why? 7-10: Rav Chisda: tradition of five immersions and ten sanctifications; in written order only three and six. 10-16: R. Yehuda derives immersion at each change of service from 16:23-24. 16-24: Rabbi derives it from 16:4 and compares all the garments. 24-27: the five services and their garments. 27-29: two sanctifications per immersion from remove and wash, wash and put on. 29-31: R. Elazar son of R. Shimon: kal vachomer for sanctification. 31-37: then only one; which he put on compares removing to donning. 37-42: R. Yehuda again. 42-43: found from white to golden; from golden to white, from where? Open at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Shimon: there is a tradition that the High Priest immerses five times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב חסדא גמירי חמש"
+   },
+   "problem": "The tradition of five and ten, given as the reason for the order of the verses, is said by Rav Chisda, not R. Shimon. The page summary and the glossary have it right.",
+   "fix": "Rav Chisda in all these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Elazar son of Rav Chisda says: a kal vachomer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ר\"א ברבי שמעון אומר ק\"ו"
+   },
+   "problem": "The kal vachomer is said by R. Elazar son of R. Shimon, not son of Rav Chisda. The page summary and the glossary have it right.",
+   "fix": "R. Elazar son of R. Shimon in all these places"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The statements do different work: Rav Chisda's tradition explains the order of the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב חסדא גמירי חמש"
+   },
+   "problem": "These two sentences are about lines 7 to 43, the next topic; this topic is lines 1 to 3.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The statements do different work: Rav Chisda's tradition explains the order of the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אשכחן מבגדי לבן לבגדי זהב מבגדי זהב לבגדי לבן מנין"
+   },
+   "problem": "The takeaway of the Rabbis' tenth sanctification ends with the takeaway of the next topic, whose lines are outside this range.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for six immersions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עשרה קידושין. לחמש טבילות"
+   },
+   "problem": "Rashi says ten sanctifications for five immersions.",
+   "fix": "for five immersions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמרי לך רבנן קידושא בתרא"
+   },
+   "problem": "No halacha is stated here. The lines only defend the count of the Rabbis, who disagree with R. Meir.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מבגדי זהב לבגדי לבן מנין"
+   },
+   "problem": "The page states no halacha for R. Yehuda, and it ends with an open question about his verse.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah should have been written after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "חוץ ממקרא זה שכתב הוצאת כף"
+   },
+   "problem": "Rashi speaks of this verse (מקרא זה), not of a Mishnah.",
+   "fix": "Rashi: the verse should have been written after 'and he shall go out and perform his burnt-offering'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "immersions. 'A sacred linen tunic he shall wear, and bathe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "כסידרן בפרשה כך סדר עבודתם"
+   },
+   "problem": "The English of entries 17 and 52 is exchanged: 17 is on the order of the services in the passage, 52 on the verse of the linen tunic.",
+   "fix": "17: in their own order in the passage, so is the order of their service, 52: immersions. 'A sacred linen tunic he shall wear, and bathe"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the taking out of the ladle and fire-pan, and one between the taking out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "מה מקום שאין טעון טבילה. כל ימות השנה"
+   },
+   "problem": "The English of entries 35 and 59 is exchanged: 35 is on the immersions before and after taking out the ladle and fire-pan, 59 on a place that does not require immersion.",
+   "fix": "35: the taking out of the ladle and fire-pan, and one between the taking out 59: If, in a place that does not require immersion - all the rest of the year ..."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1, dropped negative",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "כפרתן"
+   },
+   "problem": "The entry is only the catchword of the next amud. It is NOT a comment of its own.",
+   "fix": "it is not a comment of its own"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 391,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The full text of the baraita on 31b behind the background item, beyond the context lines supplied."
+ ]
+}
