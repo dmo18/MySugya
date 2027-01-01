@@ -205864,7 +205864,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Cut from the loom in finished form, with a remnant",
             speaker: "R. Shmuel bar Nachmani, citing the school of R. Shimon",
-            text: "R. Shmuel bar Nachmani said that the school of R. Shimon taught: garments that are cut from their loom in their finished form, and something is left over from them. Rashi: they were made hollow, the way they are worn, and a small portion not woven together with them is left over.",
+            text: "R. Shmuel bar Nachmani said that the school of R. Shimon taught: garments that are cut from their loom in their finished form, and something is left over from them. Rashi: they were made hollow, the way they are worn, and a small portion not woven together with them is left over. Rashi adds that this is the meaning of the word 'serad', so the teaching explains the name 'serad garments'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205888,7 +205888,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "What is the remnant? Needlework",
             speaker: "Reish Lakish",
-            text: "What is it? Reish Lakish said: this is needlework. Rashi: a portion was woven by itself, and he attaches it with a needle.",
+            text: "What is that remnant? Reish Lakish said: this is needlework. Rashi: a portion was woven by itself, and he attaches it with a needle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205902,7 +205902,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Not needlework but weaver's work",
             speaker: "Gemara",
-            text: "The Gemara objects from a teaching: priestly garments are not made by needlework but by weaver's work, as it says, 'weaver's work'.",
+            text: "The Gemara objects to Reish Lakish from a teaching: priestly garments are not made by needlework but by weaver's work, as it says, 'weaver's work'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -205921,7 +205921,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Only for the sleeve",
             speaker: "Abaye",
-            text: "Abaye said: it was needed only for their sleeve, as it was taught: the sleeve of the priestly garments is woven by itself and attached to the garment, and it reaches the palm of the hand.",
+            text: "Abaye said: the needlework was needed only for their sleeve, as it was taught: the sleeve of the priestly garments is woven by itself and attached to the garment, and it reaches the palm of the hand.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206075,7 +206075,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "How high was the outer ark, and what do the crowns of the altar, the ark and the table stand for?",
           coreTension: "Rav Yehuda gives the outer ark a height of ten and a bit, but another teaching gives eleven and a bit. Then, among R. Yochanan's three crowns, the ark's still lies there for the taking, and one might say it is lesser.",
-          coreMove: "The Gemara assigns the two heights to two views on whether the thickness was a handbreadth. Rashi explains this of the gold base. In the teaching of eleven and a bit the base is a handbreadth thick, and the bit is the crown; in Rav Yehuda's statement the bit is the thickness of the base. R. Yochanan then answers the thought that the ark's crown is lesser with the verse 'Through me kings shall reign'. Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
+          coreMove: "Rashi explains why an ark of nine needs an outer one of ten: the tenth handbreadth rises beside the ark-cover, which is a handbreadth thick. The Gemara assigns the two heights to two views on whether the thickness was a handbreadth. Rashi explains this of the gold base. In the teaching of eleven and a bit the base is a handbreadth thick, and the bit is the crown; in Rav Yehuda's statement the bit is the thickness of the base. R. Yochanan then answers the thought that the ark's crown is lesser with the verse 'Through me kings shall reign'. Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
           resolution: "It is not difficult: the two heights follow two views about the thickness. R. Yochanan says the ark's crown still lies there for whoever wishes to take it, and he answers the thought that it is lesser with the verse 'Through me kings shall reign'.",
           takeaway: {
             type: "conceptual",
@@ -206102,7 +206102,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Three arks",
             speaker: "Rachava, citing Rav Yehuda",
-            text: "Rachava said that Rav Yehuda said: Bezalel made three arks. The middle one, of wood, was nine; the inner one, of gold, eight; the outer one, ten and a bit. Rashi: the heights are in handbreadths; the wooden ark was set inside a gold one and a second gold one was set inside the wooden one, since it says, 'From within and from without you shall overlay it.'",
+            text: "Rachava said that Rav Yehuda said: Bezalel made three arks. The middle one, of wood, was nine; the inner one, of gold, eight; the outer one, ten and a bit. Rashi: the heights are in handbreadths, and the wooden ark was set inside a gold one and a second gold one was set inside the wooden one, since it says, 'From within and from without you shall overlay it.' Rashi explains the numbers. The base of the wooden ark is a handbreadth thick, so an inner ark of eight fills its hollow. Of the outer ark's ten and a bit, nine match the height of the wooden ark, the tenth rises beside the ark-cover, which is a handbreadth thick, and covers the place where cover and ark join, and the bit is the thickness of the outer ark's gold base.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206126,7 +206126,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "But eleven and a bit was taught",
             speaker: "Gemara",
-            text: "But it was taught: eleven and a bit!",
+            text: "The Gemara objects to Rav Yehuda's height for the outer ark: but it was taught, eleven and a bit!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206140,7 +206140,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Two views on the thickness",
             speaker: "Gemara",
-            text: "It is not difficult: this one follows the one who says its thickness is a handbreadth, and that one follows the one who says its thickness is not a handbreadth. Rashi: the thickness is that of the gold base. He adds that he does not know where they disagree about it.",
+            text: "It is not difficult: the teaching of eleven and a bit follows the one who says its thickness is a handbreadth, and Rav Yehuda's ten and a bit follows the one who says its thickness is not a handbreadth. Rashi: the thickness is that of the outer ark's gold base. He adds that he does not know where they disagree about it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206173,7 +206173,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Three crowns: two taken, one still there",
             speaker: "R. Yochanan",
-            text: "R. Yochanan said: there are three crowns, the altar's, the ark's and the table's. The altar's: Aaron merited it and took it. The table's: David merited it and took it. The ark's still lies there; whoever wishes to take it may come and take it. Rashi: they are symbols of the crowns of priesthood, Torah and kingship, and the table is a symbol of the wealth of kings.",
+            text: "R. Yochanan said: there are three crowns, the altar's, the ark's and the table's. The altar's: Aaron merited it and took it. The table's: David merited it and took it. The ark's still lies there; whoever wishes to take it may come and take it. Rashi: the altar's is a symbol of the crown of priesthood, the ark's of the crown of Torah and the table's of the crown of kingship, since the table is a symbol of the wealth of kings.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206207,7 +206207,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Not a lesser crown",
             speaker: "R. Yochanan",
-            text: "Lest you say it is lesser, the verse says, 'Through me kings shall reign.' Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
+            text: "Lest you say the ark's crown is lesser, the verse says, 'Through me kings shall reign.' Rashi: the one who makes a king is greater than the king, and the Torah said this verse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206351,7 +206351,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "How can the same Torah be a crown and a stranger, a potion of life and a potion of death?",
           coreTension: "Verses seem to pull two ways: 'zar' is written but 'zeir' is read, and the Lord's precepts gladden the heart but His word is refined. Rava and R. Yonatan also describe people who have Torah learning but lack something: an inside like the outside, or fear of Heaven.",
-          coreMove: "Several statements divide between one who merits and one who does not. For the first it is a crown, a potion of life, a joy; for the second it is a stranger, a potion of death, a refining. Rashi on the crown explains meriting as learning for its own sake and fulfilling it. In between come the statements on the scholar whose inside is not like his outside and on those who engage in Torah without fear of Heaven. The topic closes with 'embroiderer's work' and 'designer's work'.",
+          coreMove: "Several statements divide between one who merits and one who does not. For the first it is a crown, a potion of life, a joy; for the second it is a stranger, a potion of death and, in R. Yonatan's reading, a refining. Reish Lakish has it refine both, the first for life and the second for death. Rashi on the crown explains meriting as learning for its own sake and fulfilling it. In between come the statements on the scholar whose inside is not like his outside and on those who engage in Torah without fear of Heaven. The topic closes with 'embroiderer's work' and 'designer's work'.",
           resolution: "R. Yochanan (on 'zar' and 'zeir') and R. Yonatan (on 'gladdening' and 'refined') each settle the contrast by assigning its two sides to one who merits and one who does not. Reish Lakish finds both outcomes in one verse: it refines him for life or for death.",
           takeaway: {
             type: "conceptual",
@@ -206408,7 +206408,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Written zar, read zeir",
             speaker: "R. Yochanan",
-            text: "R. Yochanan raised a contrast: it is written 'zar' and we read it 'zeir'. If he merits, it becomes a crown (zeir) for him; if he does not merit, it is a stranger (zarah) to him. Rashi: he merits by learning for its own sake and fulfilling it; it is a stranger in that it is forgotten by him.",
+            text: "R. Yochanan raised a contrast: it is written 'zar' (stranger) and we read it 'zeir', the word for the crown around the ark. If he merits, the Torah becomes a crown (zeir) for him; if he does not merit, it is a stranger (zarah) to him. Rashi: he merits by learning for its own sake and fulfilling it; it is a stranger in that it is forgotten by him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206456,7 +206456,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Inside like outside",
             speaker: "Rava",
-            text: "On 'From within and from without you shall overlay it', Rava said: any Torah scholar whose inside is not like his outside is not a Torah scholar.",
+            text: "On 'From within and from without you shall overlay it', said of the ark, Rava said: any Torah scholar whose inside is not like his outside is not a Torah scholar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206480,7 +206480,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "He is called loathsome",
             speaker: "Abaye, and some say Rabba bar Ulla",
-            text: "Abaye said, and some say it was Rabba bar Ulla: he is called loathsome, as it says, 'What then of one loathsome and foul, a man who drinks iniquity like water.' Rashi: he drinks Torah like water, and there is iniquity in him.",
+            text: "Abaye said, and some say it was Rabba bar Ulla: a scholar whose inside is not like his outside is called loathsome, as it says, 'What then of one loathsome and foul, a man who drinks iniquity like water.' Rashi: he drinks Torah like water, and there is iniquity in him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206581,7 +206581,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "A potion of life or of death",
             speaker: "R. Yehoshua ben Levi",
-            text: "R. Yehoshua ben Levi said: what is the meaning of 'And this is the Torah which Moses set (sam)'? If he merits, it becomes a potion (sam) of life for him; if he does not merit, it becomes a potion of death for him.",
+            text: "R. Yehoshua ben Levi said: what is the meaning of 'And this is the Torah which Moses set (sam)'? If he merits, the Torah becomes a potion (sam) of life for him; if he does not merit, it becomes a potion of death for him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206610,7 +206610,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "This is what Rava said",
             speaker: "Gemara, citing Rava",
-            text: "And this is what Rava said: for one who is skilled at it, it is a potion of life; for one who is not skilled at it, it is a potion of death.",
+            text: "And this is what Rava said: for one who is skilled at the Torah, it is a potion of life; for one who is not skilled at it, it is a potion of death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206629,7 +206629,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "It gladdens or it refines",
             speaker: "R. Shmuel bar Nachmani, citing R. Yonatan",
-            text: "R. Shmuel bar Nachmani said that R. Yonatan raised a contrast: it is written 'The precepts of the Lord are upright, gladdening the heart', and it is written 'The word of the Lord is refined'. If he merits, it gladdens him; if he does not merit, it refines him. Rashi: it refines him through suffering and Gehenna.",
+            text: "R. Shmuel bar Nachmani said that R. Yonatan raised a contrast: it is written 'The precepts of the Lord are upright, gladdening the heart', and it is written 'The word of the Lord is refined'. If he merits, the Torah gladdens him; if he does not merit, it refines him. Rashi: it refines him through suffering and Gehenna.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206653,7 +206653,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "From the verse itself",
             speaker: "Reish Lakish",
-            text: "Reish Lakish said: it comes out of the verse itself. If he merits, it refines him for life; if he does not merit, it refines him for death.",
+            text: "Reish Lakish said: both outcomes come out of the one verse itself, 'The word of the Lord is refined'. If he merits, it refines him for life; if he does not merit, it refines him for death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206902,8 +206902,8 @@ const DAF_CONTENT = {
             id: "yoma-072b-l47",
             type: "teaching",
             label: "In these one is consulted",
-            speaker: "Gemara",
-            text: "The passage opens with the words 'In these one is consulted on the Urim and Tummim'. Rav Dimi's statement about the garments follows.",
+            speaker: "Gemara, quoting the Mishnah",
+            text: "The Gemara quotes the words of the Mishnah that it now takes up: 'In these', the garments, 'one is consulted on the Urim and Tummim'. Rav Dimi's statement about the garments follows.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -206955,7 +206955,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "One might have thought: his son too",
             speaker: "Rav Adda bar Ahava, and some say without a name",
-            text: "Rav Adda bar Ahava raised an objection, and some say it without a name: one might have thought that the son of the priest anointed for war serves in his place, just as the son of a High Priest serves in his place. The amud ends here in the middle of the teaching, which continues on the next amud. Rashi: one might have thought that the greatness of the anointed for war is an inheritance, so that his son comes before everyone else.",
+            text: "Rav Adda bar Ahava raised an objection to Rav Dimi, and some say it without a name: one might have thought that the son of the priest anointed for war serves in his place, just as the son of a High Priest serves in his place. The amud ends here in the middle of the teaching, which continues on the next amud. Rashi: one might have thought that the greatness of the anointed for war is an inheritance, so that his son comes before everyone else.",
             sourceRefs: [
               {
                 sourceType: "gemara",
