@@ -25969,7 +25969,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"I do not want this rule\"",
-          whats: "The amud opens with the objection: if the buyer can make such a threat, let him say it to one who was harmed as well. So the Gemara explains that it is about orphans, who do not have to pay, and the claim is on the buyer himself. So the threat cannot be the reason. The reason is that the buyer can say: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit, and I do not want this rule.\" This is like Rava, who says that if a person says, \"I do not want a rule of the Sages such as this one\", we listen to him. What does \"such as this one\" mean? It is like what Rav Huna said: a woman may say to her husband, \"I will not be supported by you and I will not work for you.\"",
+          whats: "The amud opens with the objection: if the buyer can make such a threat, let him say it to one who was harmed as well. So the Gemara explains that it is about orphans, who do not have to pay, and the claim is on the buyer himself. So the threat cannot be the reason. The reason is that the buyer can say: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit, and I do not want this rule.\" The rule would keep the claimants away from fields that he bought while other land was still free. This is like Rava, who says that if a person says, \"I do not want a rule of the Sages such as this one\", we listen to him. What does \"such as this one\" mean? It is like what Rav Huna said: a woman may say to her husband, \"I will not be supported by you and I will not work for you.\"",
           hint: "If the Sages made a rule to protect you, can you say, \"No, thank you\"?"
         },
         learning: {
@@ -26014,7 +26014,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Why not with damages?",
             speaker: "Gemara (continued from 8a)",
-            text: "With damages too, let him say this. Rashi explains: let the buyer say to one who was harmed, \"Take middle land, and if not, I will return the deed of the poor land and you will have to take poor land.\" Why then does he give him the best land?",
+            text: "With damages too, let him say this. Rashi explains: let the buyer say to one who was harmed, \"Take middle land, and if not, I will return the deed of the poor land and you will have to take poor land.\" Why then does the one who was harmed receive the best land?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26029,7 +26029,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Orphans",
             speaker: "Gemara",
-            text: "The case here is orphans, who do not have to pay, and the claim is on the buyer himself. So he cannot say this. Rashi explains that the seller died and left no land, and even if the buyer returns land to the orphans, it is like land that they bought after their father's death, so they do not have to pay from it.",
+            text: "The case here is orphans, who do not have to pay, and the claim is on the buyer himself. So the buyer cannot make this threat. Rashi explains that the seller died and left no land, and even if the buyer returns land to the orphans, it is like land that they bought after their father's death, so they do not have to pay from it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26056,7 +26056,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "A rule for my benefit",
             speaker: "Gemara, for the buyer",
-            text: "Rather, he says to them: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit. I do not want this rule.\"",
+            text: "Rather, the buyer says to the claimants: \"Why did the Rabbis say that one does not collect from pledged property where there is free property? It is a rule for my benefit. I do not want this rule.\" By this rule the claimants do not collect from fields that he bought while other land was still free. When he refuses the rule, Rashi explains, he tells them: take according to your law.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26259,7 +26259,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "He kept the best land",
             speaker: "Gemara",
-            text: "It is obvious that if the buyer sold middle and poor land and kept the best for himself, all of them come and collect from the best, for it is the last. He does not have the middle and poor land, so that he could say, \"Collect from the middle and poor land, for I do not want the Rabbis' rule.\"",
+            text: "It is obvious that if the buyer, who had bought the best land last, sold the middle and poor land and kept the best for himself, all the claimants come and collect from the best, for it is the last. He does not have the middle and poor land, so that he could say, \"Collect from the middle and poor land, for I do not want the Rabbis' rule.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26286,7 +26286,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "He sold the best land",
             speaker: "Gemara",
-            text: "But if he sold the best land and kept the middle and poor, what is the law?",
+            text: "But if he sold the best land and kept the middle and poor, what is the law? Rashi explains the question: do they all go to the second buyer, since he bought what was pledged to them, while the first buyer says that he wants the Rabbis' rule, and that the best land was still free when he made his first two purchases?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26328,7 +26328,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Every right",
             speaker: "Rava",
-            text: "What did the first sell to the second? Every right that comes to his hand. If they had come to the first buyer, he could have let them collect from the middle and poor land. Even though the best land was still free when he bought those, and one does not collect from pledged property while there is free property, he could say, \"I do not want this rule.\"",
+            text: "What did the first sell to the second? Every right that comes to the first buyer's hand. If the claimants had come to the first buyer, he could have let them collect from the middle and poor land. Even though the best land was still free when he bought those, and one does not collect from pledged property while there is free property, he could say, \"I do not want this rule.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26489,7 +26489,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Whichever he wants",
             speaker: "Rava",
-            text: "Reuven sold all his fields to Shimon, and Shimon went and sold one field to Levi. Reuven's creditor comes: if he wants, he collects from Levi, and if he wants, he collects from Shimon. Rashi explains that Levi's field was middle land, so the creditor can say to him, \"You took what was pledged to me.\" To Shimon he can say, \"You took all the property of Reuven.\"",
+            text: "Reuven sold all his fields to Shimon, and Shimon went and sold one field to Levi. Reuven's creditor comes: if he wants, he collects from Levi, and if he wants, he collects from Shimon. Rashi explains that Levi's field was middle land, so the creditor can say to him, \"You took what was pledged to me.\" Shimon kept no middle land, so from him the creditor collects poor land, and can say to him, \"You are the one I am dealing with, for you took all the property of Reuven.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26516,7 +26516,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Only middle land",
             speaker: "Gemara",
-            text: "We said this only if he bought middle land. If he bought the best and poor land, no, for he says to him, \"This is why I was careful and bought the best and poor land, land that is not fit for you.\"",
+            text: "We said that the creditor may collect from Levi only if Levi bought middle land. If Levi bought the best and poor land, no, for he says to the creditor, \"This is why I was careful and bought the best and poor land, land that is not fit for you.\" The land that is fit for this creditor is middle land.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26543,7 +26543,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Only if he left none",
             speaker: "Gemara",
-            text: "And even if he bought middle land, we said this only if he did not leave middle land like it, so that he cannot say, \"I left you a place with Shimon.\"",
+            text: "And even if Levi bought middle land, we said this only if he did not leave middle land like it with Shimon, so that Levi cannot say to the creditor, \"I left you a place with Shimon.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26570,7 +26570,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "I left you a place",
             speaker: "Gemara",
-            text: "But if he left middle land like it with Shimon, the creditor does not collect from him, for he can say, \"I left you a place to collect from.\"",
+            text: "But if Levi left middle land like it with Shimon, the creditor does not collect from Levi, for Levi can say, \"I left you a place to collect from.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26669,7 +26669,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Can Reuven step in?",
-          whats: "Abaye speaks of Reuven, who sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with him. The creditor cannot say, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, he will come back to me.\" Some say that this is so even without a guarantee, for Reuven says, \"I do not want Shimon to have a complaint against me.\" Abaye then begins another case, a field that Reuven sold to Shimon without a guarantee, and it is cut off at the foot of the amud.",
+          whats: "Abaye speaks of Reuven, who sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with the creditor, for example, Rashi explains, by saying that he already paid him. The creditor cannot say, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, it comes back to me.\" Some say that this is so even without a guarantee, for Reuven says, \"I do not want Shimon to have a complaint against me.\" Abaye then begins another case, a field that Reuven sold to Shimon without a guarantee, and it is cut off at the foot of the amud.",
           hint: "If you sold a field and it is now taken from the buyer, is that still your business?"
         },
         learning: {
@@ -26705,7 +26705,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "With a guarantee",
             speaker: "Abaye",
-            text: "Reuven sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with him.",
+            text: "Reuven sold a field to Shimon with a guarantee, and Reuven's creditor came and took it from Shimon. The law is that Reuven goes and argues the case with the creditor. Rashi explains that he tries to remove the creditor from the land by words, if he has a claim against him, such as \"I paid you.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26732,7 +26732,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "It comes back to me",
             speaker: "Abaye",
-            text: "He cannot say, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, it comes back to me.\"",
+            text: "The creditor cannot say to Reuven, \"You are not the one I am dealing with\", for Reuven says to him, \"If you take it from him, it comes back to me.\" Rashi explains that what the creditor takes from Shimon will come back to Reuven, because Reuven took the guarantee upon himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -26753,7 +26753,7 @@ const DAF_CONTENT = {
             type: "alternative",
             label: "Even without a guarantee",
             speaker: "Some say",
-            text: "Even without a guarantee, for he says to him, \"I do not want Shimon to have a complaint against me.\"",
+            text: "Reuven may argue the case even if he sold without a guarantee, for he says to the creditor, \"I do not want Shimon to have a complaint against me.\"",
             sourceRefs: [
               {
                 sourceType: "gemara",
