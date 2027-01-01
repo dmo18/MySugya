@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "72b",
- "candidateFingerprint": "394d985e6e37f11116610430f4dc88e0e5c7eb0bd3c3ebd91fa5d8d56a6b927a",
+ "candidateFingerprint": "1c0c0ece25ef1c55274fa37a4c979ead0b86533a4bdac569a799410fce9f7c44",
  "layerFingerprints": {
-  "writeup": "1d15eeaefe9abff4f0fef53b53d29bd61844d09607460d77f64aaf9f775ab196",
+  "writeup": "e6ee01cc262efb31b2d75a2c4ea511eea2dd4aa34d9ffb1ca60bed661d969651",
   "rashiEn": "3e50d91fc0d8d78b358287ffd329408f6a3e325efe479c5a6ab591dbec3d2c1b",
   "rashiLink": "7a77f35eecfe875c58d6a01b302c8fd6b9d7705d4e9c9519159a8daedd7ef1cb",
   "segmentEn": "c0f9e85f46beeae2b38d443dd2b953b789d98e9e8e6c5a310feb88a82b6317fc",
@@ -128,16 +128,83 @@
     "handback": "d94a7189658481825dd6fe4bef6c9a212e0f07afaa128d7c09e522770e9b682e"
    },
    "ledgerEntries": 288,
-   "ledgerClaims": 489,
+   "ledgerClaims": 489
+  },
+  {
+   "reviewId": "mc1-72b-c3",
+   "contextId": "a6f978a0c021bc60f",
+   "role": "confirmation",
+   "candidateFingerprint": "1c0c0ece25ef1c55274fa37a4c979ead0b86533a4bdac569a799410fce9f7c44",
+   "reviewerModel": "opus",
+   "agentId": "a6f978a0c021bc60f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5d1ff68e289b18e87ec3a8061b05b82d57a0e215ee3af610f1eadbca4b98d3cb",
+    "handback": "71db271ddbad4d15a3e44c0dcbfe3ac53e3e7d3616078ac615d8973fea35af03",
+    "key": "e6237817a05132fc8cf55f7ea7d2a87066865a4f8429151b73eb90b06511348d"
+   }
+  },
+  {
+   "reviewId": "mc1-72b-c4",
+   "contextId": "a28ea213838bd3bd7",
+   "role": "confirmation",
+   "candidateFingerprint": "1c0c0ece25ef1c55274fa37a4c979ead0b86533a4bdac569a799410fce9f7c44",
+   "reviewerModel": "sonnet",
+   "agentId": "a28ea213838bd3bd7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ffec45ba7bcb166f1690e7a27968ca29133ca5b518d31c1ffa35751aa8377729",
+    "handback": "ea884013a1d9e23adfdd81e0e72ac0ee738b425a82a58253ad9426cdd0c10dd5",
+    "key": "034e0a8d487aad813fbcbfb324e347552654522d44ccf96b3a1f7d363a74ec06"
+   }
+  },
+  {
+   "reviewId": "mc1-72b-l2",
+   "contextId": "a1188478401681aee",
+   "role": "ledger",
+   "candidateFingerprint": "1c0c0ece25ef1c55274fa37a4c979ead0b86533a4bdac569a799410fce9f7c44",
+   "reviewerModel": "sonnet",
+   "agentId": "a1188478401681aee",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9221840052449dae52bb8e1db52efce0078688a6d0f671f620cfe7dc9b94d033",
+    "handback": "53b48fef8eccbe33a4f98357ddafe40924c8416d9fb199710ed13c4156f4a5a1"
+   },
+   "ledgerEntries": 288,
+   "ledgerClaims": 422,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "647f74bb3cf04957eb00ef0e211ed62d13f04b8475da9fc30804cf134eb923fd",
- "independentRulingsSha256": "cdee9fa8e0b80d7a6855d912baeede72dd91ab834ba8134295c47fdf88b81f74",
+ "adjudicationSha256": "81e082938cd69c0bfbb5a765fa4ffe613ee69b59f05c84c5498b840c352a83f7",
+ "independentRulingsSha256": "fcaafb9e3364df433d07fbfa678e9b38d6f0881ebee3bd8684c8fe0dd2c7365c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-72b-c1 F11"
@@ -157,6 +224,7 @@
   "The write-up of the page as found was largely wrong or about other pages. It was rewritten from the Hebrew by one author and cross-checked by a second author against the Hebrew and the discovery findings before the first repaired version was measured.",
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md)."
+  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: what the name of the serad garments means, how the heights of the three arks fit together, which teaching each height follows, whose crown each one is, and what \"it\" is in the sayings about the Torah."
  ]
 }
