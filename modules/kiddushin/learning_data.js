@@ -227643,7 +227643,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "If only betrothal had been stated",
             speaker: "Gemara",
-            text: "Both disputes are needed. If only betrothal had been taught, one could say that Rav Huna speaks there because the man comes to draw her close, but that in divorce, where he comes to distance her, Rav Huna agrees with Rav Yehuda.",
+            text: "Both disputes are needed. If only betrothal had been taught, one could say that Rav Huna speaks there because the man comes to draw her close, but that in divorce, where he comes to distance her, Rav Huna agrees with Rav Yehuda. Rashi explains that a man hurries to draw a woman close, so he makes up his mind to complete the betrothal at once. But a person does not hurry to distance his wife, for perhaps they will be reconciled in the meantime, so he may not mean it to be a get until she gives the money.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227670,7 +227670,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "If only divorce had been stated",
             speaker: "Gemara",
-            text: "If only divorce had been stated, one could say that Rav Huna speaks there because the husband is not ashamed to demand the money from her. In betrothal, where she is ashamed to demand it from him, one could say that he agrees with Rav Yehuda. So both are needed.",
+            text: "If only divorce had been stated, one could say that Rav Huna speaks there because the husband is not ashamed to demand the money from her. In betrothal, where she is ashamed to demand it from him, one could say that he agrees with Rav Yehuda. So both are needed. Rashi explains why shame matters: a husband who is not ashamed to demand the money does not mind divorcing her at once and collecting later. A woman who is ashamed to demand it does not consent to the betrothal until he gives it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227697,7 +227697,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A torn or lost get still divorces",
             speaker: "Baraita, cited by the Gemara",
-            text: "\"This is your get on condition that you give me two hundred zuz\": even if the get was torn or lost, she is divorced. She may not marry another man until she gives the money. Rashi explains that it was torn before she gave the money.",
+            text: "\"This is your get on condition that you give me two hundred zuz\": even if the get was torn or lost, she is divorced. She may not marry another man until she gives the money. Rashi explains that it was torn before she gave the money. This is raised against Rav Yehuda, who says that a get torn before she paid is not a get.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227745,7 +227745,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "She can give it to the relatives",
             speaker: "Rabban Shimon ben Gamliel",
-            text: "She gives the money to his brother, to his father or to one of the relatives.",
+            text: "Even after the husband's death she gives the money to his brother, to his father or to one of the relatives.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227766,7 +227766,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "All agree that it is a condition",
             speaker: "Gemara",
-            text: "They disagree only about whether he meant \"to me and not to my heirs\" or \"even to my heirs\". But all agree that it is a condition, and this refutes Rav Yehuda. Rashi explains that even the first view concedes that if he said \"to me or to my heirs\", she may give the money to his heirs after his death, and it is a get retroactively from when she received it.",
+            text: "The first view and Rabban Shimon ben Gamliel disagree only about whether the husband meant \"to me and not to my heirs\" or \"even to my heirs\". But all agree that it is a condition, and this refutes Rav Yehuda, who says that it becomes a get only when she gives the money. Rashi explains that even the first view concedes that if he said \"to me or to my heirs\", she may give the money to his heirs after his death, and it is a get retroactively from when she received it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227834,7 +227834,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The previous amud (60a) quotes a Mishnah about a man who says, \"This is your get on condition that you give me two hundred zuz\": she is divorced and she shall give. Rav Huna explains that the payment is a condition, which she goes on to fulfill. Rav Yehuda explains that it becomes a get only when she gives the money. They have the same dispute about betrothal on condition that he gives her money."
+          "Background from the previous amud (60a): the Gemara quotes a Mishnah about a man who says, \"This is your get on condition that you give me two hundred zuz\": she is divorced and she shall give. Rav Huna explains that the payment is a condition, which she goes on to fulfill. Rav Yehuda explains that it becomes a get only when she gives the money. They have the same dispute about betrothal on condition that he gives her money."
         ],
         misconceptions: [
           {
@@ -228038,7 +228038,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "\"From today and after death\"",
             speaker: "Baraita",
-            text: "If he said \"from today and after death\", it is a get and not a get; these are the words of the Sages. Rabbi Yehuda HaNasi says: one like this is a get. Rashi explains that the Rabbis are in doubt here whether his words are a condition or a retraction.",
+            text: "If he said \"from today and after death\", it is a get and not a get; these are the words of the Sages. Rabbi Yehuda HaNasi says: one like this is a get. Rashi explains that the Rabbis are in doubt here whether his words are a condition or a retraction, that is, whether by adding \"and after death\" he took back \"from today\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228113,7 +228113,7 @@ const DAF_CONTENT = {
             type: "counter_objection",
             label: "Show how far the Rabbis go",
             speaker: "Gemara",
-            text: "Let them disagree about \"on condition that\", to let you know the strength of the Rabbis' view.",
+            text: "Let them disagree about \"on condition that\", to let you know the strength of the Rabbis' view: that even \"on condition that\" is not like \"from now\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228134,7 +228134,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "The permissive view is preferable to show",
             speaker: "Gemara",
-            text: "The strength of the permissive view is preferable.",
+            text: "The strength of the permissive view is preferable. Here that is the view of Rabbi Yehuda HaNasi, who says that it is a get.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228245,14 +228245,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Betrothal on condition of money: giving it, having it, showing it",
-          whats: "The Gemara goes through clauses of the Mishnah about betrothal and money. On \"on condition that I give you\" by a set time, it asks what is new, and answers: one might have said that this is not a condition and was said only to urge him on. On \"on condition that I have two hundred zuz\", it asks why we are not concerned that perhaps he has the money, and adds that a baraita says we are concerned. It answers that one source speaks of definite betrothal and the other of doubtful betrothal. On \"on condition that I show you two hundred zuz\", a baraita says that she meant only to see money of his own. The Mishnah says that if he showed her money on the table, she is not betrothed. The Gemara explains that this is needed even where he holds the money in a business arrangement. Rashi explains that he works with it for half the profit.",
+          whats: "The Gemara goes through clauses of the Mishnah about betrothal and money. On \"on condition that I give you\" by a set time, it asks what is new, and answers: one might have said that this is not a condition and was said only to urge him on. On \"on condition that I have two hundred zuz\", it asks why we are not concerned that perhaps he has the money, and adds that a baraita says we are concerned. It answers that the Mishnah speaks of definite betrothal and the baraita of doubtful betrothal. On \"on condition that I show you two hundred zuz\", a baraita says that she meant only to see money of his own. The Mishnah says that if he showed her money on the table, she is not betrothed. The Gemara explains that this is needed even where he holds the money in a business arrangement. Rashi explains that he works with it for half the profit.",
           hint: "If nobody knows whether he has the money, is she free to marry someone else?"
         },
         learning: {
           learnerQuestion: "What counts as fulfilling a condition about money in a betrothal, and what if we do not know whether it was fulfilled?",
           coreTension: "Rashi explains that the Mishnah's words \"and he has it\" imply that without witnesses that he has the money she is not betrothed. But perhaps he does have it, and a baraita says that we are concerned about this.",
           coreMove: "The Gemara separates two levels: definite betrothal and doubtful betrothal. Rashi explains that it is definite if we know that he has the money, and that if we do not know, we are concerned that perhaps he has it.",
-          resolution: "There is no contradiction: one source speaks of definite betrothal and the other of doubtful betrothal. Where the condition is to show her money, money that he holds in a business arrangement is not enough.",
+          resolution: "There is no contradiction: the Mishnah speaks of definite betrothal and the baraita of doubtful betrothal. Where the condition is to show her money, money that he holds in a business arrangement is not enough.",
           takeaway: {
             type: "legal_principle",
             text: "In the case of \"on condition that I have two hundred zuz\", the Gemara distinguishes definite betrothal from doubtful betrothal. Rashi explains that when we do not know whether he has the money, she may not marry another man."
@@ -228347,7 +228347,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Definite and doubtful betrothal",
             speaker: "Gemara",
-            text: "It is not difficult: this one speaks of definite betrothal, and that one of doubtful betrothal. Rashi explains that if we know that he has the money it is definite, and if we do not know we are concerned that perhaps he has it, and she may not marry another man.",
+            text: "It is not difficult: the Mishnah speaks of definite betrothal, and the baraita speaks of doubtful betrothal. Rashi explains that if we know that he has the money it is definite, and if we do not know we are concerned that perhaps he has it, and she may not marry another man.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228440,7 +228440,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "How does the Gemara answer the question that perhaps he does have the two hundred zuz?",
-            answer: "One source speaks of definite betrothal and the other of doubtful betrothal. Rashi explains that if we know he has the money it is definite, and if we do not know we are concerned that perhaps he has it.",
+            answer: "The Mishnah speaks of definite betrothal and the baraita of doubtful betrothal. Rashi explains that if we know he has the money it is definite, and if we do not know we are concerned that perhaps he has it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228504,7 +228504,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Mishnah: betrothal on condition of land",
-          whats: "The Mishnah gives three conditions about land. If he says \"on condition that I have a beit kor of land\", she is betrothed, and he has it. If he says \"on condition that I have it in such and such a place\", she is betrothed if he has it in that place, and if not, she is not betrothed. If he says \"on condition that I show you a beit kor of land\", she is betrothed, and he shall show it to her. If he showed it to her in a valley, she is not betrothed. Rashi explains that a beit kor is a place fit for sowing thirty se'ah, and that the valley is a large one with several such plots, none of them his.",
+          whats: "The Mishnah gives three conditions about land. If he says \"on condition that I have a beit kor of land\", she is betrothed, provided that he has it. If he says \"on condition that I have it in such and such a place\", she is betrothed if he has it in that place, and if not, she is not betrothed. If he says \"on condition that I show you a beit kor of land\", she is betrothed, and he shall show it to her. If he showed it to her in a valley, she is not betrothed. Rashi explains that a beit kor is a place fit for sowing thirty se'ah, and that the valley is a large one with several such plots, none of them his.",
           hint: "What does each of the three conditions ask of him: to have land, to have it in one place, or to show it?"
         },
         learning: {
@@ -228531,7 +228531,7 @@ const DAF_CONTENT = {
             type: "mishna",
             label: "\"That I have a beit kor of land\"",
             speaker: "Mishnah",
-            text: "If he says \"on condition that I have a beit kor of land\", she is betrothed, and he has it. Rashi explains that a beit kor is a place fit for sowing thirty se'ah.",
+            text: "If he says \"on condition that I have a beit kor of land\", she is betrothed, provided that he has it. Rashi explains that a beit kor is a place fit for sowing thirty se'ah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228695,14 +228695,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Land compared with money, a named place, and a sharecropper's field",
-          whats: "The Gemara asks why we are not concerned that perhaps he has the land, and adds that a baraita says we are concerned. It answers that one source speaks of definite betrothal and the other of doubtful betrothal. Why teach this both for land and for money? If only money had been taught, one might say that people tend to hide money, but that if he had land it would be known. The Mishnah teaches us otherwise. For land in a named place, one might have thought that he can say, \"What difference does it make to you? I will take the trouble and bring it.\" The Mishnah teaches us that this is not so. On \"on condition that I show you a beit kor of land\", a baraita says that she meant only to see land of his own. The rule about the valley is needed for a case where he holds the field as a sharecropper. The amud ends as the Gemara begins to quote a Mishnah about consecrated property.",
+          whats: "The Gemara asks why we are not concerned that perhaps he has the land, and adds that a baraita says we are concerned. It answers that the Mishnah speaks of definite betrothal and the baraita of doubtful betrothal. Why teach this both for land and for money? If only money had been taught, one might say that people tend to hide money, but that if he had land it would be known. The Mishnah teaches us otherwise. For land in a named place, one might have thought that he can say, \"What difference does it make to you? I will take the trouble and bring it.\" The Mishnah teaches us that this is not so. On \"on condition that I show you a beit kor of land\", a baraita says that she meant only to see land of his own. The rule about the valley is needed for a case where he holds the field as a sharecropper. The amud ends as the Gemara begins to quote a Mishnah about consecrated property.",
           hint: "Could someone own land without people knowing about it?"
         },
         learning: {
           learnerQuestion: "Is a condition about land treated in the same way as a condition about money?",
           coreTension: "People tend to hide money, so perhaps he has it even if we do not know. One might say that land is different, because if he had land it would be known.",
           coreMove: "The Gemara explains that the rule is taught for land as well as for money so that we do not make this distinction. Rashi explains that land is like money: if he is known to have it the betrothal is definite, and if not it is doubtful.",
-          resolution: "Land gets the same answer as money: definite betrothal in one source, doubtful betrothal in the other. A named place is a real condition, and a field that he holds as a sharecropper is not land of his own where the condition is to show her land.",
+          resolution: "Land gets the same answer as money: the Mishnah speaks of definite betrothal and the baraita of doubtful betrothal. A named place is a real condition, and a field that he holds as a sharecropper is not land of his own where the condition is to show her land.",
           takeaway: {
             type: "legal_principle",
             text: "The Gemara applies to land the same distinction between definite and doubtful betrothal that it applies to money, although one might have said that owning land becomes known."
@@ -228737,7 +228737,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Perhaps he has the land",
             speaker: "Gemara",
-            text: "Let us be concerned that perhaps he has it.",
+            text: "The Mishnah says that if he says \"on condition that I have a beit kor of land\", she is betrothed, provided that he has it. The Gemara asks: even if we do not know that he has it, let us be concerned that perhaps he has it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228773,7 +228773,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "Definite and doubtful betrothal",
             speaker: "Gemara",
-            text: "It is not difficult: this one speaks of definite betrothal, and that one of doubtful betrothal.",
+            text: "It is not difficult: the Mishnah speaks of definite betrothal, and the baraita speaks of doubtful betrothal. Rashi explains further on that if he is known to have the land the betrothal is definite, and if not it is doubtful.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228896,7 +228896,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A field he holds as a sharecropper",
             speaker: "Gemara",
-            text: "It is needed for a case where he holds the field as a sharecropper.",
+            text: "It is needed for a case where he holds the field as a sharecropper. It is not land of his own, and she meant only to see land of his own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
