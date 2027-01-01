@@ -245706,7 +245706,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The mad dog: a thrown object, and remedies for rubbing and for a bite",
-          whats: "The amud opens mid sentence: killing it with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near to kill it by hand, but throws an arrow or a knife at it. A baraita in accordance with Shmuel: when it is killed, it is killed only with a thrown object; the Gemara adds: rubbing with it endangers, and one it bites dies. For rubbing, he takes off his clothes and runs; Rav Huna son of Rav Yehoshua did so in the market. For a bite, Abaye gives a procedure with a text on the skin of a male hyena, clothes buried for twelve months and then burned, and drinking only through a copper tube, lest he see the reflection of the demon.",
+          whats: "The amud opens mid sentence: killing the mad dog with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near to kill it by hand, but throws an arrow or a knife at it. A baraita in accordance with Shmuel: when it is killed, it is killed only with a thrown object; the Gemara adds: rubbing with it endangers, and one it bites dies. For rubbing, he takes off his clothes and runs; Rav Huna son of Rav Yehoshua did so in the market. For a bite, Abaye gives a procedure with a text on the skin of a male hyena, clothes buried for twelve months and then burned, and drinking only through a copper tube, lest he see the reflection of the demon.",
           hint: "What does the Gemara say happens to someone the mad dog rubs with, what happens to someone it bites, and what is the remedy for each?"
         },
         learning: {
@@ -245738,7 +245738,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l01",
             type: "claim",
             label: "Killing it with a thrown object",
-            text: "The amud opens mid sentence: to kill it with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near it to kill it by hand, but throws an arrow or a knife at it and kills it.",
+            text: "The amud opens mid sentence: to kill it, the mad dog, with a thrown object. Rashi: according to the one who says an evil spirit rests on it, one should not come near it to kill it by hand, but throws an arrow or a knife at it and kills it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245751,7 +245751,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l01b",
             type: "proof",
             label: "A baraita in accordance with Shmuel",
-            text: "It was taught in accordance with Shmuel: when it is killed, it is killed only with a thrown object. The Gemara adds: rubbing with it puts a person in danger; one it bites dies.",
+            text: "It was taught in accordance with Shmuel (the background to this topic tells what he says about the mad dog): when it is killed, it is killed only with a thrown object. The Gemara adds: rubbing with it puts a person in danger; one it bites dies.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245787,7 +245787,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l05",
             type: "answer",
             label: "Clothes off, and run",
-            text: "He should take off his clothes and run. One of them rubbed with Rav Huna son of Rav Yehoshua in the market; he took off his clothes and ran, and said: I have fulfilled in myself 'Wisdom preserves the life of the one who has it'.",
+            text: "He should take off his clothes and run. One of these dogs rubbed with Rav Huna son of Rav Yehoshua in the market; he took off his clothes and ran, and said: I have fulfilled in myself 'Wisdom preserves the life of the one who has it'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245823,7 +245823,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l09",
             type: "answer",
             label: "Abaye: the text on hyena skin",
-            text: "Abaye: he should bring the skin of a male hyena and write on it: 'I, so-and-so son of [the woman] so-and-so, write about you on the skin of a male hyena: kanti kanti kelirus'. Some say: 'kandi kandi keloros, Yah Yah Lord of Hosts, amen amen Selah'.",
+            text: "Abaye: he should bring the skin of a male hyena and write on it: 'I, so-and-so son of [the woman] so-and-so, write about you on the skin of a male hyena: kanti kanti kelirus'. Some say the words are 'kandi kandi keloros'. After this come the words 'Yah Yah Lord of Hosts, amen amen Selah'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -245928,7 +245928,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What did Rav Huna son of Rav Yehoshua do when one of them rubbed with him in the market, and what did he say?",
+            question: "What did Rav Huna son of Rav Yehoshua do when one of the mad dogs rubbed with him in the market, and what did he say?",
             answer: "He took off his clothes and ran, and he said that he had fulfilled in himself 'Wisdom preserves the life of the one who has it'.",
             sourceRefs: [
               {
@@ -246111,7 +246111,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l22c",
             type: "answer",
             label: "He revealed it to her at the outset",
-            text: "He revealed it to her at the outset. Rashi: from that very moment he told her, 'I did not swear to you, for this is what I said'.",
+            text: "He revealed to her at the outset how he had worded the oath. Rashi: from that very moment he told her, 'I did not swear to you, for this is what I said'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246271,7 +246271,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Tzefidna on Shabbat: do the Sages agree with Rabbi Matya about medicine in the mouth?",
-          whats: "The Gemara gives the cause of tzefidna (very hot wheat bread and leftover fried fish) and its sign (blood from the row of teeth). Rabbi Yochanan used the remedy on Shabbat and was cured; Rav Nachman bar Yitzchak explains that tzefidna begins in the mouth and ends in the intestines. Rav Chiyya bar Abba asks whether he follows Rabbi Matya ben Harash, and he answers: I say it in this one and not in another (Rashi: here the Sages agree with Rabbi Matya). The Gemara tries to support him from the Sages' words 'in these there is nothing of a remedy': do they exclude the medicine? Perhaps they exclude bloodletting for serunkhi. A baraita brought to back that up can be read either way.",
+          whats: "The Gemara gives the cause of tzefidna (very hot wheat bread and leftover fried fish) and its sign (blood from the row of teeth). Rabbi Yochanan used the remedy on Shabbat and was cured; Rav Nachman bar Yitzchak explains that tzefidna begins in the mouth and ends in the intestines. Rav Chiyya bar Abba asks whether he follows Rabbi Matya ben Harash, and he answers: I say it in this one and not in another (Rashi: here the Sages agree with Rabbi Matya). The Gemara tries to support him from the Sages' words 'in these there is nothing of a remedy' (Rashi: not a complete enough remedy to override a Torah prohibition): do they exclude the medicine? Perhaps they exclude bloodletting for serunkhi. A baraita brought to back that up can be read either way.",
           hint: "When the Sages say 'in these there is nothing of a remedy', which of Rabbi Matya's remedies are they leaving out?"
         },
         learning: {
@@ -246327,7 +246327,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l28",
             type: "claim",
             label: "Rabbi Yochanan did so on Shabbat",
-            text: "When Rabbi Yochanan had tzefidna, he did so on Shabbat and was cured.",
+            text: "When Rabbi Yochanan had tzefidna, he used the remedy on Shabbat and was cured.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246345,7 +246345,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l29",
             type: "question",
             label: "How did Rabbi Yochanan do so?",
-            text: "The Gemara asks: and how did Rabbi Yochanan do so? Rashi says of these words that they are not read here, but in tractate Avodah Zarah.",
+            text: "The Gemara asks: and how did Rabbi Yochanan do so, that is, use the remedy on Shabbat? Rashi says of these words that they are not read here, but in tractate Avodah Zarah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246358,7 +246358,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l29b",
             type: "answer",
             label: "Rav Nachman bar Yitzchak: tzefidna is different",
-            text: "Tzefidna is different, since it begins in the mouth and ends in the intestines.",
+            text: "Tzefidna is different, since it begins in the mouth and ends in the intestines. So it is not only a sickness of the mouth but a dangerous one, and that is why the remedy was allowed on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246412,7 +246412,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l32b",
             type: "proof",
             label: "Attempted support: what does 'in these' exclude?",
-            text: "Shall we say this supports him? Rabbi Matya ben Harash: one seized by yerakon is fed donkey meat, one bitten by a mad dog is fed the lobe of its liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat. The Sages: in these there is nothing of a remedy. What does 'in these' exclude? Is it not the medicine?",
+            text: "Shall we say this supports Rabbi Yochanan? Rabbi Matya ben Harash: one seized by yerakon is fed donkey meat, one bitten by a mad dog is fed the lobe of that dog's liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat. The Sages: in these there is nothing of a remedy. What does 'in these' exclude? Is it not the medicine? Rashi: on this reading the Sages say that the first two, the donkey meat and the dog's liver, are not a complete enough remedy to override a Torah prohibition for them. They leave out the medicine, because it does count as a remedy. So about the medicine they would agree with Rabbi Matya.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246440,7 +246440,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l35",
             type: "answer",
             label: "No: it excludes bloodletting for serunkhi",
-            text: "The Gemara turns the support aside: no, it excludes letting blood for serunkhi. Rashi: on this reading they in fact disagree about all of those listed, and it is about bloodletting that they agree with him.",
+            text: "The Gemara turns the support aside: no, it excludes letting blood for serunkhi. Rashi: on this reading they in fact disagree about all of those listed, and it is about bloodletting that they agree with Rabbi Matya.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246458,7 +246458,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l36",
             type: "proof",
             label: "A baraita brought to back this up",
-            text: "This too stands to reason, for it was taught: Rabbi Yishmael son of Rabbi Yosei said three things that he heard in the name of Rabbi Matya ben Harash: blood is let for serunkhi on Shabbat, one bitten by a mad dog is fed the lobe of its liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat.",
+            text: "It stands to reason that 'in these' excludes bloodletting, for it was taught: Rabbi Yishmael son of Rabbi Yosei said three things that he heard in the name of Rabbi Matya ben Harash: blood is let for serunkhi on Shabbat, one bitten by a mad dog is fed the lobe of its liver, and for one who has pain in his mouth, medicine is placed for him on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246481,7 +246481,7 @@ const DAF_CONTENT = {
             id: "yoma-084a-l39",
             type: "question",
             label: "Is 'in these' the last two?",
-            text: "The Sages say: in these there is nothing of a remedy. What does 'in these' exclude? Is it not said of the last two, to exclude the first, bloodletting?",
+            text: "The Sages say: in these there is nothing of a remedy. What does 'in these' exclude? Is it not said of the last two, to exclude the first, bloodletting? Then the Sages would agree about bloodletting and not about the medicine.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -246543,7 +246543,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "How does Rav Nachman bar Yitzchak explain what Rabbi Yochanan did on Shabbat?",
-            answer: "Tzefidna is different, since it begins in the mouth and ends in the intestines.",
+            answer: "Tzefidna is different, since it begins in the mouth and ends in the intestines. It is therefore a dangerous sickness, and the remedy was allowed on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
