@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-74a-c4",
+ "daf": "74a",
+ "pageReading": "Lines 1-16 continue Abaye's reply: from the latter clause, which is reversal and hazamah, the first is too (1-5). If the latter witnesses deny any injury, the first pay the whole slave (5-7), so all agree on injury and they reversed and refuted (8-9). Placed later: still whole slave (9-12); so earlier (12-13). If he had not stood trial: whole slave (13-15); so he had stood trial (15-16). 16-22 Rav Acha son of Rav Ika asks Rav Ashi where Rava infers from; not the first clause, since the middle set is not contradicted. 22-32 Rav Ashi: Rava infers from the latter clause, read with three sets; contradiction is the start of hazamah. 32-36 Abaye: only the first clause needs three sets; a slave says anything. 37-38 Rabbi Zeira objects, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava son of Rav Ika asks Rav Ashi from which clause of the baraita Rav Acha makes his inference",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "א\"ל רב אחא בריה דרב איקא לרב אשי דוקיא דרבא"
+   },
+   "problem": "The names are swapped: Rav Acha son of Rav Ika asks Rav Ashi about the inference of Rava. The whole topic calls the asker Rava son of Rav Ika and the author of the inference Rav Acha, against the page and the summary.",
+   "fix": "Rav Acha son of Rav Ika asks; the inference (and the view that the latter clause has three sets) is Rava's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, reversed statement",
+   "quote": "the first clause alone would not fit easily with three sets of witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא ניחא לן לאוקמה בשתי כיתות אלא"
+   },
+   "problem": "Rashi says the first clause does not fit well with two sets, but with three.",
+   "fix": "the first clause alone would not fit easily with two sets of witnesses"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong number; two parts of the screen contradict",
+   "quote": "The second set does three things at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ודקא אפכינן ואזמינהו"
+   },
+   "problem": "Only two things are named (reversed and made zomemin), and the next sentence says \"Both\".",
+   "fix": "The second set does two things at once"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (obligated / exempt)",
+   "quote": "admitted it and been obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "דמודה בקנס פטור"
+   },
+   "problem": "Rashi says he would have admitted and been exempt.",
+   "fix": "admitted it and been exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the Mishnah says that they pay the value of an eye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "והזמה דקתני סיפא מעידנו"
+   },
+   "problem": "The ruling is in the latter clause of a baraita, not in a Mishnah.",
+   "fix": "the baraita says that they pay the value of an eye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אלא דעמד בדין"
+   },
+   "problem": "No line of the page rules like Abaye.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim resting on lines outside the topic range",
+   "quote": "Rava and Abaye differ here about how many sets of witnesses the latter clause has",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא סיפא למה לי שלש כיתות"
+   },
+   "problem": "The dispute over the number of sets in the latter clause is on lines 22-36, outside this topic (lines 1-16).",
+   "fix": "Remove the sentence from this topic; it belongs to the second topic.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "to testify the act was done. \"And if he had not brought him\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ברישא והדר אמרי הני הפיל את שינו"
+   },
+   "problem": "The English of Rashi lines 21 and 45 is swapped.",
+   "fix": "21: \"first, and then these said \\\"he knocked out his tooth\"; 45: \"to testify the act was done. \\\"And if he had not brought him\\\" -\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "he was yet a person who is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "אכתי לא הוה בר חיובא"
+   },
+   "problem": "The Hebrew says he was not yet liable; the \"not\" is missing.",
+   "fix": "he was not yet a person who is liable, since on Monday"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (liable / exempt)",
+   "quote": "was making him exempt for the value of an eye",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "דהוה מחייב ליה דמי עין"
+   },
+   "problem": "Rashi says the earlier set was making him liable for the value of an eye.",
+   "fix": "was making him liable for the value of an eye"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "No verses are quoted on this amud; Rashi placement checked by eye only."
+ ]
+}
