@@ -111266,7 +111266,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Wisdom like a sister, and enemies who come to love each other",
-          whats: "The amud opens with a chain of verses. \"Say to wisdom, you are my sister\" comes first, and Rashi explains that you should be as sure in the Torah as you are that your sister is forbidden to you. Next come \"bind them on your fingers, write them on the tablet of your heart\" and four verses about arrows and a quiver. Rashi explains that \"the children of one's youth\", who are compared to arrows, are a person's students, who are called sons. The last verse says of the man with a full quiver that \"they shall not be ashamed when they speak with enemies in the gate\". The Gemara asks who these enemies are. Rabbi Chiya bar Abba answers that even a father and his son, or a teacher and his student, who study Torah in one gate become enemies to each other. Rashi explains that they raise difficulties for each other, and one does not accept the other's words. They do not move from there until they come to love each other, which is learned from the words \"et vahev besufa\", read as \"at its end\".",
+          whats: "The amud opens with a chain of verses brought as proofs. The background to this topic tells what they prove. \"Say to wisdom, you are my sister\" comes first, and Rashi explains that you should be as sure in the Torah as you are that your sister is forbidden to you. Next come \"bind them on your fingers, write them on the tablet of your heart\" and four verses about arrows and a quiver. Rashi explains that \"the children of one's youth\", who are compared to arrows, are a person's students, who are called sons. The last verse says of the man with a full quiver that \"they shall not be ashamed when they speak with enemies in the gate\". The Gemara asks who these enemies are. Rabbi Chiya bar Abba answers that even a father and his son, or a teacher and his student, who study Torah in one gate become enemies to each other. Rashi explains that they raise difficulties for each other, and one does not accept the other's words. They do not move from there until they come to love each other, which is learned from the words \"et vahev besufa\". Rashi takes \"vahev\" as \"ahavah\", love, and \"besufa\" is read as \"besofah\", at its end.",
           hint: "How can a father and son who study Torah together be called \"enemies in the gate\"?"
         },
         learning: {
@@ -111440,7 +111440,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "\"At its end\"",
             speaker: "Rabbi Chiya bar Abba",
-            text: "As it says, \"et vahev besufa\". Do not read \"besufa\" but \"besofah\", at its end. Rashi explains the reading: a war that comes through a book has love at its end.",
+            text: "As it says, \"et vahev besufa\". Do not read \"besufa\" but \"besofah\", at its end. Rashi explains that the verse is expounded as speaking of love, \"ahavah\", which is heard in the word \"vahev\": a war that comes through a book has love at its end.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -111650,7 +111650,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "If you engage in Torah",
             speaker: "Baraita",
-            text: "If you engage in Torah you are not handed over to it, as it says, \"if you do well, you will be lifted up\". Rashi explains: you will rise above your inclination.",
+            text: "If you engage in Torah you are not handed over to it, as it says, \"if you do well, you will be lifted up\". Rashi explains that \"do well\" hints at the good teaching, the Torah, and that \"lifted up\" means that you will rise above your inclination.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -111764,7 +111764,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "God helps him",
             speaker: "Rabbi Shimon ben Levi",
-            text: "If God did not help him, he could not overcome it, as it says, \"God will not leave him in his hand\".",
+            text: "If God did not help him, a person could not overcome his inclination, as it says, \"God will not leave him in his hand\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -111977,7 +111977,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The source for marrying him off",
             speaker: "Gemara",
-            text: "\"To marry him to a woman.\" From where do we know this?",
+            text: "\"To marry him to a woman.\" From where do we know that a father must do this for his son?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112028,7 +112028,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Give her something and dress her",
             speaker: "Gemara",
-            text: "This is what he was saying to them: let him give her something, and dress her and cover her, so that men will jump at the chance to marry her.",
+            text: "This is what the verse is saying to the fathers: let a father give his daughter something, and dress her and cover her, so that men will jump at the chance to marry her.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112049,7 +112049,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "The source for teaching a trade",
             speaker: "Gemara",
-            text: "\"To teach him a trade.\" From where do we know this?",
+            text: "\"To teach him a trade.\" From where do we know that a father must do this for his son?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112085,7 +112085,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "If it is an actual wife",
             speaker: "Chizkiyah",
-            text: "If it is an actual wife: just as he is obligated to marry him to a woman, so he is obligated to teach him a trade.",
+            text: "If \"wife\" in the verse is an actual wife: just as a father is obligated to marry his son to a woman, so he is obligated to teach him a trade.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112100,7 +112100,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "If it is the Torah",
             speaker: "Chizkiyah",
-            text: "If it is the Torah: just as he is obligated to teach him Torah, so he is obligated to teach him a trade.",
+            text: "If \"wife\" in the verse is the Torah: just as a father is obligated to teach his son Torah, so he is obligated to teach him a trade.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112115,7 +112115,7 @@ const DAF_CONTENT = {
             type: "opinion",
             label: "Also to swim",
             speaker: "Some say",
-            text: "And some say: also to teach him to swim in a river.",
+            text: "And some say: a father must also teach his son to swim in a river.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112130,7 +112130,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "It is his life",
             speaker: "Gemara",
-            text: "What is the reason? It is his life.",
+            text: "What is the reason? It is his life, meaning that his life can depend on knowing how to swim.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112145,7 +112145,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Without a trade, robbery",
             speaker: "Rabbi Yehuda",
-            text: "Whoever does not teach him a trade teaches him robbery.",
+            text: "Whoever does not teach his son a trade teaches him robbery.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112181,7 +112181,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "The case of business",
             speaker: "Gemara",
-            text: "What is the difference between them? The case where he taught him business. Rashi explains that for the first opinion he has taught him a livelihood. For Rabbi Yehuda it must be a trade, because many times he has nothing to do business with, and he goes and robs.",
+            text: "What is the difference between Rabbi Yehuda and the first opinion? The case where a father taught his son business. Rashi explains that for the first opinion the father has taught him a livelihood. For Rabbi Yehuda it must be a trade, because many times the son has nothing to do business with, and he goes and robs.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112325,7 +112325,7 @@ const DAF_CONTENT = {
             type: "attempt",
             label: "What a father does for his son",
             speaker: "Gemara",
-            text: "If we say it means all the mitzvot that a father is obligated to do for his son, are women obligated? Rashi gives circumcising and redeeming him as examples.",
+            text: "If we say it means all the mitzvot that a father is obligated to do for his son, are women obligated in these? Rashi gives circumcising and redeeming him as examples.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112340,7 +112340,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "His father and not his mother",
             speaker: "Gemara, citing a baraita",
-            text: "But it was taught in a baraita: the father is obligated toward his son to circumcise him and to redeem him. His father yes, his mother no.",
+            text: "But it was taught in a baraita: the father is obligated toward his son to circumcise him and to redeem him. His father yes, his mother no. So this cannot be what the Mishnah means when it obligates women too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112376,7 +112376,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "From where for a woman?",
             speaker: "Gemara, citing a baraita",
-            text: "We have learned here what the Sages taught in a baraita: \"man\" tells me only about a man. From where do I know about a woman?",
+            text: "We have learned here what the Sages taught in a baraita: the verse says \"each man shall fear his mother and his father\". \"Man\" tells me only about a man. From where do I know about a woman?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112520,7 +112520,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "The Mishnah, as Rav Yehuda explains it, rules that men and women alike are obligated in the mitzvot that fall on a son to do for his father.",
+        finalRuling: "The Mishnah, as Rav Yehuda explains it, rules that men and women alike are obligated in the mitzvot that fall on a son to do for his father. The baraita adds that a woman is not able to do it while the authority of others, whom Rashi explains to be her husband, is upon her. Rav says that if she was divorced, the two are equal.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -112550,7 +112550,7 @@ const DAF_CONTENT = {
         display: {
           title: "Honoring parents and honoring God",
           whats: "A baraita sets verses about parents beside verses about God. \"Honor your father and your mother\" stands beside \"honor the Lord with your wealth\", so the verse compares the honor of father and mother to the honor of God. The same is done for fear, and for \"blessing\", where the verses quoted speak of cursing. For striking, the comparison is certainly impossible, and Rashi explains that there is no striking toward Heaven. The comparison is right, because the three of them are partners in the person. A second baraita names these partners: God, his father and his mother. When a person honors his father and his mother, God says that He counts it for them as if He had lived among them and they had honored Him. In a third baraita, Rabbi (Rabbi Yehuda HaNasi) says it is revealed before God that a son honors his mother more than his father, and the sentence is cut off at the foot of the amud.",
-          hint: "Why would the Torah use the same words for honoring parents as for honoring God?"
+          hint: "Why would verses use the same words for honoring parents as for honoring God?"
         },
         learning: {
           learnerQuestion: "In what ways does the Torah compare a person's parents to God, and why is that right?",
@@ -112657,7 +112657,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The three are partners",
             speaker: "Baraita",
-            text: "And so it is right, for the three of them are partners in him. Rashi explains: it is right that they are compared for the son's honor and fear, since they too are partners with God in him.",
+            text: "And so it is right, for the three of them, God, the father and the mother, are partners in the son. Rashi explains: it is right that they are compared for the son's honor and fear, since they too are partners with God in him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -112823,7 +112823,7 @@ const DAF_CONTENT = {
       {
         he: "תבלין",
         translit: "tavlin",
-        en: "Spice. God says that He created the Torah as a spice for the evil inclination."
+        en: "Spice. God says that He created the Torah as a spice for the evil inclination. Here it means a remedy for it, like the bandage on the wound in the parable."
       },
       {
         he: "מנוול",
